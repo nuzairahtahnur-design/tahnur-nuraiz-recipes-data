@@ -1,0 +1,56 @@
+{
+  "generated": "2026-12-10",
+  "source": "LIVE https://tahnur-nuraiz.vercel.app only (api/menu, api/recipes, api/recipes-community 202 pages, api/settings, api/fact-cards, live JS chunks of /recipes and /ranna-khela pages). No ZIP, no GitHub files, no old exports.",
+  "blog": {
+    "total": 20173,
+    "unique_slugs": 20173,
+    "with_nutrition": 20171,
+    "missing_nutrition": [
+      "morich-khola",
+      "icelandic-malt-og-appelsin"
+    ]
+  },
+  "game": {
+    "total": 25974,
+    "unique_ids": 25974,
+    "countries": 212
+  },
+  "ingredients": {
+    "total": 2238,
+    "drawers": [
+      "beans",
+      "chal",
+      "dal",
+      "fol-tok",
+      "herbs",
+      "mach",
+      "mangsho",
+      "mishti",
+      "moshla",
+      "mushroom",
+      "noodles",
+      "nuts",
+      "sauces",
+      "sobji",
+      "tea-coffee",
+      "tel-ghee",
+      "torol"
+    ],
+    "drawer_count": 17
+  },
+  "union": {
+    "both": 16907,
+    "blog_only": 3266,
+    "game_only": 9067,
+    "total": 29240
+  },
+  "nutrition": {
+    "derived_for_game_only": 9067,
+    "with_nutrition": 29238,
+    "without_nutrition": 2,
+    "derivation": "sum over core+optional ingredients of nut-per-100g x (suggested_g ?? def) grams; nutrition_estimated=true. Iron/B12 tags only on ingredients, no mg/ug invented. No steps invented for game-only dishes."
+  },
+  "menu": {
+    "items": 235
+  }
+}
