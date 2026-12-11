@@ -106,7 +106,11 @@
    "alu"
   ],
   "description": "Heeringas Hapukoores — Estonian herring in sour cream with onion and dill.",
-  "description_bn": "হেরিংগাস হাপুকোরেস — পেঁয়াজ ও ডিল দিয়ে টক ক্রিমে তৈরি এস্তোনিয়ার হেরিং মাছ।"
+  "description_bn": "হেরিংগাস হাপুকোরেস — পেঁয়াজ ও ডিল দিয়ে টক ক্রিমে তৈরি এস্তোনিয়ার হেরিং মাছ।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kala-pirukas",
@@ -222,7 +226,11 @@
    "parsley"
   ],
   "description": "Kala Pirukas — Estonian salmon pie with dill and onion.",
-  "description_bn": "কালা পিরুকাস — ডিল ও পেঁয়াজ দিয়ে তৈরি এস্তোনিয়ার স্যামন মাছের পাই।"
+  "description_bn": "কালা পিরুকাস — ডিল ও পেঁয়াজ দিয়ে তৈরি এস্তোনিয়ার স্যামন মাছের পাই।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "seene-pirukas",
@@ -338,7 +346,11 @@
    "cheddar"
   ],
   "description": "Seene Pirukas — Estonian mushroom pie with cream and onion.",
-  "description_bn": "সেনে পিরুকাস — ক্রিম ও পেঁয়াজ দিয়ে তৈরি এস্তোনিয়ার মাশরুমের পাই।"
+  "description_bn": "সেনে পিরুকাস — ক্রিম ও পেঁয়াজ দিয়ে তৈরি এস্তোনিয়ার মাশরুমের পাই।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ploov-estonia",
@@ -456,7 +468,11 @@
    "dhonepata"
   ],
   "description": "Ploov — Estonian rice pilaf with beef, carrot and cumin.",
-  "description_bn": "প্লুভ — গরুর মাংস, গাজর ও জিরা দিয়ে তৈরি এস্তোনিয়ার ভাতের পোলাও।"
+  "description_bn": "প্লুভ — গরুর মাংস, গাজর ও জিরা দিয়ে তৈরি এস্তোনিয়ার ভাতের পোলাও।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kohupiimapirukas",
@@ -569,7 +585,11 @@
    "cream"
   ],
   "description": "Kohupiimapirukas — Estonian cottage cheese pie with vanilla.",
-  "description_bn": "কোহুপিইমাপিরুকাস — ভ্যানিলা দিয়ে তৈরি এস্তোনিয়ার ছানার পাই।"
+  "description_bn": "কোহুপিইমাপিরুকাস — ভ্যানিলা দিয়ে তৈরি এস্তোনিয়ার ছানার পাই।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mannakook",
@@ -678,7 +698,11 @@
    "cream"
   ],
   "description": "Mannakook — Estonian soft semolina cake with vanilla and butter.",
-  "description_bn": "মান্নাকুক — ভ্যানিলা ও মাখন দিয়ে তৈরি এস্তোনিয়ার নরম সুজির কেক।"
+  "description_bn": "মান্নাকুক — ভ্যানিলা ও মাখন দিয়ে তৈরি এস্তোনিয়ার নরম সুজির কেক।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kanapraad",
@@ -792,7 +816,11 @@
    "parsley"
   ],
   "description": "Kanapraad — Estonian roast chicken with garlic, butter and thyme.",
-  "description_bn": "কানাপ্রাদ — রসুন, মাখন ও থাইম দিয়ে তৈরি এস্তোনিয়ার রোস্ট মুরগি।"
+  "description_bn": "কানাপ্রাদ — রসুন, মাখন ও থাইম দিয়ে তৈরি এস্তোনিয়ার রোস্ট মুরগি।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "juurviljasupp",
@@ -908,7 +936,11 @@
    "cream"
   ],
   "description": "Juurviljasupp — Estonian root vegetable soup with butter and herbs.",
-  "description_bn": "জুর্ভিলিয়াসুপ — মাখন ও ভেষজ দিয়ে তৈরি এস্তোনিয়ার মূল সবজির স্যুপ।"
+  "description_bn": "জুর্ভিলিয়াসুপ — মাখন ও ভেষজ দিয়ে তৈরি এস্তোনিয়ার মূল সবজির স্যুপ।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kartulisupp",
@@ -1024,7 +1056,11 @@
    "rye-bread"
   ],
   "description": "Kartulisupp — Estonian creamy potato soup with onion and chives.",
-  "description_bn": "কার্তুলিসুপ — পেঁয়াজ ও চাইভস দিয়ে তৈরি এস্তোনিয়ার ক্রিমি আলুর স্যুপ।"
+  "description_bn": "কার্তুলিসুপ — পেঁয়াজ ও চাইভস দিয়ে তৈরি এস্তোনিয়ার ক্রিমি আলুর স্যুপ।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hapukapsa-hakkliha",
@@ -1140,7 +1176,11 @@
    "sour-cream"
   ],
   "description": "Hapukapsa Hakkliha — Estonian sauerkraut stewed with minced beef and barley.",
-  "description_bn": "হাপুকাপসা হাকলিহা — কিমা গরুর মাংস ও বার্লি দিয়ে রান্না করা এস্তোনিয়ার টক বাঁধাকপির তরকারি।"
+  "description_bn": "হাপুকাপসা হাকলিহা — কিমা গরুর মাংস ও বার্লি দিয়ে রান্না করা এস্তোনিয়ার টক বাঁধাকপির তরকারি।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kohupiima-tort",
@@ -1252,7 +1292,11 @@
    "pistachio"
   ],
   "description": "Kohupiima Tort — Estonian cottage cheese cake with vanilla and lemon.",
-  "description_bn": "কোহুপিইমা তোর্ত — ভ্যানিলা ও লেবু দিয়ে তৈরি এস্তোনিয়ার ছানা পনিরের কেক।"
+  "description_bn": "কোহুপিইমা তোর্ত — ভ্যানিলা ও লেবু দিয়ে তৈরি এস্তোনিয়ার ছানা পনিরের কেক।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "munavoi",
@@ -1358,7 +1402,11 @@
    "rye-flour"
   ],
   "description": "Munavõi — Estonian egg butter spread with chives, parsley and black pepper.",
-  "description_bn": "মুনাভোই — চাইভস, পার্সলে ও গোলমরিচ দিয়ে তৈরি এস্তোনিয়ার ডিম মাখন।"
+  "description_bn": "মুনাভোই — চাইভস, পার্সলে ও গোলমরিচ দিয়ে তৈরি এস্তোনিয়ার ডিম মাখন।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kartulipuder",
@@ -1464,7 +1512,11 @@
    "parsley"
   ],
   "description": "Kartulipuder — Estonian mashed potatoes with butter, milk and nutmeg.",
-  "description_bn": "কার্তুলিপুদের — মাখন, দুধ ও জায়ফল দিয়ে চটকানো এস্তোনিয়ার আলু।"
+  "description_bn": "কার্তুলিপুদের — মাখন, দুধ ও জায়ফল দিয়ে চটকানো এস্তোনিয়ার আলু।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ahjukartulid",
@@ -1571,7 +1623,11 @@
    "cream"
   ],
   "description": "Ahjukartulid — Estonian oven-baked potatoes with garlic, butter and dill.",
-  "description_bn": "আহইউকার্তুলিদ — রসুন, মাখন ও ডিল দিয়ে ওভেনে বেক করা এস্তোনিয়ার আলু।"
+  "description_bn": "আহইউকার্তুলিদ — রসুন, মাখন ও ডিল দিয়ে ওভেনে বেক করা এস্তোনিয়ার আলু।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "praetud-forell",
@@ -1680,7 +1736,11 @@
    "cream"
   ],
   "description": "Praetud Forell — Estonian pan-fried trout with lemon, butter and dill.",
-  "description_bn": "প্রায়েতুদ ফোরেল — লেবু, মাখন ও ডিল দিয়ে ভাজা এস্তোনিয়ার ট্রাউট।"
+  "description_bn": "প্রায়েতুদ ফোরেল — লেবু, মাখন ও ডিল দিয়ে ভাজা এস্তোনিয়ার ট্রাউট।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kupsatatud-lohe",
@@ -1787,7 +1847,11 @@
    "mustard"
   ],
   "description": "Küpsetatud Lõhe — Estonian oven-baked salmon with lemon, dill and cream.",
-  "description_bn": "কুপসেতাতুদ লোহে — লেবু, ডিল ও ক্রিম দিয়ে ওভেনে বেক করা এস্তোনিয়ার স্যামন।"
+  "description_bn": "কুপসেতাতুদ লোহে — লেবু, ডিল ও ক্রিম দিয়ে ওভেনে বেক করা এস্তোনিয়ার স্যামন।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kanakaste",
@@ -1899,7 +1963,11 @@
    "mushroom"
   ],
   "description": "Kanakaste — Estonian chicken stew with cream, carrot, onion and dill.",
-  "description_bn": "কানাকাস্তে — ক্রিম, গাজর, পেঁয়াজ ও ডিল দিয়ে রান্না করা এস্তোনিয়ার মুরগির ঝোল।"
+  "description_bn": "কানাকাস্তে — ক্রিম, গাজর, পেঁয়াজ ও ডিল দিয়ে রান্না করা এস্তোনিয়ার মুরগির ঝোল।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "porgandisalat",
@@ -2006,7 +2074,11 @@
    "roshun"
   ],
   "description": "Porgandisalat — Estonian carrot salad with onion, sour cream and lemon.",
-  "description_bn": "পোরগান্দিসালাত — পেঁয়াজ, টক ক্রিম ও লেবু দিয়ে তৈরি এস্তোনিয়ার গাজরের সালাদ।"
+  "description_bn": "পোরগান্দিসালাত — পেঁয়াজ, টক ক্রিম ও লেবু দিয়ে তৈরি এস্তোনিয়ার গাজরের সালাদ।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kapsasalat",
@@ -2115,7 +2187,11 @@
    "mustard"
   ],
   "description": "Kapsasalat — Estonian cabbage salad with carrot, onion and vinegar.",
-  "description_bn": "কাপসাসালাত — গাজর, পেঁয়াজ ও ভিনেগার দিয়ে তৈরি এস্তোনিয়ার বাঁধাকপির সালাদ।"
+  "description_bn": "কাপসাসালাত — গাজর, পেঁয়াজ ও ভিনেগার দিয়ে তৈরি এস্তোনিয়ার বাঁধাকপির সালাদ।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "peedisalat",
@@ -2224,7 +2300,11 @@
    "roshun"
   ],
   "description": "Peedisalat — Estonian beetroot salad with onion, sour cream and dill.",
-  "description_bn": "পেদিসালাত — পেঁয়াজ, টক ক্রিম ও ডিল দিয়ে তৈরি এস্তোনিয়ার বিটরুটের সালাদ।"
+  "description_bn": "পেদিসালাত — পেঁয়াজ, টক ক্রিম ও ডিল দিয়ে তৈরি এস্তোনিয়ার বিটরুটের সালাদ।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "peedisupp",
@@ -2339,7 +2419,11 @@
    "vinegar"
   ],
   "description": "Peedisupp — a ruby-red beetroot soup with potato, carrot and onion, finished with a spoonful of sour cream.",
-  "description_bn": "পেডিসুপ — আলু, গাজর ও পেঁয়াজ দিয়ে রান্না করা রুবি-লাল বিটরুটের স্যুপ, এক চামচ টক ক্রিম দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "পেডিসুপ — আলু, গাজর ও পেঁয়াজ দিয়ে রান্না করা রুবি-লাল বিটরুটের স্যুপ, এক চামচ টক ক্রিম দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kalakotletid",
@@ -2452,7 +2536,11 @@
    "lemon"
   ],
   "description": "Kalakotletid — golden fish cakes of minced pike mixed with potato, onion and egg, coated in breadcrumbs and pan-fried.",
-  "description_bn": "কালাকোটলেটিড — পাইক মাছের কিমা আলু, পেঁয়াজ ও ডিম মিশিয়ে ব্রেডক্রাম্বে মুড়ে ভাজা সোনালি মাছের কেক।"
+  "description_bn": "কালাকোটলেটিড — পাইক মাছের কিমা আলু, পেঁয়াজ ও ডিম মিশিয়ে ব্রেডক্রাম্বে মুড়ে ভাজা সোনালি মাছের কেক।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tangusupp",
@@ -2567,7 +2655,11 @@
    "bay-leaf"
   ],
   "description": "Tangusupp — a homely barley soup with potato, carrot, onion and garlic, simmered until the barley turns tender.",
-  "description_bn": "তাঙ্গুসুপ — আলু, গাজর, পেঁয়াজ ও রসুন দিয়ে রান্না করা একটি ঘরোয়া বার্লির স্যুপ, বার্লি নরম হওয়া পর্যন্ত সেদ্ধ করা হয়।"
+  "description_bn": "তাঙ্গুসুপ — আলু, গাজর, পেঁয়াজ ও রসুন দিয়ে রান্না করা একটি ঘরোয়া বার্লির স্যুপ, বার্লি নরম হওয়া পর্যন্ত সেদ্ধ করা হয়।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tatrapuder",
@@ -2674,7 +2766,11 @@
    "strawberry"
   ],
   "description": "Tatrapuder — nutty buckwheat porridge cooked in milk and served with butter, a hearty Estonian breakfast.",
-  "description_bn": "তাত্রাপুডের — দুধে রান্না করা বাদামি স্বাদের বাকউইটের পুডিং, মাখনের সঙ্গে পরিবেশন করা হয়; এস্তোনিয়ার একটি পেট-ভরা সকালের খাবার।"
+  "description_bn": "তাত্রাপুডের — দুধে রান্না করা বাদামি স্বাদের বাকউইটের পুডিং, মাখনের সঙ্গে পরিবেশন করা হয়; এস্তোনিয়ার একটি পেট-ভরা সকালের খাবার।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "riisipuder",
@@ -2784,7 +2880,11 @@
    "strawberry"
   ],
   "description": "Riisipuder — creamy rice porridge cooked slowly in milk with butter, served with a knob of butter and sugar or jam.",
-  "description_bn": "রিসিপুডের — দুধে ধীরে ধীরে রান্না করা ক্রিমি চালের পুডিং, মাখন ও চিনি বা জ্যামের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "রিসিপুডের — দুধে ধীরে ধীরে রান্না করা ক্রিমি চালের পুডিং, মাখন ও চিনি বা জ্যামের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kaalikapuder",
@@ -2889,7 +2989,11 @@
    "dill"
   ],
   "description": "Kaalikapuder — a smooth mash of swede and potato with milk and butter, a traditional Estonian side dish served with meat or fish.",
-  "description_bn": "কালিকাপুডের — দুধ ও মাখনে মসৃণ করে মাখানো রুটাবাগা ও আলুর ভর্তা, মাংস বা মাছের সঙ্গে পরিবেশিত এস্তোনিয়ার একটি ঐতিহ্যবাহী অনুষঙ্গ।"
+  "description_bn": "কালিকাপুডের — দুধ ও মাখনে মসৃণ করে মাখানো রুটাবাগা ও আলুর ভর্তা, মাংস বা মাছের সঙ্গে পরিবেশিত এস্তোনিয়ার একটি ঐতিহ্যবাহী অনুষঙ্গ।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kukeseened-hapukoores",
@@ -2994,7 +3098,11 @@
    "parsley"
   ],
   "description": "Kukeseened hapukoores — golden chanterelle mushrooms fried in butter with onion and finished in sour cream, a summer favourite from the forests of Estonia.",
-  "description_bn": "কুকেসেনেদ হাপুকোরেস — এস্তোনিয়ার বনের সোনালি চ্যান্টেরেল মাশরুম মাখনে পেঁয়াজ দিয়ে ভেজে টক ক্রিমে শেষ করা হয়, গ্রীষ্মের একটি প্রিয় খাবার।"
+  "description_bn": "কুকেসেনেদ হাপুকোরেস — এস্তোনিয়ার বনের সোনালি চ্যান্টেরেল মাশরুম মাখনে পেঁয়াজ দিয়ে ভেজে টক ক্রিমে শেষ করা হয়, গ্রীষ্মের একটি প্রিয় খাবার।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mannavaht",
@@ -3099,7 +3207,11 @@
    "raspberry"
   ],
   "description": "Mannavaht — a light, airy Estonian dessert of semolina whipped with sweetened lingonberry juice into a pink foam, served chilled with milk.",
-  "description_bn": "মান্নাভাহত — মিষ্টি লিঙ্গনবেরির রসে সুজি ফেটিয়ে গোলাপি ফেনার মতো হালকা একটি এস্তোনীয় মিষ্টান্ন, ঠান্ডা করে দুধের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "মান্নাভাহত — মিষ্টি লিঙ্গনবেরির রসে সুজি ফেটিয়ে গোলাপি ফেনার মতো হালকা একটি এস্তোনীয় মিষ্টান্ন, ঠান্ডা করে দুধের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "piparkook",
@@ -3162,7 +3274,7 @@
    "ময়দা, আদা, দারুচিনি, এলাচ, লবণ, বেকিং সোডা, জায়ফল ও অলস্পাইস (ব্যবহার করলে) একসঙ্গে চেলে বড় বাটিতে নিন৤",
    "ভেজা মিশ্রণ ময়দায় ঢেলে নাড়ুন যতক্ষণ না শক্ত, গাঢ় আটা হয়৤",
    "ময়দা ছিটানো তক্তায় 2-3 মিনিট মাখুন যতক্ষণ না মসৃণ হয়৤ ক্লিং ফিল্মে মুড়ে ফ্রিজে অন্তত 30 মিনিট ঠান্ডা করুন — ঠান্ডা আটা অনেক পরিষ্কার আকৃতিতে কাটা যায়৤",
-   "ওভেন 180°C-এ গরম করুন৤ দুটি বেকিং ট্রেতে বেকিং কাগজ বিছান৤",
+   "ওভেন 180°সে-এ গরম করুন৤ দুটি বেকিং ট্রেতে বেকিং কাগজ বিছান৤",
    "ময়দা ছিটানো তক্তায় আটা প্রায় 3 মিমি পুরু করে বেলুন৤ মোটা বিস্কুট নরম থাকে; পাতলা হলে মচমচে বেক হয়৤",
    "কাটার দিয়ে উৎসবের আকৃতিতে, বা গ্লাস দিয়ে সাধারণ গোল করে কাটুন৤ বেঁচে যাওয়া অংশ একবার বেলুন — বেশি বেললে আটা শক্ত হয়ে যায়৤",
    "আকৃতিগুলো ট্রেতে সামান্য ফাঁক রেখে সাজান৤",
@@ -3216,7 +3328,11 @@
    "allspice"
   ],
   "description": "Piparkook — crisp Estonian gingerbread biscuits spiced with ginger, cinnamon and cardamom, cut into festive shapes and baked for Christmas.",
-  "description_bn": "পিপারকুক — আদা, দারুচিনি ও এলাচের মশলায় মচমচে এস্তোনীয় জিঞ্জারব্রেড বিস্কুট, উৎসবের নানা আকারে কেটে বড়দিনের জন্য বানানো হয়।"
+  "description_bn": "পিপারকুক — আদা, দারুচিনি ও এলাচের মশলায় মচমচে এস্তোনীয় জিঞ্জারব্রেড বিস্কুট, উৎসবের নানা আকারে কেটে বড়দিনের জন্য বানানো হয়।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soir",
@@ -3321,7 +3437,11 @@
    "black-pepper"
   ],
   "description": "Sõir — a pressed curd cheese from Setomaa in south-eastern Estonia, made by warming cottage cheese with milk, eggs and butter, flavoured with caraway seeds and served in slices.",
-  "description_bn": "সোইর — দক্ষিণ-পূর্ব এস্তোনিয়ার সেতোমা অঞ্চলের একটি চাপা ছানার পনির; কটেজ চিজ, দুধ, ডিম ও মাখন দিয়ে বানানো হয়, কারাওয়ে বীজের সুগন্ধ যুক্ত, টুকরো করে পরিবেশন করা হয়।"
+  "description_bn": "সোইর — দক্ষিণ-পূর্ব এস্তোনিয়ার সেতোমা অঞ্চলের একটি চাপা ছানার পনির; কটেজ চিজ, দুধ, ডিম ও মাখন দিয়ে বানানো হয়, কারাওয়ে বীজের সুগন্ধ যুক্ত, টুকরো করে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rabarbikook",
@@ -3424,7 +3544,11 @@
    "daruchini"
   ],
   "description": "Rabarbikook — tangy Estonian rhubarb cake with a soft sour-cream crumb, a springtime favourite.",
-  "description_bn": "রাবার্বিকুক — নরম টক ক্রিমের কেকের সঙ্গে টক-মিষ্টি এস্তোনিয়ান রুবার্ব কেক, বসন্তের প্রিয় পদ।"
+  "description_bn": "রাবার্বিকুক — নরম টক ক্রিমের কেকের সঙ্গে টক-মিষ্টি এস্তোনিয়ান রুবার্ব কেক, বসন্তের প্রিয় পদ।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mustikakook",
@@ -3528,7 +3652,11 @@
    "lemon"
   ],
   "description": "Mustikakook — Estonian blueberry cake with a buttery base and sour-cream topping, baked when summer berries ripen.",
-  "description_bn": "মুস্তিকাকুক — মাখনের বেস ও টক ক্রিমের টপিংসহ এস্তোনিয়ান ব্লুবেরি কেক, গ্রীষ্মের বেরি পাকলে বেক করা হয়।"
+  "description_bn": "মুস্তিকাকুক — মাখনের বেস ও টক ক্রিমের টপিংসহ এস্তোনিয়ান ব্লুবেরি কেক, গ্রীষ্মের বেরি পাকলে বেক করা হয়।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kamavaht",
@@ -3624,7 +3752,11 @@
    "blueberry"
   ],
   "description": "Kamavaht — airy whipped dessert of kama flour and cream with lingonberries, a beloved Estonian sweet.",
-  "description_bn": "কামাভাহট — কামা ময়দা ও ক্রিমের হালকা ফেটানো ডেজার্ট, লিঙ্গনবেরি দিয়ে, এস্তোনিয়ার প্রিয় মিষ্টি।"
+  "description_bn": "কামাভাহট — কামা ময়দা ও ক্রিমের হালকা ফেটানো ডেজার্ট, লিঙ্গনবেরি দিয়ে, এস্তোনিয়ার প্রিয় মিষ্টি।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sepik",
@@ -3726,7 +3858,11 @@
    "milk"
   ],
   "description": "Sepik — soft Estonian white bread with a golden crust, the everyday loaf eaten with butter, cheese or soup.",
-  "description_bn": "সেপিক — সোনালি খোসাসহ নরম এস্তোনিয়ান সাদা রুটি, মাখন, পনির বা স্যুপের সঙ্গে প্রতিদিনের রুটি।"
+  "description_bn": "সেপিক — সোনালি খোসাসহ নরম এস্তোনিয়ান সাদা রুটি, মাখন, পনির বা স্যুপের সঙ্গে প্রতিদিনের রুটি।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "seenesupp",
@@ -3832,7 +3968,11 @@
    "black-pepper"
   ],
   "description": "Seenesupp — creamy Estonian mushroom soup with potato and dill, a warm forest-flavoured classic.",
-  "description_bn": "সেনেসুপ — আলু ও ডিল দিয়ে ক্রিমযুক্ত এস্তোনিয়ান মাশরুমের স্যুপ, উষ্ণ বনের স্বাদের ক্লাসিক পদ।"
+  "description_bn": "সেনেসুপ — আলু ও ডিল দিয়ে ক্রিমযুক্ত এস্তোনিয়ান মাশরুমের স্যুপ, উষ্ণ বনের স্বাদের ক্লাসিক পদ।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hakklihapallid",
@@ -3939,7 +4079,11 @@
    "dill"
   ],
   "description": "Hakklihapallid — tender beef meatballs pan-fried and served in a creamy sauce with potatoes.",
-  "description_bn": "হাকলিহাপাল্লিদ — নরম গরুর মাংসের বল ভেজে ক্রিমের সসে আলুর সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "হাকলিহাপাল্লিদ — নরম গরুর মাংসের বল ভেজে ক্রিমের সসে আলুর সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kalasupp",
@@ -4048,7 +4192,11 @@
    "lemon"
   ],
   "description": "Kalasupp — clear Estonian fish soup with pike and salmon, potato and carrot, finished with fresh dill.",
-  "description_bn": "কালাসুপ — পাইক ও স্যামন মাছ, আলু ও গাজর দিয়ে স্বচ্ছ এস্তোনিয়ান মাছের স্যুপ, তাজা ডিল দিয়ে শেষ করা হয়।"
+  "description_bn": "কালাসুপ — পাইক ও স্যামন মাছ, আলু ও গাজর দিয়ে স্বচ্ছ এস্তোনিয়ান মাছের স্যুপ, তাজা ডিল দিয়ে শেষ করা হয়।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kapsasupp",
@@ -4154,7 +4302,11 @@
    "sour-cream"
   ],
   "description": "Kapsasupp — light Estonian cabbage soup with potato, carrot and tomato, served with sour cream and rye bread.",
-  "description_bn": "কাপসাসুপ — আলু, গাজর ও টমেটো দিয়ে হালকা এস্তোনিয়ান বাঁধাকপির স্যুপ, টক ক্রিম ও রাই রুটির সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "কাপসাসুপ — আলু, গাজর ও টমেটো দিয়ে হালকা এস্তোনিয়ান বাঁধাকপির স্যুপ, টক ক্রিম ও রাই রুটির সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "marineeritud-raim",
@@ -4258,7 +4410,11 @@
    "mustard"
   ],
   "description": "Marineeritud räim — Baltic herring marinated in a sweet-sour vinegar brine with onion and bay leaf.",
-  "description_bn": "মারিনেরিতুদ রাইম — বাল্টিক হেরিং মিষ্টি-টক ভিনেগারের আচারে পেঁয়াজ ও তেজপাতা দিয়ে ম্যারিনেট করা।"
+  "description_bn": "মারিনেরিতুদ রাইম — বাল্টিক হেরিং মিষ্টি-টক ভিনেগারের আচারে পেঁয়াজ ও তেজপাতা দিয়ে ম্যারিনেট করা।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "praetud-kilu",
@@ -4362,7 +4518,11 @@
    "piyaj"
   ],
   "description": "Praetud kilu — small Baltic sprats dusted in flour and fried crisp, eaten with black bread and lemon.",
-  "description_bn": "প্রায়েতুদ কিলু — বাল্টিক সাগরের ছোট স্প্র্যাট ময়দায় মাখিয়ে মুচমুচে ভাজা, কালো রুটি ও লেবুর সঙ্গে খাওয়া হয়।"
+  "description_bn": "প্রায়েতুদ কিলু — বাল্টিক সাগরের ছোট স্প্র্যাট ময়দায় মাখিয়ে মুচমুচে ভাজা, কালো রুটি ও লেবুর সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "marjakissell",
@@ -4470,7 +4630,11 @@
    "daruchini"
   ],
   "description": "Glossy berry kissel of blueberries, raspberries and strawberries, served warm or cold with cream.",
-  "description_bn": "ব্লুবেরি, রাসবেরি ও স্ট্রবেরি দিয়ে তৈরি চকচকে বেরির কিসেল, গরম বা ঠান্ডা করে ক্রিমের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "ব্লুবেরি, রাসবেরি ও স্ট্রবেরি দিয়ে তৈরি চকচকে বেরির কিসেল, গরম বা ঠান্ডা করে ক্রিমের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hakklihakotletid",
@@ -4581,7 +4745,11 @@
    "parsley"
   ],
   "description": "Pan-fried minced beef cutlets with onion and breadcrumbs, served with mashed potato and lingonberry jam.",
-  "description_bn": "পেঁয়াজ ও ব্রেডক্রাম্ব দিয়ে প্যানে ভাজা গরুর কিমার কাটলেট, ম্যাশ করা আলু ও লিঙ্গনবেরি জ্যামের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "পেঁয়াজ ও ব্রেডক্রাম্ব দিয়ে প্যানে ভাজা গরুর কিমার কাটলেট, ম্যাশ করা আলু ও লিঙ্গনবেরি জ্যামের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "porgandikook",
@@ -4697,7 +4865,11 @@
    "cream-cheese"
   ],
   "description": "Moist spiced carrot cake with walnuts and cinnamon, baked for birthdays and coffee tables in Estonia.",
-  "description_bn": "আখরোট ও দারচিনি দিয়ে তৈরি নরম মশলাদার গাজরের কেক, এস্তোনিয়ায় জন্মদিন ও কফি টেবিলের জন্য বানানো হয়।"
+  "description_bn": "আখরোট ও দারচিনি দিয়ে তৈরি নরম মশলাদার গাজরের কেক, এস্তোনিয়ায় জন্মদিন ও কফি টেবিলের জন্য বানানো হয়।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kaerapuder",
@@ -4805,7 +4977,11 @@
    "kishmish"
   ],
   "description": "Creamy oat porridge with butter and cinnamon, the everyday Estonian breakfast.",
-  "description_bn": "মাখন ও দারচিনি দিয়ে তৈরি ক্রিমি ওটের পোরিজ, এস্তোনিয়ার প্রতিদিনের সকালের নাস্তা।"
+  "description_bn": "মাখন ও দারচিনি দিয়ে তৈরি ক্রিমি ওটের পোরিজ, এস্তোনিয়ার প্রতিদিনের সকালের নাস্তা।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mannapuder",
@@ -4913,7 +5089,11 @@
    "vanilla-bean"
   ],
   "description": "Silky semolina porridge with butter, sugar and cinnamon, a warm Estonian breakfast for cold mornings.",
-  "description_bn": "মাখন, চিনি ও দারচিনি দিয়ে তৈরি মসৃণ সুজির পোরিজ, ঠান্ডা সকালে এস্তোনিয়ার উষ্ণ সকালের নাস্তা।"
+  "description_bn": "মাখন, চিনি ও দারচিনি দিয়ে তৈরি মসৃণ সুজির পোরিজ, ঠান্ডা সকালে এস্তোনিয়ার উষ্ণ সকালের নাস্তা।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "koorene-seenekaste",
@@ -5024,7 +5204,11 @@
    "parsley"
   ],
   "description": "Creamy mushroom sauce with onion, garlic and dill, spooned over potatoes or rye bread.",
-  "description_bn": "পেঁয়াজ, রসুন ও ডিল দিয়ে তৈরি ক্রিমি মাশরুম সস, আলু বা রাই রুটির উপর দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "পেঁয়াজ, রসুন ও ডিল দিয়ে তৈরি ক্রিমি মাশরুম সস, আলু বা রাই রুটির উপর দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hautatut-haug",
@@ -5135,7 +5319,11 @@
    "gajor"
   ],
   "description": "Pike braised slowly in butter and cream with onion and dill, a lake-fish classic of Estonia.",
-  "description_bn": "পাইক মাছ মাখন ও ক্রিমে পেঁয়াজ ও ডিল দিয়ে ধীরে রান্না করা হয়, এস্তোনিয়ার হ্রদের মাছের ক্লাসিক পদ।"
+  "description_bn": "পাইক মাছ মাখন ও ক্রিমে পেঁয়াজ ও ডিল দিয়ে ধীরে রান্না করা হয়, এস্তোনিয়ার হ্রদের মাছের ক্লাসিক পদ।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "suitsutatud-forell",
@@ -5238,7 +5426,11 @@
    "bay-leaf"
   ],
   "description": "Trout cured with salt and sugar, then gently smoked and served cold with dill and lemon.",
-  "description_bn": "ট্রাউট মাছ লবণ ও চিনি দিয়ে মাখিয়ে হালকা ধোঁয়া দেওয়া হয়, ঠান্ডা করে ডিল ও লেবুর সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "ট্রাউট মাছ লবণ ও চিনি দিয়ে মাখিয়ে হালকা ধোঁয়া দেওয়া হয়, ঠান্ডা করে ডিল ও লেবুর সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "praetud-ahven",
@@ -5344,7 +5536,11 @@
    "parsley"
   ],
   "description": "Fresh perch floured in rye and fried golden in butter, served with lemon and dill.",
-  "description_bn": "তাজা পার্চ মাছ রাইয়ের আটায় মাখিয়ে মাখনে সোনালি করে ভাজা হয়, লেবু ও ডিলের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "তাজা পার্চ মাছ রাইয়ের আটায় মাখিয়ে মাখনে সোনালি করে ভাজা হয়, লেবু ও ডিলের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vurtsikilu",
@@ -5455,7 +5651,11 @@
    "mustard"
   ],
   "description": "Small sprats pickled in spiced vinegar with onion, eaten on dark rye bread all over Estonia.",
-  "description_bn": "ছোট স্প্র্যাট মাছ মশলাদার ভিনেগারে পেঁয়াজ দিয়ে আচার করা হয়, এস্তোনিয়াজুড়ে কালো রাই রুটির সঙ্গে খাওয়া হয়।"
+  "description_bn": "ছোট স্প্র্যাট মাছ মশলাদার ভিনেগারে পেঁয়াজ দিয়ে আচার করা হয়, এস্তোনিয়াজুড়ে কালো রাই রুটির সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pannkoogid",
@@ -5563,7 +5763,11 @@
    "vanilla-bean"
   ],
   "description": "Thin Estonian pancakes, rolled and served with jam or fresh berries.",
-  "description_bn": "পাতলা এস্তোনীয় প্যানকেক, জ্যাম বা তাজা বেরি দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "পাতলা এস্তোনীয় প্যানকেক, জ্যাম বা তাজা বেরি দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rukkileib",
@@ -5666,7 +5870,11 @@
    "sugar"
   ],
   "description": "Dark, dense rye bread with caraway, the heart of every Estonian table.",
-  "description_bn": "ক্যারাওয়ে দেওয়া গাঢ়, ঘন রাইয়ের রুটি, প্রতিটি এস্তোনীয় টেবিলের প্রাণ।"
+  "description_bn": "ক্যারাওয়ে দেওয়া গাঢ়, ঘন রাইয়ের রুটি, প্রতিটি এস্তোনীয় টেবিলের প্রাণ।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "frikadellisupp",
@@ -5779,7 +5987,11 @@
    "milk"
   ],
   "description": "Clear soup with small beef meatballs, potato and carrot — Estonia’s favourite home soup.",
-  "description_bn": "ছোট গরুর মাংসের বল, আলু ও গাজর দিয়ে পরিষ্কার স্যুপ — এস্তোনিয়ার প্রিয় ঘরোয়া স্যুপ।"
+  "description_bn": "ছোট গরুর মাংসের বল, আলু ও গাজর দিয়ে পরিষ্কার স্যুপ — এস্তোনিয়ার প্রিয় ঘরোয়া স্যুপ।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "praetud-raim",
@@ -5890,7 +6102,11 @@
    "alu"
   ],
   "description": "Baltic herring coated in flour and egg and pan-fried in butter — an Estonian seaside classic.",
-  "description_bn": "ময়দা ও ডিমে মাখিয়ে মাখনে ভাজা বাল্টিক হেরিং — এস্তোনিয়ার সমুদ্রতীরের ক্লাসিক পদ।"
+  "description_bn": "ময়দা ও ডিমে মাখিয়ে মাখনে ভাজা বাল্টিক হেরিং — এস্তোনিয়ার সমুদ্রতীরের ক্লাসিক পদ।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kapsa-rullid",
@@ -6006,7 +6222,11 @@
    "sour-cream"
   ],
   "description": "Cabbage rolls stuffed with minced beef and barley.",
-  "description_bn": "গরুর কিমা ও বার্লি ভরা বাঁধাকপির রোল।"
+  "description_bn": "গরুর কিমা ও বার্লি ভরা বাঁধাকপির রোল।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "suitsulohe",
@@ -6117,7 +6337,11 @@
    "dhonepata"
   ],
   "description": "Cold-smoked salmon with dill and lemon — an Estonian favourite.",
-  "description_bn": "ডিল ও লেবু দিয়ে ঠান্ডা ধোঁয়ায় স্যামন — এস্তোনিয়ার প্রিয় পদ।"
+  "description_bn": "ডিল ও লেবু দিয়ে ঠান্ডা ধোঁয়ায় স্যামন — এস্তোনিয়ার প্রিয় পদ।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kringel-estonia",
@@ -6231,7 +6455,11 @@
    "vanilla-bean"
   ],
   "description": "A braided cinnamon swirl bread for festive tables.",
-  "description_bn": "উৎসবের টেবিলের জন্য বেনি করা দারুচিনির রুটি।"
+  "description_bn": "উৎসবের টেবিলের জন্য বেনি করা দারুচিনির রুটি।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ounakook",
@@ -6342,7 +6570,11 @@
    "lemon"
   ],
   "description": "A simple spiced apple cake.",
-  "description_bn": "মসলাদার সহজ আপেলের কেক।"
+  "description_bn": "মসলাদার সহজ আপেলের কেক।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "karask",
@@ -6456,7 +6688,11 @@
    "daruchini"
   ],
   "description": "A traditional barley soda bread, baked in a pan.",
-  "description_bn": "ঐতিহ্যবাহী বার্লির সোডা রুটি, কড়াইয়ে সেঁকা।"
+  "description_bn": "ঐতিহ্যবাহী বার্লির সোডা রুটি, কড়াইয়ে সেঁকা।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "klimbisupp",
@@ -6572,7 +6808,11 @@
    "black-pepper"
   ],
   "description": "A clear meat soup with soft flour dumplings.",
-  "description_bn": "নরম ময়দার ডাম্পলিং দিয়ে পরিষ্কার মাংসের স্যুপ।"
+  "description_bn": "নরম ময়দার ডাম্পলিং দিয়ে পরিষ্কার মাংসের স্যুপ।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hernesupp",
@@ -6688,7 +6928,11 @@
    "dhonepata"
   ],
   "description": "A thick pea soup with beef and root vegetables.",
-  "description_bn": "গরুর মাংস ও মূল সবজি দিয়ে ঘন মটরের স্যুপ।"
+  "description_bn": "গরুর মাংস ও মূল সবজি দিয়ে ঘন মটরের স্যুপ।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pirukas-cabbage",
@@ -6799,7 +7043,11 @@
    "dill"
   ],
   "description": "Hand-sized yeast pastry filled with cabbage and egg, Estonia's everyday filled bun.",
-  "description_bn": "বাঁধাকপি ও ডিম ভরা হাতের আকারের খামিরের পেস্ট্রি, এস্তোনিয়ার দৈনন্দিন ভরা বান।"
+  "description_bn": "বাঁধাকপি ও ডিম ভরা হাতের আকারের খামিরের পেস্ট্রি, এস্তোনিয়ার দৈনন্দিন ভরা বান।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kartulisalat",
@@ -6917,7 +7165,11 @@
    "black-pepper"
   ],
   "description": "Estonian potato salad with herring, egg and pickles in sour cream, a festive cold-table classic.",
-  "description_bn": "হেরিং, ডিম ও আচার দিয়ে এস্তোনিয়ার আলুর সালাদ, উৎসবের ঠান্ডা টেবিলের ক্লাসিক।"
+  "description_bn": "হেরিং, ডিম ও আচার দিয়ে এস্তোনিয়ার আলুর সালাদ, উৎসবের ঠান্ডা টেবিলের ক্লাসিক।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "leivasupp",
@@ -7030,7 +7282,11 @@
    "vanilla-bean"
   ],
   "description": "Sweet rye-bread soup with apple and raisins, topped with whipped cream — nothing wasted in the Estonian kitchen.",
-  "description_bn": "আপেল ও কিশমিশ দিয়ে মিষ্টি রাই-রুটির স্যুপ, ফেটানো ক্রিম দিয়ে সাজানো।"
+  "description_bn": "আপেল ও কিশমিশ দিয়ে মিষ্টি রাই-রুটির স্যুপ, ফেটানো ক্রিম দিয়ে সাজানো।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kruubipuder",
@@ -7138,7 +7394,11 @@
    "almond"
   ],
   "description": "Simple pearl-barley porridge with butter and milk, Estonia's old farmhouse breakfast.",
-  "description_bn": "মাখন ও দুধ দিয়ে সাধারণ মুক্তা-বার্লির পোরিজ, এস্তোনিয়ার পুরনো খামারবাড়ির নাস্তা।"
+  "description_bn": "মাখন ও দুধ দিয়ে সাধারণ মুক্তা-বার্লির পোরিজ, এস্তোনিয়ার পুরনো খামারবাড়ির নাস্তা।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "silgusoust",
@@ -7253,7 +7513,11 @@
    "black-pepper"
   ],
   "description": "Baltic herring in sour-cream sauce with onion and dill, served on dark rye bread.",
-  "description_bn": "টক ক্রিমের সসে বাল্টিক হেরিং, পেঁয়াজ ও ডিল দিয়ে, গাঢ় রাই রুটির উপর পরিবেশন করা হয়।"
+  "description_bn": "টক ক্রিমের সসে বাল্টিক হেরিং, পেঁয়াজ ও ডিল দিয়ে, গাঢ় রাই রুটির উপর পরিবেশন করা হয়।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hapukapsasupp",
@@ -7368,7 +7632,11 @@
    "dill"
   ],
   "description": "Hearty sauerkraut and barley soup with beef, Estonia's winter soup.",
-  "description_bn": "গরুর মাংস দিয়ে টক বাঁধাকপি ও বার্লির ঘন স্যুপ, এস্তোনিয়ার শীতের স্যুপ।"
+  "description_bn": "গরুর মাংস দিয়ে টক বাঁধাকপি ও বার্লির ঘন স্যুপ, এস্তোনিয়ার শীতের স্যুপ।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vastlakukkel",
@@ -7482,7 +7750,11 @@
    "vanilla-bean"
   ],
   "description": "Soft Shrove Tuesday bun filled with whipped cream and marzipan, eaten with pea soup.",
-  "description_bn": "ফেটানো ক্রিম ও মার্জিপান ভরা নরম শ্রোভ মঙ্গলবারের বান, মটরশুঁটির স্যুপের সাথে খাওয়া হয়।"
+  "description_bn": "ফেটানো ক্রিম ও মার্জিপান ভরা নরম শ্রোভ মঙ্গলবারের বান, মটরশুঁটির স্যুপের সাথে খাওয়া হয়।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kohuke",
@@ -7590,7 +7862,11 @@
    "kishmish"
   ],
   "description": "Sweet curd-cheese bar coated in chocolate, the beloved Estonian childhood snack.",
-  "description_bn": "চকোলেটের প্রলেপ দেওয়া মিষ্টি ছানার বার, এস্তোনিয়ার প্রিয় শৈশবের খাবার।"
+  "description_bn": "চকোলেটের প্রলেপ দেওয়া মিষ্টি ছানার বার, এস্তোনিয়ার প্রিয় শৈশবের খাবার।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mulgikapsad",
@@ -7703,7 +7979,11 @@
    "gajor"
   ],
   "description": "Sauerkraut slowly stewed with beef and pearl barley — the halal version of southern Estonia's national dish.",
-  "description_bn": "গরুর মাংস ও বার্লি দিয়ে ধীরে সেদ্ধ টক বাঁধাকপি — দক্ষিণ এস্তোনিয়ার জাতীয় খাবারের হালাল সংস্করণ।"
+  "description_bn": "গরুর মাংস ও বার্লি দিয়ে ধীরে সেদ্ধ টক বাঁধাকপি — দক্ষিণ এস্তোনিয়ার জাতীয় খাবারের হালাল সংস্করণ।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kiluvoileib",
@@ -7812,7 +8092,11 @@
    "black-pepper"
   ],
   "description": "Estonian open sandwich of sprats on dark rye bread with egg, onion and dill.",
-  "description_bn": "এস্তোনিয়ার খোলা স্যান্ডউইচ, গাঢ় রাই রুটির ওপর স্প্র্যাট মাছ, ডিম, পেঁয়াজ ও ডিল দিয়ে।"
+  "description_bn": "এস্তোনিয়ার খোলা স্যান্ডউইচ, গাঢ় রাই রুটির ওপর স্প্র্যাট মাছ, ডিম, পেঁয়াজ ও ডিল দিয়ে।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kama-estonia",
@@ -7921,7 +8205,11 @@
    "milk"
   ],
   "description": "Estonian roasted grain and pea flour stirred into kefir, a traditional wholesome snack.",
-  "description_bn": "এস্তোনিয়ার ভাজা শস্য ও মটরের আটা কেফিরে মিশিয়ে খাওয়া হয়, ঐতিহ্যবাহী স্বাস্থ্যকর খাবার।"
+  "description_bn": "এস্তোনিয়ার ভাজা শস্য ও মটরের আটা কেফিরে মিশিয়ে খাওয়া হয়, ঐতিহ্যবাহী স্বাস্থ্যকর খাবার।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kohupiimakook",
@@ -7949,7 +8237,7 @@
   ],
   "ingredients_bn": [
    "কোয়ার্ক 200 গ্রাম",
-   "ডিম 4 টি বড় eগ্রামগ্রামs",
+   "ডিম 4 টি বড়",
    "ক্যাস্টার সুগার 100 গ্রাম",
    "মাখন 50 গ্রাম",
    "ময়দা 300 গ্রাম",
@@ -8029,7 +8317,11 @@
    "icing-sugar"
   ],
   "description": "Estonian curd cake, soft and lightly sweet.",
-  "description_bn": "এস্তোনিয়ান দইয়ের কেক, নরম ও হালকা মিষ্টি।"
+  "description_bn": "এস্তোনিয়ান দইয়ের কেক, নরম ও হালকা মিষ্টি।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rosolje",
@@ -8140,7 +8432,11 @@
    "mustard"
   ],
   "description": "Pink beet and herring salad with sour cream — Estonia's festive favourite.",
-  "description_bn": "গোলাপি বিট ও হেরিং মাছের সালাদ টক ক্রিম দিয়ে — এস্তোনিয়ার উৎসবের প্রিয় খাবার।"
+  "description_bn": "গোলাপি বিট ও হেরিং মাছের সালাদ টক ক্রিম দিয়ে — এস্তোনিয়ার উৎসবের প্রিয় খাবার।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mulgipuder",
@@ -8250,7 +8546,11 @@
    "black-pepper"
   ],
   "description": "Estonian mashed potato and barley porridge — halal version.",
-  "description_bn": "এস্তোনিয়ার মাখানো আলু ও বার্লির পোরিজ — হালাল সংস্করণ, আসলে বেকন দিয়ে হয়।"
+  "description_bn": "এস্তোনিয়ার মাখানো আলু ও বার্লির পোরিজ — হালাল সংস্করণ, আসলে বেকন দিয়ে হয়।",
+  "cuisines": [
+   "Estonia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "estonian-chicken-shashlik",
@@ -8357,10 +8657,12 @@
    "vegetable-oil"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Estonian Chicken Shashlik is a BBQ & Grill dish from Estonia.",
+  "description_bn": "এস্তোনিয়ান চিকেন শাশলিক রেসিপি — Estonia এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Estonia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8468,10 +8770,12 @@
    "berries"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Estonian Riisipuder is a Rice & Biryani dish from Estonia.",
+  "description_bn": "এস্তোনিয়ান রিসিপুডার রেসিপি — Estonia এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Estonia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8597,10 +8901,12 @@
    "black-pepper",
    "halal-vegetarian-rennet-cheese"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Estonian Chicken Pasta is a Noodles & Pasta dish from Estonia.",
+  "description_bn": "এস্তোনিয়ান চিকেন পাস্তা রেসিপি — Estonia এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Estonia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8724,10 +9030,12 @@
    "black-pepper",
    "dill"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Estonian Chicken Curry is a Curry dish from Estonia.",
+  "description_bn": "এস্তোনিয়ান চিকেন কারি রেসিপি — Estonia এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Estonia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8842,10 +9150,12 @@
    "black-pepper",
    "dill"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Estonian Kartulisalat is a Vegetarian dish from Estonia.",
+  "description_bn": "এস্তোনিয়ান কার্তুলিসালাত রেসিপি — Estonia এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Estonia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8957,7 +9267,7 @@
    "piyaj",
    "butter",
    "milk",
-   "tejpata",
+   "bay-leaf",
    "lobon-chikon"
   ],
   "optional": [
@@ -8966,10 +9276,12 @@
    "dill",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Estonian Mulgipuder Chicken is a Meat & Chicken dish from Estonia.",
+  "description_bn": "এস্তোনিয়ান মুলগিপুডার চিকেন রেসিপি — Estonia এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Estonia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9081,10 +9393,12 @@
   "optional": [
    "milk"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Estonian Leib is a Bread & Roti dish from Estonia.",
+  "description_bn": "এস্তোনিয়ান লেইব রেসিপি — Estonia এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Estonia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9199,10 +9513,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Estonian Potato Salad is a Salad & Sides dish from Estonia.",
+  "description_bn": "এস্তোনিয়ান আলুর সালাদ রেসিপি — Estonia এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Estonia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9316,10 +9632,12 @@
    "dill",
    "chives"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Estonian Mulgipuder is a Vegetarian dish from Estonia.",
+  "description_bn": "এস্তোনিয়ান মুলগিপুডার রেসিপি — Estonia এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Estonia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9426,7 +9744,7 @@
    "parsnip",
    "alu",
    "piyaj",
-   "tejpata",
+   "bay-leaf",
    "sour-cream",
    "dill"
   ],
@@ -9435,10 +9753,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Estonian Chicken Stew is a Meat & Chicken dish from Estonia.",
+  "description_bn": "এস্তোনিয়ান চিকেন স্টু রেসিপি — Estonia এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Estonia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9547,7 +9867,7 @@
    "alu",
    "gajor",
    "piyaj",
-   "tejpata",
+   "bay-leaf",
    "mach-stock",
    "cream"
   ],
@@ -9557,10 +9877,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Estonian Fish Soup is a Fish & Seafood dish from Estonia.",
+  "description_bn": "এস্তোনিয়ান মাছের স্যুপ রেসিপি — Estonia এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Estonia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9613,8 +9935,7 @@
    "Use tongs to toss the noodles through the sauce, lifting from the bottom, so every strand gets coated without breaking.",
    "Pour in the cream, add the drained macaroni, and stir everything together for 2 minutes until the pasta is coated in the creamy sauce. Keep the pot handle turned inward and use a cloth when you lift the hot lid, because steam from a boiling pot can burn your hands.",
    "Serve the noodles at once while they are hot, because they cool quickly and start to stick together on the plate.",
-   "Serve hot with grated cheese on top. Boil the noodles in plenty of boiling water in a large pot, so they have room to move and do not stick together in a clump.",
-   "Stir the noodles once or twice in the first minute, because that is when they stick together most."
+   "Serve hot with grated cheese on top. Boil the noodles in plenty of boiling water in a large pot, so they have room to move and do not stick together in a clump."
   ],
   "steps_bn": [
    "লবণ দেওয়া ফুটন্ত পানিতে ম্যাকারনি সেদ্ধ করুন, যতক্ষণ না হালকা নরম হয়, তারপর পানি ঝরিয়ে রেখে দিন৤ বড় পাত্রে প্রচুর ফুটন্ত পানিতে নুডলস সেদ্ধ করুন, যাতে সেগুলো নাড়াচাড়ার জায়গা পায় আর একসঙ্গে জমাট বেঁধে না যায়৤",
@@ -9627,8 +9948,7 @@
    "চিমটা দিয়ে নুডলস সসে মাখান, নিচ থেকে তুলে, যাতে প্রতিটি নুডলস সসে মাখানো হয় কিন্তু ভেঙে না যায়৤",
    "ক্রিম ঢেলে ঝরানো ম্যাকারনি দিয়ে ২ মিনিট একসঙ্গে নাড়ুন, যতক্ষণ না পাস্তা ক্রিমি সসে মাখানো হয়৤ পাত্রের হাতল ভেতরের দিকে ঘুরিয়ে রাখুন আর গরম ঢাকনা তুলতে কাপড় ব্যবহার করুন, কারণ ফুটন্ত পাত্রের বাষ্পে হাত পুড়ে যেতে পারে৤",
    "নুডলস গরম থাকতেই সঙ্গে সঙ্গে পরিবেশন করুন, কারণ ঠান্ডা হলে দ্রুত জমাট বেঁধে যায় আর প্লেটে লেগে যায়৤",
-   "গরম গরম ওপরে কোরানো চিজ দিয়ে পরিবেশন করুন৤ বড় পাত্রে প্রচুর ফুটন্ত পানিতে নুডলস সেদ্ধ করুন, যাতে সেগুলো নাড়াচাড়ার জায়গা পায় আর একসঙ্গে জমাট বেঁধে না যায়৤",
-   "প্রথম ১ মিনিটে নুডলস এক-দুবার নাড়ুন, কারণ তখনই সেগুলো সবচেয়ে বেশি একসঙ্গে লেগে যায়৤"
+   "গরম গরম ওপরে কোরানো চিজ দিয়ে পরিবেশন করুন৤ বড় পাত্রে প্রচুর ফুটন্ত পানিতে নুডলস সেদ্ধ করুন, যাতে সেগুলো নাড়াচাড়ার জায়গা পায় আর একসঙ্গে জমাট বেঁধে না যায়৤"
   ],
   "photos": [
    "/img/recipes/estonian-macaroni-mince-1.webp",
@@ -9638,30 +9958,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 4340,
-   "protein": 184,
-   "carbs": 332,
-   "fat": 252,
-   "fiber_g": 17.7,
-   "sugar_g": 25.4,
-   "sodium_mg": 2877,
-   "saturated_fat_g": 106.8,
-   "vitamin_a_mcg": 1297.1,
-   "vitamin_c_mg": 27.8,
-   "vitamin_d_mcg": 4.4,
-   "vitamin_e_mg": 5.9,
-   "vitamin_k_mcg": 126.6,
-   "vitamin_b1_mg": 2.0,
-   "vitamin_b6_mg": 2.9,
-   "vitamin_b12_mcg": 33.9,
-   "folate_mcg": 488.0,
-   "iron_mg": 21.8,
-   "calcium_mg": 1150.7,
-   "potassium_mg": 3618.9,
-   "magnesium_mg": 410.2,
-   "zinc_mg": 40.5
+   "kcal": 4079.4,
+   "protein": 165.3,
+   "carbs": 331.1,
+   "fat": 230.2,
+   "fiber_g": 16.7,
+   "sugar_g": 23.9,
+   "sodium_mg": 2705,
+   "saturated_fat_g": 94.6,
+   "vitamin_a_mcg": 1219.3,
+   "vitamin_c_mg": 26.1,
+   "vitamin_d_mcg": 4.1,
+   "vitamin_e_mg": 5.6,
+   "vitamin_k_mcg": 119.0,
+   "vitamin_b1_mg": 1.9,
+   "vitamin_b6_mg": 2.7,
+   "vitamin_b12_mcg": 31.8,
+   "folate_mcg": 458.7,
+   "iron_mg": 20.5,
+   "calcium_mg": 1081.6,
+   "potassium_mg": 3401.6,
+   "magnesium_mg": 385.6,
+   "zinc_mg": 38.1
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "macaroni",
@@ -9679,10 +9999,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Estonian Macaroni with Minced Meat is a Noodles & Pasta dish from Estonia.",
+  "description_bn": "এস্তোনিয়ান ম্যাকারনি মিন্স রেসিপি — Estonia এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Estonia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9798,15 +10120,17 @@
    "black-pepper"
   ],
   "optional": [
-   "tejpata",
+   "bay-leaf",
    "pani",
    "dill",
    "dark-rye-bread"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Estonian Pea Soup is a Soup dish from Estonia.",
+  "description_bn": "এস্তোনিয়ান মটরশুঁটির স্যুপ রেসিপি — Estonia এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Estonia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9927,10 +10251,12 @@
    "black-pepper",
    "dill"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Estonian Makaronisalat is a Noodles & Pasta dish from Estonia.",
+  "description_bn": "এস্তোনিয়ান ম্যাকারনি সালাদ রেসিপি — Estonia এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Estonia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10035,10 +10361,12 @@
    "berry-jam"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Estonian Mannapuder is a Breakfast dish from Estonia.",
+  "description_bn": "এস্তোনিয়ান মান্নাপুডার রেসিপি — Estonia এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Estonia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10151,10 +10479,12 @@
    "black-pepper",
    "dill"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Estonian Macaroni with Minced Beef is a Noodles & Pasta dish from Estonia.",
+  "description_bn": "এস্তোনিয়ান কিমা মাংসের ম্যাকারনি রেসিপি — Estonia এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Estonia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10266,10 +10596,12 @@
   "optional": [
    "daruchini"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Estonian Kama Porridge is a Breakfast dish from Estonia.",
+  "description_bn": "এস্তোনিয়ান কামা পোরিজ রেসিপি — Estonia এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Estonia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10364,10 +10696,12 @@
    "ice"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Estonian Sea Buckthorn Juice is a Drinks dish from Estonia.",
+  "description_bn": "এস্তোনিয়ান সি বাকথর্ন জুস রেসিপি — Estonia এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Estonia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10479,10 +10813,12 @@
   "optional": [
    "sour-cream"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Estonian Curd Pancakes is a Breakfast dish from Estonia.",
+  "description_bn": "এস্তোনিয়ান ছানার প্যানকেক রেসিপি — Estonia এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Estonia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10597,10 +10933,12 @@
    "sour-cream",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Estonian Baked Pike is a Fish & Seafood dish from Estonia.",
+  "description_bn": "এস্তোনিয়ান বেকড পাইক রেসিপি — Estonia এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Estonia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10712,10 +11050,12 @@
   "optional": [
    "flaxseed"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Estonian Barley Bread is a Bread & Roti dish from Estonia.",
+  "description_bn": "এস্তোনিয়ান বার্লি ব্রেড রেসিপি — Estonia এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Estonia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10817,10 +11157,12 @@
    "modhu"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Kama is a Desserts & Sweets dish from Estonia.",
+  "description_bn": "কামা রেসিপি — Estonia এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Estonia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10857,17 +11199,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Carrot, Potato, Onion and Sobji Stock (Vegetable Stock) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Carrot, Potato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Carrot, Potato, Sobji Stock (Vegetable Stock) and Cream and stir to mix everything together.",
+   "Add Carrot, Potato, Vegetable Stock and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গাজর, আলু, পেঁয়াজ ও সবজির স্টক ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গাজর, আলু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম ও মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "গাজর, আলু, সবজির স্টক ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10879,7 +11221,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 487.7,
    "protein": 7.2,
@@ -10921,7 +11263,10 @@
   "description": "Porgandisupp — creamy Estonian carrot and potato soup.",
   "description_bn": "পোরগান্দিসুপ — গাজর ও আলুর ক্রিমি এস্তোনীয় স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "korvitsasupp",
@@ -10979,7 +11324,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 588.1,
    "protein": 14.9,
@@ -11007,7 +11352,7 @@
   "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "gajor",
    "piyaj",
    "roshun",
@@ -11021,7 +11366,10 @@
   "description": "Kõrvitsasupp — smooth Estonian pumpkin soup with carrot and cream.",
   "description_bn": "কোরভিৎসাসুপ — গাজর ও ক্রিম দিয়ে রান্না মসৃণ এস্তোনীয় কুমড়ার স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "lillkapsasupp",
@@ -11057,17 +11405,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Cauliflower, Potato, Onion and Sobji Stock (Vegetable Stock) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cauliflower, Potato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Cauliflower, Potato, Sobji Stock (Vegetable Stock) and Cream and stir to mix everything together.",
+   "Add Cauliflower, Potato, Vegetable Stock and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ফুলকপি, আলু, পেঁয়াজ ও সবজির স্টক ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ফুলকপি, আলু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম ও মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ফুলকপি, আলু, সবজির স্টক ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11079,7 +11427,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 484.2,
    "protein": 9.2,
@@ -11121,7 +11469,10 @@
   "description": "Lillkapsasupp — creamy Estonian cauliflower and potato soup.",
   "description_bn": "লিলকাপসাসুপ — ফুলকপি ও আলুর ক্রিমি এস্তোনীয় স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "kanasupp",
@@ -11159,17 +11510,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Murgir Stock (Chicken Stock), Carrot, Celery, Onion, Parsley and Potato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Carrot, Celery, Onion and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Chicken, Murgir Stock (Chicken Stock), Carrot, Celery and Potato and stir to mix everything together.",
+   "Add Chicken, Chicken Stock, Carrot, Celery and Potato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Leek and Black Pepper near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, মুরগির স্টক, গাজর, সেলারি, পেঁয়াজ, পার্সলে ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, গাজর, সেলারি, পেঁয়াজ ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মুরগি, মুরগির স্টক, গাজর, সেলারি ও আলু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11181,7 +11532,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 622.1,
    "protein": 71.0,
@@ -11224,7 +11575,10 @@
   "description": "Kanasupp — clear Estonian chicken soup with root vegetables.",
   "description_bn": "কানাসুপ — মূল সবজি দিয়ে রান্না স্বচ্ছ এস্তোনীয় মুরগির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "kurgisalat",
@@ -11258,15 +11612,15 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash Cucumber, Vinegar, Chini Chikon (Fine Sugar), Dill and Onion and cut into even pieces.",
-   "Put Cucumber, Vinegar and Chini Chikon (Fine Sugar) in a large bowl.",
+   "Wash Cucumber and Onion and cut into even pieces.",
+   "Put Cucumber, Vinegar and Fine Sugar in a large bowl.",
    "Drizzle over Vinegar and Sour Cream and toss gently.",
    "Add Sour Cream and Black Pepper and mix once more.",
    "Sprinkle over Dill and squeeze over Vinegar just before serving.",
    "Serve fresh."
   ],
   "steps_bn": [
-   "শসা, ভিনেগার, চিকন চিনি, ডিল ও পেঁয়াজ ধুয়ে সমান টুকরো করে কাটুন।",
+   "শসা ও পেঁয়াজ ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে শসা, ভিনেগার ও চিকন চিনি রাখুন।",
    "উপরে ভিনেগার ও টক ক্রিম ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "টক ক্রিম ও গোলমরিচ যোগ করে আরও একবার মিশিয়ে নিন।",
@@ -11276,7 +11630,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 324.7,
    "protein": 5.1,
@@ -11317,7 +11671,10 @@
   "description": "Kurgisalat — sweet-sour Estonian cucumber salad with dill.",
   "description_bn": "কুরগিসালাত — ডিল দিয়ে তৈরি টক-মিষ্টি এস্তোনীয় শসার সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "tomatisalat",
@@ -11351,7 +11708,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash Tomato, Onion, Cucumber and Dill and cut into even pieces.",
+   "Wash Tomato, Onion and Cucumber and cut into even pieces.",
    "Put Tomato and Cucumber in a large bowl.",
    "Drizzle over Olive Oil and toss gently.",
    "Add Black Pepper and Parsley and mix once more.",
@@ -11359,7 +11716,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "টমেটো, পেঁয়াজ, শসা ও ডিল ধুয়ে সমান টুকরো করে কাটুন।",
+   "টমেটো, পেঁয়াজ ও শসা ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে টমেটো ও শসা রাখুন।",
    "উপরে জলপাই তেল ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "গোলমরিচ ও পার্সলে যোগ করে আরও একবার মিশিয়ে নিন।",
@@ -11369,7 +11726,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 270.2,
    "protein": 3.9,
@@ -11410,7 +11767,10 @@
   "description": "Tomatisalat — fresh Estonian tomato salad with onion and dill.",
   "description_bn": "টোমাটিসালাত — পেঁয়াজ ও ডিল দিয়ে তৈরি তাজা এস্তোনীয় টমেটোর সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "ahju-lohe",
@@ -11446,7 +11806,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Salmon, Lemon and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Salmon and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Salmon and Lemon and stir to mix everything together.",
@@ -11456,7 +11816,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "স্যামন মাছ, লেবু ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্যামন মাছ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "স্যামন মাছ ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11468,7 +11828,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 681.4,
    "protein": 45.2,
@@ -11510,7 +11870,10 @@
   "description": "Ahju Lõhe — Estonian baked salmon with lemon, dill and garlic.",
   "description_bn": "আহইউ লোহে — লেবু, ডিল ও রসুন দিয়ে সেঁকা এস্তোনীয় স্যামন মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "ahju-kana",
@@ -11568,7 +11931,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 634.0,
    "protein": 67.6,
@@ -11610,7 +11973,10 @@
   "description": "Ahju Kana — Estonian baked chicken with lemon, garlic and thyme.",
   "description_bn": "আহইউ কানা — লেবু, রসুন ও থাইম দিয়ে সেঁকা এস্তোনীয় মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "lihapirukas",
@@ -11646,17 +12012,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Beef, Onion and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Onion and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Moida (Refined Flour), Beef and Egg and stir to mix everything together.",
+   "Add Refined Flour, Beef and Egg and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Garlic and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, গরুর মাংস, পেঁয়াজ ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, পেঁয়াজ ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, গরুর মাংস ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11668,7 +12034,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1552.8,
    "protein": 87.9,
@@ -11710,7 +12076,10 @@
   "description": "Lihapirukas — Estonian baked meat pie with beef, onion and egg.",
   "description_bn": "লিহাপিরুকাস — গরুর মাংস, পেঁয়াজ ও ডিম ভরা এস্তোনীয় সেঁকা মাংসের পিঠা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "maasikakook",
@@ -11746,16 +12115,16 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Strawberry, Moida (Refined Flour), Chini Chikon (Fine Sugar) and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Strawberry and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
-   "Add Strawberry, Moida (Refined Flour), Chini Chikon (Fine Sugar), Egg and Cream and stir to mix everything together.",
+   "Add Strawberry, Refined Flour, Fine Sugar, Egg and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "স্ট্রবেরি, ময়দা, চিকন চিনি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্ট্রবেরি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "স্ট্রবেরি, ময়দা, চিকন চিনি, ডিম ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -11766,7 +12135,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1279.5,
    "protein": 36.4,
@@ -11808,7 +12177,10 @@
   "description": "Maasikakook — Estonian strawberry cake with cream and butter.",
   "description_bn": "মাসিকাকুক — ক্রিম ও মাখন দিয়ে তৈরি এস্তোনীয় স্ট্রবেরির কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "kapsa-hautis",
@@ -11868,7 +12240,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 675.4,
    "protein": 58.9,
@@ -11911,7 +12283,10 @@
   "description": "Slow-braised cabbage stew with beef, carrot and tomato.",
   "description_bn": "গরুর মাংস, গাজর ও টমেটোর সঙ্গে ধীরে রান্না করা বাঁধাকপির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "seenehautis",
@@ -11971,7 +12346,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 380.6,
    "protein": 8.8,
@@ -12014,7 +12389,10 @@
   "description": "Creamy mushroom stew with onion and garlic.",
   "description_bn": "পেঁয়াজ ও রসুনের সঙ্গে ক্রিমি মাশরুমের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "kana-seenekastmega",
@@ -12074,7 +12452,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 708.3,
    "protein": 70.5,
@@ -12117,7 +12495,10 @@
   "description": "Chicken in a creamy mushroom sauce with onion.",
   "description_bn": "পেঁয়াজের সঙ্গে ক্রিমি মাশরুম সসে মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "lohe-seenekastmega",
@@ -12155,7 +12536,7 @@
    "মাখন"
   ],
   "steps_en": [
-   "Wash and prepare Salmon, Mushroom, Onion and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Salmon, Mushroom and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Butter in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Salmon, Mushroom and Cream and stir to mix everything together.",
@@ -12165,7 +12546,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "স্যামন মাছ, মাশরুম, পেঁয়াজ ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্যামন মাছ, মাশরুম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম ও মাখন গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "স্যামন মাছ, মাশরুম ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12177,7 +12558,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 805.3,
    "protein": 49.0,
@@ -12220,7 +12601,10 @@
   "description": "Salmon in a creamy mushroom sauce with dill.",
   "description_bn": "ডিলের সঙ্গে ক্রিমি মাশরুম সসে স্যামন মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "ahju-forell",
@@ -12256,7 +12640,7 @@
    "সাদা গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Trout, Lemon and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Trout and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Trout and Lemon and stir to mix everything together.",
@@ -12266,7 +12650,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ট্রাউট মাছ, লেবু ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ট্রাউট মাছ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ট্রাউট মাছ ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12278,7 +12662,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 393.8,
    "protein": 43.4,
@@ -12320,7 +12704,10 @@
   "description": "Oven-baked trout with lemon, dill and butter.",
   "description_bn": "লেবু, ডিল ও মাখনের সঙ্গে ওভেনে বেক করা ট্রাউট মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "heeringa-salat",
@@ -12358,8 +12745,8 @@
    "বিটরুট"
   ],
   "steps_en": [
-   "Wash Herring, Potato, Onion, Egg and Pickled Cucumber (Gherkin) and cut into even pieces.",
-   "Put Herring, Potato, Egg and Pickled Cucumber (Gherkin) in a large bowl.",
+   "Wash Herring, Potato, Onion, Egg and Pickled Cucumber and cut into even pieces.",
+   "Put Herring, Potato, Egg and Pickled Cucumber in a large bowl.",
    "Drizzle over Sour Cream and toss gently.",
    "Add Dill, Black Pepper and Beetroot and mix once more.",
    "Give it one last gentle stir.",
@@ -12376,7 +12763,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 819.8,
    "protein": 49.7,
@@ -12419,7 +12806,10 @@
   "description": "Pickled herring salad with potato, egg and sour cream.",
   "description_bn": "আলু, ডিম ও টক ক্রিমের সঙ্গে আচার করা হেরিং মাছের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "raimi-kotletid",
@@ -12455,7 +12845,7 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Herring, Egg, Onion, Breadcrumbs and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Herring, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Herring, Egg and Breadcrumbs and stir to mix everything together.",
@@ -12465,7 +12855,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "হেরিং মাছ, ডিম, পেঁয়াজ, ব্রেডক্রাম্ব ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "হেরিং মাছ, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "হেরিং মাছ, ডিম ও ব্রেডক্রাম্ব দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12477,7 +12867,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 666.7,
    "protein": 49.5,
@@ -12519,7 +12909,10 @@
   "description": "Pan-fried Baltic herring patties with dill and onion.",
   "description_bn": "ডিল ও পেঁয়াজের সঙ্গে ভাজা বাল্টিক হেরিং মাছের প্যাটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "kohupiima-pannkoogid",
@@ -12557,16 +12950,16 @@
    "আইসিং সুগার"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Egg and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Quark, Milk and Butter in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Egg, Sugar and Milk and stir to mix everything together.",
+   "Add Refined Flour, Egg, Sugar and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean, Raspberry and Icing Sugar near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, ডিম ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে কোয়ার্ক, দুধ ও মাখন গরম করুন।",
    "ময়দা, ডিম, চিনি ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -12577,7 +12970,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1351.0,
    "protein": 62.1,
@@ -12620,7 +13013,10 @@
   "description": "Fluffy quark pancakes served with berries and sugar.",
   "description_bn": "বেরি ও চিনির সঙ্গে ফুলে ওঠা কোয়ার্ক প্যানকেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "ploomikook",
@@ -12658,17 +13054,17 @@
    "আইসিং সুগার"
   ],
   "steps_en": [
-   "Wash and prepare Plum, Moida (Refined Flour), Sugar and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Plum and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Plum, Moida (Refined Flour), Sugar and Egg and stir to mix everything together.",
+   "Add Plum, Refined Flour, Sugar and Egg and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Almond, Vanilla Bean and Icing Sugar near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "আলুবোখারা, ময়দা, চিনি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলুবোখারা ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলুবোখারা, ময়দা, চিনি ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12680,7 +13076,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1326.6,
    "protein": 40.9,
@@ -12723,7 +13119,10 @@
   "description": "Baked plum cake with cinnamon on a buttery base.",
   "description_bn": "মাখনের ভিত্তির ওপর দারুচিনির সঙ্গে বেক করা বরইয়ের কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "kirsikook",
@@ -12761,16 +13160,16 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Cherry, Moida (Refined Flour), Sugar, Egg and Almond — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cherry and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
-   "Add Cherry, Moida (Refined Flour), Sugar, Egg and Almond and stir to mix everything together.",
+   "Add Cherry, Refined Flour, Sugar, Egg and Almond and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean, Icing Sugar and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চেরি, ময়দা, চিনি, ডিম ও কাঠবাদাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চেরি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "চেরি, ময়দা, চিনি, ডিম ও কাঠবাদাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -12781,7 +13180,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1340.2,
    "protein": 41.6,
@@ -12824,7 +13223,10 @@
   "description": "Baked cherry cake with almonds on a buttery base.",
   "description_bn": "মাখনের ভিত্তির ওপর বাদামের সঙ্গে বেক করা চেরির কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "suitsutatud-raim",
@@ -12856,7 +13258,7 @@
    "পেঁয়াজ"
   ],
   "steps_en": [
-   "Wash and prepare Herring, Lemon and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Herring and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Black Pepper and stir until fragrant.",
    "Add Herring and Lemon and stir to mix everything together.",
@@ -12866,7 +13268,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "হেরিং মাছ, লেবু ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "হেরিং মাছ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "হেরিং মাছ ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12878,7 +13280,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 477.6,
    "protein": 29.2,
@@ -12918,7 +13320,10 @@
   "description": "Smoked Baltic herring with lemon and dill.",
   "description_bn": "লেবু ও ডিল দিয়ে ধোঁয়া দেওয়া বাল্টিক হেরিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "kapsa-pirukas",
@@ -12952,17 +13357,17 @@
    "গাজর"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Cabbage, Egg and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cabbage, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Moida (Refined Flour), Cabbage and Egg and stir to mix everything together.",
+   "Add Refined Flour, Cabbage and Egg and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Carrot near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, বাঁধাকপি, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বাঁধাকপি, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, বাঁধাকপি ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12974,7 +13379,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1114.1,
    "protein": 37.9,
@@ -13015,7 +13420,10 @@
   "description": "Baked pirog filled with cabbage and onion.",
   "description_bn": "বাঁধাকপি ও পেঁয়াজ ভরা বেক করা পিরোগ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "kartuli-pirukas",
@@ -13049,17 +13457,17 @@
    "চেডার পনির"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Potato, Egg and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cheddar Cheese in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Moida (Refined Flour), Potato and Egg and stir to mix everything together.",
+   "Add Refined Flour, Potato and Egg and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cheddar Cheese near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, আলু, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও চেডার পনির গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, আলু ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13071,7 +13479,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1554.1,
    "protein": 60.9,
@@ -13112,7 +13520,10 @@
   "description": "Baked pirog filled with potato and onion.",
   "description_bn": "আলু ও পেঁয়াজ ভরা বেক করা পিরোগ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "marjakook",
@@ -13146,16 +13557,16 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Sugar, Egg and Strawberry — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg and Strawberry — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Milk in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Sugar, Egg, Strawberry and Milk and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Egg, Strawberry and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চিনি, ডিম ও স্ট্রবেরি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ও স্ট্রবেরি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও দুধ গরম করুন।",
    "ময়দা, চিনি, ডিম, স্ট্রবেরি ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13166,7 +13577,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1136.7,
    "protein": 37.6,
@@ -13207,7 +13618,10 @@
   "description": "Berry cake with a buttery crumb base.",
   "description_bn": "মাখনের ভিত্তিতে বেরি কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "ahju-kartulid-juustuga",
@@ -13263,7 +13677,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 819.6,
    "protein": 28.6,
@@ -13304,7 +13718,10 @@
   "description": "Oven potatoes baked with cheese and cream.",
   "description_bn": "পনির ও ক্রিম দিয়ে বেক করা আলু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "forelli-salat",
@@ -13338,7 +13755,7 @@
    "শসা"
   ],
   "steps_en": [
-   "Wash Trout, Potato, Onion, Dill and Lemon and cut into even pieces.",
+   "Wash Trout, Potato, Onion and Lemon and cut into even pieces.",
    "Put Trout, Potato and Lemon in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Add Cucumber and mix once more.",
@@ -13346,7 +13763,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "ট্রাউট মাছ, আলু, পেঁয়াজ, ডিল ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
+   "ট্রাউট মাছ, আলু, পেঁয়াজ ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে ট্রাউট মাছ, আলু ও লেবু রাখুন।",
    "উপরে জলপাই তেল ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "শসা যোগ করে আরও একবার মিশিয়ে নিন।",
@@ -13356,7 +13773,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 611.6,
    "protein": 47.0,
@@ -13397,7 +13814,10 @@
   "description": "Trout salad with potato, onion and dill.",
   "description_bn": "আলু, পেঁয়াজ ও ডিল দিয়ে ট্রাউট মাছের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "seene-salat",
@@ -13431,7 +13851,7 @@
    "আলু"
   ],
   "steps_en": [
-   "Wash Mushroom, Onion, Dill and Lemon and cut into even pieces.",
+   "Wash Mushroom, Onion and Lemon and cut into even pieces.",
    "Put Mushroom and Lemon in a large bowl.",
    "Drizzle over Cream and Lemon and toss gently.",
    "Sprinkle over Black Pepper and toss once more.",
@@ -13440,7 +13860,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "মাশরুম, পেঁয়াজ, ডিল ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
+   "মাশরুম, পেঁয়াজ ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে মাশরুম ও লেবু রাখুন।",
    "উপরে ক্রিম ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে গোলমরিচ ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -13451,7 +13871,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 382.3,
    "protein": 11.3,
@@ -13492,7 +13912,10 @@
   "description": "Mushroom salad with onion, cream and dill.",
   "description_bn": "পেঁয়াজ, ক্রিম ও ডিল দিয়ে মাশরুমের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "porgandi-pirukas",
@@ -13526,17 +13949,17 @@
    "আখরোট"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Carrot, Egg and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Carrot and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Black Pepper and stir until fragrant.",
-   "Add Moida (Refined Flour), Carrot, Egg and Sugar and stir to mix everything together.",
+   "Add Refined Flour, Carrot, Egg and Sugar and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Walnut near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, গাজর, ডিম ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গাজর ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, গাজর, ডিম ও চিনি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13548,7 +13971,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1271.5,
    "protein": 39.4,
@@ -13589,7 +14012,10 @@
   "description": "Baked pirog filled with carrot.",
   "description_bn": "গাজর ভরা বেক করা পিরোগ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "kanakotletid",
@@ -13623,7 +14049,7 @@
    "গাজর"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Breadcrumbs, Egg and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Chicken, Breadcrumbs and Egg and stir to mix everything together.",
@@ -13633,7 +14059,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, ব্রেডক্রাম্ব, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, ব্রেডক্রাম্ব ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13645,7 +14071,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 781.9,
    "protein": 84.5,
@@ -13686,7 +14112,10 @@
   "description": "Breaded chicken cutlets fried until golden.",
   "description_bn": "সোনালি করে ভাজা মুরগির কাটলেট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "kartuli-kotletid",
@@ -13720,7 +14149,7 @@
    "চেডার পনির"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Egg, Breadcrumbs and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cheddar Cheese in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Potato, Egg and Breadcrumbs and stir to mix everything together.",
@@ -13730,7 +14159,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, ডিম, ব্রেডক্রাম্ব ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও চেডার পনির গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, ডিম ও ব্রেডক্রাম্ব দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13742,7 +14171,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1022.1,
    "protein": 47.0,
@@ -13783,7 +14212,10 @@
   "description": "Crisp potato cutlets with onion.",
   "description_bn": "পেঁয়াজ দিয়ে মচমচে আলুর কাটলেট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "kohupiimakreem",
@@ -13819,7 +14251,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Caster Sugar, Strawberry and Raspberry — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Strawberry and Raspberry — cut them into even pieces so they cook at the same speed.",
    "Heat Quark and Cream in a large pot over medium heat.",
    "Add Caster Sugar, Strawberry, Raspberry and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -13828,7 +14260,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ক্যাস্টার সুগার, স্ট্রবেরি ও রাস্পবেরি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্ট্রবেরি ও রাস্পবেরি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে কোয়ার্ক ও ক্রিম গরম করুন।",
    "ক্যাস্টার সুগার, স্ট্রবেরি, রাস্পবেরি ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13839,7 +14271,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 719.4,
    "protein": 29.2,
@@ -13881,7 +14313,10 @@
   "description": "Whipped curd cream layered with fresh berries, a classic Estonian dessert.",
   "description_bn": "তাজা বেরি দিয়ে সাজানো ফেটানো ছানার ক্রিম, এস্তোনিয়ার একটি ক্লাসিক মিষ্টান্ন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "napoleoni-kook",
@@ -13919,16 +14354,16 @@
    "স্ট্রবেরি"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Egg and Caster Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Milk and Cream in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Egg, Caster Sugar, Milk and Cream and stir to mix everything together.",
+   "Add Refined Flour, Egg, Caster Sugar, Milk and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Icing Sugar, Lemon and Strawberry near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, ডিম ও ক্যাস্টার সুগার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, দুধ ও ক্রিম গরম করুন।",
    "ময়দা, ডিম, ক্যাস্টার সুগার, দুধ ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13939,7 +14374,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1519.9,
    "protein": 39.6,
@@ -13982,7 +14417,10 @@
   "description": "Crisp layered pastry filled with vanilla custard cream, a beloved Estonian celebration cake.",
   "description_bn": "ভ্যানিলা কাস্টার্ড ক্রিম ভরা মচমচে স্তরযুক্ত পেস্ট্রি, এস্তোনিয়ার প্রিয় উৎসবের কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "beseekook",
@@ -14018,7 +14456,7 @@
    "আইসিং সুগার"
   ],
   "steps_en": [
-   "Wash and prepare Egg, Caster Sugar, Strawberry and Raspberry — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg, Strawberry and Raspberry — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Egg, Caster Sugar, Strawberry, Raspberry and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -14027,7 +14465,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ডিম, ক্যাস্টার সুগার, স্ট্রবেরি ও রাস্পবেরি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম, স্ট্রবেরি ও রাস্পবেরি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "ডিম, ক্যাস্টার সুগার, স্ট্রবেরি, রাস্পবেরি ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14038,7 +14476,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 738.4,
    "protein": 18.2,
@@ -14080,7 +14518,10 @@
   "description": "Crisp meringue layers with whipped cream and fresh berries.",
   "description_bn": "ফেটানো ক্রিম ও তাজা বেরি দিয়ে মচমচে মেরিঙ্গু স্তরের কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "sibulapirukas",
@@ -14118,17 +14559,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Onion and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Cream, Sour Cream and Mozzarella in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Moida (Refined Flour), Egg, Cream and Sour Cream and stir to mix everything together.",
+   "Add Refined Flour, Egg, Cream and Sour Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Mozzarella, Parsley and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, পেঁয়াজ ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, ক্রিম, টক ক্রিম ও মোজারেলা গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ময়দা, ডিম, ক্রিম ও টক ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14140,7 +14581,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1701.2,
    "protein": 61.3,
@@ -14183,7 +14624,10 @@
   "description": "Buttery pastry filled with sweet caramelised onions and creamy egg custard.",
   "description_bn": "মিষ্টি ক্যারামেলাইজড পেঁয়াজ ও ক্রিমি ডিমের কাস্টার্ড ভরা মাখনযুক্ত পেস্ট্রি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "kartulipannkoogid",
@@ -14221,17 +14665,17 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Egg, Onion and Moida (Refined Flour) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Sour Cream in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Potato, Egg, Moida (Refined Flour) and Sour Cream and stir to mix everything together.",
+   "Add Potato, Egg, Refined Flour and Sour Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley, Black Pepper and Garlic near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, ডিম, পেঁয়াজ ও ময়দা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও টক ক্রিম গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "আলু, ডিম, ময়দা ও টক ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14243,7 +14687,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1362.6,
    "protein": 41.4,
@@ -14286,7 +14730,10 @@
   "description": "Crisp golden potato pancakes served with sour cream, a homely Estonian favourite.",
   "description_bn": "টক ক্রিমের সঙ্গে পরিবেশিত মচমচে সোনালি আলুর প্যানকেক, এস্তোনিয়ার ঘরোয়া প্রিয় খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "marineeritud-kurk",
@@ -14324,17 +14771,17 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Cucumber, Onion, Dill, Vinegar, Caster Sugar and Mustard (Prepared) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cucumber and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Cucumber, Vinegar, Caster Sugar and Mustard (Prepared) and stir to mix everything together.",
+   "Add Cucumber, Vinegar, Caster Sugar and Mustard and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Bay Leaf, Black Pepper and Garlic near the end so they stay fresh.",
    "Sprinkle over Dill and squeeze over Vinegar just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "শসা, পেঁয়াজ, ডিল, ভিনেগার, ক্যাস্টার সুগার ও সরষে সস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "শসা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "শসা, ভিনেগার, ক্যাস্টার সুগার ও সরষে সস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14346,7 +14793,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 304.3,
    "protein": 4.1,
@@ -14389,7 +14836,10 @@
   "description": "Crunchy cucumbers pickled in sweet spiced vinegar with dill and onion.",
   "description_bn": "মিষ্টি মসলাদার ভিনেগারে ডিল ও পেঁয়াজ দিয়ে আচার করা মচমচে শসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "marineeritud-seened",
@@ -14427,17 +14877,17 @@
    "সরষে সস"
   ],
   "steps_en": [
-   "Wash and prepare Mushroom, Onion and Vinegar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mushroom and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Onion and cook until soft and fragrant, stirring often, then add Bay Leaf, Allspice (Ground) and Black Pepper and stir until fragrant.",
+   "Add Onion and cook until soft and fragrant, stirring often, then add Bay Leaf, Allspice and Black Pepper and stir until fragrant.",
    "Add Mushroom and Vinegar and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Dill, Garlic and Mustard (Prepared) near the end so they stay fresh.",
+   "Stir in Dill, Garlic and Mustard near the end so they stay fresh.",
    "Squeeze over Vinegar just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মাশরুম, পেঁয়াজ ও ভিনেগার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মাশরুম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর তেজপাতা, অলস্পাইস ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মাশরুম ও ভিনেগার দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14449,7 +14899,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 134.4,
    "protein": 8.0,
@@ -14492,7 +14942,10 @@
   "description": "Forest mushrooms pickled in spiced vinegar, a tangy Estonian preserve.",
   "description_bn": "মসলাদার ভিনেগারে আচার করা বনের মাশরুম, এস্তোনিয়ার টক-ঝাল সংরক্ষিত খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "ahjukapsas",
@@ -14552,7 +15005,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 613.3,
    "protein": 9.1,
@@ -14595,7 +15048,10 @@
   "description": "Cabbage baked until tender and golden with butter, carrot and cream.",
   "description_bn": "মাখন, গাজর ও ক্রিম দিয়ে নরম ও সোনালি হওয়া পর্যন্ত বেক করা বাঁধাকপি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "hautatut-veiseliha",
@@ -14655,7 +15111,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 671.2,
    "protein": 61.1,
@@ -14698,7 +15154,10 @@
   "description": "Beef slowly braised with onion, carrot and tomato until meltingly tender.",
   "description_bn": "পেঁয়াজ, গাজর ও টমেটো দিয়ে ধীরে ধীরে সেদ্ধ করা নরম গরুর মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "piimakissell",
@@ -14734,7 +15193,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Caster Sugar, Potato Starch, Strawberry and Raspberry — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Strawberry and Raspberry — cut them into even pieces so they cook at the same speed.",
    "Heat Milk in a large pot over medium heat.",
    "Add Caster Sugar, Potato Starch, Strawberry, Raspberry and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -14743,7 +15202,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ক্যাস্টার সুগার, আলুর স্টার্চ, স্ট্রবেরি ও রাস্পবেরি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্ট্রবেরি ও রাস্পবেরি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ গরম করুন।",
    "ক্যাস্টার সুগার, আলুর স্টার্চ, স্ট্রবেরি, রাস্পবেরি ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14754,7 +15213,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 831.4,
    "protein": 7.4,
@@ -14796,7 +15255,10 @@
   "description": "Silky sweet milk pudding thickened with potato starch and served with berries.",
   "description_bn": "আলুর স্টার্চ দিয়ে ঘন করা মসৃণ মিষ্টি দুধের পুডিং, বেরির সঙ্গে পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "kilu-kartuliga-estonia",
@@ -14832,7 +15294,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Sprat, Potato, Dill, Red Onion and Rye Bread — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sprat, Potato and Red Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Red Onion and cook until soft and fragrant, stirring often.",
    "Add Sprat, Potato and Rye Bread and stir to mix everything together.",
@@ -14842,7 +15304,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "স্প্র্যাট মাছ, আলু, ডিল, লাল পেঁয়াজ ও রাই রুটি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্প্র্যাট মাছ, আলু ও লাল পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "লাল পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "স্প্র্যাট মাছ, আলু ও রাই রুটি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14854,7 +15316,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 725.9,
    "protein": 40.5,
@@ -14896,7 +15358,10 @@
   "description": "Sprats with boiled potatoes, butter, dill and rye bread.",
   "description_bn": "সিদ্ধ আলু, মাখন, ডিল ও রাই রুটির সঙ্গে স্প্র্যাট মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "haugi-kotletid-estonia",
@@ -14932,17 +15397,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Pike, Moida (Refined Flour), Egg, Spanish Yellow Onion and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pike, Egg and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Spanish Yellow Onion and cook until soft and fragrant, stirring often.",
-   "Add Pike, Moida (Refined Flour) and Egg and stir to mix everything together.",
+   "Add Pike, Refined Flour and Egg and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Black Pepper near the end so they stay fresh.",
    "Sprinkle over Dill just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "পাইক মাছ, ময়দা, ডিম, স্প্যানিশ হলুদ পেঁয়াজ ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পাইক মাছ, ডিম ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "পাইক মাছ, ময়দা ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14954,7 +15419,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1186.4,
    "protein": 64.9,
@@ -14996,7 +15461,10 @@
   "description": "Crisp pike fish cakes with onion, dill and butter.",
   "description_bn": "পেঁয়াজ, ডিল ও মাখন দিয়ে তৈরি মুচমুচে পাইক মাছের কাটলেট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "kama-kook-estonia",
@@ -15034,16 +15502,16 @@
    "মধু"
   ],
   "steps_en": [
-   "Wash and prepare Barley, Rye, Oats, Sugar, Egg and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Kefir in a large pot over medium heat.",
    "Add Barley, Rye, Oats, Sugar, Egg and Baking Powder and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Kefir and Honey (Modhu) near the end so they stay fresh.",
+   "Stir in Kefir and Honey near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "যব, রাই, ওটস, চিনি, ডিম ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও কেফির গরম করুন।",
    "যব, রাই, ওটস, চিনি, ডিম ও বেকিং পাউডার দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15054,7 +15522,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 2376.0,
    "protein": 87.6,
@@ -15097,7 +15565,10 @@
   "description": "Hearty mixed-grain kama cake with butter and kefir.",
   "description_bn": "মাখন ও কেফির দিয়ে তৈরি পুষ্টিকর মিশ্র শস্যের কামা কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "seene-kotletid-estonia",
@@ -15133,17 +15604,17 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Button Mushroom, Moida (Refined Flour), Egg, Spanish Yellow Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Button Mushroom, Egg and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
    "Add Spanish Yellow Onion and cook until soft and fragrant, stirring often.",
-   "Add Button Mushroom, Moida (Refined Flour), Egg and Cream and stir to mix everything together.",
+   "Add Button Mushroom, Refined Flour, Egg and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper and Cream near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বাটন মাশরুম, ময়দা, ডিম, স্প্যানিশ হলুদ পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বাটন মাশরুম, ডিম ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "বাটন মাশরুম, ময়দা, ডিম ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15155,7 +15626,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1242.2,
    "protein": 41.4,
@@ -15197,7 +15668,10 @@
   "description": "Golden mushroom cutlets with onion and parsley.",
   "description_bn": "পেঁয়াজ ও পার্সলে দিয়ে তৈরি সোনালি মাশরুমের কাটলেট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "kartuli-hautis-estonia",
@@ -15233,7 +15707,7 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Spanish Yellow Onion, Carrot, Tomato Paste and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Spanish Yellow Onion and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Spanish Yellow Onion and cook until soft and fragrant, stirring often, then add Bay Leaf and stir until fragrant.",
    "Add Potato, Carrot, Tomato Paste and Cream and stir to mix everything together.",
@@ -15243,7 +15717,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, স্প্যানিশ হলুদ পেঁয়াজ, গাজর, টমেটো পেস্ট ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, স্প্যানিশ হলুদ পেঁয়াজ ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর তেজপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, গাজর, টমেটো পেস্ট ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15255,7 +15729,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 403.1,
    "protein": 7.9,
@@ -15297,7 +15771,10 @@
   "description": "Slow-braised potatoes with onion, carrot and tomato.",
   "description_bn": "পেঁয়াজ, গাজর ও টমেটো দিয়ে ধীরে রান্না আলু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "porgandi-hautis-estonia",
@@ -15331,17 +15808,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Carrot and Honey (Modhu) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
    "Add Thyme and stir until fragrant.",
-   "Add Carrot, Honey (Modhu) and Cream and stir to mix everything together.",
+   "Add Carrot, Honey and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গাজর ও মধু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "থাইম দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গাজর, মধু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15353,7 +15830,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 389.2,
    "protein": 3.4,
@@ -15394,7 +15871,10 @@
   "description": "Glazed carrots braised in butter and honey with thyme.",
   "description_bn": "মাখন ও মধুতে থাইম দিয়ে রান্না মিষ্টি গাজর।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "kurgi-supp-estonia",
@@ -15430,8 +15910,8 @@
    "চাইভস"
   ],
   "steps_en": [
-   "Wash and prepare Cucumber, Dill and Lemon — cut them into even pieces so they cook at the same speed.",
-   "Heat Yogurt (Doi) and Olive Oil in a large pot over medium heat.",
+   "Wash and prepare Cucumber and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Heat Yogurt and Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often.",
    "Add Cucumber and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -15440,7 +15920,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "শসা, ডিল ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "শসা ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দই ও জলপাই তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "শসা ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15452,7 +15932,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 302.0,
    "protein": 6.6,
@@ -15494,7 +15974,10 @@
   "description": "Chilled cucumber soup with yogurt, dill and garlic.",
   "description_bn": "দই, ডিল ও রসুন দিয়ে তৈরি ঠান্ডা শসার স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "kana-kartulitega-estonia",
@@ -15552,7 +16035,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 824.5,
    "protein": 69.4,
@@ -15594,7 +16077,10 @@
   "description": "Roast chicken with potatoes, onion and thyme.",
   "description_bn": "আলু, পেঁয়াজ ও থাইম দিয়ে ভাজা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "marja-supp-estonia",
@@ -15628,7 +16114,7 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Blueberry, Blackcurrant, Sugar, Water and Corn Flour — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Blueberry and Blackcurrant — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Blueberry, Blackcurrant, Sugar, Water, Corn Flour and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -15637,7 +16123,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ব্লুবেরি, ব্ল্যাককারেন্ট, চিনি, পানি ও কর্ন ফ্লাওয়ার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ব্লুবেরি ও ব্ল্যাককারেন্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "ব্লুবেরি, ব্ল্যাককারেন্ট, চিনি, পানি, কর্ন ফ্লাওয়ার ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15648,7 +16134,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 704.1,
    "protein": 10.4,
@@ -15689,7 +16175,10 @@
   "description": "Thick sweet berry soup with blueberries and blackcurrants.",
   "description_bn": "ব্লুবেরি ও কালো কিসমিস দিয়ে তৈরি ঘন মিষ্টি বেরির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "besee-tort-estonia",
@@ -15723,7 +16212,7 @@
    "লেবুর খোসা"
   ],
   "steps_en": [
-   "Wash and prepare Egg, Sugar, Strawberry and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg and Strawberry — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Egg, Sugar, Strawberry, Vanilla Bean and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -15732,7 +16221,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ডিম, চিনি, স্ট্রবেরি ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ও স্ট্রবেরি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "ডিম, চিনি, স্ট্রবেরি, ভ্যানিলা বিন ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15743,7 +16232,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 464.4,
    "protein": 16.4,
@@ -15784,7 +16273,10 @@
   "description": "Crisp meringue cake layered with cream and strawberries.",
   "description_bn": "ক্রিম ও স্ট্রবেরি দিয়ে সাজানো মুচমুচে মেরিং কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "pasha-estonia",
@@ -15822,7 +16314,7 @@
    "ব্লুবেরি"
   ],
   "steps_en": [
-   "Wash and prepare Egg, Sugar, Almond and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Cottage Cheese, Butter and Cream in a large pot over medium heat.",
    "Add Egg, Sugar, Almond, Lemon and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -15831,7 +16323,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ডিম, চিনি, কাঠবাদাম ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে কটেজ পনির, মাখন ও ক্রিম গরম করুন।",
    "ডিম, চিনি, কাঠবাদাম, লেবু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15842,7 +16334,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 846.5,
    "protein": 33.9,
@@ -15885,7 +16377,10 @@
   "description": "Estonian Easter curd cake of cottage cheese, butter, eggs and sugar, rich with almonds and lemon.",
   "description_bn": "কটেজ চিজ, মাখন, ডিম ও চিনি দিয়ে তৈরি এস্তোনিয়ার ইস্টার উৎসবের মিষ্টি কেক, বাদাম ও লেবুর সুগন্ধযুক্ত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "kamapuder-estonia",
@@ -15923,16 +16418,16 @@
    "স্ট্রবেরি"
   ],
   "steps_en": [
-   "Wash and prepare Rye Flour, Oats, Barley, Green Peas and Chini Chikon (Fine Sugar) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Green Peas — cut them into even pieces so they cook at the same speed.",
    "Heat Milk, Butter and Kefir in a large pot over medium heat.",
-   "Add Rye Flour, Oats, Barley, Green Peas, Chini Chikon (Fine Sugar) and Milk and stir to mix everything together.",
+   "Add Rye Flour, Oats, Barley, Green Peas, Fine Sugar and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Kefir and Strawberry near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "রাইয়ের আটা, ওটস, যব, সবুজ মটর ও চিকন চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সবুজ মটর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ, মাখন ও কেফির গরম করুন।",
    "রাইয়ের আটা, ওটস, যব, সবুজ মটর, চিকন চিনি ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15943,7 +16438,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 2085.6,
    "protein": 76.7,
@@ -15986,7 +16481,10 @@
   "description": "Thick Estonian porridge of kama flour made from roasted rye, oats, barley and peas, served with milk and butter.",
   "description_bn": "ভাজা রাই, ওট, বার্লি ও মটর দিয়ে তৈরি কামা ময়দার ঘন এস্তোনিয়ান পোরিজ, দুধ ও মাখন দিয়ে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "ouna-kissell-estonia",
@@ -16022,7 +16520,7 @@
    "স্ট্রবেরি"
   ],
   "steps_en": [
-   "Wash and prepare Apple, Sugar, Potato Starch, Water and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Apple and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
    "Add Apple, Sugar, Potato Starch, Water and Lemon and stir to mix everything together.",
@@ -16032,7 +16530,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আপেল, চিনি, আলুর স্টার্চ, পানি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আপেল ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আপেল, চিনি, আলুর স্টার্চ, পানি ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16044,7 +16542,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 556.1,
    "protein": 2.6,
@@ -16086,7 +16584,10 @@
   "description": "Sweet Estonian apple kissel thickened with potato starch, served warm or chilled.",
   "description_bn": "আলুর স্টার্চ দিয়ে ঘন করা মিষ্টি এস্তোনিয়ান আপেল কিসেল, গরম বা ঠান্ডা পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "hakklihakaste-estonia",
@@ -16128,10 +16629,10 @@
    "মাশরুম"
   ],
   "steps_en": [
-   "Wash and prepare Beef Mince (Keema), Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Butter in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Bay Leaf and stir until fragrant.",
-   "Add Beef Mince (Keema), Tomato and Cream and stir to mix everything together.",
+   "Add Beef Mince, Tomato and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley, Dill and Mushroom near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -16150,7 +16651,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 734.5,
    "protein": 38.0,
@@ -16195,7 +16696,10 @@
   "description": "Estonian minced beef sauce with onion, garlic and tomato, served over potatoes or pasta.",
   "description_bn": "পেঁয়াজ, রসুন ও টমেটো দিয়ে রান্না করা এস্তোনিয়ান কিমা করা গরুর মাংসের সস, আলু বা পাস্তার সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "ahju-haug-estonia",
@@ -16235,7 +16739,7 @@
    "মাশরুম"
   ],
   "steps_en": [
-   "Wash and prepare Pike, Lemon, Dill and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pike, Lemon and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Pike, Lemon and Cream and stir to mix everything together.",
@@ -16245,7 +16749,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "পাইক মাছ, লেবু, ডিল ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পাইক মাছ, লেবু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "পাইক মাছ, লেবু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16257,7 +16761,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 625.5,
    "protein": 40.6,
@@ -16301,7 +16805,10 @@
   "description": "Oven-baked Estonian pike with butter, lemon and dill, served with boiled potatoes.",
   "description_bn": "মাখন, লেবু ও ডিল দিয়ে ওভেনে বেক করা এস্তোনিয়ান পাইক মাছ, সেদ্ধ আলুর সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "ouna-pirukas-estonia",
@@ -16341,17 +16848,17 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Apple, Moida (Refined Flour), Sugar and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Apple and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Milk and Cream in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Apple, Moida (Refined Flour), Sugar, Egg, Milk and Cream and stir to mix everything together.",
+   "Add Apple, Refined Flour, Sugar, Egg, Milk and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon, Baking Powder and Cream near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "আপেল, ময়দা, চিনি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আপেল ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, দুধ ও ক্রিম গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আপেল, ময়দা, চিনি, ডিম, দুধ ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16363,7 +16870,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1334.3,
    "protein": 39.3,
@@ -16407,7 +16914,10 @@
   "description": "Estonian apple pie of buttery pastry filled with spiced apples.",
   "description_bn": "মাখনের খাস্তা পেস্ট্রিতে মসলাযুক্ত আপেলের পুর ভরে তৈরি এস্তোনিয়ান আপেল পাই।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "korvitsa-pirukas-estonia",
@@ -16447,17 +16957,17 @@
    "দুধ"
   ],
   "steps_en": [
-   "Wash and prepare Pumpkin, Moida (Refined Flour), Sugar and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Cream and Milk in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Pumpkin, Moida (Refined Flour), Sugar, Egg, Cream and Milk and stir to mix everything together.",
+   "Add Pumpkin, Refined Flour, Sugar, Egg, Cream and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Nutmeg, Lemon and Milk near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কুমড়া, ময়দা, চিনি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, ক্রিম ও দুধ গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুমড়া, ময়দা, চিনি, ডিম, ক্রিম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16469,7 +16979,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1316.2,
    "protein": 40.1,
@@ -16513,7 +17023,10 @@
   "description": "Estonian pumpkin pie of spiced pumpkin filling in a buttery pastry crust.",
   "description_bn": "মসলাযুক্ত কুমড়োর পুর ও মাখনের পেস্ট্রির খোসা দিয়ে তৈরি এস্তোনিয়ান কুমড়ো পাই।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "kana-salat-estonia",
@@ -16553,16 +17066,16 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash Chicken, Egg, Cucumber, Dill and Mustard (Prepared) and cut into even pieces.",
-   "Put Chicken, Egg, Cucumber and Mustard (Prepared) in a large bowl.",
-   "Drizzle over Sour Cream and Mustard (Prepared) and toss gently.",
+   "Wash Chicken, Egg and Cucumber and cut into even pieces.",
+   "Put Chicken, Egg, Cucumber and Mustard in a large bowl.",
+   "Drizzle over Sour Cream and Mustard and toss gently.",
    "Sprinkle over Black Pepper and toss once more.",
    "Add Onion, Parsley and Lemon and mix once more.",
    "Sprinkle over Dill just before serving.",
    "Serve fresh."
   ],
   "steps_bn": [
-   "মুরগি, ডিম, শসা, ডিল ও সরষে সস ধুয়ে সমান টুকরো করে কাটুন।",
+   "মুরগি, ডিম ও শসা ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে মুরগি, ডিম, শসা ও সরষে সস রাখুন।",
    "উপরে টক ক্রিম ও সরষে সস ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে গোলমরিচ ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -16573,7 +17086,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 774.5,
    "protein": 81.3,
@@ -16617,7 +17130,10 @@
   "description": "Estonian chicken salad with egg, cucumber and sour cream dressing.",
   "description_bn": "ডিম, শসা ও টক ক্রিমের ড্রেসিং দিয়ে তৈরি এস্তোনিয়ান মুরগির সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "sokolaadikook-estonia",
@@ -16657,16 +17173,16 @@
    "স্ট্রবেরি"
   ],
   "steps_en": [
-   "Wash and prepare Cocoa Powder, Moida (Refined Flour), Sugar, Egg and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Milk and Cream in a large pot over medium heat.",
-   "Add Cocoa Powder, Moida (Refined Flour), Sugar, Egg, Baking Powder, Milk and Cream and stir to mix everything together.",
+   "Add Cocoa Powder, Refined Flour, Sugar, Egg, Baking Powder, Milk and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Almond, Cream and Strawberry near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কোকো পাউডার, ময়দা, চিনি, ডিম ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, দুধ ও ক্রিম গরম করুন।",
    "কোকো পাউডার, ময়দা, চিনি, ডিম, বেকিং পাউডার, দুধ ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -16677,7 +17193,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1480.0,
    "protein": 46.4,
@@ -16721,7 +17237,10 @@
   "description": "Moist Estonian chocolate cake made with cocoa, butter and eggs.",
   "description_bn": "কোকো, মাখন ও ডিম দিয়ে তৈরি নরম এস্তোনিয়ান চকলেট কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  },
  {
   "id": "marja-mors-estonia",
@@ -16755,7 +17274,7 @@
    "লিঙ্গনবেরি"
   ],
   "steps_en": [
-   "Wash and prepare Strawberry, Blueberry, Sugar, Water and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Strawberry, Blueberry and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Strawberry, Blueberry, Sugar, Water and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -16764,7 +17283,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "স্ট্রবেরি, ব্লুবেরি, চিনি, পানি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্ট্রবেরি, ব্লুবেরি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "স্ট্রবেরি, ব্লুবেরি, চিনি, পানি ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -16775,7 +17294,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 244.2,
    "protein": 3.7,
@@ -16816,6 +17335,9 @@
   "description": "Refreshing Estonian berry drink of strawberries and blueberries sweetened with sugar.",
   "description_bn": "স্ট্রবেরি ও ব্লুবেরি দিয়ে চিনি মিশিয়ে তৈরি সতেজ এস্তোনিয়ান বেরির পানীয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Estonia"
+  ]
  }
 ]

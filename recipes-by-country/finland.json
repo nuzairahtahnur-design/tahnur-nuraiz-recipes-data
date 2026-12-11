@@ -106,7 +106,11 @@
    "black-pepper"
   ],
   "description": "Lohivoileipä — Finnish open sandwich with salmon on rye bread.",
-  "description_bn": "লোহিভোইলেইপা — রাই রুটির ওপর স্যামন দিয়ে তৈরি ফিনল্যান্ডের খোলা স্যান্ডউইচ।"
+  "description_bn": "লোহিভোইলেইপা — রাই রুটির ওপর স্যামন দিয়ে তৈরি ফিনল্যান্ডের খোলা স্যান্ডউইচ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rapukeitto",
@@ -224,7 +228,11 @@
    "butter"
   ],
   "description": "Rapukeitto — Finnish creamy crayfish soup with dill and potato.",
-  "description_bn": "রাপুকেইত্তো — ডিল ও আলু দিয়ে তৈরি ফিনল্যান্ডের ক্রিমি ক্রেফিশের স্যুপ।"
+  "description_bn": "রাপুকেইত্তো — ডিল ও আলু দিয়ে তৈরি ফিনল্যান্ডের ক্রিমি ক্রেফিশের স্যুপ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rapukakku",
@@ -340,7 +348,11 @@
    "chives"
   ],
   "description": "Rapukakku — Finnish crayfish cake with dill and cream.",
-  "description_bn": "রাপুকাক্কু — ডিল ও ক্রিম দিয়ে তৈরি ফিনল্যান্ডের ক্রেফিশের কেক।"
+  "description_bn": "রাপুকাক্কু — ডিল ও ক্রিম দিয়ে তৈরি ফিনল্যান্ডের ক্রেফিশের কেক।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "paistettu-lohi",
@@ -451,7 +463,11 @@
    "cucumber"
   ],
   "description": "Paistettu Lohi — Finnish pan-fried salmon with butter, lemon and dill.",
-  "description_bn": "পাইস্তেত্তু লোহি — মাখন, লেবু ও ডিল দিয়ে তৈরি ফিনল্যান্ডের ভাজা স্যামন মাছ।"
+  "description_bn": "পাইস্তেত্তু লোহি — মাখন, লেবু ও ডিল দিয়ে তৈরি ফিনল্যান্ডের ভাজা স্যামন মাছ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "silakkarullat",
@@ -560,7 +576,11 @@
    "lemon"
   ],
   "description": "Silakkarullat — Finnish pickled herring rolls with onion and dill.",
-  "description_bn": "সিলাক্কারুল্লাত — পেঁয়াজ ও ডিল দিয়ে তৈরি ফিনল্যান্ডের আচার করা হেরিং মাছের রোল।"
+  "description_bn": "সিলাক্কারুল্লাত — পেঁয়াজ ও ডিল দিয়ে তৈরি ফিনল্যান্ডের আচার করা হেরিং মাছের রোল।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kanakeitto",
@@ -678,7 +698,11 @@
    "dill"
   ],
   "description": "Kanakeitto — Finnish chicken soup with carrot, potato and parsley.",
-  "description_bn": "কানাকেইত্তো — গাজর, আলু ও পার্সলে দিয়ে তৈরি ফিনল্যান্ডের মুরগির স্যুপ।"
+  "description_bn": "কানাকেইত্তো — গাজর, আলু ও পার্সলে দিয়ে তৈরি ফিনল্যান্ডের মুরগির স্যুপ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kurpitsakeitto",
@@ -794,7 +818,11 @@
    "parsley"
   ],
   "description": "Kurpitsakeitto — Finnish creamy pumpkin soup with butter and cream.",
-  "description_bn": "কুরপিৎসাকেইত্তো — মাখন ও ক্রিম দিয়ে তৈরি ফিনল্যান্ডের ক্রিমি কুমড়োর স্যুপ।"
+  "description_bn": "কুরপিৎসাকেইত্তো — মাখন ও ক্রিম দিয়ে তৈরি ফিনল্যান্ডের ক্রিমি কুমড়োর স্যুপ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kukkakaalikeitto",
@@ -910,7 +938,11 @@
    "parsley"
   ],
   "description": "Kukkakaalikeitto — Finnish creamy cauliflower soup with nutmeg.",
-  "description_bn": "কুক্কাকালিকেইত্তো — জায়ফল দিয়ে তৈরি ফিনল্যান্ডের ক্রিমি ফুলকপির স্যুপ।"
+  "description_bn": "কুক্কাকালিকেইত্তো — জায়ফল দিয়ে তৈরি ফিনল্যান্ডের ক্রিমি ফুলকপির স্যুপ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "juureskeitto",
@@ -1026,7 +1058,11 @@
    "cream"
   ],
   "description": "Juureskeitto — Finnish root vegetable soup with butter and herbs.",
-  "description_bn": "জুরেসকেইত্তো — মাখন ও ভেষজ দিয়ে তৈরি ফিনল্যান্ডের মূল সবজির স্যুপ।"
+  "description_bn": "জুরেসকেইত্তো — মাখন ও ভেষজ দিয়ে তৈরি ফিনল্যান্ডের মূল সবজির স্যুপ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "perunakeitto",
@@ -1142,7 +1178,11 @@
    "rye-bread"
   ],
   "description": "Perunakeitto — Finnish creamy potato soup with onion and chives.",
-  "description_bn": "পেরুনাকেইত্তো — পেঁয়াজ ও চাইভস দিয়ে তৈরি ফিনল্যান্ডের ক্রিমি আলুর স্যুপ।"
+  "description_bn": "পেরুনাকেইত্তো — পেঁয়াজ ও চাইভস দিয়ে তৈরি ফিনল্যান্ডের ক্রিমি আলুর স্যুপ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "karpalopiirakka",
@@ -1254,7 +1294,11 @@
    "pistachio"
   ],
   "description": "Karpalopiirakka — Finnish cranberry pie with a rye crust, sugar and vanilla.",
-  "description_bn": "কারপালোপিইরাক্কা — চিনি ও ভ্যানিলা দিয়ে রাইয়ের খাস্তা পিঠায় তৈরি ফিনল্যান্ডের ক্র্যানবেরি পাই।"
+  "description_bn": "কারপালোপিইরাক্কা — চিনি ও ভ্যানিলা দিয়ে রাইয়ের খাস্তা পিঠায় তৈরি ফিনল্যান্ডের ক্র্যানবেরি পাই।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "uunilohi",
@@ -1361,7 +1405,11 @@
    "mustard"
   ],
   "description": "Uunilohi — Finnish oven-baked salmon with lemon, dill and cream.",
-  "description_bn": "উউনিলোহি — লেবু, ডিল ও ক্রিম দিয়ে ওভেনে বেক করা ফিনল্যান্ডের স্যামন।"
+  "description_bn": "উউনিলোহি — লেবু, ডিল ও ক্রিম দিয়ে ওভেনে বেক করা ফিনল্যান্ডের স্যামন।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kurkkusalaatti",
@@ -1434,7 +1482,7 @@
    "kcal": 112,
    "protein": 3,
    "carbs": 27,
-   "fat": 0,
+   "fat": 0.1,
    "fiber_g": 8.0,
    "sugar_g": 27.0,
    "sodium_mg": 680,
@@ -1470,7 +1518,11 @@
    "mustard"
   ],
   "description": "Kurkkusalaatti — Finnish cucumber salad with onion, vinegar, sugar and dill.",
-  "description_bn": "কুরক্কুসালাত্তি — পেঁয়াজ, ভিনেগার, চিনি ও ডিল দিয়ে তৈরি ফিনল্যান্ডের শসার সালাদ।"
+  "description_bn": "কুরক্কুসালাত্তি — পেঁয়াজ, ভিনেগার, চিনি ও ডিল দিয়ে তৈরি ফিনল্যান্ডের শসার সালাদ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "punajuurisalaatti",
@@ -1577,7 +1629,11 @@
    "roshun"
   ],
   "description": "Punajuurisalaatti — Finnish beetroot salad with onion, sour cream and lemon.",
-  "description_bn": "পুনাইউরিসালাত্তি — পেঁয়াজ, টক ক্রিম ও লেবু দিয়ে তৈরি ফিনল্যান্ডের বিটরুটের সালাদ।"
+  "description_bn": "পুনাইউরিসালাত্তি — পেঁয়াজ, টক ক্রিম ও লেবু দিয়ে তৈরি ফিনল্যান্ডের বিটরুটের সালাদ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "perunasalaatti",
@@ -1689,7 +1745,11 @@
    "chives"
   ],
   "description": "Perunasalaatti — Finnish potato salad with onion, dill, mustard and sour cream.",
-  "description_bn": "পেরুনাসালাত্তি — পেঁয়াজ, ডিল, সরিষা ও টক ক্রিম দিয়ে তৈরি ফিনল্যান্ডের আলুর সালাদ।"
+  "description_bn": "পেরুনাসালাত্তি — পেঁয়াজ, ডিল, সরিষা ও টক ক্রিম দিয়ে তৈরি ফিনল্যান্ডের আলুর সালাদ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kanasalaatti",
@@ -1803,7 +1863,11 @@
    "cucumber"
   ],
   "description": "Kanasalaatti — Finnish chicken salad with potato, onion, dill and sour cream.",
-  "description_bn": "কানাসালাত্তি — আলু, পেঁয়াজ, ডিল ও টক ক্রিম দিয়ে তৈরি ফিনল্যান্ডের মুরগির সালাদ।"
+  "description_bn": "কানাসালাত্তি — আলু, পেঁয়াজ, ডিল ও টক ক্রিম দিয়ে তৈরি ফিনল্যান্ডের মুরগির সালাদ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lohisalaatti",
@@ -1917,7 +1981,11 @@
    "cucumber"
   ],
   "description": "Lohisalaatti — Finnish salmon salad with potato, onion, dill and sour cream.",
-  "description_bn": "লোহিসালাত্তি — আলু, পেঁয়াজ, ডিল ও টক ক্রিম দিয়ে তৈরি ফিনল্যান্ডের স্যামন সালাদ।"
+  "description_bn": "লোহিসালাত্তি — আলু, পেঁয়াজ, ডিল ও টক ক্রিম দিয়ে তৈরি ফিনল্যান্ডের স্যামন সালাদ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kasvispasta",
@@ -2029,7 +2097,11 @@
    "parsley"
   ],
   "description": "Kasvispasta — Finnish vegetable pasta with zucchini, pepper and tomato.",
-  "description_bn": "কাসভিসপাস্তা — জুকিনি, ক্যাপসিকাম ও টমেটো দিয়ে তৈরি ফিনল্যান্ডের সবজির পাস্তা।"
+  "description_bn": "কাসভিসপাস্তা — জুকিনি, ক্যাপসিকাম ও টমেটো দিয়ে তৈরি ফিনল্যান্ডের সবজির পাস্তা।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kanapasta",
@@ -2141,7 +2213,11 @@
    "mushroom"
   ],
   "description": "Kanapasta — Finnish chicken pasta with cream, onion and parsley.",
-  "description_bn": "কানাপাস্তা — ক্রিম, পেঁয়াজ ও পার্সলে দিয়ে তৈরি ফিনল্যান্ডের মুরগির পাস্তা।"
+  "description_bn": "কানাপাস্তা — ক্রিম, পেঁয়াজ ও পার্সলে দিয়ে তৈরি ফিনল্যান্ডের মুরগির পাস্তা।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lohipasta",
@@ -2253,7 +2329,11 @@
    "mustard"
   ],
   "description": "Lohipasta — Finnish salmon pasta with cream, dill and lemon.",
-  "description_bn": "লোহিপাস্তা — ক্রিম, ডিল ও লেবু দিয়ে তৈরি ফিনল্যান্ডের স্যামন পাস্তা।"
+  "description_bn": "লোহিপাস্তা — ক্রিম, ডিল ও লেবু দিয়ে তৈরি ফিনল্যান্ডের স্যামন পাস্তা।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mannapuuro",
@@ -2354,7 +2434,11 @@
    "strawberry"
   ],
   "description": "Mannapuuro — smooth semolina porridge cooked in milk and served warm with a knob of butter and lingonberries, a classic Finnish breakfast.",
-  "description_bn": "মান্নাপুরো — দুধে রান্না করা মসৃণ সুজির পায়েস, গরম গরম মাখন ও লিঙ্গনবেরি দিয়ে পরিবেশন করা হয়, ফিনল্যান্ডের একটি ক্লাসিক সকালের খাবার।"
+  "description_bn": "মান্নাপুরো — দুধে রান্না করা মসৃণ সুজির পায়েস, গরম গরম মাখন ও লিঙ্গনবেরি দিয়ে পরিবেশন করা হয়, ফিনল্যান্ডের একটি ক্লাসিক সকালের খাবার।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "joulutorttu",
@@ -2461,7 +2545,11 @@
    "almond"
   ],
   "description": "Joulutorttu — a star-shaped puff pastry pinwheel filled with spiced prune jam, dusted with sugar, the classic pastry of a Finnish Christmas.",
-  "description_bn": "ইয়োলুতোর্ত্তু — মশলাদার আলুবোখারার জ্যাম ভরা তারকা আকৃতির পাফ পেস্ট্রি, উপরে চিনি ছড়ানো, ফিনিশ বড়দিনের একটি ক্লাসিক পেস্ট্রি।"
+  "description_bn": "ইয়োলুতোর্ত্তু — মশলাদার আলুবোখারার জ্যাম ভরা তারকা আকৃতির পাফ পেস্ট্রি, উপরে চিনি ছড়ানো, ফিনিশ বড়দিনের একটি ক্লাসিক পেস্ট্রি।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poronpaisti",
@@ -2573,7 +2661,11 @@
    "mustard"
   ],
   "description": "Poronpaisti — a slow-roasted reindeer joint rubbed with butter and juniper berries, served with creamy sauce and lingonberries, a festive Lapland roast.",
-  "description_bn": "পোরোনপাইস্তি — মাখন ও জুনিপার বেরি মাখিয়ে ধীরে ধীরে ঝলসানো হরিণের মাংসের রোস্ট, ক্রিমি সস ও লিঙ্গনবেরি দিয়ে পরিবেশন করা হয়, ল্যাপল্যান্ডের একটি উৎসবের রোস্ট।"
+  "description_bn": "পোরোনপাইস্তি — মাখন ও জুনিপার বেরি মাখিয়ে ধীরে ধীরে ঝলসানো হরিণের মাংসের রোস্ট, ক্রিমি সস ও লিঙ্গনবেরি দিয়ে পরিবেশন করা হয়, ল্যাপল্যান্ডের একটি উৎসবের রোস্ট।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "klimppisoppa",
@@ -2681,7 +2773,11 @@
    "nutmeg"
   ],
   "description": "Klimppisoppa — a sweet milk soup with soft flour dumplings dropped into simmering milk, scented with cinnamon, a comforting Finnish dessert soup.",
-  "description_bn": "ক্লিম্প্পিসোপ্পা — ফুটন্ত দুধে ময়দার নরম ডাম্পলিং দিয়ে বানানো মিষ্টি দুধের স্যুপ, দারুচিনির সুগন্ধযুক্ত, ফিনল্যান্ডের একটি আরামদায়ক মিষ্টি স্যুপ।"
+  "description_bn": "ক্লিম্প্পিসোপ্পা — ফুটন্ত দুধে ময়দার নরম ডাম্পলিং দিয়ে বানানো মিষ্টি দুধের স্যুপ, দারুচিনির সুগন্ধযুক্ত, ফিনল্যান্ডের একটি আরামদায়ক মিষ্টি স্যুপ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kaalikeitto",
@@ -2792,7 +2888,11 @@
    "butter"
   ],
   "description": "Kaalikeitto — a homely cabbage soup with beef, potato, carrot and onion, gently seasoned with allspice, a staple of Finnish home cooking.",
-  "description_bn": "কালিকেইট্টো — গরুর মাংস, আলু, গাজর ও পেঁয়াজ দিয়ে রান্না করা ঘরোয়া বাঁধাকপির স্যুপ, অলস্পাইসের হালকা মশলা দিয়ে, ফিনিশ ঘরোয়া রান্নার একটি প্রধান পদ।"
+  "description_bn": "কালিকেইট্টো — গরুর মাংস, আলু, গাজর ও পেঁয়াজ দিয়ে রান্না করা ঘরোয়া বাঁধাকপির স্যুপ, অলস্পাইসের হালকা মশলা দিয়ে, ফিনিশ ঘরোয়া রান্নার একটি প্রধান পদ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "keitetyt-ravut",
@@ -2895,7 +2995,11 @@
    "butter"
   ],
   "description": "Keitetyt ravut — crayfish boiled in a dill-scented broth and eaten by hand at late-summer crayfish parties, with bread, butter and cheese.",
-  "description_bn": "কেইতেত্যুত রাভুত — ডিলের সুগন্ধযুক্ত ঝোলে সেদ্ধ করা চিংড়িজাতীয় ক্রেফিশ, গ্রীষ্মের শেষে ক্রেফিশ পার্টিতে হাতে ধরে খাওয়া হয়, সঙ্গে রুটি, মাখন ও পনির।"
+  "description_bn": "কেইতেত্যুত রাভুত — ডিলের সুগন্ধযুক্ত ঝোলে সেদ্ধ করা চিংড়িজাতীয় ক্রেফিশ, গ্রীষ্মের শেষে ক্রেফিশ পার্টিতে হাতে ধরে খাওয়া হয়, সঙ্গে রুটি, মাখন ও পনির।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "haukipihvit",
@@ -3003,7 +3107,11 @@
    "butter"
   ],
   "description": "Haukipihvit — golden fried patties of minced pike mixed with egg, onion and breadcrumbs, a classic Finnish lake-fish dish served with potatoes.",
-  "description_bn": "হাউকিপিহভিত — ডিম, পেঁয়াজ ও ব্রেডক্রাম্ব মেশানো পাইক মাছের কিমার সোনালি ভাজা টিকিয়া, আলুর সঙ্গে পরিবেশন করা ফিনল্যান্ডের একটি ক্লাসিক হ্রদের মাছের পদ।"
+  "description_bn": "হাউকিপিহভিত — ডিম, পেঁয়াজ ও ব্রেডক্রাম্ব মেশানো পাইক মাছের কিমার সোনালি ভাজা টিকিয়া, আলুর সঙ্গে পরিবেশন করা ফিনল্যান্ডের একটি ক্লাসিক হ্রদের মাছের পদ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lohipiirakka",
@@ -3114,7 +3222,11 @@
    "black-pepper"
   ],
   "description": "Lohipiirakka — a savoury salmon pie with a crisp pastry crust, filled with salmon, rice, egg and dill, served warm or at room temperature.",
-  "description_bn": "লোহিপিরাক্কা — মচমচে খাস্তা খোলের ভেতরে স্যামন, ভাত, ডিম ও ডিল ভরা সুস্বাদু স্যামন পাই, গরম বা ঠান্ডা পরিবেশন করা হয়।"
+  "description_bn": "লোহিপিরাক্কা — মচমচে খাস্তা খোলের ভেতরে স্যামন, ভাত, ডিম ও ডিল ভরা সুস্বাদু স্যামন পাই, গরম বা ঠান্ডা পরিবেশন করা হয়।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sultsina-finland",
@@ -3219,7 +3331,11 @@
    "cream"
   ],
   "description": "Sultsina — a thin, soft rye flatbread from Kainuu, spread with rice porridge, folded over and served warm with melted egg butter.",
-  "description_bn": "সুলৎসিনা — কাইনু অঞ্চলের পাতলা নরম রাইয়ের রুটি, ভাতের পায়েস মাখিয়ে ভাঁজ করে গরম গরম ডিম-মাখন দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "সুলৎসিনা — কাইনু অঞ্চলের পাতলা নরম রাইয়ের রুটি, ভাতের পায়েস মাখিয়ে ভাঁজ করে গরম গরম ডিম-মাখন দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ruisleipa",
@@ -3321,7 +3437,11 @@
    "barley"
   ],
   "description": "Ruisleipä — dense, sour rye bread with a dark crust, the everyday loaf of Finland, baked from rye flour with a little molasses for colour.",
-  "description_bn": "রুইসলেইপা — ঘন, টক স্বাদের গাঢ় রঙের রাই রুটি, ফিনল্যান্ডের প্রতিদিনের রুটি, রাইয়ের আটা ও সামান্য গুড় দিয়ে বানানো হয়।"
+  "description_bn": "রুইসলেইপা — ঘন, টক স্বাদের গাঢ় রঙের রাই রুটি, ফিনল্যান্ডের প্রতিদিনের রুটি, রাইয়ের আটা ও সামান্য গুড় দিয়ে বানানো হয়।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ohrapuuro",
@@ -3425,7 +3545,11 @@
    "lingonberry"
   ],
   "description": "Ohrapuuro — creamy barley porridge simmered in milk, eaten with butter and berries.",
-  "description_bn": "ওহরাপুরো — দুধে সেদ্ধ ক্রিমি বার্লি পোরিজ, মাখন ও বেরি দিয়ে খাওয়া হয়।"
+  "description_bn": "ওহরাপুরো — দুধে সেদ্ধ ক্রিমি বার্লি পোরিজ, মাখন ও বেরি দিয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "munkki",
@@ -3532,7 +3656,11 @@
    "lemon"
   ],
   "description": "Munkki — soft cardamom doughnuts fried golden and rolled in sugar, a May Day favourite.",
-  "description_bn": "মুনক্কি — নরম এলাচের ডোনাট সোনালি করে ভেজে চিনিতে গড়ানো হয়, মে দিবসের প্রিয় পদ।"
+  "description_bn": "মুনক্কি — নরম এলাচের ডোনাট সোনালি করে ভেজে চিনিতে গড়ানো হয়, মে দিবসের প্রিয় পদ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kesakeitto",
@@ -3644,7 +3772,11 @@
    "leek"
   ],
   "description": "Kesäkeitto — a light Finnish summer soup of new potatoes, carrots and cauliflower in milk with dill.",
-  "description_bn": "কেসাকেইট্টো — নতুন আলু, গাজর ও ফুলকপি দিয়ে দুধে হালকা ফিনিশ গ্রীষ্মের স্যুপ, ডিল দিয়ে।"
+  "description_bn": "কেসাকেইট্টো — নতুন আলু, গাজর ও ফুলকপি দিয়ে দুধে হালকা ফিনিশ গ্রীষ্মের স্যুপ, ডিল দিয়ে।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lanttulaatikko",
@@ -3751,7 +3883,11 @@
    "ada"
   ],
   "description": "Lanttulaatikko — creamy baked swede casserole with a hint of nutmeg, another Christmas favourite.",
-  "description_bn": "লান্ট্টুলাটিক্কো — জায়ফলের হালকা স্বাদে ক্রিমি বেক করা সুইডের ক্যাসেরোল, ক্রিসমাসের আরেক প্রিয় পদ।"
+  "description_bn": "লান্ট্টুলাটিক্কো — জায়ফলের হালকা স্বাদে ক্রিমি বেক করা সুইডের ক্যাসেরোল, ক্রিসমাসের আরেক প্রিয় পদ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "porkkanalaatikko",
@@ -3858,7 +3994,11 @@
    "ada"
   ],
   "description": "Porkkanalaatikko — sweet baked carrot casserole with rice and cream, a Finnish Christmas table classic.",
-  "description_bn": "পোর্ক্কানালাটিক্কো — ভাত ও ক্রিম দিয়ে মিষ্টি বেক করা গাজরের ক্যাসেরোল, ফিনল্যান্ডের ক্রিসমাসের টেবিলের ক্লাসিক পদ।"
+  "description_bn": "পোর্ক্কানালাটিক্কো — ভাত ও ক্রিম দিয়ে মিষ্টি বেক করা গাজরের ক্যাসেরোল, ফিনল্যান্ডের ক্রিসমাসের টেবিলের ক্লাসিক পদ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poropiirakka",
@@ -3964,7 +4104,11 @@
    "dill"
   ],
   "description": "Poropiirakka — a savoury rye pie filled with sautéed reindeer meat, a Lapland speciality.",
-  "description_bn": "পোরোপিরাক্কা — ভাজা হরিণের মাংস ভরা সুস্বাদু রাইয়ের পাই, ল্যাপল্যান্ডের বিশেষ পদ।"
+  "description_bn": "পোরোপিরাক্কা — ভাজা হরিণের মাংস ভরা সুস্বাদু রাইয়ের পাই, ল্যাপল্যান্ডের বিশেষ পদ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hirvipaisti",
@@ -4073,7 +4217,11 @@
    "lingonberry"
   ],
   "description": "Hirvipaisti — slow-roasted elk with root vegetables and bay leaf, a Finnish forest feast.",
-  "description_bn": "হিরভিপাইস্তি — এলক মাংস মূল সবজি ও তেজপাতা দিয়ে ধীরে রোস্ট করা হয়, ফিনল্যান্ডের বনের ভোজ।"
+  "description_bn": "হিরভিপাইস্তি — এলক মাংস মূল সবজি ও তেজপাতা দিয়ে ধীরে রোস্ট করা হয়, ফিনল্যান্ডের বনের ভোজ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "silakkalaatikko",
@@ -4177,7 +4325,11 @@
    "black-pepper"
   ],
   "description": "Silakkalaatikko — layered herring and potato baked in cream, a homely Finnish casserole.",
-  "description_bn": "সিলাক্কালাটিক্কো — হেরিং ও আলু স্তরে স্তরে সাজিয়ে ক্রিমে বেক করা হয়, ফিনল্যান্ডের ঘরোয়া ক্যাসেরোল।"
+  "description_bn": "সিলাক্কালাটিক্কো — হেরিং ও আলু স্তরে স্তরে সাজিয়ে ক্রিমে বেক করা হয়, ফিনল্যান্ডের ঘরোয়া ক্যাসেরোল।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "silakkapihvit",
@@ -4281,7 +4433,11 @@
    "lemon"
   ],
   "description": "Silakkapihvit — crisp fried Baltic herring patties in rye flour, served with dill and lemon.",
-  "description_bn": "সিলাক্কাপিহভিত — রাইয়ের আটায় মুচমুচে ভাজা বাল্টিক হেরিংয়ের টিকিয়া, ডিল ও লেবুর সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "সিলাক্কাপিহভিত — রাইয়ের আটায় মুচমুচে ভাজা বাল্টিক হেরিংয়ের টিকিয়া, ডিল ও লেবুর সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "janssoninkiusaus",
@@ -4388,7 +4544,11 @@
    "parsley"
   ],
   "description": "Janssoninkiusaus — creamy potato and anchovy casserole, Finland's classic Jansson's Temptation.",
-  "description_bn": "ইয়ানসনিনকিউসাউস — ক্রিমি আলু ও অ্যাঙ্কোভির ক্যাসেরোল, ফিনল্যান্ডের ক্লাসিক ইয়ানসনের টেম্পটেশন।"
+  "description_bn": "ইয়ানসনিনকিউসাউস — ক্রিমি আলু ও অ্যাঙ্কোভির ক্যাসেরোল, ফিনল্যান্ডের ক্লাসিক ইয়ানসনের টেম্পটেশন।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nokkoskeitto",
@@ -4503,7 +4663,11 @@
    "parsley"
   ],
   "description": "Spring nettle soup with potato and cream, topped with a boiled egg, a Finnish forager's classic.",
-  "description_bn": "বসন্তের বিছুটি শাকের স্যুপ আলু ও ক্রিম দিয়ে তৈরি, সেদ্ধ ডিম দিয়ে সাজানো হয়, ফিনল্যান্ডের বুনো খাবার সংগ্রাহকদের ক্লাসিক পদ।"
+  "description_bn": "বসন্তের বিছুটি শাকের স্যুপ আলু ও ক্রিম দিয়ে তৈরি, সেদ্ধ ডিম দিয়ে সাজানো হয়, ফিনল্যান্ডের বুনো খাবার সংগ্রাহকদের ক্লাসিক পদ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "letut",
@@ -4612,7 +4776,11 @@
    "cream"
   ],
   "description": "Thin Finnish pancakes fried golden in butter, rolled with jam or fresh berries.",
-  "description_bn": "মাখনে সোনালি করে ভাজা পাতলা ফিনিশ প্যানকেক, জ্যাম বা তাজা বেরি দিয়ে মুড়িয়ে খাওয়া হয়।"
+  "description_bn": "মাখনে সোনালি করে ভাজা পাতলা ফিনিশ প্যানকেক, জ্যাম বা তাজা বেরি দিয়ে মুড়িয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tippaleipa",
@@ -4718,7 +4886,11 @@
    "vanilla-bean"
   ],
   "description": "Crisp funnel cake drizzled into hot oil and dusted with sugar, the May Day treat of Finland.",
-  "description_bn": "গরম তেলে ঢেলে মুচমুচে করে ভাজা ফানেল কেক, চিনি ছিটিয়ে পরিবেশন করা হয়, ফিনল্যান্ডের মে দিবসের মিষ্টি।"
+  "description_bn": "গরম তেলে ঢেলে মুচমুচে করে ভাজা ফানেল কেক, চিনি ছিটিয়ে পরিবেশন করা হয়, ফিনল্যান্ডের মে দিবসের মিষ্টি।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "puolukkapiirakka",
@@ -4828,7 +5000,11 @@
    "daruchini"
   ],
   "description": "Tart lingonberry pie in a buttery crust, a beloved Finnish coffee-table cake.",
-  "description_bn": "মাখনের খাস্তা আবরণে টক লিঙ্গনবেরি পাই, ফিনল্যান্ডের প্রিয় কফি টেবিলের কেক।"
+  "description_bn": "মাখনের খাস্তা আবরণে টক লিঙ্গনবেরি পাই, ফিনল্যান্ডের প্রিয় কফি টেবিলের কেক।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "riisipuuro",
@@ -4934,7 +5110,11 @@
    "kishmish"
   ],
   "description": "Creamy rice porridge with butter, sugar and cinnamon, the traditional Finnish Christmas porridge.",
-  "description_bn": "মাখন, চিনি ও দারচিনি দিয়ে তৈরি ক্রিমি চালের পোরিজ, ফিনল্যান্ডের ঐতিহ্যবাহী বড়দিনের পোরিজ।"
+  "description_bn": "মাখন, চিনি ও দারচিনি দিয়ে তৈরি ক্রিমি চালের পোরিজ, ফিনল্যান্ডের ঐতিহ্যবাহী বড়দিনের পোরিজ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kalakeitto",
@@ -5047,7 +5227,11 @@
    "black-pepper"
   ],
   "description": "Milky Finnish fish soup with potato, onion and dill, the everyday soup of Finland's lake country.",
-  "description_bn": "আলু, পেঁয়াজ ও ডিল দিয়ে তৈরি দুধের ফিনিশ মাছের স্যুপ, ফিনল্যান্ডের হ্রদ অঞ্চলের প্রতিদিনের স্যুপ।"
+  "description_bn": "আলু, পেঁয়াজ ও ডিল দিয়ে তৈরি দুধের ফিনিশ মাছের স্যুপ, ফিনল্যান্ডের হ্রদ অঞ্চলের প্রতিদিনের স্যুপ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "paistetut-muikut",
@@ -5152,7 +5336,11 @@
    "parsley"
   ],
   "description": "Tiny vendace floured in rye and fried crisp in butter, eaten whole with lemon and dill.",
-  "description_bn": "ছোট ভেন্ডেস মাছ রাইয়ের আটায় মাখিয়ে মাখনে মুচমুচে করে ভাজা হয়, লেবু ও ডিলের সঙ্গে আস্ত খাওয়া হয়।"
+  "description_bn": "ছোট ভেন্ডেস মাছ রাইয়ের আটায় মাখিয়ে মাখনে মুচমুচে করে ভাজা হয়, লেবু ও ডিলের সঙ্গে আস্ত খাওয়া হয়।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "savulohi",
@@ -5255,7 +5443,11 @@
    "bay-leaf"
   ],
   "description": "Salmon hot-smoked until silky and fragrant, served cold with dill, lemon and rye bread.",
-  "description_bn": "স্যামন মাছ ধোঁয়া দিয়ে নরম ও সুগন্ধি করে রান্না করা হয়, ঠান্ডা করে ডিল, লেবু ও রাই রুটির সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "স্যামন মাছ ধোঁয়া দিয়ে নরম ও সুগন্ধি করে রান্না করা হয়, ঠান্ডা করে ডিল, লেবু ও রাই রুটির সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lohilaatikko",
@@ -5366,7 +5558,11 @@
    "breadcrumbs"
   ],
   "description": "Salmon and potato baked in a creamy dill sauce, a comforting Finnish oven casserole.",
-  "description_bn": "স্যামন ও আলু ক্রিমি ডিলের সসে বেক করা হয়, ফিনল্যান্ডের আরামদায়ক ওভেন ক্যাসেরোল।"
+  "description_bn": "স্যামন ও আলু ক্রিমি ডিলের সসে বেক করা হয়, ফিনল্যান্ডের আরামদায়ক ওভেন ক্যাসেরোল।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kaalikaaryleet",
@@ -5477,7 +5673,11 @@
    "lingonberry"
   ],
   "description": "Cabbage leaves stuffed with minced beef and rice, baked in butter until tender and golden.",
-  "description_bn": "বাঁধাকপির পাতায় গরুর কিমা ও ভাত ভরে মাখনে সোনালি ও নরম হওয়া পর্যন্ত বেক করা হয়।"
+  "description_bn": "বাঁধাকপির পাতায় গরুর কিমা ও ভাত ভরে মাখনে সোনালি ও নরম হওয়া পর্যন্ত বেক করা হয়।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pannukakku",
@@ -5585,7 +5785,11 @@
    "lemon"
   ],
   "description": "Oven-baked pancake, puffed and golden, served with jam and cream — a Finnish family dessert.",
-  "description_bn": "ওভেনে বেক করা ফোলা সোনালি প্যানকেক, জ্যাম ও ক্রিম দিয়ে পরিবেশন — ফিনল্যান্ডের পারিবারিক মিষ্টি।"
+  "description_bn": "ওভেনে বেক করা ফোলা সোনালি প্যানকেক, জ্যাম ও ক্রিম দিয়ে পরিবেশন — ফিনল্যান্ডের পারিবারিক মিষ্টি।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "makaronilaatikko",
@@ -5693,7 +5897,11 @@
    "breadcrumbs"
   ],
   "description": "Baked macaroni casserole with minced beef, egg and milk — Finland’s everyday oven dish.",
-  "description_bn": "কিমা করা গরুর মাংস, ডিম ও দুধ দিয়ে বেক করা ম্যাকারনি ক্যাসেরোল — ফিনল্যান্ডের প্রতিদিনের ওভেনের পদ।"
+  "description_bn": "কিমা করা গরুর মাংস, ডিম ও দুধ দিয়ে বেক করা ম্যাকারনি ক্যাসেরোল — ফিনল্যান্ডের প্রতিদিনের ওভেনের পদ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "graavilohi",
@@ -5796,7 +6004,11 @@
    "piyaj"
   ],
   "description": "Salmon cured in salt, sugar and dill until silky — a Finnish festive starter.",
-  "description_bn": "লবণ, চিনি ও ডিলে নরম করে কিউর করা স্যামন — ফিনল্যান্ডের উৎসবের স্টার্টার।"
+  "description_bn": "লবণ, চিনি ও ডিলে নরম করে কিউর করা স্যামন — ফিনল্যান্ডের উৎসবের স্টার্টার।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mammi",
@@ -5898,7 +6110,11 @@
    "orange-zest"
   ],
   "description": "Dark rye pudding sweetened and baked for Easter, served cold with cream — a Finnish tradition.",
-  "description_bn": "ইস্টারের জন্য মিষ্টি করে বেক করা গাঢ় রাইয়ের পুডিং, ঠান্ডা করে ক্রিম দিয়ে পরিবেশন — ফিনল্যান্ডের ঐতিহ্য।"
+  "description_bn": "ইস্টারের জন্য মিষ্টি করে বেক করা গাঢ় রাইয়ের পুডিং, ঠান্ডা করে ক্রিম দিয়ে পরিবেশন — ফিনল্যান্ডের ঐতিহ্য।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mustikkakeitto",
@@ -6004,7 +6220,11 @@
    "milk"
   ],
   "description": "A sweet blueberry soup, served warm or chilled with milk.",
-  "description_bn": "মিষ্টি ব্লুবেরির স্যুপ, দুধ দিয়ে গরম বা ঠান্ডা পরিবেশন।"
+  "description_bn": "মিষ্টি ব্লুবেরির স্যুপ, দুধ দিয়ে গরম বা ঠান্ডা পরিবেশন।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sienikeitto",
@@ -6118,7 +6338,11 @@
    "gajor"
   ],
   "description": "A creamy mushroom soup with potato and dill.",
-  "description_bn": "আলু ও ডিল দিয়ে মাশরুমের ক্রিমি স্যুপ।"
+  "description_bn": "আলু ও ডিল দিয়ে মাশরুমের ক্রিমি স্যুপ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lihakeitto",
@@ -6235,7 +6459,11 @@
    "butter"
   ],
   "description": "A clear Finnish beef soup with root vegetables.",
-  "description_bn": "মূল সবজি দিয়ে ফিনল্যান্ডের পরিষ্কার গরুর মাংসের স্যুপ।"
+  "description_bn": "মূল সবজি দিয়ে ফিনল্যান্ডের পরিষ্কার গরুর মাংসের স্যুপ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kaalilaatikko",
@@ -6347,7 +6575,11 @@
    "dhonepata"
   ],
   "description": "A baked cabbage casserole with minced beef and rice.",
-  "description_bn": "গরুর কিমা ও ভাত দিয়ে সেঁকা বাঁধাকপির ক্যাসেরোল।"
+  "description_bn": "গরুর কিমা ও ভাত দিয়ে সেঁকা বাঁধাকপির ক্যাসেরোল।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rosolli",
@@ -6459,7 +6691,11 @@
    "dill"
   ],
   "description": "A colourful beetroot and potato salad with pickled cucumber.",
-  "description_bn": "আচার শসা দিয়ে রঙিন বিটরুট ও আলুর সালাদ।"
+  "description_bn": "আচার শসা দিয়ে রঙিন বিটরুট ও আলুর সালাদ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rieska",
@@ -6568,7 +6804,11 @@
    "milk"
   ],
   "description": "A soft barley flatbread, baked in the oven and eaten warm with butter.",
-  "description_bn": "নরম বার্লির রুটি, ওভেনে সেঁকে মাখন দিয়ে গরম খাওয়া হয়।"
+  "description_bn": "নরম বার্লির রুটি, ওভেনে সেঁকে মাখন দিয়ে গরম খাওয়া হয়।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sara-finland",
@@ -6680,7 +6920,11 @@
    "bay-leaf"
   ],
   "description": "Lamb and potato baked slowly in a wooden trough — an old Finnish feast dish.",
-  "description_bn": "কাঠের পাত্রে ধীরে সেঁকা ভেড়ার মাংস ও আলু — ফিনল্যান্ডের পুরনো ভোজের পদ।"
+  "description_bn": "কাঠের পাত্রে ধীরে সেঁকা ভেড়ার মাংস ও আলু — ফিনল্যান্ডের পুরনো ভোজের পদ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "leipajuusto",
@@ -6788,7 +7032,11 @@
    "almond"
   ],
   "description": "Finnish squeaky baked cheese served with cloudberry jam, the leipäjuusto.",
-  "description_bn": "ক্লাউডবেরি জ্যামের সাথে পরিবেশন করা ফিনল্যান্ডের বেক করা পনির, লেইপাইউস্তো।"
+  "description_bn": "ক্লাউডবেরি জ্যামের সাথে পরিবেশন করা ফিনল্যান্ডের বেক করা পনির, লেইপাইউস্তো।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mustikkapiirakka",
@@ -6898,7 +7146,11 @@
    "lemon"
   ],
   "description": "Finnish blueberry pie with a rye crust, the mustikkapiirakka.",
-  "description_bn": "রাইয়ের খোসায় ফিনল্যান্ডের ব্লুবেরি পাই, মুস্তিক্কাপিরাক্কা।"
+  "description_bn": "রাইয়ের খোসায় ফিনল্যান্ডের ব্লুবেরি পাই, মুস্তিক্কাপিরাক্কা।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vispipuuro",
@@ -7004,7 +7256,11 @@
    "lemon"
   ],
   "description": "Finnish whipped lingonberry porridge, the airy pink vispipuuro.",
-  "description_bn": "ফিনল্যান্ডের ফেটানো লিঙ্গনবেরি পোরিজ, হালকা গোলাপি ভিসপিপুরো।"
+  "description_bn": "ফিনল্যান্ডের ফেটানো লিঙ্গনবেরি পোরিজ, হালকা গোলাপি ভিসপিপুরো।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hernekeitto",
@@ -7116,7 +7372,11 @@
    "rye-bread"
   ],
   "description": "Finnish pea soup with beef, the Thursday hernekeitto — halal version.",
-  "description_bn": "গরুর মাংস দিয়ে ফিনল্যান্ডের মটরশুঁটির স্যুপ, বৃহস্পতিবারের হেরনেকেইত্তো — হালাল সংস্করণ।"
+  "description_bn": "গরুর মাংস দিয়ে ফিনল্যান্ডের মটরশুঁটির স্যুপ, বৃহস্পতিবারের হেরনেকেইত্তো — হালাল সংস্করণ।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lihapullat",
@@ -7228,7 +7488,11 @@
    "parsley"
   ],
   "description": "Finnish beef meatballs in creamy sauce, the lihapullat.",
-  "description_bn": "ক্রিমযুক্ত সসে ফিনল্যান্ডের গরুর মাংসের মিটবল, লিহাপুল্লাত।"
+  "description_bn": "ক্রিমযুক্ত সসে ফিনল্যান্ডের গরুর মাংসের মিটবল, লিহাপুল্লাত।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "runebergintorttu",
@@ -7343,7 +7607,11 @@
    "cream"
   ],
   "description": "Finnish almond-and-jam cake for Runeberg Day, the Runebergintorttu.",
-  "description_bn": "রুনেবের্গ দিবসের জন্য ফিনল্যান্ডের বাদাম-জ্যামের কেক, রুনেবের্গিনতোর্ত্তু।"
+  "description_bn": "রুনেবের্গ দিবসের জন্য ফিনল্যান্ডের বাদাম-জ্যামের কেক, রুনেবের্গিনতোর্ত্তু।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pulla",
@@ -7457,7 +7725,11 @@
    "vanilla-bean"
   ],
   "description": "Finnish sweet cardamom bread, the pulla — braided and sugared.",
-  "description_bn": "ফিনল্যান্ডের মিষ্টি এলাচের রুটি, পুল্লা — বিনুনি করা ও চিনি দেওয়া।"
+  "description_bn": "ফিনল্যান্ডের মিষ্টি এলাচের রুটি, পুল্লা — বিনুনি করা ও চিনি দেওয়া।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kalakukko-halal",
@@ -7568,7 +7840,11 @@
    "dill"
   ],
   "description": "Finnish rye fish pie from Savonia, fish and potato baked inside rye crust — the halal version, with fish only.",
-  "description_bn": "ফিনল্যান্ডের সাভোনিয়ার রাই মাছের পাই, রাইয়ের খোলসে মাছ ও আলু বেক করা — হালাল সংস্করণ, শুধু মাছ দিয়ে।"
+  "description_bn": "ফিনল্যান্ডের সাভোনিয়ার রাই মাছের পাই, রাইয়ের খোলসে মাছ ও আলু বেক করা — হালাল সংস্করণ, শুধু মাছ দিয়ে।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "karjalanpaisti-halal",
@@ -7684,7 +7960,11 @@
    "parsley"
   ],
   "description": "Finnish Karelian stew of beef and lamb with root vegetables — the halal version, without pork.",
-  "description_bn": "ফিনল্যান্ডের কারেলিয়ান স্টু, গরু ও ভেড়ার মাংস, মূল সবজি দিয়ে — হালাল সংস্করণ, শুয়োরের মাংস ছাড়া।"
+  "description_bn": "ফিনল্যান্ডের কারেলিয়ান স্টু, গরু ও ভেড়ার মাংস, মূল সবজি দিয়ে — হালাল সংস্করণ, শুয়োরের মাংস ছাড়া।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "baked-feta-pasta",
@@ -7790,7 +8070,11 @@
    "chilli-powder"
   ],
   "description": "Pasta tossed with a whole block of feta baked with cherry tomatoes and basil.",
-  "description_bn": "চেরি টমেটো ও বেসিলসহ বেক করা পুরো ফেটা পনিরের সঙ্গে মেশানো পাস্তা।"
+  "description_bn": "চেরি টমেটো ও বেসিলসহ বেক করা পুরো ফেটা পনিরের সঙ্গে মেশানো পাস্তা।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poronkaristys",
@@ -7906,7 +8190,11 @@
    "dill"
   ],
   "description": "Sautéed reindeer in butter, served with mashed potato and lingonberries.",
-  "description_bn": "মাখনে ভাজা হরিণের মাংস, আলুর ভর্তা ও লিঙ্গনবেরি দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "মাখনে ভাজা হরিণের মাংস, আলুর ভর্তা ও লিঙ্গনবেরি দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "korvapuusti",
@@ -8019,7 +8307,11 @@
    "icing-sugar"
   ],
   "description": "Finnish cinnamon rolls, pinched in the middle like a slipped ear.",
-  "description_bn": "ফিনিশ দারুচিনির রোল, মাঝখানে চাপ দিয়ে কানের মতো আকৃতি দেওয়া হয়।"
+  "description_bn": "ফিনিশ দারুচিনির রোল, মাঝখানে চাপ দিয়ে কানের মতো আকৃতি দেওয়া হয়।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "karjalanpiirakka",
@@ -8072,7 +8364,7 @@
    "শুরু থেকে শেষ পর্যন্ত পুরো রেসিপিটি একবার পড়ুন, তারপর সব উপকরণ মেপে ছোট বাটিতে চুলার পাশে সাজিয়ে রাখুন৤ এতে পরে গরম কড়াইয়ের সামনে তাড়াহুড়ো করতে হবে না৤",
    "সাবান দিয়ে হাত ধুয়ে নিন৤ উপকরণের তালিকা অনুযায়ী সবজি ছুলে, ধুয়ে, কেটে নিন৤ কাঁচা মাংস বা মাছের জন্য আলাদা কাটার বোর্ড ব্যবহার করুন, আর কাঁচা মাংস বা মাছ ধরার পর হাত ও ছুরি আবার ধুয়ে নিন৤",
    "প্রয়োজনীয় কড়াই বা হাঁড়ি, কাঠের চামচ, ধারালো ছুরি, কাটার বোর্ড ও পরিবেশনের প্লেট সাজিয়ে রাখুন৤ পাশে একটি পরিষ্কার তোয়ালে রাখুন, আর ভাজাভাজির কাজ হলে তেল ছিটকালে ঢাকনা দেওয়ার জন্য ঢাকনাটি হাতের কাছে রাখুন৤",
-   "ওভেন 180°C (350°F)-এ অন্তত 10 মিনিট গরম করুন এবং বেকিং পাত্র বা ট্রেতে মাখন বা তেল হালকা করে মাখান৤ ফিলো পেস্ট্রি ব্যবহার করলে কাজ করার সময় ভেজা তোয়ালে দিয়ে ঢেকে রাখুন, নইলে কয়েক মিনিটেই শুকিয়ে ফেটে যাবে৤",
+   "ওভেন 180°সে (350°ফা)-এ অন্তত 10 মিনিট গরম করুন এবং বেকিং পাত্র বা ট্রেতে মাখন বা তেল হালকা করে মাখান৤ ফিলো পেস্ট্রি ব্যবহার করলে কাজ করার সময় ভেজা তোয়ালে দিয়ে ঢেকে রাখুন, নইলে কয়েক মিনিটেই শুকিয়ে ফেটে যাবে৤",
    "পুর তৈরি করুন: বাটিতে চিজ, ডিম ও ভেষজ ভালো করে মেশান৤ পালং বা অন্য শাক ব্যবহার করলে আগে ভালো করে চেপে পানি বের করে নিন — ভেজা পুর ভেতর থেকে পেস্ট্রি নরম করে দেয়৤",
    "একটি পেস্ট্রির শিট বিছিয়ে গলানো মাখন বা তেল হালকা করে মাখান৤ আরও দুই-তিনটি শিট একইভাবে মাখিয়ে পরপর সাজান৤ দ্রুত কিন্তু আলতোভাবে কাজ করুন — তাড়াহুড়ো করলে ফিলো সহজে ছিঁড়ে যায়৤",
    "এক কিনারা বা মাঝখান বরাবর পুর দিন, চারদিকে প্রায় 2 সেন্টিমিটার খালি জায়গা রেখে৤ পুরের উপর পেস্ট্রি ভাঁজ করে আঙুল বা কাঁটাচামচ দিয়ে কিনারাগুলো শক্ত করে চেপে দিন, যাতে ওভেনে পুর বেরিয়ে না আসে৤",
@@ -8125,7 +8417,11 @@
    "lobon-mota"
   ],
   "description": "Karelian pasty — rye crust with rice porridge, topped with egg butter.",
-  "description_bn": "কারেলিয়ান পেস্ট্রি — রাইয়ের আবরণে ভাতের পোরিজ, উপরে ডিম-মাখন।"
+  "description_bn": "কারেলিয়ান পেস্ট্রি — রাইয়ের আবরণে ভাতের পোরিজ, উপরে ডিম-মাখন।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lohikeitto",
@@ -8236,7 +8532,11 @@
    "black-pepper"
   ],
   "description": "Creamy Finnish salmon soup with potato, leek and dill.",
-  "description_bn": "ক্রিমি ফিনিশ স্যামন স্যুপ আলু, লিক ও ডিল দিয়ে।"
+  "description_bn": "ক্রিমি ফিনিশ স্যামন স্যুপ আলু, লিক ও ডিল দিয়ে।",
+  "cuisines": [
+   "Finland"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "finnish-karelian-pasty",
@@ -8347,10 +8647,12 @@
   "optional": [
    "butter"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Finnish Karelian Pasty is a Snacks & Street Food dish from Finland.",
+  "description_bn": "ফিনিশ কারেলিয়ান পেস্টি রেসিপি — Finland এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Finland"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8457,10 +8759,12 @@
    "lingonberry-jam"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Finnish Rice Porridge is a Rice & Biryani dish from Finland.",
+  "description_bn": "ফিনিশ রাইস পোরিজ রেসিপি — Finland এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Finland"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8581,10 +8885,12 @@
    "halal-vegetarian-rennet-cheese",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Finnish Chicken Macaroni Casserole is a Noodles & Pasta dish from Finland.",
+  "description_bn": "ফিনিশ চিকেন ম্যাকারনি ক্যাসেরোল রেসিপি — Finland এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Finland"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8705,10 +9011,12 @@
    "black-pepper",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Finnish Chicken Curry is a Curry dish from Finland.",
+  "description_bn": "ফিনিশ চিকেন কারি রেসিপি — Finland এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Finland"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8825,10 +9133,12 @@
    "dim",
    "chives"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Finnish Karjalanpiirakka is a Vegetarian dish from Finland.",
+  "description_bn": "ফিনিশ কারজালানপিরাক্কা রেসিপি — Finland এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Finland"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8940,10 +9250,12 @@
   "optional": [
    "pudina"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Finnish Lingonberry Juice is a Drinks dish from Finland.",
+  "description_bn": "ফিনিশ লিংগনবেরি জুস রেসিপি — Finland এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Finland"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9054,17 +9366,19 @@
    "mach-stock",
    "cream",
    "butter",
-   "tejpata"
+   "bay-leaf"
   ],
   "optional": [
    "lobon-chikon",
    "white-pepper",
    "dill"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Finnish Lohikeitto is a Fish & Seafood dish from Finland.",
+  "description_bn": "ফিনিশ লোহিকেইত্তো রেসিপি — Finland এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Finland"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9183,10 +9497,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Finnish Salmon Rice is a Rice & Biryani dish from Finland.",
+  "description_bn": "ফিনিশ স্যামন ভাতের রেসিপি — Finland এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Finland"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9262,30 +9578,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 4520,
-   "protein": 196,
-   "carbs": 500,
-   "fat": 260,
-   "fiber_g": 58.8,
-   "sugar_g": 59.3,
-   "sodium_mg": 3191,
-   "saturated_fat_g": 56.5,
-   "vitamin_a_mcg": 345.4,
-   "vitamin_c_mg": 247.7,
-   "vitamin_d_mcg": 4.1,
-   "vitamin_e_mg": 13.5,
-   "vitamin_k_mcg": 451.1,
-   "vitamin_b1_mg": 2.0,
-   "vitamin_b6_mg": 6.5,
-   "vitamin_b12_mcg": 49.2,
-   "folate_mcg": 334.6,
-   "iron_mg": 46.4,
-   "calcium_mg": 815.7,
-   "potassium_mg": 8347.9,
-   "magnesium_mg": 694.6,
-   "zinc_mg": 55.1
+   "kcal": 4398.7,
+   "protein": 199.1,
+   "carbs": 522.6,
+   "fat": 233.2,
+   "fiber_g": 56.4,
+   "sugar_g": 57.8,
+   "sodium_mg": 3108,
+   "saturated_fat_g": 54.1,
+   "vitamin_a_mcg": 335.0,
+   "vitamin_c_mg": 241.2,
+   "vitamin_d_mcg": 4.0,
+   "vitamin_e_mg": 13.1,
+   "vitamin_k_mcg": 436.2,
+   "vitamin_b1_mg": 1.9,
+   "vitamin_b6_mg": 6.3,
+   "vitamin_b12_mcg": 48.0,
+   "folate_mcg": 324.4,
+   "iron_mg": 44.7,
+   "calcium_mg": 780.5,
+   "potassium_mg": 8096.3,
+   "magnesium_mg": 668.1,
+   "zinc_mg": 53.6
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "halal-beef",
@@ -9294,7 +9610,7 @@
    "gajor",
    "alu",
    "allspice-berries",
-   "tejpata",
+   "bay-leaf",
    "lobon-chikon"
   ],
   "optional": [
@@ -9303,10 +9619,12 @@
    "vegetable-oil",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Finnish Karjalanpaisti Stew is a Curry dish from Finland.",
+  "description_bn": "ফিনিশ কারিয়ালানপাইস্তি স্টু রেসিপি — Finland এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Finland"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9424,10 +9742,12 @@
    "nutmeg",
    "breadcrumbs"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Finnish Carrot Casserole is a Vegetarian dish from Finland.",
+  "description_bn": "ফিনিশ গাজরের ক্যাসেরোল রেসিপি — Finland এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Finland"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9461,7 +9781,6 @@
    "Put the blueberries and water in a large saucepan and bring to a boil. Keep the heat low so the liquid bubbles gently, not hard, and stir now and then so nothing sticks to the bottom of the pot.",
    "Check the pot after 5 minutes: the liquid should bubble gently at the edges, not boil hard, and if it is boiling hard, turn the heat down to low at once.",
    "Lower the heat and simmer for 10 minutes, until the berries burst and the liquid turns deep purple. Keep the heat low so the liquid bubbles gently, not hard, and stir now and then so nothing sticks to the bottom of the pot.",
-   "Check the pot after 5 minutes: the liquid should bubble gently at the edges, not boil hard, and if it is boiling hard, turn the heat down to low at once.",
    "Strain the juice through a fine sieve, pressing the berries gently to get all the juice out. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
    "Look, smell and taste as you go: the food should look golden or soft, smell warm and fresh, and if it smells sharp or burnt, turn the heat down to low at once.",
    "Stir in the sugar while the juice is still warm, then add the lemon juice. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
@@ -9475,7 +9794,6 @@
    "ব্লুবেরি ও পানি একটি বড় সসপ্যানে নিয়ে ফুটতে দিন৤ আঁচ কম রাখুন, যাতে তরলটি জোরে নয়, হালকাভাবে ফোটে, এবং মাঝে মাঝে নাড়ুন, যাতে কিছু পাতিলের তলায় লেগে না যায়৤",
    "৫ মিনিট পর পাতিলটি দেখে নিন: তরলটি কিনারায় হালকাভাবে ফুটতে হবে, জোরে নয়, এবং জোরে ফুটলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤",
    "আঁচ কমিয়ে ১০ মিনিট ধীরে ফোটান, যতক্ষণ না বেরিগুলো ফেটে যায় ও পানীয়টি গাঢ় বেগুনি হয়৤ আঁচ কম রাখুন, যাতে তরলটি জোরে নয়, হালকাভাবে ফোটে, এবং মাঝে মাঝে নাড়ুন, যাতে কিছু পাতিলের তলায় লেগে না যায়৤",
-   "৫ মিনিট পর পাতিলটি দেখে নিন: তরলটি কিনারায় হালকাভাবে ফুটতে হবে, জোরে নয়, এবং জোরে ফুটলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤",
    "মিহি ছাঁকনি দিয়ে রস ছেঁকে নিন এবং বেরিগুলো হালকা করে চেপে সব রস বের করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
    "দেখুন, গন্ধ শুঁকুন ও স্বাদ দেখে এগিয়ে যান: খাবারটি সোনালি বা নরম দেখাতে হবে, গন্ধ উষ্ণ ও তাজা হতে হবে, এবং তীব্র বা পোড়া গন্ধ পেলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤",
    "রস গরম থাকতেই চিনি মেশান, তারপর লেবুর রস দিন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
@@ -9526,10 +9844,12 @@
    "ice"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Finnish Blueberry Juice is a Drinks dish from Finland.",
+  "description_bn": "ফিনিশ ব্লুবেরি জুস রেসিপি — Finland এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Finland"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9637,10 +9957,12 @@
    "fruit-compote"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Finnish Riisipuuro is a Rice & Biryani dish from Finland.",
+  "description_bn": "ফিনিশ রিসিপুরো রেসিপি — Finland এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Finland"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9762,10 +10084,12 @@
    "black-pepper",
    "lebur-rosh"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Finnish Mushroom and Barley Soup is a Vegetarian dish from Finland.",
+  "description_bn": "ফিনিশ মাশরুম ও বার্লির স্যুপ রেসিপি — Finland এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Finland"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9870,10 +10194,12 @@
    "modhu"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Finnish Rieska Barley Bread is a Bread & Roti dish from Finland.",
+  "description_bn": "ফিনীয় রিয়েস্কা বার্লি রুটি রেসিপি — Finland এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Finland"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9988,10 +10314,12 @@
    "raspberry-jam",
    "apel-rosh"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Finnish Runeberg Torte is a Desserts & Sweets dish from Finland.",
+  "description_bn": "ফিনিশ রুনেবার্গ টর্ট রেসিপি — Finland এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Finland"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10098,12 +10426,14 @@
    "butter"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Finnish Loimulohi Salmon is a BBQ & Grill dish from Finland.",
+  "description_bn": "ফিনিশ লোইমুলোহি স্যামন রেসিপি — Finland এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [
    "4 wooden pegs or small nails, to fix the fish to the board"
   ],
-  "cuisines": [],
+  "cuisines": [
+   "Finland"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10210,10 +10540,12 @@
    "modhu"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Finnish Rieska is a Bread & Roti dish from Finland.",
+  "description_bn": "ফিনিশ রিয়েস্কা রেসিপি — Finland এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Finland"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10321,10 +10653,12 @@
    "egg-butter"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Finnish Karelian Pies is a Snacks & Street Food dish from Finland.",
+  "description_bn": "ফিনিশ কারেলিয়ান পাই রেসিপি — Finland এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Finland"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10432,10 +10766,12 @@
    "vanilla-essence"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Finnish Blueberry Pie is a Desserts & Sweets dish from Finland.",
+  "description_bn": "ফিনিশ ব্লুবেরি পাই রেসিপি — Finland এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Finland"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10556,10 +10892,12 @@
    "mustard",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Finnish Rosolli is a Salad & Sides dish from Finland.",
+  "description_bn": "ফিনিশ রোসোলি রেসিপি — Finland এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Finland"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10680,10 +11018,12 @@
    "ketchup",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Finnish Macaroni Casserole is a Noodles & Pasta dish from Finland.",
+  "description_bn": "ফিনিশ ম্যাকারনি ক্যাসেরোল রেসিপি — Finland এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Finland"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10791,10 +11131,12 @@
    "egg-butter"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Karelian Pies is a Snacks & Street Food dish from Finland.",
+  "description_bn": "কারেলিয়ান পাই রেসিপি — Finland এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Finland"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10831,17 +11173,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Carrot, Potato, Onion and Sobji Stock (Vegetable Stock) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Carrot, Potato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Carrot, Potato, Sobji Stock (Vegetable Stock) and Cream and stir to mix everything together.",
+   "Add Carrot, Potato, Vegetable Stock and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গাজর, আলু, পেঁয়াজ ও সবজির স্টক ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গাজর, আলু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম ও মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "গাজর, আলু, সবজির স্টক ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10853,7 +11195,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 487.7,
    "protein": 7.2,
@@ -10895,7 +11237,10 @@
   "description": "Porkkanakeitto — creamy Finnish carrot and potato soup.",
   "description_bn": "পোরক্কানাকেইত্তো — গাজর ও আলুর ক্রিমি ফিনিশ স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "tomaattikeitto",
@@ -10931,17 +11276,17 @@
    "চিকন চিনি"
   ],
   "steps_en": [
-   "Wash and prepare Tomato, Onion and Sobji Stock (Vegetable Stock) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Butter in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Tomato, Sobji Stock (Vegetable Stock) and Cream and stir to mix everything together.",
+   "Add Tomato, Vegetable Stock and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Parsley and Chini Chikon (Fine Sugar) near the end so they stay fresh.",
+   "Stir in Parsley and Fine Sugar near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "টমেটো, পেঁয়াজ ও সবজির স্টক ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম ও মাখন গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "টমেটো, সবজির স্টক ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10953,7 +11298,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 417.1,
    "protein": 4.7,
@@ -10995,7 +11340,10 @@
   "description": "Tomaattikeitto — smooth Finnish tomato soup with cream.",
   "description_bn": "টোমাট্টিকেইত্তো — ক্রিম দিয়ে রান্না মসৃণ ফিনিশ টমেটোর স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "pinaattikeitto",
@@ -11031,17 +11379,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Spinach, Potato, Onion and Sobji Stock (Vegetable Stock) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Spinach, Potato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Spinach, Potato, Sobji Stock (Vegetable Stock) and Cream and stir to mix everything together.",
+   "Add Spinach, Potato, Vegetable Stock and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Nutmeg and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "পালং শাক, আলু, পেঁয়াজ ও সবজির স্টক ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পালং শাক, আলু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম ও মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "পালং শাক, আলু, সবজির স্টক ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11053,7 +11401,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 476.6,
    "protein": 9.1,
@@ -11095,7 +11443,10 @@
   "description": "Pinaattikeitto — creamy Finnish spinach and potato soup.",
   "description_bn": "পিনাট্টিকেইত্তো — পালং শাক ও আলুর ক্রিমি ফিনিশ স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "parsakaalikeitto",
@@ -11131,17 +11482,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Broccoli, Potato, Onion and Sobji Stock (Vegetable Stock) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Broccoli, Potato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream, Butter and Cheddar Cheese in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Broccoli, Potato, Sobji Stock (Vegetable Stock) and Cream and stir to mix everything together.",
+   "Add Broccoli, Potato, Vegetable Stock and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cheddar Cheese and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ব্রকলি, আলু, পেঁয়াজ ও সবজির স্টক ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ব্রকলি, আলু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম, মাখন ও চেডার পনির গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ব্রকলি, আলু, সবজির স্টক ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11153,7 +11504,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 897.1,
    "protein": 33.1,
@@ -11195,7 +11546,10 @@
   "description": "Parsakaalikeitto — creamy Finnish broccoli and potato soup.",
   "description_bn": "পারসাকালিকেইত্তো — ব্রকলি ও আলুর ক্রিমি ফিনিশ স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "tomaattisalaatti",
@@ -11229,7 +11583,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Tomato, Onion, Cucumber and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato, Onion and Cucumber — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
    "Add Tomato and Cucumber and stir to mix everything together.",
@@ -11239,7 +11593,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "টমেটো, পেঁয়াজ, শসা ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো, পেঁয়াজ ও শসা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "টমেটো ও শসা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11251,7 +11605,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 270.2,
    "protein": 3.9,
@@ -11292,7 +11646,10 @@
   "description": "Tomaattisalaatti — fresh Finnish tomato salad with onion and dill.",
   "description_bn": "টোমাট্টিসালাট্টি — পেঁয়াজ ও ডিল দিয়ে তৈরি তাজা ফিনিশ টমেটোর সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "porkkanasalaatti",
@@ -11326,16 +11683,16 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Carrot, Lemon, Chini Chikon (Fine Sugar) and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Carrot and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Canola Oil in a large pot over medium heat.",
-   "Add Carrot, Lemon and Chini Chikon (Fine Sugar) and stir to mix everything together.",
+   "Add Carrot, Lemon and Fine Sugar and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Apple and Parsley near the end so they stay fresh.",
    "Sprinkle over Dill and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গাজর, লেবু, চিকন চিনি ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গাজর ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্যানোলা তেল গরম করুন।",
    "গাজর, লেবু ও চিকন চিনি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -11346,7 +11703,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 306.1,
    "protein": 2.4,
@@ -11387,7 +11744,10 @@
   "description": "Porkkanasalaatti — Finnish grated carrot salad with lemon and dill.",
   "description_bn": "পোরক্কানাসালাট্টি — লেবু ও ডিল দিয়ে তৈরি ফিনিশ গাজরের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "perunamuusi",
@@ -11423,7 +11783,7 @@
   "steps_en": [
    "Wash and prepare Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Milk and Cream in a large pot over medium heat.",
-   "Add Lobon Chikon (Fine Salt) and Black Pepper and stir until fragrant.",
+   "Add Fine Salt and Black Pepper and stir until fragrant.",
    "Add Potato, Milk and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Cream near the end so they stay fresh.",
@@ -11443,7 +11803,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 462.7,
    "protein": 8.2,
@@ -11484,7 +11844,10 @@
   "description": "Perunamuusi — creamy Finnish mashed potatoes with butter and milk.",
   "description_bn": "পেরুনামুসি — মাখন ও দুধ দিয়ে তৈরি ক্রিমি ফিনিশ আলুর ভর্তা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "paistettu-turska",
@@ -11520,17 +11883,17 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Cod, Lemon, Parsley and Moida (Refined Flour) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cod and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Black Pepper and stir until fragrant.",
-   "Add Cod, Lemon and Moida (Refined Flour) and stir to mix everything together.",
+   "Add Cod, Lemon and Refined Flour and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Potato and Dill near the end so they stay fresh.",
    "Sprinkle over Parsley and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কড মাছ, লেবু, পার্সলে ও ময়দা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কড মাছ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কড মাছ, লেবু ও ময়দা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11542,7 +11905,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1101.5,
    "protein": 52.0,
@@ -11584,7 +11947,10 @@
   "description": "Paistettu Turska — Finnish fried cod with lemon and parsley.",
   "description_bn": "পাইস্তেত্তু তুরস্কা — লেবু ও পার্সলে দিয়ে ভাজা ফিনিশ কড মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "uuni-kana",
@@ -11642,7 +12008,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 634.0,
    "protein": 67.6,
@@ -11684,7 +12050,10 @@
   "description": "Uuni Kana — Finnish baked chicken with lemon, garlic and thyme.",
   "description_bn": "উউনি কানা — লেবু, রসুন ও থাইম দিয়ে সেঁকা ফিনিশ মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "uuni-peruna",
@@ -11722,7 +12091,7 @@
   "steps_en": [
    "Wash and prepare Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
-   "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Lobon Chikon (Fine Salt) and stir until fragrant.",
+   "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Fine Salt and stir until fragrant.",
    "Add Potato and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Thyme near the end so they stay fresh.",
@@ -11742,7 +12111,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 422.1,
    "protein": 5.9,
@@ -11784,7 +12153,10 @@
   "description": "Uuni Peruna — Finnish baked potato with garlic, cream and butter.",
   "description_bn": "উউনি পেরুনা — রসুন, ক্রিম ও মাখন দিয়ে সেঁকা ফিনিশ আলু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "lohi-kermakastikkeessa",
@@ -11822,7 +12194,7 @@
    "সাদা গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Salmon, Dill and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Salmon and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Butter in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often.",
    "Add Salmon, Lemon and Cream and stir to mix everything together.",
@@ -11832,7 +12204,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "স্যামন মাছ, ডিল ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্যামন মাছ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম ও মাখন গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "স্যামন মাছ, লেবু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11844,7 +12216,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 741.8,
    "protein": 43.8,
@@ -11887,7 +12259,10 @@
   "description": "Salmon in a creamy dill sauce with lemon and butter.",
   "description_bn": "লেবু ও মাখনের সঙ্গে ক্রিমি ডিল সসে স্যামন মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "turska-kermakastikkeessa",
@@ -11925,7 +12300,7 @@
    "সাদা গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Cod, Dill and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cod and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Butter in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often.",
    "Add Cod, Lemon and Cream and stir to mix everything together.",
@@ -11935,7 +12310,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কড মাছ, ডিল ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কড মাছ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম ও মাখন গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "কড মাছ, লেবু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11947,7 +12322,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 448.8,
    "protein": 30.6,
@@ -11990,7 +12365,10 @@
   "description": "Cod in a creamy dill sauce with lemon and butter.",
   "description_bn": "লেবু ও মাখনের সঙ্গে ক্রিমি ডিল সসে কড মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "hirvi-kermakastikkeessa",
@@ -12028,10 +12406,10 @@
    "মাখন"
   ],
   "steps_en": [
-   "Wash and prepare Venison (Deer), Mushroom and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Venison, Mushroom and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Butter in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Venison (Deer), Mushroom and Cream and stir to mix everything together.",
+   "Add Venison, Mushroom and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Thyme, Juniper Berries and Butter near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12050,7 +12428,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 621.0,
    "protein": 54.3,
@@ -12093,7 +12471,10 @@
   "description": "Moose in a creamy mushroom sauce with onion.",
   "description_bn": "পেঁয়াজের সঙ্গে ক্রিমি মাশরুম সসে হরিণের মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "kana-kermakastikkeessa",
@@ -12153,7 +12534,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 708.3,
    "protein": 70.5,
@@ -12196,7 +12577,10 @@
   "description": "Chicken in a creamy mushroom sauce with onion.",
   "description_bn": "পেঁয়াজের সঙ্গে ক্রিমি মাশরুম সসে মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "perunalaatikko",
@@ -12256,7 +12640,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1093.6,
    "protein": 50.4,
@@ -12299,7 +12683,10 @@
   "description": "Baked potato casserole with milk, egg and cheese.",
   "description_bn": "দুধ, ডিম ও পনিরের সঙ্গে বেক করা আলুর ক্যাসেরোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "bataattilaatikko",
@@ -12337,7 +12724,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Sweet Potato, Egg and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sweet Potato and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Butter in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
    "Add Sweet Potato, Egg, Sugar and Milk and stir to mix everything together.",
@@ -12347,7 +12734,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মিষ্টি আলু, ডিম ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মিষ্টি আলু ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মিষ্টি আলু, ডিম, চিনি ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12359,7 +12746,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 707.7,
    "protein": 25.8,
@@ -12402,7 +12789,10 @@
   "description": "Baked sweet potato casserole with cinnamon and sugar.",
   "description_bn": "দারুচিনি ও চিনির সঙ্গে বেক করা মিষ্টি আলুর ক্যাসেরোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "puolukkakeitto",
@@ -12436,7 +12826,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Lingonberry, Sugar, Water and Corn Flour — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lingonberry — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
    "Add Lingonberry, Sugar, Water and Corn Flour and stir to mix everything together.",
@@ -12446,7 +12836,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "লিঙ্গনবেরি, চিনি, পানি ও কর্ন ফ্লাওয়ার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লিঙ্গনবেরি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "লিঙ্গনবেরি, চিনি, পানি ও কর্ন ফ্লাওয়ার দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12458,7 +12848,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 483.5,
    "protein": 8.2,
@@ -12499,7 +12889,10 @@
   "description": "Sweet lingonberry soup with cinnamon, served warm or cold.",
   "description_bn": "দারুচিনির সঙ্গে মিষ্টি লিঙ্গনবেরির স্যুপ, গরম বা ঠান্ডা পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "omenakeitto",
@@ -12535,7 +12928,7 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Apple, Sugar, Water and Corn Flour — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Apple — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
    "Add Apple, Sugar, Water, Corn Flour and Cream and stir to mix everything together.",
@@ -12545,7 +12938,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আপেল, চিনি, পানি ও কর্ন ফ্লাওয়ার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আপেল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আপেল, চিনি, পানি, কর্ন ফ্লাওয়ার ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12557,7 +12950,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 655.5,
    "protein": 9.2,
@@ -12599,7 +12992,10 @@
   "description": "Sweet apple soup with cinnamon, a Finnish dessert soup.",
   "description_bn": "দারুচিনির সঙ্গে মিষ্টি আপেলের স্যুপ, ফিনল্যান্ডের মিষ্টি স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "mansikkakeitto",
@@ -12633,7 +13029,7 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Strawberry, Sugar, Water, Corn Flour and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Strawberry — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Strawberry, Sugar, Water, Corn Flour, Vanilla Bean and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -12642,7 +13038,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "স্ট্রবেরি, চিনি, পানি, কর্ন ফ্লাওয়ার ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্ট্রবেরি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "স্ট্রবেরি, চিনি, পানি, কর্ন ফ্লাওয়ার, ভ্যানিলা বিন ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -12653,7 +13049,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 630.6,
    "protein": 9.6,
@@ -12694,7 +13090,10 @@
   "description": "Sweet strawberry soup with vanilla, a Finnish dessert soup.",
   "description_bn": "ভ্যানিলার সঙ্গে মিষ্টি স্ট্রবেরির স্যুপ, ফিনল্যান্ডের মিষ্টি স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "vadelmakiisseli",
@@ -12728,7 +13127,7 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Raspberry, Sugar, Water, Corn Flour and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Raspberry — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Raspberry, Sugar, Water, Corn Flour, Vanilla Bean and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -12737,7 +13136,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "রাস্পবেরি, চিনি, পানি, কর্ন ফ্লাওয়ার ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "রাস্পবেরি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "রাস্পবেরি, চিনি, পানি, কর্ন ফ্লাওয়ার, ভ্যানিলা বিন ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -12748,7 +13147,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 650.6,
    "protein": 10.1,
@@ -12789,7 +13188,10 @@
   "description": "Thick raspberry kissel with vanilla, served with cream.",
   "description_bn": "ভ্যানিলার সঙ্গে ঘন রাস্পবেরির কিসেল, ক্রিমের সঙ্গে পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "silakka-pihvit-juustolla",
@@ -12823,7 +13225,7 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Herring, Breadcrumbs, Egg and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Herring, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cheddar Cheese in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Herring, Breadcrumbs and Egg and stir to mix everything together.",
@@ -12833,7 +13235,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "হেরিং মাছ, ব্রেডক্রাম্ব, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "হেরিং মাছ, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে চেডার পনির গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "হেরিং মাছ, ব্রেডক্রাম্ব ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12845,7 +13247,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1040.3,
    "protein": 71.3,
@@ -12886,7 +13288,10 @@
   "description": "Herring patties with melted cheese inside.",
   "description_bn": "ভেতরে গলানো পনির দিয়ে হেরিং মাছের প্যাটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "turska-pihvit",
@@ -12922,7 +13327,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Cod, Breadcrumbs, Egg and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cod, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Cod, Breadcrumbs and Egg and stir to mix everything together.",
@@ -12932,7 +13337,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কড মাছ, ব্রেডক্রাম্ব, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কড মাছ, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কড মাছ, ব্রেডক্রাম্ব ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12944,7 +13349,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 645.4,
    "protein": 48.9,
@@ -12986,7 +13391,10 @@
   "description": "Crisp cod patties with onion.",
   "description_bn": "পেঁয়াজ দিয়ে মচমচে কড মাছের প্যাটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "lohi-pihvit",
@@ -13022,7 +13430,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Salmon, Breadcrumbs, Egg and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Salmon, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Salmon, Breadcrumbs and Egg and stir to mix everything together.",
@@ -13032,7 +13440,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "স্যামন মাছ, ব্রেডক্রাম্ব, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্যামন মাছ, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "স্যামন মাছ, ব্রেডক্রাম্ব ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13044,7 +13452,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 938.4,
    "protein": 62.0,
@@ -13086,7 +13494,10 @@
   "description": "Crisp salmon patties with onion.",
   "description_bn": "পেঁয়াজ দিয়ে মচমচে স্যামন মাছের প্যাটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "sieni-salaatti",
@@ -13120,7 +13531,7 @@
    "আলু"
   ],
   "steps_en": [
-   "Wash and prepare Mushroom, Onion, Dill and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mushroom, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Mushroom, Lemon and Cream and stir to mix everything together.",
@@ -13130,7 +13541,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মাশরুম, পেঁয়াজ, ডিল ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মাশরুম, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মাশরুম, লেবু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13142,7 +13553,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 382.3,
    "protein": 11.3,
@@ -13183,7 +13594,10 @@
   "description": "Mushroom salad with onion, cream and dill.",
   "description_bn": "পেঁয়াজ, ক্রিম ও ডিল দিয়ে মাশরুমের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "kaali-salaatti",
@@ -13217,7 +13631,7 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Cabbage, Carrot, Onion, Lemon and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cabbage, Carrot, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Cabbage, Carrot, Lemon and Sugar and stir to mix everything together.",
@@ -13227,7 +13641,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "বাঁধাকপি, গাজর, পেঁয়াজ, লেবু ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বাঁধাকপি, গাজর, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বাঁধাকপি, গাজর, লেবু ও চিনি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13239,7 +13653,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 181.0,
    "protein": 5.1,
@@ -13280,7 +13694,10 @@
   "description": "Crisp cabbage and carrot salad with lemon.",
   "description_bn": "লেবু দিয়ে মচমচে বাঁধাকপি ও গাজরের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "puolukka-kiisseli",
@@ -13312,7 +13729,7 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Lingonberry, Sugar, Lemon, Water and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lingonberry and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Lingonberry, Sugar, Lemon, Water, Vanilla Bean and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -13321,7 +13738,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "লিঙ্গনবেরি, চিনি, লেবু, পানি ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লিঙ্গনবেরি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "লিঙ্গনবেরি, চিনি, লেবু, পানি, ভ্যানিলা বিন ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13332,7 +13749,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 287.6,
    "protein": 2.7,
@@ -13372,7 +13789,10 @@
   "description": "Sweet-tart lingonberry kissel.",
   "description_bn": "মিষ্টি-টক লিংগনবেরির কিসেল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "lakka-kiisseli",
@@ -13404,7 +13824,7 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Cloudberry, Sugar, Lemon, Water and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cloudberry and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Cloudberry, Sugar, Lemon, Water, Vanilla Bean and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -13413,7 +13833,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ক্লাউডবেরি, চিনি, লেবু, পানি ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ক্লাউডবেরি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "ক্লাউডবেরি, চিনি, লেবু, পানি, ভ্যানিলা বিন ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13424,7 +13844,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 289.6,
    "protein": 3.0,
@@ -13464,7 +13884,10 @@
   "description": "Golden cloudberry kissel.",
   "description_bn": "সোনালি ক্লাউডবেরির কিসেল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "tyrni-kiisseli",
@@ -13496,7 +13919,7 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Sea Buckthorn, Sugar, Lemon, Water and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sea Buckthorn and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Sea Buckthorn, Sugar, Lemon, Water, Vanilla Bean and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -13505,7 +13928,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "সি বাকথর্ন, চিনি, লেবু, পানি ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সি বাকথর্ন ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "সি বাকথর্ন, চিনি, লেবু, পানি, ভ্যানিলা বিন ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13516,7 +13939,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 319.6,
    "protein": 3.5,
@@ -13556,7 +13979,10 @@
   "description": "Bright sea buckthorn kissel.",
   "description_bn": "উজ্জ্বল সি বাকথর্নের কিসেল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "ruis-puuro",
@@ -13592,7 +14018,7 @@
    "Heat Milk, Butter and Cream in a large pot over medium heat.",
    "Add Rye, Sugar, Milk and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Kishmish (Raisins) near the end so it stays fresh.",
+   "Stir in Raisins near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -13608,7 +14034,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1107.0,
    "protein": 26.0,
@@ -13648,7 +14074,10 @@
   "description": "Slow-cooked rye porridge with butter and sugar.",
   "description_bn": "মাখন ও চিনি দিয়ে ধীরে রান্না করা রাইয়ের হালুয়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "peruna-lettu",
@@ -13682,17 +14111,17 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Egg, Moida (Refined Flour) and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Potato, Egg, Moida (Refined Flour) and Cream and stir to mix everything together.",
+   "Add Potato, Egg, Refined Flour and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cream near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, ডিম, ময়দা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, ডিম, ময়দা ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13704,7 +14133,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1321.1,
    "protein": 39.4,
@@ -13745,7 +14174,10 @@
   "description": "Golden potato pancakes with onion.",
   "description_bn": "পেঁয়াজ দিয়ে সোনালি আলুর প্যানকেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "lihapiirakka",
@@ -13783,17 +14215,17 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Beef Mince (Keema), Atap Rice, Egg and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince, Atap Rice, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Moida (Refined Flour), Beef Mince (Keema), Atap Rice and Egg and stir to mix everything together.",
+   "Add Refined Flour, Beef Mince, Atap Rice and Egg and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper, Parsley and Tomato near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, গরুর কিমা, আতপ চাল, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা, আতপ চাল, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ময়দা, গরুর কিমা, আতপ চাল ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13805,7 +14237,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 2099.7,
    "protein": 78.1,
@@ -13848,7 +14280,10 @@
   "description": "Golden deep-fried pastry filled with seasoned minced beef and rice.",
   "description_bn": "মসলাদার কিমা গরুর মাংস ও ভাত ভরা সোনালি ভাজা পেস্ট্রি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "jauhelihakastike",
@@ -13886,10 +14321,10 @@
    "মাশরুম"
   ],
   "steps_en": [
-   "Wash and prepare Beef Mince (Keema), Onion, Carrot and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince, Onion, Carrot and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Beef Mince (Keema), Carrot, Tomato and Cream and stir to mix everything together.",
+   "Add Beef Mince, Carrot, Tomato and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Garlic, Parsley and Mushroom near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -13908,7 +14343,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 648.0,
    "protein": 38.0,
@@ -13951,7 +14386,10 @@
   "description": "Savoury minced beef sauce with vegetables, served over mashed potatoes or pasta.",
   "description_bn": "সবজি দিয়ে সুস্বাদু কিমা গরুর মাংসের ঝোল, ম্যাশড আলু বা পাস্তার সঙ্গে পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "haukikeitto",
@@ -13989,7 +14427,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Pike, Potato, Leek and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pike, Potato and Leek — cut them into even pieces so they cook at the same speed.",
    "Heat Cream, Milk and Butter in a large pot over medium heat.",
    "Add Leek and cook until soft and fragrant, stirring often.",
    "Add Pike, Potato, Cream and Milk and stir to mix everything together.",
@@ -13999,7 +14437,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "পাইক মাছ, আলু, লিক ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পাইক মাছ, আলু ও লিক ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম, দুধ ও মাখন গরম করুন।",
    "লিক দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "পাইক মাছ, আলু, ক্রিম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14011,7 +14449,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 697.4,
    "protein": 39.6,
@@ -14054,7 +14492,10 @@
   "description": "Creamy pike soup with potato and leek, a traditional Finnish fish soup.",
   "description_bn": "আলু ও লিক দিয়ে ক্রিমি পাইক মাছের স্যুপ, ঐতিহ্যবাহী ফিনিশ মাছের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "paistettu-ahven",
@@ -14090,7 +14531,7 @@
    "টক ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Rye Flour, Lemon and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Sour Cream in a large pot over medium heat.",
    "Add Black Pepper and stir until fragrant.",
    "Add Rye Flour, Lemon and Sour Cream and stir to mix everything together.",
@@ -14100,7 +14541,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "রাইয়ের আটা, লেবু ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও টক ক্রিম গরম করুন।",
    "গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "রাইয়ের আটা, লেবু ও টক ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14112,7 +14553,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 792.5,
    "protein": 17.6,
@@ -14154,7 +14595,10 @@
   "description": "Perch fillets fried golden in rye flour with butter and dill.",
   "description_bn": "রাইয়ের আটায় মাখন ও ডিল দিয়ে সোনালি করে ভাজা পার্চ মাছের ফিলে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "etikkasilakka",
@@ -14192,17 +14636,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Herring, Vinegar, Onion and Caster Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Herring and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Onion and cook until soft and fragrant, stirring often, then add Bay Leaf and Allspice (Ground) and stir until fragrant.",
+   "Add Onion and cook until soft and fragrant, stirring often, then add Bay Leaf and Allspice and stir until fragrant.",
    "Add Herring, Vinegar and Caster Sugar and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Dill, Mustard (Prepared) and Black Pepper near the end so they stay fresh.",
+   "Stir in Dill, Mustard and Black Pepper near the end so they stay fresh.",
    "Squeeze over Vinegar just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "হেরিং মাছ, ভিনেগার, পেঁয়াজ ও ক্যাস্টার সুগার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "হেরিং মাছ ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর তেজপাতা ও অলস্পাইস দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "হেরিং মাছ, ভিনেগার ও ক্যাস্টার সুগার দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14214,7 +14658,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 517.0,
    "protein": 29.7,
@@ -14257,7 +14701,10 @@
   "description": "Baltic herring pickled in sweet spiced vinegar with onion, a Finnish classic.",
   "description_bn": "মিষ্টি মসলাদার ভিনেগারে পেঁয়াজ দিয়ে আচার করা বাল্টিক হেরিং, ফিনিশ ক্লাসিক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "tonnikalapasta",
@@ -14295,7 +14742,7 @@
    "মোজারেলা"
   ],
   "steps_en": [
-   "Wash and prepare Tuna, Spaghetti, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tuna, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Mozzarella in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Tuna, Spaghetti, Tomato and Cream and stir to mix everything together.",
@@ -14305,7 +14752,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "টুনা মাছ, স্প্যাগেটি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টুনা মাছ, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম ও মোজারেলা গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "টুনা মাছ, স্প্যাগেটি, টমেটো ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14317,7 +14764,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1209.2,
    "protein": 86.6,
@@ -14360,7 +14807,10 @@
   "description": "Creamy tuna pasta with tomato and garlic, a quick Finnish weeknight dinner.",
   "description_bn": "টমেটো ও রসুন দিয়ে ক্রিমি টুনা পাস্তা, দ্রুত ফিনিশ সপ্তাহের রাতের খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "sienipiirakka",
@@ -14398,17 +14848,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Mushroom, Egg and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mushroom, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream, Butter and Mozzarella in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Moida (Refined Flour), Mushroom, Egg and Cream and stir to mix everything together.",
+   "Add Refined Flour, Mushroom, Egg and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley, Mozzarella and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, মাশরুম, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মাশরুম, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম, মাখন ও মোজারেলা গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ময়দা, মাশরুম, ডিম ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14420,7 +14870,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1541.2,
    "protein": 63.6,
@@ -14463,7 +14913,10 @@
   "description": "Buttery pastry pie filled with creamy mushrooms and egg custard.",
   "description_bn": "ক্রিমি মাশরুম ও ডিমের কাস্টার্ড ভরা মাখনযুক্ত পেস্ট্রি পাই।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "porkkanakakku",
@@ -14501,17 +14954,17 @@
    "আইসিং সুগার"
   ],
   "steps_en": [
-   "Wash and prepare Carrot, Moida (Refined Flour), Caster Sugar and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Carrot and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream Cheese in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Carrot, Moida (Refined Flour), Caster Sugar, Egg and Cream Cheese and stir to mix everything together.",
+   "Add Carrot, Refined Flour, Caster Sugar, Egg and Cream Cheese and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cream Cheese, Walnut and Icing Sugar near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গাজর, ময়দা, ক্যাস্টার সুগার ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গাজর ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম চিজ গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গাজর, ময়দা, ক্যাস্টার সুগার, ডিম ও ক্রিম চিজ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14523,7 +14976,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1826.5,
    "protein": 45.2,
@@ -14566,7 +15019,10 @@
   "description": "Moist spiced carrot cake with cream cheese frosting, a Finnish coffee table favourite.",
   "description_bn": "ক্রিম চিজের ফ্রস্টিংসহ নরম মসলাদার গাজরের কেক, ফিনিশ কফি টেবিলের প্রিয় খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "puolukkapuuro",
@@ -14600,16 +15056,16 @@
    "আইসিং সুগার"
   ],
   "steps_en": [
-   "Wash and prepare Lingonberry, Semolina (Suji) and Caster Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lingonberry — cut them into even pieces so they cook at the same speed.",
    "Heat Milk, Butter and Cream in a large pot over medium heat.",
-   "Add Lingonberry, Semolina (Suji), Caster Sugar, Milk and Cream and stir to mix everything together.",
+   "Add Lingonberry, Semolina, Caster Sugar, Milk and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cream and Icing Sugar near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "লিঙ্গনবেরি, সুজি ও ক্যাস্টার সুগার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লিঙ্গনবেরি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ, মাখন ও ক্রিম গরম করুন।",
    "লিঙ্গনবেরি, সুজি, ক্যাস্টার সুগার, দুধ ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14620,7 +15076,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1000.4,
    "protein": 18.1,
@@ -14661,7 +15117,10 @@
   "description": "Tart lingonberries whipped into semolina porridge, served with milk.",
   "description_bn": "সুজির পোরিজে টক লিঙ্গনবেরি মিশিয়ে দুধের সঙ্গে পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "laskiaispulla",
@@ -14703,16 +15162,16 @@
    "স্ট্রবেরি"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Egg, Caster Sugar, Yeast and Almond — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Milk, Butter and Cream in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Egg, Caster Sugar, Yeast, Almond, Milk and Cream and stir to mix everything together.",
+   "Add Refined Flour, Egg, Caster Sugar, Yeast, Almond, Milk and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Icing Sugar, Raspberry and Strawberry near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, ডিম, ক্যাস্টার সুগার, ইস্ট ও কাঠবাদাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ, মাখন ও ক্রিম গরম করুন।",
    "ময়দা, ডিম, ক্যাস্টার সুগার, ইস্ট, কাঠবাদাম, দুধ ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14723,7 +15182,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1747.3,
    "protein": 48.6,
@@ -14768,7 +15227,10 @@
   "description": "Sweet cardamom bun filled with almond paste and whipped cream for Shrove Tuesday.",
   "description_bn": "শ্রোভ মঙ্গলবারের জন্য বাদামের পেস্ট ও ফেটানো ক্রিম ভরা মিষ্টি এলাচের বান।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "lohi-foliossa-finland",
@@ -14804,7 +15266,7 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Salmon, Lemon, Dill and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Salmon, Lemon and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
    "Add Spanish Yellow Onion and cook until soft and fragrant, stirring often, then add White Pepper and stir until fragrant.",
    "Add Salmon, Lemon and Cream and stir to mix everything together.",
@@ -14814,7 +15276,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "স্যামন মাছ, লেবু, ডিল ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্যামন মাছ, লেবু ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর সাদা গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "স্যামন মাছ, লেবু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14826,7 +15288,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 799.3,
    "protein": 44.6,
@@ -14868,7 +15330,10 @@
   "description": "Salmon baked in foil with butter, lemon and dill.",
   "description_bn": "মাখন, লেবু ও ডিল দিয়ে ফয়েলে বেক করা স্যামন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "lohi-grillissa-finland",
@@ -14904,7 +15369,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Salmon, Lemon and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Salmon and Lemon — cut them into even pieces so they cook at the same speed.",
    "Rub Salmon and Lemon all over with Black Pepper and Garlic.",
    "Brush the grill pan with Olive Oil and heat it over medium-high heat.",
    "Grill Salmon and Lemon until cooked through and lightly charred at the edges, turning once.",
@@ -14913,7 +15378,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "স্যামন মাছ, লেবু ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্যামন মাছ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "স্যামন মাছ ও লেবু-এর গায়ে গোলমরিচ ও রসুন ভালো করে মাখুন।",
    "গ্রিল প্যানে জলপাই তেল মাখিয়ে মাঝারি-বেশি আঁচে গরম করুন।",
    "স্যামন মাছ ও লেবু গ্রিল করুন, একবার উল্টে, যতক্ষণ না ভালোভাবে রান্না হয় ও কিনারায় হালকা পোড়া দাগ পড়ে।",
@@ -14924,7 +15389,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 665.1,
    "protein": 43.4,
@@ -14966,7 +15431,10 @@
   "description": "Grilled salmon with lemon, dill and garlic.",
   "description_bn": "লেবু, ডিল ও রসুন দিয়ে গ্রিল করা স্যামন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "silakka-uunissa-finland",
@@ -15002,7 +15470,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Herring, Rye Flour, Dill and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Herring and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Black Pepper and stir until fragrant.",
    "Add Herring, Rye Flour and Lemon and stir to mix everything together.",
@@ -15012,7 +15480,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "হেরিং মাছ, রাইয়ের আটা, ডিল ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "হেরিং মাছ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "হেরিং মাছ, রাইয়ের আটা ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15024,7 +15492,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 761.0,
    "protein": 40.3,
@@ -15066,7 +15534,10 @@
   "description": "Oven-baked herring with rye flour, dill and lemon.",
   "description_bn": "রাইয়ের ময়দা, ডিল ও লেবু দিয়ে ওভেনে বেক করা হেরিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "ahven-keitto-finland",
@@ -15102,7 +15573,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Yellow Perch, Potato, Spanish Yellow Onion and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Yellow Perch, Potato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Spanish Yellow Onion and cook until soft and fragrant, stirring often, then add Bay Leaf and stir until fragrant.",
    "Add Yellow Perch, Potato and Cream and stir to mix everything together.",
@@ -15112,7 +15583,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "হলুদ পার্চ, আলু, স্প্যানিশ হলুদ পেঁয়াজ ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "হলুদ পার্চ, আলু ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর তেজপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "হলুদ পার্চ, আলু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15124,7 +15595,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 490.6,
    "protein": 35.8,
@@ -15166,7 +15637,10 @@
   "description": "Creamy perch soup with potatoes, onion and dill.",
   "description_bn": "আলু, পেঁয়াজ ও ডিল দিয়ে তৈরি ক্রিমি পার্চ মাছের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "hauki-uunissa-finland",
@@ -15202,7 +15676,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Pike, Lemon, Dill and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pike, Lemon and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
    "Add Spanish Yellow Onion and cook until soft and fragrant, stirring often.",
    "Add Pike, Lemon and Cream and stir to mix everything together.",
@@ -15212,7 +15686,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "পাইক মাছ, লেবু, ডিল ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পাইক মাছ, লেবু ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "পাইক মাছ, লেবু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15224,7 +15698,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 477.0,
    "protein": 33.0,
@@ -15266,7 +15740,10 @@
   "description": "Oven-baked pike with butter, lemon and dill cream.",
   "description_bn": "মাখন, লেবু ও ডিল ক্রিম দিয়ে ওভেনে বেক করা পাইক মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "ravut-voissa-finland",
@@ -15302,7 +15779,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Crayfish, Dill and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Crayfish and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Crayfish and Lemon and stir to mix everything together.",
@@ -15312,7 +15789,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ক্রেফিশ, ডিল ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ক্রেফিশ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ক্রেফিশ ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15324,7 +15801,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 516.9,
    "protein": 33.0,
@@ -15366,7 +15843,10 @@
   "description": "Crayfish sauteed in garlic butter with dill and lemon.",
   "description_bn": "রসুন মাখন, ডিল ও লেবুতে ভাজা ক্রেফিশ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "kana-pihvit-finland",
@@ -15402,17 +15882,17 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Moida (Refined Flour), Egg and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Egg and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
    "Add Black Pepper and stir until fragrant.",
-   "Add Chicken, Moida (Refined Flour), Egg, Lemon and Cream and stir to mix everything together.",
+   "Add Chicken, Refined Flour, Egg, Lemon and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Cream near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, ময়দা, ডিম ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, ডিম ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, ময়দা, ডিম, লেবু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15424,7 +15904,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1513.7,
    "protein": 98.2,
@@ -15466,7 +15946,10 @@
   "description": "Crisp breaded chicken cutlets with lemon and butter.",
   "description_bn": "লেবু ও মাখন দিয়ে তৈরি মুচমুচে মুরগির কাটলেট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "hirvi-pihvit-finland",
@@ -15502,17 +15985,17 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Venison (Deer), Moida (Refined Flour) and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Venison and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Venison (Deer), Moida (Refined Flour), Egg and Cream and stir to mix everything together.",
+   "Add Venison, Refined Flour, Egg and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Cream near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "হরিণের মাংস, ময়দা ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "হরিণের মাংস ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "হরিণের মাংস, ময়দা, ডিম ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15524,7 +16007,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1424.1,
    "protein": 82.1,
@@ -15566,7 +16049,10 @@
   "description": "Crisp breaded venison cutlets with garlic and butter.",
   "description_bn": "রসুন ও মাখন দিয়ে তৈরি মুচমুচে হরিণের মাংসের কাটলেট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "puolukka-kook-finland",
@@ -15602,16 +16088,16 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Lingonberry, Moida (Refined Flour), Sugar, Egg and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lingonberry and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
-   "Add Lingonberry, Moida (Refined Flour), Sugar, Egg, Baking Powder and Cream and stir to mix everything together.",
+   "Add Lingonberry, Refined Flour, Sugar, Egg, Baking Powder and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean and Cream near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "লিঙ্গনবেরি, ময়দা, চিনি, ডিম ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লিঙ্গনবেরি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "লিঙ্গনবেরি, ময়দা, চিনি, ডিম, বেকিং পাউডার ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15622,7 +16108,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1266.3,
    "protein": 35.8,
@@ -15664,7 +16150,10 @@
   "description": "Tart lingonberry cake with a buttery crumb.",
   "description_bn": "মাখনের খাস্তা স্তরে তৈরি টক লিঙ্গনবেরির কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "mustikka-kook-finland",
@@ -15700,16 +16189,16 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Blueberry, Moida (Refined Flour), Sugar, Egg and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Blueberry and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
-   "Add Blueberry, Moida (Refined Flour), Sugar, Egg, Baking Powder and Cream and stir to mix everything together.",
+   "Add Blueberry, Refined Flour, Sugar, Egg, Baking Powder and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean and Cream near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ব্লুবেরি, ময়দা, চিনি, ডিম ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ব্লুবেরি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "ব্লুবেরি, ময়দা, চিনি, ডিম, বেকিং পাউডার ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15720,7 +16209,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1273.3,
    "protein": 35.8,
@@ -15762,7 +16251,10 @@
   "description": "Sweet blueberry cake with a buttery crumb.",
   "description_bn": "মাখনের খাস্তা স্তরে তৈরি মিষ্টি ব্লুবেরির কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "lanttukeitto-finland",
@@ -15824,7 +16316,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 624.5,
    "protein": 12.6,
@@ -15868,7 +16360,10 @@
   "description": "Finnish swede soup with potato, carrot and leek, finished with cream and butter.",
   "description_bn": "আলু, গাজর ও লিক দিয়ে তৈরি ফিনিশ রুটাবাগা সুপ, ক্রিম ও মাখন দিয়ে শেষ করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "linssikeitto-finland",
@@ -15932,7 +16427,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 958.2,
    "protein": 43.4,
@@ -15977,7 +16472,10 @@
   "description": "Finnish lentil soup with carrot, onion, garlic and tomato, seasoned with bay leaf.",
   "description_bn": "গাজর, পেঁয়াজ, রসুন ও টমেটো দিয়ে তৈরি ফিনিশ মসুর ডালের সুপ, তেজপাতায় মসলা দেওয়া হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "muikkupihvit-finland",
@@ -16017,7 +16515,7 @@
    "আলু"
   ],
   "steps_en": [
-   "Wash and prepare Whitebait, Egg, Rye Flour and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Whitebait and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Milk in a large pot over medium heat.",
    "Add Black Pepper and stir until fragrant.",
    "Add Whitebait, Egg, Rye Flour and Milk and stir to mix everything together.",
@@ -16027,7 +16525,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "হোয়াইটবেইট, ডিম, রাইয়ের আটা ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "হোয়াইটবেইট ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও দুধ গরম করুন।",
    "গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "হোয়াইটবেইট, ডিম, রাইয়ের আটা ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16039,7 +16537,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 915.5,
    "protein": 48.4,
@@ -16083,7 +16581,10 @@
   "description": "Finnish vendace patties of small lake fish, egg and rye flour, fried golden in butter.",
   "description_bn": "ডিম ও রাই ময়দা দিয়ে মাখনে সোনালি করে ভাজা ফিনিশ ছোট হ্রদের মাছের প্যাটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "hauki-kermakastikkeessa-finland",
@@ -16123,7 +16624,7 @@
    "আলু"
   ],
   "steps_en": [
-   "Wash and prepare Pike, Dill and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pike and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Cream, Butter and Milk in a large pot over medium heat.",
    "Add Black Pepper and stir until fragrant.",
    "Add Pike, Lemon, Cream and Milk and stir to mix everything together.",
@@ -16133,7 +16634,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "পাইক মাছ, ডিল ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পাইক মাছ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম, মাখন ও দুধ গরম করুন।",
    "গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "পাইক মাছ, লেবু, ক্রিম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16145,7 +16646,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 653.5,
    "protein": 39.2,
@@ -16189,7 +16690,10 @@
   "description": "Finnish pike in cream sauce with butter, dill and lemon.",
   "description_bn": "মাখন, ডিল ও লেবু দিয়ে ক্রিম সসে রান্না করা ফিনিশ পাইক মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "sienilaatikko-finland",
@@ -16229,10 +16733,10 @@
    "দুধ"
   ],
   "steps_en": [
-   "Wash and prepare Mushroom, Basmati Rice (General), Egg and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mushroom, Basmati Rice, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream, Butter and Milk in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Mushroom, Basmati Rice (General), Egg, Cream and Milk and stir to mix everything together.",
+   "Add Mushroom, Basmati Rice, Egg, Cream and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley, Dill and Milk near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -16251,7 +16755,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1299.5,
    "protein": 38.3,
@@ -16295,7 +16799,10 @@
   "description": "Finnish mushroom and rice casserole baked with cream, egg and onion.",
   "description_bn": "ক্রিম, ডিম ও পেঁয়াজ দিয়ে বেক করা ফিনিশ মাশরুম ও চালের ক্যাসেরোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "perunagratiini-finland",
@@ -16335,7 +16842,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Potato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Cream, Milk and Butter in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Nutmeg and stir until fragrant.",
    "Add Potato, Cream and Milk and stir to mix everything together.",
@@ -16345,7 +16852,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম, দুধ ও মাখন গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও জায়ফল দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, ক্রিম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16357,7 +16864,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 506.9,
    "protein": 9.9,
@@ -16401,7 +16908,10 @@
   "description": "Finnish potato gratin of thinly sliced potatoes baked in cream with garlic and nutmeg.",
   "description_bn": "রসুন ও জায়ফল দিয়ে ক্রিমে বেক করা পাতলা করে কাটা আলুর ফিনিশ গ্রাতিন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "omenapiirakka-finland",
@@ -16441,17 +16951,17 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Apple, Moida (Refined Flour), Sugar and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Apple and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Milk and Cream in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Apple, Moida (Refined Flour), Sugar, Egg, Milk and Cream and stir to mix everything together.",
+   "Add Apple, Refined Flour, Sugar, Egg, Milk and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon, Baking Powder and Cream near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "আপেল, ময়দা, চিনি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আপেল ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, দুধ ও ক্রিম গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আপেল, ময়দা, চিনি, ডিম, দুধ ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16463,7 +16973,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1334.3,
    "protein": 39.3,
@@ -16507,7 +17017,10 @@
   "description": "Finnish apple pie of buttery pastry filled with cinnamon-spiced apples.",
   "description_bn": "দারচিনি মেশানো আপেলের পুর ভরে মাখনের পেস্ট্রিতে তৈরি ফিনিশ আপেল পাই।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "mustikkakiisseli-finland",
@@ -16541,7 +17054,7 @@
    "ক্লাউডবেরি"
   ],
   "steps_en": [
-   "Wash and prepare Blueberry, Sugar, Potato Starch, Water and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Blueberry and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Blueberry, Sugar, Potato Starch, Water and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -16550,7 +17063,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ব্লুবেরি, চিনি, আলুর স্টার্চ, পানি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ব্লুবেরি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "ব্লুবেরি, চিনি, আলুর স্টার্চ, পানি ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -16561,7 +17074,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 551.2,
    "protein": 3.2,
@@ -16602,7 +17115,10 @@
   "description": "Finnish blueberry kissel thickened with potato starch and sweetened with sugar.",
   "description_bn": "আলুর স্টার্চ দিয়ে ঘন ও চিনি দিয়ে মিষ্টি করা ফিনিশ ব্লুবেরি কিসেল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "tonnikalasalaatti-finland",
@@ -16642,17 +17158,17 @@
    "সরষে সস"
   ],
   "steps_en": [
-   "Wash and prepare Tuna, Egg, Onion, Cucumber, Dill and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tuna, Egg, Onion, Cucumber and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Sour Cream in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Tuna, Egg, Cucumber, Lemon and Sour Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Parsley and Mustard (Prepared) near the end so they stay fresh.",
+   "Stir in Parsley and Mustard near the end so they stay fresh.",
    "Sprinkle over Dill and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "টুনা মাছ, ডিম, পেঁয়াজ, শসা, ডিল ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টুনা মাছ, ডিম, পেঁয়াজ, শসা ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে টক ক্রিম গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "টুনা মাছ, ডিম, শসা, লেবু ও টক ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16664,7 +17180,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 732.5,
    "protein": 65.9,
@@ -16708,7 +17224,10 @@
   "description": "Finnish tuna salad with egg, cucumber, onion and sour cream dressing.",
   "description_bn": "ডিম, শসা, পেঁয়াজ ও টক ক্রিমের ড্রেসিং দিয়ে তৈরি ফিনিশ টুনা সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  },
  {
   "id": "kasviskeitto-finland",
@@ -16752,7 +17271,7 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Carrot, Potato, Leek, Green Peas, Green Beans, Tomato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Carrot, Potato, Leek, Green Peas, Green Beans and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Cream and Milk in a large pot over medium heat.",
    "Add Leek and cook until soft and fragrant, stirring often, then add Bay Leaf and stir until fragrant.",
    "Add Carrot, Potato, Green Peas, Green Beans, Tomato, Cream and Milk and stir to mix everything together.",
@@ -16762,7 +17281,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গাজর, আলু, লিক, সবুজ মটর, সবুজ শিম, টমেটো ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গাজর, আলু, লিক, সবুজ মটর, সবুজ শিম ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, ক্রিম ও দুধ গরম করুন।",
    "লিক দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর তেজপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গাজর, আলু, সবুজ মটর, সবুজ শিম, টমেটো, ক্রিম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16774,7 +17293,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 765.6,
    "protein": 22.9,
@@ -16820,6 +17339,9 @@
   "description": "Finnish vegetable soup of potato, carrot, leek, peas and beans in a light butter broth.",
   "description_bn": "আলু, গাজর, লিক, মটর ও শিম দিয়ে হালকা মাখনের ঝোলে তৈরি ফিনিশ সবজির সুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Finland"
+  ]
  }
 ]
