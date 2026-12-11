@@ -67,30 +67,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 1002,
-   "protein": 58,
-   "carbs": 176,
-   "fat": 4,
-   "fiber_g": 11.6,
-   "sugar_g": 28.9,
-   "sodium_mg": 15000,
-   "saturated_fat_g": 3.0,
-   "vitamin_a_mcg": 291.1,
-   "vitamin_c_mg": 75.5,
-   "vitamin_d_mcg": 10.0,
-   "vitamin_e_mg": 4.8,
-   "vitamin_k_mcg": 204.7,
-   "vitamin_b1_mg": 0.9,
-   "vitamin_b6_mg": 2.1,
-   "vitamin_b12_mcg": 6.0,
-   "folate_mcg": 143.0,
-   "iron_mg": 8.8,
-   "calcium_mg": 435.8,
-   "potassium_mg": 3416.7,
-   "magnesium_mg": 340.7,
-   "zinc_mg": 6.2
+   "kcal": 2370.3,
+   "protein": 212.9,
+   "carbs": 355.3,
+   "fat": 10.5,
+   "fiber_g": 23.2,
+   "sugar_g": 57.8,
+   "sodium_mg": 9200,
+   "saturated_fat_g": 5.9,
+   "vitamin_a_mcg": 582.3,
+   "vitamin_c_mg": 151.0,
+   "vitamin_d_mcg": 20.0,
+   "vitamin_e_mg": 9.5,
+   "vitamin_k_mcg": 409.4,
+   "vitamin_b1_mg": 1.9,
+   "vitamin_b6_mg": 4.1,
+   "vitamin_b12_mcg": 12.0,
+   "folate_mcg": 285.9,
+   "iron_mg": 17.6,
+   "calcium_mg": 871.5,
+   "potassium_mg": 6833.5,
+   "magnesium_mg": 681.4,
+   "zinc_mg": 12.3
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "jasmine-rice",
@@ -106,7 +106,11 @@
    "lime"
   ],
   "description": "Fish congee — silky rice porridge with white fish, ginger and dill.",
-  "description_bn": "মাছের কঞ্জি — মসৃণ চালের পোরিজ, সাদা মাছ, আদা ও ডিল।"
+  "description_bn": "মাছের কঞ্জি — মসৃণ চালের পোরিজ, সাদা মাছ, আদা ও ডিল।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rau-muong-xao-toi",
@@ -206,7 +210,11 @@
    "chives"
   ],
   "description": "Morning glory stir-fried with garlic and fish sauce — Vietnam’s everyday green.",
-  "description_bn": "রসুন ও ফিশ সসে ভাজা কলমি শাক — ভিয়েতনামের প্রতিদিনের সবজি।"
+  "description_bn": "রসুন ও ফিশ সসে ভাজা কলমি শাক — ভিয়েতনামের প্রতিদিনের সবজি।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mi-xao-gion",
@@ -315,7 +323,11 @@
    "gajor"
   ],
   "description": "Crispy egg noodles topped with a chicken-and-prawn stir-fry in savoury sauce.",
-  "description_bn": "মচমচে ডিমের নুডলসের উপর মুরগি-চিংড়ির ভাজা, সুস্বাদু সসে।"
+  "description_bn": "মচমচে ডিমের নুডলসের উপর মুরগি-চিংড়ির ভাজা, সুস্বাদু সসে।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lau-hai-san",
@@ -427,7 +439,11 @@
    "chives"
   ],
   "description": "Seafood hot pot — prawns, squid and fish simmered in a sour lemongrass broth at the table.",
-  "description_bn": "সামুদ্রিক খাবারের হট পট — চিংড়ি, স্কুইড ও মাছ টক লেমনগ্রাসের ঝোলে টেবিলে সিদ্ধ।"
+  "description_bn": "সামুদ্রিক খাবারের হট পট — চিংড়ি, স্কুইড ও মাছ টক লেমনগ্রাসের ঝোলে টেবিলে সিদ্ধ।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ga-nuong-muoi-ot",
@@ -535,7 +551,11 @@
    "kaffir-lime-leaves"
   ],
   "description": "Salt-and-chilli grilled chicken — lemongrass-rubbed chicken charred over coals.",
-  "description_bn": "লবণ-লঙ্কার গ্রিলড মুরগি — লেমনগ্রাস মাখানো মুরগি কয়লায় ঝলসানো।"
+  "description_bn": "লবণ-লঙ্কার গ্রিলড মুরগি — লেমনগ্রাস মাখানো মুরগি কয়লায় ঝলসানো।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "goi-buoi",
@@ -639,7 +659,11 @@
    "roshun"
   ],
   "description": "Pomelo salad with prawns, chicken, mint and peanuts in a lime-fish-sauce dressing.",
-  "description_bn": "পমেলো সালাদ — চিংড়ি, মুরগি, পুদিনা ও বাদাম, লেবু-ফিশ সসের ড্রেসিংয়ে।"
+  "description_bn": "পমেলো সালাদ — চিংড়ি, মুরগি, পুদিনা ও বাদাম, লেবু-ফিশ সসের ড্রেসিংয়ে।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sinh-to-bo",
@@ -731,7 +755,11 @@
   ],
   "optional": [],
   "description": "Thick avocado smoothie blended with milk, condensed milk and ice.",
-  "description_bn": "ঘন অ্যাভোকাডো স্মুদি — দুধ, কনডেন্সড মিল্ক ও বরফে ব্লেন্ড করা।"
+  "description_bn": "ঘন অ্যাভোকাডো স্মুদি — দুধ, কনডেন্সড মিল্ক ও বরফে ব্লেন্ড করা।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banh-bo",
@@ -830,7 +858,11 @@
   ],
   "optional": [],
   "description": "Honeycomb cake — airy, slightly chewy steamed rice cake sweetened with coconut milk.",
-  "description_bn": "মধুচাক কেক — হালকা, সামান্য চিবানো ভাপা চালের কেক, নারকেলের দুধে মিষ্টি।"
+  "description_bn": "মধুচাক কেক — হালকা, সামান্য চিবানো ভাপা চালের কেক, নারকেলের দুধে মিষ্টি।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "che-chuoi",
@@ -930,7 +962,11 @@
    "peanuts"
   ],
   "description": "Warm banana and tapioca-pearl pudding in sweet coconut milk.",
-  "description_bn": "মিষ্টি নারকেলের দুধে গরম কলা ও সাবুদানার পুডিং।"
+  "description_bn": "মিষ্টি নারকেলের দুধে গরম কলা ও সাবুদানার পুডিং।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "xoi-lac",
@@ -1028,7 +1064,11 @@
    "sesame-oil"
   ],
   "description": "Peanut sticky rice — glutinous rice steamed with peanuts and coconut milk.",
-  "description_bn": "বাদামের আঠালো ভাত — বাদাম ও নারকেলের দুধে ভাপানো আঠালো চাল।"
+  "description_bn": "বাদামের আঠালো ভাত — বাদাম ও নারকেলের দুধে ভাপানো আঠালো চাল।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banh-canh",
@@ -1140,7 +1180,11 @@
    "dim"
   ],
   "description": "Thick rice-noodle soup with chicken and prawns in a light peppery broth.",
-  "description_bn": "মোটা চালের নুডলসের স্যুপ, মুরগি ও চিংড়ি, হালকা গোলমরিচের ঝোলে।"
+  "description_bn": "মোটা চালের নুডলসের স্যুপ, মুরগি ও চিংড়ি, হালকা গোলমরিচের ঝোলে।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bun-ga-nuong",
@@ -1249,7 +1293,11 @@
    "chives"
   ],
   "description": "Grilled chicken over rice vermicelli with cucumber, herbs and fish-sauce dressing.",
-  "description_bn": "গ্রিলড মুরগি চালের ভার্মিসেলির উপর, শসা, ভেষজ ও ফিশ সসের ড্রেসিংসহ।"
+  "description_bn": "গ্রিলড মুরগি চালের ভার্মিসেলির উপর, শসা, ভেষজ ও ফিশ সসের ড্রেসিংসহ।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mien-ga",
@@ -1359,7 +1407,11 @@
    "lime"
   ],
   "description": "Vietnamese glass noodle chicken soup with mushroom and ginger.",
-  "description_bn": "ভিয়েতনামের গ্লাস নুডলস মুরগির স্যুপ, মাশরুম ও আদা দিয়ে।"
+  "description_bn": "ভিয়েতনামের গ্লাস নুডলস মুরগির স্যুপ, মাশরুম ও আদা দিয়ে।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banh-da-cua",
@@ -1469,7 +1521,11 @@
    "chives"
   ],
   "description": "Hai Phong crab noodle soup with red rice noodles, tomato and herbs.",
-  "description_bn": "হাই ফংয়ের কাঁকড়ার নুডলস স্যুপ, লাল চালের নুডলস, টমেটো ও ভেষজ দিয়ে।"
+  "description_bn": "হাই ফংয়ের কাঁকড়ার নুডলস স্যুপ, লাল চালের নুডলস, টমেটো ও ভেষজ দিয়ে।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bun-ca",
@@ -1579,7 +1635,11 @@
    "chives"
   ],
   "description": "Vietnamese fish vermicelli soup with tomato and dill, light and sour.",
-  "description_bn": "ভিয়েতনামের মাছের ভার্মিসেলি স্যুপ, টমেটো ও ডিল দিয়ে, হালকা ও টক।"
+  "description_bn": "ভিয়েতনামের মাছের ভার্মিসেলি স্যুপ, টমেটো ও ডিল দিয়ে, হালকা ও টক।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "canh-bun",
@@ -1689,7 +1749,11 @@
    "chives"
   ],
   "description": "Hanoi crab vermicelli soup with tomato and herbs, a morning bowl.",
-  "description_bn": "হ্যানয়ের কাঁকড়ার ভার্মিসেলি স্যুপ, টমেটো ও ভেষজ দিয়ে, সকালের খাবার।"
+  "description_bn": "হ্যানয়ের কাঁকড়ার ভার্মিসেলি স্যুপ, টমেটো ও ভেষজ দিয়ে, সকালের খাবার।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "che-com",
@@ -1790,7 +1854,11 @@
   ],
   "optional": [],
   "description": "Hanoi sweet dessert soup of young green rice in coconut milk.",
-  "description_bn": "হ্যানয়ের মিষ্টি ডেজার্ট স্যুপ, কচি সবুজ ভাত নারকেল দুধে।"
+  "description_bn": "হ্যানয়ের মিষ্টি ডেজার্ট স্যুপ, কচি সবুজ ভাত নারকেল দুধে।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banh-com",
@@ -1891,7 +1959,11 @@
   ],
   "optional": [],
   "description": "Hanoi green rice cake of young sticky rice with mung bean, a Mid-Autumn gift.",
-  "description_bn": "হ্যানয়ের সবুজ চালের কেক, কচি আঠালো ভাত ও মুগ ডাল দিয়ে, শরৎ উৎসবের উপহার।"
+  "description_bn": "হ্যানয়ের সবুজ চালের কেক, কচি আঠালো ভাত ও মুগ ডাল দিয়ে, শরৎ উৎসবের উপহার।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banh-ran",
@@ -1994,7 +2066,11 @@
   ],
   "optional": [],
   "description": "Vietnamese fried sesame balls filled with sweet mung bean paste.",
-  "description_bn": "ভিয়েতনামের ভাজা তিলের বল, মিষ্টি মুগ ডালের পেস্ট ভরা।"
+  "description_bn": "ভিয়েতনামের ভাজা তিলের বল, মিষ্টি মুগ ডালের পেস্ট ভরা।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banh-goi",
@@ -2106,7 +2182,11 @@
    "chives"
   ],
   "description": "Hanoi pillow cake — fried pastry filled with chicken, mushroom and onion.",
-  "description_bn": "হ্যানয়ের বালিশ কেক — ভাজা পেস্ট্রি, মুরগি, মাশরুম ও পেঁয়াজ ভরা।"
+  "description_bn": "হ্যানয়ের বালিশ কেক — ভাজা পেস্ট্রি, মুরগি, মাশরুম ও পেঁয়াজ ভরা।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pho-cuon",
@@ -2221,7 +2301,11 @@
    "chilli-powder"
   ],
   "description": "Hanoi rolled pho — fresh rice noodle sheets rolled around beef and herbs, dipped in fish sauce.",
-  "description_bn": "হ্যানয়ের মোড়ানো ফো — তাজা চালের নুডলসের শিটে গরুর মাংস ও ভেষজ মুড়িয়ে মাছের সসে ডুবিয়ে খাওয়া হয়।"
+  "description_bn": "হ্যানয়ের মোড়ানো ফো — তাজা চালের নুডলসের শিটে গরুর মাংস ও ভেষজ মুড়িয়ে মাছের সসে ডুবিয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pho-ga",
@@ -2336,7 +2420,11 @@
    "chilli-powder"
   ],
   "description": "Hanoi chicken pho — clear fragrant broth with flat rice noodles, chicken and herbs.",
-  "description_bn": "হ্যানয়ের মুরগির ফো — পরিষ্কার সুগন্ধি ঝোল, চ্যাপ্টা চালের নুডলস ও মুরগি দিয়ে।"
+  "description_bn": "হ্যানয়ের মুরগির ফো — পরিষ্কার সুগন্ধি ঝোল, চ্যাপ্টা চালের নুডলস ও মুরগি দিয়ে।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "com-chay",
@@ -2448,7 +2536,11 @@
    "lime"
   ],
   "description": "Ninh Binh scorched rice topped with chicken and mushroom sauce, crisp and golden.",
-  "description_bn": "নিন বিনের পোড়া ভাত, মুরগি ও মাশরুমের সস দিয়ে, মচমচে ও সোনালি।"
+  "description_bn": "নিন বিনের পোড়া ভাত, মুরগি ও মাশরুমের সস দিয়ে, মচমচে ও সোনালি।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lau-thai",
@@ -2558,7 +2650,11 @@
    "spinach"
   ],
   "description": "Vietnamese Thai-style hotpot with prawns, mushrooms and lemongrass in a sour broth.",
-  "description_bn": "ভিয়েতনামের থাই-ধাঁচের হটপট, চিংড়ি, মাশরুম ও লেমনগ্রাস টক ঝোলে।"
+  "description_bn": "ভিয়েতনামের থাই-ধাঁচের হটপট, চিংড়ি, মাশরুম ও লেমনগ্রাস টক ঝোলে।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banh-bao-ga",
@@ -2670,7 +2766,11 @@
    "black-pepper"
   ],
   "description": "Vietnamese steamed bun filled with chicken, egg and mushroom.",
-  "description_bn": "ভিয়েতনামের ভাপানো বান, মুরগি, ডিম ও মাশরুম ভরা।"
+  "description_bn": "ভিয়েতনামের ভাপানো বান, মুরগি, ডিম ও মাশরুম ভরা।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banh-duc",
@@ -2782,7 +2882,11 @@
    "chilli-powder"
   ],
   "description": "Vietnamese savoury rice cake with minced chicken and wood-ear mushroom, served with dipping sauce.",
-  "description_bn": "ভিয়েতনামের সুস্বাদু চালের কেক, মুরগির কিমা ও কাঠের কানের মাশরুম দিয়ে।"
+  "description_bn": "ভিয়েতনামের সুস্বাদু চালের কেক, মুরগির কিমা ও কাঠের কানের মাশরুম দিয়ে।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ca-phe-muoi",
@@ -2884,7 +2988,11 @@
   ],
   "optional": [],
   "description": "Hue salt coffee — coffee with a salty cream top, invented in Hue in 2010.",
-  "description_bn": "হুয়ের লবণ কফি — লবণাক্ত ক্রিমের স্তর সহ কফি, ২০১০ সালে হুয়ে আবিষ্কৃত।"
+  "description_bn": "হুয়ের লবণ কফি — লবণাক্ত ক্রিমের স্তর সহ কফি, ২০১০ সালে হুয়ে আবিষ্কৃত।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nem-lui-chicken",
@@ -2996,7 +3104,11 @@
    "cucumber"
   ],
   "description": "Hue grilled lemongrass chicken skewers wrapped in rice paper with herbs, made with chicken instead of pork.",
-  "description_bn": "হুয়ের গ্রিল করা লেমনগ্রাস মুরগির শিক, চালের কাগজে ভেষজ দিয়ে মোড়ানো।"
+  "description_bn": "হুয়ের গ্রিল করা লেমনগ্রাস মুরগির শিক, চালের কাগজে ভেষজ দিয়ে মোড়ানো।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banh-khoai",
@@ -3108,7 +3220,11 @@
    "chives"
   ],
   "description": "Hue small crispy turmeric crepes, the citys take on southern banh xeo.",
-  "description_bn": "হুয়ের ছোট মচমচে হলুদ ক্রেপ, দক্ষিণের বান সেওয়ের শহরের সংস্করণ।"
+  "description_bn": "হুয়ের ছোট মচমচে হলুদ ক্রেপ, দক্ষিণের বান সেওয়ের শহরের সংস্করণ।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "com-hen",
@@ -3223,7 +3339,11 @@
    "dhonepata"
   ],
   "description": "Hue clam rice with bean sprouts, peanuts and herbs, made without pork crackling.",
-  "description_bn": "হুয়ের ঝিনুকের ভাত, বিন স্প্রাউট, বাদাম ও ভেষজ দিয়ে।"
+  "description_bn": "হুয়ের ঝিনুকের ভাত, বিন স্প্রাউট, বাদাম ও ভেষজ দিয়ে।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banh-flan",
@@ -3323,11 +3443,14 @@
    "lemon"
   ],
   "optional": [
-   "almond",
-   "lemon"
+   "almond"
   ],
   "description": "Vietnamese caramel flan, the banh flan.",
-  "description_bn": "ভিয়েতনামের ক্যারামেল ফ্লান, বান ফ্লান।"
+  "description_bn": "ভিয়েতনামের ক্যারামেল ফ্লান, বান ফ্লান।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "che-dau-xanh",
@@ -3435,7 +3558,11 @@
    "tapioca-starch"
   ],
   "description": "Vietnamese mung-bean dessert soup with coconut milk, the che dau xanh.",
-  "description_bn": "নারকেলের দুধ দিয়ে ভিয়েতনামের মুগ ডালের মিষ্টি স্যুপ, চে দাউ শান।"
+  "description_bn": "নারকেলের দুধ দিয়ে ভিয়েতনামের মুগ ডালের মিষ্টি স্যুপ, চে দাউ শান।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "xoi-xeo",
@@ -3546,7 +3673,11 @@
    "black-pepper"
   ],
   "description": "Vietnamese sticky rice with mung bean and coconut, the xoi xeo.",
-  "description_bn": "মুগ ডাল ও নারকেল দিয়ে ভিয়েতনামের আঠালো ভাত, শোই শেও।"
+  "description_bn": "মুগ ডাল ও নারকেল দিয়ে ভিয়েতনামের আঠালো ভাত, শোই শেও।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "canh-ga-la-giang",
@@ -3660,7 +3791,11 @@
    "dill"
   ],
   "description": "Vietnamese chicken soup with herbs, the canh ga la giang.",
-  "description_bn": "ভেষজ দিয়ে ভিয়েতনামের মুরগির স্যুপ, কান গা লা জিয়াং।"
+  "description_bn": "ভেষজ দিয়ে ভিয়েতনামের মুরগির স্যুপ, কান গা লা জিয়াং।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bo-luc-lac",
@@ -3772,7 +3907,11 @@
    "dill"
   ],
   "description": "Vietnamese shaking beef — seared cubes with onion and pepper, the bo luc lac.",
-  "description_bn": "পেঁয়াজ ও গোলমরিচ দিয়ে ভিয়েতনামের শেকিং বিফ, বো লুক লাক।"
+  "description_bn": "পেঁয়াজ ও গোলমরিচ দিয়ে ভিয়েতনামের শেকিং বিফ, বো লুক লাক।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ca-nuong",
@@ -3884,7 +4023,11 @@
    "dill"
   ],
   "description": "Vietnamese grilled fish with lemon and herbs, the ca nuong.",
-  "description_bn": "লেবু ও ভেষজ দিয়ে ভিয়েতনামের গ্রিল করা মাছ, কা নুওং।"
+  "description_bn": "লেবু ও ভেষজ দিয়ে ভিয়েতনামের গ্রিল করা মাছ, কা নুওং।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vit-quay",
@@ -4000,7 +4143,11 @@
    "dill"
   ],
   "description": "Vietnamese roast duck with five-spice, the vit quay.",
-  "description_bn": "পাঁচ মশলা দিয়ে ভিয়েতনামের ভাজা হাঁস, ভিত কুয়ে।"
+  "description_bn": "পাঁচ মশলা দিয়ে ভিয়েতনামের ভাজা হাঁস, ভিত কুয়ে।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ga-tan",
@@ -4114,7 +4261,11 @@
    "dill"
   ],
   "description": "Hanoi's chicken stew with ginger and herbs, the ga tan.",
-  "description_bn": "আদা ও ভেষজ দিয়ে হ্যানয়ের মুরগির স্টু, গা তান।"
+  "description_bn": "আদা ও ভেষজ দিয়ে হ্যানয়ের মুরগির স্টু, গা তান।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banh-uot",
@@ -4226,7 +4377,11 @@
    "fish-sauce"
   ],
   "description": "Vietnamese steamed rice cakes with mushrooms, the banh uot.",
-  "description_bn": "মাশরুম দিয়ে ভিয়েতনামের ভাপানো চালের কেক, বান উওত।"
+  "description_bn": "মাশরুম দিয়ে ভিয়েতনামের ভাপানো চালের কেক, বান উওত।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banh-trang-tron",
@@ -4338,7 +4493,11 @@
    "kacha-morich"
   ],
   "description": "Vietnamese rice-paper salad with mango and peanuts, the banh trang tron.",
-  "description_bn": "আম ও চিনাবাদাম দিয়ে ভিয়েতনামের চালের কাগজের সালাদ, বান ট্রাং ত্রন।"
+  "description_bn": "আম ও চিনাবাদাম দিয়ে ভিয়েতনামের চালের কাগজের সালাদ, বান ট্রাং ত্রন।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banh-can",
@@ -4452,7 +4611,11 @@
    "fish-sauce"
   ],
   "description": "Vietnamese mini pancakes with prawns, the banh can.",
-  "description_bn": "চিংড়ি দিয়ে ভিয়েতনামের ছোট প্যানকেক, বান কান।"
+  "description_bn": "চিংড়ি দিয়ে ভিয়েতনামের ছোট প্যানকেক, বান কান।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banh-trang-nuong",
@@ -4563,7 +4726,11 @@
    "lemon"
   ],
   "description": "Vietnamese grilled rice-paper pizza with chicken and egg, the banh trang nuong.",
-  "description_bn": "মুরগি ও ডিম দিয়ে ভিয়েতনামের গ্রিল করা চালের কাগজের পিজা, বান ট্রাং নুওং।"
+  "description_bn": "মুরগি ও ডিম দিয়ে ভিয়েতনামের গ্রিল করা চালের কাগজের পিজা, বান ট্রাং নুওং।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chao-ga",
@@ -4592,14 +4759,14 @@
    "Water - as needed"
   ],
   "ingredients_bn": [
-   "জেসমিন চাল - 300 g",
-   "মুরগির বুকের মাংস - 500 g",
-   "আদা - 1 tablespoon, grated (20 g)",
-   "রসুন - 6 cloves (20 g)",
-   "চাইভস - 2 tablespoons, chopped (10 g)",
-   "মাছের সস - 2 tablespoons (30 ml)",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "ডিম - 4 pieces (ঐচ্ছিক)",
+   "জেসমিন চাল - 300 গ্রাম",
+   "মুরগির বুকের মাংস - 500 গ্রাম",
+   "আদা - 1 টেবিল চামচ, কোরা (20 গ্রাম)",
+   "রসুন - 6 কোয়া (20 গ্রাম)",
+   "চাইভস - 2 টেবিল চামচ, কুচি করা (10 গ্রাম)",
+   "মাছের সস - 2 টেবিল চামচ (30 মিলি)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "ডিম - 4 টুকরো (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - প্রয়োজনমতো"
@@ -4675,7 +4842,11 @@
    "dim"
   ],
   "description": "Vietnamese chicken congee with ginger and spring onion, the classic comfort porridge.",
-  "description_bn": "ভিয়েতনামি মুরগির কঞ্জি, আদা ও পেঁয়াজ পাতাসহ, ক্লাসিক আরামদায়ক পোরিজ।"
+  "description_bn": "ভিয়েতনামি মুরগির কঞ্জি, আদা ও পেঁয়াজ পাতাসহ, ক্লাসিক আরামদায়ক পোরিজ।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banh-khot",
@@ -4704,15 +4875,15 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "চিংড়ি - 400 g",
-   "নারকেলের দুধ - 400 ml",
-   "হলুদ - 1 teaspoon (5 g)",
-   "মাছের সস - 2 tablespoons (30 ml)",
-   "চাইভস - 2 tablespoons, chopped (10 g)",
-   "শসা - 2 pieces",
-   "ধনেপাতা - 2 tablespoons, chopped (10 g)",
-   "চালের গুঁড়া - 200 g",
-   "চিনা বাদাম - 50 g (ঐচ্ছিক)",
+   "চিংড়ি - 400 গ্রাম",
+   "নারকেলের দুধ - 400 মিলি",
+   "হলুদ - 1 চা চামচ (5 গ্রাম)",
+   "মাছের সস - 2 টেবিল চামচ (30 মিলি)",
+   "চাইভস - 2 টেবিল চামচ, কুচি করা (10 গ্রাম)",
+   "শসা - 2 টুকরো",
+   "ধনেপাতা - 2 টেবিল চামচ, কুচি করা (10 গ্রাম)",
+   "চালের গুঁড়া - 200 গ্রাম",
+   "চিনা বাদাম - 50 গ্রাম (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
@@ -4788,7 +4959,11 @@
    "peanuts"
   ],
   "description": "Crisp mini turmeric pancakes with prawn, eaten wrapped in lettuce with fish sauce.",
-  "description_bn": "মচমচে ছোট হলুদ প্যানকেক চিংড়িসহ, লেটুসে মুড়িয়ে মাছের সসসহ খাওয়া হয়।"
+  "description_bn": "মচমচে ছোট হলুদ প্যানকেক চিংড়িসহ, লেটুসে মুড়িয়ে মাছের সসসহ খাওয়া হয়।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nem-nuong",
@@ -4817,15 +4992,15 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "মুরগির বুকের মাংস - 500 g",
-   "রসুন - 6 cloves (20 g)",
-   "আদা - 1 tablespoon, grated (20 g)",
-   "মাছের সস - 2 tablespoons (30 ml)",
-   "ব্রাউন সুগার - 2 tablespoons (30 g)",
-   "চালের কাগজ - 200 g",
-   "শসা - 2 pieces",
-   "ধনেপাতা - 2 tablespoons, chopped (10 g)",
-   "চিনা বাদাম - 50 g (ঐচ্ছিক)",
+   "মুরগির বুকের মাংস - 500 গ্রাম",
+   "রসুন - 6 কোয়া (20 গ্রাম)",
+   "আদা - 1 টেবিল চামচ, কোরা (20 গ্রাম)",
+   "মাছের সস - 2 টেবিল চামচ (30 মিলি)",
+   "ব্রাউন সুগার - 2 টেবিল চামচ (30 গ্রাম)",
+   "চালের কাগজ - 200 গ্রাম",
+   "শসা - 2 টুকরো",
+   "ধনেপাতা - 2 টেবিল চামচ, কুচি করা (10 গ্রাম)",
+   "চিনা বাদাম - 50 গ্রাম (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
@@ -4901,7 +5076,11 @@
    "peanuts"
   ],
   "description": "Grilled chicken skewers rolled in rice paper with herbs, dipped in peanut sauce — the halal version uses chicken.",
-  "description_bn": "গ্রিলড মুরগির শিক চালের কাগজে ভেষজসহ মোড়ানো, চিনাবাদামের সসে ডুবানো — হালাল সংস্করণে মুরগি।"
+  "description_bn": "গ্রিলড মুরগির শিক চালের কাগজে ভেষজসহ মোড়ানো, চিনাবাদামের সসে ডুবানো — হালাল সংস্করণে মুরগি।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "xoi-ga",
@@ -4930,14 +5109,14 @@
    "Water - as needed"
   ],
   "ingredients_bn": [
-   "আঠালো চাল - 300 g",
-   "মুরগির বুকের মাংস - 500 g",
-   "চাইভস - 2 tablespoons, chopped (10 g)",
-   "হালকা সয়া সস - 2 tablespoons (30 ml)",
-   "তিল - 1 teaspoon (5 g)",
-   "শসা - 2 pieces",
-   "মাছের সস - 2 tablespoons (30 ml)",
-   "চিনা বাদাম - 50 g (ঐচ্ছিক)",
+   "আঠালো চাল - 300 গ্রাম",
+   "মুরগির বুকের মাংস - 500 গ্রাম",
+   "চাইভস - 2 টেবিল চামচ, কুচি করা (10 গ্রাম)",
+   "হালকা সয়া সস - 2 টেবিল চামচ (30 মিলি)",
+   "তিল - 1 চা চামচ (5 গ্রাম)",
+   "শসা - 2 টুকরো",
+   "মাছের সস - 2 টেবিল চামচ (30 মিলি)",
+   "চিনা বাদাম - 50 গ্রাম (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - প্রয়োজনমতো"
@@ -5013,7 +5192,11 @@
    "peanuts"
   ],
   "description": "Steamed sticky rice topped with shredded chicken, spring onion and soy, a Vietnamese street breakfast.",
-  "description_bn": "ভাপা আঠালো ভাতের উপর ছেঁড়া মুরগি, পেঁয়াজ পাতা ও সয়া, ভিয়েতনামি রাস্তার সকালের খাবার।"
+  "description_bn": "ভাপা আঠালো ভাতের উপর ছেঁড়া মুরগি, পেঁয়াজ পাতা ও সয়া, ভিয়েতনামি রাস্তার সকালের খাবার।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "che-troi-nuoc",
@@ -5039,13 +5222,13 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "আঠালো চাল - 300 g",
-   "মুগ ডালের সেমাই - 250 g",
-   "আদা - 1 tablespoon, grated (20 g)",
-   "ব্রাউন সুগার - 100 g",
-   "নারকেলের দুধ - 400 ml",
-   "তিল - 1 teaspoon (5 g)",
-   "চিনা বাদাম - 50 g (ঐচ্ছিক)",
+   "আঠালো চাল - 300 গ্রাম",
+   "মুগ ডালের সেমাই - 250 গ্রাম",
+   "আদা - 1 টেবিল চামচ, কোরা (20 গ্রাম)",
+   "ব্রাউন সুগার - 100 গ্রাম",
+   "নারকেলের দুধ - 400 মিলি",
+   "তিল - 1 চা চামচ (5 গ্রাম)",
+   "চিনা বাদাম - 50 গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -5118,7 +5301,11 @@
    "peanuts"
   ],
   "description": "Glutinous rice balls filled with mung bean, floating in warm ginger syrup with coconut milk.",
-  "description_bn": "মুগ ডাল ভরা আঠালো চালের বল, গরম আদার সিরাপে নারকেলের দুধসহ ভাসমান।"
+  "description_bn": "মুগ ডাল ভরা আঠালো চালের বল, গরম আদার সিরাপে নারকেলের দুধসহ ভাসমান।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "che-ba-mau",
@@ -5144,13 +5331,13 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "আজুকি শিম - 200 g",
-   "নারকেলের দুধ - 400 ml",
-   "মুগ ডালের সেমাই - 250 g",
-   "ব্রাউন সুগার - 100 g",
-   "বরফ - 2 cups",
-   "আগার-আগার - 1 teaspoon (5 g)",
-   "সাবুদানা - 100 g (ঐচ্ছিক)",
+   "আজুকি শিম - 200 গ্রাম",
+   "নারকেলের দুধ - 400 মিলি",
+   "মুগ ডালের সেমাই - 250 গ্রাম",
+   "ব্রাউন সুগার - 100 গ্রাম",
+   "বরফ - 2 কাপ",
+   "আগার-আগার - 1 চা চামচ (5 গ্রাম)",
+   "সাবুদানা - 100 গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -5223,7 +5410,11 @@
    "tapioca-pearls"
   ],
   "description": "Layers of red bean, green pandan jelly and yellow mung bean in iced coconut milk.",
-  "description_bn": "বরফ-ঠান্ডা নারকেলের দুধে লাল শিম, সবুজ পানদান জেলি ও হলুদ মুগ ডালের স্তর।"
+  "description_bn": "বরফ-ঠান্ডা নারকেলের দুধে লাল শিম, সবুজ পানদান জেলি ও হলুদ মুগ ডালের স্তর।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "goi-du-du",
@@ -5252,15 +5443,15 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "পেঁপে - 300 g",
-   "গাজর - 200 g",
-   "চিনা বাদাম - 50 g",
-   "কাগজি লেবু - 1 whole",
-   "মাছের সস - 2 tablespoons (30 ml)",
-   "কাঁচা মরিচ - 2-3 chillies (10 g)",
-   "ধনেপাতা - 2 tablespoons, chopped (10 g)",
-   "মুরগির বুকের মাংস - 500 g",
-   "বেসিল - 2 tablespoons, chopped (10 g) (ঐচ্ছিক)",
+   "পেঁপে - 300 গ্রাম",
+   "গাজর - 200 গ্রাম",
+   "চিনা বাদাম - 50 গ্রাম",
+   "কাগজি লেবু - 1 গোটা",
+   "মাছের সস - 2 টেবিল চামচ (30 মিলি)",
+   "কাঁচা মরিচ - 2-3 মরিচ (10 গ্রাম)",
+   "ধনেপাতা - 2 টেবিল চামচ, কুচি করা (10 গ্রাম)",
+   "মুরগির বুকের মাংস - 500 গ্রাম",
+   "বেসিল - 2 টেবিল চামচ, কুচি করা (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
@@ -5336,7 +5527,11 @@
    "basil"
   ],
   "description": "Crunchy green papaya salad with carrot, peanuts and herbs in a tangy dressing.",
-  "description_bn": "মচমচে সবুজ পেঁপের সালাদ, গাজর, চিনাবাদাম ও ভেষজসহ টক ড্রেসিংয়ে।"
+  "description_bn": "মচমচে সবুজ পেঁপের সালাদ, গাজর, চিনাবাদাম ও ভেষজসহ টক ড্রেসিংয়ে।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "goi-ga",
@@ -5365,15 +5560,15 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "মুরগির বুকের মাংস - 500 g",
-   "বাঁধাকপি - 300 g",
-   "পেঁয়াজ - ২টি মাঝারি (200 g)",
-   "কাগজি লেবু - 1 whole",
-   "মাছের সস - 2 tablespoons (30 ml)",
-   "চিনা বাদাম - 50 g",
-   "ধনেপাতা - 2 tablespoons, chopped (10 g)",
-   "কাঁচা মরিচ - 2-3 chillies (10 g)",
-   "পুদিনা - 2 tablespoons, chopped (10 g) (ঐচ্ছিক)",
+   "মুরগির বুকের মাংস - 500 গ্রাম",
+   "বাঁধাকপি - 300 গ্রাম",
+   "পেঁয়াজ - ২টি মাঝারি (200 গ্রাম)",
+   "কাগজি লেবু - 1 গোটা",
+   "মাছের সস - 2 টেবিল চামচ (30 মিলি)",
+   "চিনা বাদাম - 50 গ্রাম",
+   "ধনেপাতা - 2 টেবিল চামচ, কুচি করা (10 গ্রাম)",
+   "কাঁচা মরিচ - 2-3 মরিচ (10 গ্রাম)",
+   "পুদিনা - 2 টেবিল চামচ, কুচি করা (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
@@ -5449,7 +5644,11 @@
    "pudina"
   ],
   "description": "Shredded chicken salad with cabbage, onion and peanuts in a sour-sweet fish sauce dressing.",
-  "description_bn": "ছেঁড়া মুরগির সালাদ, বাঁধাকপি, পেঁয়াজ ও চিনাবাদামসহ, টক-মিষ্টি মাছের সসের ড্রেসিংয়ে।"
+  "description_bn": "ছেঁড়া মুরগির সালাদ, বাঁধাকপি, পেঁয়াজ ও চিনাবাদামসহ, টক-মিষ্টি মাছের সসের ড্রেসিংয়ে।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ca-kho-to",
@@ -5478,15 +5677,15 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "সি বাস মাছ - 500 g",
-   "মাছের সস - 2 tablespoons (30 ml)",
-   "ব্রাউন সুগার - 2 tablespoons (30 g)",
-   "রসুন - 6 cloves (20 g)",
-   "আদা - 1 tablespoon, grated (20 g)",
-   "কাঁচা মরিচ - 2-3 chillies (10 g)",
-   "চাইভস - 2 tablespoons, chopped (10 g)",
-   "ডাবের পানি - 200 ml",
-   "গোলমরিচ - 1/2 teaspoon (2 g) (ঐচ্ছিক)",
+   "সি বাস মাছ - 500 গ্রাম",
+   "মাছের সস - 2 টেবিল চামচ (30 মিলি)",
+   "ব্রাউন সুগার - 2 টেবিল চামচ (30 গ্রাম)",
+   "রসুন - 6 কোয়া (20 গ্রাম)",
+   "আদা - 1 টেবিল চামচ, কোরা (20 গ্রাম)",
+   "কাঁচা মরিচ - 2-3 মরিচ (10 গ্রাম)",
+   "চাইভস - 2 টেবিল চামচ, কুচি করা (10 গ্রাম)",
+   "ডাবের পানি - 200 মিলি",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
@@ -5562,7 +5761,11 @@
    "black-pepper"
   ],
   "description": "Fish slow-braised in a clay pot with caramel and fish sauce, a Mekong Delta classic.",
-  "description_bn": "মেকং ডেল্টার ক্লাসিক: মাটির হাঁড়িতে ক্যারামেল ও মাছের সসে ধীরে সেদ্ধ মাছ।"
+  "description_bn": "মেকং ডেল্টার ক্লাসিক: মাটির হাঁড়িতে ক্যারামেল ও মাছের সসে ধীরে সেদ্ধ মাছ।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ga-kho-gung",
@@ -5591,15 +5794,15 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "মুরগির বুকের মাংস - 500 g",
-   "আদা - 1 tablespoon, grated (20 g)",
-   "মাছের সস - 2 tablespoons (30 ml)",
-   "ব্রাউন সুগার - 2 tablespoons (30 g)",
-   "রসুন - 6 cloves (20 g)",
-   "কাঁচা মরিচ - 2-3 chillies (10 g)",
-   "চাইভস - 2 tablespoons, chopped (10 g)",
-   "ডাবের পানি - 200 ml",
-   "গোলমরিচ - 1/2 teaspoon (2 g) (ঐচ্ছিক)",
+   "মুরগির বুকের মাংস - 500 গ্রাম",
+   "আদা - 1 টেবিল চামচ, কোরা (20 গ্রাম)",
+   "মাছের সস - 2 টেবিল চামচ (30 মিলি)",
+   "ব্রাউন সুগার - 2 টেবিল চামচ (30 গ্রাম)",
+   "রসুন - 6 কোয়া (20 গ্রাম)",
+   "কাঁচা মরিচ - 2-3 মরিচ (10 গ্রাম)",
+   "চাইভস - 2 টেবিল চামচ, কুচি করা (10 গ্রাম)",
+   "ডাবের পানি - 200 মিলি",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
@@ -5675,7 +5878,11 @@
    "black-pepper"
   ],
   "description": "Chicken braised in caramel, ginger and fish sauce until glossy and deeply savoury.",
-  "description_bn": "মুরগি ক্যারামেল, আদা ও মাছের সসে সেদ্ধ, চকচকে ও গভীর ঝাল।"
+  "description_bn": "মুরগি ক্যারামেল, আদা ও মাছের সসে সেদ্ধ, চকচকে ও গভীর ঝাল।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "canh-chua",
@@ -5705,15 +5912,15 @@
    "Water - as needed"
   ],
   "ingredients_bn": [
-   "সি বাস মাছ - 500 g",
-   "আনারস - 200 g",
-   "টমেটো - ৩টি মাঝারি (300 g)",
-   "মুগের অঙ্কুর - 200 g",
-   "ঢেঁড়স - 200 g",
-   "তেঁতুলের পেস্ট - 2 tablespoons (30 g)",
-   "মাছের সস - 2 tablespoons (30 ml)",
-   "বেসিল - 2 tablespoons, chopped (10 g)",
-   "চাইভস - 2 tablespoons, chopped (10 g) (ঐচ্ছিক)",
+   "সি বাস মাছ - 500 গ্রাম",
+   "আনারস - 200 গ্রাম",
+   "টমেটো - ৩টি মাঝারি (300 গ্রাম)",
+   "মুগের অঙ্কুর - 200 গ্রাম",
+   "ঢেঁড়স - 200 গ্রাম",
+   "তেঁতুলের পেস্ট - 2 টেবিল চামচ (30 গ্রাম)",
+   "মাছের সস - 2 টেবিল চামচ (30 মিলি)",
+   "বেসিল - 2 টেবিল চামচ, কুচি করা (10 গ্রাম)",
+   "চাইভস - 2 টেবিল চামচ, কুচি করা (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - প্রয়োজনমতো"
@@ -5790,7 +5997,11 @@
    "chives"
   ],
   "description": "A sweet-sour Mekong fish soup with pineapple, tomato and okra, brightened with tamarind.",
-  "description_bn": "মিষ্টি-টক মেকং মাছের স্যুপ, আনারস, টমেটো ও ঢেঁড়সসহ, তেঁতুলে উজ্জ্বল।"
+  "description_bn": "মিষ্টি-টক মেকং মাছের স্যুপ, আনারস, টমেটো ও ঢেঁড়সসহ, তেঁতুলে উজ্জ্বল।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bun-mam",
@@ -5821,16 +6032,16 @@
    "Water - as needed"
   ],
   "ingredients_bn": [
-   "চালের নুডলস - 250 g",
-   "চিংড়ি - 400 g",
-   "সি বাস মাছ - 500 g",
-   "ডিম - 4 pieces",
-   "মুগের অঙ্কুর - 200 g",
-   "বেসিল - 2 tablespoons, chopped (10 g)",
-   "লেমনগ্রাস - 1 whole",
-   "মাছের সস - 2 tablespoons (30 ml)",
-   "প্রাহক - 2 tablespoons (30 g)",
-   "চাইভস - 2 tablespoons, chopped (10 g) (ঐচ্ছিক)",
+   "চালের নুডলস - 250 গ্রাম",
+   "চিংড়ি - 400 গ্রাম",
+   "সি বাস মাছ - 500 গ্রাম",
+   "ডিম - 4 টুকরো",
+   "মুগের অঙ্কুর - 200 গ্রাম",
+   "বেসিল - 2 টেবিল চামচ, কুচি করা (10 গ্রাম)",
+   "লেমনগ্রাস - 1 গোটা",
+   "মাছের সস - 2 টেবিল চামচ (30 মিলি)",
+   "প্রাহক - 2 টেবিল চামচ (30 গ্রাম)",
+   "চাইভস - 2 টেবিল চামচ, কুচি করা (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - প্রয়োজনমতো"
@@ -5908,7 +6119,11 @@
    "chives"
   ],
   "description": "A bold Mekong Delta noodle soup with a deep fermented fish broth, prawns and fish.",
-  "description_bn": "মেকং ডেল্টার সাহসী নুডলস স্যুপ, গভীর ফারমেন্টেড মাছের ঝোল, চিংড়ি ও মাছসহ।"
+  "description_bn": "মেকং ডেল্টার সাহসী নুডলস স্যুপ, গভীর ফারমেন্টেড মাছের ঝোল, চিংড়ি ও মাছসহ।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hu-tieu",
@@ -5938,15 +6153,15 @@
    "Water - as needed"
   ],
   "ingredients_bn": [
-   "চালের নুডলস - 250 g",
-   "মুরগির বুকের মাংস - 500 g",
-   "চিংড়ি - 400 g",
-   "মুগের অঙ্কুর - 200 g",
-   "চাইভস - 2 tablespoons, chopped (10 g)",
-   "রসুন - 6 cloves (20 g)",
-   "মাছের সস - 2 tablespoons (30 ml)",
-   "কাগজি লেবু - 1 whole",
-   "কোয়েলের ডিম - 8 pieces (ঐচ্ছিক)",
+   "চালের নুডলস - 250 গ্রাম",
+   "মুরগির বুকের মাংস - 500 গ্রাম",
+   "চিংড়ি - 400 গ্রাম",
+   "মুগের অঙ্কুর - 200 গ্রাম",
+   "চাইভস - 2 টেবিল চামচ, কুচি করা (10 গ্রাম)",
+   "রসুন - 6 কোয়া (20 গ্রাম)",
+   "মাছের সস - 2 টেবিল চামচ (30 মিলি)",
+   "কাগজি লেবু - 1 গোটা",
+   "কোয়েলের ডিম - 8 টুকরো (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - প্রয়োজনমতো"
@@ -6023,7 +6238,11 @@
    "quail-egg"
   ],
   "description": "A southern Vietnamese noodle soup with chicken and prawns, clear broth and fresh herbs.",
-  "description_bn": "দক্ষিণ ভিয়েতনামি নুডলস স্যুপ, মুরগি ও চিংড়িসহ, পরিষ্কার ঝোল ও তাজা ভেষজসহ।"
+  "description_bn": "দক্ষিণ ভিয়েতনামি নুডলস স্যুপ, মুরগি ও চিংড়িসহ, পরিষ্কার ঝোল ও তাজা ভেষজসহ।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "com-ga",
@@ -6053,15 +6272,15 @@
    "Water - as needed"
   ],
   "ingredients_bn": [
-   "জেসমিন চাল - 300 g",
-   "মুরগির বুকের মাংস - 500 g",
-   "হলুদ - 1 teaspoon (5 g)",
-   "পেঁয়াজ - ২টি মাঝারি (200 g)",
-   "শসা - 2 pieces",
-   "কাগজি লেবু - 1 whole",
-   "মাছের সস - 2 tablespoons (30 ml)",
-   "চিলি-গার্লিক সস - 2 tablespoons (30 ml)",
-   "ধনেপাতা - 2 tablespoons, chopped (10 g) (ঐচ্ছিক)",
+   "জেসমিন চাল - 300 গ্রাম",
+   "মুরগির বুকের মাংস - 500 গ্রাম",
+   "হলুদ - 1 চা চামচ (5 গ্রাম)",
+   "পেঁয়াজ - ২টি মাঝারি (200 গ্রাম)",
+   "শসা - 2 টুকরো",
+   "কাগজি লেবু - 1 গোটা",
+   "মাছের সস - 2 টেবিল চামচ (30 মিলি)",
+   "চিলি-গার্লিক সস - 2 টেবিল চামচ (30 মিলি)",
+   "ধনেপাতা - 2 টেবিল চামচ, কুচি করা (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - প্রয়োজনমতো"
@@ -6138,7 +6357,11 @@
    "dhonepata"
   ],
   "description": "Hoi An's turmeric chicken rice with shredded chicken, onion, cucumber and chilli sauce.",
-  "description_bn": "হোই আনের হলুদ মুরগির ভাত, ছেঁড়া মুরগি, পেঁয়াজ, শসা ও মরিচ সসসহ।"
+  "description_bn": "হোই আনের হলুদ মুরগির ভাত, ছেঁড়া মুরগি, পেঁয়াজ, শসা ও মরিচ সসসহ।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banh-bot-loc",
@@ -6248,7 +6471,11 @@
    "chives"
   ],
   "description": "Chewy translucent tapioca dumplings with prawn and chicken, from Hue.",
-  "description_bn": "চিবিয়ে খাওয়ার মতো স্বচ্ছ ট্যাপিওকা ডাম্পলিং, চিংড়ি ও মুরগিসহ, হুয়ে থেকে।"
+  "description_bn": "চিবিয়ে খাওয়ার মতো স্বচ্ছ ট্যাপিওকা ডাম্পলিং, চিংড়ি ও মুরগিসহ, হুয়ে থেকে।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banh-beo",
@@ -6361,7 +6588,11 @@
    "peanuts"
   ],
   "description": "Tiny steamed rice cakes from Hue, topped with dried prawn, fried shallot and fish sauce.",
-  "description_bn": "হুয়ের ছোট ভাপা চালের কেক, শুকনো চিংড়ি, ভাজা পেঁয়াজ ও মাছের সসসহ।"
+  "description_bn": "হুয়ের ছোট ভাপা চালের কেক, শুকনো চিংড়ি, ভাজা পেঁয়াজ ও মাছের সসসহ।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bo-ne",
@@ -6474,7 +6705,11 @@
    "cucumber"
   ],
   "description": "Sizzling beef and eggs on a hot plate with baguette for dipping, a Vietnamese breakfast favourite.",
-  "description_bn": "গরম প্লেটে সিজলিং গরুর মাংস ও ডিম, ডুবানোর জন্য ব্যাগেটসহ, ভিয়েতনামি সকালের প্রিয় খাবার।"
+  "description_bn": "গরম প্লেটে সিজলিং গরুর মাংস ও ডিম, ডুবানোর জন্য ব্যাগেটসহ, ভিয়েতনামি সকালের প্রিয় খাবার।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chao-tom",
@@ -6585,7 +6820,11 @@
    "lime"
   ],
   "description": "Prawn paste grilled around sugar cane sticks, served with rice paper and herbs for wrapping.",
-  "description_bn": "আখের কাঠির চারপাশে গ্রিল করা চিংড়ির পেস্ট, চালের কাগজ ও ভেষজসহ মোড়ানোর জন্য।"
+  "description_bn": "আখের কাঠির চারপাশে গ্রিল করা চিংড়ির পেস্ট, চালের কাগজ ও ভেষজসহ মোড়ানোর জন্য।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bun-bo-nam-bo",
@@ -6698,7 +6937,11 @@
    "chives"
   ],
   "description": "Southern Vietnamese dry noodles with lemongrass beef, peanuts, herbs and a tangy fish sauce dressing.",
-  "description_bn": "দক্ষিণ ভিয়েতনামি শুকনো নুডলস, লেমনগ্রাস গরুর মাংস, চিনাবাদাম, ভেষজ ও টক মাছের সসের ড্রেসিংসহ।"
+  "description_bn": "দক্ষিণ ভিয়েতনামি শুকনো নুডলস, লেমনগ্রাস গরুর মাংস, চিনাবাদাম, ভেষজ ও টক মাছের সসের ড্রেসিংসহ।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bo-kho",
@@ -6815,7 +7058,11 @@
    "baguette"
   ],
   "description": "A fragrant Vietnamese beef stew with lemongrass, star anise and carrot, eaten with bread or noodles.",
-  "description_bn": "সুগন্ধি ভিয়েতনামি গরুর স্টু, লেমনগ্রাস, স্টার অ্যানিস ও গাজরসহ, রুটি বা নুডলসের সঙ্গে খাওয়া হয়।"
+  "description_bn": "সুগন্ধি ভিয়েতনামি গরুর স্টু, লেমনগ্রাস, স্টার অ্যানিস ও গাজরসহ, রুটি বা নুডলসের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vietnam-banh-cuon",
@@ -6935,10 +7182,12 @@
    "lobon-chikon",
    "chingri"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vietnamese Banh Cuon is a Snacks & Street Food dish from Vietnam.",
+  "description_bn": "ভিয়েতনাম বান কুওন (ভাপা চালের রোল) রেসিপি — Vietnam এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vietnam"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7059,10 +7308,12 @@
    "cooking-oil",
    "peanuts"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vietnamese Cao Lau is a Noodles & Pasta dish from Vietnam.",
+  "description_bn": "ভিয়েতনাম কাও লাউ রেসিপি — Vietnam এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vietnam"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7176,7 +7427,11 @@
    "mushroom"
   ],
   "description": "Hanoi's famous turmeric fish, sizzled with dill and spring onion and served over rice noodles.",
-  "description_bn": "হ্যানয়ের বিখ্যাত হলুদ মাছ, ডিল ও পেঁয়াজ পাতাসহ ভাজা, চালের নুডলসের উপর পরিবেশন করা হয়।"
+  "description_bn": "হ্যানয়ের বিখ্যাত হলুদ মাছ, ডিল ও পেঁয়াজ পাতাসহ ভাজা, চালের নুডলসের উপর পরিবেশন করা হয়।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bun-rieu",
@@ -7292,7 +7547,11 @@
    "chingri"
   ],
   "description": "A tangy tomato and crab noodle soup with tofu and egg, served with herbs and bean sprouts.",
-  "description_bn": "টক টমেটো ও কাঁকড়ার নুডলস স্যুপ, টফু ও ডিমসহ, ভেষজ ও বিন স্প্রাউটসহ পরিবেশন করা হয়।"
+  "description_bn": "টক টমেটো ও কাঁকড়ার নুডলস স্যুপ, টফু ও ডিমসহ, ভেষজ ও বিন স্প্রাউটসহ পরিবেশন করা হয়।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "duck-congee",
@@ -7408,7 +7667,11 @@
    "lime"
   ],
   "description": "Vietnamese rice porridge with tender shredded duck, ginger and herbs — the halal version, cooked without rice wine.",
-  "description_bn": "নরম হাঁসের মাংস, আদা ও ভেষজে রান্না করা ভিয়েতনামি চালের কনজি — হালাল সংস্করণ, চালের মদ ছাড়া।"
+  "description_bn": "নরম হাঁসের মাংস, আদা ও ভেষজে রান্না করা ভিয়েতনামি চালের কনজি — হালাল সংস্করণ, চালের মদ ছাড়া।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vietnam-vietnamese-egg-coffee",
@@ -7432,12 +7695,12 @@
    "Vanilla Bean 1 teaspoon (optional)"
   ],
   "ingredients_bn": [
-   "রোবাস্তা কফি 1 teaspoon",
-   "ডিম 2 eggs",
-   "কনডেন্সড মিল্ক 500 ml",
-   "মোটা চিনি 2 tablespoons",
-   "পানি 500 ml",
-   "ভ্যানিলা বিন 1 teaspoon (optional)"
+   "রোবাস্তা কফি 1 চা চামচ",
+   "ডিম 2 ডিম",
+   "কনডেন্সড মিল্ক 500 মিলি",
+   "মোটা চিনি 2 টেবিল চামচ",
+   "পানি 500 মিলি",
+   "ভ্যানিলা বিন 1 চা চামচ (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Read the whole recipe for Vietnamese Egg Coffee once, rinse the cups or glasses, and measure the tea, coffee, milk and sweetener so everything is ready.",
@@ -7452,16 +7715,16 @@
    "Wash the pan and strainer right away so the tea stains do not set, and enjoy the Vietnamese Egg Coffee hot or chilled with a small snack."
   ],
   "steps_bn": [
-   "Vietnamese Egg Coffee-এর পুরো রেসিপি একবার পড়ুন, কাপ বা গ্লাস ধুয়ে নিন এবং চা, কফি, দুধ ও মিষ্টি মেপে রাখুন যাতে সব প্রস্তুত থাকে৤",
+   "Vietnamese ডিম Coffee-এর পুরো রেসিপি একবার পড়ুন, কাপ বা গ্লাস ধুয়ে নিন এবং চা, কফি, দুধ ও মিষ্টি মেপে রাখুন যাতে সব প্রস্তুত থাকে৤",
    "ছোট পাতিলে পানি ঢেলে মাঝারি আঁচে বসান; তাজা ঠান্ডা পানি ব্যবহার করুন, কারণ পুরনো পানিতে চায়ের স্বাদ নষ্ট হয়৤",
    "চা পাতা, কফি বা প্রধান উপাদান — রোবাস্তা কফি — ও গোটা মসলা দিন, তারপর পানি আলতো করে ফুটতে দিন৤",
    "কম আঁচে ৩ থেকে ৫ মিনিট সেদ্ধ করুন যতক্ষণ না রং গাঢ় হয় ও সুগন্ধ ছড়ায়; জোরে ফোটাবেন না, নইলে চা তেতো হয়ে যায়৤",
    "দুধ ও চিনি দিয়ে ভালো করে নাড়ুন এবং আরও ২ মিনিট সেদ্ধ করুন যতক্ষণ না পানীয়টি ক্রিমের মতো দেখায় ও চিনি পুরোপুরি গলে যায়৤",
    "চামচে একটু নিয়ে সাবধানে চেখে দেখুন — খুব গরম হবে — এবং প্রয়োজনে অল্প চিনি বা মসলা দিন, প্রতিবার নাড়ুন৤",
-   "আঁচ বন্ধ করে সূক্ষ্ম ছাঁকনি দিয়ে Vietnamese Egg Coffee জগে বা সরাসরি কাপে ছেঁকে নিন, ছাঁকনি শক্ত করে ধরে রাখুন৤",
+   "আঁচ বন্ধ করে সূক্ষ্ম ছাঁকনি দিয়ে Vietnamese ডিম Coffee জগে বা সরাসরি কাপে ছেঁকে নিন, ছাঁকনি শক্ত করে ধরে রাখুন৤",
    "ঠান্ডা করে পরিবেশন করলে ১০ মিনিট ঠান্ডা হতে দিন, তারপর লম্বা গ্লাসে বরফের ওপর ঢালুন; গরম চা সরাসরি অনেক বরফে ঢালবেন না, নইলে বেশি পাতলা হয়ে যায়৤",
-   "চাইলে এক চিমটি মসলা, লেবুর টুকরো বা গুঁড়া বাদাম দিয়ে সাজিয়ে Vietnamese Egg Coffee সঙ্গে সঙ্গে পরিবেশন করুন, যখন সুগন্ধ তাজা থাকে৤",
-   "পাতিল ও ছাঁকনি সঙ্গে সঙ্গে ধুয়ে নিন যাতে চায়ের দাগ না বসে, এবং Vietnamese Egg Coffee গরম বা ঠান্ডা অবস্থায় ছোট নাশতার সঙ্গে উপভোগ করুন৤"
+   "চাইলে এক চিমটি মসলা, লেবুর টুকরো বা গুঁড়া বাদাম দিয়ে সাজিয়ে Vietnamese ডিম Coffee সঙ্গে সঙ্গে পরিবেশন করুন, যখন সুগন্ধ তাজা থাকে৤",
+   "পাতিল ও ছাঁকনি সঙ্গে সঙ্গে ধুয়ে নিন যাতে চায়ের দাগ না বসে, এবং Vietnamese ডিম Coffee গরম বা ঠান্ডা অবস্থায় ছোট নাশতার সঙ্গে উপভোগ করুন৤"
   ],
   "photos": [
    "/img/recipes/vietnamese-egg-coffee-1.webp",
@@ -7505,10 +7768,12 @@
    "vanilla-bean"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Vietnamese Vietnamese Egg Coffee is a Drinks dish from Vietnam.",
+  "description_bn": "ভিয়েতনাম ভিয়েতনামি ডিম কফি রেসিপি — Vietnam এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vietnam"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7540,19 +7805,19 @@
    "Sesame Oil 40 ml (optional)"
   ],
   "ingredients_bn": [
-   "চ্যাপ্টা চালের নুডলস 150 g",
-   "মুরগির বুকের মাংস 450 g",
-   "হলুদ 1 চা চামচ (5 g)",
-   "চিনা বাদাম 60 g",
-   "মাছের সস 30 g",
-   "কাগজি লেবু 100 g",
-   "চালের ক্র্যাকার 100 g",
+   "চ্যাপ্টা চালের নুডলস 150 গ্রাম",
+   "মুরগির বুকের মাংস 450 গ্রাম",
+   "হলুদ 1 চা চামচ (5 গ্রাম)",
+   "চিনা বাদাম 60 গ্রাম",
+   "মাছের সস 30 গ্রাম",
+   "কাগজি লেবু 100 গ্রাম",
+   "চালের ক্র্যাকার 100 গ্রাম",
    "রান্নার তেল 3 টেবিল চামচ (45 মিলি)",
    "লবণ 1 চা চামচ (5 গ্রাম)",
    "পানি 500 মিলি",
-   "মুগের অঙ্কুর 200 g (ঐচ্ছিক)",
-   "বেসিল 1/2 চা চামচ (2 g) (ঐচ্ছিক)",
-   "তিলের তেল 40 ml (ঐচ্ছিক)"
+   "মুগের অঙ্কুর 200 গ্রাম (ঐচ্ছিক)",
+   "বেসিল 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "তিলের তেল 40 মিলি (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Bring a large pot of water to a rolling boil, add the Flat Rice Noodles and cook until just tender, usually 4 to 6 minutes. Drain, rinse under cold water and toss with a little oil so the noodles do not stick.",
@@ -7627,7 +7892,11 @@
    "sesame-oil"
   ],
   "description": "Turmeric-yellow rice noodles in a little rich broth, topped with peanuts and herbs.",
-  "description_bn": "হলুদ রঙের চালের নুডলস সামান্য ঘন ঝোলে, ওপরে বাদাম ও ভেষজ।"
+  "description_bn": "হলুদ রঙের চালের নুডলস সামান্য ঘন ঝোলে, ওপরে বাদাম ও ভেষজ।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vietnam-com-tam",
@@ -7657,18 +7926,18 @@
    "Pickled Garlic 30 g (optional)"
   ],
   "ingredients_bn": [
-   "ভাঙা চাল 300 g",
-   "মুরগির বুকের মাংস 450 g",
-   "শসা 300 g",
-   "টমেটো 200 g",
-   "মাছের সস 30 g",
+   "ভাঙা চাল 300 গ্রাম",
+   "মুরগির বুকের মাংস 450 গ্রাম",
+   "শসা 300 গ্রাম",
+   "টমেটো 200 গ্রাম",
+   "মাছের সস 30 গ্রাম",
    "ডিম 4 টি",
    "রান্নার তেল 3 টেবিল চামচ (45 মিলি)",
    "লবণ 1 চা চামচ (5 গ্রাম)",
    "পানি 500 মিলি",
-   "চাইভস 10 g (ঐচ্ছিক)",
-   "চিলি-গার্লিক সস 30 g (ঐচ্ছিক)",
-   "আচারি রসুন 30 g (ঐচ্ছিক)"
+   "চাইভস 10 গ্রাম (ঐচ্ছিক)",
+   "চিলি-গার্লিক সস 30 গ্রাম (ঐচ্ছিক)",
+   "আচারি রসুন 30 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Rinse the Broken Rice in cold water 3 or 4 times, until the water runs almost clear, then soak it for 20 minutes and drain well.",
@@ -7747,10 +8016,12 @@
    "chili-garlic-sauce",
    "pickled-garlic"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vietnamese Com Tam is a Rice & Biryani dish from Vietnam.",
+  "description_bn": "ভিয়েতনাম কম তাম রেসিপি — Vietnam এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vietnam"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7780,17 +8051,17 @@
    "Chili Garlic Sauce 30 g (optional)"
   ],
   "ingredients_bn": [
-   "চালের কাগজ 200 g",
-   "মুরগির বুকের মাংস 450 g",
-   "চিংড়ি 450 g",
-   "মাশরুম 300 g",
-   "গাজর 200 g",
-   "মাছের সস 30 g",
+   "চালের কাগজ 200 গ্রাম",
+   "মুরগির বুকের মাংস 450 গ্রাম",
+   "চিংড়ি 450 গ্রাম",
+   "মাশরুম 300 গ্রাম",
+   "গাজর 200 গ্রাম",
+   "মাছের সস 30 গ্রাম",
    "রান্নার তেল 3 টেবিল চামচ (45 মিলি)",
    "লবণ 1 চা চামচ (5 গ্রাম)",
-   "মুগের অঙ্কুর 200 g (ঐচ্ছিক)",
-   "সেমাই 150 g (ঐচ্ছিক)",
-   "চিলি-গার্লিক সস 30 g (ঐচ্ছিক)"
+   "মুগের অঙ্কুর 200 গ্রাম (ঐচ্ছিক)",
+   "সেমাই 150 গ্রাম (ঐচ্ছিক)",
+   "চিলি-গার্লিক সস 30 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Prepare the batter or dough first — mix the Rice Paper with the egg and water until smooth, with no lumps. Let it rest for 10 minutes.",
@@ -7867,7 +8138,11 @@
    "chili-garlic-sauce"
   ],
   "description": "Crisp fried spring rolls of chicken and prawn, eaten with lettuce and fish sauce.",
-  "description_bn": "মচমচে ভাজা স্প্রিং রোল, মুরগি ও চিংড়ি ভরা, ফিশ সসের সঙ্গে খাওয়া হয়।"
+  "description_bn": "মচমচে ভাজা স্প্রিং রোল, মুরগি ও চিংড়ি ভরা, ফিশ সসের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vietnam-goi-cuon",
@@ -7896,17 +8171,17 @@
    "Carrot 200 g (optional)"
   ],
   "ingredients_bn": [
-   "চালের কাগজ 200 g",
-   "চিংড়ি 450 g",
-   "মুরগির বুকের মাংস 450 g",
-   "সেমাই 150 g",
-   "শসা 300 g",
-   "চাইভস 10 g",
+   "চালের কাগজ 200 গ্রাম",
+   "চিংড়ি 450 গ্রাম",
+   "মুরগির বুকের মাংস 450 গ্রাম",
+   "সেমাই 150 গ্রাম",
+   "শসা 300 গ্রাম",
+   "চাইভস 10 গ্রাম",
    "রান্নার তেল 3 টেবিল চামচ (45 মিলি)",
    "লবণ 1 চা চামচ (5 গ্রাম)",
-   "চিনাবাদামের সস 30 g (ঐচ্ছিক)",
-   "বেসিল 1/2 চা চামচ (2 g) (ঐচ্ছিক)",
-   "গাজর 200 g (ঐচ্ছিক)"
+   "চিনাবাদামের সস 30 গ্রাম (ঐচ্ছিক)",
+   "বেসিল 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "গাজর 200 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Prepare the batter or dough first — mix the Rice Paper with the egg and water until smooth, with no lumps. Let it rest for 10 minutes.",
@@ -7984,10 +8259,12 @@
    "basil",
    "gajor"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vietnamese Goi Cuon is a Snacks & Street Food dish from Vietnam.",
+  "description_bn": "ভিয়েতনাম গই কুওন রেসিপি — Vietnam এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vietnam"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8017,17 +8294,17 @@
    "Lime 100 g (optional)"
   ],
   "ingredients_bn": [
-   "চালের গুঁড়া 225 g",
-   "হলুদ 1 চা চামচ (5 g)",
-   "মুরগির বুকের মাংস 450 g",
-   "চিংড়ি 450 g",
-   "মুগের অঙ্কুর 200 g",
-   "নারকেলের দুধ 400 ml",
+   "চালের গুঁড়া 225 গ্রাম",
+   "হলুদ 1 চা চামচ (5 গ্রাম)",
+   "মুরগির বুকের মাংস 450 গ্রাম",
+   "চিংড়ি 450 গ্রাম",
+   "মুগের অঙ্কুর 200 গ্রাম",
+   "নারকেলের দুধ 400 মিলি",
    "রান্নার তেল 3 টেবিল চামচ (45 মিলি)",
    "লবণ 1 চা চামচ (5 গ্রাম)",
-   "বেসিল 1/2 চা চামচ (2 g) (ঐচ্ছিক)",
-   "মাছের সস 30 g (ঐচ্ছিক)",
-   "কাগজি লেবু 100 g (ঐচ্ছিক)"
+   "বেসিল 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "মাছের সস 30 গ্রাম (ঐচ্ছিক)",
+   "কাগজি লেবু 100 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Prepare the batter or dough first — mix the Rice Flour with the egg and water until smooth, with no lumps. Let it rest for 10 minutes.",
@@ -8105,10 +8382,12 @@
    "fish-sauce",
    "lime"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vietnamese Banh Xeo is a Snacks & Street Food dish from Vietnam.",
+  "description_bn": "ভিয়েতনাম বান সেও রেসিপি — Vietnam এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vietnam"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8139,18 +8418,18 @@
    "Onion 200 g (optional)"
   ],
   "ingredients_bn": [
-   "চ্যাপ্টা চালের নুডলস 150 g",
-   "গরুর নলা 450 g",
-   "লেমনগ্রাস 20 g",
-   "মাছের সস 30 g",
-   "চিলি-গার্লিক সস 30 g",
-   "কাগজি লেবু 100 g",
+   "চ্যাপ্টা চালের নুডলস 150 গ্রাম",
+   "গরুর নলা 450 গ্রাম",
+   "লেমনগ্রাস 20 গ্রাম",
+   "মাছের সস 30 গ্রাম",
+   "চিলি-গার্লিক সস 30 গ্রাম",
+   "কাগজি লেবু 100 গ্রাম",
    "রান্নার তেল 3 টেবিল চামচ (45 মিলি)",
    "লবণ 1 চা চামচ (5 গ্রাম)",
    "পানি 500 মিলি",
-   "মুগের অঙ্কুর 200 g (ঐচ্ছিক)",
-   "বেসিল 1/2 চা চামচ (2 g) (ঐচ্ছিক)",
-   "পেঁয়াজ 200 g (ঐচ্ছিক)"
+   "মুগের অঙ্কুর 200 গ্রাম (ঐচ্ছিক)",
+   "বেসিল 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "পেঁয়াজ 200 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Cut the Beef Shank into bite-size pieces and chop the vegetables. If it is raw meat, wash your hands, the knife and the board well afterwards.",
@@ -8229,10 +8508,12 @@
    "basil",
    "piyaj"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vietnamese Bun Bo Hue is a Soup dish from Vietnam.",
+  "description_bn": "ভিয়েতনাম বুন বো হুয়ে রেসিপি — Vietnam এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vietnam"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8330,10 +8611,12 @@
    "cocoa-powder"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Vietnamese Vietnamese Iced Coffee is a Drinks dish from Vietnam.",
+  "description_bn": "ভিয়েতনাম ভিয়েতনামি আইসড কফি রেসিপি — Vietnam এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vietnam"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8453,10 +8736,12 @@
    "lobon-chikon",
    "cooking-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vietnamese Bun Cha is a Noodles & Pasta dish from Vietnam.",
+  "description_bn": "ভিয়েতনাম বুন চা রেসিপি — Vietnam এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vietnam"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8577,10 +8862,12 @@
    "warm-water",
    "cooking-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vietnamese Banh Mi is a Bread & Roti dish from Vietnam.",
+  "description_bn": "ভিয়েতনাম বান মি রেসিপি — Vietnam এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vietnam"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8609,16 +8896,16 @@
    "Water - 1 litre (as needed)"
   ],
   "ingredients_bn": [
-   "ফো নুডলস - 150 g",
-   "গরুর মাংস - 500 g",
-   "পেঁয়াজ - 200 g",
-   "পেঁয়াজ পাতা - 200 g",
-   "মুগের অঙ্কুর - 140 g",
-   "কাগজি লেবু - 100 g (ঐচ্ছিক)",
-   "বেসিল - 1/2 teaspoon (2 g) (ঐচ্ছিক)",
+   "ফো নুডলস - 150 গ্রাম",
+   "গরুর মাংস - 500 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "পেঁয়াজ পাতা - 200 গ্রাম",
+   "মুগের অঙ্কুর - 140 গ্রাম",
+   "কাগজি লেবু - 100 গ্রাম (ঐচ্ছিক)",
+   "বেসিল - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 1 litre (প্রয়োজনমতো)"
+   "পানি - 1 লিটার (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Prepare the broth base first: peel and slice the onion, crush the garlic, and slice the ginger and lemongrass if using. Measure out the stock or water and all the sauces so everything is within reach once the pot is hot.",
@@ -8693,7 +8980,11 @@
    "basil"
   ],
   "description": "Clear, fragrant beef noodle soup with fresh herbs — halal beef version.",
-  "description_bn": "পরিষ্কার, সুগন্ধি গরুর মাংসের নুডলস স্যুপ তাজা ভেষজ দিয়ে — হালাল গরুর সংস্করণ।"
+  "description_bn": "পরিষ্কার, সুগন্ধি গরুর মাংসের নুডলস স্যুপ তাজা ভেষজ দিয়ে — হালাল গরুর সংস্করণ।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vietnamese-lemongrass-chicken",
@@ -8798,10 +9089,12 @@
    "vegetable-oil"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Vietnamese Lemongrass Chicken is a Meat & Chicken dish from Vietnam.",
+  "description_bn": "ভিয়েতনামিজ লেমনগ্রাস চিকেন রেসিপি — Vietnam এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vietnam"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8925,10 +9218,12 @@
    "dhonepata",
    "chilli"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vietnamese Banh Mi is a Snacks & Street Food dish from Vietnam.",
+  "description_bn": "ভিয়েতনামিজ বান মি রেসিপি — Vietnam এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vietnam"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9055,10 +9350,12 @@
    "dhone-gura",
    "steamed-rice"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vietnamese Clay Pot Fish is a Fish & Seafood dish from Vietnam.",
+  "description_bn": "ভিয়েতনামি মাটির পাত্রের মাছ রেসিপি — Vietnam এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vietnam"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9136,30 +9433,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 4712,
-   "protein": 248,
-   "carbs": 988,
-   "fat": 56,
-   "fiber_g": 216.8,
-   "sugar_g": 27.8,
-   "sodium_mg": 2252,
-   "saturated_fat_g": 27.0,
-   "vitamin_a_mcg": 3881.9,
-   "vitamin_c_mg": 313.2,
-   "vitamin_d_mcg": 0.4,
-   "vitamin_e_mg": 33.1,
-   "vitamin_k_mcg": 4333.3,
-   "vitamin_b1_mg": 4.0,
-   "vitamin_b6_mg": 7.3,
-   "vitamin_b12_mcg": 0.5,
-   "folate_mcg": 2141.8,
-   "iron_mg": 140.0,
-   "calcium_mg": 3936.9,
-   "potassium_mg": 14956.6,
-   "magnesium_mg": 2710.3,
-   "zinc_mg": 28.8
+   "kcal": 5444.2,
+   "protein": 313.5,
+   "carbs": 1138.5,
+   "fat": 67.1,
+   "fiber_g": 247.9,
+   "sugar_g": 32.1,
+   "sodium_mg": 2602,
+   "saturated_fat_g": 31.1,
+   "vitamin_a_mcg": 4485.1,
+   "vitamin_c_mg": 361.9,
+   "vitamin_d_mcg": 0.5,
+   "vitamin_e_mg": 38.3,
+   "vitamin_k_mcg": 5006.6,
+   "vitamin_b1_mg": 4.6,
+   "vitamin_b6_mg": 8.4,
+   "vitamin_b12_mcg": 0.6,
+   "folate_mcg": 2474.6,
+   "iron_mg": 161.8,
+   "calcium_mg": 4548.7,
+   "potassium_mg": 17280.7,
+   "magnesium_mg": 3131.5,
+   "zinc_mg": 33.3
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "rice-paper-wrappers",
@@ -9176,10 +9473,12 @@
    "smooth-peanut-butter",
    "lime-juice"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vietnamese Spring Rolls is a Snacks & Street Food dish from Vietnam.",
+  "description_bn": "ভিয়েতনামি স্প্রিং রোল রেসিপি — Vietnam এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vietnam"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9300,10 +9599,12 @@
    "mayonnaise",
    "chilli-sauce"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vietnamese Egg Banh Mi is a Breakfast dish from Vietnam.",
+  "description_bn": "ভিয়েতনামিজ এগ বান মি রেসিপি — Vietnam এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vietnam"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9415,10 +9716,12 @@
    "mint-leaves"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Vietnamese Banh Flan is a Desserts & Sweets dish from Vietnam.",
+  "description_bn": "ভিয়েতনামি বান ফ্লান রেসিপি — Vietnam এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vietnam"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9528,7 +9831,11 @@
    "vanilla-bean"
   ],
   "description": "Hanoi coffee topped with a thick, sweet whipped egg-yolk cream.",
-  "description_bn": "হ্যানয়ের কফি, উপরে ঘন মিষ্টি ডিমের কুসুমের ফেনা দেওয়া হয়।"
+  "description_bn": "হ্যানয়ের কফি, উপরে ঘন মিষ্টি ডিমের কুসুমের ফেনা দেওয়া হয়।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vietnamese-banh-mi-bread",
@@ -9639,10 +9946,12 @@
   "optional": [
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vietnamese Bánh Mì Bread is a Bread & Roti dish from Vietnam.",
+  "description_bn": "ভিয়েতনামিজ বান মি ব্রেড রেসিপি — Vietnam এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vietnam"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9753,14 +10062,15 @@
   ],
   "optional": [
    "roasted-peanuts",
-   "lime"
+   "lime",
+   "mixed-herbs"
   ],
-  "description": "",
-  "description_bn": "",
-  "unmatched_ingredients": [
-   "1 handful fresh herbs (mint, basil and coriander)"
+  "description": "Vietnamese Mi Quang is a Noodles & Pasta dish from Vietnam.",
+  "description_bn": "ভিয়েতনামি মি কুয়াং রেসিপি — Vietnam এর একটি Noodles & Pasta খাবার।",
+  "unmatched_ingredients": [],
+  "cuisines": [
+   "Vietnam"
   ],
-  "cuisines": [],
   "unified_from": "blog"
  },
  {
@@ -9881,10 +10191,12 @@
    "ice",
    "condensed-milk"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vietnamese Che Ba Mau Three Colour Dessert is a Desserts & Sweets dish from Vietnam.",
+  "description_bn": "ভিয়েতনামি চে বা মাউ তিন রঙের মিষ্টি রেসিপি — Vietnam এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vietnam"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10005,10 +10317,12 @@
    "fried-shallots",
    "soy-sauce-light"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Xoi is a Breakfast dish from Vietnam.",
+  "description_bn": "সই রেসিপি — Vietnam এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vietnam"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10120,7 +10434,11 @@
    "cocoa-powder"
   ],
   "description": "Strong robusta coffee dripped over ice with sweet condensed milk.",
-  "description_bn": "বরফের উপরে ঢালা কড়া রোবাস্টা কফি, মিষ্টি কনডেন্সড মিল্ক দিয়ে।"
+  "description_bn": "বরফের উপরে ঢালা কড়া রোবাস্টা কফি, মিষ্টি কনডেন্সড মিল্ক দিয়ে।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bun-bo-hue",
@@ -10193,30 +10511,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 7104,
-   "protein": 664,
-   "carbs": 300,
-   "fat": 332,
-   "fiber_g": 40.4,
-   "sugar_g": 28.6,
-   "sodium_mg": 6688,
-   "saturated_fat_g": 209.6,
-   "vitamin_a_mcg": 1770.4,
-   "vitamin_c_mg": 229.5,
-   "vitamin_d_mcg": 17.3,
-   "vitamin_e_mg": 23.1,
-   "vitamin_k_mcg": 1773.6,
-   "vitamin_b1_mg": 5.0,
-   "vitamin_b6_mg": 16.1,
-   "vitamin_b12_mcg": 207.2,
-   "folate_mcg": 1011.4,
-   "iron_mg": 114.8,
-   "calcium_mg": 1712.7,
-   "potassium_mg": 16450.2,
-   "magnesium_mg": 1323.5,
-   "zinc_mg": 217.8
+   "kcal": 5143.3,
+   "protein": 400.0,
+   "carbs": 367.2,
+   "fat": 120.6,
+   "fiber_g": 26.7,
+   "sugar_g": 20.7,
+   "sodium_mg": 4842,
+   "saturated_fat_g": 116.7,
+   "vitamin_a_mcg": 1281.8,
+   "vitamin_c_mg": 166.2,
+   "vitamin_d_mcg": 12.5,
+   "vitamin_e_mg": 16.8,
+   "vitamin_k_mcg": 1284.1,
+   "vitamin_b1_mg": 3.6,
+   "vitamin_b6_mg": 11.7,
+   "vitamin_b12_mcg": 150.0,
+   "folate_mcg": 732.3,
+   "iron_mg": 83.1,
+   "calcium_mg": 1240.0,
+   "potassium_mg": 11910.0,
+   "magnesium_mg": 958.3,
+   "zinc_mg": 157.7
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "flat-rice-noodles",
@@ -10232,7 +10550,11 @@
    "piyaj"
   ],
   "description": "Spicy lemongrass beef noodle soup from central Vietnam, richer than pho.",
-  "description_bn": "মধ্য ভিয়েতনামের ঝাল লেমনগ্রাস গরুর নুডলস স্যুপ, ফো-র চেয়ে ঘন।"
+  "description_bn": "মধ্য ভিয়েতনামের ঝাল লেমনগ্রাস গরুর নুডলস স্যুপ, ফো-র চেয়ে ঘন।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banh-cuon",
@@ -10347,7 +10669,11 @@
    "chingri"
   ],
   "description": "Delicate steamed rice rolls filled with chicken and mushroom, served with fish sauce and herbs.",
-  "description_bn": "সূক্ষ্ম ভাপা চালের রোল, মুরগি ও মাশরুম ভরা, মাছের সস ও ভেষজসহ।"
+  "description_bn": "সূক্ষ্ম ভাপা চালের রোল, মুরগি ও মাশরুম ভরা, মাছের সস ও ভেষজসহ।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cao-lau",
@@ -10462,7 +10788,11 @@
    "peanuts"
   ],
   "description": "Hoi An's exclusive noodle dish: chewy noodles, chicken, herbs and greens in a light broth.",
-  "description_bn": "হোই আনের একচেটিয়া নুডলস খাবার: চিবিয়ে খাওয়ার মতো নুডলস, মুরগি, ভেষজ ও সবজি হালকা ঝোলে।"
+  "description_bn": "হোই আনের একচেটিয়া নুডলস খাবার: চিবিয়ে খাওয়ার মতো নুডলস, মুরগি, ভেষজ ও সবজি হালকা ঝোলে।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "com-tam",
@@ -10578,7 +10908,11 @@
    "pickled-garlic"
   ],
   "description": "Broken rice served with grilled chicken, egg, cucumber and fish sauce.",
-  "description_bn": "ভাঙা চালের ভাত, গ্রিল করা মুরগি, ডিম, শসা ও ফিশ সসের সঙ্গে।"
+  "description_bn": "ভাঙা চালের ভাত, গ্রিল করা মুরগি, ডিম, শসা ও ফিশ সসের সঙ্গে।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bun-cha",
@@ -10696,7 +11030,11 @@
    "kacha-morich"
   ],
   "description": "Grilled chicken with rice noodles and herbs — Hanoi's beloved lunch, halal chicken version.",
-  "description_bn": "গ্রিল করা মুরগি নুডলস ও ভেষজ দিয়ে — হ্যানয়ের প্রিয় দুপুরের খাবার, হালাল মুরগির সংস্করণ।"
+  "description_bn": "গ্রিল করা মুরগি নুডলস ও ভেষজ দিয়ে — হ্যানয়ের প্রিয় দুপুরের খাবার, হালাল মুরগির সংস্করণ।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banh-xeo",
@@ -10814,7 +11152,11 @@
    "lime"
   ],
   "description": "Crispy golden turmeric crepe filled with chicken, prawn and bean sprouts.",
-  "description_bn": "মচমচে সোনালি হলুদ রঙের ক্রেপ, মুরগি, চিংড়ি ও অঙ্কুর ভরা।"
+  "description_bn": "মচমচে সোনালি হলুদ রঙের ক্রেপ, মুরগি, চিংড়ি ও অঙ্কুর ভরা।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "goi-cuon",
@@ -10936,7 +11278,11 @@
    "gajor"
   ],
   "description": "Fresh rice-paper rolls with prawn, chicken and herbs, dipped in peanut sauce.",
-  "description_bn": "চিংড়ি, মুরগি ও ভেষজ ভরা তাজা রাইস পেপার রোল, বাদামের সসে ডুবিয়ে খাওয়া হয়।"
+  "description_bn": "চিংড়ি, মুরগি ও ভেষজ ভরা তাজা রাইস পেপার রোল, বাদামের সসে ডুবিয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banh-mi",
@@ -11058,7 +11404,11 @@
    "soy-sauce-light"
   ],
   "description": "Crusty baguette with chicken, pickled carrot and herbs — Vietnam's famous sandwich.",
-  "description_bn": "মচমচে ব্যাগেটে মুরগি, আচার করা গাজর ও ভেষজ — ভিয়েতনামের বিখ্যাত স্যান্ডউইচ।"
+  "description_bn": "মচমচে ব্যাগেটে মুরগি, আচার করা গাজর ও ভেষজ — ভিয়েতনামের বিখ্যাত স্যান্ডউইচ।",
+  "cuisines": [
+   "Vietnam"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-pho",
@@ -11187,10 +11537,12 @@
    "chilli",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Chicken Pho is a Soup dish from Vietnam.",
+  "description_bn": "চিকেন ফো রেসিপি — Vietnam এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vietnam"
+  ],
   "unified_from": "blog"
  }
 ]

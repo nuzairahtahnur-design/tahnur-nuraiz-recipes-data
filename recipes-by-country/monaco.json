@@ -108,7 +108,11 @@
    "cream"
   ],
   "description": "Monaco Fish Pie — Monegasque baked fish pie with potato and onion.",
-  "description_bn": "মোনাকোর মাছের পাই — আলু ও পেঁয়াজ দিয়ে বেক করা মোনাকোর মাছের পাই।"
+  "description_bn": "মোনাকোর মাছের পাই — আলু ও পেঁয়াজ দিয়ে বেক করা মোনাকোর মাছের পাই।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "monaco-lemon-cake",
@@ -214,7 +218,11 @@
    "cream"
   ],
   "description": "Monaco Lemon Cake — Monegasque lemon cake with butter and sugar.",
-  "description_bn": "মোনাকোর লেবুর কেক — মাখন ও চিনি দিয়ে তৈরি মোনাকোর লেবুর কেক।"
+  "description_bn": "মোনাকোর লেবুর কেক — মাখন ও চিনি দিয়ে তৈরি মোনাকোর লেবুর কেক।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "monaco-rice-pudding",
@@ -324,7 +332,11 @@
    "blueberry"
   ],
   "description": "Monaco Rice Pudding — Monegasque rice pudding with milk, cinnamon and vanilla.",
-  "description_bn": "মোনাকোর ভাতের পুডিং — দুধ, দারুচিনি ও ভ্যানিলা দিয়ে তৈরি মোনাকোর ভাতের পুডিং।"
+  "description_bn": "মোনাকোর ভাতের পুডিং — দুধ, দারুচিনি ও ভ্যানিলা দিয়ে তৈরি মোনাকোর ভাতের পুডিং।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "monaco-tomato-salad",
@@ -434,7 +446,11 @@
    "lemon"
   ],
   "description": "Monaco Tomato Salad — Monegasque tomato salad with onion, garlic and cucumber.",
-  "description_bn": "মোনাকোর টমেটোর সালাদ — পেঁয়াজ, রসুন ও শসা দিয়ে তৈরি মোনাকোর টমেটোর সালাদ।"
+  "description_bn": "মোনাকোর টমেটোর সালাদ — পেঁয়াজ, রসুন ও শসা দিয়ে তৈরি মোনাকোর টমেটোর সালাদ।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "monaco-beef-stew",
@@ -549,7 +565,11 @@
    "gajor"
   ],
   "description": "Monaco Beef Stew — Monegasque beef stewed with tomato, onion and turmeric.",
-  "description_bn": "মোনাকোর গরুর ঝোল — টমেটো, পেঁয়াজ ও হলুদ দিয়ে রান্না করা মোনাকোর গরুর মাংস।"
+  "description_bn": "মোনাকোর গরুর ঝোল — টমেটো, পেঁয়াজ ও হলুদ দিয়ে রান্না করা মোনাকোর গরুর মাংস।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "monaco-grilled-chicken",
@@ -660,7 +680,11 @@
    "capsicum"
   ],
   "description": "Monaco Grilled Chicken — Monegasque chicken grilled with lemon, garlic and turmeric.",
-  "description_bn": "মোনাকোর গ্রিল মুরগি — লেবু, রসুন ও হলুদ দিয়ে গ্রিল করা মোনাকোর মুরগি।"
+  "description_bn": "মোনাকোর গ্রিল মুরগি — লেবু, রসুন ও হলুদ দিয়ে গ্রিল করা মোনাকোর মুরগি।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "monaco-grilled-fish",
@@ -773,7 +797,11 @@
    "gajor"
   ],
   "description": "Monaco Grilled Fish — Monegasque fish grilled with lemon, garlic and herbs.",
-  "description_bn": "মোনাকোর গ্রিল মাছ — লেবু, রসুন ও ভেষজ দিয়ে গ্রিল করা মোনাকোর মাছ।"
+  "description_bn": "মোনাকোর গ্রিল মাছ — লেবু, রসুন ও ভেষজ দিয়ে গ্রিল করা মোনাকোর মাছ।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "monaco-pumpkin-soup",
@@ -886,7 +914,11 @@
    "gajor"
   ],
   "description": "Monaco Pumpkin Soup — Monegasque creamy pumpkin soup with potato and cream.",
-  "description_bn": "মোনাকোর কুমড়ার স্যুপ — আলু ও ক্রিম দিয়ে তৈরি মোনাকোর ক্রিমি কুমড়ার স্যুপ।"
+  "description_bn": "মোনাকোর কুমড়ার স্যুপ — আলু ও ক্রিম দিয়ে তৈরি মোনাকোর ক্রিমি কুমড়ার স্যুপ।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "monaco-chicken-soup",
@@ -1003,7 +1035,11 @@
    "alu"
   ],
   "description": "Monaco Chicken Soup — Monegasque chicken soup with noodles and carrot.",
-  "description_bn": "মোনাকোর মুরগির স্যুপ — নুডলস ও গাজর দিয়ে তৈরি মোনাকোর মুরগির স্যুপ।"
+  "description_bn": "মোনাকোর মুরগির স্যুপ — নুডলস ও গাজর দিয়ে তৈরি মোনাকোর মুরগির স্যুপ।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "monaco-fish-soup",
@@ -1118,7 +1154,11 @@
    "lemon"
   ],
   "description": "Monaco Fish Soup — Monegasque fish soup with tomato, onion and pepper.",
-  "description_bn": "মোনাকোর মাছের স্যুপ — টমেটো, পেঁয়াজ ও মরিচ দিয়ে তৈরি মোনাকোর মাছের স্যুপ।"
+  "description_bn": "মোনাকোর মাছের স্যুপ — টমেটো, পেঁয়াজ ও মরিচ দিয়ে তৈরি মোনাকোর মাছের স্যুপ।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "saumon-grille-monaco",
@@ -1229,7 +1269,11 @@
    "piyaj"
   ],
   "description": "Saumon Grillé — Monégasque grilled salmon with garlic, dill and lemon.",
-  "description_bn": "সোমোঁ গ্রিয়ে — রসুন, ডিল ও লেবু দিয়ে ঝলসানো মোনাকোর স্যামন মাছ।"
+  "description_bn": "সোমোঁ গ্রিয়ে — রসুন, ডিল ও লেবু দিয়ে ঝলসানো মোনাকোর স্যামন মাছ।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poulet-aux-herbes-monaco",
@@ -1343,7 +1387,11 @@
    "celery"
   ],
   "description": "Poulet aux Herbes — Monégasque roast chicken with garlic, thyme and lemon.",
-  "description_bn": "পুলে ওজ এরব — রসুন, থাইম ও লেবু দিয়ে রান্না করা মোনাকোর মুরগির রোস্ট।"
+  "description_bn": "পুলে ওজ এরব — রসুন, থাইম ও লেবু দিয়ে রান্না করা মোনাকোর মুরগির রোস্ট।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gratin-de-pommes-de-terre-monaco",
@@ -1454,7 +1502,11 @@
    "nutmeg"
   ],
   "description": "Gratin de Pommes de Terre — Monégasque potatoes baked in cream with cheese.",
-  "description_bn": "গ্রাতাঁ দে পোম দে তের — পনির দিয়ে ক্রিমে বেক করা মোনাকোর আলু।"
+  "description_bn": "গ্রাতাঁ দে পোম দে তের — পনির দিয়ে ক্রিমে বেক করা মোনাকোর আলু।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soupe-de-tomates-monaco",
@@ -1567,7 +1619,11 @@
    "olive-oil"
   ],
   "description": "Soupe de Tomates — Monégasque tomato soup with basil, onion and cream.",
-  "description_bn": "সুপ দে তোমাত — তুলসী, পেঁয়াজ ও ক্রিম দিয়ে তৈরি মোনাকোর টমেটোর স্যুপ।"
+  "description_bn": "সুপ দে তোমাত — তুলসী, পেঁয়াজ ও ক্রিম দিয়ে তৈরি মোনাকোর টমেটোর স্যুপ।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mousse-au-citron-monaco",
@@ -1675,7 +1731,11 @@
    "rose-water"
   ],
   "description": "Mousse au Citron — Monégasque light lemon mousse with cream and sugar.",
-  "description_bn": "মুস ও সিত্রোঁ — ক্রিম ও চিনি দিয়ে তৈরি মোনাকোর হালকা লেবুর মুস।"
+  "description_bn": "মুস ও সিত্রোঁ — ক্রিম ও চিনি দিয়ে তৈরি মোনাকোর হালকা লেবুর মুস।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "creme-brulee-monaco",
@@ -1785,7 +1845,11 @@
    "almonds"
   ],
   "description": "Crème Brûlée — Monégasque baked cream custard with a caramelised sugar top.",
-  "description_bn": "ক্রেম ব্রুলে — ক্যারামেলাইজড চিনির স্তরসহ মোনাকোর বেক করা ক্রিমের কাস্টার্ড।"
+  "description_bn": "ক্রেম ব্রুলে — ক্যারামেলাইজড চিনির স্তরসহ মোনাকোর বেক করা ক্রিমের কাস্টার্ড।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gateau-au-citron-monaco",
@@ -1893,7 +1957,11 @@
    "rose-water"
   ],
   "description": "Gâteau au Citron — Monégasque lemon cake with butter and cream.",
-  "description_bn": "গাতো ও সিত্রোঁ — মাখন ও ক্রিম দিয়ে তৈরি মোনাকোর লেবুর কেক।"
+  "description_bn": "গাতো ও সিত্রোঁ — মাখন ও ক্রিম দিয়ে তৈরি মোনাকোর লেবুর কেক।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tarte-aux-poires-monaco",
@@ -2006,7 +2074,11 @@
    "cream"
   ],
   "description": "Tarte aux Poires — Monégasque pear tart with cinnamon and butter pastry.",
-  "description_bn": "তার্ত ও পোয়ার — দারুচিনি ও মাখনের পেস্ট্রি দিয়ে তৈরি মোনাকোর নাশপাতির টার্ট।"
+  "description_bn": "তার্ত ও পোয়ার — দারুচিনি ও মাখনের পেস্ট্রি দিয়ে তৈরি মোনাকোর নাশপাতির টার্ট।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tarte-aux-fraises-monaco",
@@ -2116,7 +2188,11 @@
    "almonds"
   ],
   "description": "Tarte aux Fraises — Monégasque strawberry tart with cream and butter pastry.",
-  "description_bn": "তার্ত ও ফ্রেজ — ক্রিম ও মাখনের পেস্ট্রি দিয়ে তৈরি মোনাকোর স্ট্রবেরির টার্ট।"
+  "description_bn": "তার্ত ও ফ্রেজ — ক্রিম ও মাখনের পেস্ট্রি দিয়ে তৈরি মোনাকোর স্ট্রবেরির টার্ট।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "salade-de-gambas-monaco",
@@ -2227,7 +2303,11 @@
    "avocado"
   ],
   "description": "Salade de Gambas — Monégasque prawn salad with tomato, onion and lemon.",
-  "description_bn": "সালাদ দে গাম্বাস — টমেটো, পেঁয়াজ ও লেবু দিয়ে তৈরি মোনাকোর চিংড়ির সালাদ।"
+  "description_bn": "সালাদ দে গাম্বাস — টমেটো, পেঁয়াজ ও লেবু দিয়ে তৈরি মোনাকোর চিংড়ির সালাদ।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "frisceu-monaco",
@@ -2342,7 +2422,11 @@
    "lemon"
   ],
   "description": "Frisceu — Ligurian yeast fritters with onion and herbs, fried golden and eaten hot.",
-  "description_bn": "ফ্রিসচেউ — পেঁয়াজ ও ভেষজ দিয়ে খামিরের ভাজা লিগুরিয়ার ফ্রিটার, সোনালি করে ভেজে গরম খাওয়া হয়।"
+  "description_bn": "ফ্রিসচেউ — পেঁয়াজ ও ভেষজ দিয়ে খামিরের ভাজা লিগুরিয়ার ফ্রিটার, সোনালি করে ভেজে গরম খাওয়া হয়।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "torta-pasqualina-monaco",
@@ -2458,7 +2542,11 @@
    "dhonepata"
   ],
   "description": "Torta pasqualina — a Ligurian Easter pie of spinach, ricotta and whole eggs in crisp pastry.",
-  "description_bn": "তোর্তা পাসকোয়ালিনা — পালং শাক, রিকোটা ও আস্ত ডিম দিয়ে মুচমুচে পেস্ট্রিতে বানানো লিগুরিয়ার ইস্টারের পাই।"
+  "description_bn": "তোর্তা পাসকোয়ালিনা — পালং শাক, রিকোটা ও আস্ত ডিম দিয়ে মুচমুচে পেস্ট্রিতে বানানো লিগুরিয়ার ইস্টারের পাই।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cappon-magro-monaco",
@@ -2574,7 +2662,11 @@
    "dhonepata"
   ],
   "description": "Cappon magro — a layered Ligurian seafood and vegetable salad with shrimp, tuna and peppers.",
-  "description_bn": "কাপ্পন মাগরো — চিংড়ি, টুনা ও ক্যাপসিকাম দিয়ে স্তরে স্তরে সাজানো লিগুরিয়ার সামুদ্রিক খাবার ও সবজির সালাদ।"
+  "description_bn": "কাপ্পন মাগরো — চিংড়ি, টুনা ও ক্যাপসিকাম দিয়ে স্তরে স্তরে সাজানো লিগুরিয়ার সামুদ্রিক খাবার ও সবজির সালাদ।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "coniglio-alla-ligure",
@@ -2692,7 +2784,11 @@
    "capsicum"
   ],
   "description": "Coniglio alla ligure — Ligurian rabbit cooked with olives, pine nuts and garlic, a Riviera classic.",
-  "description_bn": "কোনিলিও আল্লা লিগুরে — জলপাই, পাইন বাদাম ও রসুন দিয়ে রান্না করা লিগুরিয়ার খরগোশ, রিভিয়েরার একটি ক্লাসিক খাবার।"
+  "description_bn": "কোনিলিও আল্লা লিগুরে — জলপাই, পাইন বাদাম ও রসুন দিয়ে রান্না করা লিগুরিয়ার খরগোশ, রিভিয়েরার একটি ক্লাসিক খাবার।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "minestrone-genovese-monaco",
@@ -2810,7 +2906,11 @@
    "lemon"
   ],
   "description": "Minestrone alla genovese — a Ligurian vegetable and bean soup with carrot, zucchini and tomato.",
-  "description_bn": "মিনেস্ত্রোনে আল্লা জেনোভেজে — গাজর, জুকিনি ও টমেটো দিয়ে বিন ও সবজির লিগুরিয়ার একটি স্যুপ।"
+  "description_bn": "মিনেস্ত্রোনে আল্লা জেনোভেজে — গাজর, জুকিনি ও টমেটো দিয়ে বিন ও সবজির লিগুরিয়ার একটি স্যুপ।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "focaccia-genovese-monaco",
@@ -2922,7 +3022,11 @@
    "tomato"
   ],
   "description": "Focaccia genovese — a Ligurian olive-oil flatbread with garlic and salt, baked in Monaco’s bakeries.",
-  "description_bn": "ফোকাচ্চা জেনোভেজে — রসুন ও লবণ দিয়ে জলপাই তেলে বানানো লিগুরিয়ার ফ্ল্যাটব্রেড, মোনাকোর বেকারিতে সেঁকা হয়।"
+  "description_bn": "ফোকাচ্চা জেনোভেজে — রসুন ও লবণ দিয়ে জলপাই তেলে বানানো লিগুরিয়ার ফ্ল্যাটব্রেড, মোনাকোর বেকারিতে সেঁকা হয়।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fleurs-de-courgette-farcies",
@@ -3037,7 +3141,11 @@
    "capsicum"
   ],
   "description": "Fleurs de courgette farcies — zucchini flowers stuffed with ricotta and herbs, a Monégasque favourite.",
-  "description_bn": "ফ্ল্যর দে কুরজেত ফারসি — রিকোটা ও ভেষজ ভরা জুকিনি ফুল, মোনাকোর একটি প্রিয় খাবার।"
+  "description_bn": "ফ্ল্যর দে কুরজেত ফারসি — রিকোটা ও ভেষজ ভরা জুকিনি ফুল, মোনাকোর একটি প্রিয় খাবার।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gnocchi-monaco",
@@ -3151,7 +3259,11 @@
    "dhonepata"
   ],
   "description": "Gnocchi — soft potato dumplings with butter and herbs, a Ligurian favourite eaten in Monaco.",
-  "description_bn": "নিওকি — মাখন ও ভেষজ দিয়ে নরম আলুর ডাম্পলিং, মোনাকোতে খাওয়া লিগুরিয়ার একটি প্রিয় খাবার।"
+  "description_bn": "নিওকি — মাখন ও ভেষজ দিয়ে নরম আলুর ডাম্পলিং, মোনাকোতে খাওয়া লিগুরিয়ার একটি প্রিয় খাবার।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "u-pan-de-natale",
@@ -3267,7 +3379,11 @@
    "vanilla-bean"
   ],
   "description": "U pan de natale — Monaco’s Christmas bread, a round loaf decorated with walnuts in a cross and olive sprigs.",
-  "description_bn": "উ পান দে নাতালে — মোনাকোর বড়দিনের রুটি, ক্রুশ আকারে আখরোট ও জলপাইয়ের ডাল দিয়ে সাজানো গোল রুটি।"
+  "description_bn": "উ পান দে নাতালে — মোনাকোর বড়দিনের রুটি, ক্রুশ আকারে আখরোট ও জলপাইয়ের ডাল দিয়ে সাজানো গোল রুটি।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "galapian",
@@ -3382,7 +3498,11 @@
    "daruchini"
   ],
   "description": "Galapian — a traditional Monégasque almond dessert cake, one of the principality’s classic sweets.",
-  "description_bn": "গালাপিয়ান — বাদাম দিয়ে বানানো মোনাকোর একটি ঐতিহ্যবাহী মিষ্টি কেক, রাজ্যের একটি ক্লাসিক মিষ্টি।"
+  "description_bn": "গালাপিয়ান — বাদাম দিয়ে বানানো মোনাকোর একটি ঐতিহ্যবাহী মিষ্টি কেক, রাজ্যের একটি ক্লাসিক মিষ্টি।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tarte-aux-courgettes",
@@ -3498,7 +3618,11 @@
    "thyme"
   ],
   "description": "Tarte aux courgettes — buttery pastry filled with zucchini, egg and goat cheese, a sunny Provençal tart.",
-  "description_bn": "তার্ত ও কুরজেত — জুকিনি, ডিম ও ছাগলের পনির ভরা মাখন-পেস্ট্রি, প্রোভঁসের রোদেলা টার্ট।"
+  "description_bn": "তার্ত ও কুরজেত — জুকিনি, ডিম ও ছাগলের পনির ভরা মাখন-পেস্ট্রি, প্রোভঁসের রোদেলা টার্ট।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "salade-de-fruits-de-mer",
@@ -3614,7 +3738,11 @@
    "dill"
   ],
   "description": "Salade de fruits de mer — chilled prawns, mussels and squid tossed with lemon, olive oil and parsley.",
-  "description_bn": "সালাদ দ্য ফ্রুই দ্য মের — ঠান্ডা চিংড়ি, ঝিনুক ও স্কুইড লেবু, জলপাই তেল ও পার্সলে দিয়ে মেশানো হয়।"
+  "description_bn": "সালাদ দ্য ফ্রুই দ্য মের — ঠান্ডা চিংড়ি, ঝিনুক ও স্কুইড লেবু, জলপাই তেল ও পার্সলে দিয়ে মেশানো হয়।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soupe-de-courgettes-menthe",
@@ -3730,7 +3858,11 @@
    "basil"
   ],
   "description": "Soupe de courgettes à la menthe — silky zucchini soup brightened with fresh mint and a swirl of cream.",
-  "description_bn": "সুপ দ্য কুরজেত আ লা মঁত — তাজা পুদিনা দিয়ে সতেজ করা মসৃণ জুকিনি সুপ, ওপরে ক্রিমের ছোঁয়া দেওয়া হয়।"
+  "description_bn": "সুপ দ্য কুরজেত আ লা মঁত — তাজা পুদিনা দিয়ে সতেজ করা মসৃণ জুকিনি সুপ, ওপরে ক্রিমের ছোঁয়া দেওয়া হয়।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sole-meuniere-monaco",
@@ -3838,7 +3970,11 @@
    "dill"
   ],
   "description": "Sole meunière — sole lightly floured and pan-fried in butter, served with lemon and parsley.",
-  "description_bn": "সোল মুনিয়ের — ময়দা মাখিয়ে মাখনে ভাজা সোল মাছ, লেবু ও পার্সলের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "সোল মুনিয়ের — ময়দা মাখিয়ে মাখনে ভাজা সোল মাছ, লেবু ও পার্সলের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "daurade-en-papillote",
@@ -3952,7 +4088,11 @@
    "dill"
   ],
   "description": "Daurade en papillote — sea bream steamed in a paper parcel with tomato, lemon and herbs, opened at the table.",
-  "description_bn": "দোরাদ অঁ পাপিয়োত — টমেটো, লেবু ও ভেষজ দিয়ে কাগজের মোড়কে ভাপে রান্না করা সি ব্রিম মাছ, টেবিলে মোড়ক খুলে পরিবেশন করা হয়।"
+  "description_bn": "দোরাদ অঁ পাপিয়োত — টমেটো, লেবু ও ভেষজ দিয়ে কাগজের মোড়কে ভাপে রান্না করা সি ব্রিম মাছ, টেবিলে মোড়ক খুলে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poulpe-grille",
@@ -4066,7 +4206,11 @@
    "thyme"
   ],
   "description": "Poulpe grillé — tender octopus charred on the grill with lemon, garlic and paprika, finished with olive oil and parsley.",
-  "description_bn": "পুল্প গ্রিয়ে — লেবু, রসুন ও পাপরিকা দিয়ে গ্রিলে ঝলসানো নরম অক্টোপাস, জলপাই তেল ও পার্সলে দিয়ে শেষ করা হয়।"
+  "description_bn": "পুল্প গ্রিয়ে — লেবু, রসুন ও পাপরিকা দিয়ে গ্রিলে ঝলসানো নরম অক্টোপাস, জলপাই তেল ও পার্সলে দিয়ে শেষ করা হয়।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "moules-provencale",
@@ -4180,7 +4324,11 @@
    "thyme"
   ],
   "description": "Moules à la provençale — mussels simmered in a tomato, garlic and herb sauce, served with crusty bread for the juices.",
-  "description_bn": "মুল আ লা প্রোভঁসাল — টমেটো, রসুন ও ভেষজের ঝোলে সেদ্ধ ঝিনুক, ঝোল মাখানোর জন্য শক্ত রুটির সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "মুল আ লা প্রোভঁসাল — টমেটো, রসুন ও ভেষজের ঝোলে সেদ্ধ ঝিনুক, ঝোল মাখানোর জন্য শক্ত রুটির সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gambas-a-l-ail",
@@ -4294,7 +4442,11 @@
    "thyme"
   ],
   "description": "Gambas à l'ail — plump prawns sizzled in garlic butter with parsley and lemon, a classic Côte d'Azur starter.",
-  "description_bn": "গামবাস আ লাই — রসুন-মাখনে পার্সলে ও লেবু দিয়ে ভাজা বড় চিংড়ি, কোত দাজুরের ক্লাসিক স্টার্টার।"
+  "description_bn": "গামবাস আ লাই — রসুন-মাখনে পার্সলে ও লেবু দিয়ে ভাজা বড় চিংড়ি, কোত দাজুরের ক্লাসিক স্টার্টার।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "loup-en-croute-de-sel",
@@ -4412,7 +4564,11 @@
    "dill"
   ],
   "description": "Loup en croûte de sel — whole sea bass baked inside a salt crust with lemon and herbs, cracked open at the table.",
-  "description_bn": "লুপ অঁ ক্রুত দ্য সেল — লেবু ও ভেষজ দিয়ে লবণের খোলসের ভেতরে পুরো সি বাস মাছ সেঁকা হয়, টেবিলে খোলস ভেঙে পরিবেশন করা হয়।"
+  "description_bn": "লুপ অঁ ক্রুত দ্য সেল — লেবু ও ভেষজ দিয়ে লবণের খোলসের ভেতরে পুরো সি বাস মাছ সেঁকা হয়, টেবিলে খোলস ভেঙে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "crepes-suzette",
@@ -4525,7 +4681,11 @@
    "cream"
   ],
   "description": "Crêpes Suzette — thin crêpes served in a warm orange-butter sauce, flambéed tableside in the classic Monte Carlo style.",
-  "description_bn": "ক্রেপ সুজেট — কমলার মাখন-ঝোলে গরম পাতলা ক্রেপ পরিবেশন করা হয়, ক্লাসিক মন্টে কার্লো ধাঁচে টেবিলের পাশে আগুনে ঝলসে দেওয়া হয়।"
+  "description_bn": "ক্রেপ সুজেট — কমলার মাখন-ঝোলে গরম পাতলা ক্রেপ পরিবেশন করা হয়, ক্লাসিক মন্টে কার্লো ধাঁচে টেবিলের পাশে আগুনে ঝলসে দেওয়া হয়।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tarte-tropezienne",
@@ -4640,7 +4800,11 @@
    "lemon-zest"
   ],
   "description": "Tarte tropézienne — a soft orange-blossom brioche split and filled with vanilla cream, a Riviera classic.",
-  "description_bn": "তার্ত ত্রোপেজিয়েন — কমলার ফুলের সুগন্ধে নরম ব্রিয়শ রুটি কেটে ভ্যানিলা ক্রিম ভরা হয়, রিভিয়েরার ক্লাসিক মিষ্টি।"
+  "description_bn": "তার্ত ত্রোপেজিয়েন — কমলার ফুলের সুগন্ধে নরম ব্রিয়শ রুটি কেটে ভ্যানিলা ক্রিম ভরা হয়, রিভিয়েরার ক্লাসিক মিষ্টি।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beignets-de-courgettes",
@@ -4754,7 +4918,11 @@
    "lemon"
   ],
   "description": "Monégasque courgette fritters — crisp golden puffs of grated courgette, egg and Parmesan, fried in olive oil.",
-  "description_bn": "মোনাকোর জুকিনির বেনিয়ে — কোরানো জুকিনি, ডিম ও পারমেজান পনিরের মুচমুচে সোনালি বড়া, জলপাই তেলে ভাজা।"
+  "description_bn": "মোনাকোর জুকিনির বেনিয়ে — কোরানো জুকিনি, ডিম ও পারমেজান পনিরের মুচমুচে সোনালি বড়া, জলপাই তেলে ভাজা।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "daurade-provencale",
@@ -4868,7 +5036,11 @@
    "black-pepper"
   ],
   "description": "Monégasque Provençal sea bream — baked with tomatoes, olives and garlic in the style of the Riviera.",
-  "description_bn": "মোনাকোর প্রোভঁসাল সি ব্রিম — টমেটো, জলপাই ও রসুন দিয়ে রিভিয়েরার ধাঁচে বেক করা হয়।"
+  "description_bn": "মোনাকোর প্রোভঁসাল সি ব্রিম — টমেটো, জলপাই ও রসুন দিয়ে রিভিয়েরার ধাঁচে বেক করা হয়।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "loup-grille",
@@ -4979,7 +5151,11 @@
    "capers"
   ],
   "description": "Monégasque grilled sea bass — a whole Mediterranean sea bass grilled with lemon, garlic and herbs.",
-  "description_bn": "মোনাকোর গ্রিল করা সি বাস — লেবু, রসুন ও ভেষজ দিয়ে গ্রিল করা গোটা ভূমধ্যসাগরীয় সি বাস মাছ।"
+  "description_bn": "মোনাকোর গ্রিল করা সি বাস — লেবু, রসুন ও ভেষজ দিয়ে গ্রিল করা গোটা ভূমধ্যসাগরীয় সি বাস মাছ।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gratin-de-courgettes",
@@ -5093,7 +5269,11 @@
    "nutmeg"
   ],
   "description": "Monégasque courgette gratin — sliced zucchini baked in cream and egg under a golden Gruyère crust.",
-  "description_bn": "মোনাকোর জুকিনির গ্রাতাঁ — ক্রিম ও ডিমে কাটা জুকিনি, ওপরে সোনালি গ্রুইয়ের পনিরের আবরণ।"
+  "description_bn": "মোনাকোর জুকিনির গ্রাতাঁ — ক্রিম ও ডিমে কাটা জুকিনি, ওপরে সোনালি গ্রুইয়ের পনিরের আবরণ।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tian-de-legumes",
@@ -5207,7 +5387,11 @@
    "basil"
   ],
   "description": "Monégasque vegetable tian — thinly sliced zucchini, aubergine and tomato baked in rows with thyme and olive oil.",
-  "description_bn": "মোনাকোর সবজির তিয়াঁ — পাতলা করে কাটা জুকিনি, বেগুন ও টমেটো থাইম ও জলপাই তেলে সারি করে বেক করা হয়।"
+  "description_bn": "মোনাকোর সবজির তিয়াঁ — পাতলা করে কাটা জুকিনি, বেগুন ও টমেটো থাইম ও জলপাই তেলে সারি করে বেক করা হয়।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tarte-a-la-tomate",
@@ -5323,7 +5507,11 @@
    "parsley"
   ],
   "description": "Monégasque tomato tart — crisp pastry spread with mustard, layered with ripe tomatoes, basil and melted mozzarella.",
-  "description_bn": "মোনাকোর টমেটোর তার্ত — সরষে মাখানো মুচমুচে পেস্ট্রির ওপর পাকা টমেটো, তুলসী ও গলানো মোজারেলা।"
+  "description_bn": "মোনাকোর টমেটোর তার্ত — সরষে মাখানো মুচমুচে পেস্ট্রির ওপর পাকা টমেটো, তুলসী ও গলানো মোজারেলা।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soupe-de-poissons",
@@ -5445,7 +5633,11 @@
    "lemon"
   ],
   "description": "Monégasque fish soup — saffron-scented broth of fish and shellfish, served with toasted bread and cheese.",
-  "description_bn": "মোনাকোর মাছের স্যুপ — জাফরানের সুগন্ধে মাছ ও ঝিনুকের ঝোল, ভাজা রুটি ও পনিরের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "মোনাকোর মাছের স্যুপ — জাফরানের সুগন্ধে মাছ ও ঝিনুকের ঝোল, ভাজা রুটি ও পনিরের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "escabeche-de-sardines",
@@ -5561,7 +5753,11 @@
    "capsicum"
   ],
   "description": "Monégasque marinated sardines — fried sardines steeped in a tangy vinegar, onion and bay-leaf marinade.",
-  "description_bn": "মোনাকোর মেরিনেট করা সার্ডিন — ভাজা সার্ডিন মাছ টক ভিনেগার, পেঁয়াজ ও তেজপাতার মেরিনেডে ভেজানো হয়।"
+  "description_bn": "মোনাকোর মেরিনেট করা সার্ডিন — ভাজা সার্ডিন মাছ টক ভিনেগার, পেঁয়াজ ও তেজপাতার মেরিনেডে ভেজানো হয়।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "salade-de-poulpe",
@@ -5675,7 +5871,11 @@
    "capers"
   ],
   "description": "Monégasque octopus salad — tender poached octopus with potatoes, celery and lemon in olive oil.",
-  "description_bn": "মোনাকোর অক্টোপাসের সালাদ — আলু, সেলারি ও লেবুর সঙ্গে জলপাই তেলে নরম সেদ্ধ অক্টোপাস।"
+  "description_bn": "মোনাকোর অক্টোপাসের সালাদ — আলু, সেলারি ও লেবুর সঙ্গে জলপাই তেলে নরম সেদ্ধ অক্টোপাস।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tarte-au-citron-monaco",
@@ -5783,7 +5983,11 @@
   ],
   "optional": [],
   "description": "Crisp pastry filled with tangy lemon cream, a Riviera classic served in Monaco.",
-  "description_bn": "টক মিষ্টি লেবুর ক্রিম ভরা মুচমুচে পেস্ট্রি, মোনাকোতে পরিবেশিত রিভিয়েরার ক্লাসিক মিষ্টি।"
+  "description_bn": "টক মিষ্টি লেবুর ক্রিম ভরা মুচমুচে পেস্ট্রি, মোনাকোতে পরিবেশিত রিভিয়েরার ক্লাসিক মিষ্টি।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "thon-a-la-provencale",
@@ -5892,7 +6096,11 @@
    "parsley"
   ],
   "description": "Seared tuna in a Provençal sauce of tomato, peppers, olives and garlic.",
-  "description_bn": "টমেটো, মরিচ, জলপাই ও রসুনের প্রোভঁসাল সসে ভাজা টুনা।"
+  "description_bn": "টমেটো, মরিচ, জলপাই ও রসুনের প্রোভঁসাল সসে ভাজা টুনা।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "calamars-farcis",
@@ -6008,7 +6216,11 @@
    "lemon"
   ],
   "description": "Tender squid stuffed with a herbed breadcrumb filling, simmered in tomato sauce.",
-  "description_bn": "ভেষজ ব্রেডক্রাম্বের পুর ভরা নরম স্কুইড, টমেটোর সসে সেদ্ধ করা হয়।"
+  "description_bn": "ভেষজ ব্রেডক্রাম্বের পুর ভরা নরম স্কুইড, টমেটোর সসে সেদ্ধ করা হয়।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bourride-de-lotte",
@@ -6122,7 +6334,11 @@
    "black-pepper"
   ],
   "description": "Provençal monkfish poached with potatoes in a saffron broth, served with garlicky aioli.",
-  "description_bn": "জাফরানের ঝোলে আলু দিয়ে সেদ্ধ করা প্রোভঁসাল মঙ্কফিশ, রসুনের আইওলি দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "জাফরানের ঝোলে আলু দিয়ে সেদ্ধ করা প্রোভঁসাল মঙ্কফিশ, রসুনের আইওলি দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tapenade-monaco",
@@ -6226,7 +6442,11 @@
    "parsley"
   ],
   "description": "Provençal olive spread with anchovy and capers, eaten on bread along the Riviera.",
-  "description_bn": "অ্যাঙ্কোভি ও কেপারস সহ প্রোভঁসাল জলপাইয়ের স্প্রেড, রিভিয়েরায় রুটির সঙ্গে খাওয়া হয়।"
+  "description_bn": "অ্যাঙ্কোভি ও কেপারস সহ প্রোভঁসাল জলপাইয়ের স্প্রেড, রিভিয়েরায় রুটির সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soupe-au-pistou-monaco",
@@ -6345,7 +6565,11 @@
    "gajor"
   ],
   "description": "Provençal vegetable and bean soup stirred with pistou, the basil, garlic and olive oil paste.",
-  "description_bn": "প্রোভঁসাল সবজি ও ডালের স্যুপ, তুলসী, রসুন ও অলিভ অয়েলের পেস্ট পিস্তু মিশিয়ে।"
+  "description_bn": "প্রোভঁসাল সবজি ও ডালের স্যুপ, তুলসী, রসুন ও অলিভ অয়েলের পেস্ট পিস্তু মিশিয়ে।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ravioli-monegasque",
@@ -6455,7 +6679,11 @@
    "black-pepper"
   ],
   "description": "Monaco's traditional meat-filled ravioli, served in broth or with tomato sauce.",
-  "description_bn": "মোনাকোর ঐতিহ্যবাহী মাংস ভরা রাভিওলি, ঝোল বা টমেটো সসে পরিবেশিত।"
+  "description_bn": "মোনাকোর ঐতিহ্যবাহী মাংস ভরা রাভিওলি, ঝোল বা টমেটো সসে পরিবেশিত।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "grand-aioli-monaco",
@@ -6527,30 +6755,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 564,
-   "protein": 21,
-   "carbs": 55,
-   "fat": 32,
-   "fiber_g": 25.7,
-   "sugar_g": 16.8,
-   "sodium_mg": 15000,
-   "saturated_fat_g": 16.3,
-   "vitamin_a_mcg": 220.3,
-   "vitamin_c_mg": 100.4,
-   "vitamin_d_mcg": 3.0,
-   "vitamin_e_mg": 17.4,
-   "vitamin_k_mcg": 138.2,
-   "vitamin_b1_mg": 1.7,
-   "vitamin_b6_mg": 1.7,
-   "vitamin_b12_mcg": 1.6,
-   "folate_mcg": 834.8,
-   "iron_mg": 13.5,
-   "calcium_mg": 268.2,
-   "potassium_mg": 2876.5,
-   "magnesium_mg": 273.5,
-   "zinc_mg": 6.4
+   "kcal": 2510.3,
+   "protein": 44.9,
+   "carbs": 122.6,
+   "fat": 213.8,
+   "fiber_g": 39.3,
+   "sugar_g": 33.5,
+   "sodium_mg": 9200,
+   "saturated_fat_g": 32.4,
+   "vitamin_a_mcg": 440.5,
+   "vitamin_c_mg": 200.8,
+   "vitamin_d_mcg": 6.0,
+   "vitamin_e_mg": 34.8,
+   "vitamin_k_mcg": 276.3,
+   "vitamin_b1_mg": 3.4,
+   "vitamin_b6_mg": 3.3,
+   "vitamin_b12_mcg": 3.2,
+   "folate_mcg": 1669.5,
+   "iron_mg": 26.9,
+   "calcium_mg": 536.4,
+   "potassium_mg": 5753.0,
+   "magnesium_mg": 547.1,
+   "zinc_mg": 12.8
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "roshun",
@@ -6567,7 +6795,11 @@
    "tomato"
   ],
   "description": "Garlic mayonnaise served with boiled vegetables and salt cod, the festive platter of the Riviera.",
-  "description_bn": "রসুনের মেয়োনিজ সেদ্ধ সবজি ও লবণ দেওয়া কড মাছের সঙ্গে, রিভিয়েরার উৎসবের থালা।"
+  "description_bn": "রসুনের মেয়োনিজ সেদ্ধ সবজি ও লবণ দেওয়া কড মাছের সঙ্গে, রিভিয়েরার উৎসবের থালা।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ratatouille-monaco",
@@ -6681,7 +6913,11 @@
    "parsley"
   ],
   "description": "Slow-cooked Provençal vegetables — aubergine, courgette, pepper and tomato — in olive oil and herbs.",
-  "description_bn": "অলিভ অয়েল ও ভেষজে ধীরে রান্না প্রোভঁসাল সবজি — বেগুন, জুকিনি, মরিচ ও টমেটো।"
+  "description_bn": "অলিভ অয়েল ও ভেষজে ধীরে রান্না প্রোভঁসাল সবজি — বেগুন, জুকিনি, মরিচ ও টমেটো।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "salade-nicoise-monaco",
@@ -6799,7 +7035,11 @@
    "parsley"
   ],
   "description": "The classic Riviera salad of egg, green beans, potato, tomato and anchovy with olive oil and lemon.",
-  "description_bn": "ডিম, সবুজ মটরশুঁটি, আলু, টমেটো ও অ্যাঙ্কোভি দিয়ে অলিভ অয়েল ও লেবুর ক্লাসিক রিভিয়েরা সালাদ।"
+  "description_bn": "ডিম, সবুজ মটরশুঁটি, আলু, টমেটো ও অ্যাঙ্কোভি দিয়ে অলিভ অয়েল ও লেবুর ক্লাসিক রিভিয়েরা সালাদ।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "florentine-monaco",
@@ -6827,16 +7067,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "কাঠবাদাম - ৬০ g",
-   "কমলার খোসা - ১ চা চামচ (5 g)",
-   "ক্যাস্টার সুগার - ১০০ g",
-   "মাখন - ৩০ g",
-   "ময়দা - ৪০০ g",
-   "মধু - ২ টেবিল চামচ (30 g)",
-   "চকলেট চিপস - ৩০ g (ঐচ্ছিক)",
+   "কাঠবাদাম - ৬০ গ্রাম",
+   "কমলার খোসা - ১ চা চামচ (5 গ্রাম)",
+   "ক্যাস্টার সুগার - ১০০ গ্রাম",
+   "মাখন - ৩০ গ্রাম",
+   "ময়দা - ৪০০ গ্রাম",
+   "মধু - ২ টেবিল চামচ (30 গ্রাম)",
+   "চকলেট চিপস - ৩০ গ্রাম (ঐচ্ছিক)",
    "ভ্যানিলা বিন - ১ চা চামচ ভ্যানিলা এসেন্স (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Heat the oven to 180°C. Line a baking tray with baking paper so the biscuits release easily.",
@@ -6909,7 +7149,11 @@
    "vanilla-bean"
   ],
   "description": "Thin crisp almond biscuit with orange peel, coated on one side in chocolate.",
-  "description_bn": "কমলার খোসা মেশানো পাতলা মচমচে বাদামের বিস্কুট, একপাশে চকলেটের প্রলেপ।"
+  "description_bn": "কমলার খোসা মেশানো পাতলা মচমচে বাদামের বিস্কুট, একপাশে চকলেটের প্রলেপ।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pan-bagnat",
@@ -6937,16 +7181,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ময়দা - ৪০০ g",
-   "টুনা মাছ - ৫০০ g",
-   "টমেটো - ২০০ g (২টি মাঝারি টমেটো)",
+   "ময়দা - ৪০০ গ্রাম",
+   "টুনা মাছ - ৫০০ গ্রাম",
+   "টমেটো - ২০০ গ্রাম (২টি মাঝারি টমেটো)",
    "ডিম - ৪টি ডিম",
-   "অলিভ / জয়তুন - ১০০ g",
+   "অলিভ / জয়তুন - ১০০ গ্রাম",
    "জলপাই তেল - ৩ টেবিল চামচ",
-   "শসা - ৩০০ g (ঐচ্ছিক)",
-   "বেসিল - ১০ g (এক মুঠো) (ঐচ্ছিক)",
+   "শসা - ৩০০ গ্রাম (ঐচ্ছিক)",
+   "বেসিল - ১০ গ্রাম (এক মুঠো) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Put 400 g refined flour and 1 teaspoon salt in a large bowl. Add about 200 ml lukewarm water and 3 tablespoons olive oil a little at a time, mixing into a firm dough.",
@@ -7019,7 +7263,11 @@
    "basil"
   ],
   "description": "Salade niçoise served on bread and dipped in olive oil, vinegar, garlic and basil.",
-  "description_bn": "রুটিতে পরিবেশিত নিসোয়াজ সালাদ, অলিভ অয়েল, ভিনেগার, রসুন ও তুলসীতে ডোবানো।"
+  "description_bn": "রুটিতে পরিবেশিত নিসোয়াজ সালাদ, অলিভ অয়েল, ভিনেগার, রসুন ও তুলসীতে ডোবানো।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bouillabaisse-monaco",
@@ -7048,17 +7296,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "স্ন্যাপার মাছ - ৫০০ g",
-   "সি বাস মাছ - ৫০০ g",
-   "টমেটো - ২০০ g (২টি মাঝারি টমেটো)",
-   "রসুন - ৪ কোয়া (15 g)",
+   "স্ন্যাপার মাছ - ৫০০ গ্রাম",
+   "সি বাস মাছ - ৫০০ গ্রাম",
+   "টমেটো - ২০০ গ্রাম (২টি মাঝারি টমেটো)",
+   "রসুন - ৪ কোয়া (15 গ্রাম)",
    "জলপাই তেল - ৩ টেবিল চামচ",
-   "জাফরান - এক চিমটি (প্রায় 0.5 g)",
-   "পেঁয়াজ - ২০০ g (২টি মাঝারি পেঁয়াজ)",
-   "ঝিনুক (মাসেল) - ৩০০ g (ঐচ্ছিক)",
+   "জাফরান - এক চিমটি (প্রায় 0.5 গ্রাম)",
+   "পেঁয়াজ - ২০০ গ্রাম (২টি মাঝারি পেঁয়াজ)",
+   "ঝিনুক (মাসেল) - ৩০০ গ্রাম (ঐচ্ছিক)",
    "লেবু - ১টি (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut 500 g snapper and 500 g sea bass into even chunks about 5 cm across and pat them dry. Keep the fish cold until you cook it. Wash your hands after touching raw fish.",
@@ -7132,7 +7380,11 @@
    "lemon"
   ],
   "description": "Rich Riviera seafood stew of several fish in a saffron tomato broth.",
-  "description_bn": "জাফরান-টমেটো ঝোলে নানা মাছের সমৃদ্ধ সামুদ্রিক স্ট্যু।"
+  "description_bn": "জাফরান-টমেটো ঝোলে নানা মাছের সমৃদ্ধ সামুদ্রিক স্ট্যু।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beignets-fleurs-courgette",
@@ -7159,15 +7411,15 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "জুকিনি - ৪০০ g",
-   "ময়দা - ৪০০ g",
+   "জুকিনি - ৪০০ গ্রাম",
+   "ময়দা - ৪০০ গ্রাম",
    "ডিম - ৪টি ডিম",
-   "দুধ - ২৫০ ml",
+   "দুধ - ২৫০ মিলি",
    "সূর্যমুখী তেল - ৩ টেবিল চামচ",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
-   "টমেটো - ২০০ g (২টি মাঝারি টমেটো) (ঐচ্ছিক)",
-   "পার্সলে - ৩০ g (১ ছোট আঁটি) (ঐচ্ছিক)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
+   "টমেটো - ২০০ গ্রাম (২টি মাঝারি টমেটো) (ঐচ্ছিক)",
+   "পার্সলে - ৩০ গ্রাম (১ ছোট আঁটি) (ঐচ্ছিক)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Pick 12 fresh zucchini flowers, or use 400 g sliced zucchini if flowers are not available. Rinse the flowers gently in cold water and pat dry; remove the bitter stamen from inside each flower.",
@@ -7240,7 +7492,11 @@
    "parsley"
   ],
   "description": "Crisp deep-fried courgette flower fritters, served with tomato sauce.",
-  "description_bn": "মচমচে ভাজা কুরজেত ফুলের ফ্রিটার, টমেটো সস দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "মচমচে ভাজা কুরজেত ফুলের ফ্রিটার, টমেটো সস দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "anchoiade",
@@ -7268,16 +7524,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "অ্যাংচোভি মাছ - ৫০০ g",
+   "অ্যাংচোভি মাছ - ৫০০ গ্রাম",
    "জলপাই তেল - ৩ টেবিল চামচ",
-   "রসুন - ৪ কোয়া (15 g)",
-   "ভিনেগার - ১ টেবিল চামচ (15 ml)",
+   "রসুন - ৪ কোয়া (15 গ্রাম)",
+   "ভিনেগার - ১ টেবিল চামচ (15 মিলি)",
    "লেবু - ১টি",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "কেপার - ১ টেবিল চামচ (15 g) (ঐচ্ছিক)",
-   "পার্সলে - ৩০ g (১ ছোট আঁটি) (ঐচ্ছিক)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "কেপার - ১ টেবিল চামচ (15 গ্রাম) (ঐচ্ছিক)",
+   "পার্সলে - ৩০ গ্রাম (১ ছোট আঁটি) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse 500 g anchovy fillets briefly under cold water and pat them dry with paper towels. If they are very salty, soak them in cold water for 10 minutes, then drain well.",
@@ -7350,7 +7606,11 @@
    "parsley"
   ],
   "description": "Salty anchovy paste beaten with olive oil, spread on bread as a Riviera appetiser.",
-  "description_bn": "অলিভ অয়েলে মেশানো নোনতা অ্যাঙ্কোভি পেস্ট, রুটির ওপর মাখিয়ে খাওয়া হয়।"
+  "description_bn": "অলিভ অয়েলে মেশানো নোনতা অ্যাঙ্কোভি পেস্ট, রুটির ওপর মাখিয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "brandaminciun",
@@ -7378,16 +7638,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "কড মাছ - ৫০০ g",
-   "রসুন - ৪ কোয়া (15 g)",
+   "কড মাছ - ৫০০ গ্রাম",
+   "রসুন - ৪ কোয়া (15 গ্রাম)",
    "জলপাই তেল - ৩ টেবিল চামচ",
-   "ক্রিম - ১০০ ml",
-   "দুধ - ২৫০ ml",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "পার্সলে - ৩০ g (১ ছোট আঁটি) (ঐচ্ছিক)",
+   "ক্রিম - ১০০ মিলি",
+   "দুধ - ২৫০ মিলি",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "পার্সলে - ৩০ গ্রাম (১ ছোট আঁটি) (ঐচ্ছিক)",
    "লেবু - ১টি (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Soak 500 g salted cod in cold water for 12 hours, changing the water 3 or 4 times, to remove the extra salt. If you use fresh cod, skip the soaking and add 1 teaspoon salt instead.",
@@ -7460,7 +7720,11 @@
    "lemon"
   ],
   "description": "Salt cod whipped with garlic, oil and cream, traditionally served at Christmas.",
-  "description_bn": "লবণাক্ত কড মাছ রসুন, তেল ও ক্রিম দিয়ে মাখানো, ঐতিহ্যগতভাবে ক্রিসমাসে পরিবেশন করা হয়।"
+  "description_bn": "লবণাক্ত কড মাছ রসুন, তেল ও ক্রিম দিয়ে মাখানো, ঐতিহ্যগতভাবে ক্রিসমাসে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rouget-de-roche",
@@ -7571,7 +7835,11 @@
    "white-vinegar"
   ],
   "description": "Monégasque grilled red mullet with lemon, garlic and olive oil, from the Riviera catch.",
-  "description_bn": "মোনাকোর গ্রিল করা লাল মুলেট মাছ, লেবু, রসুন ও অলিভ অয়েল দিয়ে, রিভিয়েরার ধরা মাছ।"
+  "description_bn": "মোনাকোর গ্রিল করা লাল মুলেট মাছ, লেবু, রসুন ও অলিভ অয়েল দিয়ে, রিভিয়েরার ধরা মাছ।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "petits-farcis",
@@ -7687,7 +7955,11 @@
    "black-pepper"
   ],
   "description": "Monégasque stuffed vegetables, zucchini, tomato and peppers filled with seasoned meat.",
-  "description_bn": "মোনাকোর পুর ভরা সবজি, জুকিনি, টমেটো ও মরিচে মশলাদার মাংসের পুর।"
+  "description_bn": "মোনাকোর পুর ভরা সবজি, জুকিনি, টমেটো ও মরিচে মশলাদার মাংসের পুর।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "swiss-chard-pie",
@@ -7801,7 +8073,11 @@
    "pine-nut"
   ],
   "description": "Monégasque pie of Swiss chard, cheese and rice between two layers of pastry.",
-  "description_bn": "দুই স্তর পেস্ট্রির মাঝে সুইস চার্ড, পনির ও ভাতের মোনেগাস্ক পাই।"
+  "description_bn": "দুই স্তর পেস্ট্রির মাঝে সুইস চার্ড, পনির ও ভাতের মোনেগাস্ক পাই।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "stocafi",
@@ -7911,7 +8187,11 @@
    "dhonepata"
   ],
   "description": "Monaco's dried cod stewed with tomato, olives and herbs.",
-  "description_bn": "টমেটো, জলপাই ও ভেষজ দিয়ে রান্না মোনাকোর শুকনো কড মাছের স্টু।"
+  "description_bn": "টমেটো, জলপাই ও ভেষজ দিয়ে রান্না মোনাকোর শুকনো কড মাছের স্টু।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fougasse-monegasque",
@@ -8023,7 +8303,11 @@
    "lemon"
   ],
   "description": "Monaco’s emblematic sweet bread, studded with pine nuts and aniseed in the colours of the flag.",
-  "description_bn": "মোনাকোর প্রতীকী মিষ্টি রুটি, পাইন বাদাম ও মৌরি দিয়ে, পতাকার রঙে সাজানো।"
+  "description_bn": "মোনাকোর প্রতীকী মিষ্টি রুটি, পাইন বাদাম ও মৌরি দিয়ে, পতাকার রঙে সাজানো।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "socca",
@@ -8123,7 +8407,11 @@
    "roshun"
   ],
   "description": "Thin chickpea-flour pancake baked on a hot tray, torn and eaten with cracked pepper.",
-  "description_bn": "ছোলার আটার পাতলা প্যানকেক গরম ট্রেতে সেঁকে, ছিঁড়ে গোলমরিচ দিয়ে খাওয়া হয়।"
+  "description_bn": "ছোলার আটার পাতলা প্যানকেক গরম ট্রেতে সেঁকে, ছিঁড়ে গোলমরিচ দিয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "stocafi-halal",
@@ -8230,7 +8518,11 @@
    "pine-nuts"
   ],
   "description": "Dried cod stewed low and slow with tomato, olives and herbs — halal version, no wine.",
-  "description_bn": "শুকনো কড মাছ টমেটো, জলপাই ও ভেষজ দিয়ে ধীরে রান্না করা — হালাল সংস্করণ, ওয়াইন নেই।"
+  "description_bn": "শুকনো কড মাছ টমেটো, জলপাই ও ভেষজ দিয়ে ধীরে রান্না করা — হালাল সংস্করণ, ওয়াইন নেই।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pissaladiere",
@@ -8338,7 +8630,11 @@
    "black-pepper"
   ],
   "description": "Monégasque onion tart with anchovies, olives and thyme.",
-  "description_bn": "অ্যাঙ্কোভি, জলপাই ও থাইম দিয়ে মোনাকোর পেঁয়াজের টার্ট।"
+  "description_bn": "অ্যাঙ্কোভি, জলপাই ও থাইম দিয়ে মোনাকোর পেঁয়াজের টার্ট।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "barbagiuan",
@@ -8444,7 +8740,11 @@
    "black-pepper"
   ],
   "description": "Monaco's national dish — crisp fried pastry filled with chard and ricotta.",
-  "description_bn": "মোনাকোর জাতীয় খাবার — মচমচে ভাজা পেস্ট্রিতে চার্ড শাক ও রিকোটা ভরা।"
+  "description_bn": "মোনাকোর জাতীয় খাবার — মচমচে ভাজা পেস্ট্রিতে চার্ড শাক ও রিকোটা ভরা।",
+  "cuisines": [
+   "Monaco"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "barbagiuan-au-fromage",
@@ -8480,17 +8780,17 @@
    "জায়ফল"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Spinach and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Spinach and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Cheese Curds and Butter in a large pot over medium heat.",
    "Add Black Pepper and stir until fragrant.",
-   "Add Moida (Refined Flour), Spinach and Egg and stir to mix everything together.",
+   "Add Refined Flour, Spinach and Egg and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Nutmeg near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, পালং শাক ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পালং শাক ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে চিজ কার্ড ও মাখন গরম করুন।",
    "গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, পালং শাক ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -8502,7 +8802,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1435.7,
    "protein": 60.2,
@@ -8544,7 +8844,10 @@
   "description": "Barbagiuan au Fromage — crisp pastries filled with cheese and spinach.",
   "description_bn": "বারবাজিউয়ান ও ফ্রোমাজ — চিজ ও পালং শাকের পুর ভরা মচমচে পেস্ট্রি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "fougasse-aux-herbes",
@@ -8580,10 +8883,10 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Get Moida (Refined Flour) and Yeast ready before you start.",
+   "Get Refined Flour and Yeast ready before you start.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Rosemary, Thyme and Black Pepper and stir until fragrant.",
-   "Add Moida (Refined Flour) and Yeast and stir to mix everything together.",
+   "Add Refined Flour and Yeast and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Pink Salt and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -8602,7 +8905,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 941.8,
    "protein": 23.4,
@@ -8644,7 +8947,10 @@
   "description": "Fougasse aux Herbes — olive oil flatbread baked with rosemary and thyme.",
   "description_bn": "ফুগাস ও জার্ব — রোজমেরি ও থাইম দিয়ে সেঁকা অলিভ অয়েলের ফ্ল্যাটব্রেড।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "pan-bagnat-au-thon",
@@ -8682,7 +8988,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Bread Loaf, Tuna, Tomato, Egg, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tuna, Tomato, Egg, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
    "Add Bread Loaf, Tuna, Tomato, Egg and Lemon and stir to mix everything together.",
@@ -8692,7 +8998,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "পাউরুটি, টুনা মাছ, টমেটো, ডিম, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টুনা মাছ, টমেটো, ডিম, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "পাউরুটি, টুনা মাছ, টমেটো, ডিম ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -8704,7 +9010,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1098.4,
    "protein": 76.2,
@@ -8747,7 +9053,10 @@
   "description": "Pan-Bagnat au Thon — bread sandwich with tuna, tomato, egg and onion.",
   "description_bn": "প্যান বানিয়া ও টোঁ — টুনা মাছ, টমেটো, ডিম ও পেঁয়াজ দিয়ে তৈরি রুটির স্যান্ডউইচ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "tian-de-courgettes",
@@ -8807,7 +9116,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 693.4,
    "protein": 28.2,
@@ -8850,7 +9159,10 @@
   "description": "Tian de Courgettes — baked zucchini and tomato with herbs and cheese.",
   "description_bn": "তিয়াঁ দে কুরজেত — ভেষজ ও চিজ দিয়ে সেঁকা জুকিনি ও টমেটো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "gratin-de-tomates",
@@ -8888,17 +9200,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Tomato, Moida (Refined Flour) and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cheese Curds and Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Basil and stir until fragrant.",
-   "Add Tomato and Moida (Refined Flour) and stir to mix everything together.",
+   "Add Tomato and Refined Flour and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper and Parsley near the end so they stay fresh.",
    "Sprinkle over Basil just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "টমেটো, ময়দা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে চিজ কার্ড ও জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেসিল দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "টমেটো ও ময়দা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -8910,7 +9222,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1394.0,
    "protein": 47.1,
@@ -8953,7 +9265,10 @@
   "description": "Gratin de Tomates — baked tomatoes with cheese, garlic and basil.",
   "description_bn": "গ্রাতাঁ দে টমেট — চিজ, রসুন ও বেসিল দিয়ে সেঁকা টমেটো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "salade-de-thon-mc",
@@ -9011,7 +9326,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 597.1,
    "protein": 52.0,
@@ -9054,7 +9369,10 @@
   "description": "Salade de Thon — fresh tuna salad with tomato, lemon and herbs.",
   "description_bn": "সালাদ দে টোঁ — টমেটো, লেবু ও ভেষজ দিয়ে তৈরি তাজা টুনা মাছের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "soupe-de-legumes-mc",
@@ -9114,7 +9432,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 444.6,
    "protein": 10.5,
@@ -9157,7 +9475,10 @@
   "description": "Soupe de Légumes — garden vegetable soup with carrot, potato and celery.",
   "description_bn": "সুপ দে লেগুম — গাজর, আলু ও সেলারি দিয়ে রান্না করা বাগানের সবজির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "loup-au-citron",
@@ -9193,7 +9514,7 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Sea Bass, Lemon, Dill and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sea Bass, Lemon and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Sea Bass, Lemon and Cream and stir to mix everything together.",
@@ -9203,7 +9524,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "সি বাস মাছ, লেবু, ডিল ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সি বাস মাছ, লেবু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "সি বাস মাছ, লেবু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9215,7 +9536,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 539.0,
    "protein": 40.8,
@@ -9257,7 +9578,10 @@
   "description": "Loup au Citron — sea bass baked with lemon, dill and butter.",
   "description_bn": "লু ও সিত্রোঁ — লেবু, ডিল ও মাখন দিয়ে সেঁকা সামুদ্রিক মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "gambas-grillees",
@@ -9293,10 +9617,10 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns) and Lemon — cut them into even pieces so they cook at the same speed.",
-   "Rub Shrimp (Prawns) and Lemon all over with Garlic, Black Pepper and Coriander Leaves.",
+   "Wash and prepare Shrimp and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Rub Shrimp and Lemon all over with Garlic, Black Pepper and Coriander Leaves.",
    "Brush the grill pan with Olive Oil and heat it over medium-high heat.",
-   "Grill Shrimp (Prawns) and Lemon until cooked through and lightly charred at the edges, turning once.",
+   "Grill Shrimp and Lemon until cooked through and lightly charred at the edges, turning once.",
    "Serve with Capsicum and Tomato on the side.",
    "Sprinkle over Coriander Leaves and squeeze over Lemon just before serving.",
    "Serve hot."
@@ -9313,7 +9637,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 389.0,
    "protein": 34.0,
@@ -9355,7 +9679,10 @@
   "description": "Gambas Grillées — grilled prawns with lemon, garlic and herbs.",
   "description_bn": "গাম্বাস গ্রিয়ে — লেবু, রসুন ও ভেষজ দিয়ে গ্রিল করা চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "tarte-aux-pommes",
@@ -9391,9 +9718,9 @@
    "কাঠবাদাম"
   ],
   "steps_en": [
-   "Measure out Apple, Moida (Refined Flour), Sugar and Egg so everything is ready before you start.",
+   "Measure out Apple, Refined Flour, Sugar and Egg so everything is ready before you start.",
    "Melt Butter and stir in Cinnamon until fragrant, then mix into the bowl.",
-   "Mix Apple, Moida (Refined Flour), Sugar and Egg together in a large bowl until well combined.",
+   "Mix Apple, Refined Flour, Sugar and Egg together in a large bowl until well combined.",
    "Fold in Vanilla Bean and Almond.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -9411,7 +9738,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1274.3,
    "protein": 40.5,
@@ -9453,7 +9780,10 @@
   "description": "Tarte aux Pommes — buttery apple tart with cinnamon and a golden crust.",
   "description_bn": "তার্ত ও পোম — দারুচিনি দিয়ে তৈরি সোনালি খোসাসহ মাখনের আপেলের টার্ট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "monaco-lamb-stew",
@@ -9513,7 +9843,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 729.5,
    "protein": 44.8,
@@ -9556,7 +9886,10 @@
   "description": "Slow-cooked lamb stew with potato, carrot and tomato.",
   "description_bn": "আলু, গাজর ও টমেটো দিয়ে ধীরে রান্না করা ভেড়ার মাংসের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "monaco-chicken-stew",
@@ -9616,7 +9949,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 598.0,
    "protein": 70.4,
@@ -9659,7 +9992,10 @@
   "description": "Hearty chicken stew with potato, carrot and tomato.",
   "description_bn": "আলু, গাজর ও টমেটো দিয়ে ঘন মুরগির স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "monaco-beef-soup",
@@ -9719,7 +10055,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 768.0,
    "protein": 60.4,
@@ -9762,7 +10098,10 @@
   "description": "Hearty beef soup with potato, carrot and tomato.",
   "description_bn": "আলু, গাজর ও টমেটো দিয়ে ঘন গরুর মাংসের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "monaco-lentil-soup",
@@ -9822,7 +10161,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 686.0,
    "protein": 42.5,
@@ -9865,7 +10204,10 @@
   "description": "Earthy lentil soup with carrot, tomato and pepper.",
   "description_bn": "গাজর, টমেটো ও মরিচ দিয়ে মাটির স্বাদের মসুর ডালের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "monaco-grilled-shrimp",
@@ -9903,10 +10245,10 @@
    "জলপাই তেল"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Lemon, Capsicum and Onion — cut them into even pieces so they cook at the same speed.",
-   "Rub Shrimp (Prawns), Lemon and Capsicum all over with Garlic and Black Pepper.",
+   "Wash and prepare Shrimp, Lemon, Capsicum and Onion — cut them into even pieces so they cook at the same speed.",
+   "Rub Shrimp, Lemon and Capsicum all over with Garlic and Black Pepper.",
    "Brush the grill pan with Olive Oil and heat it over medium-high heat.",
-   "Grill Shrimp (Prawns), Lemon and Capsicum until cooked through and lightly charred at the edges, turning once.",
+   "Grill Shrimp, Lemon and Capsicum until cooked through and lightly charred at the edges, turning once.",
    "Serve with Parsley, Tomato and Olive Oil on the side.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
@@ -9923,7 +10265,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 430.3,
    "protein": 35.2,
@@ -9966,7 +10308,10 @@
   "description": "Char-grilled shrimp with lemon, garlic and hot pepper.",
   "description_bn": "লেবু, রসুন ও ঝাল মরিচ দিয়ে কয়লায় গ্রিল করা চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "monaco-fried-fish",
@@ -10004,17 +10349,17 @@
    "পেঁয়াজ"
   ],
   "steps_en": [
-   "Wash and prepare Cod, Moida (Refined Flour), Lemon and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cod, Lemon and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a pan over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Cod, Moida (Refined Flour), Lemon and Capsicum in a single layer and fry until golden on one side.",
+   "Add Cod, Refined Flour, Lemon and Capsicum in a single layer and fry until golden on one side.",
    "Turn them over and fry the other side until golden and cooked through.",
    "Stir in Parsley, Tomato and Onion near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কড মাছ, ময়দা, লেবু ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কড মাছ, লেবু ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "কড়াই মাঝারি আঁচে গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কড মাছ, ময়দা, লেবু ও ক্যাপসিকাম এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
@@ -10026,7 +10371,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 977.0,
    "protein": 52.5,
@@ -10069,7 +10414,10 @@
   "description": "Crisp fried fish with lemon, garlic and pepper.",
   "description_bn": "লেবু, রসুন ও মরিচ দিয়ে মচমচে ভাজা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "monaco-cucumber-salad",
@@ -10125,7 +10473,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 317.4,
    "protein": 5.8,
@@ -10168,7 +10516,10 @@
   "description": "Cool cucumber and tomato salad with lemon dressing.",
   "description_bn": "লেবুর ড্রেসিংয়ে ঠান্ডা শসা ও টমেটোর সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "monaco-almond-cake",
@@ -10206,9 +10557,9 @@
    "কমলার খোসা"
   ],
   "steps_en": [
-   "Measure out Almond, Moida (Refined Flour), Sugar, Egg and Lemon so everything is ready before you start.",
+   "Measure out Almond, Refined Flour, Sugar, Egg and Lemon so everything is ready before you start.",
    "Melt Butter and mix into the bowl.",
-   "Mix Almond, Moida (Refined Flour), Sugar, Egg and Lemon together in a large bowl until well combined.",
+   "Mix Almond, Refined Flour, Sugar, Egg and Lemon together in a large bowl until well combined.",
    "Fold in Vanilla Bean, Cinnamon and Orange Zest.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -10226,7 +10577,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1241.6,
    "protein": 40.8,
@@ -10269,7 +10620,10 @@
   "description": "Rich almond cake with lemon, baked golden.",
   "description_bn": "লেবু দিয়ে সোনালি বেক করা ঘন বাদামের কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "monaco-pasta-tomato",
@@ -10307,7 +10661,7 @@
    "মোজারেলা"
   ],
   "steps_en": [
-   "Wash and prepare Spaghetti, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil and Mozzarella in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Basil and stir until fragrant.",
    "Add Spaghetti, Tomato and Capsicum and stir to mix everything together.",
@@ -10317,7 +10671,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "স্প্যাগেটি, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল ও মোজারেলা গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেসিল দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "স্প্যাগেটি, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10329,7 +10683,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 923.0,
    "protein": 39.1,
@@ -10372,7 +10726,10 @@
   "description": "Spaghetti in a fresh tomato and basil sauce.",
   "description_bn": "তাজা টমেটো ও বেসিলের সসে স্প্যাগেটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "monaco-risotto-mushrooms",
@@ -10432,7 +10789,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1525.1,
    "protein": 59.9,
@@ -10475,7 +10832,10 @@
   "description": "Creamy mushroom risotto with onion and parmesan.",
   "description_bn": "পেঁয়াজ ও পারমেসান দিয়ে ক্রিমি মাশরুমের রিসোত্তো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "monaco-bean-soup",
@@ -10515,7 +10875,7 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Red Kidney Beans, Potato, Carrot, Onion and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Red Kidney Beans, Potato, Carrot and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Bay Leaf and stir until fragrant.",
    "Add Red Kidney Beans, Potato, Carrot and Water and stir to mix everything together.",
@@ -10525,7 +10885,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "লাল রাজমা শিম, আলু, গাজর, পেঁয়াজ ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লাল রাজমা শিম, আলু, গাজর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও তেজপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "লাল রাজমা শিম, আলু, গাজর ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10537,7 +10897,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 430.5,
    "protein": 20.2,
@@ -10581,7 +10941,10 @@
   "description": "Hearty bean soup with potato, carrot and bay leaf, cooked slowly.",
   "description_bn": "আলু, গাজর ও তেজপাতা দিয়ে ধীরে রান্না করা ভরপুর শিমের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "monaco-pea-soup",
@@ -10621,7 +10984,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Green Peas, Potato, Carrot, Onion and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Green Peas, Potato, Carrot and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Green Peas, Potato, Carrot, Water and Cream and stir to mix everything together.",
@@ -10631,7 +10994,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "সবুজ মটর, আলু, গাজর, পেঁয়াজ ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সবুজ মটর, আলু, গাজর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "সবুজ মটর, আলু, গাজর, পানি ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10643,7 +11006,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 515.8,
    "protein": 16.0,
@@ -10687,7 +11050,10 @@
   "description": "Gentle pea soup with potato and carrot, finished with a swirl of cream.",
   "description_bn": "আলু ও গাজর দিয়ে তৈরি নরম মটরশুঁটির স্যুপ, ক্রিম দিয়ে শেষ করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "monaco-potato-soup",
@@ -10727,7 +11093,7 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Carrot, Onion, Tomato and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Carrot, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Potato, Carrot, Tomato, Water and Cream and stir to mix everything together.",
@@ -10737,7 +11103,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, গাজর, পেঁয়াজ, টমেটো ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, গাজর, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, গাজর, টমেটো, পানি ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10749,7 +11115,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 412.3,
    "protein": 8.8,
@@ -10793,7 +11159,10 @@
   "description": "Creamy potato soup with carrot, tomato and onion.",
   "description_bn": "গাজর, টমেটো ও পেঁয়াজ দিয়ে তৈরি আলুর ক্রিম স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "monaco-fish-stew",
@@ -10855,7 +11224,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 569.3,
    "protein": 57.0,
@@ -10899,7 +11268,10 @@
   "description": "Fish stewed with tomato, onion and olive oil, with lime.",
   "description_bn": "টমেটো, পেঁয়াজ ও জলপাই তেল দিয়ে সিদ্ধ করা মাছ, লেবু মেশানো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "monaco-meatballs",
@@ -10939,17 +11311,17 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Beef Mince (Keema), Onion, Egg, Breadcrumbs, Moida (Refined Flour) and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince, Onion and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Parmesan in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Beef Mince (Keema), Egg, Breadcrumbs and Moida (Refined Flour) and stir to mix everything together.",
+   "Add Beef Mince, Egg, Breadcrumbs and Refined Flour and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parmesan and Tomato near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর কিমা, পেঁয়াজ, ডিম, ব্রেডক্রাম্ব, ময়দা ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা, পেঁয়াজ ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও পারমেজান পনির গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর কিমা, ডিম, ব্রেডক্রাম্ব ও ময়দা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10961,7 +11333,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 2006.7,
    "protein": 109.3,
@@ -11005,7 +11377,10 @@
   "description": "Tender beef meatballs with onion and parsley, pan fried in butter.",
   "description_bn": "পেঁয়াজ ও পার্সলে দিয়ে তৈরি নরম গরুর মাংসের বল, মাখনে ভাজা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "monaco-walnut-cake",
@@ -11045,9 +11420,9 @@
    "লেবু"
   ],
   "steps_en": [
-   "Measure out Walnut, Moida (Refined Flour), Egg, Sugar, Baking Powder and Vanilla Bean so everything is ready before you start.",
+   "Measure out Walnut, Refined Flour, Egg, Sugar, Baking Powder and Vanilla Bean so everything is ready before you start.",
    "Melt Butter and Milk and mix into the bowl.",
-   "Mix Walnut, Moida (Refined Flour), Egg, Sugar, Baking Powder, Vanilla Bean and Milk together in a large bowl until well combined.",
+   "Mix Walnut, Refined Flour, Egg, Sugar, Baking Powder, Vanilla Bean and Milk together in a large bowl until well combined.",
    "Fold in Cinnamon and Lemon.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -11065,7 +11440,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1322.9,
    "protein": 42.1,
@@ -11109,7 +11484,10 @@
   "description": "Rich walnut cake with vanilla, moist and nutty.",
   "description_bn": "ভ্যানিলা দিয়ে তৈরি সমৃদ্ধ আখরোটের কেক, নরম ও বাদামের স্বাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "monaco-roast-chicken",
@@ -11169,7 +11547,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 638.0,
    "protein": 66.0,
@@ -11213,7 +11591,10 @@
   "description": "Whole chicken roasted with lemon, garlic, thyme and vegetables.",
   "description_bn": "লেবু, রসুন, থাইম ও সবজি দিয়ে ভাজা আস্ত মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "monaco-grilled-squid",
@@ -11251,7 +11632,7 @@
    "অরেগানো"
   ],
   "steps_en": [
-   "Wash and prepare Squid, Lemon, Parsley and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Squid, Lemon and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Rub Squid, Lemon and Capsicum all over with Garlic and Black Pepper.",
    "Brush the grill pan with Olive Oil and heat it over medium-high heat.",
    "Grill Squid, Lemon and Capsicum until cooked through and lightly charred at the edges, turning once.",
@@ -11260,7 +11641,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "স্কুইড, লেবু, পার্সলে ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্কুইড, লেবু ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "স্কুইড, লেবু ও ক্যাপসিকাম-এর গায়ে রসুন ও গোলমরিচ ভালো করে মাখুন।",
    "গ্রিল প্যানে জলপাই তেল মাখিয়ে মাঝারি-বেশি আঁচে গরম করুন।",
    "স্কুইড, লেবু ও ক্যাপসিকাম গ্রিল করুন, একবার উল্টে, যতক্ষণ না ভালোভাবে রান্না হয় ও কিনারায় হালকা পোড়া দাগ পড়ে।",
@@ -11271,7 +11652,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 452.1,
    "protein": 35.3,
@@ -11314,7 +11695,10 @@
   "description": "Squid grilled over charcoal with lemon, garlic and parsley.",
   "description_bn": "লেবু, রসুন ও পার্সলে দিয়ে কয়লায় গ্রিল করা স্কুইড।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "monaco-beet-salad",
@@ -11352,7 +11736,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash Beetroot, Onion, Lemon, Parsley and Dill and cut into even pieces.",
+   "Wash Beetroot, Onion and Lemon and cut into even pieces.",
    "Put Beetroot and Lemon in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Sprinkle over Black Pepper and toss once more.",
@@ -11361,7 +11745,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "বিটরুট, পেঁয়াজ, লেবু, পার্সলে ও ডিল ধুয়ে সমান টুকরো করে কাটুন।",
+   "বিটরুট, পেঁয়াজ ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে বিটরুট ও লেবু রাখুন।",
    "উপরে জলপাই তেল ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে গোলমরিচ ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -11372,7 +11756,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 379.7,
    "protein": 7.2,
@@ -11415,7 +11799,10 @@
   "description": "Boiled beetroot salad with onion, lemon, olive oil and herbs.",
   "description_bn": "পেঁয়াজ, লেবু, জলপাই তেল ও ভেষজ দিয়ে সিদ্ধ বিটের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "monaco-chickpea-salad",
@@ -11455,8 +11842,8 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash Chhola, Onion, Lemon, Parsley and Tomato and cut into even pieces.",
-   "Put Chhola, Lemon and Tomato in a large bowl.",
+   "Wash Chickpeas, Onion, Lemon and Tomato and cut into even pieces.",
+   "Put Chickpeas, Lemon and Tomato in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Sprinkle over Garlic and Black Pepper and toss once more.",
    "Add Capsicum and Dill and mix once more.",
@@ -11464,7 +11851,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "ছোলা, পেঁয়াজ, লেবু, পার্সলে ও টমেটো ধুয়ে সমান টুকরো করে কাটুন।",
+   "ছোলা, পেঁয়াজ, লেবু ও টমেটো ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে ছোলা, লেবু ও টমেটো রাখুন।",
    "উপরে জলপাই তেল ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে রসুন ও গোলমরিচ ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -11475,7 +11862,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 853.1,
    "protein": 34.3,
@@ -11519,7 +11906,10 @@
   "description": "Chickpea salad with onion, tomato, lemon and olive oil.",
   "description_bn": "পেঁয়াজ, টমেটো, লেবু ও জলপাই তেল দিয়ে ছোলার সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "tourte-de-blettes-monaco",
@@ -11559,16 +11949,16 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Swiss Chard, Bread Flour, Egg, Sugar, Golden Raisins (Sultanas), Pine Nuts (Chilgoza) and Apple — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Swiss Chard, Egg, Golden Raisins and Apple — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
-   "Add Swiss Chard, Bread Flour, Egg, Sugar, Golden Raisins (Sultanas), Pine Nuts (Chilgoza) and Apple and stir to mix everything together.",
+   "Add Swiss Chard, Bread Flour, Egg, Sugar, Golden Raisins, Pine Nuts and Apple and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cinnamon and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "সুইস চার্ড, ব্রেডের আটা, ডিম, চিনি, সোনালি কিশমিশ (সুলতানা), চিলগোজা ও আপেল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সুইস চার্ড, ডিম, সোনালি কিশমিশ (সুলতানা) ও আপেল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "সুইস চার্ড, ব্রেডের আটা, ডিম, চিনি, সোনালি কিশমিশ (সুলতানা), চিলগোজা ও আপেল দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -11579,7 +11969,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1105.6,
    "protein": 34.3,
@@ -11623,7 +12013,10 @@
   "description": "Sweet chard tart with raisins, pine nuts and apple in crisp pastry, dusted with sugar.",
   "description_bn": "কিশমিশ, পাইন বাদাম ও আপেল দেওয়া মিষ্টি চার্ড টার্ট, চিনি ছড়িয়ে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "poulpe-a-la-monegasque",
@@ -11661,7 +12054,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Octopus, Tomato, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Octopus, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Bay Leaf and stir until fragrant.",
    "Add Octopus and Tomato and stir to mix everything together.",
@@ -11671,7 +12064,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "অক্টোপাস, টমেটো, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "অক্টোপাস, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর তেজপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "অক্টোপাস ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11683,7 +12076,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 562.5,
    "protein": 34.5,
@@ -11726,7 +12119,10 @@
   "description": "Octopus stewed slowly in tomato with garlic, olives and herbs, a Monegasque classic.",
   "description_bn": "অক্টোপাস টমেটো, রসুন, জলপাই ও ভেষজ দিয়ে ধীরে রান্না করা মোনেগাস্ক খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "gnocchi-a-la-nicoise-monaco",
@@ -11764,7 +12160,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Bread Flour, Egg and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Egg and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Basil and stir until fragrant.",
    "Add Potato, Bread Flour, Egg and Tomato and stir to mix everything together.",
@@ -11774,7 +12170,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, ব্রেডের আটা, ডিম ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, ডিম ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেসিল দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, ব্রেডের আটা, ডিম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11786,7 +12182,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 854.5,
    "protein": 31.1,
@@ -11829,7 +12225,10 @@
   "description": "Soft potato gnocchi served with tomato, basil and garlic in Riviera style.",
   "description_bn": "টমেটো, তুলসী ও রসুনের সঙ্গে পরিবেশিত নরম আলুর গ্নোকি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "rougets-a-la-nicoise-monaco",
@@ -11867,7 +12266,7 @@
    "তেজপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Red Mullet, Tomato, Anchovy, Black Olives and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Red Mullet, Tomato, Anchovy and Black Olives — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often.",
    "Add Red Mullet, Tomato, Anchovy and Black Olives and stir to mix everything together.",
@@ -11877,7 +12276,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "লাল মুলেট মাছ, টমেটো, অ্যাংচোভি মাছ, কালো জলপাই ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লাল মুলেট মাছ, টমেটো, অ্যাংচোভি মাছ ও কালো জলপাই ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "লাল মুলেট মাছ, টমেটো, অ্যাংচোভি মাছ ও কালো জলপাই দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11889,7 +12288,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 739.4,
    "protein": 64.2,
@@ -11932,7 +12331,10 @@
   "description": "Red mullet sauteed with tomato, anchovy, olives and capers.",
   "description_bn": "লাল মুলেট মাছ টমেটো, অ্যাঙ্কোভি, জলপাই ও কেপার দিয়ে ভাজা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "sardines-grillees-monaco",
@@ -11968,7 +12370,7 @@
    "থাইম"
   ],
   "steps_en": [
-   "Wash and prepare Sardine, Lemon and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sardine and Lemon — cut them into even pieces so they cook at the same speed.",
    "Rub Sardine and Lemon all over with Garlic and Black Pepper.",
    "Brush the grill pan with Olive Oil and heat it over medium-high heat.",
    "Grill Sardine and Lemon until cooked through and lightly charred at the edges, turning once.",
@@ -11977,7 +12379,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "সার্ডিন মাছ, লেবু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সার্ডিন মাছ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "সার্ডিন মাছ ও লেবু-এর গায়ে রসুন ও গোলমরিচ ভালো করে মাখুন।",
    "গ্রিল প্যানে জলপাই তেল মাখিয়ে মাঝারি-বেশি আঁচে গরম করুন।",
    "সার্ডিন মাছ ও লেবু গ্রিল করুন, একবার উল্টে, যতক্ষণ না ভালোভাবে রান্না হয় ও কিনারায় হালকা পোড়া দাগ পড়ে।",
@@ -11988,7 +12390,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 550.3,
    "protein": 39.7,
@@ -12030,7 +12432,10 @@
   "description": "Fresh sardines grilled over heat with lemon, garlic and parsley.",
   "description_bn": "তাজা সার্ডিন লেবু, রসুন ও পার্সলে দিয়ে গ্রিল করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "dorade-grillee-monaco",
@@ -12068,7 +12473,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Sea Bream, Lemon and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sea Bream and Lemon — cut them into even pieces so they cook at the same speed.",
    "Rub Sea Bream and Lemon all over with Garlic, Black Pepper and Thyme.",
    "Brush the grill pan with Olive Oil and heat it over medium-high heat.",
    "Grill Sea Bream and Lemon until cooked through and lightly charred at the edges, turning once.",
@@ -12077,7 +12482,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "সি ব্রিম মাছ, লেবু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সি ব্রিম মাছ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "সি ব্রিম মাছ ও লেবু-এর গায়ে রসুন, গোলমরিচ ও থাইম ভালো করে মাখুন।",
    "গ্রিল প্যানে জলপাই তেল মাখিয়ে মাঝারি-বেশি আঁচে গরম করুন।",
    "সি ব্রিম মাছ ও লেবু গ্রিল করুন, একবার উল্টে, যতক্ষণ না ভালোভাবে রান্না হয় ও কিনারায় হালকা পোড়া দাগ পড়ে।",
@@ -12088,7 +12493,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 412.3,
    "protein": 32.6,
@@ -12131,7 +12536,10 @@
   "description": "Whole sea bream grilled with lemon, garlic, thyme and olive oil.",
   "description_bn": "গোটা সি ব্রিম লেবু, রসুন, থাইম ও অলিভ অয়েল দিয়ে গ্রিল করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "tarte-aux-abricots-monaco",
@@ -12187,7 +12595,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 970.5,
    "protein": 34.2,
@@ -12229,7 +12637,10 @@
   "description": "Crisp pastry tart filled with fresh apricots and almond, baked until golden.",
   "description_bn": "তাজা এপ্রিকট ও বাদাম দিয়ে ভরা মুচমুচে পেস্ট্রি টার্ট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "clafoutis-aux-poires-monaco",
@@ -12265,7 +12676,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Pear, Egg, Sugar, Bread Flour and Almond — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pear and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Butter in a large pot over medium heat.",
    "Add Pear, Egg, Sugar, Bread Flour, Almond and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -12274,7 +12685,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "নাশপাতি, ডিম, চিনি, ব্রেডের আটা ও কাঠবাদাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "নাশপাতি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "নাশপাতি, ডিম, চিনি, ব্রেডের আটা, কাঠবাদাম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -12285,7 +12696,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 968.5,
    "protein": 36.2,
@@ -12327,7 +12738,10 @@
   "description": "Pears baked in a soft egg and milk batter with almond, served warm.",
   "description_bn": "নাশপাতি ডিম ও দুধের নরম ব্যাটারে বেক করা হয়, গরম পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "beignets-d-aubergines-monaco",
@@ -12363,17 +12777,17 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Brinjal, Bread Flour, Egg and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Milk in a large pot over medium heat.",
    "Add Black Pepper and stir until fragrant.",
-   "Add Brinjal, Bread Flour, Egg and Milk and stir to mix everything together.",
+   "Add Eggplant, Bread Flour, Egg and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Basil and Tomato near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেগুন, ব্রেডের আটা, ডিম ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বেগুন ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ গরম করুন।",
    "গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বেগুন, ব্রেডের আটা, ডিম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12385,7 +12799,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 645.8,
    "protein": 32.2,
@@ -12427,7 +12841,10 @@
   "description": "Slices of aubergine dipped in batter and fried crisp, a Nicoise fritter.",
   "description_bn": "বেগুনের টুকরো ব্যাটারে ডুবিয়ে মুচমুচে করে ভাজা নিসোয়া ফ্রিটার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "thon-grille-monaco",
@@ -12465,7 +12882,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Tuna, Lemon and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tuna and Lemon — cut them into even pieces so they cook at the same speed.",
    "Rub Tuna and Lemon all over with Garlic, Black Pepper and Thyme.",
    "Brush the grill pan with Olive Oil and heat it over medium-high heat.",
    "Grill Tuna and Lemon until cooked through and lightly charred at the edges, turning once.",
@@ -12474,7 +12891,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "টুনা মাছ, লেবু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টুনা মাছ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "টুনা মাছ ও লেবু-এর গায়ে রসুন, গোলমরিচ ও থাইম ভালো করে মাখুন।",
    "গ্রিল প্যানে জলপাই তেল মাখিয়ে মাঝারি-বেশি আঁচে গরম করুন।",
    "টুনা মাছ ও লেবু গ্রিল করুন, একবার উল্টে, যতক্ষণ না ভালোভাবে রান্না হয় ও কিনারায় হালকা পোড়া দাগ পড়ে।",
@@ -12485,7 +12902,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 556.3,
    "protein": 50.7,
@@ -12528,7 +12945,10 @@
   "description": "Tuna steaks grilled with lemon, garlic, thyme and olive oil.",
   "description_bn": "টুনা স্টেক লেবু, রসুন, থাইম ও অলিভ অয়েল দিয়ে গ্রিল করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "gratin-de-fruits-de-mer-monaco",
@@ -12566,10 +12986,10 @@
    "গ্রুইয়ের"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Mussels and Cod — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Mussels and Cod — cut them into even pieces so they cook at the same speed.",
    "Heat Cream, Butter and Gruyère in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often.",
-   "Add Shrimp (Prawns), Mussels, Cod and Cream and stir to mix everything together.",
+   "Add Shrimp, Mussels, Cod and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley, Black Pepper and Gruyère near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12588,7 +13008,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1093.6,
    "protein": 107.3,
@@ -12631,7 +13051,10 @@
   "description": "Baked seafood gratin with shrimp, mussels and cod in creamy garlic sauce.",
   "description_bn": "চিংড়ি, ঝিনুক ও কড মাছ ক্রিমি রসুনের সসে বেক করা সামুদ্রিক খাবারের গ্রাতাঁ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "confit-de-canard-monaco",
@@ -12691,7 +13114,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 290.3,
    "protein": 33.3,
@@ -12734,7 +13157,10 @@
   "description": "Duck slowly cooked with garlic, thyme and bay leaf until meltingly tender.",
   "description_bn": "রসুন, থাইম ও তেজপাতা দিয়ে ধীরে রান্না নরম হাঁসের মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "lapin-a-la-provencale-monaco",
@@ -12794,7 +13220,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 642.9,
    "protein": 44.7,
@@ -12837,7 +13263,10 @@
   "description": "Rabbit simmered with tomato, garlic, onion and herbs in Provencal style.",
   "description_bn": "টমেটো, রসুন, পেঁয়াজ ও ভেষজ দিয়ে প্রোভঁসাল ধাঁচে রান্না খরগোশের মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "salade-de-mesclun-monaco",
@@ -12893,7 +13322,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 312.8,
    "protein": 8.5,
@@ -12936,7 +13365,10 @@
   "description": "Mixed young salad leaves with cucumber, tomato and olive oil dressing.",
   "description_bn": "শসা, টমেটো ও অলিভ অয়েল ড্রেসিংয়ে মাখানো মিশ্র কচি সালাত পাতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "omelette-aux-herbes-monaco",
@@ -12972,7 +13404,7 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Egg, Parsley and Chives — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Milk and Gruyère in a pan over medium heat.",
    "Add Black Pepper and stir until fragrant.",
    "Add Egg in a single layer and fry until golden on one side.",
@@ -12982,7 +13414,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ডিম, পার্সলে ও চাইভস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "কড়াইয়ে মাঝারি আঁচে মাখন, দুধ ও গ্রুইয়ের গরম করুন।",
    "গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ডিম এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
@@ -12994,7 +13426,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 752.5,
    "protein": 47.3,
@@ -13036,7 +13468,10 @@
   "description": "Fluffy omelette with parsley, chives and dill cooked in butter.",
   "description_bn": "পার্সলে, চাইভস ও ডিল দিয়ে মাখনে রান্না ফুলকো অমলেট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "aubergines-a-la-provencale-monaco",
@@ -13074,10 +13509,10 @@
    "থাইম"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and Onion and cook until soft and fragrant, stirring often, then add Basil and stir until fragrant.",
-   "Add Eggplant (Brinjal) and Tomato and stir to mix everything together.",
+   "Add Eggplant and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper, Parsley and Thyme near the end so they stay fresh.",
    "Sprinkle over Basil just before serving.",
@@ -13096,7 +13531,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 306.0,
    "protein": 5.3,
@@ -13139,7 +13574,10 @@
   "description": "Baked eggplant with tomato, garlic, onion, basil and olive oil.",
   "description_bn": "টমেটো, রসুন, পেঁয়াজ, বেসিল ও অলিভ অয়েল দিয়ে বেক করা বেগুন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "pates-au-pistou-monaco",
@@ -13177,7 +13615,7 @@
    "আলু"
   ],
   "steps_en": [
-   "Wash and prepare Spaghetti and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil and Pecorino in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Basil and stir until fragrant.",
    "Add Spaghetti and Tomato and stir to mix everything together.",
@@ -13187,7 +13625,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "স্প্যাগেটি ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল ও পেকোরিনো গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেসিল দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "স্প্যাগেটি ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13199,7 +13637,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1139.4,
    "protein": 52.7,
@@ -13242,7 +13680,10 @@
   "description": "Pasta tossed with basil pistou, garlic, pecorino and tomato.",
   "description_bn": "বেসিল পিস্তু, রসুন, পেকোরিনো ও টমেটো দিয়ে মাখানো পাস্তা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "tarte-aux-champignons-monaco",
@@ -13280,9 +13721,9 @@
    "গ্রুইয়ের"
   ],
   "steps_en": [
-   "Measure out Moida (Refined Flour), Mushroom, Egg and Onion so everything is ready before you start.",
+   "Measure out Refined Flour, Mushroom, Egg and Onion so everything is ready before you start.",
    "Melt Cream, Butter and Gruyère and mix into the bowl.",
-   "Mix Moida (Refined Flour), Mushroom, Egg and Cream together in a large bowl until well combined.",
+   "Mix Refined Flour, Mushroom, Egg and Cream together in a large bowl until well combined.",
    "Fold in Thyme, Black Pepper and Gruyère.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -13300,7 +13741,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1657.1,
    "protein": 71.1,
@@ -13343,7 +13784,10 @@
   "description": "Buttery pastry tart filled with mushrooms, onion, egg and cream.",
   "description_bn": "মাশরুম, পেঁয়াজ, ডিম ও ক্রিম ভরা মাখনের পেস্ট্রি টার্ট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "iles-flottantes-monaco",
@@ -13377,7 +13821,7 @@
    "আইসিং সুগার"
   ],
   "steps_en": [
-   "Wash and prepare Egg, Sugar and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Cream in a large pot over medium heat.",
    "Add Egg, Sugar, Vanilla Bean, Milk and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -13386,7 +13830,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ডিম, চিনি ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও ক্রিম গরম করুন।",
    "ডিম, চিনি, ভ্যানিলা বিন, দুধ ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13397,7 +13841,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 671.1,
    "protein": 24.0,
@@ -13438,7 +13882,10 @@
   "description": "Poached meringue islands floating on vanilla custard with cream.",
   "description_bn": "ভ্যানিলা কাস্টার্ড ও ক্রিমের উপর ভাসমান পোচ করা মেরাং দ্বীপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  },
  {
   "id": "salade-de-chevre-chaud-monaco",
@@ -13474,7 +13921,7 @@
    "শসা"
   ],
   "steps_en": [
-   "Wash Green Leaf Lettuce, Tomato, Walnut and Vinegar and cut into even pieces.",
+   "Wash Green Leaf Lettuce and Tomato and cut into even pieces.",
    "Put Green Leaf Lettuce, Tomato, Walnut and Vinegar in a large bowl.",
    "Drizzle over Goat Cheese, Olive Oil and Vinegar and toss gently.",
    "Add Black Pepper and Cucumber and mix once more.",
@@ -13482,7 +13929,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "সবুজ পাতা লেটুস, টমেটো, আখরোট ও ভিনেগার ধুয়ে সমান টুকরো করে কাটুন।",
+   "সবুজ পাতা লেটুস ও টমেটো ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে সবুজ পাতা লেটুস, টমেটো, আখরোট ও ভিনেগার রাখুন।",
    "উপরে ছাগলের পনির, জলপাই তেল ও ভিনেগার ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "গোলমরিচ ও শসা যোগ করে আরও একবার মিশিয়ে নিন।",
@@ -13492,7 +13939,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 699.3,
    "protein": 26.6,
@@ -13534,6 +13981,9 @@
   "description": "Warm goat cheese over salad leaves with tomato, walnut and honey dressing.",
   "description_bn": "সালাত পাতার উপর গরম ছাগলের পনির, টমেটো, আখরোট ও মধুর ড্রেসিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Monaco"
+  ]
  }
 ]
