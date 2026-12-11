@@ -68,7 +68,7 @@
    "kcal": 118,
    "protein": 1,
    "carbs": 31,
-   "fat": 0,
+   "fat": 0.4,
    "fiber_g": 13.4,
    "sugar_g": 31.0,
    "sodium_mg": 86,
@@ -103,7 +103,11 @@
    "lime"
   ],
   "description": "Jus de Papaye — Ivorian fresh papaya juice with lemon and ice.",
-  "description_bn": "জুস দে পাপায় — লেবু ও বরফ দিয়ে তৈরি আইভরি কোস্টের তাজা পেঁপের জুস।"
+  "description_bn": "জুস দে পাপায় — লেবু ও বরফ দিয়ে তৈরি আইভরি কোস্টের তাজা পেঁপের জুস।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "riz-a-la-viande-ic",
@@ -219,7 +223,11 @@
    "dhonepata"
   ],
   "description": "Riz à la Viande — Ivorian rice cooked with meat, tomato and onion.",
-  "description_bn": "রি আ লা ভিয়ান্দ — মাংস, টমেটো ও পেঁয়াজ দিয়ে রান্না করা আইভরি কোস্টের ভাত।"
+  "description_bn": "রি আ লা ভিয়ান্দ — মাংস, টমেটো ও পেঁয়াজ দিয়ে রান্না করা আইভরি কোস্টের ভাত।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "attieke-aux-legumes-ic",
@@ -337,7 +345,11 @@
    "lime"
   ],
   "description": "Attieke aux Légumes — Ivorian attieke couscous with mixed vegetables.",
-  "description_bn": "আত্তিয়েকে ও লেগ্যুম — মিশ্র সবজি দিয়ে তৈরি আইভরি কোস্টের আত্তিয়েকে কুসকুস।"
+  "description_bn": "আত্তিয়েকে ও লেগ্যুম — মিশ্র সবজি দিয়ে তৈরি আইভরি কোস্টের আত্তিয়েকে কুসকুস।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "foutou-boeuf-ic",
@@ -455,7 +467,11 @@
    "lime"
   ],
   "description": "Foutou Boeuf — Ivorian pounded plantain with beef stew.",
-  "description_bn": "ফুতু বোফ — গরুর মাংসের তরকারির সঙ্গে খাওয়া আইভরি কোস্টের পেষা প্ল্যান্টেইন।"
+  "description_bn": "ফুতু বোফ — গরুর মাংসের তরকারির সঙ্গে খাওয়া আইভরি কোস্টের পেষা প্ল্যান্টেইন।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "placali-boeuf-ic",
@@ -575,7 +591,11 @@
    "lime"
   ],
   "description": "Placali Boeuf — Ivorian fermented cassava dough with beef stew.",
-  "description_bn": "প্লাকালি বোফ — গরুর মাংসের তরকারির সঙ্গে খাওয়া আইভরি কোস্টের গাঁজানো কাসাভার ডো।"
+  "description_bn": "প্লাকালি বোফ — গরুর মাংসের তরকারির সঙ্গে খাওয়া আইভরি কোস্টের গাঁজানো কাসাভার ডো।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-feuille-digaag-ic",
@@ -697,7 +717,11 @@
    "dhonepata"
   ],
   "description": "Sauce Feuille Digaag — Ivorian cassava leaf stew with chicken and palm oil.",
-  "description_bn": "সস ফেই দিগাগ — মুরগি ও পাম তেল দিয়ে তৈরি আইভরি কোস্টের কাসাভা পাতার তরকারি।"
+  "description_bn": "সস ফেই দিগাগ — মুরগি ও পাম তেল দিয়ে তৈরি আইভরি কোস্টের কাসাভা পাতার তরকারি।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-graine-boeuf-ic",
@@ -821,7 +845,11 @@
    "cassava-leaves"
   ],
   "description": "Sauce Graine Boeuf — Ivorian beef in palm nut sauce with tomato and okra.",
-  "description_bn": "সস গ্রেন বোফ — টমেটো ও ঢেঁড়স দিয়ে পাম নাটের সসে রান্না করা আইভরি কোস্টের গরুর মাংস।"
+  "description_bn": "সস গ্রেন বোফ — টমেটো ও ঢেঁড়স দিয়ে পাম নাটের সসে রান্না করা আইভরি কোস্টের গরুর মাংস।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-arachide-ika-ic",
@@ -941,7 +969,11 @@
    "capsicum"
   ],
   "description": "Sauce Arachide Ika — Ivorian fish stew in peanut butter sauce with tomato.",
-  "description_bn": "সস আরাশিদ ইকা — টমেটো দিয়ে চিনাবাদামের সসে রান্না করা আইভরি কোস্টের মাছের স্ট্যু।"
+  "description_bn": "সস আরাশিদ ইকা — টমেটো দিয়ে চিনাবাদামের সসে রান্না করা আইভরি কোস্টের মাছের স্ট্যু।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mafe-digaag-ic",
@@ -1061,7 +1093,11 @@
    "dhonepata"
   ],
   "description": "Mafe Digaag — Ivorian chicken stew in peanut butter sauce with tomato.",
-  "description_bn": "মাফে দিগাগ — টমেটো দিয়ে চিনাবাদামের সসে রান্না করা আইভরি কোস্টের মুরগির স্ট্যু।"
+  "description_bn": "মাফে দিগাগ — টমেটো দিয়ে চিনাবাদামের সসে রান্না করা আইভরি কোস্টের মুরগির স্ট্যু।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kedjenou-boeuf-ic",
@@ -1183,7 +1219,11 @@
    "lime"
   ],
   "description": "Kedjenou Boeuf — Ivorian beef slow-cooked in a sealed pot with tomato and eggplant.",
-  "description_bn": "কেদজেনু বোফ — টমেটো ও বেগুন দিয়ে ঢাকা পাত্রে ধীরে রান্না করা আইভরি কোস্টের গরুর মাংস।"
+  "description_bn": "কেদজেনু বোফ — টমেটো ও বেগুন দিয়ে ঢাকা পাত্রে ধীরে রান্না করা আইভরি কোস্টের গরুর মাংস।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-arachide-digaag",
@@ -1299,7 +1339,11 @@
    "lemon"
   ],
   "description": "Sauce Arachide Digaag — Ivorian peanut sauce with chicken, tomato and pepper.",
-  "description_bn": "সোস আরাশিদ দিগাগ — মুরগি, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা আইভরি কোস্টের চিনাবাদামের সস।"
+  "description_bn": "সোস আরাশিদ দিগাগ — মুরগি, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা আইভরি কোস্টের চিনাবাদামের সস।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-graine-ika",
@@ -1414,7 +1458,11 @@
    "lemon"
   ],
   "description": "Sauce Graine Ika — Ivorian palm nut sauce with fish, tomato and pepper.",
-  "description_bn": "সোস গ্রেন ইকা — মাছ, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা আইভরি কোস্টের পাম বাদামের সস।"
+  "description_bn": "সোস গ্রেন ইকা — মাছ, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা আইভরি কোস্টের পাম বাদামের সস।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-graine-digaag",
@@ -1529,7 +1577,11 @@
    "lemon"
   ],
   "description": "Sauce Graine Digaag — Ivorian palm nut sauce with chicken, tomato and pepper.",
-  "description_bn": "সোস গ্রেন দিগাগ — মুরগি, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা আইভরি কোস্টের পাম বাদামের সস।"
+  "description_bn": "সোস গ্রেন দিগাগ — মুরগি, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা আইভরি কোস্টের পাম বাদামের সস।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "placali-ika",
@@ -1642,7 +1694,11 @@
    "dhonepata"
   ],
   "description": "Placali Ika — Ivorian fermented cassava paste served with fish in tomato sauce.",
-  "description_bn": "প্লাকালি ইকা — টমেটোর সসে মাছের সঙ্গে পরিবেশিত আইভরি কোস্টের গাঁজানো কাসাভার পেস্ট।"
+  "description_bn": "প্লাকালি ইকা — টমেটোর সসে মাছের সঙ্গে পরিবেশিত আইভরি কোস্টের গাঁজানো কাসাভার পেস্ট।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "placali-digaag",
@@ -1755,7 +1811,11 @@
    "dhonepata"
   ],
   "description": "Placali Digaag — Ivorian fermented cassava paste served with chicken in tomato sauce.",
-  "description_bn": "প্লাকালি দিগাগ — টমেটোর সসে মুরগির সঙ্গে পরিবেশিত আইভরি কোস্টের গাঁজানো কাসাভার পেস্ট।"
+  "description_bn": "প্লাকালি দিগাগ — টমেটোর সসে মুরগির সঙ্গে পরিবেশিত আইভরি কোস্টের গাঁজানো কাসাভার পেস্ট।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "foutou-ika",
@@ -1868,7 +1928,11 @@
    "dhonepata"
   ],
   "description": "Foutou Ika — Ivorian pounded plantain served with fish in tomato sauce.",
-  "description_bn": "ফুতু ইকা — টমেটোর সসে মাছের সঙ্গে পরিবেশিত আইভরি কোস্টের বাটা প্ল্যানটেইন।"
+  "description_bn": "ফুতু ইকা — টমেটোর সসে মাছের সঙ্গে পরিবেশিত আইভরি কোস্টের বাটা প্ল্যানটেইন।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "foutou-digaag",
@@ -1981,7 +2045,11 @@
    "dhonepata"
   ],
   "description": "Foutou Digaag — Ivorian pounded plantain served with chicken in tomato sauce.",
-  "description_bn": "ফুতু দিগাগ — টমেটোর সসে মুরগির সঙ্গে পরিবেশিত আইভরি কোস্টের বাটা প্ল্যানটেইন।"
+  "description_bn": "ফুতু দিগাগ — টমেটোর সসে মুরগির সঙ্গে পরিবেশিত আইভরি কোস্টের বাটা প্ল্যানটেইন।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "attieke-au-boeuf",
@@ -2097,7 +2165,11 @@
    "cucumber"
   ],
   "description": "Attiéké au Bœuf — Ivorian attiéké served with beef, tomato, onion and lemon.",
-  "description_bn": "আত্তিয়েকে ও বোফ — গরুর মাংস, টমেটো, পেঁয়াজ ও লেবুর সঙ্গে পরিবেশিত আইভরি কোস্টের আত্তিয়েকে।"
+  "description_bn": "আত্তিয়েকে ও বোফ — গরুর মাংস, টমেটো, পেঁয়াজ ও লেবুর সঙ্গে পরিবেশিত আইভরি কোস্টের আত্তিয়েকে।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kedjenou-ika",
@@ -2211,7 +2283,11 @@
    "gajor"
   ],
   "description": "Kédjénou de Poisson — Ivorian fish slow-cooked in a sealed pot with tomato and pepper.",
-  "description_bn": "কেজেনু দে পোয়াসোঁ — টমেটো ও ক্যাপসিকাম দিয়ে ঢাকা হাঁড়িতে ধীরে রান্না করা আইভরি কোস্টের মাছ।"
+  "description_bn": "কেজেনু দে পোয়াসোঁ — টমেটো ও ক্যাপসিকাম দিয়ে ঢাকা হাঁড়িতে ধীরে রান্না করা আইভরি কোস্টের মাছ।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kedjenou-digaag",
@@ -2325,7 +2401,11 @@
    "gajor"
   ],
   "description": "Kédjénou de Poulet — Ivorian chicken slow-cooked in a sealed pot with tomato and pepper.",
-  "description_bn": "কেজেনু দে পুলে — টমেটো ও ক্যাপসিকাম দিয়ে ঢাকা হাঁড়িতে ধীরে রান্না করা আইভরি কোস্টের মুরগি।"
+  "description_bn": "কেজেনু দে পুলে — টমেটো ও ক্যাপসিকাম দিয়ে ঢাকা হাঁড়িতে ধীরে রান্না করা আইভরি কোস্টের মুরগি।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gateau-patate-douce-ic",
@@ -2379,7 +2459,7 @@
    "Cut into wedges and serve with tea. The cake keeps in a covered tin for up to 3 days."
   ],
   "steps_bn": [
-   "ওভেন 180°C (350°F) তাপমাত্রায় গরম করুন৤ 20 সেমি গোল কেকের টিনে মাখন মাখিয়ে কাগজ বিছিয়ে নিন৤",
+   "ওভেন 180°সে (350°ফা) তাপমাত্রায় গরম করুন৤ 20 সেমি গোল কেকের টিনে মাখন মাখিয়ে কাগজ বিছিয়ে নিন৤",
    "মিষ্টি আলুর কিউব সসপ্যানে পানি দিয়ে ঢেকে মাঝারি আঁচে 15-20 মিনিট সেদ্ধ করুন, যতক্ষণ না খুব নরম হয়৤",
    "পানি ঝরিয়ে মিষ্টি আলু ম্যাশ করুন, যতক্ষণ না সম্পূর্ণ মসৃণ হয়৤ ঠান্ডা হতে দিন৤",
    "বড় বাটিতে ম্যাশ করা মিষ্টি আলু, চিনি, ডিম ও দুধ মিশিয়ে ভালো করে ফেটান৤",
@@ -2437,7 +2517,11 @@
    "modhu"
   ],
   "description": "Gâteau de patate douce — a soft baked cake of mashed sweet potato, sugar, egg and milk, spiced with cinnamon and nutmeg, an Ivorian teatime sweet.",
-  "description_bn": "গাতো দে পাতাত দুস — মিষ্টি আলুর ভর্তা, চিনি, ডিম ও দুধ দিয়ে নরম করে বেক করা কেক, দারুচিনি ও জায়ফলের সুগন্ধ যুক্ত, আইভরি কোস্টের একটি বিকেলের মিষ্টি।"
+  "description_bn": "গাতো দে পাতাত দুস — মিষ্টি আলুর ভর্তা, চিনি, ডিম ও দুধ দিয়ে নরম করে বেক করা কেক, দারুচিনি ও জায়ফলের সুগন্ধ যুক্ত, আইভরি কোস্টের একটি বিকেলের মিষ্টি।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bouillie-de-mil-ic",
@@ -2543,7 +2627,11 @@
    "nutmeg"
   ],
   "description": "Bouillie de mil — millet flour whisked into a smooth warm porridge with milk and sugar, lightly spiced with ginger, a common Ivorian breakfast.",
-  "description_bn": "বুই দে মিল — বাজরার আটা দুধ ও চিনির সঙ্গে মিশিয়ে মসৃণ গরম জাউ বানানো হয়, আদার হালকা ঝাল যুক্ত, আইভরি কোস্টের একটি সাধারণ সকালের খাবার।"
+  "description_bn": "বুই দে মিল — বাজরার আটা দুধ ও চিনির সঙ্গে মিশিয়ে মসৃণ গরম জাউ বানানো হয়, আদার হালকা ঝাল যুক্ত, আইভরি কোস্টের একটি সাধারণ সকালের খাবার।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dokounou-ic",
@@ -2653,7 +2741,11 @@
    "goru"
   ],
   "description": "Dokounou — fermented corn dough steamed into soft dumplings and served with a spicy tomato and onion sauce, a staple from the Ivorian south.",
-  "description_bn": "দোকুনু — গাঁজানো ভুট্টার মণ্ড ভাপে নরম ডাম্পলিং বানিয়ে ঝাল টমেটো ও পেঁয়াজের সসের সঙ্গে পরিবেশন করা হয়, আইভরি কোস্টের দক্ষিণের একটি প্রধান খাবার।"
+  "description_bn": "দোকুনু — গাঁজানো ভুট্টার মণ্ড ভাপে নরম ডাম্পলিং বানিয়ে ঝাল টমেটো ও পেঁয়াজের সসের সঙ্গে পরিবেশন করা হয়, আইভরি কোস্টের দক্ষিণের একটি প্রধান খাবার।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "attieke-au-thon-ic",
@@ -2762,7 +2854,11 @@
    "scotch-bonnet"
   ],
   "description": "Attiéké au thon — steamed cassava couscous topped with tuna and a fresh onion, tomato and chilli salad, a beloved Ivorian street-food plate.",
-  "description_bn": "আতিয়েকে ও থন — ভাপে রান্না করা কাসাভার কুসকুসের উপরে টুনা মাছ ও তাজা পেঁয়াজ, টমেটো ও মরিচের সালাদ সাজানো হয়, আইভরি কোস্টের একটি প্রিয় স্ট্রিট ফুড।"
+  "description_bn": "আতিয়েকে ও থন — ভাপে রান্না করা কাসাভার কুসকুসের উপরে টুনা মাছ ও তাজা পেঁয়াজ, টমেটো ও মরিচের সালাদ সাজানো হয়, আইভরি কোস্টের একটি প্রিয় স্ট্রিট ফুড।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soupe-patte-boeuf-ic",
@@ -2878,7 +2974,11 @@
    "lemon"
   ],
   "description": "Soupe de patte de bœuf — cow trotters simmered for hours with tomato, onion and carrot until the broth turns rich and gelatinous, a hearty Ivorian soup.",
-  "description_bn": "সুপ দে পাত দে বোফ — গরুর পায়া টমেটো, পেঁয়াজ ও গাজরের সঙ্গে ঘণ্টার পর ঘণ্টা সেদ্ধ করা হয়, যতক্ষণ না ঝোল ঘন ও স্বাদে ভরপুর হয়; একটি পেট-ভরা আইভরিয়ান স্যুপ।"
+  "description_bn": "সুপ দে পাত দে বোফ — গরুর পায়া টমেটো, পেঁয়াজ ও গাজরের সঙ্গে ঘণ্টার পর ঘণ্টা সেদ্ধ করা হয়, যতক্ষণ না ঝোল ঘন ও স্বাদে ভরপুর হয়; একটি পেট-ভরা আইভরিয়ান স্যুপ।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soupe-de-cabri-ic",
@@ -2994,7 +3094,11 @@
    "lemon"
   ],
   "description": "Soupe de cabri — goat meat simmered with yam, tomato and onion in a clear peppery broth, a warming Ivorian soup served with plantain.",
-  "description_bn": "সুপ দে কাবরি — ছাগলের মাংস মেটে আলু, টমেটো ও পেঁয়াজের সঙ্গে পরিষ্কার ঝাল ঝোলে সেদ্ধ করা হয়, কলার সঙ্গে পরিবেশন করা একটি উষ্ণ আইভরিয়ান স্যুপ।"
+  "description_bn": "সুপ দে কাবরি — ছাগলের মাংস মেটে আলু, টমেটো ও পেঁয়াজের সঙ্গে পরিষ্কার ঝাল ঝোলে সেদ্ধ করা হয়, কলার সঙ্গে পরিবেশন করা একটি উষ্ণ আইভরিয়ান স্যুপ।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-pistache-ic",
@@ -3112,7 +3216,11 @@
    "dhonepata"
   ],
   "description": "Sauce pistache — ground melon seeds simmered with tomato, onion and chicken into a rich nutty sauce, served over rice, foutou or attiéké.",
-  "description_bn": "সস পিস্তাশ — পেষা তরমুজের বীজ টমেটো, পেঁয়াজ ও মুরগির সঙ্গে সেদ্ধ করে ঘন বাদামি স্বাদের ঝোল বানানো হয়, ভাত, ফুতু বা আতিয়েকের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "সস পিস্তাশ — পেষা তরমুজের বীজ টমেটো, পেঁয়াজ ও মুরগির সঙ্গে সেদ্ধ করে ঘন বাদামি স্বাদের ঝোল বানানো হয়, ভাত, ফুতু বা আতিয়েকের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-gnagnan-ic",
@@ -3230,7 +3338,11 @@
    "palm-oil"
   ],
   "description": "Sauce gnagnan — small African eggplants cooked with tomato, onion and beef or smoked fish into a tangy sauce, eaten with foutou or attiéké.",
-  "description_bn": "সস ন্যানিয়ান — ছোট আফ্রিকান বেগুন টমেটো, পেঁয়াজ ও গরুর মাংস বা ধোঁয়া দেওয়া মাছের সঙ্গে রান্না করে টক-ঝাল ঝোল বানানো হয়, ফুতু বা আতিয়েকের সঙ্গে খাওয়া হয়।"
+  "description_bn": "সস ন্যানিয়ান — ছোট আফ্রিকান বেগুন টমেটো, পেঁয়াজ ও গরুর মাংস বা ধোঁয়া দেওয়া মাছের সঙ্গে রান্না করে টক-ঝাল ঝোল বানানো হয়, ফুতু বা আতিয়েকের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-kplala-ic",
@@ -3353,7 +3465,11 @@
    "dhonepata"
   ],
   "description": "Sauce kplala — a slippery leaf sauce made from kplala leaves simmered with beef, smoked fish and crayfish, a classic Ivorian sauce for placali and foutou.",
-  "description_bn": "সস কপলালা — কপলালা পাতা গরুর মাংস, ধোঁয়া দেওয়া মাছ ও শুকনো ক্রেফিশের সঙ্গে সেদ্ধ করে তৈরি একটি পিচ্ছিল পাতার ঝোল, প্লাকালি ও ফুতুর একটি ধ্রুপদী আইভরিয়ান সস।"
+  "description_bn": "সস কপলালা — কপলালা পাতা গরুর মাংস, ধোঁয়া দেওয়া মাছ ও শুকনো ক্রেফিশের সঙ্গে সেদ্ধ করে তৈরি একটি পিচ্ছিল পাতার ঝোল, প্লাকালি ও ফুতুর একটি ধ্রুপদী আইভরিয়ান সস।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-aubergine-ic",
@@ -3474,7 +3590,11 @@
    "dhonepata"
   ],
   "description": "Sauce aubergine — soft aubergines stewed down with tomato, onion and beef or smoked fish into a thick sauce, served over foutou or attiéké.",
-  "description_bn": "সস ওবেরজিন — বেগুন টমেটো, পেঁয়াজ ও গরুর মাংস বা ধোঁয়া দেওয়া মাছের সঙ্গে রান্না করে ঘন ঝোল বানানো হয়, ফুতু বা আতিয়েকের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "সস ওবেরজিন — বেগুন টমেটো, পেঁয়াজ ও গরুর মাংস বা ধোঁয়া দেওয়া মাছের সঙ্গে রান্না করে ঘন ঝোল বানানো হয়, ফুতু বা আতিয়েকের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "to-de-mil-ic",
@@ -3498,12 +3618,12 @@
    "Smoked fish - 150 g (optional)"
   ],
   "ingredients_bn": [
-   "মিলেটের আটা (চিনার আটা) - 300 g",
-   "পানি - 800 ml",
-   "লবণ - 1 teaspoon (5 g)",
-   "ঢেঁড়স - 200 g",
-   "সুমবালা - 20 g",
-   "ধোঁয়ায় শুকানো মাছ - 150 g (ঐচ্ছিক)"
+   "মিলেটের আটা (চিনার আটা) - 300 গ্রাম",
+   "পানি - 800 মিলি",
+   "লবণ - 1 চা চামচ (5 গ্রাম)",
+   "ঢেঁড়স - 200 গ্রাম",
+   "সুমবালা - 20 গ্রাম",
+   "ধোঁয়ায় শুকানো মাছ - 150 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Bring 600 ml of the water to a boil in a heavy pot over high heat, then stir in the salt. A heavy pot stops the thick porridge from catching and burning at the bottom.",
@@ -3570,7 +3690,11 @@
    "smoked-fish"
   ],
   "description": "Tô de mil — stiff millet porridge served with okra and soumbala sauce, a staple of northern Ivory Coast.",
-  "description_bn": "তো দে মিল — ঢেঁড়স ও সুমবালা সসের সঙ্গে পরিবেশিত জমাট বাজরার খাবার, উত্তর আইভরি কোস্টের প্রধান খাবার।"
+  "description_bn": "তো দে মিল — ঢেঁড়স ও সুমবালা সসের সঙ্গে পরিবেশিত জমাট বাজরার খাবার, উত্তর আইভরি কোস্টের প্রধান খাবার।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "brochettes-poulet-ic",
@@ -3597,14 +3721,14 @@
    "Lemon - 1 (optional)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g, boneless",
-   "পেঁয়াজ - 2 (about 200 g)",
-   "রসুন - 4 cloves (about 20 g)",
+   "মুরগি - 500 গ্রাম, হাড় ছাড়া",
+   "পেঁয়াজ - 2 (প্রায় 200 গ্রাম)",
+   "রসুন - 4 কোয়া (প্রায় 20 গ্রাম)",
    "কাঁচা মরিচ - 2",
-   "আদা - 2 teaspoons (10 g), grated",
-   "পাম তেল - 3 tablespoons",
-   "সরষে সস - 2 tablespoons",
-   "লবণ - 1 teaspoon",
+   "আদা - 2 চা চামচ (10 গ্রাম), কোরা",
+   "পাম তেল - 3 টেবিল চামচ",
+   "সরষে সস - 2 টেবিল চামচ",
+   "লবণ - 1 চা চামচ",
    "লেবু - 1 (ঐচ্ছিক)"
   ],
   "steps_en": [
@@ -3674,7 +3798,11 @@
    "lemon"
   ],
   "description": "Brochettes de poulet — marinated chicken skewers grilled over charcoal, a popular Ivorian street food.",
-  "description_bn": "ব্রোশেত দে পুলে — মসলা মাখানো মুরগির শিক কয়লায় ঝলসানো হয়, আইভরি কোস্টের জনপ্রিয় রাস্তার খাবার।"
+  "description_bn": "ব্রোশেত দে পুলে — মসলা মাখানো মুরগির শিক কয়লায় ঝলসানো হয়, আইভরি কোস্টের জনপ্রিয় রাস্তার খাবার।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beignets-banane-ic",
@@ -3699,13 +3827,13 @@
    "Cinnamon - 1 teaspoon (2 g) (optional)"
   ],
   "ingredients_bn": [
-   "পাকা কলা - 4 (about 400 g)",
-   "ময়দা - 300 g",
-   "চিনি - 50 g",
-   "ইস্ট - 7 g (1 teaspoon)",
-   "কুসুম গরম পানি - 150 ml",
-   "পাম তেল - 500 ml (for deep frying)",
-   "দারুচিনি - 1 teaspoon (2 g) (ঐচ্ছিক)"
+   "পাকা কলা - 4 (প্রায় 400 গ্রাম)",
+   "ময়দা - 300 গ্রাম",
+   "চিনি - 50 গ্রাম",
+   "ইস্ট - 7 গ্রাম (1 চা চামচ)",
+   "কুসুম গরম পানি - 150 মিলি",
+   "পাম তেল - 500 মিলি (ডুবো তেলে ভাজার জন্য)",
+   "দারুচিনি - 1 চা চামচ (2 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Peel the ripe bananas and mash them in a large bowl with a fork until almost smooth, with only a few small lumps left. Very ripe bananas with brown spots give the sweetest flavour.",
@@ -3773,7 +3901,11 @@
    "daruchini"
   ],
   "description": "Beignets de banane — sweet banana fritters made from ripe banana batter, fried golden and crisp.",
-  "description_bn": "বেনিয়ে দে বানান — পাকা কলার ব্যাটারে তৈরি মিষ্টি বড়া, সোনালি ও মুচমুচে করে ভাজা হয়।"
+  "description_bn": "বেনিয়ে দে বানান — পাকা কলার ব্যাটারে তৈরি মিষ্টি বড়া, সোনালি ও মুচমুচে করে ভাজা হয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jus-de-corossol-ic",
@@ -3797,12 +3929,12 @@
    "Milk - 200 ml (optional)"
   ],
   "ingredients_bn": [
-   "সাওয়ারসপের শাঁস - 400 g",
-   "চিনি - 60 g",
-   "পানি - 500 ml",
-   "কাগজি লেবুর রস - 2 tablespoons",
-   "ভ্যানিলা বিন - 1 bean, split",
-   "দুধ - 200 ml (ঐচ্ছিক)"
+   "সাওয়ারসপের শাঁস - 400 গ্রাম",
+   "চিনি - 60 গ্রাম",
+   "পানি - 500 মিলি",
+   "কাগজি লেবুর রস - 2 টেবিল চামচ",
+   "ভ্যানিলা বিন - 1টি, চেরা",
+   "দুধ - 200 মিলি (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Cut the soursop in half and scoop out the soft white pulp with a spoon, dropping it into a large bowl. Pick out the smooth black seeds as you go, because they are bitter and must not be blended.",
@@ -3836,7 +3968,7 @@
    "kcal": 289,
    "protein": 1,
    "carbs": 73,
-   "fat": 0,
+   "fat": 2.2,
    "fiber_g": 8.1,
    "sugar_g": 60.9,
    "sodium_mg": 46,
@@ -3869,7 +4001,11 @@
    "milk"
   ],
   "description": "Jus de corossol — creamy soursop juice sweetened with sugar and brightened with lime.",
-  "description_bn": "জু দে কোরোসল — চিনি দিয়ে মিষ্টি করা ও লেবু দিয়ে সতেজ করা আতা-জাতীয় কোরোসলের ক্রিমি শরবত।"
+  "description_bn": "জু দে কোরোসল — চিনি দিয়ে মিষ্টি করা ও লেবু দিয়ে সতেজ করা আতা-জাতীয় কোরোসলের ক্রিমি শরবত।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jus-de-tamarin-ic",
@@ -3934,7 +4070,7 @@
    "kcal": 342,
    "protein": 2,
    "carbs": 87,
-   "fat": 0,
+   "fat": 0.1,
    "fiber_g": 3.6,
    "sugar_g": 57.0,
    "sodium_mg": 10,
@@ -3967,7 +4103,11 @@
    "pudina"
   ],
   "description": "Jus de tamarin — sweet-sour tamarind juice with sugar and vanilla, a refreshing Ivorian drink.",
-  "description_bn": "জু দে তামারাঁ — চিনি ও ভ্যানিলা দেওয়া টক-মিষ্টি তেঁতুলের শরবত, আইভরি কোস্টের সতেজ পানীয়।"
+  "description_bn": "জু দে তামারাঁ — চিনি ও ভ্যানিলা দেওয়া টক-মিষ্টি তেঁতুলের শরবত, আইভরি কোস্টের সতেজ পানীয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-soumbala-ic",
@@ -4075,7 +4215,11 @@
    "okra"
   ],
   "description": "Sauce soumbala — a deeply savoury Ivorian sauce built on fermented néré seeds with tomato and smoked fish.",
-  "description_bn": "সস সুমবালা — গাঁজানো নেরে বীজ, টমেটো ও ধোঁয়া দেওয়া মাছে তৈরি আইভরি কোস্টের গভীর স্বাদের সস।"
+  "description_bn": "সস সুমবালা — গাঁজানো নেরে বীজ, টমেটো ও ধোঁয়া দেওয়া মাছে তৈরি আইভরি কোস্টের গভীর স্বাদের সস।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-kope-ic",
@@ -4179,7 +4323,11 @@
   ],
   "optional": [],
   "description": "Sauce kopê — a rich Ivorian sauce of ground okra seed with smoked fish, tomato and palm oil, eaten with foutou.",
-  "description_bn": "সস কোপে — ঢেঁড়সের বীজ বাটা, ধোঁয়া দেওয়া মাছ, টমেটো ও পাম তেলের ঘন সস, ফুতুর সঙ্গে খাওয়া হয়।"
+  "description_bn": "সস কোপে — ঢেঁড়সের বীজ বাটা, ধোঁয়া দেওয়া মাছ, টমেটো ও পাম তেলের ঘন সস, ফুতুর সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poisson-braise-ic",
@@ -4285,7 +4433,11 @@
    "ada"
   ],
   "description": "Poisson braisé — whole tilapia marinated in onion, tomato and chilli, grilled over charcoal and served with attiéké.",
-  "description_bn": "পোয়াসোঁ ব্রেজে — পেঁয়াজ, টমেটো ও মরিচে মাখানো আস্ত তেলাপিয়া কয়লায় ঝলসানো হয়, অ্যাটিয়েকের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "পোয়াসোঁ ব্রেজে — পেঁয়াজ, টমেটো ও মরিচে মাখানো আস্ত তেলাপিয়া কয়লায় ঝলসানো হয়, অ্যাটিয়েকের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kedjenou-pintade",
@@ -4393,7 +4545,11 @@
    "eggplant"
   ],
   "description": "Kédjénou de pintade — guinea fowl slowly steamed in a sealed pot with tomato, onion, ginger and chilli.",
-  "description_bn": "কেজেনু দে পাঁতাদ — গিনি ফাউল টমেটো, পেঁয়াজ, আদা ও মরিচ দিয়ে সিল করা পাত্রে ধীরে ধীরে ভাপে রান্না করা হয়।"
+  "description_bn": "কেজেনু দে পাঁতাদ — গিনি ফাউল টমেটো, পেঁয়াজ, আদা ও মরিচ দিয়ে সিল করা পাত্রে ধীরে ধীরে ভাপে রান্না করা হয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "attieke-crevettes-ic",
@@ -4499,7 +4655,11 @@
    "lemon"
   ],
   "description": "Attiéké with shrimp — fermented cassava couscous served with sautéed shrimp, onion, tomato and chilli.",
-  "description_bn": "অ্যাটিয়েকে ও শ্রিম্প — গাঁজানো কাসাভা কুসকুস ভাজা চিংড়ি, পেঁয়াজ, টমেটো ও মরিচের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "অ্যাটিয়েকে ও শ্রিম্প — গাঁজানো কাসাভা কুসকুস ভাজা চিংড়ি, পেঁয়াজ, টমেটো ও মরিচের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "crevettes-grillees-ic",
@@ -4610,7 +4770,11 @@
    "dhonepata"
   ],
   "description": "Crevettes Grillées — prawns grilled with garlic, lemon and chilli, a lagoon-side favourite.",
-  "description_bn": "ক্রেভেত গ্রিয়ে — রসুন, লেবু ও মরিচ দিয়ে গ্রিল করা চিংড়ি, লেগুনের ধারের প্রিয় খাবার।"
+  "description_bn": "ক্রেভেত গ্রিয়ে — রসুন, লেবু ও মরিচ দিয়ে গ্রিল করা চিংড়ি, লেগুনের ধারের প্রিয় খাবার।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poisson-fume-sauce-tomate-ic",
@@ -4723,7 +4887,11 @@
    "lemon"
   ],
   "description": "Poisson Fumé Sauce Tomate — smoked fish simmered in a rich tomato sauce, served over rice or attiéké.",
-  "description_bn": "পোয়াসোঁ ফ্যুমে সস টমাট — ধোঁয়াটে মাছ ঘন টমেটোর ঝোলে রান্না করা, ভাত বা আতিয়েকের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "পোয়াসোঁ ফ্যুমে সস টমাট — ধোঁয়াটে মাছ ঘন টমেটোর ঝোলে রান্না করা, ভাত বা আতিয়েকের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "thiakry-ivory-coast",
@@ -4828,7 +4996,11 @@
    "pineapple"
   ],
   "description": "Thiakry — steamed millet grains folded into sweetened creamy milk with coconut, a cool dessert.",
-  "description_bn": "থিয়াক্রি — ভাপানো বাজরার দানা মিষ্টি দুধ ও নারকেলে মেশানো, ঠান্ডা মিষ্টান্ন হিসেবে খাওয়া হয়।"
+  "description_bn": "থিয়াক্রি — ভাপানো বাজরার দানা মিষ্টি দুধ ও নারকেলে মেশানো, ঠান্ডা মিষ্টান্ন হিসেবে খাওয়া হয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jus-de-baobab-ic",
@@ -4936,7 +5108,11 @@
    "pineapple"
   ],
   "description": "Jus de Baobab — creamy, tangy juice made from baobab fruit pulp, sweetened and served chilled.",
-  "description_bn": "জু দে বাওবাব — বাওবাব ফলের শাঁস দিয়ে তৈরি ক্রিমি ও টক-মিষ্টি রস, চিনি মিশিয়ে ঠান্ডা করে পরিবেশন করা হয়।"
+  "description_bn": "জু দে বাওবাব — বাওবাব ফলের শাঁস দিয়ে তৈরি ক্রিমি ও টক-মিষ্টি রস, চিনি মিশিয়ে ঠান্ডা করে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jus-de-bissap-ic",
@@ -5007,7 +5183,7 @@
    "kcal": 86,
    "protein": 1,
    "carbs": 24,
-   "fat": 0,
+   "fat": 0.1,
    "fiber_g": 3.9,
    "sugar_g": 24.0,
    "sodium_mg": 3,
@@ -5041,7 +5217,11 @@
    "pineapple"
   ],
   "description": "Jus de Bissap — deep-red hibiscus juice, sweet and tart, the cooling drink of Ivorian afternoons.",
-  "description_bn": "জু দে বিসাপ — গাঢ় লাল জবা ফুলের রস, মিষ্টি ও টক, আইভরি কোস্টের দুপুরের ঠান্ডা পানীয়।"
+  "description_bn": "জু দে বিসাপ — গাঢ় লাল জবা ফুলের রস, মিষ্টি ও টক, আইভরি কোস্টের দুপুরের ঠান্ডা পানীয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gateau-de-coco-ic",
@@ -5150,7 +5330,11 @@
    "cashew"
   ],
   "description": "Gâteau de Coco — a soft coconut cake, French patisserie style with an Ivorian coconut heart.",
-  "description_bn": "গাতো দে কোকো — নরম নারকেলের কেক, ফরাসি ধাঁচে তৈরি আইভরি কোস্টের নারকেলের স্বাদে ভরা।"
+  "description_bn": "গাতো দে কোকো — নরম নারকেলের কেক, ফরাসি ধাঁচে তৈরি আইভরি কোস্টের নারকেলের স্বাদে ভরা।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mais-grille-ic",
@@ -5256,7 +5440,11 @@
    "capsicum"
   ],
   "description": "Maïs Grillé — corn roasted over charcoal on the street, eaten hot with grated coconut and chilli.",
-  "description_bn": "মাইস গ্রিয়ে — রাস্তায় কয়লার আগুনে ভাজা ভুট্টা, কোরানো নারকেল ও মরিচ দিয়ে গরম গরম খাওয়া হয়।"
+  "description_bn": "মাইস গ্রিয়ে — রাস্তায় কয়লার আগুনে ভাজা ভুট্টা, কোরানো নারকেল ও মরিচ দিয়ে গরম গরম খাওয়া হয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banane-braisee-ic",
@@ -5362,7 +5550,11 @@
    "smoked-fish"
   ],
   "description": "Banane Braisée — ripe plantain grilled over charcoal and served with a spicy onion-tomato sauce.",
-  "description_bn": "বানান ব্রেজে — কয়লার আগুনে ঝলসানো পাকা কলা, ঝাল পেঁয়াজ-টমেটোর সসের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "বানান ব্রেজে — কয়লার আগুনে ঝলসানো পাকা কলা, ঝাল পেঁয়াজ-টমেটোর সসের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "akpessi-ic",
@@ -5475,7 +5667,11 @@
    "roshun"
   ],
   "description": "Akpessi — mashed yam served with a rich eggplant and smoked-fish sauce, a dish of the Bété people.",
-  "description_bn": "আকপেসি — ছেঁচা ইয়াম, বেগুন ও ধোঁয়াটে মাছের ঘন ঝোলের সঙ্গে, বেতে জনগোষ্ঠীর খাবার।"
+  "description_bn": "আকপেসি — ছেঁচা ইয়াম, বেগুন ও ধোঁয়াটে মাছের ঘন ঝোলের সঙ্গে, বেতে জনগোষ্ঠীর খাবার।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kplo-ic",
@@ -5591,7 +5787,11 @@
    "smoked-fish"
   ],
   "description": "Kplo — slow-cooked cow-foot sauce with okra and tomato, rich and gelatinous, eaten with foutou or placali.",
-  "description_bn": "ক্লো — গরুর পায়ের ঝোল ঢেঁড়স ও টমেটো দিয়ে ধীরে রান্না করা, ঘন ও সুস্বাদু, ফুতু বা প্লাকালির সঙ্গে খাওয়া হয়।"
+  "description_bn": "ক্লো — গরুর পায়ের ঝোল ঢেঁড়স ও টমেটো দিয়ে ধীরে রান্না করা, ঘন ও সুস্বাদু, ফুতু বা প্লাকালির সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "attieke-au-poulet-ic",
@@ -5702,7 +5902,11 @@
    "roshun"
   ],
   "description": "Attiéké au Poulet — fermented cassava couscous with grilled chicken, onion and chilli, a lunchtime favourite.",
-  "description_bn": "আতিয়েকে ও পুলে — গাঁজানো কাসাভা কুসকুস, গ্রিল করা মুরগি, পেঁয়াজ ও মরিচ দিয়ে, দুপুরের প্রিয় খাবার।"
+  "description_bn": "আতিয়েকে ও পুলে — গাঁজানো কাসাভা কুসকুস, গ্রিল করা মুরগি, পেঁয়াজ ও মরিচ দিয়ে, দুপুরের প্রিয় খাবার।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poulet-braise-ic",
@@ -5818,7 +6022,11 @@
    "dhonepata"
   ],
   "description": "Poulet Braisé — charcoal-grilled chicken brushed with spicy onion-tomato paste, the classic street grill of Abidjan.",
-  "description_bn": "পুলে ব্রেজে — কয়লার আগুনে ঝলসানো মুরগি, ঝাল পেঁয়াজ-টমেটোর মিশ্রণ মাখানো, আবিজানের বিখ্যাত রাস্তার খাবার।"
+  "description_bn": "পুলে ব্রেজে — কয়লার আগুনে ঝলসানো মুরগি, ঝাল পেঁয়াজ-টমেটোর মিশ্রণ মাখানো, আবিজানের বিখ্যাত রাস্তার খাবার।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yassa-poulet-ic",
@@ -5932,7 +6140,11 @@
    "gajor"
   ],
   "description": "Yassa Poulet — chicken marinated in lemon and mustard, smothered in sweet caramelised onions, served with rice.",
-  "description_bn": "ইয়াসা পুলে — লেবু ও সরিষায় মাখানো মুরগি, মিষ্টি ভাজা পেঁয়াজে ঢাকা, ভাতের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "ইয়াসা পুলে — লেবু ও সরিষায় মাখানো মুরগি, মিষ্টি ভাজা পেঁয়াজে ঢাকা, ভাতের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ntro-sauce",
@@ -6035,7 +6247,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "dherosh",
+   "okra",
    "piyaj",
    "tomato",
    "palm-oil",
@@ -6048,7 +6260,11 @@
    "lemon"
   ],
   "description": "An Ebrié sauce of fresh okra, djoumblé and kplala leaves with bitter eggplant.",
-  "description_bn": "তাজা ঢেঁড়স, জুম্বলে ও কপলালা পাতার এব্রিয়ে সস, তিতা বেগুনসহ।"
+  "description_bn": "তাজা ঢেঁড়স, জুম্বলে ও কপলালা পাতার এব্রিয়ে সস, তিতা বেগুনসহ।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ablo-ic",
@@ -6161,7 +6377,11 @@
    "baking-powder"
   ],
   "description": "Soft steamed cakes of rice and corn flour, wrapped in banana leaf and sold warm.",
-  "description_bn": "চাল ও ভুট্টার ময়দার নরম ভাপানো কেক, কলাপাতায় মোড়ানো, গরম বিক্রি হয়।"
+  "description_bn": "চাল ও ভুট্টার ময়দার নরম ভাপানো কেক, কলাপাতায় মোড়ানো, গরম বিক্রি হয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "klouikloui",
@@ -6269,7 +6489,11 @@
    "roshun"
   ],
   "description": "Crisp rings of fried peanut paste, the Ivorian market snack also called kuli-kuli.",
-  "description_bn": "ভাজা চিনাবাদামের পেস্টের মচমচে আংটি, আইভরি কোস্টের বাজারের নাশতা, কুলি-কুলি নামেও পরিচিত।"
+  "description_bn": "ভাজা চিনাবাদামের পেস্টের মচমচে আংটি, আইভরি কোস্টের বাজারের নাশতা, কুলি-কুলি নামেও পরিচিত।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-djoumble-ic",
@@ -6369,7 +6593,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "dherosh",
+   "okra",
    "tomato",
    "piyaj",
    "roshun",
@@ -6382,7 +6606,11 @@
    "lemon"
   ],
   "description": "A thick dark sauce of dried okra powder with smoked fish, from the Baoulé heartland.",
-  "description_bn": "শুকনো ঢেঁড়সের গুঁড়োর ঘন গাঢ় সস, ধোঁয়া দেওয়া মাছসহ, বাউলে অঞ্চল থেকে।"
+  "description_bn": "শুকনো ঢেঁড়সের গুঁড়োর ঘন গাঢ় সস, ধোঁয়া দেওয়া মাছসহ, বাউলে অঞ্চল থেকে।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "foutou-igname-ic",
@@ -6484,7 +6712,11 @@
    "cassava"
   ],
   "description": "Pounded yam and plantain, smooth and stretchy, the mound under Ivorian sauces.",
-  "description_bn": "পেষা ইয়াম ও কলা, মসৃণ ও টানটান, আইভরি কোস্টের সসের নিচের স্তূপ।"
+  "description_bn": "পেষা ইয়াম ও কলা, মসৃণ ও টানটান, আইভরি কোস্টের সসের নিচের স্তূপ।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gnamakoudji",
@@ -6557,7 +6789,7 @@
    "kcal": 273,
    "protein": 2,
    "carbs": 71,
-   "fat": 0,
+   "fat": 3.4,
    "fiber_g": 39.1,
    "sugar_g": 50.6,
    "sodium_mg": 269,
@@ -6592,7 +6824,11 @@
    "lobongo"
   ],
   "description": "Fiery ginger juice softened with pineapple and lemon, sold frozen in street sachets.",
-  "description_bn": "আনারস ও লেবুতে নরম করা ঝাল আদার রস, রাস্তায় জমানো প্যাকেটে বিক্রি হয়।"
+  "description_bn": "আনারস ও লেবুতে নরম করা ঝাল আদার রস, রাস্তায় জমানো প্যাকেটে বিক্রি হয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gbofloto",
@@ -6697,7 +6933,11 @@
    "icing-sugar"
   ],
   "description": "Soft golden doughnuts dusted with sugar, sold warm by Abidjan street vendors.",
-  "description_bn": "চিনি ছড়ানো নরম সোনালি ডোনাট, আবিদজানের রাস্তার বিক্রেতাদের কাছে গরম বিক্রি হয়।"
+  "description_bn": "চিনি ছড়ানো নরম সোনালি ডোনাট, আবিদজানের রাস্তার বিক্রেতাদের কাছে গরম বিক্রি হয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "riz-gras-ic",
@@ -6815,7 +7055,11 @@
    "lemon"
   ],
   "description": "Rice cooked in a rich tomato broth with chicken and vegetables, the Ivorian party rice.",
-  "description_bn": "মুরগি ও সবজিসহ টমেটোর ঘন ঝোলে রান্না ভাত, আইভরি কোস্টের উৎসবের ভাত।"
+  "description_bn": "মুরগি ও সবজিসহ টমেটোর ঘন ঝোলে রান্না ভাত, আইভরি কোস্টের উৎসবের ভাত।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poulet-bicyclette-ic",
@@ -6928,7 +7172,11 @@
    "parsley"
   ],
   "description": "Lean free-range chicken grilled over charcoal with onion and tomato sauce, from the maquis.",
-  "description_bn": "কয়লায় গ্রিল করা ছোট দেশি মুরগি, পেঁয়াজ ও টমেটোর সসসহ, মাকি রেস্তোরাঁ থেকে।"
+  "description_bn": "কয়লায় গ্রিল করা ছোট দেশি মুরগি, পেঁয়াজ ও টমেটোর সসসহ, মাকি রেস্তোরাঁ থেকে।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-claire-ic",
@@ -7031,7 +7279,7 @@
    "begun",
    "tomato",
    "piyaj",
-   "dherosh",
+   "okra",
    "roshun",
    "palm-oil",
    "scotch-bonnet"
@@ -7041,7 +7289,11 @@
    "smoked-fish"
   ],
   "description": "A light eggplant and tomato sauce with okra, ladled over rice or foutou.",
-  "description_bn": "বেগুন ও টমেটোর হালকা সস, ঢেঁড়সসহ, ভাত বা ফুতুর ওপর ঢেলে খাওয়া হয়।"
+  "description_bn": "বেগুন ও টমেটোর হালকা সস, ঢেঁড়সসহ, ভাত বা ফুতুর ওপর ঢেলে খাওয়া হয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "foufou-ic",
@@ -7149,7 +7401,11 @@
   ],
   "optional": [],
   "description": "Mashed plantain and palm oil paste from the lagoon region, eaten with sauce.",
-  "description_bn": "কলা ও পাম তেলের ছেঁচা মণ্ড, লেগুন অঞ্চলের খাবার, ঝোলের সঙ্গে খাওয়া হয়।"
+  "description_bn": "কলা ও পাম তেলের ছেঁচা মণ্ড, লেগুন অঞ্চলের খাবার, ঝোলের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mafe-ic",
@@ -7261,7 +7517,11 @@
   ],
   "optional": [],
   "description": "Ivorian peanut stew with seared beef, carrot and cabbage.",
-  "description_bn": "আইভরি কোস্টের বাদামের ঝোল, ভাজা গরুর মাংস, গাজর ও বাঁধাকপি দিয়ে।"
+  "description_bn": "আইভরি কোস্টের বাদামের ঝোল, ভাজা গরুর মাংস, গাজর ও বাঁধাকপি দিয়ে।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-gombo-ic",
@@ -7371,7 +7631,11 @@
   ],
   "optional": [],
   "description": "Fresh okra stewed with tomato and palm oil, slippery and savoury.",
-  "description_bn": "টমেটো ও পাম তেলে রান্না করা তাজা ঢেঁড়স, পিচ্ছিল ও সুস্বাদু।"
+  "description_bn": "টমেটো ও পাম তেলে রান্না করা তাজা ঢেঁড়স, পিচ্ছিল ও সুস্বাদু।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-feuille-ic",
@@ -7481,7 +7745,11 @@
   ],
   "optional": [],
   "description": "Leafy green sauce of cassava leaves with smoked fish and palm oil.",
-  "description_bn": "কাসাভা পাতার সবুজ ঝোল, ধোঁয়াটে মাছ ও পাম তেল দিয়ে।"
+  "description_bn": "কাসাভা পাতার সবুজ ঝোল, ধোঁয়াটে মাছ ও পাম তেল দিয়ে।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-arachide-ic",
@@ -7593,7 +7861,11 @@
   ],
   "optional": [],
   "description": "Peanut sauce with beef and vegetables, ladled over foutou or rice.",
-  "description_bn": "বাদামের সসে গরুর মাংস ও সবজি, ফুতু বা ভাতের উপর ঢেলে খাওয়া হয়।"
+  "description_bn": "বাদামের সসে গরুর মাংস ও সবজি, ফুতু বা ভাতের উপর ঢেলে খাওয়া হয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "garba-ic",
@@ -7701,7 +7973,11 @@
   ],
   "optional": [],
   "description": "Attiéké with fried tuna, onion and chilli, the working lunch of Abidjan.",
-  "description_bn": "আতিয়েকে, ভাজা টুনা, পেঁয়াজ ও মরিচ — আবিজানের কর্মজীবীদের দুপুরের খাবার।"
+  "description_bn": "আতিয়েকে, ভাজা টুনা, পেঁয়াজ ও মরিচ — আবিজানের কর্মজীবীদের দুপুরের খাবার।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "placali-ic",
@@ -7728,12 +8004,12 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "কাসাভার আটা - 300 g",
-   "পানি - 600 ml (প্রয়োজনমতো)",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "ঢেঁড়স - 200 g",
-   "ধোঁয়ায় শুকানো মাছ - 250 g",
+   "কাসাভার আটা - 300 গ্রাম",
+   "পানি - 600 মিলি (প্রয়োজনমতো)",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "ঢেঁড়স - 200 গ্রাম",
+   "ধোঁয়ায় শুকানো মাছ - 250 গ্রাম",
    "পাম তেল - ৩ টেবিল চামচ",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
@@ -7803,7 +8079,11 @@
   ],
   "optional": [],
   "description": "Smooth fermented cassava paste, the lagoon people partner for okra and fish sauces.",
-  "description_bn": "মসৃণ গাঁজনো কাসাভার মণ্ড, ঢেঁড়স ও মাছের ঝোলের সঙ্গে খাওয়া হয়।"
+  "description_bn": "মসৃণ গাঁজনো কাসাভার মণ্ড, ঢেঁড়স ও মাছের ঝোলের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "foutou-ic",
@@ -7831,16 +8111,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "প্লান্টেন - 600 g",
-   "মেটে আলু - 600 g",
+   "প্লান্টেন - 600 গ্রাম",
+   "মেটে আলু - 600 গ্রাম",
    "পাম তেল - ৩ টেবিল চামচ",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "চিনা বাদাম - 100 g",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "চিনা বাদাম - 100 গ্রাম",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Peel the plantain and cut it into large chunks, and peel the yam thickly and cut it into large chunks. Rinse all the pieces in cold water and drain.",
@@ -7907,7 +8187,11 @@
   ],
   "optional": [],
   "description": "Pounded plantain and yam, beaten until stretchy, eaten with rich sauces.",
-  "description_bn": "ছেঁচা কলা ও ইয়াম, টানটান হওয়া পর্যন্ত পিটিয়ে ঘন ঝোলের সঙ্গে খাওয়া হয়।"
+  "description_bn": "ছেঁচা কলা ও ইয়াম, টানটান হওয়া পর্যন্ত পিটিয়ে ঘন ঝোলের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-graine-ic",
@@ -7937,16 +8221,16 @@
   ],
   "ingredients_bn": [
    "পাম তেল - ৩ টেবিল চামচ",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "মুরগি - 500 g",
-   "ঢেঁড়স - 200 g",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
-   "পাম ফলের শাঁস - 300 g",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "মুরগি - 500 গ্রাম",
+   "ঢেঁড়স - 200 গ্রাম",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
+   "পাম ফলের শাঁস - 300 গ্রাম",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 600 ml (প্রয়োজনমতো)"
+   "পানি - 600 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Soak the palm nut pulp in 600 ml of warm water for 15 minutes, then squeeze it well with your hands and strain it. A thick orange juice will come out; throw away the skins and fibres.",
@@ -8014,7 +8298,11 @@
   ],
   "optional": [],
   "description": "Palm-nut soup simmered for hours, the deep red sauce of the Ivorian south.",
-  "description_bn": "পাম বাদামের স্যুপ ঘণ্টার পর ঘণ্টা রান্না, আইভরি কোস্টের দক্ষিণের গাঢ় লাল সস।"
+  "description_bn": "পাম বাদামের স্যুপ ঘণ্টার পর ঘণ্টা রান্না, আইভরি কোস্টের দক্ষিণের গাঢ় লাল সস।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "aloco",
@@ -8122,7 +8410,11 @@
    "lemon"
   ],
   "description": "Fried plantain with spicy onion-tomato sauce and a fried egg.",
-  "description_bn": "ঝাল পেঁয়াজ-টমেটোর সস ও ভাজা ডিম দিয়ে ভাজা কলা।"
+  "description_bn": "ঝাল পেঁয়াজ-টমেটোর সস ও ভাজা ডিম দিয়ে ভাজা কলা।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kedjenou",
@@ -8236,7 +8528,11 @@
    "scotch-bonnet"
   ],
   "description": "Ivory Coast's chicken stew, slow-cooked in a sealed clay pot with okra.",
-  "description_bn": "আইভরি কোস্টের মুরগির স্টু, মাটির হাঁড়িতে ঢেঁড়স দিয়ে ধীরে রান্না করা।"
+  "description_bn": "আইভরি কোস্টের মুরগির স্টু, মাটির হাঁড়িতে ঢেঁড়স দিয়ে ধীরে রান্না করা।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "attieke-poisson",
@@ -8344,7 +8640,11 @@
    "cucumber"
   ],
   "description": "Ivory Coast's national dish — fermented cassava couscous with grilled fish.",
-  "description_bn": "আইভরি কোস্টের জাতীয় খাবার — গাঁজানো কাসাভা কুসকুস গ্রিল করা মাছ দিয়ে।"
+  "description_bn": "আইভরি কোস্টের জাতীয় খাবার — গাঁজানো কাসাভা কুসকুস গ্রিল করা মাছ দিয়ে।",
+  "cuisines": [
+   "Ivory Coast"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ivorian-ginger-drink",
@@ -8418,7 +8718,7 @@
    "kcal": 580,
    "protein": 4,
    "carbs": 148,
-   "fat": 0,
+   "fat": 0.9,
    "fiber_g": 13.8,
    "sugar_g": 105.3,
    "sodium_mg": 118,
@@ -8451,10 +8751,12 @@
    "ice"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Ivorian Ginger Drink is a Drinks dish from Ivory Coast.",
+  "description_bn": "আইভোরিয়ান জিঞ্জার ড্রিংক রেসিপি — Ivory Coast এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ivory Coast"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8562,10 +8864,12 @@
    "vegetable-oil"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Ivorian Spaghetti is a Noodles & Pasta dish from Ivory Coast.",
+  "description_bn": "আইভোরিয়ান স্প্যাগেটি রেসিপি — Ivory Coast এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ivory Coast"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8687,15 +8991,17 @@
   "optional": [
    "hot-chillies",
    "sweet-potato",
-   "dherosh",
+   "okra",
    "murgi-stock",
    "lobon-chikon",
    "lime"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ivorian Chicken Peanut Curry is a Curry dish from Ivory Coast.",
+  "description_bn": "আইভোরিয়ান চিকেন পিনাট কারি রেসিপি — Ivory Coast এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ivory Coast"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8805,7 +9111,7 @@
   "core": [
    "smooth-peanut-butter",
    "sweet-potato",
-   "dherosh",
+   "okra",
    "tomato",
    "piyaj",
    "garlic-cloves",
@@ -8819,10 +9125,12 @@
    "lobon-chikon",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ivorian Peanut Stew is a Vegetarian dish from Ivory Coast.",
+  "description_bn": "আইভোরিয়ান চিনাবাদাম স্টু রেসিপি — Ivory Coast এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ivory Coast"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8871,7 +9179,6 @@
    "Make sure the meat is cooked right through with no pink left inside, and wash your hands after touching raw meat.",
    "Add the tomatoes and chicken stock and bring to a boil. Make sure the meat is cooked right through with no pink left inside, and wash your hands after touching raw meat.",
    "Lower the heat, add the whole chilli and simmer for 20 minutes until the chicken is tender.",
-   "Make sure the meat is cooked right through with no pink left inside, and wash your hands after touching raw meat.",
    "Add the sliced okra and cook for 10 minutes until it softens and thickens the soup. Look and smell as you go, and take your time rather than rushing this step.",
    "Take out the chilli, season with salt and black pepper and simmer for 2 more minutes. Keep the pot at a gentle bubble and stir now and then so nothing sticks or burns on the base.",
    "Scatter over the parsley and serve hot. Look and smell as you go, and take your time rather than rushing this step.",
@@ -8885,7 +9192,6 @@
    "মাংস ভেতর পর্যন্ত ভালো করে সেদ্ধ হয়েছে কি না দেখুন, ভেতরে গোলাপি ভাব থাকা চলবে না, আর কাঁচা মাংস ধরার পর হাত ধুয়ে নিন৤",
    "টমেটো ও মুরগির স্টক দিয়ে ফুটিয়ে নিন৤ মাংস ভেতর পর্যন্ত ভালো করে সেদ্ধ হয়েছে কি না দেখুন, ভেতরে গোলাপি ভাব থাকা চলবে না, আর কাঁচা মাংস ধরার পর হাত ধুয়ে নিন৤",
    "আঁচ কমিয়ে আস্ত মরিচ দিয়ে ২০ মিনিট রান্না করুন, যতক্ষণ না মুরগি নরম হয়৤",
-   "মাংস ভেতর পর্যন্ত ভালো করে সেদ্ধ হয়েছে কি না দেখুন, ভেতরে গোলাপি ভাব থাকা চলবে না, আর কাঁচা মাংস ধরার পর হাত ধুয়ে নিন৤",
    "ফালি করা ঢেঁড়স দিয়ে ১০ মিনিট রান্না করুন, যতক্ষণ না নরম হয়ে স্যুপ ঘন হয়৤ করতে করতে দেখুন ও গন্ধ নিন, আর তাড়াহুড়া না করে ধীরে ধীরে করুন৤",
    "মরিচ তুলে ফেলে লবণ ও গোলমরিচ গুঁড়া দিয়ে আরও ২ মিনিট ফুটিয়ে নিন৤ হাঁড়িতে হালকা ফুটন্ত অবস্থা রাখুন ও মাঝে মাঝে নাড়ুন, যাতে তলায় কিছু লেগে না যায় বা পুড়ে না যায়৤",
    "ওপরে পার্সলে ছড়িয়ে গরম পরিবেশন করুন৤ করতে করতে দেখুন ও গন্ধ নিন, আর তাড়াহুড়া না করে ধীরে ধীরে করুন৤",
@@ -8927,7 +9233,7 @@
   "nutrition_full_estimated": true,
   "core": [
    "halal-chicken",
-   "dherosh",
+   "okra",
    "tomato",
    "piyaj",
    "garlic-cloves",
@@ -8940,10 +9246,12 @@
    "black-pepper",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ivorian Okra Soup is a Soup dish from Ivory Coast.",
+  "description_bn": "আইভরিয়ান ঢেঁড়স স্যুপ রেসিপি — Ivory Coast এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ivory Coast"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9058,10 +9366,12 @@
    "black-pepper",
    "dim"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ivorian Alloco is a Snacks & Street Food dish from Ivory Coast.",
+  "description_bn": "আইভরিয়ান অ্যালোকো রেসিপি — Ivory Coast এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ivory Coast"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9180,12 +9490,14 @@
    "vegetable-oil",
    "lobon-chikon",
    "black-pepper",
-   "tejpata"
+   "bay-leaf"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ivory Coast Riz Gras is a Rice & Biryani dish from Ivory Coast.",
+  "description_bn": "আইভরি কোস্টের রিজ গ্রা রেসিপি — Ivory Coast এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ivory Coast"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9265,30 +9577,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 4728,
-   "protein": 352,
-   "carbs": 344,
-   "fat": 200,
-   "fiber_g": 33.8,
-   "sugar_g": 27.0,
-   "sodium_mg": 4593,
-   "saturated_fat_g": 77.2,
-   "vitamin_a_mcg": 485.4,
-   "vitamin_c_mg": 122.0,
-   "vitamin_d_mcg": 6.1,
-   "vitamin_e_mg": 11.1,
-   "vitamin_k_mcg": 473.3,
-   "vitamin_b1_mg": 2.1,
-   "vitamin_b6_mg": 6.6,
-   "vitamin_b12_mcg": 72.7,
-   "folate_mcg": 313.9,
-   "iron_mg": 47.0,
-   "calcium_mg": 795.6,
-   "potassium_mg": 7503.7,
-   "magnesium_mg": 637.0,
-   "zinc_mg": 80.0
+   "kcal": 4582.8,
+   "protein": 332.6,
+   "carbs": 403.5,
+   "fat": 173.1,
+   "fiber_g": 32.7,
+   "sugar_g": 26.1,
+   "sodium_mg": 4452,
+   "saturated_fat_g": 70.1,
+   "vitamin_a_mcg": 470.5,
+   "vitamin_c_mg": 118.3,
+   "vitamin_d_mcg": 5.9,
+   "vitamin_e_mg": 10.7,
+   "vitamin_k_mcg": 458.8,
+   "vitamin_b1_mg": 2.0,
+   "vitamin_b6_mg": 6.4,
+   "vitamin_b12_mcg": 70.5,
+   "folate_mcg": 304.3,
+   "iron_mg": 45.5,
+   "calcium_mg": 771.1,
+   "potassium_mg": 7273.2,
+   "magnesium_mg": 617.4,
+   "zinc_mg": 77.5
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "goru",
@@ -9307,10 +9619,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ivorian Riz Gras is a Rice & Biryani dish from Ivory Coast.",
+  "description_bn": "আইভোরিয়ান রিজ গ্রা রেসিপি — Ivory Coast এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ivory Coast"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9414,10 +9728,12 @@
    "dhone-gura"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Ivorian Avocado Salad is a Salad & Sides dish from Ivory Coast.",
+  "description_bn": "আইভোরিয়ান অ্যাভোকাডো সালাদ রেসিপি — Ivory Coast এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ivory Coast"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9499,7 +9815,7 @@
    "fat": 48,
    "fiber_g": 15.3,
    "sugar_g": 43.9,
-   "sodium_mg": 9634,
+   "sodium_mg": 4785,
    "saturated_fat_g": 9.1,
    "vitamin_a_mcg": 476.0,
    "vitamin_c_mg": 99.4,
@@ -9516,7 +9832,7 @@
    "magnesium_mg": 196.4,
    "zinc_mg": 3.2
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "ripe-plantains",
@@ -9531,10 +9847,12 @@
   "optional": [
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ivorian Alloco is a Breakfast dish from Ivory Coast.",
+  "description_bn": "আইভোরিয়ান আলোকো রেসিপি — Ivory Coast এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ivory Coast"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9574,11 +9892,9 @@
    "Pour the blended ginger into a jug and stir in the rest of the water. Blend in small batches if the soup is hot, hold the lid down with a cloth, and stop when the mixture looks smooth and creamy.",
    "Look, smell and taste as you go: the food should look golden or soft, smell warm and fresh, and if it smells sharp or burnt, turn the heat down to low at once.",
    "Strain the mixture through a fine sieve or clean cloth, pressing out all the juice. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
-   "Look, smell and taste as you go: the food should look golden or soft, smell warm and fresh, and if it smells sharp or burnt, turn the heat down to low at once.",
    "Stir in the sugar until it dissolves, then add the pineapple juice, lime juice and vanilla. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
    "Sugar tip: stir until every grain has dissolved and the liquid looks clear, because undissolved sugar settles at the bottom and makes the last glass too sweet.",
    "Taste and add more sugar or lime if you like it sweeter or sharper. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
-   "Sugar tip: stir until every grain has dissolved and the liquid looks clear, because undissolved sugar settles at the bottom and makes the last glass too sweet.",
    "Chill well and serve over ice with mint leaves. Chill it well before serving, because this drink tastes flat and dull when it is only lukewarm.",
    "Taste it cold before serving: cold drinks need a little more sweetness than warm ones, so adjust the flavour now, while it is still cold."
   ],
@@ -9588,11 +9904,9 @@
    "ব্লেন্ড করা আদা একটি জগে ঢেলে বাকি পানি মিশিয়ে নিন৤ স্যুপ গরম থাকলে অল্প অল্প করে ব্লেন্ড করুন, কাপড় দিয়ে ঢাকনা চেপে ধরুন, এবং মিশ্রণটি মসৃণ ও ক্রিমি দেখালে থামুন৤",
    "দেখুন, গন্ধ শুঁকুন ও স্বাদ দেখে এগিয়ে যান: খাবারটি সোনালি বা নরম দেখাতে হবে, গন্ধ উষ্ণ ও তাজা হতে হবে, এবং তীব্র বা পোড়া গন্ধ পেলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤",
    "মিহি ছাঁকনি বা পরিষ্কার কাপড় দিয়ে ছেঁকে সব রস চেপে বের করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
-   "দেখুন, গন্ধ শুঁকুন ও স্বাদ দেখে এগিয়ে যান: খাবারটি সোনালি বা নরম দেখাতে হবে, গন্ধ উষ্ণ ও তাজা হতে হবে, এবং তীব্র বা পোড়া গন্ধ পেলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤",
    "চিনি গলে যাওয়া পর্যন্ত নাড়ুন, তারপর আনারসের রস, লেবুর রস ও ভ্যানিলা মেশান৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
    "চিনির পরামর্শ: প্রতিটি দানা গলে তরলটি পরিষ্কার না হওয়া পর্যন্ত নাড়ুন, কারণ না গলা চিনি তলায় জমে শেষ গ্লাসটি বেশি মিষ্টি করে দেয়৤",
    "স্বাদ দেখে আরও মিষ্টি বা টক করতে চাইলে চিনি বা লেবুর রস বাড়ান৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
-   "চিনির পরামর্শ: প্রতিটি দানা গলে তরলটি পরিষ্কার না হওয়া পর্যন্ত নাড়ুন, কারণ না গলা চিনি তলায় জমে শেষ গ্লাসটি বেশি মিষ্টি করে দেয়৤",
    "ভালোভাবে ঠান্ডা করে বরফের উপর পুদিনা পাতাসহ পরিবেশন করুন৤ পরিবেশনের আগে ভালোভাবে ঠান্ডা করুন, কারণ এই পানীয় হালকা গরম থাকলে স্বাদ ফিকে ও নিস্তেজ লাগে৤",
    "পরিবেশনের আগে ঠান্ডা অবস্থায় স্বাদ দেখে নিন: ঠান্ডা পানীয়ে গরমের চেয়ে সামান্য বেশি মিষ্টি লাগে, তাই এখনই স্বাদ ঠিক করে নিন৤"
   ],
@@ -9640,10 +9954,12 @@
    "mint-leaves"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Ivorian Ginger Juice is a Drinks dish from Ivory Coast.",
+  "description_bn": "আইভোরিয়ান আদা রস রেসিপি — Ivory Coast এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ivory Coast"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9727,30 +10043,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 4284,
-   "protein": 308,
-   "carbs": 480,
-   "fat": 116,
-   "fiber_g": 45.2,
-   "sugar_g": 38.6,
-   "sodium_mg": 3581,
-   "saturated_fat_g": 31.8,
-   "vitamin_a_mcg": 797.8,
-   "vitamin_c_mg": 186.3,
-   "vitamin_d_mcg": 5.1,
-   "vitamin_e_mg": 23.4,
-   "vitamin_k_mcg": 665.2,
-   "vitamin_b1_mg": 2.3,
-   "vitamin_b6_mg": 10.8,
-   "vitamin_b12_mcg": 6.7,
-   "folate_mcg": 397.6,
-   "iron_mg": 35.9,
-   "calcium_mg": 998.3,
-   "potassium_mg": 8597.7,
-   "magnesium_mg": 886.0,
-   "zinc_mg": 26.5
+   "kcal": 3944.2,
+   "protein": 317.1,
+   "carbs": 547.7,
+   "fat": 49.9,
+   "fiber_g": 41.7,
+   "sugar_g": 35.5,
+   "sodium_mg": 3297,
+   "saturated_fat_g": 21.6,
+   "vitamin_a_mcg": 734.5,
+   "vitamin_c_mg": 171.5,
+   "vitamin_d_mcg": 4.7,
+   "vitamin_e_mg": 21.6,
+   "vitamin_k_mcg": 612.4,
+   "vitamin_b1_mg": 2.2,
+   "vitamin_b6_mg": 10.0,
+   "vitamin_b12_mcg": 6.2,
+   "folate_mcg": 366.1,
+   "iron_mg": 33.0,
+   "calcium_mg": 919.1,
+   "potassium_mg": 7915.7,
+   "magnesium_mg": 815.7,
+   "zinc_mg": 24.4
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "white-rice-long-grain",
@@ -9764,17 +10080,19 @@
   ],
   "optional": [
    "aubergines",
-   "dherosh",
+   "okra",
    "murgi-stock",
    "vegetable-oil",
-   "tejpata",
+   "bay-leaf",
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ivorian Riz Gras Poulet is a Rice & Biryani dish from Ivory Coast.",
+  "description_bn": "আইভরিয়ান রি গ্রা পুলে রেসিপি — Ivory Coast এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ivory Coast"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9876,7 +10194,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "dherosh",
+   "okra",
    "ripe-tomatoes",
    "piyaj",
    "garlic-cloves",
@@ -9889,10 +10207,12 @@
    "pani",
    "lebur-rosh"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ivorian Okra and Tomato Sauce is a Vegetarian dish from Ivory Coast.",
+  "description_bn": "আইভোরিয়ান ঢেঁড়স ও টমেটোর ঝোল রেসিপি — Ivory Coast এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ivory Coast"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9997,10 +10317,12 @@
    "cornmeal"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Ivorian Pain Bread is a Bread & Roti dish from Ivory Coast.",
+  "description_bn": "আইভরি কোস্টের প্যাঁ রুটি রেসিপি — Ivory Coast এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ivory Coast"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10108,10 +10430,12 @@
    "pani"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Ivorian Degue is a Desserts & Sweets dish from Ivory Coast.",
+  "description_bn": "আইভরিয়ান দেগে রেসিপি — Ivory Coast এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ivory Coast"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10223,10 +10547,12 @@
   "optional": [
    "lime"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ivory Coast Poulet Braise is a BBQ & Grill dish from Ivory Coast.",
+  "description_bn": "আইভরি কোস্ট পুলে ব্রেজ রেসিপি — Ivory Coast এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ivory Coast"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10334,10 +10660,12 @@
   "optional": [
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ivorian Poisson Braisé is a Fish & Seafood dish from Ivory Coast.",
+  "description_bn": "আইভোরিয়ান পোয়াসন ব্রেজে রেসিপি — Ivory Coast এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ivory Coast"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10460,14 +10788,16 @@
    "vegetable-oil",
    "lobon-chikon",
    "chilli",
-   "dherosh",
+   "okra",
    "black-pepper",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ivorian Peanut Sauce is a Curry dish from Ivory Coast.",
+  "description_bn": "আইভোরিয়ান পিনাট সস রেসিপি — Ivory Coast এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ivory Coast"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10582,10 +10912,12 @@
    "chilli",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ivorian Attiéké is a Salad & Sides dish from Ivory Coast.",
+  "description_bn": "আইভোরিয়ান আচেকি রেসিপি — Ivory Coast এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ivory Coast"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10706,10 +11038,12 @@
    "parsley",
    "attieke"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ivorian Poulet Braise is a BBQ & Grill dish from Ivory Coast.",
+  "description_bn": "আইভোরিয়ান পুলে ব্রেজে রেসিপি — Ivory Coast এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ivory Coast"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10791,30 +11125,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 5260,
-   "protein": 428,
-   "carbs": 500,
-   "fat": 160,
-   "fiber_g": 39.8,
-   "sugar_g": 31.6,
-   "sodium_mg": 5678,
-   "saturated_fat_g": 70.1,
-   "vitamin_a_mcg": 609.2,
-   "vitamin_c_mg": 144.1,
+   "kcal": 4548.2,
+   "protein": 400.0,
+   "carbs": 582.6,
+   "fat": 58.6,
+   "fiber_g": 38.8,
+   "sugar_g": 31.3,
+   "sodium_mg": 5661,
+   "saturated_fat_g": 24.8,
+   "vitamin_a_mcg": 605.9,
+   "vitamin_c_mg": 143.4,
    "vitamin_d_mcg": 3.3,
-   "vitamin_e_mg": 68.2,
-   "vitamin_k_mcg": 563.9,
-   "vitamin_b1_mg": 1.9,
+   "vitamin_e_mg": 22.9,
+   "vitamin_k_mcg": 528.8,
+   "vitamin_b1_mg": 1.8,
    "vitamin_b6_mg": 7.7,
    "vitamin_b12_mcg": 4.4,
-   "folate_mcg": 316.7,
-   "iron_mg": 29.5,
-   "calcium_mg": 849.2,
-   "potassium_mg": 6616.8,
-   "magnesium_mg": 719.5,
-   "zinc_mg": 20.5
+   "folate_mcg": 314.1,
+   "iron_mg": 28.6,
+   "calcium_mg": 832.2,
+   "potassium_mg": 6556.2,
+   "magnesium_mg": 708.4,
+   "zinc_mg": 20.4
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "white-rice-long-grain",
@@ -10833,10 +11167,12 @@
    "hot-chicken-stock",
    "scotch-bonnet-chilli"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ivorian Riz Gras is a Rice & Biryani dish from Ivory Coast.",
+  "description_bn": "আইভোরিয়ান রিজ গ্রা রেসিপি — Ivory Coast এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ivory Coast"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10941,10 +11277,12 @@
    "fried-fish"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Attieke is a Vegetarian dish from Ivory Coast.",
+  "description_bn": "আত্তিয়েকে রেসিপি — Ivory Coast এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ivory Coast"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10981,7 +11319,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Peanut Butter, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Chicken, Peanut Butter, Tomato and Capsicum and stir to mix everything together.",
@@ -10991,7 +11329,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, চিনাবাদাম মাখন, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মুরগি, চিনাবাদাম মাখন, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11003,7 +11341,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1344.3,
    "protein": 87.9,
@@ -11045,7 +11383,10 @@
   "description": "Ivorian mafé, chicken stewed in a peanut butter sauce with tomato and onion.",
   "description_bn": "মুরগি, চিনাবাদামের মাখন, টমেটো ও পেঁয়াজ দিয়ে রান্না আইভরি কোস্টের মাফে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "mafe-with-lamb-ic",
@@ -11081,7 +11422,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Lamb, Peanut Butter, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lamb, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Lamb, Peanut Butter, Tomato and Capsicum and stir to mix everything together.",
@@ -11091,7 +11432,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভেড়ার মাংস, চিনাবাদাম মাখন, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার মাংস, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ভেড়ার মাংস, চিনাবাদাম মাখন, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11103,7 +11444,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1500.3,
    "protein": 63.5,
@@ -11145,7 +11486,10 @@
   "description": "Ivorian mafé, lamb stewed in a peanut butter sauce with tomato and onion.",
   "description_bn": "ভেড়ার মাংস, চিনাবাদামের মাখন, টমেটো ও পেঁয়াজ দিয়ে রান্না আইভরি কোস্টের মাফে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "mafe-with-beef-ic",
@@ -11181,7 +11525,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Peanut Butter, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Beef, Peanut Butter, Tomato and Capsicum and stir to mix everything together.",
@@ -11191,7 +11535,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, চিনাবাদাম মাখন, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "গরুর মাংস, চিনাবাদাম মাখন, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11203,7 +11547,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1514.3,
    "protein": 77.9,
@@ -11245,7 +11589,10 @@
   "description": "Ivorian mafé, beef stewed in a peanut butter sauce with tomato and onion.",
   "description_bn": "গরুর মাংস, চিনাবাদামের মাখন, টমেটো ও পেঁয়াজ দিয়ে রান্না আইভরি কোস্টের মাফে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "kedjenou-with-chicken-ic",
@@ -11281,10 +11628,10 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Tomato, Onion, Capsicum and Eggplant (Brinjal) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Tomato, Onion, Capsicum and Eggplant — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Chicken, Tomato, Capsicum and Eggplant (Brinjal) and stir to mix everything together.",
+   "Add Chicken, Tomato, Capsicum and Eggplant and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Long-Grain White Rice and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -11303,7 +11650,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1205.4,
    "protein": 81.9,
@@ -11345,7 +11692,10 @@
   "description": "Ivorian kedjenou, chicken slow-cooked with tomato, onion, eggplant and sweet pepper.",
   "description_bn": "মুরগি, টমেটো, পেঁয়াজ, বেগুন ও ক্যাপসিকাম দিয়ে রান্না আইভরি কোস্টের কেদজেনু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "kedjenou-with-lamb-ic",
@@ -11381,10 +11731,10 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Lamb, Tomato, Onion, Capsicum and Eggplant (Brinjal) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lamb, Tomato, Onion, Capsicum and Eggplant — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Lamb, Tomato, Capsicum and Eggplant (Brinjal) and stir to mix everything together.",
+   "Add Lamb, Tomato, Capsicum and Eggplant and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Long-Grain White Rice and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -11403,7 +11753,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1361.4,
    "protein": 57.5,
@@ -11445,7 +11795,10 @@
   "description": "Ivorian kedjenou, lamb slow-cooked with tomato, onion, eggplant and sweet pepper.",
   "description_bn": "ভেড়ার মাংস, টমেটো, পেঁয়াজ, বেগুন ও ক্যাপসিকাম দিয়ে রান্না আইভরি কোস্টের কেদজেনু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "kedjenou-with-beef-ic",
@@ -11481,10 +11834,10 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Tomato, Onion, Capsicum and Eggplant (Brinjal) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Tomato, Onion, Capsicum and Eggplant — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Beef, Tomato, Capsicum and Eggplant (Brinjal) and stir to mix everything together.",
+   "Add Beef, Tomato, Capsicum and Eggplant and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Long-Grain White Rice and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -11503,7 +11856,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1375.4,
    "protein": 71.9,
@@ -11545,7 +11898,10 @@
   "description": "Ivorian kedjenou, beef slow-cooked with tomato, onion, eggplant and sweet pepper.",
   "description_bn": "গরুর মাংস, টমেটো, পেঁয়াজ, বেগুন ও ক্যাপসিকাম দিয়ে রান্না আইভরি কোস্টের কেদজেনু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "yassa-with-chicken-ic",
@@ -11581,17 +11937,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Onion, Lemon, Mustard (Prepared) and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion, Lemon and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Chicken, Lemon, Mustard (Prepared) and Capsicum and stir to mix everything together.",
+   "Add Chicken, Lemon, Mustard and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Long-Grain White Rice and Black Pepper near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, পেঁয়াজ, লেবু, সরষে সস ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ, লেবু ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মুরগি, লেবু, সরষে সস ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11603,7 +11959,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1171.0,
    "protein": 80.4,
@@ -11645,7 +12001,10 @@
   "description": "Ivorian yassa, chicken marinated in lemon and mustard with caramelised onion.",
   "description_bn": "মুরগি, লেবু, সরিষা ও পেঁয়াজ দিয়ে রান্না আইভরি কোস্টের ইয়াসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "yassa-with-lamb-ic",
@@ -11681,17 +12040,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Lamb, Onion, Lemon, Mustard (Prepared) and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lamb, Onion, Lemon and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Lamb, Lemon, Mustard (Prepared) and Capsicum and stir to mix everything together.",
+   "Add Lamb, Lemon, Mustard and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Long-Grain White Rice and Black Pepper near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ভেড়ার মাংস, পেঁয়াজ, লেবু, সরষে সস ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার মাংস, পেঁয়াজ, লেবু ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ভেড়ার মাংস, লেবু, সরষে সস ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11703,7 +12062,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1327.0,
    "protein": 56.0,
@@ -11745,7 +12104,10 @@
   "description": "Ivorian yassa, lamb marinated in lemon and mustard with caramelised onion.",
   "description_bn": "ভেড়ার মাংস, লেবু, সরিষা ও পেঁয়াজ দিয়ে রান্না আইভরি কোস্টের ইয়াসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "yassa-with-beef-ic",
@@ -11781,17 +12143,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Onion, Lemon, Mustard (Prepared) and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Onion, Lemon and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Beef, Lemon, Mustard (Prepared) and Capsicum and stir to mix everything together.",
+   "Add Beef, Lemon, Mustard and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Long-Grain White Rice and Black Pepper near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, পেঁয়াজ, লেবু, সরষে সস ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, পেঁয়াজ, লেবু ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "গরুর মাংস, লেবু, সরষে সস ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11803,7 +12165,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1341.0,
    "protein": 70.4,
@@ -11845,7 +12207,10 @@
   "description": "Ivorian yassa, beef marinated in lemon and mustard with caramelised onion.",
   "description_bn": "গরুর মাংস, লেবু, সরিষা ও পেঁয়াজ দিয়ে রান্না আইভরি কোস্টের ইয়াসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "poulet-braise-with-chicken-ic",
@@ -11881,17 +12246,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Onion, Capsicum, Tomato and Mustard (Prepared) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion, Capsicum and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Chicken, Capsicum, Tomato and Mustard (Prepared) and stir to mix everything together.",
+   "Add Chicken, Capsicum, Tomato and Mustard and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Long-Grain White Rice and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, পেঁয়াজ, ক্যাপসিকাম, টমেটো ও সরষে সস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ, ক্যাপসিকাম ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মুরগি, ক্যাপসিকাম, টমেটো ও সরষে সস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11903,7 +12268,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1174.5,
    "protein": 80.8,
@@ -11945,7 +12310,10 @@
   "description": "Ivorian poulet braisé, grilled chicken with onion, tomato, mustard and sweet pepper.",
   "description_bn": "মুরগি, পেঁয়াজ, টমেটো, সরিষা ও ক্যাপসিকাম দিয়ে রান্না আইভরি কোস্টের পুলে ব্রেজে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "attieke-au-crabe-ic",
@@ -12005,7 +12373,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 538.2,
    "protein": 43.1,
@@ -12048,7 +12416,10 @@
   "description": "Cassava couscous with crab, tomato and peppers, an Ivorian attieke.",
   "description_bn": "কাঁকড়া, টমেটো ও মরিচের সঙ্গে কাসাভার কুসকুস, আইভরির আতিয়েকে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "kedjenou-crabe-ic",
@@ -12091,7 +12462,7 @@
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
    "Add Crab, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Lime, Green Chilli and Brinjal near the end so they stay fresh.",
+   "Stir in Lime, Green Chilli and Eggplant near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
@@ -12108,7 +12479,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 335.7,
    "protein": 42.5,
@@ -12151,7 +12522,10 @@
   "description": "Crab stewed in a clay pot with tomato and peppers, Ivorian kedjenou.",
   "description_bn": "টমেটো ও মরিচের সঙ্গে মাটির পাত্রে রান্না করা কাঁকড়া, আইভরির কেদজেনু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "kedjenou-crevettes-ic",
@@ -12189,12 +12563,12 @@
    "বেগুন"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Shrimp (Prawns), Tomato and Capsicum and stir to mix everything together.",
+   "Add Shrimp, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Lime, Green Chilli and Brinjal near the end so they stay fresh.",
+   "Stir in Lime, Green Chilli and Eggplant near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
@@ -12211,7 +12585,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 289.2,
    "protein": 36.4,
@@ -12254,7 +12628,10 @@
   "description": "Shrimp stewed in a clay pot with tomato and peppers, Ivorian kedjenou.",
   "description_bn": "টমেটো ও মরিচের সঙ্গে মাটির পাত্রে রান্না করা চিংড়ি, আইভরির কেদজেনু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "mafe-ika-ic",
@@ -12292,17 +12669,17 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Peanuts (China Badam), Tilapia Fish, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tilapia Fish, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Peanuts (China Badam), Tilapia Fish, Tomato and Capsicum and stir to mix everything together.",
+   "Add Peanuts, Tilapia Fish, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lime, Coriander Leaves and Green Chilli near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিনা বাদাম, তেলাপিয়া মাছ, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "তেলাপিয়া মাছ, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "চিনা বাদাম, তেলাপিয়া মাছ, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12314,7 +12691,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 552.3,
    "protein": 64.5,
@@ -12357,7 +12734,10 @@
   "description": "Fish in a rich groundnut sauce with tomato and pepper.",
   "description_bn": "টমেটো ও মরিচের সঙ্গে ঘন বাদামের সসে মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "mafe-crevettes-ic",
@@ -12395,17 +12775,17 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Peanuts (China Badam), Shrimp (Prawns), Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Peanuts (China Badam), Shrimp (Prawns), Tomato and Capsicum and stir to mix everything together.",
+   "Add Peanuts, Shrimp, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lime, Coriander Leaves and Green Chilli near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিনা বাদাম, চিংড়ি, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "চিনা বাদাম, চিংড়ি, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12417,7 +12797,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 421.8,
    "protein": 42.6,
@@ -12460,7 +12840,10 @@
   "description": "Shrimp in a rich groundnut sauce with tomato and pepper.",
   "description_bn": "টমেটো ও মরিচের সঙ্গে ঘন বাদামের সসে চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "mafe-crabe-ic",
@@ -12498,17 +12881,17 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Peanuts (China Badam), Crab, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Crab, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Peanuts (China Badam), Crab, Tomato and Capsicum and stir to mix everything together.",
+   "Add Peanuts, Crab, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lime, Coriander Leaves and Green Chilli near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিনা বাদাম, কাঁকড়া, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাঁকড়া, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "চিনা বাদাম, কাঁকড়া, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12520,7 +12903,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 468.3,
    "protein": 48.7,
@@ -12563,7 +12946,10 @@
   "description": "Crab in a rich groundnut sauce with tomato and pepper.",
   "description_bn": "টমেটো ও মরিচের সঙ্গে ঘন বাদামের সসে কাঁকড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "sauce-graine-crabe-ic",
@@ -12623,7 +13009,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 928.8,
    "protein": 44.2,
@@ -12666,7 +13052,10 @@
   "description": "Crab in a palm nut sauce with tomato and okra.",
   "description_bn": "টমেটো ও ঢেঁড়সের সঙ্গে পাম বাদামের সসে কাঁকড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "sauce-graine-crevettes-ic",
@@ -12704,10 +13093,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Palm Nut Pulp, Shrimp (Prawns), Tomato, Onion and Okra — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Palm Nut Pulp, Shrimp, Tomato, Onion and Okra — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Palm Nut Pulp, Shrimp (Prawns), Tomato and Okra and stir to mix everything together.",
+   "Add Palm Nut Pulp, Shrimp, Tomato and Okra and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12726,7 +13115,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 882.3,
    "protein": 38.1,
@@ -12769,7 +13158,10 @@
   "description": "Shrimp in a palm nut sauce with tomato and okra.",
   "description_bn": "টমেটো ও ঢেঁড়সের সঙ্গে পাম বাদামের সসে চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "sauce-arachide-boeuf-ic",
@@ -12807,17 +13199,17 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Peanuts (China Badam), Beef, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Peanuts (China Badam), Beef, Tomato and Capsicum and stir to mix everything together.",
+   "Add Peanuts, Beef, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lime, Coriander Leaves and Green Chilli near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিনা বাদাম, গরুর মাংস, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "চিনা বাদাম, গরুর মাংস, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12829,7 +13221,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 794.3,
    "protein": 64.5,
@@ -12872,7 +13264,10 @@
   "description": "Beef in a rich groundnut sauce with tomato and pepper.",
   "description_bn": "টমেটো ও মরিচের সঙ্গে ঘন বাদামের সসে গরুর মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "sauce-arachide-crabe-ic",
@@ -12910,17 +13305,17 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Peanuts (China Badam), Crab, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Crab, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Peanuts (China Badam), Crab, Tomato and Capsicum and stir to mix everything together.",
+   "Add Peanuts, Crab, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lime, Coriander Leaves and Green Chilli near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিনা বাদাম, কাঁকড়া, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাঁকড়া, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "চিনা বাদাম, কাঁকড়া, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12932,7 +13327,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 468.3,
    "protein": 48.7,
@@ -12975,7 +13370,10 @@
   "description": "Crab in a rich groundnut sauce with tomato and pepper.",
   "description_bn": "টমেটো ও মরিচের সঙ্গে ঘন বাদামের সসে কাঁকড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "mafe-thon-ic",
@@ -13009,17 +13407,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Peanuts (China Badam), Tuna, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tuna, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Peanuts (China Badam), Tuna, Tomato and Capsicum and stir to mix everything together.",
+   "Add Peanuts, Tuna, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিনা বাদাম, টুনা মাছ, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টুনা মাছ, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "চিনা বাদাম, টুনা মাছ, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13031,7 +13429,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 563.3,
    "protein": 58.5,
@@ -13072,7 +13470,10 @@
   "description": "Tuna in groundnut stew with tomato and peppers.",
   "description_bn": "টমেটো ও মরিচ দিয়ে বাদামের তরকারিতে টুনা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "kedjenou-thon-ic",
@@ -13111,7 +13512,7 @@
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
    "Add Tuna, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Eggplant (Brinjal) near the end so it stays fresh.",
+   "Stir in Eggplant near the end so it stays fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
@@ -13128,7 +13529,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 430.7,
    "protein": 52.3,
@@ -13169,7 +13570,10 @@
   "description": "Tuna kedjenou stewed with tomato and peppers.",
   "description_bn": "টমেটো ও মরিচ দিয়ে রান্না করা টুনা মাছের কেদজেনু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "yassa-thon-ic",
@@ -13225,7 +13629,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 397.8,
    "protein": 50.9,
@@ -13266,7 +13670,10 @@
   "description": "Tuna yassa with onion, lemon and peppers.",
   "description_bn": "পেঁয়াজ, লেবু ও মরিচ দিয়ে টুনা মাছের ইয়াসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "foutou-thon-ic",
@@ -13322,7 +13729,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 576.2,
    "protein": 52.8,
@@ -13363,7 +13770,10 @@
   "description": "Pounded plantain with tuna stew.",
   "description_bn": "টুনা মাছের তরকারি দিয়ে মাখানো কলা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "placali-thon-ic",
@@ -13419,7 +13829,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 633.2,
    "protein": 52.9,
@@ -13460,7 +13870,10 @@
   "description": "Placali cassava paste with tuna stew.",
   "description_bn": "টুনা মাছের তরকারি দিয়ে কাসাভার প্লাকালি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "sauce-graine-thon-ic",
@@ -13516,7 +13929,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 525.8,
    "protein": 50.8,
@@ -13557,7 +13970,10 @@
   "description": "Tuna in palm nut grain sauce.",
   "description_bn": "তালের সসে টুনা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "sauce-arachide-thon-ic",
@@ -13591,17 +14007,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Peanuts (China Badam), Tuna, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tuna, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Peanuts (China Badam), Tuna, Tomato and Capsicum and stir to mix everything together.",
+   "Add Peanuts, Tuna, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিনা বাদাম, টুনা মাছ, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টুনা মাছ, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "চিনা বাদাম, টুনা মাছ, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13613,7 +14029,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 563.3,
    "protein": 58.5,
@@ -13654,7 +14070,10 @@
   "description": "Tuna in groundnut sauce with tomato.",
   "description_bn": "টমেটো দিয়ে বাদামের সসে টুনা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "sauce-feuille-thon-ic",
@@ -13710,7 +14129,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 560.5,
    "protein": 56.6,
@@ -13751,7 +14170,10 @@
   "description": "Cassava leaves cooked with tuna in palm oil.",
   "description_bn": "তালের তেলে টুনা মাছ দিয়ে রান্না করা কাসাভা পাতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "sauce-gombo-thon-ic",
@@ -13807,7 +14229,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 556.5,
    "protein": 52.5,
@@ -13848,7 +14270,10 @@
   "description": "Okra stewed with tuna, tomato and onion.",
   "description_bn": "টমেটো ও পেঁয়াজ দিয়ে টুনা মাছের সঙ্গে রান্না করা ঢেঁড়স।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "riz-gras-au-thon-ic",
@@ -13882,10 +14307,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Tuna, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Tuna, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Basmati Rice (General), Tuna, Tomato and Capsicum and stir to mix everything together.",
+   "Add Basmati Rice, Tuna, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves near the end so it stays fresh.",
    "Give it one last gentle stir.",
@@ -13904,7 +14329,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1113.2,
    "protein": 64.8,
@@ -13945,7 +14370,10 @@
   "description": "Fatty rice with tuna, tomato and peppers.",
   "description_bn": "টমেটো ও মরিচ দিয়ে টুনা মাছের ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "soupe-de-chevre-ic",
@@ -14005,7 +14433,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 443.7,
    "protein": 60.9,
@@ -14048,7 +14476,10 @@
   "description": "Spicy goat meat soup with okra, tomato and pepper.",
   "description_bn": "ঢেঁড়স, টমেটো ও মরিচ দিয়ে রান্না করা ঝাল ছাগলের মাংসের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "gateau-de-banane-ic",
@@ -14086,25 +14517,29 @@
    "চিনা বাদাম"
   ],
   "steps_en": [
-   "Wash and prepare Banana, Moida (Refined Flour), Sugar, Egg and Baking Powder.",
-   "Put Banana, Moida (Refined Flour), Sugar, Egg, Baking Powder and Butter in a blender or jug and blend until smooth.",
-   "Stir in Nutmeg.",
-   "Add Lemon Zest and Peanuts (China Badam) and mix once more.",
-   "Stir well.",
-   "Serve chilled."
+   "Wash and prepare Banana and Egg — cut them into even pieces so they cook at the same speed.",
+   "Heat Butter in a large pot over medium heat.",
+   "Add Nutmeg and stir until fragrant.",
+   "Add Banana, Refined Flour, Sugar, Egg and Baking Powder and stir to mix everything together.",
+   "Cover and cook on low heat until everything is tender and cooked through.",
+   "Stir in Lemon Zest and Peanuts near the end so they stay fresh.",
+   "Give it one last gentle stir.",
+   "Serve hot."
   ],
   "steps_bn": [
-   "কলা, ময়দা, চিনি, ডিম ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন।",
-   "ব্লেন্ডার বা জগে কলা, ময়দা, চিনি, ডিম, বেকিং পাউডার ও মাখন দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
-   "জায়ফল মিশিয়ে নিন।",
-   "লেবুর খোসা ও চিনা বাদাম যোগ করে আরও একবার মিশিয়ে নিন।",
-   "ভালো করে নেড়ে নিন।",
-   "ঠান্ডা করে পরিবেশন করুন।"
+   "কলা ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
+   "জায়ফল দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
+   "কলা, ময়দা, চিনি, ডিম ও বেকিং পাউডার দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
+   "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
+   "শেষের দিকে লেবুর খোসা ও চিনা বাদাম মিশিয়ে নিন, যাতে তাজা থাকে।",
+   "শেষে হালকা করে একবার নেড়ে নিন।",
+   "গরম গরম পরিবেশন করুন।"
   ],
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1303.8,
    "protein": 42.8,
@@ -14147,7 +14582,10 @@
   "description": "Soft banana cake, a favourite Ivorian teatime bake.",
   "description_bn": "নরম কলার কেক, আইভরি কোস্টের প্রিয় চায়ের সঙ্গী।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "bouillie-de-mais-ic",
@@ -14201,7 +14639,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 898.8,
    "protein": 15.0,
@@ -14242,7 +14680,10 @@
   "description": "Creamy corn porridge with milk and coconut, served warm.",
   "description_bn": "দুধ ও নারকেল দিয়ে তৈরি ক্রিমি ভুট্টার পরিজ, গরম পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "riz-au-coco-ic",
@@ -14278,10 +14719,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Coconut, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Coconut, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Basmati Rice (General), Coconut, Capsicum and Coconut Milk and stir to mix everything together.",
+   "Add Basmati Rice, Coconut, Capsicum and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tomato and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -14300,7 +14741,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1409.2,
    "protein": 23.8,
@@ -14342,7 +14783,10 @@
   "description": "Fragrant rice cooked in coconut milk with pepper and onion.",
   "description_bn": "মরিচ ও পেঁয়াজ দিয়ে নারকেলের দুধে রান্না করা সুগন্ধি ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "riz-frit-ivoirien-ic",
@@ -14380,10 +14824,10 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Egg, Chicken, Carrot, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Egg, Chicken, Carrot, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Basmati Rice (General), Egg, Chicken, Carrot and Capsicum and stir to mix everything together.",
+   "Add Basmati Rice, Egg, Chicken, Carrot and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tomato and Green Chilli near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -14402,7 +14846,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1352.9,
    "protein": 94.1,
@@ -14445,7 +14889,10 @@
   "description": "Ivorian fried rice with chicken, egg and vegetables.",
   "description_bn": "মুরগি, ডিম ও সবজি দিয়ে ভাজা আইভরি কোস্টের ফ্রাইড রাইস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "sauce-epinard-ic",
@@ -14501,7 +14948,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 277.0,
    "protein": 7.6,
@@ -14543,7 +14990,10 @@
   "description": "Leafy spinach sauce in palm oil with tomato and pepper.",
   "description_bn": "পাম তেলে টমেটো ও মরিচ দিয়ে রান্না করা পালং শাকের সস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "brochettes-de-boeuf-ic",
@@ -14581,17 +15031,17 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Onion, Tomato, Capsicum, Mustard (Prepared) and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Onion, Tomato, Capsicum and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Beef, Tomato, Capsicum, Mustard (Prepared) and Lemon and stir to mix everything together.",
+   "Add Beef, Tomato, Capsicum, Mustard and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Garlic and Green Chilli near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, পেঁয়াজ, টমেটো, ক্যাপসিকাম, সরষে সস ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, পেঁয়াজ, টমেটো, ক্যাপসিকাম ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর মাংস, টমেটো, ক্যাপসিকাম, সরষে সস ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14603,7 +15053,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 633.0,
    "protein": 57.3,
@@ -14646,7 +15096,10 @@
   "description": "Grilled beef skewers with onion, tomato and mustard.",
   "description_bn": "পেঁয়াজ, টমেটো ও সরিষা দিয়ে গ্রিল করা গরুর মাংসের শিক কাবাব।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "cabri-braise-ic",
@@ -14706,7 +15159,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 414.7,
    "protein": 59.2,
@@ -14749,7 +15202,10 @@
   "description": "Charcoal grilled goat with onion, tomato and lemon.",
   "description_bn": "পেঁয়াজ, টমেটো ও লেবু দিয়ে কাঠকয়লায় গ্রিল করা ছাগলের মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "jus-dananas-ic",
@@ -14781,7 +15237,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Pineapple, Sugar and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pineapple and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Ginger and cook until soft and fragrant, stirring often, then add Mint and stir until fragrant.",
    "Add Pineapple, Sugar and Lime and stir to mix everything together.",
@@ -14791,7 +15247,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আনারস, চিনি ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আনারস ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর পুদিনা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আনারস, চিনি ও কাগজি লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14803,7 +15259,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 133.2,
    "protein": 2.0,
@@ -14843,7 +15299,10 @@
   "description": "Fresh pineapple juice with ginger, lime and mint.",
   "description_bn": "আদা, লেবু ও পুদিনা দিয়ে তৈরি তাজা আনারসের রস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "sauce-oeuf-ic",
@@ -14903,7 +15362,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 411.3,
    "protein": 18.0,
@@ -14946,7 +15405,10 @@
   "description": "Spicy egg sauce in palm oil, served with attieke or rice.",
   "description_bn": "পাম তেলে ঝাল ডিমের সস, আত্তিয়েকে বা ভাতের সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "attieke-au-mouton-ic",
@@ -14982,17 +15444,17 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Attiéké, Mutton (Adult Sheep), Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mutton, Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Attiéké, Mutton (Adult Sheep), Tomato and Capsicum and stir to mix everything together.",
+   "Add Attiéké, Mutton, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "আত্তিয়েকে, বয়স্ক ভেড়ার মাংস, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বয়স্ক ভেড়ার মাংস, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "আত্তিয়েকে, বয়স্ক ভেড়ার মাংস, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15004,7 +15466,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 787.9,
    "protein": 31.4,
@@ -15046,7 +15508,10 @@
   "description": "Attiéké with mutton, tomato and sweet pepper.",
   "description_bn": "ভেড়ার মাংস, টমেটো ও মিষ্টি মরিচের সঙ্গে আতিয়েকে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "kedjenou-mouton-ic",
@@ -15082,10 +15547,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Mutton (Adult Sheep), Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mutton, Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often, then add Bay Leaf and stir until fragrant.",
-   "Add Mutton (Adult Sheep), Tomato and Capsicum and stir to mix everything together.",
+   "Add Mutton, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -15104,7 +15569,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 503.5,
    "protein": 30.4,
@@ -15146,7 +15611,10 @@
   "description": "Mutton kedjenou stewed in a sealed pot with tomato and pepper.",
   "description_bn": "টমেটো ও মরিচ দিয়ে ঢাকা পাত্রে রান্না ভেড়ার মাংসের কেদজেনু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "mafe-mouton-ic",
@@ -15182,17 +15650,17 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Mutton (Adult Sheep), Peanuts (China Badam), Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mutton, Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Mutton (Adult Sheep), Peanuts (China Badam), Tomato and Capsicum and stir to mix everything together.",
+   "Add Mutton, Peanuts, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বয়স্ক ভেড়ার মাংস, চিনা বাদাম, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বয়স্ক ভেড়ার মাংস, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "বয়স্ক ভেড়ার মাংস, চিনা বাদাম, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15204,7 +15672,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 658.0,
    "protein": 37.8,
@@ -15246,7 +15714,10 @@
   "description": "Mutton in rich groundnut mafé sauce with tomato and pepper.",
   "description_bn": "টমেটো ও মরিচ দিয়ে সমৃদ্ধ বাদামের মাফে সসে রান্না ভেড়ার মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "sauce-graine-mouton-ic",
@@ -15282,10 +15753,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Palm Nut Pulp, Mutton (Adult Sheep), Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Palm Nut Pulp, Mutton, Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Palm Nut Pulp, Mutton (Adult Sheep) and Tomato and stir to mix everything together.",
+   "Add Palm Nut Pulp, Mutton and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Bay Leaf and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -15304,7 +15775,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 983.5,
    "protein": 32.1,
@@ -15346,7 +15817,10 @@
   "description": "Mutton in palm nut graine sauce with tomato and chilli.",
   "description_bn": "টমেটো ও মরিচ দিয়ে পাম বাদামের গ্রেন সসে রান্না ভেড়ার মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "sauce-arachide-mouton-ic",
@@ -15382,17 +15856,17 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Peanuts (China Badam), Mutton (Adult Sheep), Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mutton, Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Peanuts (China Badam), Mutton (Adult Sheep), Tomato and Capsicum and stir to mix everything together.",
+   "Add Peanuts, Mutton, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিনা বাদাম, বয়স্ক ভেড়ার মাংস, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বয়স্ক ভেড়ার মাংস, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "চিনা বাদাম, বয়স্ক ভেড়ার মাংস, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15404,7 +15878,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 658.0,
    "protein": 37.8,
@@ -15446,7 +15920,10 @@
   "description": "Mutton in rich groundnut sauce with tomato and pepper.",
   "description_bn": "টমেটো ও মরিচ দিয়ে সমৃদ্ধ বাদামের সসে রান্না ভেড়ার মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "sauce-feuille-boeuf-ic",
@@ -15504,7 +15981,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 761.5,
    "protein": 61.2,
@@ -15546,7 +16023,10 @@
   "description": "Cassava leaves pounded with beef in palm oil.",
   "description_bn": "পাম তেলে গরুর মাংসের সঙ্গে বাটা কাসাভা পাতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "sauce-gombo-digaag-ic",
@@ -15604,7 +16084,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 587.5,
    "protein": 67.1,
@@ -15646,7 +16126,10 @@
   "description": "Okra stew with chicken, tomato and palm oil.",
   "description_bn": "মুরগি, টমেটো ও পাম তেল দিয়ে তৈরি ঢেঁড়সের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "foutou-mouton-ic",
@@ -15682,10 +16165,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Plantain, Mutton (Adult Sheep), Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Plantain, Mutton, Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Plantain, Mutton (Adult Sheep), Tomato and Capsicum and stir to mix everything together.",
+   "Add Plantain, Mutton, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -15704,7 +16187,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 670.9,
    "protein": 32.0,
@@ -15746,7 +16229,10 @@
   "description": "Plantain foutou with mutton, tomato and sweet pepper.",
   "description_bn": "ভেড়ার মাংস, টমেটো ও মিষ্টি মরিচ দিয়ে তৈরি কাঁচকলার ফুতু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "placali-mouton-ic",
@@ -15782,17 +16268,17 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Cassava Flour, Mutton (Adult Sheep), Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mutton, Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Cassava Flour, Mutton (Adult Sheep), Tomato and Capsicum and stir to mix everything together.",
+   "Add Cassava Flour, Mutton, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কাসাভার আটা, বয়স্ক ভেড়ার মাংস, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বয়স্ক ভেড়ার মাংস, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "কাসাভার আটা, বয়স্ক ভেড়ার মাংস, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15804,7 +16290,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 827.9,
    "protein": 31.4,
@@ -15846,7 +16332,10 @@
   "description": "Cassava placali with mutton, tomato and sweet pepper.",
   "description_bn": "ভেড়ার মাংস, টমেটো ও মিষ্টি মরিচ দিয়ে তৈরি কাসাভার প্লাকালি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "yassa-mouton-ic",
@@ -15882,17 +16371,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Mutton (Adult Sheep), Spanish Yellow Onion, Lime and Mustard (Prepared) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mutton, Spanish Yellow Onion and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and cook until soft and fragrant, stirring often, then add Green Chilli and Black Pepper and stir until fragrant.",
-   "Add Mutton (Adult Sheep), Lime and Mustard (Prepared) and stir to mix everything together.",
+   "Add Mutton, Lime and Mustard and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Carrot and Parsley near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বয়স্ক ভেড়ার মাংস, স্প্যানিশ হলুদ পেঁয়াজ, কাগজি লেবু ও সরষে সস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বয়স্ক ভেড়ার মাংস, স্প্যানিশ হলুদ পেঁয়াজ ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বয়স্ক ভেড়ার মাংস, কাগজি লেবু ও সরষে সস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15904,7 +16393,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 481.2,
    "protein": 28.9,
@@ -15946,7 +16435,10 @@
   "description": "Mutton yassa marinated in onion, lime and mustard.",
   "description_bn": "পেঁয়াজ, লেবু ও সরষেতে মাখানো ভেড়ার মাংসের ইয়াসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "tchep-ivoirien-ic",
@@ -15986,7 +16478,7 @@
    "স্কচ বনেট"
   ],
   "steps_en": [
-   "Wash and prepare Long-Grain White Rice, Tomato, Onion, Tomato Paste, Chicken, Carrot and Cabbage — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Long-Grain White Rice, Tomato, Onion, Chicken, Carrot and Cabbage — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
    "Add Long-Grain White Rice, Tomato, Tomato Paste, Chicken, Carrot and Cabbage and stir to mix everything together.",
@@ -15996,7 +16488,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "লম্বা দানার সাদা চাল, টমেটো, পেঁয়াজ, টমেটো পেস্ট, মুরগি, গাজর ও বাঁধাকপি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লম্বা দানার সাদা চাল, টমেটো, পেঁয়াজ, মুরগি, গাজর ও বাঁধাকপি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "লম্বা দানার সাদা চাল, টমেটো, টমেটো পেস্ট, মুরগি, গাজর ও বাঁধাকপি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16008,7 +16500,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1229.7,
    "protein": 82.6,
@@ -16052,7 +16544,10 @@
   "description": "Ivorian jollof rice with chicken and vegetables, cooked in tomato sauce.",
   "description_bn": "মুরগি ও সবজি দিয়ে টমেটো সসে রান্না করা আইভরি কোস্টের জোলফ ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "sauce-arachide-crevettes-ic",
@@ -16088,17 +16583,17 @@
    "ঢেঁড়স"
   ],
   "steps_en": [
-   "Wash and prepare Peanuts (China Badam), Shrimp (Prawns), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Peanuts (China Badam), Shrimp (Prawns) and Tomato and stir to mix everything together.",
+   "Add Peanuts, Shrimp and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tomato Paste and Okra near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিনা বাদাম, চিংড়ি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "চিনা বাদাম, চিংড়ি ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16110,7 +16605,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 419.8,
    "protein": 43.3,
@@ -16152,7 +16647,10 @@
   "description": "Peanut sauce with shrimp, served over rice or foutou.",
   "description_bn": "চিংড়ি দিয়ে বাদামের সস, ভাত বা ফুতুর সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "placali-crabe-ic",
@@ -16210,7 +16708,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 656.5,
    "protein": 43.0,
@@ -16252,7 +16750,10 @@
   "description": "Cassava paste with crab in palm oil sauce, a classic Ivorian pairing.",
   "description_bn": "পাম অয়েল সসে কাঁকড়া দিয়ে কাসাভার পেস্ট, আইভরি কোস্টের ক্লাসিক জুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "foutou-crabe-ic",
@@ -16293,7 +16794,7 @@
    "Add Onion and cook until soft and fragrant, stirring often.",
    "Add Plantain, Cassava, Crab and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Green Chilli and Peanuts (China Badam) near the end so they stay fresh.",
+   "Stir in Green Chilli and Peanuts near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -16310,7 +16811,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 961.7,
    "protein": 50.2,
@@ -16352,7 +16853,10 @@
   "description": "Pounded plantain and cassava with crab sauce, eaten by hand.",
   "description_bn": "কাঁকড়ার সস দিয়ে পিষে তৈরি প্ল্যান্টেন ও কাসাভা, হাতে খাওয়া হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "aloco-aux-oeufs-ic",
@@ -16410,7 +16914,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 549.8,
    "protein": 18.0,
@@ -16452,7 +16956,10 @@
   "description": "Fried plantain with eggs, onion and tomato, a popular Abidjan snack.",
   "description_bn": "ডিম, পেঁয়াজ ও টমেটো দিয়ে ভাজা প্ল্যান্টেন, আবিজানের জনপ্রিয় স্ন্যাক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "soupe-de-poulet-ic",
@@ -16512,7 +17019,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 627.2,
    "protein": 69.4,
@@ -16555,7 +17062,10 @@
   "description": "Light Ivorian chicken soup with okra and ginger.",
   "description_bn": "ঢেঁড়স ও আদা দিয়ে হালকা আইভরি কোস্টের মুরগির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "beignets-de-mais-ic",
@@ -16589,7 +17099,7 @@
    "ভ্যানিলা পাউডার"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Corn, Sugar, Yeast and Banana — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Corn and Banana — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Cornmeal, Corn, Sugar, Yeast and Banana and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -16598,7 +17108,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, ভুট্টা, চিনি, ইস্ট ও কলা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভুট্টা ও কলা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "ভুট্টার গুঁড়া, ভুট্টা, চিনি, ইস্ট ও কলা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -16609,7 +17119,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1016.5,
    "protein": 19.6,
@@ -16650,7 +17160,10 @@
   "description": "Sweet corn fritters with banana, sold by street vendors.",
   "description_bn": "কলা দিয়ে মিষ্টি ভুট্টার ফ্রিটার, রাস্তার বিক্রেতারা বিক্রি করে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "aloco-au-poulet-ic",
@@ -16708,7 +17221,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 877.5,
    "protein": 79.8,
@@ -16750,7 +17263,10 @@
   "description": "Fried plantain with grilled chicken and spicy onion tomato sauce.",
   "description_bn": "ভাজা প্ল্যান্টেনের সঙ্গে গ্রিল করা মুরগি ও ঝাল পেঁয়াজ টমেটো সস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "sauce-gombo-aux-crabes-ic",
@@ -16808,7 +17324,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 418.5,
    "protein": 41.0,
@@ -16850,7 +17366,10 @@
   "description": "Okra sauce with crabs, a savoury Ivorian classic.",
   "description_bn": "কাঁকড়া দিয়ে ঢেঁড়সের সস, আইভরি কোস্টের সুস্বাদু ক্লাসিক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  },
  {
   "id": "foutou-de-banane-ic",
@@ -16891,7 +17410,7 @@
    "Add Onion and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
    "Add Plantain, Yam and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Peanuts (China Badam) and Crab near the end so they stay fresh.",
+   "Stir in Peanuts and Crab near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -16908,7 +17427,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 898.7,
    "protein": 50.3,
@@ -16950,6 +17469,9 @@
   "description": "Pounded plantain foutou, the starchy base of Ivorian meals.",
   "description_bn": "পিষে তৈরি প্ল্যান্টেনের ফুতু, আইভরি কোস্টের খাবারের প্রধান ভিত্তি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ivory Coast"
+  ]
  }
 ]

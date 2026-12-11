@@ -104,7 +104,11 @@
    "tomato"
   ],
   "description": "Somali Grilled Shrimp — Somali grilled shrimp with garlic, butter and lemon.",
-  "description_bn": "সোমালি গ্রিলড চিংড়ি — রসুন, মাখন ও লেবু দিয়ে গ্রিল করা সোমালিয়ার চিংড়ি।"
+  "description_bn": "সোমালি গ্রিলড চিংড়ি — রসুন, মাখন ও লেবু দিয়ে গ্রিল করা সোমালিয়ার চিংড়ি।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-fried-fish",
@@ -213,7 +217,11 @@
    "capsicum"
   ],
   "description": "Somali Fried Fish — Somali crisp fried fish with lemon and onion.",
-  "description_bn": "সোমালি ভাজা মাছ — লেবু ও পেঁয়াজ দিয়ে পরিবেশিত সোমালিয়ার মুচমুচে ভাজা মাছ।"
+  "description_bn": "সোমালি ভাজা মাছ — লেবু ও পেঁয়াজ দিয়ে পরিবেশিত সোমালিয়ার মুচমুচে ভাজা মাছ।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-coconut-pudding",
@@ -325,7 +333,11 @@
    "daruchini"
   ],
   "description": "Somali Coconut Pudding — Somali coconut pudding with vanilla, creamy and sweet.",
-  "description_bn": "সোমালি নারকেলের পুডিং — ভ্যানিলাসহ তৈরি সোমালিয়ার ক্রিমি নারকেলের পুডিং।"
+  "description_bn": "সোমালি নারকেলের পুডিং — ভ্যানিলাসহ তৈরি সোমালিয়ার ক্রিমি নারকেলের পুডিং।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-banana-pudding",
@@ -435,7 +447,11 @@
    "coconut-flakes"
   ],
   "description": "Somali Banana Pudding — Somali banana pudding with vanilla, soft and sweet.",
-  "description_bn": "সোমালি কলার পুডিং — ভ্যানিলাসহ তৈরি সোমালিয়ার নরম কলার পুডিং।"
+  "description_bn": "সোমালি কলার পুডিং — ভ্যানিলাসহ তৈরি সোমালিয়ার নরম কলার পুডিং।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-cassava-soup",
@@ -548,7 +564,11 @@
    "capsicum"
   ],
   "description": "Somali Cassava Soup — Somali cassava soup with tomato, onion and carrot.",
-  "description_bn": "সোমালি কাসাভার স্যুপ — টমেটো, পেঁয়াজ ও গাজর দিয়ে রান্না করা সোমালিয়ার কাসাভার স্যুপ।"
+  "description_bn": "সোমালি কাসাভার স্যুপ — টমেটো, পেঁয়াজ ও গাজর দিয়ে রান্না করা সোমালিয়ার কাসাভার স্যুপ।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-tomato-stew",
@@ -659,7 +679,11 @@
    "alu"
   ],
   "description": "Somali Tomato Stew — Somali tomato stew with onion, capsicum and carrot.",
-  "description_bn": "সোমালি টমেটোর ঝোল — পেঁয়াজ, ক্যাপসিকাম ও গাজর দিয়ে রান্না করা সোমালিয়ার টমেটোর ঝোল।"
+  "description_bn": "সোমালি টমেটোর ঝোল — পেঁয়াজ, ক্যাপসিকাম ও গাজর দিয়ে রান্না করা সোমালিয়ার টমেটোর ঝোল।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somalia-somali-goat-curry",
@@ -780,10 +804,12 @@
    "pani",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Somali Goat Curry is a Curry dish from Somalia.",
+  "description_bn": "সোমালি ছাগলের তরকারি রেসিপি — Somalia এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Somalia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -900,7 +926,11 @@
    "lemon"
   ],
   "description": "Somali Beef Curry — Somali beef curry with tomato, onion and capsicum.",
-  "description_bn": "সোমালি গরুর তরকারি — টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে রান্না করা সোমালিয়ার গরুর তরকারি।"
+  "description_bn": "সোমালি গরুর তরকারি — টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে রান্না করা সোমালিয়ার গরুর তরকারি।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-chicken-curry",
@@ -1016,7 +1046,11 @@
    "lemon"
   ],
   "description": "Somali Chicken Curry — Somali chicken curry with tomato, onion and capsicum.",
-  "description_bn": "সোমালি মুরগির তরকারি — টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে রান্না করা সোমালিয়ার মুরগির তরকারি।"
+  "description_bn": "সোমালি মুরগির তরকারি — টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে রান্না করা সোমালিয়ার মুরগির তরকারি।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-beef-biryani",
@@ -1133,7 +1167,11 @@
    "lemon"
   ],
   "description": "Somali Beef Biryani — Somali beef cooked with spiced basmati rice, tomato and onion.",
-  "description_bn": "সোমালি গরুর বিরিয়ানি — মসলাদার বাসমতি চাল, টমেটো ও পেঁয়াজ দিয়ে রান্না করা সোমালিয়ার গরুর বিরিয়ানি।"
+  "description_bn": "সোমালি গরুর বিরিয়ানি — মসলাদার বাসমতি চাল, টমেটো ও পেঁয়াজ দিয়ে রান্না করা সোমালিয়ার গরুর বিরিয়ানি।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-date-cake",
@@ -1246,7 +1284,11 @@
    "lemon"
   ],
   "description": "Date Cake — Somali moist date cake with butter, egg and sugar.",
-  "description_bn": "খেজুরের কেক — মাখন, ডিম ও চিনি দিয়ে তৈরি সোমালিয়ার নরম খেজুরের কেক।"
+  "description_bn": "খেজুরের কেক — মাখন, ডিম ও চিনি দিয়ে তৈরি সোমালিয়ার নরম খেজুরের কেক।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-sweet-potato-soup",
@@ -1362,7 +1404,11 @@
    "tomato"
   ],
   "description": "Sweet Potato Soup — Somali creamy sweet potato soup with coconut milk and carrot.",
-  "description_bn": "মিষ্টি আলুর স্যুপ — নারকেলের দুধ ও গাজর দিয়ে তৈরি সোমালিয়ার ক্রিমযুক্ত মিষ্টি আলুর স্যুপ।"
+  "description_bn": "মিষ্টি আলুর স্যুপ — নারকেলের দুধ ও গাজর দিয়ে তৈরি সোমালিয়ার ক্রিমযুক্ত মিষ্টি আলুর স্যুপ।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-pumpkin-stew",
@@ -1480,7 +1526,11 @@
    "parsley"
   ],
   "description": "Pumpkin Stew — Somali pumpkin stew with onion, tomato and carrot.",
-  "description_bn": "মিষ্টি কুমড়ার ঝোল — পেঁয়াজ, টমেটো ও গাজর দিয়ে তৈরি সোমালিয়ার মিষ্টি কুমড়ার ঝোল।"
+  "description_bn": "মিষ্টি কুমড়ার ঝোল — পেঁয়াজ, টমেটো ও গাজর দিয়ে তৈরি সোমালিয়ার মিষ্টি কুমড়ার ঝোল।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-okra-soup",
@@ -1594,7 +1644,11 @@
    "chicken-breast"
   ],
   "description": "Okra Soup — Somali okra soup with onion, tomato and lemon.",
-  "description_bn": "ঢেঁড়সের স্যুপ — পেঁয়াজ, টমেটো ও লেবু দিয়ে তৈরি সোমালিয়ার ঢেঁড়সের স্যুপ।"
+  "description_bn": "ঢেঁড়সের স্যুপ — পেঁয়াজ, টমেটো ও লেবু দিয়ে তৈরি সোমালিয়ার ঢেঁড়সের স্যুপ।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-eggplant-stew",
@@ -1712,7 +1766,11 @@
    "lemon"
   ],
   "description": "Eggplant Stew — Somali eggplant stew with onion, tomato and ginger.",
-  "description_bn": "বেগুনের ঝোল — পেঁয়াজ, টমেটো ও আদা দিয়ে তৈরি সোমালিয়ার বেগুনের ঝোল।"
+  "description_bn": "বেগুনের ঝোল — পেঁয়াজ, টমেটো ও আদা দিয়ে তৈরি সোমালিয়ার বেগুনের ঝোল।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-cabbage-soup",
@@ -1826,7 +1884,11 @@
    "lemon"
   ],
   "description": "Cabbage Soup — Somali cabbage soup with onion, tomato and paprika.",
-  "description_bn": "বাঁধাকপির স্যুপ — পেঁয়াজ, টমেটো ও পাপরিকা দিয়ে তৈরি সোমালিয়ার বাঁধাকপির স্যুপ।"
+  "description_bn": "বাঁধাকপির স্যুপ — পেঁয়াজ, টমেটো ও পাপরিকা দিয়ে তৈরি সোমালিয়ার বাঁধাকপির স্যুপ।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-bean-stew",
@@ -1944,7 +2006,11 @@
    "dhonepata"
   ],
   "description": "Bean Stew — Somali bean stew with onion, tomato and cumin.",
-  "description_bn": "শিমের ঝোল — পেঁয়াজ, টমেটো ও জিরা দিয়ে তৈরি সোমালিয়ার শিমের ঝোল।"
+  "description_bn": "শিমের ঝোল — পেঁয়াজ, টমেটো ও জিরা দিয়ে তৈরি সোমালিয়ার শিমের ঝোল।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-vegetable-soup",
@@ -2060,7 +2126,11 @@
    "lemon"
   ],
   "description": "Vegetable Soup — Somali vegetable soup with carrot, potato and celery.",
-  "description_bn": "সবজির স্যুপ — গাজর, আলু ও সেলারি দিয়ে তৈরি সোমালিয়ার সবজির স্যুপ।"
+  "description_bn": "সবজির স্যুপ — গাজর, আলু ও সেলারি দিয়ে তৈরি সোমালিয়ার সবজির স্যুপ।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-shrimp-biryani",
@@ -2178,7 +2248,11 @@
    "jira"
   ],
   "description": "Shrimp Biryani — Somali spiced rice with shrimp, onion and cardamom.",
-  "description_bn": "চিংড়ির বিরিয়ানি — পেঁয়াজ ও এলাচ দিয়ে রান্না করা মসলাযুক্ত ভাতের সঙ্গে সোমালিয়ার চিংড়ি।"
+  "description_bn": "চিংড়ির বিরিয়ানি — পেঁয়াজ ও এলাচ দিয়ে রান্না করা মসলাযুক্ত ভাতের সঙ্গে সোমালিয়ার চিংড়ি।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-lamb-biryani",
@@ -2296,7 +2370,11 @@
    "jira"
   ],
   "description": "Lamb Biryani — Somali spiced rice with tender lamb, onion and cardamom.",
-  "description_bn": "খাসির বিরিয়ানি — পেঁয়াজ ও এলাচ দিয়ে রান্না করা মসলাযুক্ত ভাতের সঙ্গে সোমালিয়ার নরম খাসির মাংস।"
+  "description_bn": "খাসির বিরিয়ানি — পেঁয়াজ ও এলাচ দিয়ে রান্না করা মসলাযুক্ত ভাতের সঙ্গে সোমালিয়ার নরম খাসির মাংস।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-grilled-fish",
@@ -2412,7 +2490,11 @@
    "parsley"
   ],
   "description": "Somali grilled fish — fresh fish grilled with lemon, garlic and peppers.",
-  "description_bn": "সোমালি গ্রিল করা মাছ — লেবু, রসুন ও ক্যাপসিকাম দিয়ে গ্রিল করা তাজা মাছ।"
+  "description_bn": "সোমালি গ্রিল করা মাছ — লেবু, রসুন ও ক্যাপসিকাম দিয়ে গ্রিল করা তাজা মাছ।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-pumpkin-soup",
@@ -2529,7 +2611,11 @@
    "parsley"
   ],
   "description": "Somali pumpkin soup — pumpkin simmered in coconut milk with onion and peppers.",
-  "description_bn": "সোমালি কুমড়ার স্যুপ — পেঁয়াজ ও ক্যাপসিকাম দিয়ে নারকেলের দুধে সিদ্ধ করা কুমড়া।"
+  "description_bn": "সোমালি কুমড়ার স্যুপ — পেঁয়াজ ও ক্যাপসিকাম দিয়ে নারকেলের দুধে সিদ্ধ করা কুমড়া।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-cassava-beans",
@@ -2644,7 +2730,11 @@
    "lemon"
   ],
   "description": "Somali cassava and beans — cassava stewed with kidney beans, onion and tomato.",
-  "description_bn": "সোমালি কাসাভা ও শিম — পেঁয়াজ ও টমেটো দিয়ে শিম সহ রান্না করা কাসাভা।"
+  "description_bn": "সোমালি কাসাভা ও শিম — পেঁয়াজ ও টমেটো দিয়ে শিম সহ রান্না করা কাসাভা।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-sweet-potato-beans",
@@ -2759,7 +2849,11 @@
    "lemon"
   ],
   "description": "Somali sweet potato and beans — sweet potato stewed with kidney beans, onion and tomato.",
-  "description_bn": "সোমালি মিষ্টি আলু ও শিম — পেঁয়াজ ও টমেটো দিয়ে শিম সহ রান্না করা মিষ্টি আলু।"
+  "description_bn": "সোমালি মিষ্টি আলু ও শিম — পেঁয়াজ ও টমেটো দিয়ে শিম সহ রান্না করা মিষ্টি আলু।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-banana-cake",
@@ -2872,7 +2966,11 @@
    "coconut-milk"
   ],
   "description": "Somali banana cake — a soft cake made with ripe banana, butter and vanilla.",
-  "description_bn": "সোমালি কলার কেক — পাকা কলা, মাখন ও ভ্যানিলা দিয়ে তৈরি নরম কেক।"
+  "description_bn": "সোমালি কলার কেক — পাকা কলা, মাখন ও ভ্যানিলা দিয়ে তৈরি নরম কেক।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-mango-salad",
@@ -2983,7 +3081,11 @@
    "parsley"
   ],
   "description": "Somali mango salad — ripe mango with tomato, onion, lime and herbs.",
-  "description_bn": "সোমালি আমের সালাদ — টমেটো, পেঁয়াজ, লেবু ও ভেষজ দিয়ে পাকা আমের সালাদ।"
+  "description_bn": "সোমালি আমের সালাদ — টমেটো, পেঁয়াজ, লেবু ও ভেষজ দিয়ে পাকা আমের সালাদ।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-grilled-chicken",
@@ -3102,7 +3204,11 @@
    "olive-oil"
   ],
   "description": "Somali grilled chicken — chicken grilled with lemon, garlic and peppers.",
-  "description_bn": "সোমালি গ্রিল করা মুরগি — লেবু, রসুন ও ক্যাপসিকাম দিয়ে গ্রিল করা মুরগি।"
+  "description_bn": "সোমালি গ্রিল করা মুরগি — লেবু, রসুন ও ক্যাপসিকাম দিয়ে গ্রিল করা মুরগি।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-beef-stew",
@@ -3220,7 +3326,11 @@
    "parsley"
   ],
   "description": "Somali beef stew — beef simmered in tomato sauce with onion, garlic and peppers.",
-  "description_bn": "সোমালি গরুর স্টু — পেঁয়াজ, রসুন ও ক্যাপসিকাম দিয়ে টমেটো সসে সিদ্ধ করা গরুর মাংস।"
+  "description_bn": "সোমালি গরুর স্টু — পেঁয়াজ, রসুন ও ক্যাপসিকাম দিয়ে টমেটো সসে সিদ্ধ করা গরুর মাংস।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somalia-somali-fish-stew",
@@ -3343,10 +3453,12 @@
    "gajor",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Somali Fish Stew is a Curry dish from Somalia.",
+  "description_bn": "সোমালি মাছের স্টু রেসিপি — Somalia এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Somalia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -3465,7 +3577,11 @@
    "parsley"
   ],
   "description": "Somali chicken stew — chicken simmered in tomato sauce with onion, garlic and peppers.",
-  "description_bn": "সোমালি মুরগির স্টু — পেঁয়াজ, রসুন ও ক্যাপসিকাম দিয়ে টমেটো সসে সিদ্ধ করা মুরগি।"
+  "description_bn": "সোমালি মুরগির স্টু — পেঁয়াজ, রসুন ও ক্যাপসিকাম দিয়ে টমেটো সসে সিদ্ধ করা মুরগি।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-goat-biryani",
@@ -3589,7 +3705,11 @@
    "yogurt"
   ],
   "description": "Somali goat biryani — fragrant spiced rice layered with tender goat meat, onion, tomato and ginger, finished with lemon.",
-  "description_bn": "সোমালি ছাগলের বিরিয়ানি — নরম ছাগলের মাংস, পেঁয়াজ, টমেটো ও আদা দিয়ে স্তরে স্তরে সাজানো সুগন্ধি মশলাদার ভাত, লেবু দিয়ে শেষ করা হয়।"
+  "description_bn": "সোমালি ছাগলের বিরিয়ানি — নরম ছাগলের মাংস, পেঁয়াজ, টমেটো ও আদা দিয়ে স্তরে স্তরে সাজানো সুগন্ধি মশলাদার ভাত, লেবু দিয়ে শেষ করা হয়।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "maraq-kaluun-somalia",
@@ -3707,7 +3827,11 @@
    "coconut-milk"
   ],
   "description": "Maraq kaluun — light Somali fish soup with tomato, onion, cumin and turmeric, finished with lemon and fresh coriander.",
-  "description_bn": "মারাক কালুন — টমেটো, পেঁয়াজ, জিরা ও হলুদ দিয়ে হালকা সোমালি মাছের স্যুপ, লেবু ও ধনেপাতা দিয়ে শেষ করা হয়।"
+  "description_bn": "মারাক কালুন — টমেটো, পেঁয়াজ, জিরা ও হলুদ দিয়ে হালকা সোমালি মাছের স্যুপ, লেবু ও ধনেপাতা দিয়ে শেষ করা হয়।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kac-kac-somalia",
@@ -3817,7 +3941,11 @@
    "sesame-seeds"
   ],
   "description": "Kac kac — crunchy Somali biscuits flavoured with cardamom, baked until crisp and served with spiced shaah.",
-  "description_bn": "কাক কাক — এলাচের স্বাদে মুচমুচে সোমালি বিস্কুট, কড়কড়ে করে বেক করে মশলাদার শাহের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "কাক কাক — এলাচের স্বাদে মুচমুচে সোমালি বিস্কুট, কড়কড়ে করে বেক করে মশলাদার শাহের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shushumow-somalia",
@@ -3927,7 +4055,11 @@
    "milk"
   ],
   "description": "Shushumow — Somali fried dough bites coated in sesame seeds, crisp and lightly sweet, a favourite snack with tea.",
-  "description_bn": "শুশুমো — তিলে মোড়ানো ভাজা সোমালি ময়দার টুকরো, মুচমুচে ও হালকা মিষ্টি, চায়ের সঙ্গে প্রিয় নাস্তা।"
+  "description_bn": "শুশুমো — তিলে মোড়ানো ভাজা সোমালি ময়দার টুকরো, মুচমুচে ও হালকা মিষ্টি, চায়ের সঙ্গে প্রিয় নাস্তা।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "doolsho-somalia",
@@ -4040,7 +4172,11 @@
    "lemon"
   ],
   "description": "Doolsho — light Somali sponge cake made with butter, egg and vanilla, baked until golden and served with shaah.",
-  "description_bn": "দুলশো — মাখন, ডিম ও ভ্যানিলা দিয়ে বানানো হালকা সোমালি স্পঞ্জ কেক, সোনালি করে বেক করে শাহের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "দুলশো — মাখন, ডিম ও ভ্যানিলা দিয়ে বানানো হালকা সোমালি স্পঞ্জ কেক, সোনালি করে বেক করে শাহের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kashata-somalia",
@@ -4147,7 +4283,11 @@
    "peanuts"
   ],
   "description": "Kashata — Somali coconut candy of fresh coconut and sugar cooked together, set and cut into sweet chewy squares.",
-  "description_bn": "কাশাতা — নারকেল ও চিনি একসঙ্গে জ্বাল দিয়ে জমিয়ে কাটা সোমালি নারকেলের মিষ্টি, মিষ্টি ও চিবিয়ে খাওয়ার মতো।"
+  "description_bn": "কাশাতা — নারকেল ও চিনি একসঙ্গে জ্বাল দিয়ে জমিয়ে কাটা সোমালি নারকেলের মিষ্টি, মিষ্টি ও চিবিয়ে খাওয়ার মতো।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bajiya-somalia",
@@ -4257,7 +4397,11 @@
    "lemon"
   ],
   "description": "Bajiya — crisp Somali fritters of ground cowpeas with onion, garlic and chilli, golden outside and soft inside.",
-  "description_bn": "বাজিয়া — পেঁয়াজ, রসুন ও মরিচ দিয়ে মেখে ভাজা সোমালি কাউপি ডালের বড়া, বাইরে মুচমুচে ও ভেতরে নরম।"
+  "description_bn": "বাজিয়া — পেঁয়াজ, রসুন ও মরিচ দিয়ে মেখে ভাজা সোমালি কাউপি ডালের বড়া, বাইরে মুচমুচে ও ভেতরে নরম।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sabaayad-somalia",
@@ -4357,7 +4501,11 @@
   ],
   "optional": [],
   "description": "Sabaayad — Somali layered flatbread of flaky, folded dough, cooked on a griddle and served with tea, stew or suqaar.",
-  "description_bn": "সাবায়াদ — স্তরে স্তরে ভাঁজ করা ময়দার পাতলা সোমালি রুটি, তাওয়ায় সেঁকে চা, স্টু বা সুকারের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "সাবায়াদ — স্তরে স্তরে ভাঁজ করা ময়দার পাতলা সোমালি রুটি, তাওয়ায় সেঁকে চা, স্টু বা সুকারের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hilib-geel-somalia",
@@ -4475,7 +4623,11 @@
    "dhonepata"
   ],
   "description": "Hilib geel — Somali camel meat stewed with onion, garlic, tomato and warm spices, a traditional dish of the Somali pastoral table.",
-  "description_bn": "হিলিব গীল — পেঁয়াজ, রসুন, টমেটো ও গরম মশলা দিয়ে রান্না করা সোমালি উটের মাংসের স্টু, সোমালি পশুপালক সমাজের ঐতিহ্যবাহী খাবার।"
+  "description_bn": "হিলিব গীল — পেঁয়াজ, রসুন, টমেটো ও গরম মশলা দিয়ে রান্না করা সোমালি উটের মাংসের স্টু, সোমালি পশুপালক সমাজের ঐতিহ্যবাহী খাবার।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hilib-ari-somalia",
@@ -4593,7 +4745,11 @@
    "chilli-powder"
   ],
   "description": "Hilib ari — Somali goat stew simmered with onion, tomato, garlic, cumin and turmeric until the meat is tender, served with rice or flatbread.",
-  "description_bn": "হিলিব আরি — পেঁয়াজ, টমেটো, রসুন, জিরা ও হলুদ দিয়ে রান্না করা সোমালি ছাগলের স্টু, মাংস নরম হলে ভাত বা রুটির সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "হিলিব আরি — পেঁয়াজ, টমেটো, রসুন, জিরা ও হলুদ দিয়ে রান্না করা সোমালি ছাগলের স্টু, মাংস নরম হলে ভাত বা রুটির সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-lentil-curry",
@@ -4624,19 +4780,19 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "লাল মসুর ডাল - 200 g",
-   "নারকেলের দুধ - 200 ml",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "আদা - 2 teaspoons (10 g)",
-   "জিরা - 1 teaspoon (5 g)",
-   "হলুদ - 1 teaspoon (5 g)",
-   "পালং শাক - 200 g (ঐচ্ছিক)",
+   "লাল মসুর ডাল - 200 গ্রাম",
+   "নারকেলের দুধ - 200 মিলি",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "আদা - 2 চা চামচ (10 গ্রাম)",
+   "জিরা - 1 চা চামচ (5 গ্রাম)",
+   "হলুদ - 1 চা চামচ (5 গ্রাম)",
+   "পালং শাক - 200 গ্রাম (ঐচ্ছিক)",
    "লেবু - ১টি, রস করা (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons",
-   "লবণ - 1 teaspoon (5 g)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "রান্নার তেল - 3 টেবিল চামচ",
+   "লবণ - 1 চা চামচ (5 গ্রাম)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Gather and measure every ingredient for the Somali Lentil Curry before you light the stove. Rinse the Red Lentils and all vegetables under cold running water, then pat the Red Lentils dry with a clean cloth so it browns instead of steaming.",
@@ -4653,18 +4809,18 @@
    "Turn off the heat and rest the Somali Lentil Curry for 5 minutes with the lid on. Serve hot in deep bowls with rice, flatbread or kisra, spooning plenty of sauce over each portion, and eat it the same day while it is fresh."
   ],
   "steps_bn": [
-   "চুলা জ্বালানোর আগে Somali Lentil Curry-এর সব উপকরণ মেপে গুছিয়ে নিন৤ লাল মসুর ডাল ও সব সবজি ঠান্ডা পানিতে ধুয়ে নিন, তারপর লাল মসুর ডাল পরিষ্কার কাপড়ে মুছে শুকিয়ে নিন, যাতে ভাজার সময় বাষ্প না হয়ে ভালোভাবে ভাজা হয়৤",
+   "চুলা জ্বালানোর আগে Somali ডাল Curry-এর সব উপকরণ মেপে গুছিয়ে নিন৤ লাল মসুর ডাল ও সব সবজি ঠান্ডা পানিতে ধুয়ে নিন, তারপর লাল মসুর ডাল পরিষ্কার কাপড়ে মুছে শুকিয়ে নিন, যাতে ভাজার সময় বাষ্প না হয়ে ভালোভাবে ভাজা হয়৤",
    "পেঁয়াজ খোসা ছাড়িয়ে মিহি করে কাটুন, রসুন কুচি করুন এবং আদা ব্যবহার করলে মিহি করে কেটে বা বেটে নিন৤ টমেটো ছোট টুকরো করে কাটুন এবং সবকিছু আলাদা ছোট বাটিতে রাখুন, যাতে সঠিক সময়ে যোগ করতে পারেন৤",
    "গভীর ভারী হাঁড়িতে মাঝারি আঁচে তেল বা ঘি প্রায় ২ মিনিট গরম করুন, যতক্ষণ না চকচকে হয় কিন্তু ধোঁয়া না ওঠে৤ তেলে ধোঁয়া উঠলে আঁচ কমিয়ে এক মিনিট অপেক্ষা করুন, কারণ পোড়া তেল পুরো ঝোল নষ্ট করে দেবে৤",
    "কাটা পেঁয়াজ দিয়ে মাঝারি আঁচে ৬-৮ মিনিট ভাজুন, মাঝে মাঝে নাড়ুন, যতক্ষণ না নরম হয়ে কিনারা সোনালি হয়৤ গাঢ় বাদামি হতে দেবেন না, নাহলে ঝোল তেতো লাগবে৤",
    "রসুন ও আদা দিয়ে ১ মিনিট ভাজুন, যতক্ষণ না কাঁচা গন্ধ চলে যায় ও রান্নাঘরে সুন্দর গন্ধ ছড়ায়৤ এখানে ক্রমাগত নাড়ুন, কারণ রসুন সোনালি হওয়ার পর মুহূর্তেই পুড়ে যায়৤",
    "গুঁড়া মসলা দিয়ে কম আঁচে ৩০ সেকেন্ড নাড়ুন, যতক্ষণ না সামান্য গাঢ় হয় ও ভাজা গন্ধ আসে৤ মসলা লেগে যেতে চাইলে সামান্য পানি দিন, যাতে পুড়ে না গিয়ে ফুটে ওঠে৤",
-   "টমেটো দিয়ে মাঝারি আঁচে ৫ মিনিট রান্না করুন, চামচ দিয়ে চেপে নরম করে ঘন পেস্ট বানান, যতক্ষণ না কিনারা দিয়ে তেল ছাড়তে শুরু করে৤ এই ধীরে রান্না করা টমেটোর ভিত্তিই Somali Lentil Curry-কে সুন্দর রং ও ঘনত্ব দেয়৤",
+   "টমেটো দিয়ে মাঝারি আঁচে ৫ মিনিট রান্না করুন, চামচ দিয়ে চেপে নরম করে ঘন পেস্ট বানান, যতক্ষণ না কিনারা দিয়ে তেল ছাড়তে শুরু করে৤ এই ধীরে রান্না করা টমেটোর ভিত্তিই Somali ডাল Curry-কে সুন্দর রং ও ঘনত্ব দেয়৤",
    "লাল মসুর ডাল দিয়ে ভালো করে মেশান, যাতে প্রতিটি টুকরো মসলাযুক্ত টমেটোর মিশ্রণে মাখা হয়৤ মাঝারি আঁচে ৫ মিনিট রান্না করুন, একবার উল্টে দিন, যতক্ষণ না বাইরের দিক পুরোপুরি রং বদলায়৤",
    "পানি বা নারকেলের দুধ ঢেলে নাড়ুন এবং মাঝারি-বেশি আঁচে হালকা ফুটিয়ে নিন৤ ফুটতে শুরু করলেই আঁচ কমিয়ে ঢাকনা দিন, বাষ্প বের হওয়ার জন্য সামান্য ফাঁক রাখুন৤",
    "কম আঁচে ২৫-৩৫ মিনিট ধীরে রান্না করুন, প্রতি ১০ মিনিটে নেড়ে তলা চেঁছে দিন, যতক্ষণ না মূল উপকরণ সম্পূর্ণ নরম হয় ও ঝোল চামচে লেগে থাকার মতো ঘন হয়৤ ঝোল বেশি ঘন হলে সামান্য গরম পানি দিন; পাতলা হলে ঢাকনা খুলে আরও ৫ মিনিট রান্না করুন৤",
    "ঝোল চেখে লবণ ও ঝাল অল্প অল্প করে ঠিক করুন, তারপর আরও ২ মিনিট রান্না করুন যাতে মসলা পুরো ঝোলে মিশে যায়৤ কাঁচা মাংস বা মাছ ধরার পর হাত ভালো করে ধুয়ে নিন, আর কাঁচা উপকরণ নাড়া চামচ দিয়ে চেখে দেখবেন না৤",
-   "চুলা বন্ধ করে ঢাকনা দিয়ে Somali Lentil Curry ৫ মিনিট রেখে দিন৤ গরম গরম গভীর বাটিতে ভাত, রুটি বা কিসরার সঙ্গে পরিবেশন করুন, প্রতিটি পরিবেশনে প্রচুর ঝোল দিন এবং সেদিনই তাজা খেয়ে নিন৤"
+   "চুলা বন্ধ করে ঢাকনা দিয়ে Somali ডাল Curry ৫ মিনিট রেখে দিন৤ গরম গরম গভীর বাটিতে ভাত, রুটি বা কিসরার সঙ্গে পরিবেশন করুন, প্রতিটি পরিবেশনে প্রচুর ঝোল দিন এবং সেদিনই তাজা খেয়ে নিন৤"
   ],
   "photos": [],
   "video_url": "",
@@ -4711,7 +4867,11 @@
    "lemon"
   ],
   "description": "Somali lentil curry — red lentils simmered in coconut milk with tomato, ginger and cumin, served with rice or bread.",
-  "description_bn": "সোমালি ডাল কারি — লাল ডাল নারকেলের দুধে টমেটো, আদা ও জিরার সঙ্গে সেদ্ধ, ভাত বা রুটির সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "সোমালি ডাল কারি — লাল ডাল নারকেলের দুধে টমেটো, আদা ও জিরার সঙ্গে সেদ্ধ, ভাত বা রুটির সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-tomato-salad",
@@ -4737,14 +4897,14 @@
    "Green Chilli - 20 g (optional)"
   ],
   "ingredients_bn": [
-   "টমেটো - 200 g",
-   "লাল পেঁয়াজ - 200 g",
-   "শসা - 300 g",
+   "টমেটো - 200 গ্রাম",
+   "লাল পেঁয়াজ - 200 গ্রাম",
+   "শসা - 300 গ্রাম",
    "লেবু - ১টি, রস করা",
-   "জলপাই তেল - 3 tablespoons",
-   "লবণ - 1 teaspoon (5 g)",
-   "ধনেপাতা - 20 g (ঐচ্ছিক)",
-   "কাঁচা মরিচ - 20 g (ঐচ্ছিক)"
+   "জলপাই তেল - 3 টেবিল চামচ",
+   "লবণ - 1 চা চামচ (5 গ্রাম)",
+   "ধনেপাতা - 20 গ্রাম (ঐচ্ছিক)",
+   "কাঁচা মরিচ - 20 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Wash the tomatoes, cucumber, onion and lemon under cold running water, then pat them dry. Fresh, firm vegetables make the salad crisp instead of watery.",
@@ -4772,7 +4932,7 @@
    "এক চামচ চেখে দেখুন এবং প্রয়োজনে সামান্য লেবুর রস বা লবণ যোগ করুন৤ সালাদ উজ্জ্বল, তাজা ও হালকা নোনতা লাগা উচিত, টক বা পানসে নয়৤",
    "ধনেপাতা কুচি করুন এবং ব্যবহার করলে কাঁচা মরিচ কেটে উপরে ছড়িয়ে দিন৤ শুধু হালকা ঝাল চাইলে মরিচের বীজ ফেলে দিন৤",
    "সালাদ ঘরের তাপমাত্রায় ১০ মিনিট রেখে দিন যাতে স্বাদ মিশে যায়, তারপর পরিবেশনের আগে হালকা করে একবার মেশান৤ ঘণ্টার পর ঘণ্টা রাখবেন না, নাহলে সবজি নরম হয়ে যাবে৤",
-   "Somali Tomato and Onion Salad ঠান্ডা বা ঘরের তাপমাত্রায় ভাত, গ্রিল করা মাংস বা মাছের পাশে পরিবেশন করুন৤ শসা মুচমুচে থাকতে থাকতেই সেদিন খাওয়া সবচেয়ে ভালো৤"
+   "Somali টমেটো ও পেঁয়াজ সালাদ ঠান্ডা বা ঘরের তাপমাত্রায় ভাত, গ্রিল করা মাংস বা মাছের পাশে পরিবেশন করুন৤ শসা মুচমুচে থাকতে থাকতেই সেদিন খাওয়া সবচেয়ে ভালো৤"
   ],
   "photos": [],
   "video_url": "",
@@ -4817,7 +4977,11 @@
    "kacha-morich"
   ],
   "description": "Somali tomato and onion salad with cucumber and lemon — a cool, sharp side for rice and grilled meat.",
-  "description_bn": "শসা ও লেবুর সঙ্গে সোমালি টমেটো-পেঁয়াজ সালাদ — ভাত ও গ্রিল করা মাংসের ঠান্ডা ঝাঁঝালো সঙ্গী।"
+  "description_bn": "শসা ও লেবুর সঙ্গে সোমালি টমেটো-পেঁয়াজ সালাদ — ভাত ও গ্রিল করা মাংসের ঠান্ডা ঝাঁঝালো সঙ্গী।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-sweet-potato-stew",
@@ -4933,7 +5097,11 @@
    "kacha-morich"
   ],
   "description": "Somali sweet potato stew simmered with tomato, ginger and coconut milk — hearty and gently spiced.",
-  "description_bn": "সোমালি মিষ্টি আলুর স্টু — টমেটো, আদা ও নারকেলের দুধে সেদ্ধ, ভরপুর ও হালকা মসলাদার।"
+  "description_bn": "সোমালি মিষ্টি আলুর স্টু — টমেটো, আদা ও নারকেলের দুধে সেদ্ধ, ভরপুর ও হালকা মসলাদার।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-cabbage-stew",
@@ -5044,7 +5212,11 @@
    "dhonepata"
   ],
   "description": "Somali cabbage stew with carrot, tomato and cumin — a mild, everyday vegetable side served with rice or bread.",
-  "description_bn": "গাজর, টমেটো ও জিরার সঙ্গে সোমালি বাঁধাকপির স্টু — ভাত বা রুটির সঙ্গে প্রতিদিনের হালকা সবজির সঙ্গী।"
+  "description_bn": "গাজর, টমেটো ও জিরার সঙ্গে সোমালি বাঁধাকপির স্টু — ভাত বা রুটির সঙ্গে প্রতিদিনের হালকা সবজির সঙ্গী।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-fried-plantain",
@@ -5144,7 +5316,11 @@
    "dhonepata"
   ],
   "description": "Ripe plantain fried golden and salted, served beside bariis — a sweet-savoury Somali favourite.",
-  "description_bn": "পাকা প্ল্যানটেইন সোনালি করে ভেজে লবণ মাখিয়ে বারিসের পাশে পরিবেশন করা হয় — সোমালিয়ার মিষ্টি-নোনতা প্রিয় খাবার।"
+  "description_bn": "পাকা প্ল্যানটেইন সোনালি করে ভেজে লবণ মাখিয়ে বারিসের পাশে পরিবেশন করা হয় — সোমালিয়ার মিষ্টি-নোনতা প্রিয় খাবার।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-fish-biryani",
@@ -5268,7 +5444,11 @@
    "dhonepata"
   ],
   "description": "Somali fish biryani — basmati layered with spiced kingfish and fried onion, a coastal favourite.",
-  "description_bn": "সোমালি ফিশ বিরিয়ানি — মসলাদার কিংফিশ ও ভাজা পেঁয়াজের স্তরে বাসমতি, উপকূলের প্রিয় খাবার।"
+  "description_bn": "সোমালি ফিশ বিরিয়ানি — মসলাদার কিংফিশ ও ভাজা পেঁয়াজের স্তরে বাসমতি, উপকূলের প্রিয় খাবার।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-soor",
@@ -5371,7 +5551,11 @@
    "ghee"
   ],
   "description": "Somali soor — smooth maize porridge, served with butter or milk and a spoonful of stew.",
-  "description_bn": "সোমালি সোর — মসৃণ ভুট্টার হালুয়া, মাখন বা দুধের সঙ্গে এক চামচ স্টু দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "সোমালি সোর — মসৃণ ভুট্টার হালুয়া, মাখন বা দুধের সঙ্গে এক চামচ স্টু দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-basbousa",
@@ -5477,7 +5661,11 @@
    "vanilla-powder"
   ],
   "description": "Somali basbousa — a golden semolina cake soaked in sweet syrup, topped with coconut and almonds.",
-  "description_bn": "সোমালি বাসবুসা — মিষ্টি শিরায় ভেজানো সোনালি সুজির কেক, ওপরে নারকেল ও বাদাম।"
+  "description_bn": "সোমালি বাসবুসা — মিষ্টি শিরায় ভেজানো সোনালি সুজির কেক, ওপরে নারকেল ও বাদাম।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-chicken-biryani",
@@ -5601,7 +5789,11 @@
    "cashew"
   ],
   "description": "Somali chicken biryani — fragrant basmati layered with spiced chicken, caramelised onion and warm whole spices.",
-  "description_bn": "সোমালি চিকেন বিরিয়ানি — সুগন্ধি বাসমতির স্তরে মসলাদার মুরগি, ক্যারামেল করা পেঁয়াজ ও গরম গোটা মসলা।"
+  "description_bn": "সোমালি চিকেন বিরিয়ানি — সুগন্ধি বাসমতির স্তরে মসলাদার মুরগি, ক্যারামেল করা পেঁয়াজ ও গরম গোটা মসলা।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-fuul",
@@ -5715,7 +5907,11 @@
    "dhonepata"
   ],
   "description": "Somali fuul — slow-cooked fava beans mashed with tomato, onion and cumin, finished with olive oil and lemon.",
-  "description_bn": "সোমালি ফুল — ধীরে রান্না করা ফাভা শিম টমেটো, পেঁয়াজ ও জিরার সঙ্গে মেখে অলিভ অয়েল ও লেবু দিয়ে শেষ করা হয়।"
+  "description_bn": "সোমালি ফুল — ধীরে রান্না করা ফাভা শিম টমেটো, পেঁয়াজ ও জিরার সঙ্গে মেখে অলিভ অয়েল ও লেবু দিয়ে শেষ করা হয়।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kaluun-somalia",
@@ -5824,7 +6020,11 @@
    "kacha-morich"
   ],
   "description": "Grilled kingfish rubbed with cumin, garlic and lemon — Somalia’s coastal favourite.",
-  "description_bn": "জিরা, রসুন ও লেবু মাখিয়ে গ্রিল করা কিংফিশ — সোমালিয়ার উপকূলের প্রিয় খাবার।"
+  "description_bn": "জিরা, রসুন ও লেবু মাখিয়ে গ্রিল করা কিংফিশ — সোমালিয়ার উপকূলের প্রিয় খাবার।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "isbaandhees-somalia",
@@ -5932,7 +6132,11 @@
    "kacha-morich"
   ],
   "description": "Somali spinach cooked with sesame seeds, onion, garlic and lemon.",
-  "description_bn": "তিল, পেঁয়াজ, রসুন ও লেবু দিয়ে রান্না করা সোমালিয়ার পালং শাক।"
+  "description_bn": "তিল, পেঁয়াজ, রসুন ও লেবু দিয়ে রান্না করা সোমালিয়ার পালং শাক।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "maraq-digaag-somalia",
@@ -6043,7 +6247,11 @@
    "dhonepata"
   ],
   "description": "Somali chicken soup with potato, carrot and tomato in a fragrant broth.",
-  "description_bn": "আলু, গাজর ও টমেটো দিয়ে সোমালিয়ার মুরগির স্যুপ, সুগন্ধি ঝোলে রান্না করা হয়।"
+  "description_bn": "আলু, গাজর ও টমেটো দিয়ে সোমালিয়ার মুরগির স্যুপ, সুগন্ধি ঝোলে রান্না করা হয়।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "qahwa-somalia",
@@ -6115,7 +6323,7 @@
    "kcal": 55,
    "protein": 0,
    "carbs": 14,
-   "fat": 0,
+   "fat": 3.6,
    "fiber_g": 14.0,
    "sugar_g": 14.0,
    "sodium_mg": 126,
@@ -6149,7 +6357,11 @@
    "ada"
   ],
   "description": "Somali spiced coffee brewed with cinnamon, cardamom and cloves, served sweet.",
-  "description_bn": "দারচিনি, এলাচ ও লবঙ্গ দিয়ে তৈরি সোমালিয়ার মসলাদার কফি, মিষ্টি করে পরিবেশন করা হয়।"
+  "description_bn": "দারচিনি, এলাচ ও লবঙ্গ দিয়ে তৈরি সোমালিয়ার মসলাদার কফি, মিষ্টি করে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "goat-soup-somalia",
@@ -6177,16 +6389,16 @@
    "Water - 1.5 litres"
   ],
   "ingredients_bn": [
-   "ছাগলের মাংস (হাড়সহ টুকরো) - 500 g",
-   "আলু - 300 g",
-   "গাজর - 200 g",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
+   "ছাগলের মাংস (হাড়সহ টুকরো) - 500 গ্রাম",
+   "আলু - 300 গ্রাম",
+   "গাজর - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "তাজা ধনেপাতা (ঐচ্ছিক) - ২ টেবিল চামচ, কুচি করা",
-   "পানি - 1.5 litres"
+   "পানি - 1.5 লিটার"
   ],
   "steps_en": [
    "Rinse the goat meat under cold water and pat dry. Cut it into even pieces about 4 cm across so it cooks at the same speed.",
@@ -6260,7 +6472,11 @@
    "dhonepata"
   ],
   "description": "Clear goat soup with potato and carrot, a Somali comfort dish for cold days and new mothers.",
-  "description_bn": "আলু ও গাজর দিয়ে পরিষ্কার ছাগলের স্যুপ, ঠান্ডা দিনে ও নতুন মায়েদের জন্য সোমালির আরামের পদ।"
+  "description_bn": "আলু ও গাজর দিয়ে পরিষ্কার ছাগলের স্যুপ, ঠান্ডা দিনে ও নতুন মায়েদের জন্য সোমালির আরামের পদ।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "okra-stew-somalia",
@@ -6289,17 +6505,17 @@
    "Water - 400 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ঢেঁড়স - 400 g",
-   "গরুর মাংস (স্টুর টুকরো) - 500 g",
-   "টমেটো - 300 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "জিরা - ১ চা চামচ (5 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
+   "ঢেঁড়স - 400 গ্রাম",
+   "গরুর মাংস (স্টুর টুকরো) - 500 গ্রাম",
+   "টমেটো - 300 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "জিরা - ১ চা চামচ (5 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "ক্যাপসিকাম (ঐচ্ছিক) - 150 g, টুকরো করা",
+   "ক্যাপসিকাম (ঐচ্ছিক) - 150 গ্রাম, টুকরো করা",
    "রান্নার তেল - ৩ টেবিল চামচ",
-   "পানি - 400 ml (প্রয়োজনমতো)"
+   "পানি - 400 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the beef into even pieces about 4 cm across and season with half the salt. Trim the okra, cut it into pieces about 3 cm long, and keep it dry.",
@@ -6373,7 +6589,11 @@
    "capsicum"
   ],
   "description": "Okra stewed with beef and tomato until silky, served with rice or muufo bread.",
-  "description_bn": "গরুর মাংস ও টমেটো দিয়ে মসৃণ হওয়া পর্যন্ত রান্না ঢেঁড়স, ভাত বা মুফো রুটির সঙ্গে পরিবেশিত।"
+  "description_bn": "গরুর মাংস ও টমেটো দিয়ে মসৃণ হওয়া পর্যন্ত রান্না ঢেঁড়স, ভাত বা মুফো রুটির সঙ্গে পরিবেশিত।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shaah-somalia",
@@ -6400,15 +6620,15 @@
    "Water - 500 ml"
   ],
   "ingredients_bn": [
-   "কালো চা পাতা - ২ টেবিল চামচ (10 g)",
-   "এলাচ - ৪টি (2 g)",
-   "লবঙ্গ - ৪ থেকে ৫টি (2 g)",
-   "দারুচিনি - ১টি ছোট টুকরো (2 g)",
-   "তাজা আদা - ২ চা চামচ (10 g), কোরা",
-   "চিনি - ২ টেবিল চামচ (30 g)",
-   "দুধ - 200 ml",
+   "কালো চা পাতা - ২ টেবিল চামচ (10 গ্রাম)",
+   "এলাচ - ৪টি (2 গ্রাম)",
+   "লবঙ্গ - ৪ থেকে ৫টি (2 গ্রাম)",
+   "দারুচিনি - ১টি ছোট টুকরো (2 গ্রাম)",
+   "তাজা আদা - ২ চা চামচ (10 গ্রাম), কোরা",
+   "চিনি - ২ টেবিল চামচ (30 গ্রাম)",
+   "দুধ - 200 মিলি",
    "লেবু (ঐচ্ছিক) - ১ টুকরো",
-   "পানি - 500 ml"
+   "পানি - 500 মিলি"
   ],
   "steps_en": [
    "Shaah is the spiced black tea of Somali hospitality, offered to every guest. It is strong, sweet and warmly spiced, and it is made in a small pot on the stove.",
@@ -6484,7 +6704,11 @@
    "lemon"
   ],
   "description": "Strong spiced black tea with cardamom, cloves and cinnamon, the Somali welcome drink.",
-  "description_bn": "এলাচ, লবঙ্গ ও দারুচিনি দিয়ে শক্ত মশলাদার কালো চা, সোমালির আপ্যায়নের পানীয়।"
+  "description_bn": "এলাচ, লবঙ্গ ও দারুচিনি দিয়ে শক্ত মশলাদার কালো চা, সোমালির আপ্যায়নের পানীয়।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "halwa-somalia",
@@ -6512,15 +6736,15 @@
    "Butter - 1 tablespoon (for greasing)"
   ],
   "ingredients_bn": [
-   "চিনি - 200 g",
-   "কর্নস্টার্চ (বা অ্যারারুট স্টার্চ) - 100 g",
+   "চিনি - 200 গ্রাম",
+   "কর্নস্টার্চ (বা অ্যারারুট স্টার্চ) - 100 গ্রাম",
    "তিলের তেল - ৩ টেবিল চামচ",
-   "এলাচ - ১/২ চা চামচ (2 g)",
-   "জায়ফল - ১/৪ চা চামচ (1 g)",
-   "কাঠবাদাম - 50 g, কুচি করা",
-   "পেস্তা বাদাম - 50 g, কুচি করা",
+   "এলাচ - ১/২ চা চামচ (2 গ্রাম)",
+   "জায়ফল - ১/৪ চা চামচ (1 গ্রাম)",
+   "কাঠবাদাম - 50 গ্রাম, কুচি করা",
+   "পেস্তা বাদাম - 50 গ্রাম, কুচি করা",
    "তিল (ঐচ্ছিক) - ১ টেবিল চামচ",
-   "পানি - 500 ml",
+   "পানি - 500 মিলি",
    "মাখন - ১ টেবিল চামচ (মাখানোর জন্য)"
   ],
   "steps_en": [
@@ -6594,7 +6818,11 @@
    "sesame-seeds"
   ],
   "description": "Glossy spiced sweet set with starch and nuts, the famous Somali halwa of weddings and Eid.",
-  "description_bn": "স্টার্চ ও বাদাম দিয়ে জমাট বাঁধা চকচকে মশলাদার মিষ্টি, বিয়ে ও ঈদের বিখ্যাত সোমালি হালওয়া।"
+  "description_bn": "স্টার্চ ও বাদাম দিয়ে জমাট বাঁধা চকচকে মশলাদার মিষ্টি, বিয়ে ও ঈদের বিখ্যাত সোমালি হালওয়া।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "liver-onions-somalia",
@@ -6623,15 +6851,15 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "গরুর কলিজা - 500 g",
-   "পেঁয়াজ - 300 g",
-   "টমেটো - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "জিরা - ১ চা চামচ (5 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
+   "গরুর কলিজা - 500 গ্রাম",
+   "পেঁয়াজ - 300 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "জিরা - ১ চা চামচ (5 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
    "লেবু - ১টি",
    "তাজা ধনেপাতা - ২ টেবিল চামচ, কুচি করা",
-   "ক্যাপসিকাম (ঐচ্ছিক) - 150 g, টুকরো করা",
+   "ক্যাপসিকাম (ঐচ্ছিক) - 150 গ্রাম, টুকরো করা",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
@@ -6707,7 +6935,11 @@
    "capsicum"
   ],
   "description": "Beef liver fried with onion, tomato and cumin, a Somali breakfast and market dish.",
-  "description_bn": "পেঁয়াজ, টমেটো ও জিরা দিয়ে ভাজা গরুর কলিজা, সোমালির সকালের নাস্তা ও বাজারের পদ।"
+  "description_bn": "পেঁয়াজ, টমেটো ও জিরা দিয়ে ভাজা গরুর কলিজা, সোমালির সকালের নাস্তা ও বাজারের পদ।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banana-rice-somalia",
@@ -6733,14 +6965,14 @@
    "Water - 600 ml"
   ],
   "ingredients_bn": [
-   "সেলা চাল - 300 g",
+   "সেলা চাল - 300 গ্রাম",
    "কলা - ৪টি, পাকা",
-   "এলাচ - ৪টি (2 g)",
-   "লবঙ্গ - ৪ থেকে ৫টি (2 g)",
+   "এলাচ - ৪টি (2 গ্রাম)",
+   "লবঙ্গ - ৪ থেকে ৫টি (2 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "মাখন - ২ টেবিল চামচ (30 g)",
-   "কিশমিশ (ঐচ্ছিক) - 30 g",
-   "পানি - 600 ml"
+   "মাখন - ২ টেবিল চামচ (30 গ্রাম)",
+   "কিশমিশ (ঐচ্ছিক) - 30 গ্রাম",
+   "পানি - 600 মিলি"
   ],
   "steps_en": [
    "In Somalia, spiced rice is served with a whole banana on the side, and the banana is eaten in bites along with the rice. Use ripe, sweet bananas, not green ones.",
@@ -6812,7 +7044,11 @@
    "kishmish"
   ],
   "description": "Spiced rice served with a whole banana on the side, the iconic Somali way to eat bariis.",
-  "description_bn": "মশলাদার ভাতের পাশে আস্ত কলা পরিবেশন, সোমালির বারিস খাওয়ার বিখ্যাত পদ্ধতি।"
+  "description_bn": "মশলাদার ভাতের পাশে আস্ত কলা পরিবেশন, সোমালির বারিস খাওয়ার বিখ্যাত পদ্ধতি।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lentil-soup-somalia",
@@ -6840,15 +7076,15 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "লাল মসুর ডাল (ভাঙা) - 200 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "জিরা - ১ চা চামচ (5 g)",
-   "হলুদ - ১ চা চামচ (5 g)",
+   "লাল মসুর ডাল (ভাঙা) - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "জিরা - ১ চা চামচ (5 গ্রাম)",
+   "হলুদ - ১ চা চামচ (5 গ্রাম)",
    "লেবু - ১টি",
    "জলপাই তেল - ২ টেবিল চামচ",
-   "গাজর (ঐচ্ছিক) - 200 g, টুকরো করা",
-   "পানি - 1 litre",
+   "গাজর (ঐচ্ছিক) - 200 গ্রাম, টুকরো করা",
+   "পানি - 1 লিটার",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -6922,7 +7158,11 @@
    "gajor"
   ],
   "description": "Smooth red lentil soup with cumin, turmeric and lemon, a Somali home-cooking staple.",
-  "description_bn": "জিরা, হলুদ ও লেবু দিয়ে মসৃণ লাল ডালের স্যুপ, সোমালির ঘরোয়া রান্নার প্রধান পদ।"
+  "description_bn": "জিরা, হলুদ ও লেবু দিয়ে মসৃণ লাল ডালের স্যুপ, সোমালির ঘরোয়া রান্নার প্রধান পদ।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fish-curry-somalia",
@@ -6952,15 +7192,15 @@
    "Lime Juice - 1 tablespoon"
   ],
   "ingredients_bn": [
-   "কিংফিশ (টুকরো করা) - 500 g",
-   "নারকেলের দুধ - 400 ml",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "আদা - ২ চা চামচ (10 g)",
-   "হলুদ - ১ চা চামচ (5 g)",
-   "জিরা - ১ চা চামচ (5 g)",
-   "ক্যাপসিকাম (ঐচ্ছিক) - 150 g, টুকরো করা",
+   "কিংফিশ (টুকরো করা) - 500 গ্রাম",
+   "নারকেলের দুধ - 400 মিলি",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "আদা - ২ চা চামচ (10 গ্রাম)",
+   "হলুদ - ১ চা চামচ (5 গ্রাম)",
+   "জিরা - ১ চা চামচ (5 গ্রাম)",
+   "ক্যাপসিকাম (ঐচ্ছিক) - 150 গ্রাম, টুকরো করা",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "লেবুর রস - ১ টেবিল চামচ"
@@ -7040,7 +7280,11 @@
    "capsicum"
   ],
   "description": "Kingfish simmered in a spiced coconut curry, a coastal Somali favourite with rice.",
-  "description_bn": "মশলাদার নারকেল কারিতে রান্না কিংফিশ, ভাতের সঙ্গে উপকূলীয় সোমালির প্রিয় পদ।"
+  "description_bn": "মশলাদার নারকেল কারিতে রান্না কিংফিশ, ভাতের সঙ্গে উপকূলীয় সোমালির প্রিয় পদ।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-suqaar-somalia",
@@ -7069,13 +7313,13 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "মুরগি (হাড় ছাড়া, টুকরো করা) - 500 g",
-   "ক্যাপসিকাম - 300 g",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "জিরা - ১ চা চামচ (5 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
+   "মুরগি (হাড় ছাড়া, টুকরো করা) - 500 গ্রাম",
+   "ক্যাপসিকাম - 300 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "জিরা - ১ চা চামচ (5 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
    "তাজা ধনেপাতা - ২ টেবিল চামচ, কুচি করা",
    "লেবু (ঐচ্ছিক) - ১টি",
    "রান্নার তেল - ৩ টেবিল চামচ",
@@ -7156,7 +7400,11 @@
    "lemon"
   ],
   "description": "Chicken cubes sauteed with peppers, onion and cumin, the Somali quick-cook meat dish.",
-  "description_bn": "মরিচ, পেঁয়াজ ও জিরা দিয়ে ভাজা মুরগির টুকরো, সোমালির দ্রুত রান্নার মাংসের পদ।"
+  "description_bn": "মরিচ, পেঁয়াজ ও জিরা দিয়ে ভাজা মুরগির টুকরো, সোমালির দ্রুত রান্নার মাংসের পদ।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "digaag-qumbe",
@@ -7185,17 +7433,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g",
-   "নারকেলের দুধ - 400 ml",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 300 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "এলাচ - ১/২ চা চামচ (2 g)",
-   "জিরা - ১ চা চামচ (5 g)",
-   "কাঁচা মরিচ - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "মুরগি - 500 গ্রাম",
+   "নারকেলের দুধ - 400 মিলি",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 300 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "এলাচ - ১/২ চা চামচ (2 গ্রাম)",
+   "জিরা - ১ চা চামচ (5 গ্রাম)",
+   "কাঁচা মরিচ - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash and prepare all the ingredients for Digaag Qumbe first. Peel and finely chop the onion, mince the garlic, and chop the tomato. Cut the Chicken into even pieces about 4 cm across and pat them dry. Keeping everything ready before you light the stove makes the cooking calm and even.",
@@ -7217,7 +7465,7 @@
    "রসুন ও গুঁড়া মসলা দিয়ে মাঝারি আঁচে ১ মিনিট ভাজুন, যতক্ষণ না সুগন্ধ ছড়ায়৤ মসলা তেলে ফুটে উঠবে ও উষ্ণ গন্ধ আসবে৤ রসুন গাঢ় বাদামি হতে শুরু করলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন, নইলে তেতো লাগবে৤",
    "কাটা টমেটো দিয়ে মাঝারি আঁচে ৪ থেকে ৫ মিনিট নেড়ে রান্না করুন, যতক্ষণ না নরম হয় ও পাত্রের কিনারায় তেল আলাদা হতে শুরু করে৤ টমেটো টুকরো না থেকে ঘন নরম সসে পরিণত হওয়া উচিত৤",
    "মুরগি-এর টুকরোগুলো ও লবণ দিয়ে ভালোভাবে নাড়ুন, যাতে প্রতিটি টুকরোয় মসলা লাগে৤ মাঝারি-বেশি আঁচে ৫ মিনিট রান্না করুন, টুকরোগুলো উল্টেপাল্টে, যতক্ষণ না বাইরের রং সবদিকে বদলায়৤ কাঁচা মাংস ধরার পর হাত ভালোভাবে ধুয়ে নিন৤",
-   "প্রায় ২৫০ ml গরম পানি ঢেলে নাড়ুন, পাত্রের তলা ঘষে বাদামি অংশগুলো তুলে নিন৤ এই অংশগুলোতেই অনেক স্বাদ থাকে, তাই তলায় লেগে থাকতে দেবেন না৤",
+   "প্রায় ২৫০ মিলি গরম পানি ঢেলে নাড়ুন, পাত্রের তলা ঘষে বাদামি অংশগুলো তুলে নিন৤ এই অংশগুলোতেই অনেক স্বাদ থাকে, তাই তলায় লেগে থাকতে দেবেন না৤",
    "পাত্র ফুটতে শুরু করলে আঁচ কমিয়ে ঢাকনা দিয়ে ঢেকে ২৫ থেকে ৩০ মিনিট মৃদু আঁচে রান্না করুন৤ মাঝখানে একবার দেখে আলতো করে নাড়ুন, বেশি শুকনো মনে হলে সামান্য গরম পানি দিন৤ ছুরি দিয়ে খোঁচালে মুরগি নরম হওয়া উচিত৤",
    "এখন ঐচ্ছিক উপকরণগুলো, যেমন তাজা ভেষজ বা অতিরিক্ত সবজি, দিয়ে নাড়ুন৤ আরও ৫ মিনিট রান্না করুন, যাতে নরম হয় কিন্তু রং ঠিক থাকে৤ লবণ চেখে ঠিক করুন; একবারে বেশি না দিয়ে অল্প অল্প করে দেওয়াই নিরাপদ৤",
    "ঝোল পরীক্ষা করুন: চামচের পেছনে লেগে থাকা উচিত৤ বেশি পাতলা হলে ঢাকনা ছাড়া মাঝারি আঁচে ৩ থেকে ৫ মিনিট রান্না করুন; বেশি ঘন হলে ২ থেকে ৩ টেবিল চামচ গরম পানি দিন৤ পানসে ঝোল পরিবেশন করা সাধারণ ভুল, তাই এই পরীক্ষা এড়িয়ে যাবেন না৤",
@@ -7268,7 +7516,11 @@
    "kacha-morich"
   ],
   "description": "Chicken simmered in coconut milk — a dish of the southern Somali coast, served with rice or pasta.",
-  "description_bn": "নারকেলের দুধে সেদ্ধ মুরগি — দক্ষিণ সোমালিয়া উপকূলের পদ, ভাত বা পাস্তার সঙ্গে পরিবেশিত।"
+  "description_bn": "নারকেলের দুধে সেদ্ধ মুরগি — দক্ষিণ সোমালিয়া উপকূলের পদ, ভাত বা পাস্তার সঙ্গে পরিবেশিত।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "canjeero",
@@ -7294,14 +7546,14 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
-   "জোয়ার - 250 g",
-   "মোটা চিনি - 80 g",
+   "ময়দা - 300 গ্রাম",
+   "জোয়ার - 250 গ্রাম",
+   "মোটা চিনি - 80 গ্রাম",
    "ঘি - ৩ টেবিল চামচ",
-   "দুধ - 400 ml",
+   "দুধ - 400 মিলি",
    "মধু - ৩ টেবিল চামচ (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Whisk the batter for Canjeero first: mix the flour, sugar, salt, and any dry spice in a large bowl. In a separate bowl beat the eggs with the milk, then pour the wet mixture into the dry one slowly, whisking until smooth.",
@@ -7372,7 +7624,11 @@
    "modhu"
   ],
   "description": "Spongy, lacy fermented pancakes, smaller and sweeter than Ethiopian injera — the Somali breakfast bread, eaten with ghee, sugar or stew.",
-  "description_bn": "ইথিওপিয়ান ইনজেরার চেয়ে ছোট ও মিষ্টি, নরম ফার্মেন্টেড প্যানকেক — ঘি, চিনি বা তরকারির সঙ্গে খাওয়া সোমালি প্রাতঃরাশের রুটি।"
+  "description_bn": "ইথিওপিয়ান ইনজেরার চেয়ে ছোট ও মিষ্টি, নরম ফার্মেন্টেড প্যানকেক — ঘি, চিনি বা তরকারির সঙ্গে খাওয়া সোমালি প্রাতঃরাশের রুটি।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "oodkac",
@@ -7398,14 +7654,14 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "শুকনো গরুর মাংস - 150 g",
+   "শুকনো গরুর মাংস - 150 গ্রাম",
    "ঘি - ৩ টেবিল চামচ",
-   "এলাচ - ১/২ চা চামচ (2 g)",
-   "জিরা - ১ চা চামচ (5 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "ধনে গুঁড়া - ১ চা চামচ (5 g) (ঐচ্ছিক)",
+   "এলাচ - ১/২ চা চামচ (2 গ্রাম)",
+   "জিরা - ১ চা চামচ (5 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "ধনে গুঁড়া - ১ চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the Dried Beef into even pieces about 3 to 4 cm across and pat them completely dry. Dry surfaces brown and char nicely; wet meat steams instead of grilling.",
@@ -7476,7 +7732,11 @@
    "dhone-gura"
   ],
   "description": "Small cubes of beef fried until dry and crisp, then kept in spiced ghee — Somali dried meat made to last without a fridge, eaten with canjeero and tea.",
-  "description_bn": "গরুর মাংসের ছোট টুকরো শুকনো করে ভেজে মশলাদার ঘিয়ে সংরক্ষণ করা — ফ্রিজ ছাড়া টিকে থাকা সোমালি শুকনো মাংস, কানজিরো ও চায়ের সঙ্গে খাওয়া হয়।"
+  "description_bn": "গরুর মাংসের ছোট টুকরো শুকনো করে ভেজে মশলাদার ঘিয়ে সংরক্ষণ করা — ফ্রিজ ছাড়া টিকে থাকা সোমালি শুকনো মাংস, কানজিরো ও চায়ের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mushaari",
@@ -7578,7 +7838,11 @@
    "sesame-seeds"
   ],
   "description": "Soft cornmeal porridge with butter, nuts and sugar, eaten across Somalia.",
-  "description_bn": "মাখন, বাদাম ও চিনি দিয়ে নরম ভুট্টার পোরিজ, সারা সোমালিয়ায় খাওয়া হয়।"
+  "description_bn": "মাখন, বাদাম ও চিনি দিয়ে নরম ভুট্টার পোরিজ, সারা সোমালিয়ায় খাওয়া হয়।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cambuulo",
@@ -7632,15 +7896,15 @@
    "Serve the Cambuulo hot in bowls with rice, ugali or flatbread. Store leftovers in a covered container in the fridge and eat within 2 days; reheat until steaming hot all the way through."
   ],
   "steps_bn": [
-   "হাত ধুয়ে সব সবজি ধুয়ে নিন৤ Butter ও পেঁয়াজ তালিকা অনুযায়ী কেটে ছোট বাটিতে সাজিয়ে রাখুন, যাতে রান্নার সময় হাতের কাছে পান৤",
+   "হাত ধুয়ে সব সবজি ধুয়ে নিন৤ মাখন ও পেঁয়াজ তালিকা অনুযায়ী কেটে ছোট বাটিতে সাজিয়ে রাখুন, যাতে রান্নার সময় হাতের কাছে পান৤",
    "বড় ভারী হাঁড়িতে ৩ টেবিল চামচ তেল মাঝারি আঁচে ২ মিনিট গরম করুন, যতক্ষণ না তেল চকচক করে ওঠে কিন্তু ধোঁয়া না ওঠে৤ গরম তেল ছিটতে পারে, তাই মুখ ও হাত দূরে রাখুন এবং তেল দেওয়ার আগে হাঁড়ি শুকনো রাখুন৤",
    "কুচি করা পেঁয়াজ দিয়ে মাঝারি আঁচে ৫ মিনিট নাড়তে নাড়তে ভাজুন, যতক্ষণ না নরম, মিষ্টি গন্ধ ও হালকা সোনালি হয়৤ বেশি পুড়ে গাঢ় বাদামি হতে দেবেন না, তাহলে তরকারি তেতো হবে৤",
    "রসুন, আদা ও মরিচ (ব্যবহার করলে) দিয়ে আরও ১ মিনিট ভাজুন, যতক্ষণ না সুগন্ধ ছড়ায়৤ এই অল্প ভাজায় মসলার গন্ধ জাগে; পোড়া রসুনের গন্ধ পেলে আঁচ কমিয়ে দিন৤",
    "কুচি করা টমেটো দিয়ে ৫ মিনিট রান্না করুন, চামচ দিয়ে চেপে নরম করে ঘন সস বানান৤ কিনারা দিয়ে তেল ছাড়তে শুরু করলে বুঝবেন ঠিক হয়েছে৤",
-   "Brown Lentil দিয়ে ভালো করে নাড়ুন, যাতে প্রতিটি টুকরো টমেটোর মিশ্রণে মাখা হয়৤ ১ চা চামচ লবণ দিয়ে ৩ মিনিট রান্না করুন, টুকরোগুলো উল্টেপাল্টে দিন যাতে লেগে না যায়৤",
+   "বাদামি ডাল দিয়ে ভালো করে নাড়ুন, যাতে প্রতিটি টুকরো টমেটোর মিশ্রণে মাখা হয়৤ ১ চা চামচ লবণ দিয়ে ৩ মিনিট রান্না করুন, টুকরোগুলো উল্টেপাল্টে দিন যাতে লেগে না যায়৤",
    "২ কাপ গরম পানি (প্রায় ৫০০ মিলি) ঢেলে নেড়ে বেশি আঁচে ফুটতে দিন৤ এখন হাঁড়ির তলা চেঁছে নিলে ভাজা স্বাদের অংশগুলো উঠে আসবে৤",
    "আঁচ কমিয়ে ঢাকনা একটু খোলা রেখে ২৫ থেকে ৩০ মিনিট অল্প আঁচে রান্না করুন৤ সস ধীরে ধীরে ফুটবে ও ঘন হবে; প্রতি ১০ মিনিটে নাড়ুন, যাতে তলায় না লাগে৤",
-   "Brown Lentil দেখে নিন: পুরোপুরি নরম ও সেদ্ধ হওয়া চাই, মাংসে কোনো কাঁচা গোলাপি রং বা মাছে কাঁচা গন্ধ থাকবে না৤ শক্ত থাকলে আরও ১০ মিনিট রান্না করুন৤",
+   "বাদামি ডাল দেখে নিন: পুরোপুরি নরম ও সেদ্ধ হওয়া চাই, মাংসে কোনো কাঁচা গোলাপি রং বা মাছে কাঁচা গন্ধ থাকবে না৤ শক্ত থাকলে আরও ১০ মিনিট রান্না করুন৤",
    "সস চেখে লবণ ও ঝাল ঠিক করুন৤ বেশি ঘন হলে একটু পানি দিন, বেশি পাতলা হলে ঢাকনা খুলে ৫ মিনিট রান্না করুন৤",
    "আঁচ বন্ধ করে ঢেকে ৫ মিনিট রেখে দিন৤ এতে স্বাদ বসে যায় এবং সস আরেকটু ঘন হয়৤",
    "Cambuulo গরম গরম বাটিতে ভাত, উগালি বা রুটির সঙ্গে পরিবেশন করুন৤ বেঁচে যাওয়া খাবার ঢাকা পাত্রে ফ্রিজে রাখুন এবং ২ দিনের মধ্যে খান; গরম করার সময় ভেতর পর্যন্ত ধোঁয়া ওঠা গরম করুন৤"
@@ -7687,7 +7951,11 @@
    "sesame-oil"
   ],
   "description": "Azuki beans slow-cooked until tender, then mashed and dressed with butter, sugar and sesame.",
-  "description_bn": "আজুকি ডাল নরম করে সেদ্ধ করে মাখন, চিনি ও তিল দিয়ে মাখানো হয়।"
+  "description_bn": "আজুকি ডাল নরম করে সেদ্ধ করে মাখন, চিনি ও তিল দিয়ে মাখানো হয়।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "malaay-qumbe",
@@ -7741,7 +8009,7 @@
    "Serve the Malaay Qumbe hot with the sauce spooned over it, with rice and lime wedges. Eat fresh the same day; reheat fish gently until steaming, never on very high heat."
   ],
   "steps_bn": [
-   "Tilapia Fish ঠান্ডা পানিতে ধুয়ে কাগজের তোয়ালে দিয়ে মুছে শুকিয়ে নিন৤ শুকনো মাছ ভাজলে ভালো রং ধরে এবং গরম তেল ছিটে কম৤",
+   "Tilapia মাছ ঠান্ডা পানিতে ধুয়ে কাগজের তোয়ালে দিয়ে মুছে শুকিয়ে নিন৤ শুকনো মাছ ভাজলে ভালো রং ধরে এবং গরম তেল ছিটে কম৤",
    "মাছের গায়ে ১ চা চামচ লবণ ও আধা লেবুর রস মাখিয়ে ১০ মিনিট রেখে দিন৤ লেবু মাছের আঁশটে গন্ধ দূর করে এবং মাংস শক্ত হতে সাহায্য করে৤",
    "পেঁয়াজ, টমেটো ও রসুন তালিকা অনুযায়ী কেটে চুলার পাশে আলাদা ছোট বাটিতে রাখুন৤",
    "চওড়া কড়াইয়ে ৩ টেবিল চামচ তেল মাঝারি-বেশি আঁচে ২ মিনিট গরম করুন৤ একটি ছোট টুকরো দিয়ে দেখুন: সঙ্গে সঙ্গে ছ্যাঁক করে উঠলে তেল তৈরি৤ গরম তেল কখনো একা ফেলে যাবেন না৤",
@@ -7796,7 +8064,11 @@
    "kacha-morich"
   ],
   "description": "Fish simmered in a spiced coconut curry, a Somali coastal classic.",
-  "description_bn": "মসলাযুক্ত নারকেলের ঝোলে রান্না মাছ, সোমালিয়ার উপকূলীয় ক্লাসিক।"
+  "description_bn": "মসলাযুক্ত নারকেলের ঝোলে রান্না মাছ, সোমালিয়ার উপকূলীয় ক্লাসিক।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "muufo",
@@ -7898,7 +8170,11 @@
    "sesame-seeds"
   ],
   "description": "Thick, puffy maize flatbread baked in a clay oven, eaten with stews or with honey and tea at breakfast.",
-  "description_bn": "মাটির চুলায় সেঁকা মোটা ফোলা ভুট্টার ফ্ল্যাটব্রেড, তরকারি বা মধু-চায়ের সঙ্গে নাস্তায় খাওয়া হয়।"
+  "description_bn": "মাটির চুলায় সেঁকা মোটা ফোলা ভুট্টার ফ্ল্যাটব্রেড, তরকারি বা মধু-চায়ের সঙ্গে নাস্তায় খাওয়া হয়।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "baasto-iyo-suugo",
@@ -8008,7 +8284,11 @@
    "banana"
   ],
   "description": "Spaghetti with a rich beef sauce seasoned with xawaash, a legacy of Italian influence, often served with banana.",
-  "description_bn": "জাওয়াশ মসলায় রান্না গরুর মাংসের সস দিয়ে স্প্যাগেটি, ইতালীয় প্রভাবের উত্তরাধিকার, প্রায়ই কলার সঙ্গে পরিবেশন।"
+  "description_bn": "জাওয়াশ মসলায় রান্না গরুর মাংসের সস দিয়ে স্প্যাগেটি, ইতালীয় প্রভাবের উত্তরাধিকার, প্রায়ই কলার সঙ্গে পরিবেশন।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sambusa",
@@ -8117,7 +8397,11 @@
    "ada"
   ],
   "description": "Crisp fried pastry triangles filled with spiced minced beef.",
-  "description_bn": "মচমচে ভাজা ত্রিভুজ পেস্ট্রি, মশলাদার কিমা ভরা।"
+  "description_bn": "মচমচে ভাজা ত্রিভুজ পেস্ট্রি, মশলাদার কিমা ভরা।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somalia-malawah",
@@ -8227,10 +8511,12 @@
    "butter",
    "ghee"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Somali Malawah is a Bread & Roti dish from Somalia.",
+  "description_bn": "সোমালিয়া মালাওয়াহ রেসিপি — Somalia এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Somalia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8291,7 +8577,7 @@
    "৫০০ গ্রাম গরুর মাংস এক স্তরে দিয়ে ২-৩ মিনিট না নেড়ে রাখুন, যাতে তলা বাদামি হয়৤ এখনো নাড়বেন না — এই বাদামি হওয়াই খাবারের স্বাদ তৈরি করে৤",
    "মাংস আরও ৩-৪ মিনিট ভাজুন, টুকরা উল্টে সবদিক বাদামি করুন৤ কাঁচা মাংস ধরার পর হাত ভালো করে ধুয়ে নিন, কাঁচা মাংসের প্লেট রান্না খাবার থেকে দূরে রাখুন৤",
    "মাংস প্যানের কিনারায় সরিয়ে মাঝখানে কাটা পেঁয়াজ দিন৤ ২-৩ মিনিট নেড়ে ভাজুন, যতক্ষণ না পেঁয়াজ নরম ও কিনারা সোনালি হয়৤",
-   "মসলাদার উপকরণ ও মসলা (আদা and রসুন) দিয়ে ১ মিনিট ভাজুন, যতক্ষণ না সুগন্ধ ছড়ায়৤ বেশি আঁচে মসলা মুহূর্তে পুড়ে যায়, তাই খাবার নাড়তে থাকুন, ধোঁয়া উঠলে আঁচ কমান৤",
+   "মসলাদার উপকরণ ও মসলা (আদা ও রসুন) দিয়ে ১ মিনিট ভাজুন, যতক্ষণ না সুগন্ধ ছড়ায়৤ বেশি আঁচে মসলা মুহূর্তে পুড়ে যায়, তাই খাবার নাড়তে থাকুন, ধোঁয়া উঠলে আঁচ কমান৤",
    "কাটা টমেটো ও ক্যাপসিকাম ফালি দিয়ে ৩-৪ মিনিট ভাজুন, যতক্ষণ না টমেটো নরম হয় ও ক্যাপসিকাম সেদ্ধ কিন্তু একটু মচমচে থাকে৤ এটি কামড়ে ধরার মতো থাকবে, নেতিয়ে যাবে না৤",
    "আঁচ মাঝারি করে আরও ৩-৪ মিনিট ঘন ঘন নেড়ে রান্না করুন, যতক্ষণ না ৫০০ গ্রাম গরুর মাংস ভেতর পর্যন্ত সেদ্ধ হয়৤ সবচেয়ে মোটা টুকরা কেটে দেখুন — ভেতরে গোলাপি কাঁচা অংশ থাকবে না৤",
    "চেখে দেখুন, এক চিমটি করে লবণ দিন, তারপর প্যানে লেবুর রস চিপে আরেকবার নেড়ে নিন৤ লেবু সমৃদ্ধ মসলাদার স্বাদকে উজ্জ্বল করে৤",
@@ -8343,7 +8629,11 @@
    "kacha-morich"
   ],
   "description": "Somalia's diced meat sautéed with peppers and ginger, eaten with rice or bread.",
-  "description_bn": "সোমালিয়ার কুচি করা মাংস মরিচ ও আদা দিয়ে ভাজা, ভাত বা রুটির সাথে খাওয়া হয়।"
+  "description_bn": "সোমালিয়ার কুচি করা মাংস মরিচ ও আদা দিয়ে ভাজা, ভাত বা রুটির সাথে খাওয়া হয়।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bariis-iskukaris",
@@ -8457,7 +8747,11 @@
    "gajor"
   ],
   "description": "Somalia's national dish — spiced basmati rice with lamb.",
-  "description_bn": "সোমালিয়ার জাতীয় খাবার — মশলাদার বাসমতি ভাত ভেড়ার মাংস দিয়ে।"
+  "description_bn": "সোমালিয়ার জাতীয় খাবার — মশলাদার বাসমতি ভাত ভেড়ার মাংস দিয়ে।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-malawah-bread",
@@ -8561,10 +8855,12 @@
    "vegetable-oil"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Somali Malawah Bread is a Bread & Roti dish from Somalia.",
+  "description_bn": "সোমালি মালাওয়াহ ব্রেড রেসিপি — Somalia এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Somalia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8679,10 +8975,12 @@
    "plain-flour",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Somali Vegetable Sambusa is a Vegetarian dish from Somalia.",
+  "description_bn": "সোমালি ভেজিটেবল সাম্বুসা রেসিপি — Somalia এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Somalia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8806,10 +9104,12 @@
    "lobon-chikon",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Somali Spiced Chicken is a Meat & Chicken dish from Somalia.",
+  "description_bn": "সোমালি স্পাইসড চিকেন রেসিপি — Somalia এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Somalia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8917,10 +9217,12 @@
    "milk"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Somali Spiced Tea is a Drinks dish from Somalia.",
+  "description_bn": "সোমালি স্পাইসড টি রেসিপি — Somalia এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Somalia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8972,7 +9274,6 @@
    "Make sure the meat is cooked right through with no pink left inside, and wash your hands after touching raw meat.",
    "Add the green pepper, red pepper and tomato and stir-fry for 4 minutes until the peppers are just tender. Mix until everything looks even, with no dry patches or lumps left.",
    "Stir everything together and cook for 5 minutes more until the chicken is cooked through and the pan juices have thickened.",
-   "Make sure the meat is cooked right through with no pink left inside, and wash your hands after touching raw meat.",
    "Stir in the lemon juice and chilli flakes and taste, adding salt if needed. Taste a small spoonful first and add more seasoning only a little at a time.",
    "Scatter over the coriander and serve hot. Look and smell as you go, and take your time rather than rushing this step.",
    "Check that everything is tender and the flavour tastes balanced before you serve.",
@@ -8986,7 +9287,6 @@
    "মাংস ভেতর পর্যন্ত ভালো করে সেদ্ধ হয়েছে কি না দেখুন, ভেতরে গোলাপি ভাব থাকা চলবে না, আর কাঁচা মাংস ধরার পর হাত ধুয়ে নিন৤",
    "সবুজ ক্যাপসিকাম, লাল ক্যাপসিকাম ও টমেটো দিয়ে ৪ মিনিট ভাজুন, যতক্ষণ না ক্যাপসিকাম হালকা নরম হয়৤ সবকিছু সমানভাবে মেশান, যাতে কোনো শুকনো অংশ বা দলা না থাকে৤",
    "সব একসঙ্গে নেড়ে আরও ৫ মিনিট রান্না করুন, যতক্ষণ না মুরগি পুরোপুরি সেদ্ধ হয় ও প্যানের ঝোল ঘন হয়৤",
-   "মাংস ভেতর পর্যন্ত ভালো করে সেদ্ধ হয়েছে কি না দেখুন, ভেতরে গোলাপি ভাব থাকা চলবে না, আর কাঁচা মাংস ধরার পর হাত ধুয়ে নিন৤",
    "লেবুর রস ও মরিচের গুঁড়া মিশিয়ে স্বাদ দেখে প্রয়োজনে লবণ দিন৤ প্রথমে এক চামচ চেখে দেখুন, আর মসলা দরকার হলে অল্প অল্প করে দিন৤",
    "ধনেপাতা ছড়িয়ে গরম গরম পরিবেশন করুন৤ করতে করতে দেখুন ও গন্ধ নিন, আর তাড়াহুড়া না করে ধীরে ধীরে করুন৤",
    "সবকিছু নরম হয়েছে কি না ও স্বাদ ঠিক আছে কি না পরিবেশনের আগে পরীক্ষা করুন৤",
@@ -9040,10 +9340,12 @@
    "chilli-flakes",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Somali Chicken Suqaar is a Meat & Chicken dish from Somalia.",
+  "description_bn": "সোমালি চিকেন সুকার রেসিপি — Somalia এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Somalia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9163,7 +9465,11 @@
    "parsley"
   ],
   "description": "Somali fish stew — fish simmered in tomato sauce with onion, garlic and peppers.",
-  "description_bn": "সোমালি মাছের স্টু — পেঁয়াজ, রসুন ও ক্যাপসিকাম দিয়ে টমেটো সসে সিদ্ধ করা মাছ।"
+  "description_bn": "সোমালি মাছের স্টু — পেঁয়াজ, রসুন ও ক্যাপসিকাম দিয়ে টমেটো সসে সিদ্ধ করা মাছ।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-goat-curry",
@@ -9290,7 +9596,11 @@
    "lemon"
   ],
   "description": "Somali Goat Curry — Somali goat curry with tomato, onion and capsicum.",
-  "description_bn": "সোমালি ছাগলের তরকারি — টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে রান্না করা সোমালিয়ার ছাগলের তরকারি।"
+  "description_bn": "সোমালি ছাগলের তরকারি — টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে রান্না করা সোমালিয়ার ছাগলের তরকারি।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-maraq",
@@ -9407,10 +9717,12 @@
    "dhone-gura",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Somali Maraq Soup is a Soup dish from Somalia.",
+  "description_bn": "সোমালি মারাক স্যুপ রেসিপি — Somalia এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Somalia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9524,10 +9836,12 @@
    "ghee",
    "modhu"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Somali Malawah is a Breakfast dish from Somalia.",
+  "description_bn": "সোমালি মালাওয়াহ রেসিপি — Somalia এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Somalia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9652,10 +9966,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Somali Chicken Maraq is a Soup dish from Somalia.",
+  "description_bn": "সোমালি চিকেন মারাক রেসিপি — Somalia এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Somalia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9701,13 +10017,10 @@
    "Blend the beans with the onion, chillies, garlic, cumin, coriander and salt into a thick paste. Blend in small batches if the soup is hot, hold the lid down with a cloth, and stop when the mixture looks smooth and creamy.",
    "Hot liquid safety: let very hot soup cool for 2 minutes before blending, blend in small batches, and hold the lid down firmly with a folded cloth.",
    "Stir in the fresh coriander and the beaten egg. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
-   "Look, smell and taste as you go: the food should look golden or soft, smell warm and fresh, and if it smells sharp or burnt, turn the heat down to low at once.",
    "Heat vegetable oil in a deep pan over medium heat. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
    "Hot oil safety: stand back when you lower food into the oil, lower it away from you, and never pour water on hot oil, because it spatters and can burn you badly.",
    "Drop spoonfuls of the mixture into the oil and fry for 3 to 4 minutes, turning once, until golden and crisp. Cook on medium heat and wait until the underside turns golden before you turn it, because moving the food too early tears the surface and it will not brown evenly.",
-   "Hot oil safety: stand back when you lower food into the oil, lower it away from you, and never pour water on hot oil, because it spatters and can burn you badly.",
-   "Drain on paper towels and serve hot. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
-   "Look, smell and taste as you go: the food should look golden or soft, smell warm and fresh, and if it smells sharp or burnt, turn the heat down to low at once."
+   "Drain on paper towels and serve hot. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step."
   ],
   "steps_bn": [
    "বরবটি সারারাত ভিজিয়ে রাখুন, তারপর খোসা ছাড়িয়ে ভালো করে ধুয়ে নিন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
@@ -9715,13 +10028,10 @@
    "বরবটির সঙ্গে পেঁয়াজ, কাঁচা মরিচ, রসুন, জিরা, ধনে ও লবণ ব্লেন্ড করে ঘন পেস্ট তৈরি করুন৤ স্যুপ গরম থাকলে অল্প অল্প করে ব্লেন্ড করুন, কাপড় দিয়ে ঢাকনা চেপে ধরুন, এবং মিশ্রণটি মসৃণ ও ক্রিমি দেখালে থামুন৤",
    "গরম তরলের নিরাপত্তা: ব্লেন্ড করার আগে খুব গরম স্যুপ ২ মিনিট ঠান্ডা হতে দিন, অল্প অল্প করে ব্লেন্ড করুন, এবং ভাঁজ করা কাপড় দিয়ে ঢাকনা শক্ত করে চেপে ধরুন৤",
    "তাজা ধনেপাতা ও ফেটানো ডিম মিশিয়ে নিন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
-   "দেখুন, গন্ধ শুঁকুন ও স্বাদ দেখে এগিয়ে যান: খাবারটি সোনালি বা নরম দেখাতে হবে, গন্ধ উষ্ণ ও তাজা হতে হবে, এবং তীব্র বা পোড়া গন্ধ পেলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤",
    "গভীর প্যানে মাঝারি আঁচে উদ্ভিজ্জ তেল গরম করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
    "গরম তেলের নিরাপত্তা: তেলে খাবার নামানোর সময় দূরে দাঁড়ান, নিজের থেকে দূরে সরিয়ে নামান, এবং গরম তেলে কখনো পানি ঢালবেন না, কারণ এটি ছিটকে পড়ে মারাত্মকভাবে পুড়িয়ে দিতে পারে৤",
    "মিশ্রণ থেকে চামচে করে ঢেলা তেলে দিয়ে একবার উল্টে ৩ থেকে ৪ মিনিট সোনালি ও মুচমুচে হওয়া পর্যন্ত ভাজুন৤ মাঝারি আঁচে রান্না করুন এবং নিচের দিক সোনালি না হওয়া পর্যন্ত উল্টাবেন না, কারণ আগেভাগে নাড়লে ওপরের অংশ ছিঁড়ে যায় এবং সমানভাবে বাদামি হয় না৤",
-   "গরম তেলের নিরাপত্তা: তেলে খাবার নামানোর সময় দূরে দাঁড়ান, নিজের থেকে দূরে সরিয়ে নামান, এবং গরম তেলে কখনো পানি ঢালবেন না, কারণ এটি ছিটকে পড়ে মারাত্মকভাবে পুড়িয়ে দিতে পারে৤",
-   "কাগজের তোয়ালেতে তেল ঝরিয়ে গরম গরম পরিবেশন করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
-   "দেখুন, গন্ধ শুঁকুন ও স্বাদ দেখে এগিয়ে যান: খাবারটি সোনালি বা নরম দেখাতে হবে, গন্ধ উষ্ণ ও তাজা হতে হবে, এবং তীব্র বা পোড়া গন্ধ পেলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤"
+   "কাগজের তোয়ালেতে তেল ঝরিয়ে গরম গরম পরিবেশন করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤"
   ],
   "photos": [
    "/img/recipes/somali-bajiya-1.webp",
@@ -9769,10 +10079,12 @@
   "optional": [
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Somali Bajiya is a Snacks & Street Food dish from Somalia.",
+  "description_bn": "সোমালি বাজিয়া রেসিপি — Somalia এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Somalia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9893,10 +10205,12 @@
    "flatbreads",
    "banana"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Somali Grilled Goat is a BBQ & Grill dish from Somalia.",
+  "description_bn": "সোমালি গ্রিলড ছাগলের মাংস রেসিপি — Somalia এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Somalia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10017,10 +10331,12 @@
    "plain-flour-mixed",
    "cooking-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Somali Beef Sambusa is a Snacks & Street Food dish from Somalia.",
+  "description_bn": "সোমালি বিফ সাম্বুসা রেসিপি — Somalia এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Somalia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10132,10 +10448,12 @@
   "optional": [
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Somali Suqaar is a Curry dish from Somalia.",
+  "description_bn": "সোমালি সুকার রেসিপি — Somalia এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Somalia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10250,10 +10568,12 @@
    "lobon-chikon",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Somali Cabbage Salad is a Salad & Sides dish from Somalia.",
+  "description_bn": "সোমালি বাঁধাকপির সালাদ রেসিপি — Somalia এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Somalia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10371,10 +10691,12 @@
    "vegetable-oil",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Somali Baasto is a Noodles & Pasta dish from Somalia.",
+  "description_bn": "সোমালি বাস্তো রেসিপি — Somalia এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Somalia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10487,10 +10809,12 @@
    "vegetable-oil",
    "lemon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Somali Grilled Goat is a BBQ & Grill dish from Somalia.",
+  "description_bn": "সোমালি গ্রিলড গোট রেসিপি — Somalia এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Somalia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10598,10 +10922,12 @@
    "ada"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Somali Shaah is a Drinks dish from Somalia.",
+  "description_bn": "সোমালি শাহ রেসিপি — Somalia এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Somalia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10709,10 +11035,12 @@
    "pani"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Somali Maraq Soup is a Soup dish from Somalia.",
+  "description_bn": "সোমালি মারাক স্যুপ রেসিপি — Somalia এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Somalia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10833,10 +11161,12 @@
    "ripe-bananas",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Somali Bariis Iskukaris is a Rice & Biryani dish from Somalia.",
+  "description_bn": "সোমালি বারিস ইসকুকারিস রেসিপি — Somalia এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Somalia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10948,10 +11278,12 @@
   "optional": [
    "nutmeg"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Somali Shaah Tea is a Drinks dish from Somalia.",
+  "description_bn": "সোমালি শাহ চা রেসিপি — Somalia এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Somalia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11065,7 +11397,11 @@
    "ghee"
   ],
   "description": "Sweet layered pancake, eaten with tea or with savoury stews.",
-  "description_bn": "মিষ্টি স্তরযুক্ত প্যানকেক, চায়ের সাথে বা ঝাল তরকারির সাথে খাওয়া হয়।"
+  "description_bn": "মিষ্টি স্তরযুক্ত প্যানকেক, চায়ের সাথে বা ঝাল তরকারির সাথে খাওয়া হয়।",
+  "cuisines": [
+   "Somalia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somali-coconut-rice-with-prawns",
@@ -11123,7 +11459,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1198.2,
    "protein": 55.9,
@@ -11165,7 +11501,10 @@
   "description": "Coconut rice served with prawns, onion and tomato.",
   "description_bn": "নারকেলের ভাত চিংড়ি, পেঁয়াজ ও টমেটোর সঙ্গে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-prawn-biryani",
@@ -11227,7 +11566,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1000.1,
    "protein": 54.5,
@@ -11271,7 +11610,10 @@
   "description": "Spiced rice layered with prawns, onion and tomato.",
   "description_bn": "চিংড়ি, পেঁয়াজ ও টমেটো দিয়ে সাজানো মসলাদার ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-vegetable-biryani",
@@ -11333,7 +11675,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1130.5,
    "protein": 30.8,
@@ -11377,7 +11719,10 @@
   "description": "Spiced rice layered with vegetables, onion and tomato.",
   "description_bn": "সবজি, পেঁয়াজ ও টমেটো দিয়ে সাজানো মসলাদার ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-coconut-rice-with-fish",
@@ -11435,7 +11780,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1207.2,
    "protein": 50.4,
@@ -11477,7 +11822,10 @@
   "description": "Coconut rice served with fish, onion and tomato.",
   "description_bn": "নারকেলের ভাত মাছ, পেঁয়াজ ও টমেটোর সঙ্গে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-coconut-rice-with-chicken",
@@ -11535,7 +11883,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1370.2,
    "protein": 81.6,
@@ -11577,7 +11925,10 @@
   "description": "Coconut rice served with chicken, onion and tomato.",
   "description_bn": "নারকেলের ভাত মুরগি, পেঁয়াজ ও টমেটোর সঙ্গে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-beef-suqaar",
@@ -11635,7 +11986,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 629.0,
    "protein": 57.3,
@@ -11677,7 +12028,10 @@
   "description": "Diced beef stir fried with onion, pepper and cumin.",
   "description_bn": "পেঁয়াজ, ক্যাপসিকাম ও জিরা দিয়ে ভাজা গরুর মাংসের টুকরো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-goat-suqaar",
@@ -11733,7 +12087,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 409.9,
    "protein": 59.1,
@@ -11774,7 +12128,10 @@
   "description": "Diced goat stir fried with onion, pepper and cumin.",
   "description_bn": "পেঁয়াজ, ক্যাপসিকাম ও জিরা দিয়ে ভাজা ছাগলের মাংসের টুকরো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-kidney-with-onions",
@@ -11832,7 +12189,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 277.5,
    "protein": 31.4,
@@ -11874,7 +12231,10 @@
   "description": "Kidney stir fried with onion, pepper and cumin.",
   "description_bn": "পেঁয়াজ, ক্যাপসিকাম ও জিরা দিয়ে ভাজা কিডনি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-coconut-cake",
@@ -11908,9 +12268,9 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Measure out Coconut Flakes, Maida (Refined Flour), Sugar and Egg so everything is ready before you start.",
+   "Measure out Coconut Flakes, Refined Flour, Sugar and Egg so everything is ready before you start.",
    "Melt Butter and Milk and mix into the bowl.",
-   "Mix Coconut Flakes, Maida (Refined Flour), Sugar, Egg and Milk together in a large bowl until well combined.",
+   "Mix Coconut Flakes, Refined Flour, Sugar, Egg and Milk together in a large bowl until well combined.",
    "Fold in Vanilla Bean.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -11928,7 +12288,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1036.7,
    "protein": 29.9,
@@ -11969,7 +12329,10 @@
   "description": "Soft coconut cake with vanilla.",
   "description_bn": "নারকেল ও ভ্যানিলা দিয়ে তৈরি নরম কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-mango-cake",
@@ -12003,9 +12366,9 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Measure out Mango, Maida (Refined Flour), Sugar and Egg so everything is ready before you start.",
+   "Measure out Mango, Refined Flour, Sugar and Egg so everything is ready before you start.",
    "Melt Butter and Milk and mix into the bowl.",
-   "Mix Mango, Maida (Refined Flour), Sugar, Egg and Milk together in a large bowl until well combined.",
+   "Mix Mango, Refined Flour, Sugar, Egg and Milk together in a large bowl until well combined.",
    "Fold in Vanilla Bean.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -12023,7 +12386,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 830.6,
    "protein": 27.8,
@@ -12064,7 +12427,10 @@
   "description": "Soft mango cake with vanilla.",
   "description_bn": "আম ও ভ্যানিলা দিয়ে তৈরি নরম কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "camel-biryani-somalia",
@@ -12100,10 +12466,10 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and Cardamom and stir until fragrant.",
-   "Add Basmati Rice (General) and Tomato and stir to mix everything together.",
+   "Add Basmati Rice and Tomato and stir to mix everything together.",
    "Cover, lower the heat, and cook until the rice is tender.",
    "Stir in Lime and Capsicum near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -12122,7 +12488,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 846.4,
    "protein": 18.8,
@@ -12164,7 +12530,10 @@
   "description": "Fragrant biryani with camel meat, tomato and warm spices.",
   "description_bn": "উটের মাংস, টমেটো ও গরম মসলা দিয়ে রান্না করা সুগন্ধি বিরিয়ানি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "fish-suqaar-somalia",
@@ -12220,7 +12589,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 408.2,
    "protein": 51.2,
@@ -12261,7 +12630,10 @@
   "description": "Diced fish sauteed with onion, tomato and peppers, a Somali classic.",
   "description_bn": "পেঁয়াজ, টমেটো ও ক্যাপসিকাম দিয়ে ভাজা মাছের টুকরো, সোমালিয়ার প্রিয় খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "shrimp-suqaar-somalia",
@@ -12295,10 +12667,10 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Onion, Tomato, Capsicum and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Onion, Tomato, Capsicum and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Shrimp (Prawns), Tomato, Capsicum and Lime and stir to mix everything together.",
+   "Add Shrimp, Tomato, Capsicum and Lime and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Garlic near the end so it stays fresh.",
    "Sprinkle over Coriander Leaves and squeeze over Lime just before serving.",
@@ -12317,7 +12689,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 247.7,
    "protein": 34.7,
@@ -12358,7 +12730,10 @@
   "description": "Shrimp sauteed with onion, tomato and peppers.",
   "description_bn": "পেঁয়াজ, টমেটো ও ক্যাপসিকাম দিয়ে ভাজা চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "shakshuka-somalia",
@@ -12414,7 +12789,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 264.2,
    "protein": 17.4,
@@ -12455,7 +12830,10 @@
   "description": "Eggs poached in a spiced tomato and pepper sauce.",
   "description_bn": "মসলাদার টমেটো ও ক্যাপসিকামের সসে রান্না করা ডিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "cambaabuur-somalia",
@@ -12487,16 +12865,16 @@
    "দারুচিনি"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Sugar, Egg and Yeast — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Milk in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Sugar, Egg, Yeast and Milk and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Egg, Yeast and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cinnamon near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চিনি, ডিম ও ইস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ গরম করুন।",
    "ময়দা, চিনি, ডিম, ইস্ট ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -12507,7 +12885,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1003.9,
    "protein": 38.9,
@@ -12547,7 +12925,10 @@
   "description": "Sweet Somali pancake with milk, sugar and yeast.",
   "description_bn": "দুধ, চিনি ও ইস্ট দিয়ে বানানো মিষ্টি সোমালি প্যানকেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "vegetable-suqaar-somalia",
@@ -12603,7 +12984,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 261.7,
    "protein": 8.1,
@@ -12644,7 +13025,10 @@
   "description": "Diced vegetables sauteed with onion, tomato and herbs.",
   "description_bn": "পেঁয়াজ, টমেটো ও ভেষজ দিয়ে ভাজা সবজির টুকরো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "eggplant-suqaar-somalia",
@@ -12678,10 +13062,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Eggplant (Brinjal), Tomato and Capsicum and stir to mix everything together.",
+   "Add Eggplant, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lime near the end so it stays fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -12700,7 +13084,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 157.7,
    "protein": 6.0,
@@ -12741,7 +13125,10 @@
   "description": "Diced eggplant sauteed with tomato, onion and peppers.",
   "description_bn": "টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে ভাজা বেগুনের টুকরো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "okra-suqaar-somalia",
@@ -12797,7 +13184,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 153.2,
    "protein": 6.5,
@@ -12838,7 +13225,10 @@
   "description": "Diced okra sauteed with tomato, onion and peppers.",
   "description_bn": "টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে ভাজা ঢেঁড়সের টুকরো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "potato-suqaar-somalia",
@@ -12894,7 +13284,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 235.7,
    "protein": 7.5,
@@ -12935,7 +13325,10 @@
   "description": "Diced potato sauteed with tomato, onion and peppers.",
   "description_bn": "টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে ভাজা আলুর টুকরো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "camel-suqaar-somalia",
@@ -12991,7 +13384,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 124.2,
    "protein": 4.8,
@@ -13032,7 +13425,10 @@
   "description": "Diced camel meat sauteed with onion, tomato and peppers.",
   "description_bn": "পেঁয়াজ, টমেটো ও ক্যাপসিকাম দিয়ে ভাজা উটের মাংসের টুকরো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-grilled-snapper",
@@ -13068,7 +13464,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Snapper, Lemon and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Snapper and Lemon — cut them into even pieces so they cook at the same speed.",
    "Rub Snapper and Lemon all over with Garlic and Black Pepper.",
    "Brush the grill pan with Olive Oil and heat it over medium-high heat.",
    "Grill Snapper and Lemon until cooked through and lightly charred at the edges, turning once.",
@@ -13077,7 +13473,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "স্ন্যাপার মাছ, লেবু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্ন্যাপার মাছ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "স্ন্যাপার মাছ ও লেবু-এর গায়ে রসুন ও গোলমরিচ ভালো করে মাখুন।",
    "গ্রিল প্যানে জলপাই তেল মাখিয়ে মাঝারি-বেশি আঁচে গরম করুন।",
    "স্ন্যাপার মাছ ও লেবু গ্রিল করুন, একবার উল্টে, যতক্ষণ না ভালোভাবে রান্না হয় ও কিনারায় হালকা পোড়া দাগ পড়ে।",
@@ -13088,7 +13484,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 462.8,
    "protein": 44.9,
@@ -13130,7 +13526,10 @@
   "description": "Snapper grilled with lemon, garlic, olive oil and parsley.",
   "description_bn": "লেবু, রসুন, জলপাই তেল ও পার্সলে দিয়ে গ্রিল করা স্ন্যাপার মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-coconut-shrimp",
@@ -13164,17 +13563,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Coconut, Moida (Refined Flour) and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Coconut and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Black Pepper and stir until fragrant.",
-   "Add Shrimp (Prawns), Coconut, Moida (Refined Flour) and Egg and stir to mix everything together.",
+   "Add Shrimp, Coconut, Refined Flour and Egg and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lime and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিংড়ি, নারকেল, ময়দা ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, নারকেল ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "চিংড়ি, নারকেল, ময়দা ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13186,7 +13585,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1388.1,
    "protein": 67.9,
@@ -13227,7 +13626,10 @@
   "description": "Shrimp coated in coconut and flour, fried crisp and golden.",
   "description_bn": "নারকেল ও ময়দার প্রলেপ দিয়ে সোনালি করে ভাজা মুচমুচে চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-fish-cassava-stew",
@@ -13287,7 +13689,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 653.4,
    "protein": 60.7,
@@ -13330,7 +13732,10 @@
   "description": "Fish stewed with cassava, tomato, onion and peppers until tender.",
   "description_bn": "কাসাভা, টমেটো, পেঁয়াজ ও মরিচ দিয়ে নরম করে রান্না করা মাছের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-chicken-cassava-stew",
@@ -13390,7 +13795,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 563.9,
    "protein": 39.3,
@@ -13433,7 +13838,10 @@
   "description": "Chicken stewed with cassava, tomato, onion and peppers until tender.",
   "description_bn": "কাসাভা, টমেটো, পেঁয়াজ ও মরিচ দিয়ে নরম করে রান্না করা মুরগির মাংসের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-sweet-potato-peanut-stew",
@@ -13471,17 +13879,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Sweet Potato, Peanuts (China Badam), Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sweet Potato, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Sweet Potato, Peanuts (China Badam), Tomato and Capsicum and stir to mix everything together.",
+   "Add Sweet Potato, Peanuts, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and the stew has thickened a little.",
    "Stir in Spinach and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মিষ্টি আলু, চিনা বাদাম, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মিষ্টি আলু, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মিষ্টি আলু, চিনা বাদাম, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13493,7 +13901,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 444.5,
    "protein": 17.8,
@@ -13536,7 +13944,10 @@
   "description": "Sweet potato stewed in a rich peanut sauce with tomato, onion and peppers.",
   "description_bn": "টমেটো, পেঁয়াজ ও মরিচ দিয়ে ঘন বাদামের সসে রান্না করা মিষ্টি আলুর ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-avocado-salad",
@@ -13592,7 +14003,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 527.9,
    "protein": 7.4,
@@ -13634,7 +14045,10 @@
   "description": "Creamy avocado salad with tomato, onion, lemon and olive oil.",
   "description_bn": "টমেটো, পেঁয়াজ, লেবু ও জলপাই তেল দিয়ে মাখানো নরম অ্যাভোকাডো সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-cassava-fritters",
@@ -13690,7 +14104,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 488.5,
    "protein": 18.7,
@@ -13731,7 +14145,10 @@
   "description": "Crisp cassava fritters with onion, garlic and black pepper.",
   "description_bn": "পেঁয়াজ, রসুন ও গোলমরিচ দিয়ে তৈরি মুচমুচে কাসাভার ফ্রিটার্স।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-rice-and-peas",
@@ -13767,10 +14184,10 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Long-Grain White Rice, Black Beans (Cooked) and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Long-Grain White Rice, Black Beans and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Long-Grain White Rice, Black Beans (Cooked) and Coconut Milk and stir to mix everything together.",
+   "Add Long-Grain White Rice, Black Beans and Coconut Milk and stir to mix everything together.",
    "Cover, lower the heat, and cook until the rice is tender.",
    "Stir in Tomato and Capsicum near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -13789,7 +14206,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1331.9,
    "protein": 38.5,
@@ -13831,7 +14248,10 @@
   "description": "Rice and beans cooked in coconut milk with onion and garlic.",
   "description_bn": "পেঁয়াজ ও রসুন দিয়ে নারকেলের দুধে রান্না করা ভাত ও শিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-sorghum-porridge",
@@ -13865,16 +14285,16 @@
    "চিনা বাদাম"
   ],
   "steps_en": [
-   "Wash and prepare Sorghum (Jowar), Sugar, Banana and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Banana — cut them into even pieces so they cook at the same speed.",
    "Heat Milk in a large pot over medium heat.",
-   "Add Sorghum (Jowar), Sugar, Banana, Water and Milk and stir to mix everything together.",
+   "Add Sorghum, Sugar, Banana, Water and Milk and stir to mix everything together.",
    "Simmer gently, stirring now and then, until thick and creamy.",
-   "Stir in Vanilla Bean and Peanuts (China Badam) near the end so they stay fresh.",
+   "Stir in Vanilla Bean and Peanuts near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "জোয়ার, চিনি, কলা ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কলা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ গরম করুন।",
    "জোয়ার, চিনি, কলা, পানি ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "হালকা আঁচে সেদ্ধ করুন, মাঝে মাঝে নেড়ে, যতক্ষণ না ঘন ও মসৃণ হয়।",
@@ -13885,7 +14305,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1031.2,
    "protein": 33.2,
@@ -13926,7 +14346,10 @@
   "description": "Soft sorghum porridge with milk, sugar and banana, served warm.",
   "description_bn": "দুধ, চিনি ও কলা দিয়ে রান্না করা নরম জোয়ারের পোরিজ, গরম পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-almond-cake",
@@ -13962,9 +14385,9 @@
    "লেবু"
   ],
   "steps_en": [
-   "Measure out Almonds (Badam), Moida (Refined Flour), Sugar, Egg and Vanilla Bean so everything is ready before you start.",
+   "Measure out Almonds, Refined Flour, Sugar, Egg and Vanilla Bean so everything is ready before you start.",
    "Melt Butter and Cream and mix into the bowl.",
-   "Mix Almonds (Badam), Moida (Refined Flour), Sugar, Egg, Vanilla Bean and Cream together in a large bowl until well combined.",
+   "Mix Almonds, Refined Flour, Sugar, Egg, Vanilla Bean and Cream together in a large bowl until well combined.",
    "Fold in Cream and Lemon.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -13982,7 +14405,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1401.9,
    "protein": 42.0,
@@ -14024,7 +14447,10 @@
   "description": "Moist almond cake with butter and vanilla, baked golden and served in slices.",
   "description_bn": "মাখন ও ভ্যানিলা দিয়ে সোনালি করে বেক করা নরম বাদামের কেক, টুকরো করে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "cambaabur-somalia",
@@ -14060,10 +14486,10 @@
    "মাখন"
   ],
   "steps_en": [
-   "Get Moida (Refined Flour), Sugar and Yeast ready before you start.",
+   "Get Refined Flour, Sugar and Yeast ready before you start.",
    "Heat Milk, Ghee and Butter in a large pot over medium heat.",
    "Add Sesame Seeds and stir until fragrant.",
-   "Add Moida (Refined Flour), Sugar, Yeast and Milk and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Yeast and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cardamom and Butter near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -14082,7 +14508,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1166.4,
    "protein": 27.1,
@@ -14124,7 +14550,10 @@
   "description": "Cambaabur — sweet Somali flatbread sprinkled with sesame seeds, served at breakfast with spiced shaah.",
   "description_bn": "কাম্বাবুর — তিল ছিটানো মিষ্টি সোমালি রুটি, সকালে মশলাদার শাহের সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "buskut-somalia",
@@ -14160,17 +14589,17 @@
    "জায়ফল"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Sugar, Egg and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Milk in a large pot over medium heat.",
    "Add Cardamom and stir until fragrant.",
-   "Add Moida (Refined Flour), Sugar, Egg, Baking Powder and Milk and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Egg, Baking Powder and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Milk and Nutmeg near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চিনি, ডিম ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও দুধ গরম করুন।",
    "এলাচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, চিনি, ডিম, বেকিং পাউডার ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14182,7 +14611,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1109.6,
    "protein": 37.3,
@@ -14224,7 +14653,10 @@
   "description": "Buskut — crisp Somali cardamom biscuits baked for shaah, a favourite dunking biscuit with spiced tea.",
   "description_bn": "বুসকুত — শাহের জন্য বেক করা মচমচে সোমালি এলাচের বিস্কুট, মশলাদার চায়ে ডুবিয়ে খাওয়ার প্রিয় বিস্কুট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "isku-dhex-kar-somalia",
@@ -14264,7 +14696,7 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Polao Rice, Spaghetti, Chicken, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Polao Rice, Chicken, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Ghee in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Xawaash Spice and stir until fragrant.",
    "Add Polao Rice, Spaghetti, Chicken and Tomato and stir to mix everything together.",
@@ -14274,7 +14706,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "পোলাও চাল, স্প্যাগেটি, মুরগি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পোলাও চাল, মুরগি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ঘি গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর জাওয়াশ মসলা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "পোলাও চাল, স্প্যাগেটি, মুরগি ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14286,7 +14718,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1799.4,
    "protein": 94.4,
@@ -14330,7 +14762,10 @@
   "description": "Isku dhex kar — Somali mixed plate of spiced rice and pasta with chicken suugo, often served with a banana on the side.",
   "description_bn": "ইসকু ধেহ কার — মশলাদার ভাত ও পাস্তার সঙ্গে মুরগির সুগো, পাশে কলাসহ পরিবেশন করা সোমালি মিশ্র প্লেট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-beef-banana-stew",
@@ -14390,7 +14825,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 731.7,
    "protein": 58.9,
@@ -14433,7 +14868,10 @@
   "description": "Beef stew with ripe banana, tomato and xawaash spice, a Somali home dish.",
   "description_bn": "পাকা কলা, টমেটো ও শাওয়াশ মশলা দিয়ে গরুর মাংসের ঝোল, সোমালির ঘরোয়া খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-chicken-potato-suqaar",
@@ -14493,7 +14931,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 589.9,
    "protein": 70.8,
@@ -14536,7 +14974,10 @@
   "description": "Chicken and potato suqaar with tomato, onion and xawaash spice.",
   "description_bn": "টমেটো, পেঁয়াজ ও শাওয়াশ মশলা দিয়ে মুরগি ও আলুর সুকার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-fish-banana-rice",
@@ -14596,7 +15037,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1188.7,
    "protein": 71.8,
@@ -14639,7 +15080,10 @@
   "description": "Fish and banana rice with tomato, onion and xawaash spice.",
   "description_bn": "টমেটো, পেঁয়াজ ও শাওয়াশ মশলা দিয়ে মাছ ও কলার ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-goat-vegetable-stew",
@@ -14699,7 +15143,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 580.2,
    "protein": 63.5,
@@ -14742,7 +15186,10 @@
   "description": "Goat and vegetable stew with carrot, peppers and xawaash spice.",
   "description_bn": "গাজর, মরিচ ও শাওয়াশ মশলা দিয়ে ছাগল ও সবজির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-lentil-spinach-soup",
@@ -14802,7 +15249,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 689.4,
    "protein": 45.4,
@@ -14845,7 +15292,10 @@
   "description": "Lentil and spinach soup with tomato, cumin and lemon.",
   "description_bn": "টমেটো, জিরা ও লেবু দিয়ে মসুর ডাল ও পালং শাকের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-mango-avocado-salad",
@@ -14901,7 +15351,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 611.6,
    "protein": 8.3,
@@ -14943,7 +15393,10 @@
   "description": "Mango and avocado salad with onion, lemon and coriander.",
   "description_bn": "পেঁয়াজ, লেবু ও ধনেপাতা দিয়ে আম ও অ্যাভোকাডোর সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-sweet-potato-coconut-stew",
@@ -15001,7 +15454,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 768.2,
    "protein": 11.2,
@@ -15043,7 +15496,10 @@
   "description": "Sweet potato and coconut stew with tomato and onion.",
   "description_bn": "টমেটো ও পেঁয়াজ দিয়ে মিষ্টি আলু ও নারকেলের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-chicken-suqaar-with-potatoes",
@@ -15103,7 +15559,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 420.7,
    "protein": 41.5,
@@ -15146,7 +15602,10 @@
   "description": "Diced chicken and potato sautéed with tomato, onion and pepper.",
   "description_bn": "টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে কাটা মুরগি ও আলু ভাজা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-fish-and-plantain-rice",
@@ -15206,7 +15665,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1291.2,
    "protein": 72.7,
@@ -15249,7 +15708,10 @@
   "description": "Fish and plantain rice with tomato and onion.",
   "description_bn": "টমেটো ও পেঁয়াজ দিয়ে মাছ ও কলার ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-goat-and-potato-stew",
@@ -15309,7 +15771,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 526.7,
    "protein": 61.8,
@@ -15352,7 +15814,10 @@
   "description": "Goat and potato stewed in tomato with onion and pepper.",
   "description_bn": "টমেটোতে ছাগলের মাংস ও আলু পেঁয়াজ ও ক্যাপসিকাম দিয়ে রান্না।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-lentil-and-potato-soup",
@@ -15412,7 +15877,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 771.7,
    "protein": 44.6,
@@ -15455,7 +15920,10 @@
   "description": "Lentil and potato soup with tomato, onion and ginger.",
   "description_bn": "টমেটো, পেঁয়াজ ও আদা দিয়ে ডাল ও আলুর স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-banana-and-coconut-rice",
@@ -15491,7 +15959,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Banana, Long-Grain White Rice, Sugar and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Banana, Long-Grain White Rice and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
    "Add Banana, Long-Grain White Rice, Sugar and Coconut Milk and stir to mix everything together.",
@@ -15501,7 +15969,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কলা, লম্বা দানার সাদা চাল, চিনি ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কলা, লম্বা দানার সাদা চাল ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "কলা, লম্বা দানার সাদা চাল, চিনি ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15513,7 +15981,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1149.9,
    "protein": 19.3,
@@ -15555,7 +16023,10 @@
   "description": "Banana and coconut rice, lightly sweet with onion.",
   "description_bn": "কলা ও নারকেলের ভাত, হালকা মিষ্টি ও পেঁয়াজ দিয়ে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-sweet-potato-and-coconut-curry",
@@ -15615,7 +16086,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 484.2,
    "protein": 9.5,
@@ -15658,7 +16129,10 @@
   "description": "Sweet potato curry in coconut milk with tomato and onion.",
   "description_bn": "নারকেলের দুধে মিষ্টি আলুর কারি, টমেটো ও পেঁয়াজ দিয়ে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-mango-and-banana-salad",
@@ -15714,7 +16188,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 486.3,
    "protein": 7.3,
@@ -15757,7 +16231,10 @@
   "description": "Mango and banana salad with tomato, onion and lime.",
   "description_bn": "আম ও কলার সালাদ, টমেটো, পেঁয়াজ ও লেবু দিয়ে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-beef-and-vegetable-suqaar",
@@ -15817,7 +16294,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 666.2,
    "protein": 57.7,
@@ -15860,7 +16337,10 @@
   "description": "Diced beef and vegetables sautéed with tomato and onion.",
   "description_bn": "টমেটো ও পেঁয়াজ দিয়ে কাটা গরুর মাংস ও সবজি ভাজা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-chicken-and-banana-stew",
@@ -15920,7 +16400,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 544.2,
    "protein": 67.9,
@@ -15963,7 +16443,10 @@
   "description": "Chicken and banana stewed in tomato with onion and pepper.",
   "description_bn": "টমেটোতে মুরগি ও কলা পেঁয়াজ ও ক্যাপসিকাম দিয়ে রান্না।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  },
  {
   "id": "somali-fish-and-vegetable-curry",
@@ -16023,7 +16506,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 649.2,
    "protein": 59.8,
@@ -16066,6 +16549,9 @@
   "description": "Fish and vegetable curry in coconut milk with tomato and onion.",
   "description_bn": "নারকেলের দুধে মাছ ও সবজির কারি, টমেটো ও পেঁয়াজ দিয়ে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Somalia"
+  ]
  }
 ]
