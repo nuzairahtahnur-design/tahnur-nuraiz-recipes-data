@@ -1,5 +1,128 @@
 [
  {
+  "id": "latin-america-arroz-con-pollo",
+  "slug": "latin-america-arroz-con-pollo",
+  "game_id": "latin-america-arroz-con-pollo",
+  "title_en": "Latin American Arroz con Pollo Recipe",
+  "title_bn": "লাতিন আমেরিকা আরোস কন পোয়ো রেসিপি",
+  "country": "Peru",
+  "country_slug": "peru",
+  "category": "Rice & Biryani",
+  "servings": 4,
+  "source": "both",
+  "has_blog": true,
+  "has_game": true,
+  "ingredients_en": [
+   "300 g Atap Rice",
+   "500 g Chicken",
+   "300 g, sliced Capsicum",
+   "2 medium, finely chopped (200 g) Onion",
+   "2 medium, chopped (200 g) Tomato",
+   "150 g Green Peas (optional)",
+   "a good pinch Saffron (optional)",
+   "50 g Olives (Zaytun) (optional)",
+   "Cooking oil 3 tablespoons (45 ml)",
+   "Salt to taste",
+   "Water as needed"
+  ],
+  "ingredients_bn": [
+   "৩০০ গ্রাম আতপ চাল",
+   "৫০০ গ্রাম মুরগি",
+   "৩০০ গ্রাম, কাটা ক্যাপসিকাম",
+   "২টি মাঝারি, মিহি কুচি করা (২০০ গ্রাম) পেঁয়াজ",
+   "২টি মাঝারি, কুচি করা (২০০ গ্রাম) টমেটো",
+   "১৫০ গ্রাম সবুজ মটর (ঐচ্ছিক)",
+   "এক চিমটি জাফরান (ঐচ্ছিক)",
+   "৫০ গ্রাম অলিভ / জয়তুন (ঐচ্ছিক)",
+   "রান্নার তেল ৩ টেবিল চামচ (৪৫ মিলি)",
+   "লবণ স্বাদমতো",
+   "পানি প্রয়োজনমতো"
+  ],
+  "steps_en": [
+   "Wash your hands and lay out every ingredient for Arroz con Pollo, with a large pot or wide pan, a lid, a chopping board and a measuring cup ready.",
+   "Rinse the rice in a bowl of cold water 3 times, swirling with your hand, until the water runs almost clear, then drain it well and set it aside.",
+   "Prepare the chicken: wash it well under cold water and, if it is meat or a vegetable, cut it into even pieces and pat it dry, so it cooks evenly and does not make the rice soggy.",
+   "Heat 3 tablespoons of oil or ghee in the pot over medium heat for 2 minutes, then fry the whole spices for 30 seconds until they crackle and smell warm.",
+   "Add the chopped onion and cook for 5 minutes on medium heat until soft and golden, then stir in the ginger and garlic for 1 minute until fragrant.",
+   "Add the chicken (500 g) and any vegetables and cook for 5 minutes, stirring gently, until fragrant and the pieces look lightly coated in oil.",
+   "Add the drained rice and stir gently for 2 minutes so every grain is coated in oil and smells nutty; do not stir hard or the grains will break.",
+   "Pour in hot water, using about 1.5 cups of water for every 1 cup of rice, add salt, and stir once only from the bottom.",
+   "Bring it to a strong boil on high heat for 2 minutes, then turn the heat to the lowest setting, cover tightly and cook for 20 minutes without lifting the lid.",
+   "Turn off the heat and leave the pot covered for 10 more minutes; this resting step is what makes the rice fluffy instead of sticky.",
+   "Fluff the rice gently with a fork, never a spoon that mashes it, and check that the chicken is fully cooked and tender.",
+   "Serve hot, garnished as you like. Safety note: the steam under the lid is very hot, so lift the lid away from your face. Leftovers keep 2 days in the fridge."
+  ],
+  "steps_bn": [
+   "Arroz con Pollo রান্নার জন্য সব উপকরণ সাজিয়ে নিন, সাথে বড় হাঁড়ি বা চওড়া প্যান, ঢাকনা, কাটিং বোর্ড ও মাপার কাপ রাখুন৤",
+   "চাল ঠান্ডা পানিতে ৩ বার ধুয়ে নিন, হাত দিয়ে নেড়ে পানি প্রায় পরিষ্কার হলে ছেঁকে রাখুন৤",
+   "মুরগি ভালো করে ধুয়ে প্রস্তুত করুন; মাংস বা সবজি হলে সমান টুকরো করে কাটুন ও মুছে শুকিয়ে নিন, যাতে সমানভাবে সেদ্ধ হয় ও ভাত ভেজা না হয়৤",
+   "হাঁড়িতে ৩ টেবিল চামচ তেল বা ঘি মাঝারি আঁচে ২ মিনিট গরম করে আস্ত মসলা ৩০ সেকেন্ড ভাজুন, ফুটতে শুরু করলে ও সুগন্ধ উঠলেই হবে৤",
+   "কুচি করা পেঁয়াজ দিয়ে মাঝারি আঁচে ৫ মিনিট ভাজুন যতক্ষণ না নরম ও সোনালি হয়, তারপর আদা ও রসুন দিয়ে ১ মিনিট নাড়ুন৤",
+   "মুরগি (500 গ্রাম) ও সবজি দিয়ে ৫ মিনিট হালকা নেড়ে রান্না করুন, যতক্ষণ না সুগন্ধ আসে ও টুকরোগুলো তেলে হালকা মাখা দেখায়৤",
+   "ছেঁকে রাখা চাল দিয়ে ২ মিনিট হালকা নাড়ুন যাতে প্রতিটি দানা তেলে মাখা হয় ও বাদামের মতো গন্ধ আসে; জোরে নাড়বেন না, দানা ভেঙে যাবে৤",
+   "গরম পানি দিন, প্রতি ১ কাপ চালের জন্য প্রায় ১.৫ কাপ পানি, লবণ দিয়ে তলা থেকে একবার মাত্র নাড়ুন৤",
+   "বেশি আঁচে ২ মিনিট জোরে ফুটতে দিন, তারপর আঁচ একদম কমিয়ে শক্ত করে ঢেকে ২০ মিনিট রান্না করুন, ঢাকনা তুলবেন না৤",
+   "আঁচ বন্ধ করে ঢাকনা দেওয়া অবস্থায় আরও ১০ মিনিট রাখুন; এই বিশ্রামেই ভাত ঝরঝরে হয়৤",
+   "কাঁটাচামচ দিয়ে হালকা করে ভাত ঝরঝরে করুন, চামচ দিয়ে চাপবেন না, আর দেখুন মুরগি পুরো সেদ্ধ ও নরম হয়েছে কি না৤",
+   "গরম গরম পরিবেশন করুন৤ সতর্কতা: ঢাকনার নিচের ভাপ খুব গরম, মুখ থেকে দূরে সরিয়ে ঢাকনা তুলুন৤ ফ্রিজে ২ দিন ভালো থাকে৤"
+  ],
+  "photos": [
+   "/img/recipes/arroz-con-pollo-1.webp",
+   "/img/recipes/arroz-con-pollo-2.webp"
+  ],
+  "video_url": "",
+  "credit": "",
+  "author_name": "Tahnur Nuraiz",
+  "nutrition": {
+   "kcal": 1138,
+   "protein": 79,
+   "carbs": 174,
+   "fat": 9,
+   "fiber_g": 18.2,
+   "sugar_g": 15.2,
+   "sodium_mg": 853,
+   "saturated_fat_g": 6.2,
+   "vitamin_a_mcg": 214.8,
+   "vitamin_c_mg": 63.2,
+   "vitamin_d_mcg": 0.8,
+   "vitamin_e_mg": 5.9,
+   "vitamin_k_mcg": 185.2,
+   "vitamin_b1_mg": 1.1,
+   "vitamin_b6_mg": 2.2,
+   "vitamin_b12_mcg": 1.0,
+   "folate_mcg": 460.3,
+   "iron_mg": 10.6,
+   "calcium_mg": 239.6,
+   "potassium_mg": 2415.6,
+   "magnesium_mg": 249.3,
+   "zinc_mg": 7.2
+  },
+  "nutrition_estimated": false,
+  "nutrition_full_estimated": true,
+  "core": [
+   "atap",
+   "murgi",
+   "capsicum",
+   "piyaj",
+   "tomato",
+   "green-peas",
+   "good-pinch-saffron",
+   "olives"
+  ],
+  "optional": [
+   "cooking-oil",
+   "lobon-chikon",
+   "pani"
+  ],
+  "description": "Latin American Arroz con Pollo is a Rice & Biryani dish from Peru.",
+  "description_bn": "লাতিন আমেরিকা আরোস কন পোয়ো রেসিপি — Peru এর একটি Rice & Biryani খাবার।",
+  "unmatched_ingredients": [],
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "blog"
+ },
+ {
   "id": "pescado-a-lo-macho",
   "slug": "pescado-a-lo-macho",
   "game_id": "pescado-a-lo-macho",
@@ -112,7 +235,11 @@
    "lemon"
   ],
   "description": "Pescado a lo Macho — Peruvian fish in spicy seafood sauce with shrimp, tomato and chilli.",
-  "description_bn": "পেসকাদো আ লো মাচো — চিংড়ি, টমেটো ও মরিচের ঝোলে রান্না করা পেরুর মাছ।"
+  "description_bn": "পেসকাদো আ লো মাচো — চিংড়ি, টমেটো ও মরিচের ঝোলে রান্না করা পেরুর মাছ।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "causa-de-pollo",
@@ -225,7 +352,11 @@
    "tomato"
   ],
   "description": "Causa de Pollo — Peruvian layered potato terrine with chicken, lime and chilli.",
-  "description_bn": "কাউসা দে পোইয়ো — মুরগি, লেবু ও মরিচ দিয়ে স্তরে স্তরে সাজানো পেরুর আলুর পদ।"
+  "description_bn": "কাউসা দে পোইয়ো — মুরগি, লেবু ও মরিচ দিয়ে স্তরে স্তরে সাজানো পেরুর আলুর পদ।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "olluquito-con-charqui",
@@ -343,7 +474,11 @@
    "white-rice-long-grain"
   ],
   "description": "Olluquito con Charqui — Peruvian olluco tuber stew with dried beef, chilli and tomato.",
-  "description_bn": "ওইয়ুকিতো কন চারকি — শুকনো গরুর মাংস, মরিচ ও টমেটো দিয়ে রান্না করা পেরুর ওইয়ুকো আলুর ঝোল।"
+  "description_bn": "ওইয়ুকিতো কন চারকি — শুকনো গরুর মাংস, মরিচ ও টমেটো দিয়ে রান্না করা পেরুর ওইয়ুকো আলুর ঝোল।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-tapado",
@@ -458,7 +593,11 @@
    "dim"
   ],
   "description": "Arroz Tapado — Peruvian minced beef and rice moulded in layers with potato and tomato.",
-  "description_bn": "আরোস তাপাদো — কিমা, ভাত, আলু ও টমেটো স্তরে স্তরে সাজিয়ে তৈরি পেরুর পদ।"
+  "description_bn": "আরোস তাপাদো — কিমা, ভাত, আলু ও টমেটো স্তরে স্তরে সাজিয়ে তৈরি পেরুর পদ।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "seco-de-res",
@@ -573,7 +712,11 @@
    "alu"
   ],
   "description": "Seco de Res — Peruvian beef braised in coriander sauce with onion and tomato.",
-  "description_bn": "সেকো দে রেস — ধনেপাতার সসে পেঁয়াজ ও টমেটো দিয়ে রান্না করা পেরুর গরুর মাংস।"
+  "description_bn": "সেকো দে রেস — ধনেপাতার সসে পেঁয়াজ ও টমেটো দিয়ে রান্না করা পেরুর গরুর মাংস।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chupe-de-pollo-peru",
@@ -688,7 +831,11 @@
    "dim"
   ],
   "description": "Chupe de Pollo — Peruvian chicken chowder with potato, corn, milk and cheese.",
-  "description_bn": "চুপে দে পোইয়ো — আলু, ভুট্টা, দুধ ও পনির দিয়ে তৈরি পেরুর মুরগির ঘন স্যুপ।"
+  "description_bn": "চুপে দে পোইয়ো — আলু, ভুট্টা, দুধ ও পনির দিয়ে তৈরি পেরুর মুরগির ঘন স্যুপ।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "caldo-de-cabeza",
@@ -801,7 +948,11 @@
    "capsicum"
   ],
   "description": "Caldo de Cabeza — Peruvian beef soup with potato and onion, a hearty Andean broth.",
-  "description_bn": "কালদো দে কাবেসা — আলু ও পেঁয়াজ দিয়ে রান্না করা পেরুর গরুর মাংসের স্যুপ।"
+  "description_bn": "কালদো দে কাবেসা — আলু ও পেঁয়াজ দিয়ে রান্না করা পেরুর গরুর মাংসের স্যুপ।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "estofado-de-pollo",
@@ -916,7 +1067,11 @@
    "dhonepata"
   ],
   "description": "Estofado de Pollo — Peruvian chicken stew with potato, carrot and tomato, slow and comforting.",
-  "description_bn": "এস্তোফাদো দে পোইয়ো — আলু, গাজর ও টমেটো দিয়ে ধীরে রান্না করা পেরুর মুরগির ঝোল।"
+  "description_bn": "এস্তোফাদো দে পোইয়ো — আলু, গাজর ও টমেটো দিয়ে ধীরে রান্না করা পেরুর মুরগির ঝোল।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ajiaco-de-papas",
@@ -1034,7 +1189,11 @@
    "dim"
   ],
   "description": "Ajiaco de Papas — Peruvian potato stew in creamy chilli sauce with cheese and milk.",
-  "description_bn": "আহিয়াকো দে পাপাস — পনির ও দুধের ঝোলে মরিচ দিয়ে রান্না করা পেরুর আলুর ঝোল।"
+  "description_bn": "আহিয়াকো দে পাপাস — পনির ও দুধের ঝোলে মরিচ দিয়ে রান্না করা পেরুর আলুর ঝোল।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ceviche-de-conchas-negras",
@@ -1142,7 +1301,11 @@
    "sweet-potato"
   ],
   "description": "Ceviche de Conchas Negras — Peruvian black clam ceviche cured in lime with onion and chilli.",
-  "description_bn": "সেভিচে দে কনচাস নেগ্রাস — লেবু, পেঁয়াজ ও মরিচে মাখানো পেরুর কালো ঝিনুকের সেভিচে।"
+  "description_bn": "সেভিচে দে কনচাস নেগ্রাস — লেবু, পেঁয়াজ ও মরিচে মাখানো পেরুর কালো ঝিনুকের সেভিচে।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "humitas-peruanas",
@@ -1259,7 +1422,11 @@
    "nutmeg"
   ],
   "description": "Humitas Peruanas — Peruvian steamed fresh corn cakes with butter and milk.",
-  "description_bn": "উমিতাস পেরুয়ানাস — মাখন ও দুধ দিয়ে তৈরি পেরুর ভাপে রান্না করা তাজা ভুট্টার কেক।"
+  "description_bn": "উমিতাস পেরুয়ানাস — মাখন ও দুধ দিয়ে তৈরি পেরুর ভাপে রান্না করা তাজা ভুট্টার কেক।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tamal-peruano",
@@ -1385,7 +1552,11 @@
    "parsley"
   ],
   "description": "Tamal Peruano — Peruvian steamed cornmeal parcel filled with chicken, egg and olives.",
-  "description_bn": "তামাল পেরুয়ানো — মুরগি, ডিম ও জলপাইয়ের পুর ভরা পেরুর ভাপে রান্না করা ভুট্টার প্যাকেট।"
+  "description_bn": "তামাল পেরুয়ানো — মুরগি, ডিম ও জলপাইয়ের পুর ভরা পেরুর ভাপে রান্না করা ভুট্টার প্যাকেট।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chupe-de-quinua-peru",
@@ -1503,7 +1674,11 @@
    "lemon"
   ],
   "description": "Chupe de Quinua — Peruvian creamy quinoa soup with potato, milk and cheese.",
-  "description_bn": "চুপে দে কিনুয়া — আলু, দুধ ও পনির দিয়ে তৈরি পেরুর ক্রিমযুক্ত কিনুয়ার স্যুপ।"
+  "description_bn": "চুপে দে কিনুয়া — আলু, দুধ ও পনির দিয়ে তৈরি পেরুর ক্রিমযুক্ত কিনুয়ার স্যুপ।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "aguadito-de-pollo-peru",
@@ -1621,7 +1796,11 @@
    "parsley"
   ],
   "description": "Aguadito de Pollo — Peruvian green chicken and rice soup with pepper and coriander leaves.",
-  "description_bn": "আগুয়াদিতো দে পোলো — ক্যাপসিকাম ও ধনেপাতা দিয়ে তৈরি পেরুর সবুজ মুরগি ও ভাতের স্যুপ।"
+  "description_bn": "আগুয়াদিতো দে পোলো — ক্যাপসিকাম ও ধনেপাতা দিয়ে তৈরি পেরুর সবুজ মুরগি ও ভাতের স্যুপ।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "seco-de-chabelo-peru",
@@ -1739,7 +1918,11 @@
    "dhonepata"
   ],
   "description": "Seco de Chabelo — Peruvian beef stew with mashed plantain, onion and tomato.",
-  "description_bn": "সেকো দে চাবেলো — মাখানো কলা, পেঁয়াজ ও টমেটো দিয়ে তৈরি পেরুর গরুর মাংসের ঝোল।"
+  "description_bn": "সেকো দে চাবেলো — মাখানো কলা, পেঁয়াজ ও টমেটো দিয়ে তৈরি পেরুর গরুর মাংসের ঝোল।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pescado-a-la-chorrillana-peru",
@@ -1857,7 +2040,11 @@
    "ada"
   ],
   "description": "Pescado a la Chorrillana — Peruvian fish topped with sauteed onion, tomato and pepper.",
-  "description_bn": "পেসকাদো আ লা চোর্রিয়ানা — ভাজা পেঁয়াজ, টমেটো ও ক্যাপসিকাম দিয়ে পরিবেশিত পেরুর মাছ।"
+  "description_bn": "পেসকাদো আ লা চোর্রিয়ানা — ভাজা পেঁয়াজ, টমেটো ও ক্যাপসিকাম দিয়ে পরিবেশিত পেরুর মাছ।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "quinua-guiso-peru",
@@ -1975,7 +2162,11 @@
    "dhonepata"
   ],
   "description": "Quinua Guiso — Peruvian quinoa stew with potato, tomato and pepper.",
-  "description_bn": "কিনুয়া গুইসো — আলু, টমেটো ও ক্যাপসিকাম দিয়ে তৈরি পেরুর কিনুয়ার ঝোল।"
+  "description_bn": "কিনুয়া গুইসো — আলু, টমেটো ও ক্যাপসিকাম দিয়ে তৈরি পেরুর কিনুয়ার ঝোল।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-almejas-peru",
@@ -2095,7 +2286,11 @@
    "celery"
   ],
   "description": "Sopa de Almejas — Peruvian clam soup with rice, tomato and lemon.",
-  "description_bn": "সোপা দে আলমেহাস — ভাত, টমেটো ও লেবু দিয়ে তৈরি পেরুর ঝিনুকের স্যুপ।"
+  "description_bn": "সোপা দে আলমেহাস — ভাত, টমেটো ও লেবু দিয়ে তৈরি পেরুর ঝিনুকের স্যুপ।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tallarin-saltado-peru",
@@ -2213,7 +2408,11 @@
    "ada"
   ],
   "description": "Tallarin Saltado — Peruvian stir-fried noodles with beef, onion and tomato.",
-  "description_bn": "তায়ারিন সালতাদো — গরুর মাংস, পেঁয়াজ ও টমেটো দিয়ে ভাজা পেরুর নুডলস।"
+  "description_bn": "তায়ারিন সালতাদো — গরুর মাংস, পেঁয়াজ ও টমেটো দিয়ে ভাজা পেরুর নুডলস।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "causa-de-atun-peru",
@@ -2335,7 +2534,11 @@
    "parsley"
   ],
   "description": "Causa de Atun — Peruvian layered potato cake with tuna, lime and avocado.",
-  "description_bn": "কাউসা দে আতুন — টুনা, লেবু ও অ্যাভোকাডো দিয়ে স্তরে সাজানো পেরুর আলুর কেক।"
+  "description_bn": "কাউসা দে আতুন — টুনা, লেবু ও অ্যাভোকাডো দিয়ে স্তরে সাজানো পেরুর আলুর কেক।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "emoliente",
@@ -2362,14 +2565,14 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "যব - 100 g",
-   "তিসি (ফ্ল্যাক্সসিড) - ২ টেবিল চামচ (30 g)",
+   "যব - 100 গ্রাম",
+   "তিসি (ফ্ল্যাক্সসিড) - ২ টেবিল চামচ (30 গ্রাম)",
    "লেবু - ১টি লেবু",
-   "ক্যাস্টার সুগার - ৪ টেবিল চামচ (60 g)",
-   "আনারস - 200 g",
-   "আদা - ১ টেবিল চামচ, কুচানো (10 g)",
-   "মধু - ২ টেবিল চামচ (30 g) (ঐচ্ছিক)",
-   "গোলাপ জল - ১ টেবিল চামচ (15 ml) (ঐচ্ছিক)",
+   "ক্যাস্টার সুগার - ৪ টেবিল চামচ (60 গ্রাম)",
+   "আনারস - 200 গ্রাম",
+   "আদা - ১ টেবিল চামচ, কুচানো (10 গ্রাম)",
+   "মধু - ২ টেবিল চামচ (30 গ্রাম) (ঐচ্ছিক)",
+   "গোলাপ জল - ১ টেবিল চামচ (15 মিলি) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -2439,7 +2642,11 @@
    "rose-water"
   ],
   "description": "A warm herbal drink of barley and flaxseed with lemon, sold from street carts in Lima.",
-  "description_bn": "যব ও তিসির ভেষজ পানীয় লেবুসহ, লিমার রাস্তার গাড়িতে বিক্রি হয়।"
+  "description_bn": "যব ও তিসির ভেষজ পানীয় লেবুসহ, লিমার রাস্তার গাড়িতে বিক্রি হয়।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turron-de-dona-pepa",
@@ -2467,15 +2674,15 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
-   "ক্যাস্টার সুগার - 100 g",
-   "মধু - ২ টেবিল চামচ (30 g)",
-   "মাখন - 30 g",
-   "তিল - ১ টেবিল চামচ (10 g)",
+   "ময়দা - 300 গ্রাম",
+   "ক্যাস্টার সুগার - 100 গ্রাম",
+   "মধু - ২ টেবিল চামচ (30 গ্রাম)",
+   "মাখন - 30 গ্রাম",
+   "তিল - ১ টেবিল চামচ (10 গ্রাম)",
    "ডিম - ৪টি ডিম",
-   "মৌরি বীজ (অ্যানিস) - ২ চা চামচ (10 g)",
+   "মৌরি বীজ (অ্যানিস) - ২ চা চামচ (10 গ্রাম)",
    "লেবু - ১টি লেবু (ঐচ্ছিক)",
-   "পেস্তা বাদাম - 50 g (ঐচ্ছিক)",
+   "পেস্তা বাদাম - 50 গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -2550,7 +2757,11 @@
    "pistachio"
   ],
   "description": "Layered anise cookie bars glazed with syrup and sprinkles, the sweet of the October processions.",
-  "description_bn": "মৌরি কুকির স্তর সিরা ও ছিটিয়ে সাজানো, অক্টোবরের শোভাযাত্রার মিষ্টি।"
+  "description_bn": "মৌরি কুকির স্তর সিরা ও ছিটিয়ে সাজানো, অক্টোবরের শোভাযাত্রার মিষ্টি।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "inchicapi",
@@ -2579,17 +2790,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g",
-   "চিনা বাদাম - 100 g",
-   "কাসাভা - 300 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ৪ কোয়া (12 g)",
-   "আদা - ১ টেবিল চামচ, কুচানো (10 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "সবুজ মটর - 300 g (ঐচ্ছিক)",
-   "ভুট্টা - 300 g (ঐচ্ছিক)",
+   "মুরগি - 500 গ্রাম",
+   "চিনা বাদাম - 100 গ্রাম",
+   "কাসাভা - 300 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ৪ কোয়া (12 গ্রাম)",
+   "আদা - ১ টেবিল চামচ, কুচানো (10 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "সবুজ মটর - 300 গ্রাম (ঐচ্ছিক)",
+   "ভুট্টা - 300 গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash and peel the vegetables and cut them into even pieces about 2 cm across so they cook at the same speed. Cut the chicken into even pieces too, and wash your hands after handling raw meat or fish.",
@@ -2663,7 +2874,11 @@
    "corn"
   ],
   "description": "Amazonian chicken soup thickened with ground peanuts and cassava, nutty and comforting.",
-  "description_bn": "আমাজনের মুরগির ঝোল চিনাবাদাম ও কাসাভায় ঘন করা, বাদামের স্বাদে আরামদায়ক।"
+  "description_bn": "আমাজনের মুরগির ঝোল চিনাবাদাম ও কাসাভায় ঘন করা, বাদামের স্বাদে আরামদায়ক।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tequenos-peru",
@@ -2689,14 +2904,14 @@
    "Caster Sugar - 50 g (optional)"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
-   "মোজারেলা - 200 g",
+   "ময়দা - 300 গ্রাম",
+   "মোজারেলা - 200 গ্রাম",
    "ডিম - ১টি ডিম, ফেটানো",
-   "মাখন - 30 g",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
-   "সূর্যমুখী তেল - ৩ টেবিল চামচ (45 ml)",
-   "দুধ - 250 ml (ঐচ্ছিক)",
-   "ক্যাস্টার সুগার - 50 g (ঐচ্ছিক)"
+   "মাখন - 30 গ্রাম",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
+   "সূর্যমুখী তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "দুধ - 250 মিলি (ঐচ্ছিক)",
+   "ক্যাস্টার সুগার - 50 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Prepare the filling or main mixture first: chop, grate or mash the moida and mix it with the onion, garlic, herbs and spices. Taste and adjust the salt before you shape anything.",
@@ -2772,7 +2987,11 @@
    "caster-sugar"
   ],
   "description": "Cheese wrapped in dough and fried golden, a beloved snack at Peruvian gatherings.",
-  "description_bn": "পনির ময়দায় মুড়িয়ে সোনালি করে ভাজা, পেরুর আড্ডার প্রিয় নাশতা।"
+  "description_bn": "পনির ময়দায় মুড়িয়ে সোনালি করে ভাজা, পেরুর আড্ডার প্রিয় নাশতা।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicharron-de-pollo-peru",
@@ -2801,17 +3020,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g",
-   "ময়দা - 100 g",
+   "মুরগি - 500 গ্রাম",
+   "ময়দা - 100 গ্রাম",
    "ডিম - ৪টি ডিম",
-   "রসুন - ৪ কোয়া (12 g)",
+   "রসুন - ৪ কোয়া (12 গ্রাম)",
    "লেবু - ১টি লেবু",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "সূর্যমুখী তেল - ৫০০ ml, গভীর ভাজার জন্য",
-   "শোইউ - ২ টেবিল চামচ (30 ml) (ঐচ্ছিক)",
-   "আদা - ১ টেবিল চামচ, কুচানো (10 g) (ঐচ্ছিক)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "সূর্যমুখী তেল - ৫০০ মিলি, গভীর ভাজার জন্য",
+   "শোইউ - ২ টেবিল চামচ (30 মিলি) (ঐচ্ছিক)",
+   "আদা - ১ টেবিল চামচ, কুচানো (10 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the chicken into even pieces about 4 cm across and pat them dry with a clean cloth or paper towel. Dry pieces brown far better than wet ones, and even pieces cook at the same speed. Wash your hands after touching raw meat.",
@@ -2888,7 +3107,11 @@
    "ada"
   ],
   "description": "Marinated chicken pieces coated and fried until shatteringly crisp, with lemon and salsa criolla.",
-  "description_bn": "মশলা মাখানো মুরগির টুকরো মচমচে করে ভাজা, লেবু ও সালসা ক্রিওলাসহ।"
+  "description_bn": "মশলা মাখানো মুরগির টুকরো মচমচে করে ভাজা, লেবু ও সালসা ক্রিওলাসহ।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "saltado-de-pollo",
@@ -2918,18 +3141,18 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g",
-   "আলু - 300 g",
-   "শোইউ - ২ টেবিল চামচ (30 ml)",
-   "ভিনেগার - ১ টেবিল চামচ (15 ml)",
-   "রসুন - ৪ কোয়া (12 g)",
-   "কাঁচা মরিচ - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
+   "মুরগি - 500 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "আলু - 300 গ্রাম",
+   "শোইউ - ২ টেবিল চামচ (30 মিলি)",
+   "ভিনেগার - ১ টেবিল চামচ (15 মিলি)",
+   "রসুন - ৪ কোয়া (12 গ্রাম)",
+   "কাঁচা মরিচ - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "রান্নার তেল - ৩ টেবিল চামচ (45 ml)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "রান্নার তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the chicken into even pieces about 4 cm across and pat them dry with a clean cloth or paper towel. Dry pieces brown far better than wet ones, and even pieces cook at the same speed. Wash your hands after touching raw meat.",
@@ -3003,7 +3226,11 @@
    "black-pepper"
   ],
   "description": "Chicken stir-fried with onion, tomato and chips in soy sauce, the chicken cousin of lomo saltado.",
-  "description_bn": "মুরগি পেঁয়াজ, টমেটো ও চিপসহ সয়া সসে ভাজা, লোমো সালতাদোর মুরগির সংস্করণ।"
+  "description_bn": "মুরগি পেঁয়াজ, টমেটো ও চিপসহ সয়া সসে ভাজা, লোমো সালতাদোর মুরগির সংস্করণ।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tallarin-verde",
@@ -3031,15 +3258,15 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "স্প্যাগেটি - 250 g",
-   "বেসিল - এক মুঠো (20 g)",
-   "পালং শাক - 200 g",
-   "ফেটা পনির - 200 g",
-   "দুধ - 250 ml",
-   "আখরোট - 50 g",
-   "রসুন - ৪ কোয়া (12 g)",
-   "জলপাই তেল - ৩ টেবিল চামচ (45 ml) (ঐচ্ছিক)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
+   "স্প্যাগেটি - 250 গ্রাম",
+   "বেসিল - এক মুঠো (20 গ্রাম)",
+   "পালং শাক - 200 গ্রাম",
+   "ফেটা পনির - 200 গ্রাম",
+   "দুধ - 250 মিলি",
+   "আখরোট - 50 গ্রাম",
+   "রসুন - ৪ কোয়া (12 গ্রাম)",
+   "জলপাই তেল - ৩ টেবিল চামচ (45 মিলি) (ঐচ্ছিক)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -3114,7 +3341,11 @@
    "black-pepper"
   ],
   "description": "Spaghetti tossed in a creamy basil and spinach sauce with cheese and walnuts.",
-  "description_bn": "তুলসী ও পালং শাকের মসৃণ সসে স্প্যাগেটি, পনির ও আখরোটসহ।"
+  "description_bn": "তুলসী ও পালং শাকের মসৃণ সসে স্প্যাগেটি, পনির ও আখরোটসহ।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "seco-de-pollo",
@@ -3145,19 +3376,19 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ৪ কোয়া (12 g)",
-   "আহি আমারিলো - ১ চা চামচ (5 g)",
-   "শোইউ - ২ টেবিল চামচ (30 ml)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "আলু - 300 g",
-   "ধনেপাতা - ২ টেবিল চামচ, কুচানো (10 g)",
-   "কাঁচা মরিচ - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "টমেটো - 200 g (ঐচ্ছিক)",
+   "মুরগি - 500 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ৪ কোয়া (12 গ্রাম)",
+   "আহি আমারিলো - ১ চা চামচ (5 গ্রাম)",
+   "শোইউ - ২ টেবিল চামচ (30 মিলি)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "আলু - 300 গ্রাম",
+   "ধনেপাতা - ২ টেবিল চামচ, কুচানো (10 গ্রাম)",
+   "কাঁচা মরিচ - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "টমেটো - 200 গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "রান্নার তেল - ৩ টেবিল চামচ (45 ml)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "রান্নার তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash and prepare the chicken: rinse it briefly under cold water, pat dry, and cut it into even bite-sized pieces about 4 cm across so it cooks evenly. Wash your hands and the board well after handling raw meat or fish.",
@@ -3232,7 +3463,11 @@
    "tomato"
   ],
   "description": "Chicken braised in a green cilantro and yellow-chilli sauce, cooked here without beer.",
-  "description_bn": "সবুজ ধনেপাতা ও হলুদ মরিচের সসে মুরগির তরকারি, এখানে বিয়ার ছাড়া রান্না।"
+  "description_bn": "সবুজ ধনেপাতা ও হলুদ মরিচের সসে মুরগির তরকারি, এখানে বিয়ার ছাড়া রান্না।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-con-mariscos",
@@ -3347,7 +3582,11 @@
    "lemon"
   ],
   "description": "Saffron-coloured rice cooked with prawns and shellfish in a spicy yellow-chilli sauce.",
-  "description_bn": "জাফরান রঙের ভাত চিংড়ি ও সামুদ্রিক খাবারে হলুদ মরিচের সসে রান্না।"
+  "description_bn": "জাফরান রঙের ভাত চিংড়ি ও সামুদ্রিক খাবারে হলুদ মরিচের সসে রান্না।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "parihuela",
@@ -3462,7 +3701,11 @@
    "parsley"
   ],
   "description": "A rich, spicy seafood soup with fish and prawns in a yellow-chilli broth, served with bread.",
-  "description_bn": "হলুদ মরিচের ঝোলে মাছ ও চিংড়ির ঘন ঝাল সামুদ্রিক ঝোল, রুটির সঙ্গে পরিবেশন।"
+  "description_bn": "হলুদ মরিচের ঝোলে মাছ ও চিংড়ির ঘন ঝাল সামুদ্রিক ঝোল, রুটির সঙ্গে পরিবেশন।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "peru-mazamorra-morada",
@@ -3579,10 +3822,12 @@
    "apple",
    "pineapple"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Peruvian Mazamorra Morada is a Desserts & Sweets dish from Peru.",
+  "description_bn": "পেরু মাজামোরা মোরাদা রেসিপি — Peru এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Peru"
+  ],
   "unified_from": "blog"
  },
  {
@@ -3693,7 +3938,11 @@
    "pistachio"
   ],
   "description": "Lima sigh dessert of caramel cream topped with meringue.",
-  "description_bn": "লিমার দীর্ঘশ্বাসের মিষ্টি, ক্যারামেল ক্রিম ও মেরাং দিয়ে।"
+  "description_bn": "লিমার দীর্ঘশ্বাসের মিষ্টি, ক্যারামেল ক্রিম ও মেরাং দিয়ে।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "choritos-a-la-chalaca",
@@ -3803,7 +4052,11 @@
    "chilli-powder"
   ],
   "description": "Callao mussels on the half shell with tomato, onion and lemon.",
-  "description_bn": "কালাওয়ের ঝিনুক, অর্ধ খোসায় টমেটো, পেঁয়াজ ও লেবু দিয়ে।"
+  "description_bn": "কালাওয়ের ঝিনুক, অর্ধ খোসায় টমেটো, পেঁয়াজ ও লেবু দিয়ে।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jalea-mixta",
@@ -3915,7 +4168,11 @@
    "parsley"
   ],
   "description": "Peruvian mixed fried seafood platter with onion and lemon.",
-  "description_bn": "পেরুর মিশ্র ভাজা সামুদ্রিক খাবার, পেঁয়াজ ও লেবু দিয়ে।"
+  "description_bn": "পেরুর মিশ্র ভাজা সামুদ্রিক খাবার, পেঁয়াজ ও লেবু দিয়ে।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "escabeche-de-pescado",
@@ -4027,7 +4284,11 @@
    "parsley"
   ],
   "description": "Peruvian marinated fish in vinegar with onion and peppers.",
-  "description_bn": "পেরুর মেরিনেড করা মাছ, ভিনেগারে পেঁয়াজ ও মরিচ দিয়ে।"
+  "description_bn": "পেরুর মেরিনেড করা মাছ, ভিনেগারে পেঁয়াজ ও মরিচ দিয়ে।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sudado-de-pescado",
@@ -4139,7 +4400,11 @@
    "parsley"
   ],
   "description": "Peruvian steamed fish in a tomato and pepper broth.",
-  "description_bn": "পেরুর ভাপে রান্না মাছ, টমেটো ও মরিচের ঝোলে।"
+  "description_bn": "পেরুর ভাপে রান্না মাছ, টমেটো ও মরিচের ঝোলে।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "leche-de-tigre",
@@ -4252,7 +4517,11 @@
    "parsley"
   ],
   "description": "Peruvian tiger milk, the spicy citrus marinade of ceviche, drunk as a shot.",
-  "description_bn": "পেরুর টাইগার মিল্ক, সেভিচের ঝাল টক মেরিনেড, শট হিসেবে খাওয়া।"
+  "description_bn": "পেরুর টাইগার মিল্ক, সেভিচের ঝাল টক মেরিনেড, শট হিসেবে খাওয়া।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-con-leche-peruano",
@@ -4360,7 +4629,11 @@
    "pistachio"
   ],
   "description": "Peruvian rice pudding with cinnamon and vanilla.",
-  "description_bn": "পেরুর চালের পুডিং, দারুচিনি ও ভ্যানিলা দিয়ে।"
+  "description_bn": "পেরুর চালের পুডিং, দারুচিনি ও ভ্যানিলা দিয়ে।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "peru-pastel-de-choclo",
@@ -4480,10 +4753,12 @@
    "pitted-black-olives",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Peruvian Pastel de Choclo is a Meat & Chicken dish from Peru.",
+  "description_bn": "পেরু পাস্তেল দে চোক্লো রেসিপি — Peru এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Peru"
+  ],
   "unified_from": "blog"
  },
  {
@@ -4602,7 +4877,11 @@
    "parsley"
   ],
   "description": "Arequipa potatoes in a creamy huacatay and peanut sauce.",
-  "description_bn": "আরেকিপার আলু, ক্রিমি ওয়াকাতাই ও চিনাবাদামের সসে।"
+  "description_bn": "আরেকিপার আলু, ক্রিমি ওয়াকাতাই ও চিনাবাদামের সসে।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "solterito",
@@ -4706,7 +4985,11 @@
    "lemon"
   ],
   "description": "Arequipa salad of cheese, broad beans, tomato and olives.",
-  "description_bn": "আরেকিপার সালাদ, চিজ, ফাভা শিম, টমেটো ও জলপাই দিয়ে।"
+  "description_bn": "আরেকিপার সালাদ, চিজ, ফাভা শিম, টমেটো ও জলপাই দিয়ে।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-quinua",
@@ -4817,7 +5100,11 @@
    "parsley"
   ],
   "description": "Andean quinoa soup with potato and vegetables.",
-  "description_bn": "আন্দিয়ান কিনুয়ার স্যুপ, আলু ও সবজি দিয়ে।"
+  "description_bn": "আন্দিয়ান কিনুয়ার স্যুপ, আলু ও সবজি দিয়ে।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "caldo-de-gallina",
@@ -4925,7 +5212,11 @@
    "parsley"
   ],
   "description": "Peruvian hen soup with noodles and egg, a Lima comfort food.",
-  "description_bn": "পেরুর মুরগির স্যুপ, নুডলস ও ডিম দিয়ে, লিমার আরামদায়ক খাবার।"
+  "description_bn": "পেরুর মুরগির স্যুপ, নুডলস ও ডিম দিয়ে, লিমার আরামদায়ক খাবার।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shambar",
@@ -5039,7 +5330,11 @@
    "parsley"
   ],
   "description": "Trujillo Monday wheat soup with meat, beans and potato.",
-  "description_bn": "ত্রুহিয়োর সোমবারের গমের স্যুপ, মাংস, শিম ও আলু দিয়ে।"
+  "description_bn": "ত্রুহিয়োর সোমবারের গমের স্যুপ, মাংস, শিম ও আলু দিয়ে।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cabrito-a-la-nortena",
@@ -5059,7 +5354,7 @@
    "Onions, 200 g (2 medium)",
    "Garlic, 4 cloves (12 g)",
    "Black pepper, 1 teaspoon (2 g)",
-   "Fresh coriander leaves, ১ ছোট আঁটি (২০ গ্রাম)",
+   "Fresh coriander leaves, 1 small bunch (20 g)",
    "Capsicum (bell pepper), 300 g (2 capsicums)",
    "Green peas, 200 g (optional)",
    "Water, as needed"
@@ -5139,11 +5434,14 @@
    "capsicum"
   ],
   "optional": [
-   "green-peas",
-   "capsicum"
+   "green-peas"
   ],
   "description": "Northern Peruvian goat stewed with cilantro and peppers.",
-  "description_bn": "উত্তর পেরুর ছাগলের মাংসের স্ট্যু, ধনেপাতা ও মরিচ দিয়ে।"
+  "description_bn": "উত্তর পেরুর ছাগলের মাংসের স্ট্যু, ধনেপাতা ও মরিচ দিয়ে।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "seco-de-cordero",
@@ -5160,7 +5458,7 @@
   "has_game": true,
   "ingredients_en": [
    "Mutton, 500 g",
-   "Fresh coriander leaves, ১ ছোট আঁটি (২০ গ্রাম)",
+   "Fresh coriander leaves, 1 small bunch (20 g)",
    "Onions, 200 g (2 medium)",
    "Garlic, 4 cloves (12 g)",
    "Black pepper, 1 teaspoon (2 g)",
@@ -5241,11 +5539,14 @@
    "capsicum"
   ],
   "optional": [
-   "green-peas",
-   "capsicum"
+   "green-peas"
   ],
   "description": "Peruvian lamb braised in a cilantro sauce, served with beans and rice.",
-  "description_bn": "পেরুর ভেড়ার মাংস ধনেপাতার সসে সেদ্ধ, শিম ও ভাতের সাথে।"
+  "description_bn": "পেরুর ভেড়ার মাংস ধনেপাতার সসে সেদ্ধ, শিম ও ভাতের সাথে।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chairo",
@@ -5359,7 +5660,11 @@
    "parsley"
   ],
   "description": "Andean soup of potato, mutton and chuno from the highlands.",
-  "description_bn": "আন্দিয়ান স্যুপ, আলু, মাটন ও চুনো দিয়ে, উচ্চভূমির খাবার।"
+  "description_bn": "আন্দিয়ান স্যুপ, আলু, মাটন ও চুনো দিয়ে, উচ্চভূমির খাবার।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-con-pollo-peruano",
@@ -5378,7 +5683,7 @@
    "Chicken, 500 g",
    "Jasmine rice, 300 g",
    "Capsicum (bell pepper), 300 g (2 capsicums)",
-   "Fresh coriander leaves, ১ ছোট আঁটি (২০ গ্রাম)",
+   "Fresh coriander leaves, 1 small bunch (20 g)",
    "Onions, 200 g (2 medium)",
    "Black pepper, 1 teaspoon (2 g)",
    "Green peas, 200 g (optional)",
@@ -5464,11 +5769,14 @@
    "black-pepper"
   ],
   "optional": [
-   "green-peas",
-   "capsicum"
+   "green-peas"
   ],
   "description": "Peruvian green rice with chicken, coloured with cilantro and peppers.",
-  "description_bn": "পেরুর সবুজ ভাত মুরগি দিয়ে, ধনেপাতা ও মরিচে রঙ করা।"
+  "description_bn": "পেরুর সবুজ ভাত মুরগি দিয়ে, ধনেপাতা ও মরিচে রঙ করা।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "papa-rellena",
@@ -5572,7 +5880,11 @@
    "parsley"
   ],
   "description": "Peruvian stuffed potato filled with spiced beef and egg, fried golden.",
-  "description_bn": "পেরুর ভরা আলু, মসলাদার গরুর মাংস ও ডিম ভরা, সোনালি ভাজা।"
+  "description_bn": "পেরুর ভরা আলু, মসলাদার গরুর মাংস ও ডিম ভরা, সোনালি ভাজা।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cau-cau",
@@ -5690,7 +6002,11 @@
    "lime"
   ],
   "description": "A tripe stew from Lima, cooked with potato, turmeric and herbs. A classic Afro-Peruvian comfort dish.",
-  "description_bn": "লিমার ট্রাইপের ঝোল, আলু, হলুদ ও ভেষজ দিয়ে রান্না করা। ক্লাসিক আফ্রো-পেরুভিয়ান সান্ত্বনাদায়ক পদ।"
+  "description_bn": "লিমার ট্রাইপের ঝোল, আলু, হলুদ ও ভেষজ দিয়ে রান্না করা। ক্লাসিক আফ্রো-পেরুভিয়ান সান্ত্বনাদায়ক পদ।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-con-pato",
@@ -5808,7 +6124,11 @@
    "tomato"
   ],
   "description": "A green rice dish from Chiclayo, cooked with duck, coriander and chilli. A classic of northern Peruvian cooking.",
-  "description_bn": "চিকলায়োর সবুজ ভাতের পদ, হাঁস, ধনেপাতা ও ঝাল মরিচ দিয়ে রান্না করা। উত্তর পেরুর রান্নার ক্লাসিক পদ।"
+  "description_bn": "চিকলায়োর সবুজ ভাতের পদ, হাঁস, ধনেপাতা ও ঝাল মরিচ দিয়ে রান্না করা। উত্তর পেরুর রান্নার ক্লাসিক পদ।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "juane",
@@ -5928,7 +6248,11 @@
    "kacha-morich"
   ],
   "description": "Rice, chicken and egg wrapped in bijao leaves and steamed, from the Peruvian Amazon. The traditional dish of the San Juan festival.",
-  "description_bn": "ভাত, মুরগি ও ডিম বিজাও পাতায় মুড়িয়ে ভাপে রান্না করা, পেরুর আমাজন অঞ্চলের পদ। সান হুয়ান উৎসবের ঐতিহ্যবাহী খাবার।"
+  "description_bn": "ভাত, মুরগি ও ডিম বিজাও পাতায় মুড়িয়ে ভাপে রান্না করা, পেরুর আমাজন অঞ্চলের পদ। সান হুয়ান উৎসবের ঐতিহ্যবাহী খাবার।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "carapulcra",
@@ -6049,7 +6373,11 @@
    "lime"
   ],
   "description": "A hearty stew of dried potato and chicken in a peanut sauce, seasoned with chilli and spices. A traditional dish of the Peruvian coast and highlands.",
-  "description_bn": "শুকনো আলু ও মুরগির হৃদয়গ্রাহী ঝোল, চিনাবাদামের সসে, ঝাল ও মসলায় মাখা। পেরুর উপকূল ও উচ্চভূমির ঐতিহ্যবাহী পদ।"
+  "description_bn": "শুকনো আলু ও মুরগির হৃদয়গ্রাহী ঝোল, চিনাবাদামের সসে, ঝাল ও মসলায় মাখা। পেরুর উপকূল ও উচ্চভূমির ঐতিহ্যবাহী পদ।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "picarones",
@@ -6148,7 +6476,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "sweet-potato",
    "moida",
    "yeast",
@@ -6161,7 +6489,11 @@
    "milk"
   ],
   "description": "Sweet rings of squash and sweet potato dough, fried and drizzled with chancaca syrup. A beloved Peruvian dessert, sold at street stalls.",
-  "description_bn": "কুমড়া ও মিষ্টি আলুর ময়দার মিষ্টি আংটি, ভেজে চানকাকা সিরাপ দিয়ে পরিবেশন করা হয়। পেরুর প্রিয় মিষ্টি, রাস্তার দোকানে বিক্রি হয়।"
+  "description_bn": "কুমড়া ও মিষ্টি আলুর ময়দার মিষ্টি আংটি, ভেজে চানকাকা সিরাপ দিয়ে পরিবেশন করা হয়। পেরুর প্রিয় মিষ্টি, রাস্তার দোকানে বিক্রি হয়।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-chaufa",
@@ -6277,7 +6609,11 @@
    "sesame-oil"
   ],
   "description": "Peruvian fried rice with chicken, egg and green onion, a chifa dish of Chinese-Peruvian heritage. A beloved everyday dish in Peru.",
-  "description_bn": "মুরগি, ডিম ও সবুজ পেঁয়াজ দিয়ে পেরুভিয়ান ভাজা ভাত, চীনা-পেরুভিয়ান চিফা ঐতিহ্যের পদ। পেরুর প্রিয় প্রতিদিনের পদ।"
+  "description_bn": "মুরগি, ডিম ও সবুজ পেঁয়াজ দিয়ে পেরুভিয়ান ভাজা ভাত, চীনা-পেরুভিয়ান চিফা ঐতিহ্যের পদ। পেরুর প্রিয় প্রতিদিনের পদ।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tacu-tacu",
@@ -6393,7 +6729,11 @@
    "dim"
   ],
   "description": "A pan-fried cake of rice and beans, crisp outside and soft inside, a classic Afro-Peruvian dish. Served with fried egg, steak or seafood.",
-  "description_bn": "ভাত ও ডালের প্যান-ভাজা কেক, বাইরে মুচমুচে ভেতরে নরম, ক্লাসিক আফ্রো-পেরুভিয়ান পদ। ভাজা ডিম, স্টেক বা সামুদ্রিক খাবারের সঙ্গে খাওয়া হয়।"
+  "description_bn": "ভাত ও ডালের প্যান-ভাজা কেক, বাইরে মুচমুচে ভেতরে নরম, ক্লাসিক আফ্রো-পেরুভিয়ান পদ। ভাজা ডিম, স্টেক বা সামুদ্রিক খাবারের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chupe-de-camarones",
@@ -6514,7 +6854,11 @@
    "dhonepata"
   ],
   "description": "A creamy shrimp chowder from Arequipa, with potato, corn, milk, egg and cheese. One of Peru's most beloved soups.",
-  "description_bn": "আরেকিপার ক্রিমযুক্ত চিংড়ির চাউডার, আলু, ভুট্টা, দুধ, ডিম ও পনির দিয়ে। পেরুর সবচেয়ে প্রিয় স্যুপগুলোর একটি।"
+  "description_bn": "আরেকিপার ক্রিমযুক্ত চিংড়ির চাউডার, আলু, ভুট্টা, দুধ, ডিম ও পনির দিয়ে। পেরুর সবচেয়ে প্রিয় স্যুপগুলোর একটি।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rocoto-relleno",
@@ -6631,7 +6975,11 @@
    "green-olives"
   ],
   "description": "Spicy rocoto peppers stuffed with minced beef, cheese and egg, baked in a creamy sauce. A famous dish from Arequipa.",
-  "description_bn": "ঝাল রোকোতো মরিচে কিমা গরু, পনির ও ডিমের পুর ভরে ক্রিমযুক্ত সসে বেক করা। আরেকিপার বিখ্যাত পদ।"
+  "description_bn": "ঝাল রোকোতো মরিচে কিমা গরু, পনির ও ডিমের পুর ভরে ক্রিমযুক্ত সসে বেক করা। আরেকিপার বিখ্যাত পদ।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tiradito",
@@ -6745,7 +7093,11 @@
    "ginger-paste"
   ],
   "description": "Thin slices of raw fish cured in a spicy lime and chilli sauce, a Nikkei-Peruvian dish influenced by Japanese sashimi. Served with sweet potato and corn.",
-  "description_bn": "ঝাল লেবু ও মরিচের সসে ম্যারিনেট করা কাঁচা মাছের পাতলা টুকরো, জাপানি সাশিমির প্রভাবে তৈরি নিক্কেই-পেরুভিয়ান পদ। মিষ্টি আলু ও ভুট্টার সঙ্গে খাওয়া হয়।"
+  "description_bn": "ঝাল লেবু ও মরিচের সসে ম্যারিনেট করা কাঁচা মাছের পাতলা টুকরো, জাপানি সাশিমির প্রভাবে তৈরি নিক্কেই-পেরুভিয়ান পদ। মিষ্টি আলু ও ভুট্টার সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "miso-beef-short-rib",
@@ -6798,7 +7150,7 @@
    "ভারী প্যান বা ওভেন গরম করুন, এবং পৃষ্ঠে হালকা তেল লাগান যাতে মাংস লেগে না যায় বা ছিঁড়ে না যায়৤",
    "গরুর পাঁজর মাঝারি-বেশি আঁচে প্রতি পাশে 3 থেকে 4 মিনিট ভাজুন যতক্ষণ না বাইরেটা গাঢ় সোনালি বাদামি হয় এবং সুস্বাদু গন্ধ আসে৤",
    "আঁচ মাঝারি করুন, মাংসের চারপাশে সুগন্ধি উপকরণ ও মাখন দিন, এবং 2 মিনিট গলানো মাখন চামচে করে ওপরে ছিটিয়ে দিন৤",
-   "প্যানটি 200°C গরম ওভেনে দিন, অথবা ঢাকনা দিয়ে মাঝারি আঁচে রাখুন, এবং 12 থেকে 20 মিনিট রান্না করুন যতক্ষণ না ভেতরটা ঠিকমতো সেদ্ধ হয়৤",
+   "প্যানটি 200°সে গরম ওভেনে দিন, অথবা ঢাকনা দিয়ে মাঝারি আঁচে রাখুন, এবং 12 থেকে 20 মিনিট রান্না করুন যতক্ষণ না ভেতরটা ঠিকমতো সেদ্ধ হয়৤",
    "সবচেয়ে মোটা অংশে ছুরি দিয়ে দেখুন: রস পরিষ্কার বের হওয়া উচিত, গোলাপি ও পানির মতো নয়, এবং চাপ দিলে মাংস শক্ত কিন্তু নরম-স্প্রিংয়ের মতো লাগা উচিত৤",
    "গরুর পাঁজর গরম প্লেটে ফয়েল দিয়ে হালকা ঢেকে 10 মিনিট রেখে দিন যাতে রস ভেতরে ফিরে যায়; তাড়াতাড়ি কাটলে শুকিয়ে যাবে৤",
    "এই সময়ে সবজি বা সস কম আঁচে 5 মিনিট আস্তে গরম করুন, স্বাদ নিয়ে দেখুন এবং স্বাদ কম মনে হলে এক চিমটি লবণ দিন৤",
@@ -6847,7 +7199,11 @@
    "black-pepper"
   ],
   "description": "Maido signature — 50-hour beef short rib with miso and chicha.",
-  "description_bn": "মাইদোর স্বাক্ষর পদ — মিসো ও চিচাসহ ৫০ ঘণ্টা রান্না করা গরুর শর্ট রিব।"
+  "description_bn": "মাইদোর স্বাক্ষর পদ — মিসো ও চিচাসহ ৫০ ঘণ্টা রান্না করা গরুর শর্ট রিব।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sea-urchin-rice",
@@ -6951,7 +7307,11 @@
    "lemon"
   ],
   "description": "Maido signature — creamy rice topped with fresh sea urchin, a Nikkei classic.",
-  "description_bn": "মাইদোর স্বাক্ষর পদ — তাজা সি আর্চিনসহ ক্রিমি ভাত, একটি নিক্কেই ক্লাসিক।"
+  "description_bn": "মাইদোর স্বাক্ষর পদ — তাজা সি আর্চিনসহ ক্রিমি ভাত, একটি নিক্কেই ক্লাসিক।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "marine-soil",
@@ -7061,7 +7421,11 @@
    "olive-oil"
   ],
   "description": "Central signature — sea urchin, razor clams and pepino melon evoking the ocean floor.",
-  "description_bn": "সেন্ট্রালের স্বাক্ষর পদ — সমুদ্রের তলা মনে করিয়ে দেওয়া সি আর্চিন, রেজর ক্ল্যাম ও পেপিনো তরমুজ।"
+  "description_bn": "সেন্ট্রালের স্বাক্ষর পদ — সমুদ্রের তলা মনে করিয়ে দেওয়া সি আর্চিন, রেজর ক্ল্যাম ও পেপিনো তরমুজ।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mil-moray-potatoes",
@@ -7109,7 +7473,7 @@
    "Serve Mil Moray Potatoes warm or at room temperature, with the topping or sauce from the recipe spooned over each slice."
   ],
   "steps_bn": [
-   "মিল মোরে পটেটোস রান্নার আগে পুরো রেসিপিটি একবার পড়ুন, ওভেন 180°C গরম করুন, এবং বেকিং পাত্রে তেল লাগান বা বেকিং পেপার বিছিয়ে দিন৤",
+   "মিল মোরে পটেটোস রান্নার আগে পুরো রেসিপিটি একবার পড়ুন, ওভেন 180°সে গরম করুন, এবং বেকিং পাত্রে তেল লাগান বা বেকিং পেপার বিছিয়ে দিন৤",
    "আলু ও অন্যান্য তাজা উপকরণ ধুয়ে, খোসা ছাড়িয়ে কেটে নিন, টুকরোগুলো সমান রাখুন যাতে একই গতিতে রান্না হয়৤",
    "শুকনো উপকরণ বড় বাটিতে মেশান, তারপর মাখন দিয়ে আঙুলে ঘষে মেশান যতক্ষণ না মিশ্রণটা মিহি গুঁড়োর মতো দেখায়৤",
    "ভেজা উপকরণ অল্প অল্প করে দিন, আলতো করে নাড়ুন যতক্ষণ না নরম ময়দা বা ঘন ব্যাটার হয়; বেশি মেশালে শক্ত হয়ে যাবে৤",
@@ -7167,7 +7531,11 @@
    "lemon"
   ],
   "description": "Central signature — a thousand Andean potato varieties cooked in a Maras salt crust with muña.",
-  "description_bn": "সেন্ট্রালের স্বাক্ষর পদ — মুঞাসহ মারাস লবণের খোলসে রান্না হাজার রকমের আন্দিয়ান আলু।"
+  "description_bn": "সেন্ট্রালের স্বাক্ষর পদ — মুঞাসহ মারাস লবণের খোলসে রান্না হাজার রকমের আন্দিয়ান আলু।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "land-of-corn",
@@ -7281,7 +7649,11 @@
    "pink-salt"
   ],
   "description": "Central signature — a course of Andean corns in many forms, from the restaurant's altitude menu.",
-  "description_bn": "সেন্ট্রালের স্বাক্ষর পদ — রেস্তোরাঁর উচ্চতা মেনু থেকে নানা রূপে আন্দিয়ান ভুট্টা।"
+  "description_bn": "সেন্ট্রালের স্বাক্ষর পদ — রেস্তোরাঁর উচ্চতা মেনু থেকে নানা রূপে আন্দিয়ান ভুট্টা।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "many-tubers",
@@ -7333,7 +7705,7 @@
    "Serve Many Tubers warm or at room temperature, with the topping or sauce from the recipe spooned over each slice."
   ],
   "steps_bn": [
-   "মেনি টিউবারস রান্নার আগে পুরো রেসিপিটি একবার পড়ুন, ওভেন 180°C গরম করুন, এবং বেকিং পাত্রে তেল লাগান বা বেকিং পেপার বিছিয়ে দিন৤",
+   "মেনি টিউবারস রান্নার আগে পুরো রেসিপিটি একবার পড়ুন, ওভেন 180°সে গরম করুন, এবং বেকিং পাত্রে তেল লাগান বা বেকিং পেপার বিছিয়ে দিন৤",
    "আলু ও অন্যান্য তাজা উপকরণ ধুয়ে, খোসা ছাড়িয়ে কেটে নিন, টুকরোগুলো সমান রাখুন যাতে একই গতিতে রান্না হয়৤",
    "শুকনো উপকরণ বড় বাটিতে মেশান, তারপর মাখন দিয়ে আঙুলে ঘষে মেশান যতক্ষণ না মিশ্রণটা মিহি গুঁড়োর মতো দেখায়৤",
    "ভেজা উপকরণ অল্প অল্প করে দিন, আলতো করে নাড়ুন যতক্ষণ না নরম ময়দা বা ঘন ব্যাটার হয়; বেশি মেশালে শক্ত হয়ে যাবে৤",
@@ -7393,7 +7765,11 @@
    "black-pepper"
   ],
   "description": "Pía León's Kjolle signature — a tart of native Andean roots and tubers in shades of yellow and pink.",
-  "description_bn": "পিয়া লেওনের কিয়োলে স্বাক্ষর — হলুদ ও গোলাপি রঙের দেশীয় আন্দিয়ান মূল ও কন্দের টার্ট।"
+  "description_bn": "পিয়া লেওনের কিয়োলে স্বাক্ষর — হলুদ ও গোলাপি রঙের দেশীয় আন্দিয়ান মূল ও কন্দের টার্ট।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "peru-anticuchos",
@@ -7454,7 +7830,7 @@
    "ভারী প্যান বা ওভেন গরম করুন, এবং পৃষ্ঠে হালকা তেল লাগান যাতে মাংস লেগে না যায় বা ছিঁড়ে না যায়৤",
    "গরুর হৃৎপিণ্ড মাঝারি-বেশি আঁচে প্রতি পাশে 3 থেকে 4 মিনিট ভাজুন যতক্ষণ না বাইরেটা গাঢ় সোনালি বাদামি হয় এবং সুস্বাদু গন্ধ আসে৤",
    "আঁচ মাঝারি করুন, মাংসের চারপাশে সুগন্ধি উপকরণ ও মাখন দিন, এবং 2 মিনিট গলানো মাখন চামচে করে ওপরে ছিটিয়ে দিন৤",
-   "প্যানটি 200°C গরম ওভেনে দিন, অথবা ঢাকনা দিয়ে মাঝারি আঁচে রাখুন, এবং 12 থেকে 20 মিনিট রান্না করুন যতক্ষণ না ভেতরটা ঠিকমতো সেদ্ধ হয়৤",
+   "প্যানটি 200°সে গরম ওভেনে দিন, অথবা ঢাকনা দিয়ে মাঝারি আঁচে রাখুন, এবং 12 থেকে 20 মিনিট রান্না করুন যতক্ষণ না ভেতরটা ঠিকমতো সেদ্ধ হয়৤",
    "সবচেয়ে মোটা অংশে ছুরি দিয়ে দেখুন: রস পরিষ্কার বের হওয়া উচিত, গোলাপি ও পানির মতো নয়, এবং চাপ দিলে মাংস শক্ত কিন্তু নরম-স্প্রিংয়ের মতো লাগা উচিত৤",
    "গরুর হৃৎপিণ্ড গরম প্লেটে ফয়েল দিয়ে হালকা ঢেকে 10 মিনিট রেখে দিন যাতে রস ভেতরে ফিরে যায়; তাড়াতাড়ি কাটলে শুকিয়ে যাবে৤",
    "এই সময়ে সবজি বা সস কম আঁচে 5 মিনিট আস্তে গরম করুন, স্বাদ নিয়ে দেখুন এবং স্বাদ কম মনে হলে এক চিমটি লবণ দিন৤",
@@ -7510,10 +7886,12 @@
    "lobon-chikon",
    "cooking-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Peruvian Anticuchos is a BBQ & Grill dish from Peru.",
+  "description_bn": "পেরু অ্যান্টিকুচোস রেসিপি — Peru এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Peru"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7620,7 +7998,11 @@
    "chives"
   ],
   "description": "Virgilio Martínez's Central signature — Andean potato purée under a crisp chuño crust, from the highest altitudes.",
-  "description_bn": "ভিরহিলিও মার্তিনেসের সেন্ট্রাল স্বাক্ষর — সর্বোচ্চ উচ্চতার আন্দিয়ান আলুর পিউরি, মুচমুচে চুনিও খোসার নিচে।"
+  "description_bn": "ভিরহিলিও মার্তিনেসের সেন্ট্রাল স্বাক্ষর — সর্বোচ্চ উচ্চতার আন্দিয়ান আলুর পিউরি, মুচমুচে চুনিও খোসার নিচে।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicha-morada",
@@ -7731,7 +8113,11 @@
    "chini-mota"
   ],
   "description": "Peruvian purple-corn drink with pineapple, apple and cinnamon.",
-  "description_bn": "পেরুর বেগুনি ভুট্টার পানীয়, আনারস, আপেল ও দারুচিনি দিয়ে।"
+  "description_bn": "পেরুর বেগুনি ভুট্টার পানীয়, আনারস, আপেল ও দারুচিনি দিয়ে।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pachamanca",
@@ -7834,14 +8220,18 @@
    "goru",
    "alu",
    "sweet-potato",
-   "kumra",
+   "pumpkin",
    "broad-beans"
   ],
   "optional": [
    "corn"
   ],
   "description": "Andean meats and vegetables slow-cooked on hot stones in an earth oven.",
-  "description_bn": "আন্দিয়ান মাংস ও সবজি মাটির চুলায় গরম পাথরে ধীরে রান্না করা হয়।"
+  "description_bn": "আন্দিয়ান মাংস ও সবজি মাটির চুলায় গরম পাথরে ধীরে রান্না করা হয়।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "papa-huancaina",
@@ -7872,7 +8262,7 @@
    "দুধ 250 মিলি",
    "কাঁচা মরিচ 2, কুচি করা",
    "জলপাই তেল 3 টেবিল চামচ",
-   "ডিম 4 টি বড় eগ্রামগ্রামs",
+   "ডিম 4 টি বড়",
    "লবণ ১ চা চামচ",
    "টমেটো 300 গ্রাম (ঐচ্ছিক)"
   ],
@@ -7949,7 +8339,11 @@
    "tomato"
   ],
   "description": "Boiled potatoes covered in a spicy, creamy cheese sauce from Huancayo.",
-  "description_bn": "ওয়ানকাইওর মশলাদার ক্রিমি পনিরের সসে ঢাকা সেদ্ধ আলু।"
+  "description_bn": "ওয়ানকাইওর মশলাদার ক্রিমি পনিরের সসে ঢাকা সেদ্ধ আলু।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "causa-limena",
@@ -7984,7 +8378,7 @@
    "টুনা মাছ 500 গ্রাম",
    "অ্যাভোকাডো 400 গ্রাম",
    "মেয়োনিজ 50 গ্রাম",
-   "ডিম 4 টি বড় eগ্রামগ্রামs",
+   "ডিম 4 টি বড়",
    "লবণ ১ চা চামচ",
    "রান্নার তেল ৩ টেবিল চামচ",
    "টমেটো 300 গ্রাম (ঐচ্ছিক)",
@@ -8065,7 +8459,11 @@
    "piyaj"
   ],
   "description": "Layered chilled potato cake with lime and chilli, filled with tuna and avocado.",
-  "description_bn": "লেবু ও মরিচ মাখানো ঠান্ডা আলুর স্তর, ভেতরে টুনা ও অ্যাভোকাডো।"
+  "description_bn": "লেবু ও মরিচ মাখানো ঠান্ডা আলুর স্তর, ভেতরে টুনা ও অ্যাভোকাডো।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "peru-aji-de-gallina",
@@ -8107,7 +8505,7 @@
    "লবণ ১ চা চামচ",
    "রান্নার তেল ৩ টেবিল চামচ",
    "পানি ১ লিটার",
-   "ডিম 4 টি বড় eগ্রামগ্রামs (ঐচ্ছিক)",
+   "ডিম 4 টি বড় (ঐচ্ছিক)",
    "আলু 600 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
@@ -8188,10 +8586,12 @@
    "eggs-egg",
    "alu"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Peruvian Ají de Gallina is a Curry dish from Peru.",
+  "description_bn": "পেরু আহি দে গায়িনা রেসিপি — Peru এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Peru"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8303,7 +8703,11 @@
    "capsicum"
   ],
   "description": "Peru's beloved rotisserie chicken with yellow chilli marinade.",
-  "description_bn": "পেরুর প্রিয় রোটিসেরি মুরগি, হলুদ মরিচের মেরিনেড দিয়ে।"
+  "description_bn": "পেরুর প্রিয় রোটিসেরি মুরগি, হলুদ মরিচের মেরিনেড দিয়ে।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "peru-lomo-saltado",
@@ -8420,10 +8824,12 @@
    "black-pepper",
    "bashmoti"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Peruvian Lomo Saltado is a Meat & Chicken dish from Peru.",
+  "description_bn": "পেরু লোমো সালতাদো রেসিপি — Peru এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Peru"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8531,10 +8937,12 @@
    "lobon-chikon"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Peruvian Ceviche is a Fish & Seafood dish from Peru.",
+  "description_bn": "পেরু সেভিচে রেসিপি — Peru এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Peru"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8642,10 +9050,12 @@
    "corn-husks"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Peruvian Tamal is a Breakfast dish from Peru.",
+  "description_bn": "পেরুভিয়ান তামাল রেসিপি — Peru এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Peru"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8763,10 +9173,12 @@
    "kishmish",
    "orange-zest"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Peruvian Arroz con Leche is a Desserts & Sweets dish from Peru.",
+  "description_bn": "পেরুভিয়ান আরোজ কন লেচে রেসিপি — Peru এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Peru"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8893,10 +9305,12 @@
    "alu",
    "lime"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Peruvian Rotisserie Chicken is a Meat & Chicken dish from Peru.",
+  "description_bn": "পেরুভিয়ান রোটিসেরি চিকেন রেসিপি — Peru এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Peru"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9017,10 +9431,12 @@
    "murgi-stock",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Peruvian Arroz con Pollo is a Rice & Biryani dish from Peru.",
+  "description_bn": "পেরুভিয়ান আরোজ কন পোলো রেসিপি — Peru এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Peru"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9144,10 +9560,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Peruvian Tallarin Saltado is a Noodles & Pasta dish from Peru.",
+  "description_bn": "পেরুভিয়ান তাল্লারিন সালতাদো রেসিপি — Peru এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Peru"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9268,10 +9686,12 @@
    "lobon-chikon",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Peruvian Solterito Salad is a Salad & Sides dish from Peru.",
+  "description_bn": "পেরুভিয়ান সলটেরিটো সালাদ রেসিপি — Peru এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Peru"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9390,7 +9810,11 @@
    "apple"
   ],
   "description": "Peruvian purple corn pudding with cinnamon and fruit.",
-  "description_bn": "পেরুর বেগুনি ভুট্টার পুডিং, দারুচিনি ও ফল দিয়ে।"
+  "description_bn": "পেরুর বেগুনি ভুট্টার পুডিং, দারুচিনি ও ফল দিয়ে।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "peruvian-papa-rellena",
@@ -9513,10 +9937,12 @@
    "kishmish",
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Peruvian Papa Rellena is a Snacks & Street Food dish from Peru.",
+  "description_bn": "পেরুভিয়ান পাপা রেয়েনা রেসিপি — Peru এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Peru"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9636,10 +10062,12 @@
    "lime",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Peruvian Arroz Chaufa is a Rice & Biryani dish from Peru.",
+  "description_bn": "পেরুভিয়ান আরোজ চাউফা রেসিপি — Peru এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Peru"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9761,10 +10189,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Peruvian Aji de Gallina is a Curry dish from Peru.",
+  "description_bn": "পেরুভিয়ান আহি দে গাইয়িনা রেসিপি — Peru এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Peru"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9814,11 +10244,8 @@
    "Add the potatoes, carrots and vegetable stock and bring to a boil. Keep the heat low so the liquid bubbles gently, not hard, and stir now and then so nothing sticks to the bottom of the pot.",
    "Check the pot after 5 minutes: the liquid should bubble gently at the edges, not boil hard, and if it is boiling hard, turn the heat down to low at once.",
    "Stir in the rinsed quinoa, lower the heat and simmer for 20 minutes. Keep the heat low so the liquid bubbles gently, not hard, and stir now and then so nothing sticks to the bottom of the pot.",
-   "Check the pot after 5 minutes: the liquid should bubble gently at the edges, not boil hard, and if it is boiling hard, turn the heat down to low at once.",
    "Add the green peas and cook for five more minutes until the quinoa is tender. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
-   "Look, smell and taste as you go: the food should look golden or soft, smell warm and fresh, and if it smells sharp or burnt, turn the heat down to low at once.",
-   "Season with salt and black pepper and serve hot sprinkled with fresh coriander. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
-   "Look, smell and taste as you go: the food should look golden or soft, smell warm and fresh, and if it smells sharp or burnt, turn the heat down to low at once."
+   "Season with salt and black pepper and serve hot sprinkled with fresh coriander. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step."
   ],
   "steps_bn": [
    "একটি বড় পাতিলে সবজির তেল গরম করে পেঁয়াজ ও রসুন নরম হওয়া পর্যন্ত ভাজুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
@@ -9828,11 +10255,8 @@
    "আলু, গাজর ও সবজির ঝোল দিয়ে ফুটতে দিন৤ আঁচ কম রাখুন, যাতে তরলটি জোরে নয়, হালকাভাবে ফোটে, এবং মাঝে মাঝে নাড়ুন, যাতে কিছু পাতিলের তলায় লেগে না যায়৤",
    "৫ মিনিট পর পাতিলটি দেখে নিন: তরলটি কিনারায় হালকাভাবে ফুটতে হবে, জোরে নয়, এবং জোরে ফুটলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤",
    "ধোয়া কিনোয়া দিয়ে আঁচ কমিয়ে ২০ মিনিট রান্না করুন৤ আঁচ কম রাখুন, যাতে তরলটি জোরে নয়, হালকাভাবে ফোটে, এবং মাঝে মাঝে নাড়ুন, যাতে কিছু পাতিলের তলায় লেগে না যায়৤",
-   "৫ মিনিট পর পাতিলটি দেখে নিন: তরলটি কিনারায় হালকাভাবে ফুটতে হবে, জোরে নয়, এবং জোরে ফুটলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤",
    "সবুজ মটরশুঁটি দিয়ে আরও পাঁচ মিনিট রান্না করুন, যতক্ষণ না কিনোয়া নরম হয়৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
-   "দেখুন, গন্ধ শুঁকুন ও স্বাদ দেখে এগিয়ে যান: খাবারটি সোনালি বা নরম দেখাতে হবে, গন্ধ উষ্ণ ও তাজা হতে হবে, এবং তীব্র বা পোড়া গন্ধ পেলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤",
-   "লবণ ও গোলমরিচ দিয়ে তাজা ধনেপাতা ছিটিয়ে গরম গরম পরিবেশন করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
-   "দেখুন, গন্ধ শুঁকুন ও স্বাদ দেখে এগিয়ে যান: খাবারটি সোনালি বা নরম দেখাতে হবে, গন্ধ উষ্ণ ও তাজা হতে হবে, এবং তীব্র বা পোড়া গন্ধ পেলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤"
+   "লবণ ও গোলমরিচ দিয়ে তাজা ধনেপাতা ছিটিয়ে গরম গরম পরিবেশন করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤"
   ],
   "photos": [
    "/img/recipes/peruvian-quinoa-soup-1.webp",
@@ -9883,10 +10307,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Peruvian Quinoa Soup is a Soup dish from Peru.",
+  "description_bn": "পেরুভিয়ান কিনোয়া স্যুপ রেসিপি — Peru এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Peru"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10007,12 +10433,14 @@
    "alu",
    "corn"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Peruvian Chicken Anticuchos is a Snacks & Street Food dish from Peru.",
+  "description_bn": "পেরুভিয়ান চিকেন অ্যান্টিকুচোস রেসিপি — Peru এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [
    "8 wooden skewers, soaked in water"
   ],
-  "cuisines": [],
+  "cuisines": [
+   "Peru"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10127,10 +10555,12 @@
    "red-onion",
    "lime"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Peruvian Tamal Breakfast is a Breakfast dish from Peru.",
+  "description_bn": "পেরুভিয়ান তামাল নাস্তা রেসিপি — Peru এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Peru"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10242,10 +10672,12 @@
   "optional": [
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Peruvian Anticuchos is a Snacks & Street Food dish from Peru.",
+  "description_bn": "পেরুভীয় আন্তিকুচোস রেসিপি — Peru এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Peru"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10357,10 +10789,12 @@
   "optional": [
    "black-olives"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Peruvian Papa a la Huancaina is a Vegetarian dish from Peru.",
+  "description_bn": "পেরুভীয় পাপা আ লা হুয়ানকাইনা রেসিপি — Peru এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Peru"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10475,10 +10909,12 @@
    "soybean-oil",
    "chancaca"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Picarones is a Desserts & Sweets dish from Peru.",
+  "description_bn": "পিকারোনেস রেসিপি — Peru এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Peru"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10564,7 +11000,7 @@
    "fat": 196,
    "fiber_g": 44.0,
    "sugar_g": 21.2,
-   "sodium_mg": 10431,
+   "sodium_mg": 1754,
    "saturated_fat_g": 27.7,
    "vitamin_a_mcg": 9795.9,
    "vitamin_c_mg": 195.6,
@@ -10581,7 +11017,7 @@
    "magnesium_mg": 741.8,
    "zinc_mg": 52.2
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "beef-heart",
@@ -10597,7 +11033,11 @@
    "chilli-powder"
   ],
   "description": "Gastón Acurio's Panchita classic — grilled beef heart skewers marinated in chilli and vinegar.",
-  "description_bn": "গাস্তোন আকুরিওর পাঞ্চিতা ক্লাসিক — মরিচ ও ভিনেগারে ম্যারিনেট করা গ্রিল করা গরুর হৃদপিণ্ডের শিক কাবাব।"
+  "description_bn": "গাস্তোন আকুরিওর পাঞ্চিতা ক্লাসিক — মরিচ ও ভিনেগারে ম্যারিনেট করা গ্রিল করা গরুর হৃদপিণ্ডের শিক কাবাব।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "causa",
@@ -10708,10 +11148,12 @@
   "optional": [
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Causa is a Vegetarian dish from Peru.",
+  "description_bn": "কাউসা রেসিপি — Peru এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Peru"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10831,7 +11273,11 @@
    "alu"
   ],
   "description": "Shredded chicken in a creamy yellow chilli and walnut sauce, served with potatoes.",
-  "description_bn": "হলুদ মরিচ ও আখরোটের ক্রিমি সসে ছেঁড়া মুরগি, আলুর সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "হলুদ মরিচ ও আখরোটের ক্রিমি সসে ছেঁড়া মুরগি, আলুর সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lomo-saltado",
@@ -10945,7 +11391,11 @@
    "dhonepata"
   ],
   "description": "Peru's stir-fried beef with tomato, onion and fries, served with rice.",
-  "description_bn": "পেরুর ভাজা গরুর মাংস টমেটো, পেঁয়াজ ও ভাজা আলু দিয়ে, ভাতের সাথে পরিবেশন করা হয়।"
+  "description_bn": "পেরুর ভাজা গরুর মাংস টমেটো, পেঁয়াজ ও ভাজা আলু দিয়ে, ভাতের সাথে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ceviche",
@@ -11059,7 +11509,11 @@
    "jalapeno"
   ],
   "description": "Fresh fish \"cooked\" in lime juice with onion and chilli.",
-  "description_bn": "তাজা মাছ লেবুর রসে \"রান্না\" করা, পেঁয়াজ ও মরিচ দিয়ে।"
+  "description_bn": "তাজা মাছ লেবুর রসে \"রান্না\" করা, পেঁয়াজ ও মরিচ দিয়ে।",
+  "cuisines": [
+   "Peru"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "causa-de-camarones",
@@ -11117,7 +11571,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 742.1,
    "protein": 43.9,
@@ -11159,7 +11613,10 @@
   "description": "Layered potato cake with shrimp, avocado and lime.",
   "description_bn": "চিংড়ি, অ্যাভোকাডো ও লেবু দিয়ে সাজানো আলুর কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "chupe-de-pescado-peru",
@@ -11217,7 +11674,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 576.7,
    "protein": 50.3,
@@ -11259,7 +11716,10 @@
   "description": "Creamy fish chowder with potato, corn and milk.",
   "description_bn": "মাছ, আলু, ভুট্টা ও দুধ দিয়ে তৈরি ঘন সুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "sudado-de-pollo-peru",
@@ -11317,7 +11777,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 455.2,
    "protein": 66.8,
@@ -11359,7 +11819,10 @@
   "description": "Steamed chicken in tomato onion sauce with lime.",
   "description_bn": "টমেটো পেঁয়াজের সসে লেবু দিয়ে ভাপে রান্না করা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "estofado-de-carne",
@@ -11417,7 +11880,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 736.7,
    "protein": 59.0,
@@ -11459,7 +11922,10 @@
   "description": "Slow braised beef with potato, carrot and tomato.",
   "description_bn": "আলু, গাজর ও টমেটো দিয়ে ধীরে রান্না করা গরুর মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "anticuchos-de-pollo",
@@ -11495,7 +11961,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Vinegar, Capsicum and Potato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Capsicum and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Cumin and stir until fragrant.",
    "Add Chicken, Vinegar, Capsicum and Potato and stir to mix everything together.",
@@ -11505,7 +11971,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, ভিনেগার, ক্যাপসিকাম ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, ক্যাপসিকাম ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর জিরা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, ভিনেগার, ক্যাপসিকাম ও আলু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11517,7 +11983,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 518.3,
    "protein": 68.3,
@@ -11559,7 +12025,10 @@
   "description": "Grilled chicken skewers in vinegar garlic marinade.",
   "description_bn": "ভিনেগার ও রসুনে মাখানো মুরগির গ্রিল করা শিক কাবাব।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "chicharron-de-pescado-peru",
@@ -11593,17 +12062,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Sea Bass, Maida (Refined Flour), Corn Flour, Lemon and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sea Bass, Lemon and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Sea Bass, Maida (Refined Flour), Corn Flour and Lemon and stir to mix everything together.",
+   "Add Sea Bass, Refined Flour, Corn Flour and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Sweet Potato and Black Pepper near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "সি বাস মাছ, ময়দা, কর্ন ফ্লাওয়ার, লেবু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সি বাস মাছ, লেবু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "সি বাস মাছ, ময়দা, কর্ন ফ্লাওয়ার ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11615,7 +12084,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1107.5,
    "protein": 58.3,
@@ -11656,7 +12125,10 @@
   "description": "Crisp fried fish with sweet potato and onion.",
   "description_bn": "মিষ্টি আলু ও পেঁয়াজের সঙ্গে মচমচে ভাজা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "mazamorra-de-calabaza",
@@ -11688,7 +12160,7 @@
    "দুধ"
   ],
   "steps_en": [
-   "Wash and prepare Pumpkin, Sugar and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin — cut them into even pieces so they cook at the same speed.",
    "Heat Milk in a large pot over medium heat.",
    "Add Cinnamon and Cloves and stir until fragrant.",
    "Add Pumpkin, Sugar, Water and Milk and stir to mix everything together.",
@@ -11698,7 +12170,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কুমড়া, চিনি ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ গরম করুন।",
    "দারুচিনি ও লবঙ্গ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুমড়া, চিনি, পানি ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11710,7 +12182,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 149.1,
    "protein": 4.9,
@@ -11738,7 +12210,7 @@
   "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "sugar",
    "daruchini",
    "lobongo",
@@ -11750,7 +12222,10 @@
   "description": "Sweet pumpkin pudding with cinnamon and clove.",
   "description_bn": "দারচিনি ও লবঙ্গ দিয়ে তৈরি মিষ্টি কুমড়ার পুডিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "suspiro-de-fresa",
@@ -11782,7 +12257,7 @@
    "দারুচিনি"
   ],
   "steps_en": [
-   "Wash and prepare Strawberry, Sugar, Egg and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Strawberry and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Milk in a large pot over medium heat.",
    "Add Strawberry, Sugar, Egg, Vanilla Bean and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -11791,7 +12266,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "স্ট্রবেরি, চিনি, ডিম ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্ট্রবেরি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ গরম করুন।",
    "স্ট্রবেরি, চিনি, ডিম, ভ্যানিলা বিন ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -11802,7 +12277,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 306.0,
    "protein": 17.0,
@@ -11842,7 +12317,10 @@
   "description": "Strawberry meringue dessert with sweet milk cream.",
   "description_bn": "স্ট্রবেরি ও মিষ্টি দুধের ক্রিম দিয়ে তৈরি মেরাং ডেজার্ট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "caldo-de-cordero",
@@ -11900,7 +12378,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 722.7,
    "protein": 44.6,
@@ -11942,7 +12420,10 @@
   "description": "Andean lamb soup with potato, carrot and herbs.",
   "description_bn": "আলু, গাজর ও ভেষজ দিয়ে তৈরি আন্দিয়ান ভেড়ার মাংসের সুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "causa-de-cangrejo",
@@ -12000,7 +12481,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 767.6,
    "protein": 44.1,
@@ -12042,7 +12523,10 @@
   "description": "Layered potato cake with crab, avocado and lime.",
   "description_bn": "কাঁকড়া, অ্যাভোকাডো ও লেবু দিয়ে সাজানো আলুর কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "chilcano-de-pescado-peru",
@@ -12100,7 +12584,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 296.2,
    "protein": 40.4,
@@ -12142,7 +12626,10 @@
   "description": "Clear fish broth brightened with lime and ginger, a coastal Peruvian restorative.",
   "description_bn": "লেবু ও আদা দিয়ে ঝাঁঝালো মাছের পরিষ্কার ঝোল, পেরুর উপকূলের প্রিয় স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "sopa-de-olluco-peru",
@@ -12178,7 +12665,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Olluco, Chicken, Onion and Carrot — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
    "Add Olluco, Chicken and Carrot and stir to mix everything together.",
@@ -12188,7 +12675,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ওলুকো, মুরগি, পেঁয়াজ ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ওলুকো, মুরগি ও গাজর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12200,7 +12687,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 591.7,
    "protein": 70.1,
@@ -12242,7 +12729,10 @@
   "description": "Andean soup of olluco tubers and chicken with onion, garlic and carrot.",
   "description_bn": "ওইউকো কন্দ ও মুরগির আন্দীয় স্যুপ, পেঁয়াজ, রসুন ও গাজর দিয়ে রান্না করা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "caldo-de-mote-peru",
@@ -12278,7 +12768,7 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Hominy, Chicken, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
    "Add Hominy, Chicken and Tomato and stir to mix everything together.",
@@ -12288,7 +12778,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "হোমিনি, মুরগি, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "হোমিনি, মুরগি ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12300,7 +12790,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 594.2,
    "protein": 69.7,
@@ -12342,7 +12832,10 @@
   "description": "Hearty hominy and chicken broth with onion, garlic and herbs.",
   "description_bn": "হোমিনি ও মুরগির পুষ্টিকর ঝোল, পেঁয়াজ, রসুন ও ভেষজ দিয়ে রান্না করা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "escabeche-de-pollo-peru",
@@ -12378,7 +12871,7 @@
    "ডিম"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Onion, Tomato, Capsicum and Vinegar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
    "Add Chicken, Tomato, Capsicum and Vinegar and stir to mix everything together.",
@@ -12388,7 +12881,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, পেঁয়াজ, টমেটো, ক্যাপসিকাম ও ভিনেগার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মুরগি, টমেটো, ক্যাপসিকাম ও ভিনেগার দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12400,7 +12893,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 753.9,
    "protein": 78.6,
@@ -12442,7 +12935,10 @@
   "description": "Chicken marinated and cooked in a tangy vinegar sauce with onion and peppers.",
   "description_bn": "ভিনেগার সসে পেঁয়াজ ও ক্যাপসিকাম দিয়ে রান্না করা মুরগি, টক স্বাদের খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "anticuchos-de-corazon-peru",
@@ -12478,7 +12974,7 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Beef Heart, Onion, Vinegar and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Heart, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Aji Panca and stir until fragrant.",
    "Add Beef Heart, Vinegar and Capsicum and stir to mix everything together.",
@@ -12488,7 +12984,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর হৃৎপিণ্ড, পেঁয়াজ, ভিনেগার ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর হৃৎপিণ্ড, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর আহি পাঙ্কা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর হৃৎপিণ্ড, ভিনেগার ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12500,7 +12996,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 288.2,
    "protein": 30.7,
@@ -12542,7 +13038,10 @@
   "description": "Grilled beef heart skewers marinated in chilli, garlic and vinegar.",
   "description_bn": "মরিচ, রসুন ও ভিনেগারে মেরিনেট করা গরুর হৃদপিণ্ডের শিক কাবাব।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "king-kong-peru",
@@ -12574,17 +13073,17 @@
    "কনডেন্সড মিল্ক"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Sugar and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Milk in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Moida (Refined Flour), Sugar, Egg, Milk and Condensed Milk and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Egg, Milk and Condensed Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Condensed Milk near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চিনি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, চিনি, ডিম, দুধ ও কনডেন্সড মিল্ক দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12596,7 +13095,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1051.8,
    "protein": 38.5,
@@ -12636,7 +13135,10 @@
   "description": "Layered cookie from Lambayeque filled with sweet milk caramel and cinnamon.",
   "description_bn": "লাম্বায়েকের স্তরে স্তরে সাজানো বিস্কুট, মিষ্টি দুধের ক্যারামেল ও দারুচিনি ভরা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "trucha-frita-peru",
@@ -12672,17 +13174,17 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Trout, Moida (Refined Flour), Lime and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Trout, Lime and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Garlic and Onion and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Trout, Moida (Refined Flour) and Lime and stir to mix everything together.",
+   "Add Trout, Refined Flour and Lime and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tomato and Green Chilli near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves and squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ট্রাউট মাছ, ময়দা, কাগজি লেবু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ট্রাউট মাছ, কাগজি লেবু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "রসুন ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ট্রাউট মাছ, ময়দা ও কাগজি লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12694,7 +13196,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1060.2,
    "protein": 65.0,
@@ -12736,7 +13238,10 @@
   "description": "Crisp fried trout from the Andean lakes, served with lime and onion.",
   "description_bn": "আন্দীয় হ্রদের ট্রাউট মাছ মুচমুচে করে ভাজা, লেবু ও পেঁয়াজের সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "locro-de-zapallo-peru",
@@ -12794,7 +13299,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 588.8,
    "protein": 32.7,
@@ -12822,7 +13327,7 @@
   "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "alu",
    "mozzarella",
    "milk",
@@ -12836,7 +13341,10 @@
   "description": "Creamy Andean pumpkin stew with potato, cheese and milk.",
   "description_bn": "আলু, পনির ও দুধ দিয়ে রান্না করা আন্দীয় কুমড়ার মসৃণ ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "alfajores-peruanos",
@@ -12868,17 +13376,17 @@
    "কনডেন্সড মিল্ক"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Sugar and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Moida (Refined Flour), Sugar, Egg and Condensed Milk and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Egg and Condensed Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Condensed Milk near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চিনি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, চিনি, ডিম ও কনডেন্সড মিল্ক দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12890,7 +13398,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1098.4,
    "protein": 35.4,
@@ -12930,7 +13438,10 @@
   "description": "Delicate shortbread sandwich cookies filled with sweet milk caramel.",
   "description_bn": "মিষ্টি দুধের ক্যারামেল ভরা নরম শর্টব্রেড বিস্কুট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "sudado-de-mariscos-peru",
@@ -12968,10 +13479,10 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Squid, Snapper, Tomato, Onion and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Squid, Snapper, Tomato, Onion and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Shrimp (Prawns), Squid, Snapper, Tomato and Lime and stir to mix everything together.",
+   "Add Shrimp, Squid, Snapper, Tomato and Lime and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Capsicum near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves and squeeze over Lime just before serving.",
@@ -12990,7 +13501,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 620.8,
    "protein": 106.5,
@@ -13033,7 +13544,10 @@
   "description": "Mixed seafood gently steamed in a tomato and lime broth with onion.",
   "description_bn": "টমেটো ও লেবুর ঝোলে পেঁয়াজ দিয়ে ভাপে রান্না করা মিশ্র সামুদ্রিক খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "aji-de-atun",
@@ -13071,7 +13585,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Tuna, Walnut and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tuna and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Parmesan in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Aji Amarillo and stir until fragrant.",
    "Add Tuna, Walnut and Milk and stir to mix everything together.",
@@ -13081,7 +13595,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "টুনা মাছ, আখরোট ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টুনা মাছ ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও পারমেজান পনির গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর আহি আমারিলো দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "টুনা মাছ, আখরোট ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13093,7 +13607,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1191.7,
    "protein": 108.0,
@@ -13136,7 +13650,10 @@
   "description": "Tuna in a creamy yellow chilli sauce with milk, walnut and parmesan.",
   "description_bn": "দুধ, আখরোট ও পারমেসান দিয়ে তৈরি নরম হলুদ মরিচের সসে টুনা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "causa-de-pulpo",
@@ -13196,7 +13713,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 754.5,
    "protein": 51.5,
@@ -13239,7 +13756,10 @@
   "description": "Layered potato cake with yellow chilli and lime, topped with octopus and avocado.",
   "description_bn": "হলুদ মরিচ ও লেবু দিয়ে মাখানো স্তরযুক্ত আলুর কেক, উপরে অক্টোপাস ও অ্যাভোকাডো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "seco-de-pescado",
@@ -13299,7 +13819,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 440.7,
    "protein": 48.8,
@@ -13342,7 +13862,10 @@
   "description": "Fish simmered in a green coriander sauce with onion, garlic and peppers.",
   "description_bn": "পেঁয়াজ, রসুন ও মরিচ দিয়ে সবুজ ধনেপাতার সসে সিদ্ধ করা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "ceviche-de-champinones",
@@ -13402,7 +13925,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 512.0,
    "protein": 14.1,
@@ -13445,7 +13968,10 @@
   "description": "Mushrooms cured in lime juice with onion, yellow chilli, tomato and peppers.",
   "description_bn": "পেঁয়াজ, হলুদ মরিচ, টমেটো ও মরিচ দিয়ে লেবুর রসে ভেজানো মাশরুম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "chicharron-de-calamar",
@@ -13481,17 +14007,17 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Squid, Moida (Refined Flour), Egg, Lime and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Squid, Egg, Lime and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Squid, Moida (Refined Flour), Egg and Lime and stir to mix everything together.",
+   "Add Squid, Refined Flour, Egg and Lime and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum and Tomato near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "স্কুইড, ময়দা, ডিম, কাগজি লেবু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্কুইড, ডিম, কাগজি লেবু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "স্কুইড, ময়দা, ডিম ও কাগজি লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13503,7 +14029,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1175.0,
    "protein": 68.7,
@@ -13545,7 +14071,10 @@
   "description": "Crisp fried squid rings in a light batter, served with lime and onion.",
   "description_bn": "হালকা ব্যাটারে ভাজা মুচমুচে স্কুইডের রিং, লেবু ও পেঁয়াজ দিয়ে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "sopa-de-maiz-con-queso-peru",
@@ -13603,7 +14132,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 597.5,
    "protein": 34.1,
@@ -13645,7 +14174,10 @@
   "description": "Creamy corn soup with melted cheese, onion and garlic.",
   "description_bn": "গলানো চিজ, পেঁয়াজ ও রসুন দিয়ে রান্না করা নরম ভুট্টার স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "locro-de-papas-peru",
@@ -13705,7 +14237,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 696.0,
    "protein": 43.7,
@@ -13748,7 +14280,10 @@
   "description": "Thick potato stew with cheese, milk and yellow chilli, served hot.",
   "description_bn": "চিজ, দুধ ও হলুদ মরিচ দিয়ে রান্না করা ঘন আলুর ঝোল, গরম পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "olluquito-con-pollo",
@@ -13786,7 +14321,7 @@
    "আলু"
   ],
   "steps_en": [
-   "Wash and prepare Olluco, Chicken Breast, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken Breast, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Olluco, Chicken Breast, Tomato and Capsicum and stir to mix everything together.",
@@ -13796,7 +14331,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ওলুকো, মুরগির বুকের মাংস, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগির বুকের মাংস, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ওলুকো, মুরগির বুকের মাংস, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13808,7 +14343,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 522.5,
    "protein": 44.2,
@@ -13851,7 +14386,10 @@
   "description": "Andean olluco tubers stewed with chicken, tomato, onion and peppers.",
   "description_bn": "মুরগির মাংস, টমেটো, পেঁয়াজ ও মরিচ দিয়ে রান্না করা আন্দিজের ওইউকো আলুর ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "mazamorra-de-chancaca",
@@ -13887,17 +14425,17 @@
    "ডুমুর"
   ],
   "steps_en": [
-   "Wash and prepare Chancaca, Moida (Refined Flour), Lemon and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Cinnamon and Cloves and stir until fragrant.",
-   "Add Chancaca, Moida (Refined Flour), Lemon and Water and stir to mix everything together.",
+   "Add Chancaca, Refined Flour, Lemon and Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Walnut and Fig near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চানকাকা, ময়দা, লেবু ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "দারুচিনি ও লবঙ্গ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "চানকাকা, ময়দা, লেবু ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13909,7 +14447,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1110.1,
    "protein": 26.7,
@@ -13951,7 +14489,10 @@
   "description": "Sweet pudding of unrefined cane sugar with cinnamon, clove and lemon.",
   "description_bn": "দারুচিনি, লবঙ্গ ও লেবু দিয়ে তৈরি অপরিশোধিত আখের চিনির মিষ্টি পুডিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "causa-de-palta",
@@ -14011,7 +14552,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 594.1,
    "protein": 22.0,
@@ -14054,7 +14595,10 @@
   "description": "Layered potato cake with yellow chilli and lime, filled with creamy avocado.",
   "description_bn": "হলুদ মরিচ ও লেবু দিয়ে মাখানো স্তরযুক্ত আলুর কেক, ভেতরে নরম অ্যাভোকাডো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "ceviche-de-pescado-peru",
@@ -14112,7 +14656,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 558.3,
    "protein": 47.5,
@@ -14154,7 +14698,10 @@
   "description": "Classic Peruvian ceviche of white fish cured in lime with sweet potato and corn.",
   "description_bn": "লেবুর রসে ম্যারিনেট করা সাদা মাছের ক্লাসিক পেরুর সেভিচে, মিষ্টি আলু ও ভুট্টা সহ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "lomo-saltado-pollo-peru",
@@ -14214,7 +14761,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1447.6,
    "protein": 83.0,
@@ -14257,7 +14804,10 @@
   "description": "Chicken stir-fry with tomato, onion and fries served over rice, a Peruvian favourite.",
   "description_bn": "টমেটো, পেঁয়াজ ও আলুভাজা দিয়ে ভাতের উপর পরিবেশিত মুরগির স্টির-ফ্রাই, পেরুর প্রিয় খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "arroz-pollo-verde-peru",
@@ -14317,7 +14867,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1215.2,
    "protein": 83.5,
@@ -14360,7 +14910,10 @@
   "description": "Green chicken rice coloured with spinach and coriander, a festive Peruvian dish.",
   "description_bn": "পালং ও ধনেপাতা দিয়ে সবুজ রঙের মুরগির ভাত, পেরুর উৎসবের খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "papa-huancaina-huevo-peru",
@@ -14398,7 +14951,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Egg and Breadcrumbs — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Feta Cheese, Milk and Olive Oil in a large pot over medium heat.",
    "Add Green Chilli and stir until fragrant.",
    "Add Potato, Egg, Breadcrumbs and Milk and stir to mix everything together.",
@@ -14408,7 +14961,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, ডিম ও ব্রেডক্রাম্ব ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ফেটা পনির, দুধ ও জলপাই তেল গরম করুন।",
    "কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, ডিম, ব্রেডক্রাম্ব ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14420,7 +14973,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 980.9,
    "protein": 40.8,
@@ -14463,7 +15016,10 @@
   "description": "Boiled potatoes and egg in creamy yellow chilli cheese sauce, a Peruvian starter.",
   "description_bn": "মসৃণ হলুদ মরিচের পনিরের সসে সেদ্ধ আলু ও ডিম, পেরুর শুরুর খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "sopa-quinua-pollo-peru",
@@ -14501,7 +15057,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Quinoa, Chicken, Potato, Carrot and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Potato, Carrot and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
    "Add Quinoa, Chicken, Potato and Carrot and stir to mix everything together.",
@@ -14511,7 +15067,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কুইনোয়া, মুরগি, আলু, গাজর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, আলু, গাজর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুইনোয়া, মুরগি, আলু ও গাজর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14523,7 +15079,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1130.7,
    "protein": 90.6,
@@ -14566,7 +15122,10 @@
   "description": "Nourishing quinoa soup with chicken, potato and carrot from the Andes.",
   "description_bn": "আন্দিজের মুরগি, আলু ও গাজর দিয়ে পুষ্টিকর কিনুয়ার স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "causa-de-trucha-peru",
@@ -14604,7 +15163,7 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Trout, Lime, Avocado, Mayonnaise and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Trout, Lime, Avocado and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
    "Add Potato, Trout, Lime, Avocado and Mayonnaise and stir to mix everything together.",
@@ -14614,7 +15173,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, ট্রাউট মাছ, কাগজি লেবু, অ্যাভোকাডো, মেয়োনিজ ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, ট্রাউট মাছ, কাগজি লেবু, অ্যাভোকাডো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, ট্রাউট মাছ, কাগজি লেবু, অ্যাভোকাডো ও মেয়োনিজ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14626,7 +15185,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 927.5,
    "protein": 62.6,
@@ -14669,7 +15228,10 @@
   "description": "Layered potato terrine with trout, avocado and lime, served chilled.",
   "description_bn": "ট্রাউট মাছ, অ্যাভোকাডো ও লেবু দিয়ে স্তরে স্তরে সাজানো আলুর টেরিন, ঠান্ডা পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "seco-pollo-frejoles-peru",
@@ -14707,10 +15269,10 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Black Beans (Cooked), Onion and Jasmine Rice — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Black Beans, Onion and Jasmine Rice — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Chicken, Black Beans (Cooked) and Jasmine Rice and stir to mix everything together.",
+   "Add Chicken, Black Beans and Jasmine Rice and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum and Green Chilli near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -14729,7 +15291,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1423.2,
    "protein": 97.7,
@@ -14772,7 +15334,10 @@
   "description": "Coriander-braised chicken served with beans and rice, a northern Peruvian classic.",
   "description_bn": "ধনেপাতায় সেদ্ধ মুরগি, শিম ও ভাতের সঙ্গে পরিবেশন, উত্তর পেরুর ক্লাসিক খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "chupe-de-olluco-peru",
@@ -14810,7 +15375,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Olluco, Potato, Egg and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Feta Cheese in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
    "Add Olluco, Potato, Egg and Milk and stir to mix everything together.",
@@ -14820,7 +15385,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ওলুকো, আলু, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও ফেটা পনির গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ওলুকো, আলু, ডিম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14832,7 +15397,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 799.3,
    "protein": 38.8,
@@ -14875,7 +15440,10 @@
   "description": "Creamy Andean soup of olluco tubers with potato, cheese and egg.",
   "description_bn": "আলু, পনির ও ডিম দিয়ে আন্দিজের ওয়ুকো কন্দের মসৃণ স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "aji-de-pollo-peru",
@@ -14913,7 +15481,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Bread Loaf, Potato, Walnut and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Potato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Milk in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
    "Add Chicken, Bread Loaf, Potato, Walnut and Milk and stir to mix everything together.",
@@ -14923,7 +15491,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, পাউরুটি, আলু, আখরোট ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, আলু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, পাউরুটি, আলু, আখরোট ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14935,7 +15503,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1304.2,
    "protein": 100.8,
@@ -14978,7 +15546,10 @@
   "description": "Shredded chicken in creamy yellow chilli sauce with potato and walnuts.",
   "description_bn": "আলু ও আখরোট সহ মসৃণ হলুদ মরিচের সসে কাটা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "trucha-al-horno-peru",
@@ -15016,7 +15587,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Trout, Lemon, Potato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Trout, Lemon and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Trout, Lemon and Potato and stir to mix everything together.",
@@ -15026,7 +15597,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ট্রাউট মাছ, লেবু, আলু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ট্রাউট মাছ, লেবু ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ট্রাউট মাছ, লেবু ও আলু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15038,7 +15609,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 616.3,
    "protein": 47.9,
@@ -15081,7 +15652,10 @@
   "description": "Oven-baked trout with lemon and garlic, served with roast potatoes.",
   "description_bn": "লেবু ও রসুন দিয়ে ওভেনে বেক করা ট্রাউট মাছ, ভাজা আলুর সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "ceviche-de-pulpo-peruano-peru",
@@ -15141,7 +15715,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 518.3,
    "protein": 37.1,
@@ -15184,7 +15758,10 @@
   "description": "Tender octopus cured in lime juice with onion, tomato and chilli.",
   "description_bn": "লেবুর রসে ভেজানো নরম অক্টোপাস, পেঁয়াজ, টমেটো ও কাঁচা মরিচ দিয়ে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "estofado-de-cordero-peru",
@@ -15244,7 +15821,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1367.2,
    "protein": 57.1,
@@ -15287,7 +15864,10 @@
   "description": "Slow braised lamb in tomato and pepper sauce with carrot and onion.",
   "description_bn": "টমেটো ও ক্যাপসিকামের সসে ধীরে রান্না ভেড়ার মাংস, গাজর ও পেঁয়াজ দিয়ে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "papa-rellena-de-pollo-peru",
@@ -15330,7 +15910,7 @@
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Potato, Chicken Breast, Egg and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Black Pepper, Parsley and Olives (Zaytun) near the end so they stay fresh.",
+   "Stir in Black Pepper, Parsley and Olives near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -15347,7 +15927,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 589.5,
    "protein": 53.3,
@@ -15390,7 +15970,10 @@
   "description": "Mashed potato stuffed with seasoned chicken, crisp fried.",
   "description_bn": "মুরগির পুর ভরা ম্যাশ করা আলু, মচমচে ভাজা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "sopa-de-frijoles-peru",
@@ -15428,10 +16011,10 @@
    "লম্বা দানার সাদা চাল"
   ],
   "steps_en": [
-   "Wash and prepare Black Beans (Cooked), Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Black Beans, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often.",
-   "Add Black Beans (Cooked), Tomato and Capsicum and stir to mix everything together.",
+   "Add Black Beans, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves, Lime and Long-Grain White Rice near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -15450,7 +16033,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1122.2,
    "protein": 36.7,
@@ -15493,7 +16076,10 @@
   "description": "Hearty bean soup with onion, garlic, ginger and tomato.",
   "description_bn": "পেঁয়াজ, রসুন, আদা ও টমেটো দিয়ে ঘন শিমের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "chupe-de-camarones-con-queso-peru",
@@ -15531,10 +16117,10 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Potato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Potato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Queso Fresco in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Shrimp (Prawns), Potato and Milk and stir to mix everything together.",
+   "Add Shrimp, Potato and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tomato, Coriander Leaves and Capsicum near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -15553,7 +16139,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 708.2,
    "protein": 59.2,
@@ -15596,7 +16182,10 @@
   "description": "Creamy shrimp and potato chowder with fresh cheese.",
   "description_bn": "তাজা পনির দিয়ে চিংড়ি ও আলুর ক্রিমি স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "aji-de-gallina-con-papa-peru",
@@ -15658,7 +16247,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1461.1,
    "protein": 107.0,
@@ -15702,7 +16291,10 @@
   "description": "Shredded chicken in a creamy yellow chilli sauce served over potato.",
   "description_bn": "হলুদ মরিচের ক্রিমি সসে ছেঁড়া মুরগি, আলুর উপর পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "tamal-de-pollo-peruano",
@@ -15740,17 +16332,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Chicken Breast, Onion, Tomato and Olives (Zaytun) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken Breast, Onion, Tomato and Olives — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Cornmeal, Chicken Breast, Tomato and Olives (Zaytun) and stir to mix everything together.",
+   "Add Cornmeal, Chicken Breast, Tomato and Olives and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum, Coriander Leaves and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, মুরগির বুকের মাংস, পেঁয়াজ, টমেটো ও অলিভ / জয়তুন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগির বুকের মাংস, পেঁয়াজ, টমেটো ও অলিভ / জয়তুন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ভুট্টার গুঁড়া, মুরগির বুকের মাংস, টমেটো ও অলিভ / জয়তুন দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15762,7 +16354,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 709.7,
    "protein": 46.7,
@@ -15805,7 +16397,10 @@
   "description": "Cornmeal tamale filled with chicken, onion and olives, steamed in leaf.",
   "description_bn": "মুরগি, পেঁয়াজ ও জলপাইয়ের পুর ভরা ভুট্টার তামাল, পাতায় ভাপে রান্না।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "causa-de-langostinos-peru",
@@ -15843,17 +16438,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Shrimp (Prawns), Avocado, Lime, Onion and Mayonnaise — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Shrimp, Avocado, Lime and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Potato, Shrimp (Prawns), Avocado, Lime and Mayonnaise and stir to mix everything together.",
+   "Add Potato, Shrimp, Avocado, Lime and Mayonnaise and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tomato, Coriander Leaves and Black Pepper near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, চিংড়ি, অ্যাভোকাডো, কাগজি লেবু, পেঁয়াজ ও মেয়োনিজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, চিংড়ি, অ্যাভোকাডো, কাগজি লেবু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "আলু, চিংড়ি, অ্যাভোকাডো, কাগজি লেবু ও মেয়োনিজ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15865,7 +16460,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 665.3,
    "protein": 39.0,
@@ -15908,7 +16503,10 @@
   "description": "Layered potato cake topped with prawns, avocado and lime.",
   "description_bn": "চিংড়ি, অ্যাভোকাডো ও লেবু দিয়ে সাজানো স্তরযুক্ত আলুর কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "lomo-saltado-de-res-con-papa-peru",
@@ -15968,7 +16566,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1209.6,
    "protein": 54.4,
@@ -16011,7 +16609,10 @@
   "description": "Stir fried beef with potato, tomato and onion served over rice.",
   "description_bn": "আলু, টমেটো ও পেঁয়াজ দিয়ে ভাজা গরুর মাংস, ভাতের উপর পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  },
  {
   "id": "picarones-de-camote-peru",
@@ -16047,16 +16648,16 @@
    "লেবুর খোসা"
   ],
   "steps_en": [
-   "Wash and prepare Sweet Potato, Pumpkin, Moida (Refined Flour), Yeast and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sweet Potato and Pumpkin — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Sweet Potato, Pumpkin, Moida (Refined Flour), Yeast and Sugar and stir to mix everything together.",
+   "Add Sweet Potato, Pumpkin, Refined Flour, Yeast and Sugar and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cinnamon, Star Anise and Lemon Zest near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মিষ্টি আলু, কুমড়া, ময়দা, ইস্ট ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মিষ্টি আলু ও কুমড়া ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "মিষ্টি আলু, কুমড়া, ময়দা, ইস্ট ও চিনি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -16067,7 +16668,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 952.0,
    "protein": 26.5,
@@ -16109,6 +16710,9 @@
   "description": "Sweet potato and pumpkin doughnuts, crisp and golden.",
   "description_bn": "মিষ্টি আলু ও কুমড়ার ডোনাট, মচমচে ও সোনালি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Peru"
+  ]
  }
 ]
