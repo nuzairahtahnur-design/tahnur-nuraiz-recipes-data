@@ -108,7 +108,11 @@
    "chives"
   ],
   "description": "Rejesalat — Danish shrimp salad with mayonnaise, dill and lemon.",
-  "description_bn": "রেয়েসালাত — মেয়োনিজ, ডিল ও লেবু দিয়ে তৈরি ডেনমার্কের চিংড়ির সালাদ।"
+  "description_bn": "রেয়েসালাত — মেয়োনিজ, ডিল ও লেবু দিয়ে তৈরি ডেনমার্কের চিংড়ির সালাদ।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gulerodsstuvning",
@@ -221,7 +225,11 @@
    "lemon"
   ],
   "description": "Gulerodsstuvning — Danish stewed carrots in creamy butter sauce.",
-  "description_bn": "গুলেরোদস্তুভনিং — ক্রিমি মাখনের সসে রান্না করা ডেনমার্কের গাজরের তরকারি।"
+  "description_bn": "গুলেরোদস্তুভনিং — ক্রিমি মাখনের সসে রান্না করা ডেনমার্কের গাজরের তরকারি।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fiskefilet",
@@ -334,7 +342,11 @@
    "cucumber"
   ],
   "description": "Fiskefilet — Danish breaded fried fish fillet with lemon and butter.",
-  "description_bn": "ফিসকেফিলে — লেবু ও মাখন দিয়ে তৈরি ডেনমার্কের ভাজা মাছের ফিলে।"
+  "description_bn": "ফিসকেফিলে — লেবু ও মাখন দিয়ে তৈরি ডেনমার্কের ভাজা মাছের ফিলে।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "oksegryde",
@@ -450,7 +462,11 @@
    "thyme"
   ],
   "description": "Oksegryde — Danish slow-cooked beef stew with onion and carrot.",
-  "description_bn": "ওকসেগ্রিদে — পেঁয়াজ ও গাজর দিয়ে ধীরে রান্না করা ডেনমার্কের গরুর মাংসের স্ট্যু।"
+  "description_bn": "ওকসেগ্রিদে — পেঁয়াজ ও গাজর দিয়ে ধীরে রান্না করা ডেনমার্কের গরুর মাংসের স্ট্যু।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kyllingefrikadeller",
@@ -566,7 +582,11 @@
    "chives"
   ],
   "description": "Kyllingefrikadeller — Danish pan-fried chicken meatballs with parsley.",
-  "description_bn": "কিলিংগেফ্রিকাদেলের — পার্সলে দিয়ে তৈরি ডেনমার্কের ভাজা মুরগির মিটবল।"
+  "description_bn": "কিলিংগেফ্রিকাদেলের — পার্সলে দিয়ে তৈরি ডেনমার্কের ভাজা মুরগির মিটবল।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pandekager",
@@ -674,7 +694,11 @@
    "cream"
   ],
   "description": "Pandekager — Danish thin pancakes served with berries and cream.",
-  "description_bn": "পান্দেকাগের — বেরি ও ক্রিমের সঙ্গে খাওয়া ডেনমার্কের পাতলা প্যানকেক।"
+  "description_bn": "পান্দেকাগের — বেরি ও ক্রিমের সঙ্গে খাওয়া ডেনমার্কের পাতলা প্যানকেক।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "smorrebrod-ost",
@@ -785,7 +809,11 @@
    "paprika"
   ],
   "description": "Smørrebrød med Ost — Danish open sandwich with cheese on rye bread.",
-  "description_bn": "স্মোরেব্রোদ মেদ ওস্ত — রাই রুটির ওপর পনির দিয়ে তৈরি ডেনমার্কের খোলা স্যান্ডউইচ।"
+  "description_bn": "স্মোরেব্রোদ মেদ ওস্ত — রাই রুটির ওপর পনির দিয়ে তৈরি ডেনমার্কের খোলা স্যান্ডউইচ।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "smorrebrod-kylling",
@@ -896,7 +924,11 @@
    "lemon"
   ],
   "description": "Smørrebrød med Kylling — Danish open sandwich with chicken on rye bread.",
-  "description_bn": "স্মোরেব্রোদ মেদ কিলিং — রাই রুটির ওপর মুরগি দিয়ে তৈরি ডেনমার্কের খোলা স্যান্ডউইচ।"
+  "description_bn": "স্মোরেব্রোদ মেদ কিলিং — রাই রুটির ওপর মুরগি দিয়ে তৈরি ডেনমার্কের খোলা স্যান্ডউইচ।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gronsagssuppe",
@@ -1012,7 +1044,11 @@
    "leek"
   ],
   "description": "Grønsagssuppe — Danish green vegetable soup with cream and butter.",
-  "description_bn": "গ্রোনসাগসুপে — ক্রিম ও মাখন দিয়ে তৈরি ডেনমার্কের সবুজ সবজির স্যুপ।"
+  "description_bn": "গ্রোনসাগসুপে — ক্রিম ও মাখন দিয়ে তৈরি ডেনমার্কের সবুজ সবজির স্যুপ।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kartoffelsuppe-dk",
@@ -1128,7 +1164,11 @@
    "rye-bread"
   ],
   "description": "Kartoffelsuppe — Danish creamy potato soup with onion and chives.",
-  "description_bn": "কার্তোফেলসুপে — পেঁয়াজ ও চাইভস দিয়ে তৈরি ডেনমার্কের ক্রিমি আলুর স্যুপ।"
+  "description_bn": "কার্তোফেলসুপে — পেঁয়াজ ও চাইভস দিয়ে তৈরি ডেনমার্কের ক্রিমি আলুর স্যুপ।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "torsk-i-fad",
@@ -1240,7 +1280,11 @@
    "mustard"
   ],
   "description": "Torsk i Fad — Danish cod baked in a creamy dill sauce with onion and lemon.",
-  "description_bn": "তোর্স্ক ই ফাদ — পেঁয়াজ ও লেবু দিয়ে ক্রিমযুক্ত ডিলের সসে বেক করা ড্যানিশ কড।"
+  "description_bn": "তোর্স্ক ই ফাদ — পেঁয়াজ ও লেবু দিয়ে ক্রিমযুক্ত ডিলের সসে বেক করা ড্যানিশ কড।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "blomkalssuppe",
@@ -1351,7 +1395,11 @@
    "parsley"
   ],
   "description": "Blomkålssuppe — Danish creamy cauliflower soup with onion, nutmeg and black pepper.",
-  "description_bn": "ব্লোমকোলসুপে — পেঁয়াজ, জায়ফল ও গোলমরিচ দিয়ে রান্না করা ড্যানিশ ক্রিমযুক্ত ফুলকপির স্যুপ।"
+  "description_bn": "ব্লোমকোলসুপে — পেঁয়াজ, জায়ফল ও গোলমরিচ দিয়ে রান্না করা ড্যানিশ ক্রিমযুক্ত ফুলকপির স্যুপ।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gronaertesuppe",
@@ -1462,7 +1510,11 @@
    "pudina"
   ],
   "description": "Grønærtesuppe — Danish creamy green pea soup with onion, dill and black pepper.",
-  "description_bn": "গ্রোনএরতেসুপে — পেঁয়াজ, ডিল ও গোলমরিচ দিয়ে রান্না করা ড্যানিশ ক্রিমযুক্ত সবুজ মটরের স্যুপ।"
+  "description_bn": "গ্রোনএরতেসুপে — পেঁয়াজ, ডিল ও গোলমরিচ দিয়ে রান্না করা ড্যানিশ ক্রিমযুক্ত সবুজ মটরের স্যুপ।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kartoffelmos-med-persille",
@@ -1571,7 +1623,11 @@
    "roshun"
   ],
   "description": "Kartoffelmos med Persille — Danish mashed potatoes with butter, parsley and nutmeg.",
-  "description_bn": "কার্তোফেলমোস মেদ পেরসিলে — মাখন, পার্সলে ও জায়ফল দিয়ে চটকানো ড্যানিশ আলু।"
+  "description_bn": "কার্তোফেলমোস মেদ পেরসিলে — মাখন, পার্সলে ও জায়ফল দিয়ে চটকানো ড্যানিশ আলু।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "laks-i-ovn",
@@ -1676,7 +1732,11 @@
    "mustard"
   ],
   "description": "Laks i Ovn — Danish oven-baked salmon with lemon, dill and cream.",
-  "description_bn": "লাক্স ই ওভন — লেবু, ডিল ও ক্রিম দিয়ে ওভেনে বেক করা ড্যানিশ স্যামন।"
+  "description_bn": "লাক্স ই ওভন — লেবু, ডিল ও ক্রিম দিয়ে ওভেনে বেক করা ড্যানিশ স্যামন।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gulerodssuppe",
@@ -1791,7 +1851,11 @@
    "parsley"
   ],
   "description": "Gulerodssuppe — Danish creamy carrot soup with onion, dill and black pepper.",
-  "description_bn": "গুলেরোদসুপে — পেঁয়াজ, ডিল ও গোলমরিচ দিয়ে রান্না করা ড্যানিশ ক্রিমযুক্ত গাজরের স্যুপ।"
+  "description_bn": "গুলেরোদসুপে — পেঁয়াজ, ডিল ও গোলমরিচ দিয়ে রান্না করা ড্যানিশ ক্রিমযুক্ত গাজরের স্যুপ।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hvidkalssuppe",
@@ -1909,7 +1973,11 @@
    "roshun"
   ],
   "description": "Hvidkålssuppe — Danish white cabbage soup with carrot, cream and caraway seeds.",
-  "description_bn": "ভিদকোলসুপে — গাজর, ক্রিম ও জিরা বীজ দিয়ে রান্না করা ড্যানিশ সাদা বাঁধাকপির স্যুপ।"
+  "description_bn": "ভিদকোলসুপে — গাজর, ক্রিম ও জিরা বীজ দিয়ে রান্না করা ড্যানিশ সাদা বাঁধাকপির স্যুপ।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "roget-laks-med-dild",
@@ -2012,7 +2080,11 @@
    "cream"
   ],
   "description": "Røget Laks med Dild — Danish smoked salmon served with dill, lemon and mustard butter.",
-  "description_bn": "রোগেত লাক্স মেদ দিলদ — ডিল, লেবু ও সরিষা মাখনের সঙ্গে পরিবেশিত ড্যানিশ ধূমায়িত স্যামন।"
+  "description_bn": "রোগেত লাক্স মেদ দিলদ — ডিল, লেবু ও সরিষা মাখনের সঙ্গে পরিবেশিত ড্যানিশ ধূমায়িত স্যামন।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fiskesuppe-med-flode",
@@ -2130,7 +2202,11 @@
    "parsley"
   ],
   "description": "Fiskesuppe med Fløde — Danish creamy fish soup with cod, salmon, carrot and dill.",
-  "description_bn": "ফিসকেসুপে মেদ ফ্লোদে — কড, স্যামন, গাজর ও ডিল দিয়ে রান্না করা ড্যানিশ ক্রিমযুক্ত মাছের স্যুপ।"
+  "description_bn": "ফিসকেসুপে মেদ ফ্লোদে — কড, স্যামন, গাজর ও ডিল দিয়ে রান্না করা ড্যানিশ ক্রিমযুক্ত মাছের স্যুপ।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "stegt-kylling-med-persille",
@@ -2239,7 +2315,11 @@
    "cream"
   ],
   "description": "Stegt Kylling med Persille — Danish roast chicken with parsley, onion and lemon.",
-  "description_bn": "স্তেগত কিলিং মেদ পেরসিলে — পার্সলে, পেঁয়াজ ও লেবু দিয়ে রান্না করা ড্যানিশ রোস্ট মুরগি।"
+  "description_bn": "স্তেগত কিলিং মেদ পেরসিলে — পার্সলে, পেঁয়াজ ও লেবু দিয়ে রান্না করা ড্যানিশ রোস্ট মুরগি।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vaniljekranse",
@@ -2342,7 +2422,11 @@
    "elach"
   ],
   "description": "Vaniljekranse — buttery vanilla wreath cookies piped into rings and baked until pale gold, a favourite Danish Christmas biscuit.",
-  "description_bn": "ভানিলিয়েক্রানসে — মাখন ও ভ্যানিলার সুগন্ধযুক্ত আংটির আকৃতির কুকি, হালকা সোনালি হওয়া পর্যন্ত বেক করা হয়; ডেনমার্কের বড়দিনের একটি প্রিয় বিস্কুট।"
+  "description_bn": "ভানিলিয়েক্রানসে — মাখন ও ভ্যানিলার সুগন্ধযুক্ত আংটির আকৃতির কুকি, হালকা সোনালি হওয়া পর্যন্ত বেক করা হয়; ডেনমার্কের বড়দিনের একটি প্রিয় বিস্কুট।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "klejner",
@@ -2446,7 +2530,11 @@
    "cream"
   ],
   "description": "Klejner — small strips of cardamom and lemon dough cut, twisted and deep-fried until crisp and golden, a classic Danish Christmas pastry.",
-  "description_bn": "ক্লাইনার — এলাচ ও লেবুর ময়দার ছোট ছোট ফালি কেটে পেঁচিয়ে সোনালি ও মচমচে হওয়া পর্যন্ত ভাজা হয়, ডেনমার্কের বড়দিনের একটি চিরায়ত পেস্ট্রি।"
+  "description_bn": "ক্লাইনার — এলাচ ও লেবুর ময়দার ছোট ছোট ফালি কেটে পেঁচিয়ে সোনালি ও মচমচে হওয়া পর্যন্ত ভাজা হয়, ডেনমার্কের বড়দিনের একটি চিরায়ত পেস্ট্রি।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "karamelrand",
@@ -2546,7 +2634,11 @@
    "cream"
   ],
   "description": "Karamelrand — a silky baked caramel custard of milk, eggs and vanilla, turned out of its mould so the golden caramel runs over the top.",
-  "description_bn": "কারামেলরান্ড — দুধ, ডিম ও ভ্যানিলা দিয়ে বেক করা মসৃণ ক্যারামেল কাস্টার্ড, ছাঁচ থেকে উল্টে পরিবেশন করা হয় যাতে সোনালি ক্যারামেল উপর দিয়ে গড়িয়ে পড়ে।"
+  "description_bn": "কারামেলরান্ড — দুধ, ডিম ও ভ্যানিলা দিয়ে বেক করা মসৃণ ক্যারামেল কাস্টার্ড, ছাঁচ থেকে উল্টে পরিবেশন করা হয় যাতে সোনালি ক্যারামেল উপর দিয়ে গড়িয়ে পড়ে।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "agurkesalat",
@@ -2613,7 +2705,7 @@
    "kcal": 107,
    "protein": 3,
    "carbs": 25,
-   "fat": 0,
+   "fat": 0.1,
    "fiber_g": 6.5,
    "sugar_g": 19.8,
    "sodium_mg": 1233,
@@ -2647,7 +2739,11 @@
    "parsley"
   ],
   "description": "Agurkesalat — thinly sliced cucumber pickled in a sweet-sour vinegar dressing with dill and onion, the crisp Danish salad served with rich meat and fish dishes.",
-  "description_bn": "আগুরকেসালাত — পাতলা করে কাটা শসা মিষ্টি-টক ভিনেগারের ড্রেসিংয়ে ডিল ও পেঁয়াজ দিয়ে আচার করা হয়, ভারী মাংস ও মাছের খাবারের সঙ্গে পরিবেশন করা ডেনমার্কের একটি মচমচে সালাদ।"
+  "description_bn": "আগুরকেসালাত — পাতলা করে কাটা শসা মিষ্টি-টক ভিনেগারের ড্রেসিংয়ে ডিল ও পেঁয়াজ দিয়ে আচার করা হয়, ভারী মাংস ও মাছের খাবারের সঙ্গে পরিবেশন করা ডেনমার্কের একটি মচমচে সালাদ।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gronlangkal",
@@ -2751,7 +2847,11 @@
    "sugar"
   ],
   "description": "Grønlangkål — curly kale simmered soft and stirred into a rich cream sauce with butter and nutmeg, a beloved Danish side dish.",
-  "description_bn": "গ্রোনলাংকোল — কোঁকড়ানো কেল পাতা নরম করে সেদ্ধ করে মাখন ও জায়ফল দিয়ে ঘন ক্রিম সসে মেশানো হয়, ডেনমার্কের একটি প্রিয় সাইড ডিশ।"
+  "description_bn": "গ্রোনলাংকোল — কোঁকড়ানো কেল পাতা নরম করে সেদ্ধ করে মাখন ও জায়ফল দিয়ে ঘন ক্রিম সসে মেশানো হয়, ডেনমার্কের একটি প্রিয় সাইড ডিশ।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "biksemad",
@@ -2855,7 +2955,11 @@
    "white-pepper"
   ],
   "description": "Biksemad — a hearty Danish hash of diced beef and potatoes fried with onion in butter, served with a fried egg on top.",
-  "description_bn": "বিকসেমাদ — কুচি করা গরুর মাংস ও আলু পেঁয়াজের সঙ্গে মাখনে ভেজে বানানো ডেনমার্কের একটি পেট-ভরা খাবার, উপরে ভাজা ডিম দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "বিকসেমাদ — কুচি করা গরুর মাংস ও আলু পেঁয়াজের সঙ্গে মাখনে ভেজে বানানো ডেনমার্কের একটি পেট-ভরা খাবার, উপরে ভাজা ডিম দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "oksebryst-med-peberrod",
@@ -2970,7 +3074,11 @@
    "parsley"
   ],
   "description": "Oksebryst med peberrod — beef brisket simmered with root vegetables and bay leaf until tender, served with a sharp horseradish sauce and boiled potatoes.",
-  "description_bn": "ওকসেব্রুস্ট মেড পেবেরোড — গরুর মাংসের ব্রিসকেট মূলজ সবজি ও তেজপাতা দিয়ে নরম হওয়া পর্যন্ত সেদ্ধ করা হয়, ঝাঁঝালো হর্সর‍্যাডিশ সস ও সেদ্ধ আলুর সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "ওকসেব্রুস্ট মেড পেবেরোড — গরুর মাংসের ব্রিসকেট মূলজ সবজি ও তেজপাতা দিয়ে নরম হওয়া পর্যন্ত সেদ্ধ করা হয়, ঝাঁঝালো হর্সর‍্যাডিশ সস ও সেদ্ধ আলুর সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "torsk-med-sennepssovs",
@@ -3082,7 +3190,11 @@
    "white-pepper"
   ],
   "description": "Torsk med sennepssovs — poached cod fillets in a creamy mustard sauce with onion and dill, a classic Danish fish dinner served with boiled potatoes.",
-  "description_bn": "টর্স্ক মেড সেনেপসভস — ক্রিমি সরিষার ঝোলে পেঁয়াজ ও ডিল দিয়ে সেদ্ধ কড মাছের ফিলে, সেদ্ধ আলুর সঙ্গে পরিবেশন করা ডেনমার্কের একটি চিরায়ত মাছের খাবার।"
+  "description_bn": "টর্স্ক মেড সেনেপসভস — ক্রিমি সরিষার ঝোলে পেঁয়াজ ও ডিল দিয়ে সেদ্ধ কড মাছের ফিলে, সেদ্ধ আলুর সঙ্গে পরিবেশন করা ডেনমার্কের একটি চিরায়ত মাছের খাবার।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sol-over-gudhjem",
@@ -3190,7 +3302,11 @@
    "lemon"
   ],
   "description": "Sol over Gudhjem, \"sun over Gudhjem\" — smoked herring on buttered rye bread topped with a raw egg yolk, radish, chives and red onion, the yolk standing for the sun.",
-  "description_bn": "সোল ওভার গুধিয়েম, অর্থাৎ \"গুধিয়েমের ওপর সূর্য\" — মাখন মাখানো রাই রুটির ওপর ধোঁয়া দেওয়া হেরিং মাছ, উপরে কাঁচা ডিমের কুসুম, মুলা, চাইভস ও লাল পেঁয়াজ; কুসুমটি সূর্যের প্রতীক।"
+  "description_bn": "সোল ওভার গুধিয়েম, অর্থাৎ \"গুধিয়েমের ওপর সূর্য\" — মাখন মাখানো রাই রুটির ওপর ধোঁয়া দেওয়া হেরিং মাছ, উপরে কাঁচা ডিমের কুসুম, মুলা, চাইভস ও লাল পেঁয়াজ; কুসুমটি সূর্যের প্রতীক।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "stjerneskud",
@@ -3304,7 +3420,11 @@
    "cod"
   ],
   "description": "Stjerneskud, the \"shooting star\" — a rye bread open sandwich layered with fried plaice, steamed white fish, shrimps, asparagus and caviar, dressed with mayonnaise and lemon.",
-  "description_bn": "স্টিয়ের্নেস্কুদ, অর্থাৎ \"শুটিং স্টার\" — রাই রুটির ওপর ভাজা প্লাইস মাছ, ভাপে সেদ্ধ সাদা মাছ, চিংড়ি, অ্যাসপারাগাস ও ক্যাভিয়ার সাজানো একটি খোলা স্যান্ডউইচ, মেয়োনেজ ও লেবু দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "স্টিয়ের্নেস্কুদ, অর্থাৎ \"শুটিং স্টার\" — রাই রুটির ওপর ভাজা প্লাইস মাছ, ভাপে সেদ্ধ সাদা মাছ, চিংড়ি, অ্যাসপারাগাস ও ক্যাভিয়ার সাজানো একটি খোলা স্যান্ডউইচ, মেয়োনেজ ও লেবু দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "drommekage",
@@ -3409,7 +3529,11 @@
    "vanilla-bean"
   ],
   "description": "Drømmekage — soft sponge cake topped with a caramelised coconut and brown sugar crust, the Danish dream cake.",
-  "description_bn": "দ্রোমেকাগে — নরম স্পঞ্জ কেকের ওপর ক্যারামেল করা নারকেল ও বাদামি চিনির আবরণ, ডেনমার্কের স্বপ্নের কেক।"
+  "description_bn": "দ্রোমেকাগে — নরম স্পঞ্জ কেকের ওপর ক্যারামেল করা নারকেল ও বাদামি চিনির আবরণ, ডেনমার্কের স্বপ্নের কেক।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bof-med-log",
@@ -3516,7 +3640,11 @@
    "mustard"
   ],
   "description": "Bøf med løg — beef steak topped with a heap of soft fried onions, served with boiled potatoes and brown sauce.",
-  "description_bn": "বোফ মেদ লোগ — নরম ভাজা পেঁয়াজের স্তূপ দিয়ে ঢাকা গরুর স্টেক, সেদ্ধ আলু ও বাদামি ঝোলের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "বোফ মেদ লোগ — নরম ভাজা পেঁয়াজের স্তূপ দিয়ে ঢাকা গরুর স্টেক, সেদ্ধ আলু ও বাদামি ঝোলের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kylling-i-karry",
@@ -3630,7 +3758,11 @@
    "black-pepper"
   ],
   "description": "Kylling i karry — Danish-style chicken curry with apple and cream, mild and comforting, served with rice.",
-  "description_bn": "কিলিং ই কারি — আপেল ও ক্রিম দিয়ে ডেনমার্কের ধাঁচের মুরগির কারি, হালকা ও আরামদায়ক, ভাতের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "কিলিং ই কারি — আপেল ও ক্রিম দিয়ে ডেনমার্কের ধাঁচের মুরগির কারি, হালকা ও আরামদায়ক, ভাতের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hons-i-asparges",
@@ -3740,7 +3872,11 @@
    "white-pepper"
   ],
   "description": "Høns i asparges — tender chicken and asparagus in a creamy white sauce, a classic Danish dish for festive lunches.",
-  "description_bn": "হোন্স ই আসপারগেস — ক্রিমি সাদা ঝোলে নরম মুরগি ও অ্যাসপারাগাস, ডেনমার্কের উৎসবের দুপুরের খাবারের ক্লাসিক খাবার।"
+  "description_bn": "হোন্স ই আসপারগেস — ক্রিমি সাদা ঝোলে নরম মুরগি ও অ্যাসপারাগাস, ডেনমার্কের উৎসবের দুপুরের খাবারের ক্লাসিক খাবার।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fiskeboller",
@@ -3852,7 +3988,11 @@
    "parsley"
   ],
   "description": "Fiskeboller i hvid sovs — light fish dumplings poached in milk and served in a creamy white sauce with lemon and dill.",
-  "description_bn": "ফিস্কেবোলার ই হভিদ সোভস — দুধে সেদ্ধ করা হালকা মাছের ডাম্পলিং, লেবু ও ডিল দিয়ে ক্রিমি সাদা ঝোলে পরিবেশন করা হয়।"
+  "description_bn": "ফিস্কেবোলার ই হভিদ সোভস — দুধে সেদ্ধ করা হালকা মাছের ডাম্পলিং, লেবু ও ডিল দিয়ে ক্রিমি সাদা ঝোলে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "marineret-sild",
@@ -3960,7 +4100,11 @@
    "mustard"
   ],
   "description": "Marineret sild — herring fillets pickled in a sweet vinegar brine with onion, bay leaf and dill, a Danish classic.",
-  "description_bn": "মারিনেরেত সিলদ — পেঁয়াজ, তেজপাতা ও ডিল দিয়ে মিষ্টি ভিনেগারের আচারে হেরিং মাছের ফিলে, ডেনমার্কের ক্লাসিক খাবার।"
+  "description_bn": "মারিনেরেত সিলদ — পেঁয়াজ, তেজপাতা ও ডিল দিয়ে মিষ্টি ভিনেগারের আচারে হেরিং মাছের ফিলে, ডেনমার্কের ক্লাসিক খাবার।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gravad-laks",
@@ -4065,7 +4209,11 @@
    "lemon"
   ],
   "description": "Gravad laks — salmon cured in salt, sugar and dill until silky, sliced thin and served with mustard sauce.",
-  "description_bn": "গ্রাভাদ লাক্স — লবণ, চিনি ও ডিলে মেরিনেট করা সিল্কি স্যামন মাছ, পাতলা করে কেটে সরিষার সসের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "গ্রাভাদ লাক্স — লবণ, চিনি ও ডিলে মেরিনেট করা সিল্কি স্যামন মাছ, পাতলা করে কেটে সরিষার সসের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "stegt-torsk",
@@ -4175,7 +4323,11 @@
    "black-pepper"
   ],
   "description": "Stegt torsk — cod fillets coated in flour and fried golden in butter, served with boiled potatoes, lemon and dill.",
-  "description_bn": "স্তেগত তোর্স্ক — ময়দা মাখিয়ে মাখনে সোনালি করে ভাজা কড মাছের ফিলে, সেদ্ধ আলু, লেবু ও ডিলের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "স্তেগত তোর্স্ক — ময়দা মাখিয়ে মাখনে সোনালি করে ভাজা কড মাছের ফিলে, সেদ্ধ আলু, লেবু ও ডিলের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "smorrebrod-roast-beef",
@@ -4281,7 +4433,11 @@
    "black-pepper"
   ],
   "description": "Smørrebrød med roastbeef — open rye bread sandwich with slices of roast beef, horseradish, crispy onion and remoulade.",
-  "description_bn": "স্মোরেব্রোদ মেদ রোস্টবিফ — রাই রুটির ওপর রোস্টবিফের টুকরো, হর্সর‍্যাডিশ, মুচমুচে পেঁয়াজ ও রেমুলাদ সাজানো খোলা স্যান্ডউইচ।"
+  "description_bn": "স্মোরেব্রোদ মেদ রোস্টবিফ — রাই রুটির ওপর রোস্টবিফের টুকরো, হর্সর‍্যাডিশ, মুচমুচে পেঁয়াজ ও রেমুলাদ সাজানো খোলা স্যান্ডউইচ।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "smorrebrod-shrimp",
@@ -4389,7 +4545,11 @@
    "black-pepper"
   ],
   "description": "Smørrebrød med rejer — open rye bread sandwich piled with shrimp, mayonnaise, lemon and dill, topped with a boiled egg.",
-  "description_bn": "স্মোরেব্রোদ মেদ রেয়ার — রাই রুটির ওপর চিংড়ি, মেয়োনেজ, লেবু ও ডিল সাজানো খোলা স্যান্ডউইচ, সেদ্ধ ডিম দিয়ে সাজানো হয়।"
+  "description_bn": "স্মোরেব্রোদ মেদ রেয়ার — রাই রুটির ওপর চিংড়ি, মেয়োনেজ, লেবু ও ডিল সাজানো খোলা স্যান্ডউইচ, সেদ্ধ ডিম দিয়ে সাজানো হয়।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "stegt-sild",
@@ -4497,7 +4657,11 @@
    "rye-bread"
   ],
   "description": "Floured herring fried crisp in butter and served with pickled onion, a Danish lunch classic.",
-  "description_bn": "ময়দা মাখিয়ে মাখনে মুচমুচে ভাজা হেরিং মাছ, আচারি পেঁয়াজের সঙ্গে ডেনমার্কের দুপুরের ক্লাসিক খাবার।"
+  "description_bn": "ময়দা মাখিয়ে মাখনে মুচমুচে ভাজা হেরিং মাছ, আচারি পেঁয়াজের সঙ্গে ডেনমার্কের দুপুরের ক্লাসিক খাবার।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "honningkage",
@@ -4603,7 +4767,11 @@
    "almond"
   ],
   "description": "Soft Danish honey cake spiced with cinnamon and clove, a traditional Christmas-time bake.",
-  "description_bn": "দারচিনি ও লবঙ্গের মশলায় নরম ডেনিশ মধুর কেক, বড়দিনের ঐতিহ্যবাহী বেক করা পদ।"
+  "description_bn": "দারচিনি ও লবঙ্গের মশলায় নরম ডেনিশ মধুর কেক, বড়দিনের ঐতিহ্যবাহী বেক করা পদ।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "aspargessuppe",
@@ -4713,7 +4881,11 @@
    "parsley"
   ],
   "description": "Creamy Danish asparagus soup, a spring favourite made with fresh white or green asparagus.",
-  "description_bn": "ক্রিমযুক্ত ডেনিশ শতমূলীর সুপ, তাজা সাদা বা সবুজ শতমূলী দিয়ে তৈরি বসন্তের প্রিয় পদ।"
+  "description_bn": "ক্রিমযুক্ত ডেনিশ শতমূলীর সুপ, তাজা সাদা বা সবুজ শতমূলী দিয়ে তৈরি বসন্তের প্রিয় পদ।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "brunede-kartofler",
@@ -4809,7 +4981,11 @@
   ],
   "optional": [],
   "description": "Small potatoes caramelised in butter and sugar until glossy brown, the classic Danish festive side.",
-  "description_bn": "মাখন ও চিনিতে চকচকে বাদামি করে ক্যারামেল করা ছোট আলু, ডেনমার্কের উৎসবের ক্লাসিক সাইড ডিশ।"
+  "description_bn": "মাখন ও চিনিতে চকচকে বাদামি করে ক্যারামেল করা ছোট আলু, ডেনমার্কের উৎসবের ক্লাসিক সাইড ডিশ।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "aeggekage",
@@ -4917,7 +5093,11 @@
    "black-pepper"
   ],
   "description": "Thick Danish egg cake cooked in a pan with onion and tomato, served with rye bread.",
-  "description_bn": "পেঁয়াজ ও টমেটো দিয়ে প্যানে রান্না করা ঘন ডেনিশ ডিমের কেক, রাই রুটির সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "পেঁয়াজ ও টমেটো দিয়ে প্যানে রান্না করা ঘন ডেনিশ ডিমের কেক, রাই রুটির সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gammeldags-aeblekage",
@@ -5023,7 +5203,11 @@
    "kishmish"
   ],
   "description": "Old-fashioned Danish apple cake: layers of stewed apple and buttered crumbs, crowned with cream.",
-  "description_bn": "ডেনমার্কের পুরনো দিনের আপেল কেক: সেদ্ধ আপেল ও মাখন মাখানো গুঁড়োর স্তর, ওপরে ক্রিম।"
+  "description_bn": "ডেনমার্কের পুরনো দিনের আপেল কেক: সেদ্ধ আপেল ও মাখন মাখানো গুঁড়োর স্তর, ওপরে ক্রিম।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "honsekodssuppe",
@@ -5133,7 +5317,11 @@
    "thyme"
   ],
   "description": "Clear Danish chicken soup with carrots, celery and leek, a comforting classic for cold days.",
-  "description_bn": "গাজর, সেলারি ও লিক দিয়ে তৈরি ডেনমার্কের স্বচ্ছ মুরগির সুপ, ঠান্ডা দিনের আরামদায়ক ক্লাসিক পদ।"
+  "description_bn": "গাজর, সেলারি ও লিক দিয়ে তৈরি ডেনমার্কের স্বচ্ছ মুরগির সুপ, ঠান্ডা দিনের আরামদায়ক ক্লাসিক পদ।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "skipperlabskovs",
@@ -5243,7 +5431,11 @@
    "parsley"
   ],
   "description": "A hearty sailors beef and potato stew with bay leaf, long-simmered until the potatoes thicken it.",
-  "description_bn": "তেজপাতা দিয়ে গরুর মাংস ও আলুর ঘন ঝোল, আলু গলে ঘন হওয়া পর্যন্ত ধীরে রান্না করা হয়।"
+  "description_bn": "তেজপাতা দিয়ে গরুর মাংস ও আলুর ঘন ঝোল, আলু গলে ঘন হওয়া পর্যন্ত ধীরে রান্না করা হয়।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "boller-i-karry",
@@ -5356,7 +5548,11 @@
    "capsicum"
   ],
   "description": "Danish meatballs in a mild creamy curry sauce, served over rice — a beloved family dinner.",
-  "description_bn": "হালকা ক্রিমযুক্ত কারি সসে ডেনিশ মিটবল, ভাতের ওপর পরিবেশন করা হয় — পরিবারের প্রিয় খাবার।"
+  "description_bn": "হালকা ক্রিমযুক্ত কারি সসে ডেনিশ মিটবল, ভাতের ওপর পরিবেশন করা হয় — পরিবারের প্রিয় খাবার।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "stegt-rodspaette",
@@ -5464,7 +5660,11 @@
    "dill"
   ],
   "description": "Plaice coated in flour and fried golden in butter, the classic Danish fish supper with potatoes.",
-  "description_bn": "ময়দায় মাখিয়ে মাখনে সোনালি করে ভাজা প্লেইস মাছ, আলুর সঙ্গে ডেনমার্কের ক্লাসিক মাছের খাবার।"
+  "description_bn": "ময়দায় মাখিয়ে মাখনে সোনালি করে ভাজা প্লেইস মাছ, আলুর সঙ্গে ডেনমার্কের ক্লাসিক মাছের খাবার।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kransekage",
@@ -5514,7 +5714,7 @@
    "Serve warm or at room temperature. Store in a covered container for up to 3 days; warm slices gently before serving if you like."
   ],
   "steps_bn": [
-   "হাত ধুয়ে ওভেন 180°C গরম করুন৤ বেকিং ডিশে তেল মাখান বা বেকিং পেপার বিছান৤ বাদামের রিংয়ের টাওয়ার, ডেনমার্কের উৎসবের কেক৤",
+   "হাত ধুয়ে ওভেন 180°সে গরম করুন৤ বেকিং ডিশে তেল মাখান বা বেকিং পেপার বিছান৤ বাদামের রিংয়ের টাওয়ার, ডেনমার্কের উৎসবের কেক৤",
    "সব উপকরণ একত্র করে সাবধানে মেপে নিন৤ বেকিংয়ে সঠিক মাপ জরুরি — ভুল মাপে ফলাফল বদলে যায়, তাই চামচ ছুরি দিয়ে সমান করুন৤",
    "বাদামের আটা প্রস্তুত করুন: ময়দা হলে বেকিং পাউডার আর লবণসহ বড় বাটিতে চেলে নিন যাতে দলা না থাকে আর বাতাস ঢোকে৤ ফল, মাছ বা মাংস হলে ধুয়ে, পরিষ্কার করে রেসিপি অনুযায়ী সমান করে কাটুন৤",
    "আরেকটি বাটিতে নরম মাখন আর চিনি 3–4 মিনিট ফেটান যতক্ষণ না ফ্যাকাশে ও ফুলকো হয়৤ এই ফেটানো বাতাস আটকায়, যা বেক হালকা করে৤",
@@ -5570,7 +5770,11 @@
    "dark-chocolate"
   ],
   "description": "Rings of chewy almond marzipan stacked into a tower — the kransekage of Denmark, the cake of New Year and weddings.",
-  "description_bn": "চিবানো বাদামের মার্জিপানের রিং স্তরে স্তরে টাওয়ার — ডেনমার্কের ক্রানসেকাগে, নববর্ষ ও বিয়ের কেক।"
+  "description_bn": "চিবানো বাদামের মার্জিপানের রিং স্তরে স্তরে টাওয়ার — ডেনমার্কের ক্রানসেকাগে, নববর্ষ ও বিয়ের কেক।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "flodeboller",
@@ -5682,7 +5886,11 @@
    "almond"
   ],
   "description": "A biscuit base topped with a cloud of sweet meringue and coated in chocolate — the flødeboller of Denmark.",
-  "description_bn": "বিস্কুটের ওপরে মিষ্টি মেরিঙ্গুর মেঘ, চকলেটে মোড়া — ডেনমার্কের ফ্লোদেবোলার।"
+  "description_bn": "বিস্কুটের ওপরে মিষ্টি মেরিঙ্গুর মেঘ, চকলেটে মোড়া — ডেনমার্কের ফ্লোদেবোলার।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kanelsnegle",
@@ -5744,7 +5952,7 @@
    "ডো হালকা ময়দা ছিটানো পৃষ্ঠে নিয়ে 8–10 মিনিট মথুন: হাতের তালু দিয়ে ঠেলে, ভাঁজ করে, ঘুরিয়ে আবার করুন৤ মসৃণ হয়ে আঙুল দিলে ফিরে এলে তৈরি৤",
    "ডো গোল করে হালকা তেল মাখানো বাটিতে রেখে পরিষ্কার তোয়ালে দিয়ে ঢাকুন৤ গরম জায়গায় 45–60 মিনিট রেখে দিন যতক্ষণ না দ্বিগুণ হয়৤",
    "ফোলা ডো আস্তে চেপে বাতাস বের করুন, তারপর রেসিপি অনুযায়ী আকার দিন — রুটি, রোল বা গোল৤ লাইন দেওয়া বেকিং ট্রেতে রাখুন৤",
-   "ঢিলেঢালাভাবে ঢেকে আরও 20–30 মিনিট ফুলতে দিন, এর মধ্যে ওভেন 190°C গরম করুন৤ দ্বিতীয়বার ফোলায় রুটি হালকা হয়, ভারী হয় না৤",
+   "ঢিলেঢালাভাবে ঢেকে আরও 20–30 মিনিট ফুলতে দিন, এর মধ্যে ওভেন 190°সে গরম করুন৤ দ্বিতীয়বার ফোলায় রুটি হালকা হয়, ভারী হয় না৤",
    "মাঝের তাকে 25–30 মিনিট বেক করুন যতক্ষণ না উপরে গাঢ় সোনালি হয় আর নিচে টোকা দিলে ফাঁপা শব্দ হয়৤ খুব দ্রুত বাদামি হলে ঢিলেঢালা ফয়েল দিয়ে ঢাকুন৤",
    "রুটি তারের র‍্যাকে তুলে কাটার আগে কমপক্ষে 20 মিনিট ঠান্ডা হতে দিন৤ গরম রুটি কাটলে ভেতরের নরম অংশ চাপা পড়ে — অপেক্ষা করাই সবচেয়ে কঠিন অংশ৤",
    "মাখনের সঙ্গে গরম পরিবেশন করুন৤ পরিষ্কার তোয়ালে বা রুটির ব্যাগে ঘরের তাপমাত্রায় 2 দিন রাখুন, বা কেটে ফ্রিজে 1 মাস পর্যন্ত রাখুন৤"
@@ -5794,7 +6002,11 @@
    "vanilla-bean"
   ],
   "description": "Soft yeasted rolls swirled with cinnamon butter and sugar — the kanelsnegle of Denmark, the cousin of the cinnamon roll.",
-  "description_bn": "দারুচিনি-মাখন ও চিনির প্যাঁচানো নরম খামিরের রোল — ডেনমার্কের কানেলস্নেগলে, সিনামন রোলের আত্মীয়।"
+  "description_bn": "দারুচিনি-মাখন ও চিনির প্যাঁচানো নরম খামিরের রোল — ডেনমার্কের কানেলস্নেগলে, সিনামন রোলের আত্মীয়।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "wienerbrod",
@@ -5856,7 +6068,7 @@
    "ডো হালকা ময়দা ছিটানো পৃষ্ঠে নিয়ে 8–10 মিনিট মথুন: হাতের তালু দিয়ে ঠেলে, ভাঁজ করে, ঘুরিয়ে আবার করুন৤ মসৃণ হয়ে আঙুল দিলে ফিরে এলে তৈরি৤",
    "ডো গোল করে হালকা তেল মাখানো বাটিতে রেখে পরিষ্কার তোয়ালে দিয়ে ঢাকুন৤ গরম জায়গায় 45–60 মিনিট রেখে দিন যতক্ষণ না দ্বিগুণ হয়৤",
    "ফোলা ডো আস্তে চেপে বাতাস বের করুন, তারপর রেসিপি অনুযায়ী আকার দিন — রুটি, রোল বা গোল৤ লাইন দেওয়া বেকিং ট্রেতে রাখুন৤",
-   "ঢিলেঢালাভাবে ঢেকে আরও 20–30 মিনিট ফুলতে দিন, এর মধ্যে ওভেন 190°C গরম করুন৤ দ্বিতীয়বার ফোলায় রুটি হালকা হয়, ভারী হয় না৤",
+   "ঢিলেঢালাভাবে ঢেকে আরও 20–30 মিনিট ফুলতে দিন, এর মধ্যে ওভেন 190°সে গরম করুন৤ দ্বিতীয়বার ফোলায় রুটি হালকা হয়, ভারী হয় না৤",
    "মাঝের তাকে 25–30 মিনিট বেক করুন যতক্ষণ না উপরে গাঢ় সোনালি হয় আর নিচে টোকা দিলে ফাঁপা শব্দ হয়৤ খুব দ্রুত বাদামি হলে ঢিলেঢালা ফয়েল দিয়ে ঢাকুন৤",
    "রুটি তারের র‍্যাকে তুলে কাটার আগে কমপক্ষে 20 মিনিট ঠান্ডা হতে দিন৤ গরম রুটি কাটলে ভেতরের নরম অংশ চাপা পড়ে — অপেক্ষা করাই সবচেয়ে কঠিন অংশ৤",
    "মাখনের সঙ্গে গরম পরিবেশন করুন৤ পরিষ্কার তোয়ালে বা রুটির ব্যাগে ঘরের তাপমাত্রায় 2 দিন রাখুন, বা কেটে ফ্রিজে 1 মাস পর্যন্ত রাখুন৤"
@@ -5909,7 +6121,11 @@
    "custard-powder"
   ],
   "description": "Flaky laminated pastry with a sweet filling — the Danish wienerbrød, the pastry Denmark gave the world.",
-  "description_bn": "মচমচে স্তরযুক্ত পেস্ট্রি মিষ্টি পুরসহ — ডেনিশ ভিনারব্রড, যে পেস্ট্রি ডেনমার্ক বিশ্বকে দিয়েছে।"
+  "description_bn": "মচমচে স্তরযুক্ত পেস্ট্রি মিষ্টি পুরসহ — ডেনিশ ভিনারব্রড, যে পেস্ট্রি ডেনমার্ক বিশ্বকে দিয়েছে।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "risalamande",
@@ -6020,7 +6236,11 @@
    "dark-chocolate"
   ],
   "description": "Chilled rice pudding with whipped cream and chopped almonds, served with warm cherry sauce — the Christmas dessert of Denmark.",
-  "description_bn": "ঠান্ডা চালের পুডিং ফেটানো ক্রিম ও কুচানো বাদামসহ, গরম চেরি সসে — ডেনমার্কের বড়দিনের মিষ্টান্ন।"
+  "description_bn": "ঠান্ডা চালের পুডিং ফেটানো ক্রিম ও কুচানো বাদামসহ, গরম চেরি সসে — ডেনমার্কের বড়দিনের মিষ্টান্ন।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "koldskal",
@@ -6126,7 +6346,11 @@
    "strawberry"
   ],
   "description": "Cold sweetened buttermilk soup with vanilla and lemon, served with crisp kammerjunkere — the summer dessert soup of Denmark.",
-  "description_bn": "ভ্যানিলা ও লেবু দিয়ে মিষ্টি ঠান্ডা বাটারমিল্কের সুপ, মুচমুচে কামারইয়ুঙ্কেরেসহ — ডেনমার্কের গ্রীষ্মের মিষ্টান্ন সুপ।"
+  "description_bn": "ভ্যানিলা ও লেবু দিয়ে মিষ্টি ঠান্ডা বাটারমিল্কের সুপ, মুচমুচে কামারইয়ুঙ্কেরেসহ — ডেনমার্কের গ্রীষ্মের মিষ্টান্ন সুপ।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rodgrod-med-flode",
@@ -6235,7 +6459,11 @@
    "vanilla-bean"
   ],
   "description": "Red summer berries cooked into a thick pudding and served cold with cream — the beloved rødgrød of Denmark.",
-  "description_bn": "লাল গ্রীষ্মের বেরি ঘন পুডিংয়ে রান্না করে ঠান্ডা ক্রিমসহ — ডেনমার্কের প্রিয় রোদগ্রোদ।"
+  "description_bn": "লাল গ্রীষ্মের বেরি ঘন পুডিংয়ে রান্না করে ঠান্ডা ক্রিমসহ — ডেনমার্কের প্রিয় রোদগ্রোদ।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rugbrod",
@@ -6293,7 +6521,7 @@
    "ডো হালকা ময়দা ছিটানো পৃষ্ঠে নিয়ে 8–10 মিনিট মথুন: হাতের তালু দিয়ে ঠেলে, ভাঁজ করে, ঘুরিয়ে আবার করুন৤ মসৃণ হয়ে আঙুল দিলে ফিরে এলে তৈরি৤",
    "ডো গোল করে হালকা তেল মাখানো বাটিতে রেখে পরিষ্কার তোয়ালে দিয়ে ঢাকুন৤ গরম জায়গায় 45–60 মিনিট রেখে দিন যতক্ষণ না দ্বিগুণ হয়৤",
    "ফোলা ডো আস্তে চেপে বাতাস বের করুন, তারপর রেসিপি অনুযায়ী আকার দিন — রুটি, রোল বা গোল৤ লাইন দেওয়া বেকিং ট্রেতে রাখুন৤",
-   "ঢিলেঢালাভাবে ঢেকে আরও 20–30 মিনিট ফুলতে দিন, এর মধ্যে ওভেন 190°C গরম করুন৤ দ্বিতীয়বার ফোলায় রুটি হালকা হয়, ভারী হয় না৤",
+   "ঢিলেঢালাভাবে ঢেকে আরও 20–30 মিনিট ফুলতে দিন, এর মধ্যে ওভেন 190°সে গরম করুন৤ দ্বিতীয়বার ফোলায় রুটি হালকা হয়, ভারী হয় না৤",
    "মাঝের তাকে 25–30 মিনিট বেক করুন যতক্ষণ না উপরে গাঢ় সোনালি হয় আর নিচে টোকা দিলে ফাঁপা শব্দ হয়৤ খুব দ্রুত বাদামি হলে ঢিলেঢালা ফয়েল দিয়ে ঢাকুন৤",
    "রুটি তারের র‍্যাকে তুলে কাটার আগে কমপক্ষে 20 মিনিট ঠান্ডা হতে দিন৤ গরম রুটি কাটলে ভেতরের নরম অংশ চাপা পড়ে — অপেক্ষা করাই সবচেয়ে কঠিন অংশ৤",
    "মাখনের সঙ্গে গরম পরিবেশন করুন৤ পরিষ্কার তোয়ালে বা রুটির ব্যাগে ঘরের তাপমাত্রায় 2 দিন রাখুন, বা কেটে ফ্রিজে 1 মাস পর্যন্ত রাখুন৤"
@@ -6344,7 +6572,11 @@
    "barley"
   ],
   "description": "A dense dark sourdough rye loaf — the foundation of Danish smørrebrød.",
-  "description_bn": "ঘন গাঢ় সাওয়ারডো রাই রুটি — ডেনিশ স্মোরেব্রডের ভিত্তি।"
+  "description_bn": "ঘন গাঢ় সাওয়ারডো রাই রুটি — ডেনিশ স্মোরেব্রডের ভিত্তি।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "karrysild",
@@ -6459,7 +6691,11 @@
    "lemon"
   ],
   "description": "Pickled herring folded into a creamy curry dressing with apple and onion — a Danish smørrebrød classic.",
-  "description_bn": "আচারি হেরিং ক্রিমি কারি ড্রেসিংয়ে আপেল ও পেঁয়াজসহ — ডেনিশ স্মোরেব্রডের ক্লাসিক।"
+  "description_bn": "আচারি হেরিং ক্রিমি কারি ড্রেসিংয়ে আপেল ও পেঁয়াজসহ — ডেনিশ স্মোরেব্রডের ক্লাসিক।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tarteletter",
@@ -6511,7 +6747,7 @@
    "Serve warm or at room temperature. Store in a covered container for up to 3 days; warm slices gently before serving if you like."
   ],
   "steps_bn": [
-   "হাত ধুয়ে ওভেন 180°C গরম করুন৤ বেকিং ডিশে তেল মাখান বা বেকিং পেপার বিছান৤ মুচমুচে টার্টলেটে ক্রিমি মুরগি আর অ্যাসপারাগাস — ডেনিশ পার্টির ক্লাসিক খাবার৤",
+   "হাত ধুয়ে ওভেন 180°সে গরম করুন৤ বেকিং ডিশে তেল মাখান বা বেকিং পেপার বিছান৤ মুচমুচে টার্টলেটে ক্রিমি মুরগি আর অ্যাসপারাগাস — ডেনিশ পার্টির ক্লাসিক খাবার৤",
    "সব উপকরণ একত্র করে সাবধানে মেপে নিন৤ বেকিংয়ে সঠিক মাপ জরুরি — ভুল মাপে ফলাফল বদলে যায়, তাই চামচ ছুরি দিয়ে সমান করুন৤",
    "মুরগি প্রস্তুত করুন: ময়দা হলে বেকিং পাউডার আর লবণসহ বড় বাটিতে চেলে নিন যাতে দলা না থাকে আর বাতাস ঢোকে৤ ফল, মাছ বা মাংস হলে ধুয়ে, পরিষ্কার করে রেসিপি অনুযায়ী সমান করে কাটুন৤",
    "আরেকটি বাটিতে নরম মাখন আর চিনি 3–4 মিনিট ফেটান যতক্ষণ না ফ্যাকাশে ও ফুলকো হয়৤ এই ফেটানো বাতাস আটকায়, যা বেক হালকা করে৤",
@@ -6571,7 +6807,11 @@
    "puff-pastry"
   ],
   "description": "Crisp pastry shells filled with chicken and white asparagus in a creamy white sauce — the Danish celebration starter.",
-  "description_bn": "মচমচে পেস্ট্রির খোলে মুরগি ও সাদা শতমূলী ক্রিমি সাদা সসে — ডেনিশ উদযাপনের স্টার্টার।"
+  "description_bn": "মচমচে পেস্ট্রির খোলে মুরগি ও সাদা শতমূলী ক্রিমি সাদা সসে — ডেনিশ উদযাপনের স্টার্টার।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "millionbof",
@@ -6688,7 +6928,11 @@
    "bay-leaf"
   ],
   "description": "Ground beef broken into a million pieces and simmered in brown gravy over mashed potato — the Danish weeknight classic.",
-  "description_bn": "কিমা গরুর মাংস লক্ষ টুকরো করে বাদামি গ্রেভিতে সেদ্ধ, ম্যাশড আলুর ওপরে — ডেনিশ সপ্তাহের রাতের ক্লাসিক।"
+  "description_bn": "কিমা গরুর মাংস লক্ষ টুকরো করে বাদামি গ্রেভিতে সেদ্ধ, ম্যাশড আলুর ওপরে — ডেনিশ সপ্তাহের রাতের ক্লাসিক।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hakkebof",
@@ -6797,7 +7041,11 @@
    "parsley"
   ],
   "description": "A thick minced-beef patty fried in butter and piled with soft sweet onions and brown gravy — the everyday steak of Denmark.",
-  "description_bn": "মোটা কিমা গরুর প্যাটি মাখনে ভেজে নরম মিষ্টি পেঁয়াজ ও বাদামি গ্রেভিসহ — ডেনমার্কের প্রতিদিনের স্টেক।"
+  "description_bn": "মোটা কিমা গরুর প্যাটি মাখনে ভেজে নরম মিষ্টি পেঁয়াজ ও বাদামি গ্রেভিসহ — ডেনমার্কের প্রতিদিনের স্টেক।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "snowball",
@@ -6897,7 +7145,11 @@
    "basil"
   ],
   "description": "Alchemist icon — a snowball of fermented tomato water, dipped in olive oil, tasting of pan con tomate.",
-  "description_bn": "অ্যালকেমিস্টের আইকনিক পদ — গাঁজনো টমেটোর পানির স্নোবল, অলিভ অয়েলে ডুবিয়ে খাওয়া হয়, স্বাদ পান কন টোমাটের মতো।"
+  "description_bn": "অ্যালকেমিস্টের আইকনিক পদ — গাঁজনো টমেটোর পানির স্নোবল, অলিভ অয়েলে ডুবিয়ে খাওয়া হয়, স্বাদ পান কন টোমাটের মতো।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "razor-clam-tartare",
@@ -7003,7 +7255,11 @@
    "lemon"
   ],
   "description": "Geranium snack — razor clam tartare with tarragon and parsley, wrapped in a thin dough painted to look like a real razor clam.",
-  "description_bn": "জেরানিয়ামের স্ন্যাক — ট্যারাগন ও পার্সলেসহ রেজর ক্ল্যামের টারটার, আসল ঝিনুকের মতো দেখতে পাতলা ময়দায় মোড়ানো।"
+  "description_bn": "জেরানিয়ামের স্ন্যাক — ট্যারাগন ও পার্সলেসহ রেজর ক্ল্যামের টারটার, আসল ঝিনুকের মতো দেখতে পাতলা ময়দায় মোড়ানো।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "geranium-yellow-beetroot",
@@ -7107,7 +7363,11 @@
    "olive-oil"
   ],
   "description": "Geranium opening course — lightly pickled yellow beetroot with smoked yoghurt, dried mussels and pickled seeds.",
-  "description_bn": "জেরানিয়ামের প্রথম পদ — ধোঁয়া দেওয়া দই, শুকনো ঝিনুক ও আচার করা বীজসহ হালকা আচার করা হলুদ বিটরুট।"
+  "description_bn": "জেরানিয়ামের প্রথম পদ — ধোঁয়া দেওয়া দই, শুকনো ঝিনুক ও আচার করা বীজসহ হালকা আচার করা হলুদ বিটরুট।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sea-urchin-toast",
@@ -7209,7 +7469,11 @@
    "black-pepper"
   ],
   "description": "Noma favourite — fresh sea urchin on crisp toast with butter and lemon.",
-  "description_bn": "নোমার প্রিয় পদ — মাখন ও লেবুসহ মুচমুচে টোস্টে তাজা সি আর্চিন।"
+  "description_bn": "নোমার প্রিয় পদ — মাখন ও লেবুসহ মুচমুচে টোস্টে তাজা সি আর্চিন।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "reindeer-moss-and-cep",
@@ -7267,7 +7531,7 @@
    "ব্যাচের মাঝে তেল গরম রাখুন, এবং প্যানে কখনো বেশি টুকরো দেবেন না: একসঙ্গে বেশি দিলে তেল ঠান্ডা হয়ে খাবার তেলতেলে হয়৤",
    "প্রতিটি ব্যাচ ছিদ্রযুক্ত চামচে তুলে কিচেন পেপারে 1 মিনিট ঝরিয়ে নিন; টুকরোগুলো খাস্তা ও সোনালি দেখা উচিত, ফ্যাকাশে নয়৤",
    "গরম টুকরোগুলোর ওপরে সঙ্গে সঙ্গে একটু লবণ ছিটিয়ে দিন, যখন পৃষ্ঠ এখনো তেলতেলে আছে যাতে লবণ লেগে যায়৤",
-   "বাকিগুলো ভাজার সময় তৈরি ব্যাচগুলো 100°C কম আঁচের ওভেনে গরম রাখুন, যাতে প্রথমগুলো খাস্তা থাকে৤",
+   "বাকিগুলো ভাজার সময় তৈরি ব্যাচগুলো 100°সে কম আঁচের ওভেনে গরম রাখুন, যাতে প্রথমগুলো খাস্তা থাকে৤",
    "রেইনডিয়ার মস অ্যান্ড সেপ গরম ও খাস্তা থাকতে এখনই পরিবেশন করুন, পাশে রেসিপির ডিপিং সস বা গার্নিশ দিন৤"
   ],
   "photos": [
@@ -7314,7 +7578,11 @@
    "black-pepper"
   ],
   "description": "Noma classic — crisp fried reindeer moss dusted with cep powder, dipped in juniper cream.",
-  "description_bn": "নোমার ক্লাসিক — সেপ গুঁড়ো ছিটানো মুচমুচে ভাজা রেইনডিয়ার মস, জুনিপার ক্রিমে ডুবিয়ে খাওয়া হয়।"
+  "description_bn": "নোমার ক্লাসিক — সেপ গুঁড়ো ছিটানো মুচমুচে ভাজা রেইনডিয়ার মস, জুনিপার ক্রিমে ডুবিয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pickled-smoked-quails-egg",
@@ -7417,7 +7685,11 @@
    "black-pepper"
   ],
   "description": "A Noma classic — lightly smoked and pickled quail eggs served on a bed of straw.",
-  "description_bn": "নোমার ক্লাসিক — হালকা ধোঁয়া দেওয়া ও আচার করা কোয়েলের ডিম, খড়ের বিছানায় পরিবেশিত।"
+  "description_bn": "নোমার ক্লাসিক — হালকা ধোঁয়া দেওয়া ও আচার করা কোয়েলের ডিম, খড়ের বিছানায় পরিবেশিত।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "radishes-in-edible-soil",
@@ -7523,7 +7795,11 @@
    "lemon"
   ],
   "description": "Redzepi's signature — fresh radishes planted in edible soil of malt and hazelnut flour.",
-  "description_bn": "রেডজেপির স্বাক্ষর — মল্ট ও হ্যাজেলনাট আটার ভোজ্য মাটিতে লাগানো তাজা মূলা।"
+  "description_bn": "রেডজেপির স্বাক্ষর — মল্ট ও হ্যাজেলনাট আটার ভোজ্য মাটিতে লাগানো তাজা মূলা।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hen-and-the-egg",
@@ -7624,7 +7900,11 @@
    "nutmeg"
   ],
   "description": "Redzepi's DIY Noma dish — the diner cooks a duck egg and spinach on a hot plate at the table.",
-  "description_bn": "রেডজেপির নিজে-বানানো নোমা খাবার — অতিথি টেবিলে গরম প্লেটে হাঁসের ডিম ও পালং শাক রান্না করেন।"
+  "description_bn": "রেডজেপির নিজে-বানানো নোমা খাবার — অতিথি টেবিলে গরম প্লেটে হাঁসের ডিম ও পালং শাক রান্না করেন।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "moss-and-cep",
@@ -7735,7 +8015,11 @@
    "lemon"
   ],
   "description": "René Redzepi's Noma icon — crisp fried reindeer moss with cep mushrooms on a bed of green moss.",
-  "description_bn": "রেনে রেডজেপির নোমা আইকন — সবুজ শ্যাওলার বিছানায় মুচমুচে ভাজা রেইনডিয়ার মস ও সেপ মাশরুম।"
+  "description_bn": "রেনে রেডজেপির নোমা আইকন — সবুজ শ্যাওলার বিছানায় মুচমুচে ভাজা রেইনডিয়ার মস ও সেপ মাশরুম।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fiskefrikadeller",
@@ -7849,7 +8133,11 @@
    "butter"
   ],
   "description": "Danish fish cakes, pan-fried and served with remoulade.",
-  "description_bn": "ডেনমার্কের মাছের কেক, ভেজে রেমুলেড দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "ডেনমার্কের মাছের কেক, ভেজে রেমুলেড দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "aebleskiver",
@@ -7959,7 +8247,11 @@
    "icing-sugar"
   ],
   "description": "Danish round pancake balls, often filled with apple and dusted with sugar.",
-  "description_bn": "ডেনমার্কের গোল প্যানকেক বল, প্রায়ই আপেল ভরা ও চিনি ছিটানো থাকে।"
+  "description_bn": "ডেনমার্কের গোল প্যানকেক বল, প্রায়ই আপেল ভরা ও চিনি ছিটানো থাকে।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "frikadeller",
@@ -8015,10 +8307,10 @@
    "সাবান দিয়ে হাত ধুয়ে নিন৤ উপকরণের তালিকা অনুযায়ী সবজি ছুলে, ধুয়ে, কেটে নিন৤ কাঁচা মাংস বা মাছের জন্য আলাদা কাটার বোর্ড ব্যবহার করুন, আর কাঁচা মাংস বা মাছ ধরার পর হাত ও ছুরি আবার ধুয়ে নিন৤",
    "প্রয়োজনীয় কড়াই বা হাঁড়ি, কাঠের চামচ, ধারালো ছুরি, কাটার বোর্ড ও পরিবেশনের প্লেট সাজিয়ে রাখুন৤ পাশে একটি পরিষ্কার তোয়ালে রাখুন, আর ভাজাভাজির কাজ হলে তেল ছিটকালে ঢাকনা দেওয়ার জন্য ঢাকনাটি হাতের কাছে রাখুন৤",
    "চওড়া কড়াইয়ে প্রায় 1 সেন্টিমিটার গভীর করে তেল ঢেলে মাঝারি-উঁচু আঁচে 2 থেকে 3 মিনিট গরম করুন৤ একটু ব্রেডক্রাম্ব ফেলে দেখুন — 30 সেকেন্ডে ফোঁস করে সোনালি হলে তেল তৈরি৤ সাথে সাথে পুড়ে গেলে তেল বেশি গরম, তাই 1 মিনিট কড়াই নামিয়ে রাখুন৤",
-   "কোটিং তৈরি করুন: একটি চ্যাপ্টা প্লেটে ময়দা, দ্বিতীয়টিতে ফেটানো ডিম, তৃতীয়টিতে ব্রেডক্রাম্ব রাখুন৤ beef mince-এর প্রতিটি টুকরো প্রথমে ময়দায়, তারপর ডিমে, তারপর ব্রেডক্রাম্বে মাখিয়ে নিন, হালকা চেপে যাতে কণাগুলো চারদিকে লেগে থাকে৤",
+   "কোটিং তৈরি করুন: একটি চ্যাপ্টা প্লেটে ময়দা, দ্বিতীয়টিতে ফেটানো ডিম, তৃতীয়টিতে ব্রেডক্রাম্ব রাখুন৤ গরুর মাংস mince-এর প্রতিটি টুকরো প্রথমে ময়দায়, তারপর ডিমে, তারপর ব্রেডক্রাম্বে মাখিয়ে নিন, হালকা চেপে যাতে কণাগুলো চারদিকে লেগে থাকে৤",
    "কোট করা টুকরোগুলো নিজের থেকে দূরের দিকে কাত করে গরম তেলে ছাড়ুন, যাতে ছিটা আপনার হাতে না লাগে৤ কড়াইয়ে বেশি টুকরো একসাথে দেবেন না — প্রয়োজনে কয়েক ধাপে ভাজুন, কারণ একসাথে অনেক দিলে তেল ঠান্ডা হয়ে কোটিং নরম হয়ে যায়, মচমচে হয় না৤",
    "প্রথম পাশ 3 থেকে 4 মিনিট না নাড়িয়ে ভাজুন, যতক্ষণ না নিচের দিক গাঢ় সোনালি ও মচমচে হয়৤ বারবার নাড়াচাড়া করা বা তাড়াতাড়ি উল্টানো একটি সাধারণ ভুল — এতে কোটিং খসে যায়, তাই ধৈর্য ধরে কোটিং জমতে দিন৤",
-   "চিমটা দিয়ে প্রতিটি টুকরো সাবধানে উল্টে দ্বিতীয় পাশ আরও 3 থেকে 4 মিনিট ভাজুন, যতক্ষণ না দুই পাশ সমান সোনালি হয়৤ beef mince ভেতর পর্যন্ত পুরোপুরি সেদ্ধ হতে হবে — মুরগিতে কোনো গোলাপি অংশ থাকবে না, মাছ কাঁটাচামচে সহজে খুলে যাবে৤",
+   "চিমটা দিয়ে প্রতিটি টুকরো সাবধানে উল্টে দ্বিতীয় পাশ আরও 3 থেকে 4 মিনিট ভাজুন, যতক্ষণ না দুই পাশ সমান সোনালি হয়৤ গরুর মাংস mince ভেতর পর্যন্ত পুরোপুরি সেদ্ধ হতে হবে — মুরগিতে কোনো গোলাপি অংশ থাকবে না, মাছ কাঁটাচামচে সহজে খুলে যাবে৤",
    "চিমটা দিয়ে টুকরোগুলো তুলে কাগজের তোয়ালে বিছানো প্লেটে 2 মিনিট রাখুন, যাতে বাড়তি তেল শুষে যায় এবং কোটিং মচমচে থাকে৤ গরম থাকতেই একটু লবণ ও লেবু ছিটিয়ে সাথে সাথে পরিবেশন করুন৤",
    "এক চামচ নিয়ে চেখে দেখুন, প্রয়োজন হলে এক চিমটি লবণ বা একটু লেবুর রস দিন৤ মনে রাখবেন, লবণ পরে বাড়ানো যায়, কিন্তু বেশি হয়ে গেলে কমানো যায় না, তাই অল্প অল্প করে দিন৤",
    "চুলা বন্ধ করে খাবারটি 5 মিনিট রেখে দিন, যাতে স্বাদ বসে যায় এবং খাবারটি নিরাপদে ধরার মতো ঠান্ডা হয়৤ Frikadeller গরম প্লেটে গরম গরম পরিবেশন করুন, রেসিপিতে বলা সঙ্গের খাবারের সাথে৤",
@@ -8067,7 +8359,11 @@
    "butter"
   ],
   "description": "Pan-fried Danish meatballs — halal beef version.",
-  "description_bn": "কড়াইয়ে ভাজা ড্যানিশ মিটবল — হালাল গরুর সংস্করণ, আসলে শূকর ও ভেড়া দিয়ে হয়।"
+  "description_bn": "কড়াইয়ে ভাজা ড্যানিশ মিটবল — হালাল গরুর সংস্করণ, আসলে শূকর ও ভেড়া দিয়ে হয়।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "smorrebrod-salmon",
@@ -8173,7 +8469,11 @@
    "chives"
   ],
   "description": "Open rye-bread sandwich with smoked salmon and egg — Denmark's lunch classic.",
-  "description_bn": "রাই রুটির খোলা স্যান্ডউইচ স্মোকড স্যামন ও ডিম দিয়ে — ডেনমার্কের দুপুরের আসল খাবার।"
+  "description_bn": "রাই রুটির খোলা স্যান্ডউইচ স্মোকড স্যামন ও ডিম দিয়ে — ডেনমার্কের দুপুরের আসল খাবার।",
+  "cuisines": [
+   "Denmark"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "danish-franskbrod-loaf",
@@ -8277,10 +8577,12 @@
    "dim"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Danish Franskbrød Loaf is a Bread & Roti dish from Denmark.",
+  "description_bn": "ড্যানিশ ফ্রান্সব্রড লোফ রেসিপি — Denmark এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Denmark"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8388,10 +8690,12 @@
    "cherry-sauce"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Danish Risalamande is a Rice & Biryani dish from Denmark.",
+  "description_bn": "ড্যানিশ রিসালামান্দে রেসিপি — Denmark এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Denmark"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8518,10 +8822,12 @@
    "halal-vegetarian-rennet-cheese",
    "chives"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Danish Chicken Pasta is a Noodles & Pasta dish from Denmark.",
+  "description_bn": "ড্যানিশ চিকেন পাস্তা রেসিপি — Denmark এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Denmark"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8629,10 +8935,12 @@
    "pani"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Danish Rodkal is a Salad & Sides dish from Denmark.",
+  "description_bn": "ড্যানিশ রডকাল রেসিপি — Denmark এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Denmark"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8745,12 +9053,14 @@
   ],
   "optional": [
    "allspice",
-   "tejpata"
+   "bay-leaf"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Danish Braised Red Cabbage is a Vegetarian dish from Denmark.",
+  "description_bn": "ড্যানিশ ব্রেইজড রেড ক্যাবেজ রেসিপি — Denmark এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Denmark"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8871,10 +9181,12 @@
    "vegetable-oil",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Danish Chicken Frikadeller is a Meat & Chicken dish from Denmark.",
+  "description_bn": "ড্যানিশ চিকেন ফ্রিকাডেলার রেসিপি — Denmark এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Denmark"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8989,10 +9301,12 @@
    "lobon-chikon",
    "butter"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Danish Rye Bread is a Bread & Roti dish from Denmark.",
+  "description_bn": "ডেনিশ রাই রুটি রেসিপি — Denmark এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Denmark"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9108,10 +9422,12 @@
    "black-pepper",
    "olive-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Danish Salmon Pasta is a Noodles & Pasta dish from Denmark.",
+  "description_bn": "ড্যানিশ স্যামন পাস্তা রেসিপি — Denmark এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Denmark"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9237,10 +9553,12 @@
    "cooking-cream",
    "apple"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Danish Boller i Karry is a Curry dish from Denmark.",
+  "description_bn": "ড্যানিশ বলার ই কারি রেসিপি — Denmark এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Denmark"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9355,10 +9673,12 @@
    "lebur-rosh",
    "berries"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Danish Rodgrod med Flode Red Berry Pudding is a Desserts & Sweets dish from Denmark.",
+  "description_bn": "ড্যানিশ রোদগ্রোদ মেড ফ্লোদে লাল বেরির পুডিং রেসিপি — Denmark এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Denmark"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9402,11 +9722,8 @@
    "Use the 4 halal beef sausages listed in the ingredients, and keep them cold until you are ready to wrap them so the pastry stays firm. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
    "Raw meat safety: wash your hands and the board well after handling raw meat, keep it away from ready-to-eat food, and cook it right through until the juices run clear and there is no pink left in the middle.",
    "Wrap one strip of pastry in a spiral around each sausage and tuck the ends underneath. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
-   "Raw meat safety: wash your hands and the board well after handling raw meat, keep it away from ready-to-eat food, and cook it right through until the juices run clear and there is no pink left in the middle.",
    "Brush with the beaten egg mixed with milk, sprinkle with sesame seeds and bake for 18 to 20 minutes until puffed and golden. Use oven gloves when you handle the hot tray, and place it on a heatproof surface so it does not burn the worktop.",
-   "Oven safety: always use oven gloves, keep the oven door closed while it bakes, and check the colour through the oven window before opening the door.",
-   "Serve warm with ketchup and mustard for dipping. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
-   "Look, smell and taste as you go: the food should look golden or soft, smell warm and fresh, and if it smells sharp or burnt, turn the heat down to low at once."
+   "Serve warm with ketchup and mustard for dipping. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step."
   ],
   "steps_bn": [
    "ওভেন ২০০°সে তাপমাত্রায় গরম করে বেকিং ট্রেতে বেকিং কাগজ বিছিয়ে নিন৤ গরম ট্রে ধরার সময় ওভেনের গ্লাভস ব্যবহার করুন এবং তাপ সহ্য করতে পারে এমন জায়গায় রাখুন, যাতে টেবিল পুড়ে না যায়৤",
@@ -9416,11 +9733,8 @@
    "তালিকায় থাকা ৪টি হালাল গরুর সসেজ ব্যবহার করুন, এবং মোড়ানোর জন্য প্রস্তুত না হওয়া পর্যন্ত সেগুলো ঠান্ডা রাখুন, যাতে পেস্ট্রি শক্ত থাকে৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
    "কাঁচা মাংসের নিরাপত্তা: কাঁচা মাংস ধরার পর হাত ও কাটার বোর্ড ভালোভাবে ধুয়ে নিন, খাওয়ার জন্য প্রস্তুত খাবার থেকে দূরে রাখুন, এবং ভেতরে গোলাপি ভাব না থাকা পর্যন্ত ও রস পরিষ্কার না হওয়া পর্যন্ত ভালোভাবে রান্না করুন৤",
    "প্রতিটি সসেজের চারপাশে পেস্ট্রির একটি ফিতা সর্পিলাকারে মুড়িয়ে প্রান্তগুলো নিচে গুঁজে দিন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
-   "কাঁচা মাংসের নিরাপত্তা: কাঁচা মাংস ধরার পর হাত ও কাটার বোর্ড ভালোভাবে ধুয়ে নিন, খাওয়ার জন্য প্রস্তুত খাবার থেকে দূরে রাখুন, এবং ভেতরে গোলাপি ভাব না থাকা পর্যন্ত ও রস পরিষ্কার না হওয়া পর্যন্ত ভালোভাবে রান্না করুন৤",
    "দুধে মেশানো ফেটানো ডিম মাখিয়ে তিল ছিটিয়ে ১৮ থেকে ২০ মিনিট ফুলে সোনালি হওয়া পর্যন্ত বেক করুন৤ গরম ট্রে ধরার সময় ওভেনের গ্লাভস ব্যবহার করুন এবং তাপ সহ্য করতে পারে এমন জায়গায় রাখুন, যাতে টেবিল পুড়ে না যায়৤",
-   "ওভেনের নিরাপত্তা: সবসময় ওভেনের গ্লাভস ব্যবহার করুন, বেক করার সময় ওভেনের দরজা বন্ধ রাখুন, এবং দরজা খোলার আগে জানালা দিয়ে রং দেখে নিন৤",
-   "কেচাপ ও সরিষা ডিপ হিসেবে দিয়ে গরম গরম পরিবেশন করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
-   "দেখুন, গন্ধ শুঁকুন ও স্বাদ দেখে এগিয়ে যান: খাবারটি সোনালি বা নরম দেখাতে হবে, গন্ধ উষ্ণ ও তাজা হতে হবে, এবং তীব্র বা পোড়া গন্ধ পেলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤"
+   "কেচাপ ও সরিষা ডিপ হিসেবে দিয়ে গরম গরম পরিবেশন করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤"
   ],
   "photos": [
    "/img/recipes/danish-polsehorn-1.webp",
@@ -9466,10 +9780,12 @@
    "moida"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Danish Polsehorn is a Snacks & Street Food dish from Denmark.",
+  "description_bn": "ড্যানিশ পলসেহর্ন রেসিপি — Denmark এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Denmark"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9584,10 +9900,12 @@
    "crispy-fried-onions",
    "chives"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Danish Grilled Sausages is a BBQ & Grill dish from Denmark.",
+  "description_bn": "ড্যানিশ গ্রিলড সসেজ রেসিপি — Denmark এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Denmark"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9703,15 +10021,17 @@
    "thyme"
   ],
   "optional": [
-   "tejpata",
+   "bay-leaf",
    "lobon-chikon",
    "white-pepper",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Danish Chicken Rice is a Rice & Biryani dish from Denmark.",
+  "description_bn": "ডেনিশ মুরগির ভাত রেসিপি — Denmark এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Denmark"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9821,10 +10141,12 @@
   "optional": [
    "mint-leaves"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Danish Elderflower Cordial is a Drinks dish from Denmark.",
+  "description_bn": "ড্যানিশ এল্ডারফ্লাওয়ার কর্ডিয়াল রেসিপি — Denmark এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Denmark"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9934,10 +10256,12 @@
   "optional": [
    "icing-sugar"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Danish Pandekager is a Breakfast dish from Denmark.",
+  "description_bn": "ড্যানিশ প্যানকেক রেসিপি — Denmark এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Denmark"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10047,10 +10371,12 @@
   "optional": [
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Danish Pasta Salad is a Noodles & Pasta dish from Denmark.",
+  "description_bn": "ডেনিশ পাস্তা সালাদ রেসিপি — Denmark এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Denmark"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10158,10 +10484,12 @@
    "sunflower-seeds"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Danish Rugbrod is a Bread & Roti dish from Denmark.",
+  "description_bn": "ড্যানিশ রাগব্রড রেসিপি — Denmark এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Denmark"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10269,10 +10597,12 @@
    "lemon-wedges"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Danish Smorrebrod is a Snacks & Street Food dish from Denmark.",
+  "description_bn": "ড্যানিশ স্মোরেব্রড রেসিপি — Denmark এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Denmark"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10380,10 +10710,12 @@
    "vanilla-essence"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Danish Aebleskiver is a Desserts & Sweets dish from Denmark.",
+  "description_bn": "ড্যানিশ এবলস্কিভার রেসিপি — Denmark এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Denmark"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10510,10 +10842,12 @@
    "gajor",
    "chini-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Danish Chicken Curry is a Curry dish from Denmark.",
+  "description_bn": "ড্যানিশ চিকেন কারি রেসিপি — Denmark এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Denmark"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10628,10 +10962,12 @@
    "pani",
    "redcurrant-jelly"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Danish Red Cabbage is a Salad & Sides dish from Denmark.",
+  "description_bn": "ড্যানিশ রেড ক্যাবেজ রেসিপি — Denmark এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Denmark"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10744,10 +11080,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Smorrebrod is a Snacks & Street Food dish from Denmark.",
+  "description_bn": "স্মোরেব্রড রেসিপি — Denmark এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Denmark"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10786,17 +11124,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Gorur Stock (Beef Stock), Carrot, Celery, Onion, Parsley and Potato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Carrot, Celery, Onion and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Beef, Gorur Stock (Beef Stock), Carrot, Celery and Potato and stir to mix everything together.",
+   "Add Beef, Beef Stock, Carrot, Celery and Potato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Leek and Black Pepper near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, গরুর স্টক, গাজর, সেলারি, পেঁয়াজ, পার্সলে ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, গাজর, সেলারি, পেঁয়াজ ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "গরুর মাংস, গরুর স্টক, গাজর, সেলারি ও আলু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10808,7 +11146,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 787.1,
    "protein": 60.8,
@@ -10851,7 +11189,10 @@
   "description": "Oksekødssuppe — clear Danish beef soup with root vegetables.",
   "description_bn": "ওকসেকোদসুপে — মূল সবজি দিয়ে রান্না স্বচ্ছ ডেনিশ গরুর স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "porresuppe",
@@ -10887,17 +11228,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Leek, Potato, Onion and Sobji Stock (Vegetable Stock) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Leek, Potato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Butter in a large pot over medium heat.",
    "Add Leek and Onion and cook until soft and fragrant, stirring often.",
-   "Add Potato, Sobji Stock (Vegetable Stock) and Cream and stir to mix everything together.",
+   "Add Potato, Vegetable Stock and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "লিক, আলু, পেঁয়াজ ও সবজির স্টক ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লিক, আলু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম ও মাখন গরম করুন।",
    "লিক ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "আলু, সবজির স্টক ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10909,7 +11250,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 507.7,
    "protein": 7.8,
@@ -10951,7 +11292,10 @@
   "description": "Porresuppe — creamy Danish leek and potato soup.",
   "description_bn": "পোরেসুপে — পেঁয়াজকলি ও আলুর ক্রিমি ডেনিশ স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "svampesuppe",
@@ -10987,17 +11331,17 @@
    "থাইম"
   ],
   "steps_en": [
-   "Wash and prepare Mushroom, Onion and Sobji Stock (Vegetable Stock) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mushroom and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Mushroom, Sobji Stock (Vegetable Stock) and Cream and stir to mix everything together.",
+   "Add Mushroom, Vegetable Stock and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Thyme near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মাশরুম, পেঁয়াজ ও সবজির স্টক ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মাশরুম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম ও মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মাশরুম, সবজির স্টক ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11009,7 +11353,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 369.7,
    "protein": 8.2,
@@ -11051,7 +11395,10 @@
   "description": "Svampesuppe — creamy Danish mushroom soup.",
   "description_bn": "স্ভাম্পেসুপে — ক্রিমি ডেনিশ মাশরুমের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "tomatsuppe-dk",
@@ -11087,17 +11434,17 @@
    "চিকন চিনি"
   ],
   "steps_en": [
-   "Wash and prepare Tomato, Onion and Sobji Stock (Vegetable Stock) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Butter in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Tomato, Sobji Stock (Vegetable Stock) and Cream and stir to mix everything together.",
+   "Add Tomato, Vegetable Stock and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Parsley and Chini Chikon (Fine Sugar) near the end so they stay fresh.",
+   "Stir in Parsley and Fine Sugar near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "টমেটো, পেঁয়াজ ও সবজির স্টক ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম ও মাখন গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "টমেটো, সবজির স্টক ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11109,7 +11456,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 417.1,
    "protein": 4.7,
@@ -11151,7 +11498,10 @@
   "description": "Tomatsuppe — smooth Danish tomato soup with cream.",
   "description_bn": "টোমাটসুপে — ক্রিম দিয়ে রান্না মসৃণ ডেনিশ টমেটোর স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "smorrebrod-aeg",
@@ -11187,7 +11537,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Rye Bread, Egg, Tomato and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Black Pepper and stir until fragrant.",
    "Add Rye Bread, Egg and Tomato and stir to mix everything together.",
@@ -11197,7 +11547,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "রাই রুটি, ডিম, টমেটো ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "রাই রুটি, ডিম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11209,7 +11559,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 575.0,
    "protein": 24.4,
@@ -11251,7 +11601,10 @@
   "description": "Smørrebrød med Æg — open rye sandwich with egg, tomato and dill.",
   "description_bn": "স্মোরেব্রোদ মেদ এগ — ডিম, টমেটো ও ডিল দিয়ে সাজানো রাই রুটির খোলা স্যান্ডউইচ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "smorrebrod-makrel",
@@ -11287,7 +11640,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Rye Bread, Mackerel, Tomato, Onion and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mackerel, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
    "Add Rye Bread, Mackerel and Tomato and stir to mix everything together.",
@@ -11297,7 +11650,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "রাই রুটি, ম্যাকেরেল মাছ, টমেটো, পেঁয়াজ ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ম্যাকেরেল মাছ, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "রাই রুটি, ম্যাকেরেল মাছ ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11309,7 +11662,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 858.4,
    "protein": 48.9,
@@ -11351,7 +11704,10 @@
   "description": "Smørrebrød med Makrel — open rye sandwich with mackerel, tomato and onion.",
   "description_bn": "স্মোরেব্রোদ মেদ মাকরেল — ম্যাকরেল, টমেটো ও পেঁয়াজ দিয়ে সাজানো রাই রুটির খোলা স্যান্ডউইচ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "flodekartofler",
@@ -11389,7 +11745,7 @@
   "steps_en": [
    "Wash and prepare Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Butter in a large pot over medium heat.",
-   "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Lobon Chikon (Fine Salt) and stir until fragrant.",
+   "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Fine Salt and stir until fragrant.",
    "Add Potato and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Thyme near the end so they stay fresh.",
@@ -11409,7 +11765,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 422.1,
    "protein": 5.9,
@@ -11451,7 +11807,10 @@
   "description": "Flødekartofler — Danish potatoes baked in cream with garlic.",
   "description_bn": "ফ্লোদেকারটোফলের — রসুন ও ক্রিমে সেঁকা ডেনিশ আলু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "rodkal",
@@ -11487,17 +11846,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Red Cabbage, Vinegar, Chini Chikon (Fine Sugar) and Apple — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Red Cabbage and Apple — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Cloves and stir until fragrant.",
-   "Add Red Cabbage, Vinegar, Chini Chikon (Fine Sugar) and Apple and stir to mix everything together.",
+   "Add Red Cabbage, Vinegar, Fine Sugar and Apple and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cinnamon and Black Pepper near the end so they stay fresh.",
    "Squeeze over Vinegar just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "লাল বাঁধাকপি, ভিনেগার, চিকন চিনি ও আপেল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লাল বাঁধাকপি ও আপেল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "লবঙ্গ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "লাল বাঁধাকপি, ভিনেগার, চিকন চিনি ও আপেল দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11509,7 +11868,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 281.3,
    "protein": 2.9,
@@ -11551,7 +11910,10 @@
   "description": "Rødkål — sweet-sour Danish braised red cabbage with apple and cloves.",
   "description_bn": "রোদকল — আপেল ও লবঙ্গ দিয়ে রান্না টক-মিষ্টি ডেনিশ লাল বাঁধাকপি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "stegt-al",
@@ -11587,17 +11949,17 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Eel, Lemon, Parsley and Moida (Refined Flour) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eel and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Black Pepper and stir until fragrant.",
-   "Add Eel, Lemon and Moida (Refined Flour) and stir to mix everything together.",
+   "Add Eel, Lemon and Refined Flour and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Potato and Dill near the end so they stay fresh.",
    "Sprinkle over Parsley and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বাইন মাছ, লেবু, পার্সলে ও ময়দা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বাইন মাছ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বাইন মাছ, লেবু ও ময়দা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11609,7 +11971,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1162.5,
    "protein": 43.5,
@@ -11651,7 +12013,10 @@
   "description": "Stegt Ål — fried Danish eel with lemon and parsley.",
   "description_bn": "স্টেগট ওল — লেবু ও পার্সলে দিয়ে ভাজা ডেনিশ বাইন মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "laksesuppe-dk",
@@ -11689,17 +12054,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Salmon, Potato, Carrot, Onion, Dill and Macher Stock (Fish Stock) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Salmon, Potato, Carrot and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Salmon, Potato, Carrot, Macher Stock (Fish Stock) and Cream and stir to mix everything together.",
+   "Add Salmon, Potato, Carrot, Fish Stock and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Black Pepper near the end so they stay fresh.",
    "Sprinkle over Dill just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "স্যামন মাছ, আলু, গাজর, পেঁয়াজ, ডিল ও মাছের স্টক ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্যামন মাছ, আলু, গাজর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "স্যামন মাছ, আলু, গাজর, মাছের স্টক ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11711,7 +12076,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 812.3,
    "protein": 48.2,
@@ -11754,7 +12119,10 @@
   "description": "Laksesuppe — creamy Danish salmon soup with potato and dill.",
   "description_bn": "লাকসেসুপে — আলু ও ডিল দিয়ে রান্না ক্রিমি ডেনিশ স্যামন মাছের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "andesteg",
@@ -11812,7 +12180,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 526.2,
    "protein": 41.2,
@@ -11854,7 +12222,10 @@
   "description": "Crisp roast duck with apples, a Danish Christmas favourite.",
   "description_bn": "আপেলের সঙ্গে খাস্তা রোস্ট হাঁস, ডেনমার্কের বড়দিনের প্রিয় পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "gasesteg",
@@ -11914,7 +12285,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 624.7,
    "protein": 52.3,
@@ -11957,7 +12328,10 @@
   "description": "Golden roast goose with apples and potatoes for festive tables.",
   "description_bn": "উৎসবের টেবিলের জন্য আপেল ও আলুর সঙ্গে সোনালি রোস্ট রাজহাঁস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "lammekolle",
@@ -12000,7 +12374,7 @@
    "Add Garlic and cook until soft and fragrant, stirring often, then add Rosemary and Thyme and stir until fragrant.",
    "Add Lamb, Carrot and Potato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Black Pepper, Lemon and Mustard (Prepared) near the end so they stay fresh.",
+   "Stir in Black Pepper, Lemon and Mustard near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -12017,7 +12391,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 695.7,
    "protein": 43.5,
@@ -12060,7 +12434,10 @@
   "description": "Roast leg of lamb with garlic, rosemary and root vegetables.",
   "description_bn": "রসুন, রোজমেরি ও মূলজ সবজির সঙ্গে রোস্ট করা ভেড়ার পায়ের মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "muslingesuppe",
@@ -12118,7 +12495,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 485.3,
    "protein": 22.3,
@@ -12160,7 +12537,10 @@
   "description": "Creamy mussel soup with celery and onion.",
   "description_bn": "সেলারি ও পেঁয়াজ দিয়ে রান্না করা ক্রিমি ঝিনুকের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "hummerbisque",
@@ -12202,7 +12582,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Lobster, Tomato, Onion, Tomato Paste and Celery — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lobster, Tomato, Onion and Celery — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Butter in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Lobster, Tomato, Tomato Paste, Celery and Cream and stir to mix everything together.",
@@ -12212,7 +12592,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "লবস্টার, টমেটো, পেঁয়াজ, টমেটো পেস্ট ও সেলারি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লবস্টার, টমেটো, পেঁয়াজ ও সেলারি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম ও মাখন গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "লবস্টার, টমেটো, টমেটো পেস্ট, সেলারি ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12224,7 +12604,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 580.6,
    "protein": 44.4,
@@ -12269,7 +12649,10 @@
   "description": "Rich lobster bisque with tomato and cream.",
   "description_bn": "টমেটো ও ক্রিমের সঙ্গে ঘন লবস্টারের বিস্ক স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "bearnaise",
@@ -12305,9 +12688,9 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Egg, Tarragon, Vinegar and Shallot (Chhoto Peyaj) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg and Shallot — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
-   "Add Shallot (Chhoto Peyaj) and cook until soft and fragrant, stirring often.",
+   "Add Shallot and cook until soft and fragrant, stirring often.",
    "Add Egg and Vinegar and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Chives, Black Pepper and Lemon near the end so they stay fresh.",
@@ -12315,7 +12698,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ডিম, ট্যারাগন, ভিনেগার ও ছোট পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ও ছোট পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "ছোট পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ডিম ও ভিনেগার দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12327,7 +12710,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 363.9,
    "protein": 17.0,
@@ -12369,7 +12752,10 @@
   "description": "Buttery bearnaise sauce with tarragon and shallot for grilled meat.",
   "description_bn": "গ্রিল করা মাংসের জন্য ট্যারাগন ও শ্যালটের মাখন-সস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "brunkager",
@@ -12405,10 +12791,10 @@
    "জায়ফল"
   ],
   "steps_en": [
-   "Get Moida (Refined Flour), Brown Sugar and Almond ready before you start.",
+   "Get Refined Flour, Brown Sugar and Almond ready before you start.",
    "Heat Butter in a large pot over medium heat.",
    "Add Cinnamon and Cloves and stir until fragrant.",
-   "Add Moida (Refined Flour), Brown Sugar and Almond and stir to mix everything together.",
+   "Add Refined Flour, Brown Sugar and Almond and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Ginger and Nutmeg near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12427,7 +12813,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1095.2,
    "protein": 27.6,
@@ -12469,7 +12855,10 @@
   "description": "Crisp brown Christmas cookies spiced with cinnamon and clove.",
   "description_bn": "দারুচিনি ও লবঙ্গের মসলায় বড়দিনের খাস্তা বাদামি বিস্কুট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "pebernodder",
@@ -12507,10 +12896,10 @@
    "ডিম"
   ],
   "steps_en": [
-   "Get Moida (Refined Flour) and Sugar ready before you start.",
+   "Get Refined Flour and Sugar ready before you start.",
    "Heat Butter in a large pot over medium heat.",
    "Add Ginger and cook until soft and fragrant, stirring often, then add Cinnamon and White Pepper and stir until fragrant.",
-   "Add Moida (Refined Flour) and Sugar and stir to mix everything together.",
+   "Add Refined Flour and Sugar and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cardamom, Nutmeg and Egg near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12529,7 +12918,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1064.8,
    "protein": 34.5,
@@ -12572,7 +12961,10 @@
   "description": "Tiny spiced Christmas cookies with cinnamon, ginger and white pepper.",
   "description_bn": "দারুচিনি, আদা ও সাদা গোলমরিচের ছোট মসলাদার বড়দিনের বিস্কুট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "citronfromage",
@@ -12608,7 +13000,7 @@
    "স্ট্রবেরি"
   ],
   "steps_en": [
-   "Wash and prepare Lemon, Egg, Sugar and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lemon and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Lemon, Egg, Sugar, Vanilla Bean and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -12617,7 +13009,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "লেবু, ডিম, চিনি ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লেবু ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "লেবু, ডিম, চিনি, ভ্যানিলা বিন ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -12628,7 +13020,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 535.0,
    "protein": 16.9,
@@ -12670,7 +13062,10 @@
   "description": "Light lemon mousse set with egg and cream, a classic Danish dessert.",
   "description_bn": "ডিম ও ক্রিমে জমানো হালকা লেবুর মুস, ডেনমার্কের ক্লাসিক মিষ্টি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "rugbrodslagkage",
@@ -12706,7 +13101,7 @@
    "স্ট্রবেরি"
   ],
   "steps_en": [
-   "Wash and prepare Rye Bread, Sugar, Cocoa Powder and Raspberry — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Raspberry — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Rye Bread, Sugar, Cocoa Powder, Raspberry and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -12715,7 +13110,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "রাই রুটি, চিনি, কোকো পাউডার ও রাস্পবেরি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "রাস্পবেরি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "রাই রুটি, চিনি, কোকো পাউডার, রাস্পবেরি ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -12726,7 +13121,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 751.2,
    "protein": 19.1,
@@ -12768,7 +13163,10 @@
   "description": "Layered rye bread cake with cream and raspberry jam.",
   "description_bn": "ক্রিম ও রাস্পবেরি জ্যামের স্তরে সাজানো রাই রুটির কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "rejer-med-hvidlog",
@@ -12802,7 +13200,7 @@
    "পাউরুটি"
   ],
   "steps_en": [
-   "Wash and prepare Prawn, Lemon and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Prawn and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Prawn and Lemon and stir to mix everything together.",
@@ -12812,7 +13210,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "চিংড়ি, লেবু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "চিংড়ি ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12824,7 +13222,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 691.6,
    "protein": 51.3,
@@ -12865,7 +13263,10 @@
   "description": "Shrimp fried in garlic butter with lemon and parsley.",
   "description_bn": "লেবু ও পার্সলে দিয়ে রসুন মাখনে ভাজা চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "kylling-i-flodesovs",
@@ -12923,7 +13324,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 730.2,
    "protein": 70.7,
@@ -12965,7 +13366,10 @@
   "description": "Chicken in a creamy mushroom sauce.",
   "description_bn": "মাশরুমের ক্রিমি সসে রান্না করা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "blomkal-med-ostesovs",
@@ -12999,17 +13403,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Cauliflower and Moida (Refined Flour) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cauliflower — cut them into even pieces so they cook at the same speed.",
    "Heat Cheddar Cheese, Milk and Butter in a large pot over medium heat.",
    "Add Black Pepper and stir until fragrant.",
-   "Add Cauliflower, Moida (Refined Flour) and Milk and stir to mix everything together.",
+   "Add Cauliflower, Refined Flour and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ফুলকপি ও ময়দা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ফুলকপি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে চেডার পনির, দুধ ও মাখন গরম করুন।",
    "গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ফুলকপি, ময়দা ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13021,7 +13425,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1345.7,
    "protein": 50.2,
@@ -13062,7 +13466,10 @@
   "description": "Cauliflower baked under a smooth cheese sauce.",
   "description_bn": "মসৃণ পনিরের সসে বেক করা ফুলকপি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "gulerodssalat-med-rosiner",
@@ -13096,8 +13503,8 @@
    "আখরোট"
   ],
   "steps_en": [
-   "Wash Carrot, Kishmish (Raisins), Lemon and Sugar and cut into even pieces.",
-   "Put Carrot, Kishmish (Raisins), Lemon and Sugar in a large bowl.",
+   "Wash Carrot and Lemon and cut into even pieces.",
+   "Put Carrot, Raisins, Lemon and Sugar in a large bowl.",
    "Drizzle over Lemon and toss gently.",
    "Sprinkle over Black Pepper and toss once more.",
    "Add Apple and Walnut and mix once more.",
@@ -13105,7 +13512,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "গাজর, কিশমিশ, লেবু ও চিনি ধুয়ে সমান টুকরো করে কাটুন।",
+   "গাজর ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে গাজর, কিশমিশ, লেবু ও চিনি রাখুন।",
    "উপরে লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে গোলমরিচ ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -13116,7 +13523,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 407.2,
    "protein": 7.1,
@@ -13157,7 +13564,10 @@
   "description": "Sweet grated carrot salad with raisins and lemon.",
   "description_bn": "কিশমিশ ও লেবু দিয়ে মিষ্টি গাজরের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "kartoffelgratin",
@@ -13213,7 +13623,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 773.0,
    "protein": 31.6,
@@ -13254,7 +13664,10 @@
   "description": "Sliced potatoes baked in cream with garlic and cheese.",
   "description_bn": "রসুন ও পনির দিয়ে ক্রিমে বেক করা আলুর টুকরো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "svampe-i-flodesovs",
@@ -13288,7 +13701,7 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Mushroom, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mushroom and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Mushroom and Cream and stir to mix everything together.",
@@ -13298,7 +13711,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মাশরুম, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মাশরুম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম ও মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মাশরুম ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13310,7 +13723,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 374.1,
    "protein": 8.4,
@@ -13351,7 +13764,10 @@
   "description": "Mushrooms simmered in a cream sauce with onion.",
   "description_bn": "পেঁয়াজ দিয়ে ক্রিম সসে রান্না করা মাশরুম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "risengrod",
@@ -13383,17 +13799,17 @@
    "কাঠবাদাম"
   ],
   "steps_en": [
-   "Get Basmati Rice (General) and Sugar ready before you start.",
+   "Wash and prepare Basmati Rice — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Butter in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Basmati Rice (General), Sugar and Milk and stir to mix everything together.",
+   "Add Basmati Rice, Sugar and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Almond near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বাসমতি চাল (সাধারণ) ও চিনি প্রস্তুত রাখুন।",
+   "বাসমতি চাল (সাধারণ) ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বাসমতি চাল (সাধারণ), চিনি ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13405,7 +13821,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1105.9,
    "protein": 23.8,
@@ -13445,7 +13861,10 @@
   "description": "Slow-cooked rice porridge with butter, sugar and cinnamon.",
   "description_bn": "মাখন, চিনি ও দারুচিনি দিয়ে ধীরে রান্না করা চালের পায়েস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "citronmane",
@@ -13479,16 +13898,16 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Sugar, Egg and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Milk in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Sugar, Egg, Lemon and Milk and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Egg, Lemon and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean near the end so it stays fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চিনি, ডিম ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও দুধ গরম করুন।",
    "ময়দা, চিনি, ডিম, লেবু ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13499,7 +13918,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1119.2,
    "protein": 37.5,
@@ -13540,7 +13959,10 @@
   "description": "Soft lemon sponge cake in a crescent shape.",
   "description_bn": "অর্ধচন্দ্র আকৃতির নরম লেবুর স্পঞ্জ কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "hindbaersnitter",
@@ -13574,16 +13996,16 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Sugar, Egg and Raspberry Jam — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Milk in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Sugar, Egg, Raspberry Jam and Milk and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Egg, Raspberry Jam and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চিনি, ডিম ও রাস্পবেরি জ্যাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও দুধ গরম করুন।",
    "ময়দা, চিনি, ডিম, রাস্পবেরি জ্যাম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13594,7 +14016,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1176.7,
    "protein": 37.1,
@@ -13635,7 +14057,10 @@
   "description": "Pastry slices layered with raspberry jam and icing.",
   "description_bn": "রাস্পবেরি জ্যাম ও আইসিংয়ের স্তরযুক্ত পেস্ট্রি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "sild-i-dild",
@@ -13669,7 +14094,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Herring, Dill, Onion, Vinegar and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Herring and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Herring, Vinegar and Sugar and stir to mix everything together.",
@@ -13679,7 +14104,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "হেরিং মাছ, ডিল, পেঁয়াজ, ভিনেগার ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "হেরিং মাছ ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "হেরিং মাছ, ভিনেগার ও চিনি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13691,7 +14116,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 341.3,
    "protein": 29.2,
@@ -13732,7 +14157,10 @@
   "description": "Herring cured with dill, onion and vinegar.",
   "description_bn": "ডিল, পেঁয়াজ ও ভিনেগার দিয়ে মাখানো হেরিং মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "jordskokkesuppe",
@@ -13794,7 +14222,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 573.0,
    "protein": 10.4,
@@ -13838,7 +14266,10 @@
   "description": "A silky Danish Jerusalem artichoke soup with potato, onion and cream.",
   "description_bn": "আলু, পেঁয়াজ ও ক্রিম দিয়ে তৈরি ডেনমার্কের মসৃণ জেরুজালেম আর্টিচোকের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "rodbedesalat",
@@ -13878,16 +14309,16 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash Beetroot, Apple, Onion, Mustard (Prepared) and Dill and cut into even pieces.",
-   "Put Beetroot, Apple and Mustard (Prepared) in a large bowl.",
-   "Drizzle over Sour Cream and Mustard (Prepared) and toss gently.",
+   "Wash Beetroot, Apple and Onion and cut into even pieces.",
+   "Put Beetroot, Apple and Mustard in a large bowl.",
+   "Drizzle over Sour Cream and Mustard and toss gently.",
    "Sprinkle over Black Pepper and toss once more.",
    "Add Walnut, Parsley and Lemon and mix once more.",
    "Sprinkle over Dill just before serving.",
    "Serve fresh."
   ],
   "steps_bn": [
-   "বিটরুট, আপেল, পেঁয়াজ, সরষে সস ও ডিল ধুয়ে সমান টুকরো করে কাটুন।",
+   "বিটরুট, আপেল ও পেঁয়াজ ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে বিটরুট, আপেল ও সরষে সস রাখুন।",
    "উপরে টক ক্রিম ও সরষে সস ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে গোলমরিচ ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -13898,7 +14329,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 579.7,
    "protein": 12.5,
@@ -13942,7 +14373,10 @@
   "description": "A Danish beetroot salad with apple and onion in a tangy sour cream dressing.",
   "description_bn": "টক সাওয়ার ক্রিমের ড্রেসিংয়ে আপেল ও পেঁয়াজ দিয়ে তৈরি ডেনমার্কের বিটরুটের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "kartoffelsalat-med-purlog",
@@ -13982,15 +14416,15 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash Potato, Mayonnaise, Chives, Onion, Mustard (Prepared) and Dill and cut into even pieces.",
-   "Put Potato, Mayonnaise and Mustard (Prepared) in a large bowl.",
-   "Drizzle over Sour Cream, Mayonnaise and Mustard (Prepared) and toss gently.",
+   "Wash Potato and Onion and cut into even pieces.",
+   "Put Potato, Mayonnaise and Mustard in a large bowl.",
+   "Drizzle over Sour Cream, Mayonnaise and Mustard and toss gently.",
    "Add Egg, Black Pepper and Parsley and mix once more.",
    "Sprinkle over Chives and Dill just before serving.",
    "Serve fresh."
   ],
   "steps_bn": [
-   "আলু, মেয়োনিজ, চাইভস, পেঁয়াজ, সরষে সস ও ডিল ধুয়ে সমান টুকরো করে কাটুন।",
+   "আলু ও পেঁয়াজ ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে আলু, মেয়োনিজ ও সরষে সস রাখুন।",
    "উপরে টক ক্রিম, মেয়োনিজ ও সরষে সস ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "ডিম, গোলমরিচ ও পার্সলে যোগ করে আরও একবার মিশিয়ে নিন।",
@@ -14000,7 +14434,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 628.0,
    "protein": 21.1,
@@ -14044,7 +14478,10 @@
   "description": "A creamy Danish potato salad with chives, sour cream and mustard.",
   "description_bn": "চাইভস, সাওয়ার ক্রিম ও সরিষা দিয়ে তৈরি ডেনমার্কের ক্রিমি আলুর সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "boller-i-selleri",
@@ -14084,17 +14521,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Beef Mince (Keema), Onion, Egg, Moida (Refined Flour) and Celeriac — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince, Onion, Egg and Celeriac — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Cream in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Beef Mince (Keema), Egg, Moida (Refined Flour), Celeriac, Milk and Cream and stir to mix everything together.",
+   "Add Beef Mince, Egg, Refined Flour, Celeriac, Milk and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley, Nutmeg and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর কিমা, পেঁয়াজ, ডিম, ময়দা ও সেলেরিয়াক ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা, পেঁয়াজ, ডিম ও সেলেরিয়াক ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও ক্রিম গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "গরুর কিমা, ডিম, ময়দা, সেলেরিয়াক, দুধ ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14106,7 +14543,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1558.6,
    "protein": 70.1,
@@ -14150,7 +14587,10 @@
   "description": "Danish meatballs served in a creamy celery root sauce.",
   "description_bn": "ক্রিমি সেলারি মূলের সসে পরিবেশন করা ডেনমার্কের মিটবল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "lammefrikadeller",
@@ -14190,17 +14630,17 @@
    "মাখন"
   ],
   "steps_en": [
-   "Wash and prepare Lamb Mince (Keema), Onion, Egg, Moida (Refined Flour) and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lamb Mince, Onion and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Lamb Mince (Keema), Egg, Moida (Refined Flour) and Milk and stir to mix everything together.",
+   "Add Lamb Mince, Egg, Refined Flour and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Garlic, Nutmeg and Butter near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ভেড়ার কিমা, পেঁয়াজ, ডিম, ময়দা ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার কিমা, পেঁয়াজ ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভেড়ার কিমা, ডিম, ময়দা ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14212,7 +14652,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1469.1,
    "protein": 66.3,
@@ -14256,7 +14696,10 @@
   "description": "Pan-fried Danish lamb meatballs with onion, egg and parsley.",
   "description_bn": "পেঁয়াজ, ডিম ও পার্সলে দিয়ে কড়াইয়ে ভাজা ডেনমার্কের ভেড়ার মিটবল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "jordbaerkage",
@@ -14296,16 +14739,16 @@
    "বেকিং পাউডার"
   ],
   "steps_en": [
-   "Wash and prepare Strawberry, Maida (Refined Flour), Chini Mota (Coarse Sugar), Egg, Whipped Cream and Vanilla Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Strawberry and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
-   "Add Strawberry, Maida (Refined Flour), Chini Mota (Coarse Sugar), Egg, Whipped Cream and Vanilla Powder and stir to mix everything together.",
+   "Add Strawberry, Refined Flour, Coarse Sugar, Egg, Whipped Cream and Vanilla Powder and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Almond, Lemon Zest and Baking Powder near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "স্ট্রবেরি, ময়দা, মোটা চিনি, ডিম, হুইপড ক্রিম ও ভ্যানিলা পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্ট্রবেরি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "স্ট্রবেরি, ময়দা, মোটা চিনি, ডিম, হুইপড ক্রিম ও ভ্যানিলা পাউডার দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14316,7 +14759,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 975.8,
    "protein": 31.1,
@@ -14360,7 +14803,10 @@
   "description": "A Danish strawberry cake with sponge, whipped cream and fresh strawberries.",
   "description_bn": "স্পঞ্জ, হুইপড ক্রিম ও টাটকা স্ট্রবেরি দিয়ে তৈরি ডেনমার্কের স্ট্রবেরি কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "gulerodskage",
@@ -14400,17 +14846,17 @@
    "লেবুর খোসা"
   ],
   "steps_en": [
-   "Wash and prepare Carrot, Maida (Refined Flour), Chini Mota (Coarse Sugar) and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Carrot and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream Cheese in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Carrot, Maida (Refined Flour), Chini Mota (Coarse Sugar), Egg and Cream Cheese and stir to mix everything together.",
+   "Add Carrot, Refined Flour, Coarse Sugar, Egg and Cream Cheese and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Walnut, Vanilla Powder and Lemon Zest near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গাজর, ময়দা, মোটা চিনি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গাজর ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম চিজ গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গাজর, ময়দা, মোটা চিনি, ডিম ও ক্রিম চিজ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14422,7 +14868,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1283.6,
    "protein": 35.0,
@@ -14466,7 +14912,10 @@
   "description": "A moist Danish carrot cake with cinnamon and a cream cheese topping.",
   "description_bn": "দারুচিনি ও ক্রিম চিজের আবরণসহ ডেনমার্কের নরম গাজরের কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "lagkage",
@@ -14506,16 +14955,16 @@
    "ডার্ক চকলেট"
   ],
   "steps_en": [
-   "Wash and prepare Maida (Refined Flour), Egg, Chini Mota (Coarse Sugar), Whipped Cream, Strawberry and Vanilla Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg and Strawberry — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
-   "Add Maida (Refined Flour), Egg, Chini Mota (Coarse Sugar), Whipped Cream, Strawberry and Vanilla Powder and stir to mix everything together.",
+   "Add Refined Flour, Egg, Coarse Sugar, Whipped Cream, Strawberry and Vanilla Powder and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Raspberry, Almond and Dark Chocolate near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, ডিম, মোটা চিনি, হুইপড ক্রিম, স্ট্রবেরি ও ভ্যানিলা পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ও স্ট্রবেরি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "ময়দা, ডিম, মোটা চিনি, হুইপড ক্রিম, স্ট্রবেরি ও ভ্যানিলা পাউডার দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14526,7 +14975,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1104.7,
    "protein": 33.0,
@@ -14570,7 +15019,10 @@
   "description": "A classic Danish layer cake with sponge, whipped cream and strawberries.",
   "description_bn": "স্পঞ্জ, হুইপড ক্রিম ও স্ট্রবেরি দিয়ে তৈরি ডেনমার্কের ক্লাসিক লেয়ার কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "fastelavnsboller",
@@ -14610,9 +15062,9 @@
    "দারুচিনি"
   ],
   "steps_en": [
-   "Get Maida (Refined Flour), Yeast, Chini Mota (Coarse Sugar), Whipped Cream and Vanilla Powder ready before you start.",
+   "Get Refined Flour, Yeast, Coarse Sugar, Whipped Cream and Vanilla Powder ready before you start.",
    "Heat Butter and Milk in a large pot over medium heat.",
-   "Add Maida (Refined Flour), Yeast, Chini Mota (Coarse Sugar), Whipped Cream, Vanilla Powder and Milk and stir to mix everything together.",
+   "Add Refined Flour, Yeast, Coarse Sugar, Whipped Cream, Vanilla Powder and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Dark Chocolate, Almond and Cinnamon near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -14630,7 +15082,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 947.9,
    "protein": 23.4,
@@ -14674,7 +15126,10 @@
   "description": "Danish Shrovetide buns filled with whipped cream, eaten before Lent.",
   "description_bn": "হুইপড ক্রিম ভরা ডেনমার্কের শ্রোভটাইড বান, লেন্টের আগে খাওয়া হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "spandauer",
@@ -14714,9 +15169,9 @@
    "লেবুর খোসা"
   ],
   "steps_en": [
-   "Get Maida (Refined Flour), Yeast, Chini Mota (Coarse Sugar), Custard Powder and Vanilla Powder ready before you start.",
+   "Get Refined Flour, Yeast, Coarse Sugar, Custard Powder and Vanilla Powder ready before you start.",
    "Heat Butter and Milk in a large pot over medium heat.",
-   "Add Maida (Refined Flour), Yeast, Chini Mota (Coarse Sugar), Custard Powder, Vanilla Powder and Milk and stir to mix everything together.",
+   "Add Refined Flour, Yeast, Coarse Sugar, Custard Powder, Vanilla Powder and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Almond, Dark Chocolate and Lemon Zest near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -14734,7 +15189,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 896.3,
    "protein": 22.8,
@@ -14778,7 +15233,10 @@
   "description": "A Danish pastry with a custard centre and a crisp buttery crust.",
   "description_bn": "কাস্টার্ডের কেন্দ্র ও মচমচে মাখনের আবরণসহ ডেনমার্কের পেস্ট্রি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "smorrebrod-torsk-dk",
@@ -14814,7 +15272,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Rye Bread, Cod, Dill, Lemon and Red Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cod, Lemon and Red Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Red Onion and cook until soft and fragrant, stirring often.",
    "Add Rye Bread, Cod and Lemon and stir to mix everything together.",
@@ -14824,7 +15282,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "রাই রুটি, কড মাছ, ডিল, লেবু ও লাল পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কড মাছ, লেবু ও লাল পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "লাল পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "রাই রুটি, কড মাছ ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14836,7 +15294,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 557.0,
    "protein": 38.0,
@@ -14878,7 +15336,10 @@
   "description": "Open rye bread sandwich topped with cod, butter and fresh dill.",
   "description_bn": "কড মাছ, মাখন ও তাজা ডিল দেওয়া খোলা রাই রুটির স্যান্ডউইচ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "kartoffelmos-roget-laks-dk",
@@ -14914,16 +15375,16 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Smoked Salmon (Lox), Dill and Chives — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato and Smoked Salmon — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
-   "Add Potato, Smoked Salmon (Lox) and Cream and stir to mix everything together.",
+   "Add Potato, Smoked Salmon and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Black Pepper near the end so they stay fresh.",
    "Sprinkle over Dill and Chives just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, স্মোকড স্যামন, ডিল ও চাইভস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু ও স্মোকড স্যামন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "আলু, স্মোকড স্যামন ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14934,7 +15395,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 536.9,
    "protein": 24.3,
@@ -14976,7 +15437,10 @@
   "description": "Creamy mashed potatoes topped with smoked salmon and herbs.",
   "description_bn": "ধোঁয়া দেওয়া স্যামন ও ভেষজ দিয়ে সাজানো ক্রিমি আলুর ভর্তা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "laks-med-asparges-dk",
@@ -15012,7 +15476,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Salmon, Asparagus, Lemon and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Salmon, Asparagus and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
    "Add White Pepper and stir until fragrant.",
    "Add Salmon, Asparagus, Lemon and Cream and stir to mix everything together.",
@@ -15022,7 +15486,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "স্যামন মাছ, অ্যাসপারাগাস, লেবু ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্যামন মাছ, অ্যাসপারাগাস ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "সাদা গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "স্যামন মাছ, অ্যাসপারাগাস, লেবু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15034,7 +15498,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 751.9,
    "protein": 46.2,
@@ -15076,7 +15540,10 @@
   "description": "Pan-fried salmon with buttered asparagus, lemon and dill.",
   "description_bn": "মাখনে ভাজা অ্যাসপারাগাস, লেবু ও ডিলের সঙ্গে প্যানে ভাজা স্যামন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "stegt-torsk-remoulade-dk",
@@ -15112,16 +15579,16 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Cod, Moida (Refined Flour), Egg, Mayonnaise and Pickled Cucumber (Gherkin) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cod, Egg and Pickled Cucumber — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
-   "Add Cod, Moida (Refined Flour), Egg, Mayonnaise and Pickled Cucumber (Gherkin) and stir to mix everything together.",
+   "Add Cod, Refined Flour, Egg, Mayonnaise and Pickled Cucumber and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Dill and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কড মাছ, ময়দা, ডিম, মেয়োনিজ ও ঘেরকিন আচার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কড মাছ, ডিম ও ঘেরকিন আচার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "কড মাছ, ময়দা, ডিম, মেয়োনিজ ও ঘেরকিন আচার দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15132,7 +15599,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1239.8,
    "protein": 61.7,
@@ -15174,7 +15641,10 @@
   "description": "Crisp fried cod fillet served with tangy remoulade sauce.",
   "description_bn": "টক-মিষ্টি রেমুলাদে সসের সঙ্গে মুচমুচে ভাজা কড মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "rejecocktail-dk",
@@ -15210,16 +15680,16 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Mayonnaise, Tomato Ketchup, Lemon, Dill and Green Leaf Lettuce — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Lemon and Green Leaf Lettuce — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Shrimp (Prawns), Mayonnaise, Tomato Ketchup, Lemon and Green Leaf Lettuce and stir to mix everything together.",
+   "Add Shrimp, Mayonnaise, Tomato Ketchup, Lemon and Green Leaf Lettuce and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Paprika and Black Pepper near the end so they stay fresh.",
    "Sprinkle over Dill and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিংড়ি, মেয়োনিজ, টমেটো কেচাপ, লেবু, ডিল ও সবুজ পাতা লেটুস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, লেবু ও সবুজ পাতা লেটুস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "চিংড়ি, মেয়োনিজ, টমেটো কেচাপ, লেবু ও সবুজ পাতা লেটুস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15230,7 +15700,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 297.0,
    "protein": 33.7,
@@ -15272,7 +15742,10 @@
   "description": "Chilled shrimp in a creamy tomato cocktail sauce on lettuce.",
   "description_bn": "লেটুসের ওপর ক্রিমি টমেটো ককটেইল সসে ঠান্ডা চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "oksegryde-svampe-dk",
@@ -15310,7 +15783,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Button Mushroom, Potato, Spanish Yellow Onion, Carrot and Tomato Paste — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Button Mushroom, Potato, Spanish Yellow Onion and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and cook until soft and fragrant, stirring often, then add Bay Leaf and stir until fragrant.",
    "Add Beef, Button Mushroom, Potato, Carrot and Tomato Paste and stir to mix everything together.",
@@ -15320,7 +15793,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, বাটন মাশরুম, আলু, স্প্যানিশ হলুদ পেঁয়াজ, গাজর ও টমেটো পেস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, বাটন মাশরুম, আলু, স্প্যানিশ হলুদ পেঁয়াজ ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর তেজপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর মাংস, বাটন মাশরুম, আলু, গাজর ও টমেটো পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15332,7 +15805,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 768.0,
    "protein": 63.1,
@@ -15375,7 +15848,10 @@
   "description": "Slow-cooked beef stew with mushrooms, potatoes and root vegetables.",
   "description_bn": "মাশরুম, আলু ও মূলশাক দিয়ে ধীরে রান্না গরুর মাংসের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "citronkage-dk",
@@ -15413,16 +15889,16 @@
    "পোস্ত"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Sugar, Egg, Lemon, Lemon Zest and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg, Lemon and Lemon Zest — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Sugar, Egg, Lemon, Lemon Zest and Baking Powder and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Egg, Lemon, Lemon Zest and Baking Powder and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Icing Sugar and Poppy Seeds near the end so they stay fresh.",
    "Squeeze over Lemon and Lemon Zest just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চিনি, ডিম, লেবু, লেবুর খোসা ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম, লেবু ও লেবুর খোসা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "ময়দা, চিনি, ডিম, লেবু, লেবুর খোসা ও বেকিং পাউডার দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15433,7 +15909,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1133.3,
    "protein": 35.3,
@@ -15476,7 +15952,10 @@
   "description": "Bright lemon sponge cake with a tangy citrus crumb.",
   "description_bn": "টক-মিষ্টি লেবুর স্বাদে ভরা উজ্জ্বল লেবুর স্পঞ্জ কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "hindbaerkage-dk",
@@ -15512,16 +15991,16 @@
    "কাঠবাদাম"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Raspberry, Sugar, Egg and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Raspberry and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Raspberry, Sugar, Egg and Baking Powder and stir to mix everything together.",
+   "Add Refined Flour, Raspberry, Sugar, Egg and Baking Powder and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Icing Sugar and Almond near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, রাস্পবেরি, চিনি, ডিম ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "রাস্পবেরি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "ময়দা, রাস্পবেরি, চিনি, ডিম ও বেকিং পাউডার দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15532,7 +16011,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1316.0,
    "protein": 41.3,
@@ -15574,7 +16053,10 @@
   "description": "Soft butter cake studded with fresh raspberries.",
   "description_bn": "তাজা রাস্পবেরি দেওয়া নরম মাখনের কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "aebletaerte-dk",
@@ -15610,17 +16092,17 @@
    "কাঠবাদাম"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Apple, Sugar and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Apple and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Moida (Refined Flour), Apple, Sugar and Egg and stir to mix everything together.",
+   "Add Refined Flour, Apple, Sugar and Egg and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Icing Sugar and Almond near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, আপেল, চিনি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আপেল ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, আপেল, চিনি ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15632,7 +16114,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1318.2,
    "protein": 40.5,
@@ -15674,7 +16156,10 @@
   "description": "Rustic apple tart with cinnamon and a buttery crust.",
   "description_bn": "দারুচিনি ও মাখনের খাস্তা খোলসে তৈরি গ্রাম্য আপেলের টার্ট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "rabarberkage-dk",
@@ -15710,16 +16195,16 @@
    "কাঠবাদাম"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Sugar, Egg, Baking Powder and Lemon Zest — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg and Lemon Zest — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Sugar, Egg, Baking Powder and Lemon Zest and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Egg, Baking Powder and Lemon Zest and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Icing Sugar and Almond near the end so they stay fresh.",
    "Squeeze over Lemon Zest just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চিনি, ডিম, বেকিং পাউডার ও লেবুর খোসা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ও লেবুর খোসা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "ময়দা, চিনি, ডিম, বেকিং পাউডার ও লেবুর খোসা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15730,7 +16215,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1266.3,
    "protein": 40.2,
@@ -15772,7 +16257,10 @@
   "description": "Sweet-tart sponge cake baked with rhubarb.",
   "description_bn": "রুবার্ব দিয়ে বেক করা টক-মিষ্টি স্পঞ্জ কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "roget-makrel-dk",
@@ -15812,17 +16300,17 @@
    "সরষে সস"
   ],
   "steps_en": [
-   "Wash and prepare Mackerel, Onion, Lemon, Dill and Rye Bread — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mackerel, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Mackerel, Lemon and Rye Bread and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Cucumber, Chives and Mustard (Prepared) near the end so they stay fresh.",
+   "Stir in Cucumber, Chives and Mustard near the end so they stay fresh.",
    "Sprinkle over Dill and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ম্যাকেরেল মাছ, পেঁয়াজ, লেবু, ডিল ও রাই রুটি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ম্যাকেরেল মাছ, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ম্যাকেরেল মাছ, লেবু ও রাই রুটি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15834,7 +16322,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 872.5,
    "protein": 49.8,
@@ -15878,7 +16366,10 @@
   "description": "Smoked mackerel served with rye bread, lemon and dill.",
   "description_bn": "ধোঁয়ায় সেঁকা ম্যাকেরেল মাছ, রাই রুটির সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "roget-orred-dk",
@@ -15918,17 +16409,17 @@
    "পেঁয়াজ"
   ],
   "steps_en": [
-   "Wash and prepare Smoked Trout, Lemon, Dill, Rye Bread and Cucumber — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Smoked Trout, Lemon and Cucumber — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Black Pepper and stir until fragrant.",
    "Add Smoked Trout, Lemon, Rye Bread and Cucumber and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Chives, Mustard (Prepared) and Onion near the end so they stay fresh.",
+   "Stir in Chives, Mustard and Onion near the end so they stay fresh.",
    "Sprinkle over Dill and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "স্মোকড ট্রাউট, লেবু, ডিল, রাই রুটি ও শসা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্মোকড ট্রাউট, লেবু ও শসা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "স্মোকড ট্রাউট, লেবু, রাই রুটি ও শসা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15940,7 +16431,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 602.5,
    "protein": 32.6,
@@ -15984,7 +16475,10 @@
   "description": "Smoked trout served with lemon, dill and rye bread.",
   "description_bn": "ধোঁয়ায় সেঁকা ট্রাউট মাছ, লেবু ও ডিলের সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "dampet-torsk-dk",
@@ -16024,7 +16518,7 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Cod, Lemon, Dill and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cod and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
    "Add Black Pepper and Bay Leaf and stir until fragrant.",
    "Add Cod, Lemon and Cream and stir to mix everything together.",
@@ -16034,7 +16528,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কড মাছ, লেবু, ডিল ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কড মাছ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "গোলমরিচ ও তেজপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কড মাছ, লেবু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16046,7 +16540,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 489.5,
    "protein": 31.5,
@@ -16090,7 +16584,10 @@
   "description": "Cod gently steamed with lemon, dill and butter.",
   "description_bn": "ভাপে রান্না করা কড মাছ, লেবু ও ডিল দিয়ে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "laks-med-spinat-dk",
@@ -16132,17 +16629,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Salmon, Spinach, Lemon and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Salmon, Spinach and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Butter in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Salmon, Spinach, Lemon and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Onion, Mustard (Prepared) and Parsley near the end so they stay fresh.",
+   "Stir in Onion, Mustard and Parsley near the end so they stay fresh.",
    "Sprinkle over Dill and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "স্যামন মাছ, পালং শাক, লেবু ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্যামন মাছ, পালং শাক ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম ও মাখন গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "স্যামন মাছ, পালং শাক, লেবু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16154,7 +16651,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 805.5,
    "protein": 48.0,
@@ -16199,7 +16696,10 @@
   "description": "Salmon cooked with spinach and cream, finished with lemon and dill.",
   "description_bn": "পালং শাক ও ক্রিমের সঙ্গে রান্না করা স্যামন মাছের ড্যানিশ পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "sild-i-sennep-dk",
@@ -16239,17 +16739,17 @@
    "চাইভস"
   ],
   "steps_en": [
-   "Wash and prepare Herring, Mustard (Prepared), Onion, Vinegar, Sugar and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Herring and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Herring, Mustard (Prepared), Vinegar, Sugar and Cream and stir to mix everything together.",
+   "Add Herring, Mustard, Vinegar, Sugar and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Bay Leaf, Cream and Chives near the end so they stay fresh.",
    "Sprinkle over Dill and squeeze over Vinegar just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "হেরিং মাছ, সরষে সস, পেঁয়াজ, ভিনেগার, চিনি ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "হেরিং মাছ ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "হেরিং মাছ, সরষে সস, ভিনেগার, চিনি ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16261,7 +16761,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 522.1,
    "protein": 31.1,
@@ -16305,7 +16805,10 @@
   "description": "Herring marinated in a mustard sauce with onion and dill.",
   "description_bn": "সরিষার সসে মেরিনেট করা হেরিং মাছের ড্যানিশ পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "stegt-makrel-dk",
@@ -16345,17 +16848,17 @@
    "সরষে সস"
   ],
   "steps_en": [
-   "Wash and prepare Mackerel, Moida (Refined Flour), Lemon, Dill and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mackerel, Lemon and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Mackerel, Moida (Refined Flour) and Lemon and stir to mix everything together.",
+   "Add Mackerel, Refined Flour and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Parsley, Cucumber and Mustard (Prepared) near the end so they stay fresh.",
+   "Stir in Parsley, Cucumber and Mustard near the end so they stay fresh.",
    "Sprinkle over Dill and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ম্যাকেরেল মাছ, ময়দা, লেবু, ডিল ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ম্যাকেরেল মাছ, লেবু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ম্যাকেরেল মাছ, ময়দা ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16367,7 +16870,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1342.1,
    "protein": 61.9,
@@ -16411,7 +16914,10 @@
   "description": "Mackerel coated in flour and pan-fried with lemon and dill.",
   "description_bn": "ময়দায় গড়িয়ে ভাজা ম্যাকেরেল মাছের ড্যানিশ পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "bof-med-champignon-dk",
@@ -16477,7 +16983,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 721.2,
    "protein": 44.2,
@@ -16523,7 +17029,10 @@
   "description": "Beef cooked with mushrooms and cream, seasoned with thyme.",
   "description_bn": "মাশরুম ও ক্রিমের সঙ্গে রান্না করা গরুর মাংসের ড্যানিশ পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "kalvesteg-dk",
@@ -16567,10 +17076,10 @@
    "তেজপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Veal (Calf), Onion and Carrot — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Veal, Onion and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Thyme, Rosemary and Black Pepper and stir until fragrant.",
-   "Add Veal (Calf), Carrot and Cream and stir to mix everything together.",
+   "Add Veal, Carrot and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cream, Lemon, Parsley and Bay Leaf near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -16589,7 +17098,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 640.4,
    "protein": 35.0,
@@ -16635,7 +17144,10 @@
   "description": "Veal roasted in the oven with onion, carrot and herbs until tender.",
   "description_bn": "ওভেনে রোস্ট করা বাছুরের মাংসের ড্যানিশ পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "kylling-i-citron-dk",
@@ -16684,7 +17196,7 @@
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Thyme and Black Pepper and stir until fragrant.",
    "Add Chicken Thigh, Lemon and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Rosemary, Parsley, Mustard (Prepared) and Carrot near the end so they stay fresh.",
+   "Stir in Rosemary, Parsley, Mustard and Carrot near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
@@ -16701,7 +17213,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 593.8,
    "protein": 35.4,
@@ -16747,7 +17259,10 @@
   "description": "Chicken cooked with lemon, garlic and thyme until tender.",
   "description_bn": "লেবু ও ভেষজ দিয়ে রান্না করা মুরগির ড্যানিশ পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  },
  {
   "id": "aebletrifli-dk",
@@ -16787,17 +17302,17 @@
    "বাদাম"
   ],
   "steps_en": [
-   "Wash and prepare Apple, Sugar, Whipped Cream and Breadcrumbs — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Apple — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Butter in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
    "Add Apple, Sugar, Whipped Cream, Breadcrumbs and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Lemon, Vanilla Powder and Almonds (Badam) near the end so they stay fresh.",
+   "Stir in Lemon, Vanilla Powder and Almonds near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "আপেল, চিনি, হুইপড ক্রিম ও ব্রেডক্রাম্ব ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আপেল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম ও মাখন গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আপেল, চিনি, হুইপড ক্রিম, ব্রেডক্রাম্ব ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16809,7 +17324,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 837.9,
    "protein": 16.1,
@@ -16853,6 +17368,9 @@
   "description": "Layers of stewed apple, cream and breadcrumbs, served chilled.",
   "description_bn": "আপেল, ক্রিম ও বিস্কুটের গুঁড়া দিয়ে স্তরে স্তরে সাজানো ড্যানিশ মিষ্টান্ন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Denmark"
+  ]
  }
 ]
