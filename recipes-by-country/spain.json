@@ -107,7 +107,11 @@
    "piyaj"
   ],
   "description": "Canary Islands’ wrinkled potatoes boiled in salty water, served with mojo sauce.",
-  "description_bn": "ক্যানারি দ্বীপপুঞ্জের কুঁচকানো আলু — লবণ পানিতে সিদ্ধ, মোহো সসের সঙ্গে।"
+  "description_bn": "ক্যানারি দ্বীপপুঞ্জের কুঁচকানো আলু — লবণ পানিতে সিদ্ধ, মোহো সসের সঙ্গে।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "espinacas-con-garbanzos",
@@ -220,7 +224,11 @@
    "black-pepper"
   ],
   "description": "Seville’s spinach and chickpeas — spinach stewed with garlic, paprika and cumin.",
-  "description_bn": "সেভিয়ার পালং শাক ও ছোলা — রসুন, পাপরিকা ও জিরায় সিদ্ধ।"
+  "description_bn": "সেভিয়ার পালং শাক ও ছোলা — রসুন, পাপরিকা ও জিরায় সিদ্ধ।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "spain-pisto",
@@ -334,10 +342,12 @@
    "pani",
    "gajor"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Spanish Pisto is a Vegetarian dish from Spain.",
+  "description_bn": "স্পেন পিস্তো রেসিপি — Spain এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Spain"
+  ],
   "unified_from": "blog"
  },
  {
@@ -443,7 +453,11 @@
    "butter"
   ],
   "description": "Galicia’s flourless almond cake, dusted with the Cross of Saint James.",
-  "description_bn": "গালিসিয়ার ময়দা ছাড়া বাদামের কেক, সেন্ট জেমসের ক্রুশের ছাপসহ।"
+  "description_bn": "গালিসিয়ার ময়দা ছাড়া বাদামের কেক, সেন্ট জেমসের ক্রুশের ছাপসহ।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "torrijas",
@@ -551,7 +565,11 @@
    "butter"
   ],
   "description": "Spanish Easter French toast — bread soaked in cinnamon milk, fried and sugared.",
-  "description_bn": "স্প্যানিশ ইস্টারের ফ্রেঞ্চ টোস্ট — দারুচিনির দুধে ভেজানো পাউরুটি, ভাজা ও চিনি মাখানো।"
+  "description_bn": "স্প্যানিশ ইস্টারের ফ্রেঞ্চ টোস্ট — দারুচিনির দুধে ভেজানো পাউরুটি, ভাজা ও চিনি মাখানো।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "crema-catalana",
@@ -657,7 +675,11 @@
    "icing-sugar"
   ],
   "description": "Catalonia’s caramelised custard — creamy vanilla-scented cream under a crackling sugar crust.",
-  "description_bn": "কাতালোনিয়ার ক্যারামেলাইজড কাস্টার্ড — ক্রিমি ক্রিম, চিনির মচমচে স্তরের নিচে।"
+  "description_bn": "কাতালোনিয়ার ক্যারামেলাইজড কাস্টার্ড — ক্রিমি ক্রিম, চিনির মচমচে স্তরের নিচে।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ajo-blanco",
@@ -762,7 +784,11 @@
    "white-pepper"
   ],
   "description": "Chilled white almond-and-garlic soup from Andalusia, topped with grapes.",
-  "description_bn": "আন্দালুসিয়ার ঠান্ডা সাদা বাদাম-রসুনের স্যুপ, আঙুরের সঙ্গে।"
+  "description_bn": "আন্দালুসিয়ার ঠান্ডা সাদা বাদাম-রসুনের স্যুপ, আঙুরের সঙ্গে।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "suquet-de-peix",
@@ -877,7 +903,11 @@
    "almond"
   ],
   "description": "Catalan fisherman’s stew — white fish and potatoes in a saffron and almond broth.",
-  "description_bn": "কাতালান জেলেদের স্টু — সাদা মাছ ও আলু, জাফরান ও বাদামের ঝোলে।"
+  "description_bn": "কাতালান জেলেদের স্টু — সাদা মাছ ও আলু, জাফরান ও বাদামের ঝোলে।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zarzuela-de-mariscos",
@@ -992,7 +1022,11 @@
    "parsley"
   ],
   "description": "Catalan seafood stew — prawns, mussels and fish in a saffron-tomato broth.",
-  "description_bn": "কাতালান সামুদ্রিক স্টু — চিংড়ি, ঝিনুক ও মাছ, জাফরান-টমেটোর ঝোলে।"
+  "description_bn": "কাতালান সামুদ্রিক স্টু — চিংড়ি, ঝিনুক ও মাছ, জাফরান-টমেটোর ঝোলে।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "merluza-en-salsa-verde-halal",
@@ -1105,7 +1139,11 @@
    "dim"
   ],
   "description": "Hake in green parsley-garlic sauce — the halal version uses fish stock instead of white wine.",
-  "description_bn": "সবুজ পার্সলি-রসুনের সসে হেক মাছ — হালাল সংস্করণে হোয়াইট ওয়াইনের বদলে মাছের স্টক।"
+  "description_bn": "সবুজ পার্সলি-রসুনের সসে হেক মাছ — হালাল সংস্করণে হোয়াইট ওয়াইনের বদলে মাছের স্টক।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bacalao-a-la-vizcaina",
@@ -1218,7 +1256,11 @@
    "chives"
   ],
   "description": "Basque salt cod in a red pepper-and-tomato sauce.",
-  "description_bn": "বাস্ক লবণ-কড — লাল মরিচ ও টমেটোর সসে।"
+  "description_bn": "বাস্ক লবণ-কড — লাল মরিচ ও টমেটোর সসে।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rabo-de-toro-halal",
@@ -1333,7 +1375,11 @@
    "rosemary"
   ],
   "description": "Córdoba’s slow-braised oxtail stew in tomato and stock — the halal version uses beef stock instead of red wine.",
-  "description_bn": "কর্দোবার ধীরে সিদ্ধ ষাঁড়ের লেজের স্টু, টমেটো ও স্টকে — হালাল সংস্করণে রেড ওয়াইনের বদলে গরুর স্টক।"
+  "description_bn": "কর্দোবার ধীরে সিদ্ধ ষাঁড়ের লেজের স্টু, টমেটো ও স্টকে — হালাল সংস্করণে রেড ওয়াইনের বদলে গরুর স্টক।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "patatas-a-la-riojana",
@@ -1445,7 +1491,11 @@
    "parsley"
   ],
   "description": "Rioja potatoes in a paprika stew, the halal version without chorizo.",
-  "description_bn": "রিওহার আলু, প্যাপরিকার স্ট্যুতে, চোরিজো ছাড়া হালাল সংস্করণ।"
+  "description_bn": "রিওহার আলু, প্যাপরিকার স্ট্যুতে, চোরিজো ছাড়া হালাল সংস্করণ।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fabes-con-almejas",
@@ -1557,7 +1607,11 @@
    "lemon"
   ],
   "description": "Asturian white beans with clams in a saffron and paprika broth.",
-  "description_bn": "আস্তুরিয়ার সাদা শিম, ক্ল্যাম দিয়ে, জাফরান ও প্যাপরিকার ঝোলে।"
+  "description_bn": "আস্তুরিয়ার সাদা শিম, ক্ল্যাম দিয়ে, জাফরান ও প্যাপরিকার ঝোলে।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lechazo-asado",
@@ -1665,7 +1719,11 @@
    "parsley"
   ],
   "description": "Castilian roast suckling lamb in a wood oven, a Valladolid classic.",
-  "description_bn": "কাস্তিলিয়ান ভাজা ভেড়ার বাচ্চা, কাঠের চুলায়, ভায়াদোলিদের ক্লাসিক।"
+  "description_bn": "কাস্তিলিয়ান ভাজা ভেড়ার বাচ্চা, কাঠের চুলায়, ভায়াদোলিদের ক্লাসিক।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vieiras-a-la-gallega",
@@ -1773,7 +1831,11 @@
    "lemon"
   ],
   "description": "Galician scallops baked in their shells with onion and tomato.",
-  "description_bn": "গ্যালিসিয়ার স্ক্যালপ, খোসায় পেঁয়াজ ও টমেটো দিয়ে বেক করা।"
+  "description_bn": "গ্যালিসিয়ার স্ক্যালপ, খোসায় পেঁয়াজ ও টমেটো দিয়ে বেক করা।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "empanada-gallega",
@@ -1890,7 +1952,11 @@
    "parsley"
   ],
   "description": "Galician tuna pie with tomato, onion and peppers in a bread crust.",
-  "description_bn": "গ্যালিসিয়ার টুনার পাই, টমেটো, পেঁয়াজ ও মরিচ দিয়ে রুটির ক্রাস্টে।"
+  "description_bn": "গ্যালিসিয়ার টুনার পাই, টমেটো, পেঁয়াজ ও মরিচ দিয়ে রুটির ক্রাস্টে।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tarta-de-queso",
@@ -2000,7 +2066,11 @@
    "lemon"
   ],
   "description": "Basque burnt cheesecake, caramelised on top and creamy inside.",
-  "description_bn": "বাস্ক পোড়া চিজকেক, উপরে ক্যারামেল ও ভিতরে ক্রিমি।"
+  "description_bn": "বাস্ক পোড়া চিজকেক, উপরে ক্যারামেল ও ভিতরে ক্রিমি।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chuleton",
@@ -2109,7 +2179,11 @@
    "lemon"
   ],
   "description": "Basque grilled rib steak with coarse salt, a txuleta from the north.",
-  "description_bn": "বাস্ক গ্রিল করা রিব স্টেক, মোটা লবণ দিয়ে, উত্তরের চুলেতা।"
+  "description_bn": "বাস্ক গ্রিল করা রিব স্টেক, মোটা লবণ দিয়ে, উত্তরের চুলেতা।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pescaito-frito",
@@ -2215,7 +2289,11 @@
    "squid"
   ],
   "description": "Andalusian mixed fried fish, crisp and golden with lemon.",
-  "description_bn": "আন্দালুসিয়ার মিশ্র ভাজা মাছ, মচমচে ও সোনালি, লেবু দিয়ে।"
+  "description_bn": "আন্দালুসিয়ার মিশ্র ভাজা মাছ, মচমচে ও সোনালি, লেবু দিয়ে।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pintxos-vascos",
@@ -2323,7 +2401,11 @@
    "parsley"
   ],
   "description": "Basque pintxos on bread with tuna, egg and olives.",
-  "description_bn": "বাস্ক পিন্তসোস, রুটির উপর টুনা, ডিম ও জলপাই দিয়ে।"
+  "description_bn": "বাস্ক পিন্তসোস, রুটির উপর টুনা, ডিম ও জলপাই দিয়ে।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bomba-barcelona",
@@ -2435,7 +2517,11 @@
    "tomato"
   ],
   "description": "Barceloneta potato bomb stuffed with minced meat, fried and sauced.",
-  "description_bn": "বার্সেলোনেতার আলুর বোমা, কিমা মাংস ভরা, ভাজা ও সস দিয়ে।"
+  "description_bn": "বার্সেলোনেতার আলুর বোমা, কিমা মাংস ভরা, ভাজা ও সস দিয়ে।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "albondigas",
@@ -2550,7 +2636,11 @@
    "parsley"
   ],
   "description": "Spanish meatballs in tomato sauce, a tapas staple.",
-  "description_bn": "স্পেনের মিটবল, টমেটো সসে, তাপাসের প্রধান খাবার।"
+  "description_bn": "স্পেনের মিটবল, টমেটো সসে, তাপাসের প্রধান খাবার।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bocadillo-de-calamares",
@@ -2658,7 +2748,11 @@
    "mayonnaise"
   ],
   "description": "Madrid fried squid sandwich, a Plaza Mayor classic.",
-  "description_bn": "মাদ্রিদের ভাজা স্কুইডের স্যান্ডউইচ, প্লাজা মায়োরের ক্লাসিক।"
+  "description_bn": "মাদ্রিদের ভাজা স্কুইডের স্যান্ডউইচ, প্লাজা মায়োরের ক্লাসিক।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ensaladilla-rusa",
@@ -2766,7 +2860,11 @@
    "olives"
   ],
   "description": "Spanish potato salad with egg, peppers and mayonnaise.",
-  "description_bn": "স্পেনের আলুর সালাদ, ডিম, মরিচ ও মেয়োনিজ দিয়ে।"
+  "description_bn": "স্পেনের আলুর সালাদ, ডিম, মরিচ ও মেয়োনিজ দিয়ে।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gilda",
@@ -2874,7 +2972,11 @@
    "parsley"
   ],
   "description": "Basque pintxo of olive, anchovy and pepper on a skewer.",
-  "description_bn": "বাস্ক পিন্তসো, জলপাই, অ্যাঙ্কোভি ও মরিচ শিকের উপর।"
+  "description_bn": "বাস্ক পিন্তসো, জলপাই, অ্যাঙ্কোভি ও মরিচ শিকের উপর।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pimientos-de-padron",
@@ -2977,7 +3079,11 @@
    "lemon"
   ],
   "description": "Galician fried Padron peppers with coarse salt, some hot, some mild.",
-  "description_bn": "গ্যালিসিয়ার ভাজা পাদ্রোন মরিচ, মোটা লবণ দিয়ে, কিছু ঝাল, কিছু মৃদু।"
+  "description_bn": "গ্যালিসিয়ার ভাজা পাদ্রোন মরিচ, মোটা লবণ দিয়ে, কিছু ঝাল, কিছু মৃদু।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lentejas",
@@ -3089,7 +3195,11 @@
    "parsley"
   ],
   "description": "Spanish lentil stew with beef and potato, a winter classic.",
-  "description_bn": "স্পেনের মসুর ডালের স্ট্যু, গরুর মাংস ও আলু দিয়ে, শীতের ক্লাসিক।"
+  "description_bn": "স্পেনের মসুর ডালের স্ট্যু, গরুর মাংস ও আলু দিয়ে, শীতের ক্লাসিক।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "marmitako",
@@ -3201,7 +3311,11 @@
    "lemon"
   ],
   "description": "Basque tuna and potato stew, a fishermens pot from the north coast.",
-  "description_bn": "বাস্ক টুনা ও আলুর স্ট্যু, উত্তর উপকূলের জেলেদের হাঁড়ি।"
+  "description_bn": "বাস্ক টুনা ও আলুর স্ট্যু, উত্তর উপকূলের জেলেদের হাঁড়ি।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "caldo-gallego",
@@ -3313,7 +3427,11 @@
    "capsicum"
   ],
   "description": "Galician bean and greens soup with potato, the halal version without pork.",
-  "description_bn": "গ্যালিসিয়ার শিম ও শাকের স্যুপ, আলু দিয়ে, শূকর ছাড়া হালাল সংস্করণ।"
+  "description_bn": "গ্যালিসিয়ার শিম ও শাকের স্যুপ, আলু দিয়ে, শূকর ছাড়া হালাল সংস্করণ।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cocido-madrileno",
@@ -3423,7 +3541,11 @@
    "capsicum"
   ],
   "description": "Madrid chickpea stew with beef and chicken, the halal version without pork.",
-  "description_bn": "মাদ্রিদের ছোলার স্ট্যু, গরুর মাংস ও মুরগি দিয়ে, শূকর ছাড়া হালাল সংস্করণ।"
+  "description_bn": "মাদ্রিদের ছোলার স্ট্যু, গরুর মাংস ও মুরগি দিয়ে, শূকর ছাড়া হালাল সংস্করণ।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fideua",
@@ -3538,7 +3660,11 @@
    "lemon"
   ],
   "description": "Gandia noodle paella with shrimp and seafood, served with aioli.",
-  "description_bn": "গান্দিয়ার নুডলস পায়েয়া, চিংড়ি ও সামুদ্রিক খাবার দিয়ে, আইওলি দিয়ে।"
+  "description_bn": "গান্দিয়ার নুডলস পায়েয়া, চিংড়ি ও সামুদ্রিক খাবার দিয়ে, আইওলি দিয়ে।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-negro",
@@ -3655,7 +3781,11 @@
    "parsley"
   ],
   "description": "Spanish black rice with squid ink and seafood.",
-  "description_bn": "স্পেনের কালো ভাত, স্কুইডের কালি ও সামুদ্রিক খাবার দিয়ে।"
+  "description_bn": "স্পেনের কালো ভাত, স্কুইডের কালি ও সামুদ্রিক খাবার দিয়ে।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-a-banda",
@@ -3767,7 +3897,11 @@
    "mussels"
   ],
   "description": "Alicante fisherman rice cooked in fish stock, served with aioli.",
-  "description_bn": "আলিকান্তের জেলেদের ভাত, মাছের ঝোলে রান্না, আইওলি দিয়ে।"
+  "description_bn": "আলিকান্তের জেলেদের ভাত, মাছের ঝোলে রান্না, আইওলি দিয়ে।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "paella-valenciana",
@@ -3882,7 +4016,11 @@
    "lemon"
   ],
   "description": "Valencia chicken and rabbit paella with saffron rice, the original paella.",
-  "description_bn": "ভালেন্সিয়ার মুরগি ও খরগোশের পায়েয়া, জাফরান ভাত দিয়ে, আসল পায়েয়া।"
+  "description_bn": "ভালেন্সিয়ার মুরগি ও খরগোশের পায়েয়া, জাফরান ভাত দিয়ে, আসল পায়েয়া।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bacalao-al-pil-pil",
@@ -3988,7 +4126,11 @@
    "bay-leaf"
   ],
   "description": "Basque salt cod in a silky garlic and olive oil sauce, gently shaken in the pan.",
-  "description_bn": "বাস্কের লবণাক্ত কড মাছ, রসুন ও অলিভ অয়েলের মসৃণ সসে, প্যানে হালকা নাড়িয়ে রান্না করা।"
+  "description_bn": "বাস্কের লবণাক্ত কড মাছ, রসুন ও অলিভ অয়েলের মসৃণ সসে, প্যানে হালকা নাড়িয়ে রান্না করা।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "escalivada",
@@ -4097,7 +4239,11 @@
    "parsley"
   ],
   "description": "Catalan smoky roasted vegetables, eggplant, peppers and onion dressed with olive oil.",
-  "description_bn": "কাতালোনিয়ার ধোঁয়াটে ভাজা সবজি, বেগুন, মরিচ ও পেঁয়াজ, অলিভ অয়েল দিয়ে।"
+  "description_bn": "কাতালোনিয়ার ধোঁয়াটে ভাজা সবজি, বেগুন, মরিচ ও পেঁয়াজ, অলিভ অয়েল দিয়ে।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "salmorejo-halal",
@@ -4206,7 +4352,11 @@
    "black-pepper"
   ],
   "description": "Creamy cold tomato and bread soup from Córdoba — the halal version, topped with egg and no ham.",
-  "description_bn": "কর্দোবার ক্রিমি ঠান্ডা টমেটো ও রুটির স্যুপ — হালাল সংস্করণ, ওপরে ডিম দিয়ে, হ্যাম ছাড়া।"
+  "description_bn": "কর্দোবার ক্রিমি ঠান্ডা টমেটো ও রুটির স্যুপ — হালাল সংস্করণ, ওপরে ডিম দিয়ে, হ্যাম ছাড়া।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pulpo-a-la-gallega",
@@ -4312,7 +4462,11 @@
    "lemon"
   ],
   "description": "Galician boiled octopus sliced over potatoes with paprika, salt and olive oil.",
-  "description_bn": "গালিসিয়ার সেদ্ধ অক্টোপাস, আলুর ওপর কেটে পাপরিকা, লবণ ও অলিভ অয়েল দিয়ে।"
+  "description_bn": "গালিসিয়ার সেদ্ধ অক্টোপাস, আলুর ওপর কেটে পাপরিকা, লবণ ও অলিভ অয়েল দিয়ে।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "caramelised-olives",
@@ -4418,7 +4572,11 @@
    "almond"
   ],
   "description": "El Celler de Can Roca icon — caramelised olives stuffed with anchovy, hung like fruit from a miniature bonsai olive tree.",
-  "description_bn": "এল সেলের দে কান রোকার আইকনিক পদ — অ্যাঙ্কোভি ভরা ক্যারামেলাইজড জলপাই, ছোট বনসাই জলপাই গাছে ফলের মতো ঝোলানো।"
+  "description_bn": "এল সেলের দে কান রোকার আইকনিক পদ — অ্যাঙ্কোভি ভরা ক্যারামেলাইজড জলপাই, ছোট বনসাই জলপাই গাছে ফলের মতো ঝোলানো।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "caviar-vindaloo-yogurt",
@@ -4529,7 +4687,11 @@
    "dhonepata"
   ],
   "description": "Dabiz Muñoz's DiverXO signature — sturgeon caviar set against hot curry vindaloo and cool yogurt.",
-  "description_bn": "দাবিস মুনিয়োসের ডাইভারএক্সও স্বাক্ষর — গরম কারি ভিন্ডালু ও ঠান্ডা দইয়ের বিপরীতে স্টার্জন ক্যাভিয়ার।"
+  "description_bn": "দাবিস মুনিয়োসের ডাইভারএক্সও স্বাক্ষর — গরম কারি ভিন্ডালু ও ঠান্ডা দইয়ের বিপরীতে স্টার্জন ক্যাভিয়ার।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "charcoal-grilled-king-prawn",
@@ -4635,7 +4797,11 @@
    "chilli-powder"
   ],
   "description": "Joan Roca's El Celler de Can Roca signature — charcoal-grilled king prawn with head juice and prawn sand.",
-  "description_bn": "জোয়ান রোকার এল সেলের দে কান রোকা স্বাক্ষর — কাঠকয়লায় গ্রিল করা কিং প্রন, মাথার রস ও প্রন বালিসহ।"
+  "description_bn": "জোয়ান রোকার এল সেলের দে কান রোকা স্বাক্ষর — কাঠকয়লায় গ্রিল করা কিং প্রন, মাথার রস ও প্রন বালিসহ।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "edible-stones",
@@ -4740,7 +4906,11 @@
    "olive-oil"
   ],
   "description": "Andoni Luis Aduriz's Mugaritz signature — potatoes disguised as smooth river stones.",
-  "description_bn": "আন্দোনি লুইস আদুরিসের মুগারিৎস স্বাক্ষর — মসৃণ নদীর পাথরের ছদ্মবেশে আলু।"
+  "description_bn": "আন্দোনি লুইস আদুরিসের মুগারিৎস স্বাক্ষর — মসৃণ নদীর পাথরের ছদ্মবেশে আলু।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gazpacho-algeciras",
@@ -4854,7 +5024,11 @@
    "pink-salt"
   ],
   "description": "Andrés's chilled Spanish soup — tomatoes, peppers and cucumber, in the Algeciras style.",
-  "description_bn": "আন্দ্রেসের ঠান্ডা স্প্যানিশ স্যুপ — টমেটো, মরিচ ও শসা, আলহেসিরাস ধাঁচে।"
+  "description_bn": "আন্দ্রেসের ঠান্ডা স্প্যানিশ স্যুপ — টমেটো, মরিচ ও শসা, আলহেসিরাস ধাঁচে।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "croquetas-de-pollo",
@@ -4964,7 +5138,11 @@
    "black-pepper"
   ],
   "description": "Andrés's classic Spanish fritters — creamy chicken croquettes with a crisp crumb.",
-  "description_bn": "আন্দ্রেসের ক্লাসিক স্প্যানিশ ফ্রিটার — মুচমুচে খোসায় ক্রিমি চিকেন ক্রোকেট।"
+  "description_bn": "আন্দ্রেসের ক্লাসিক স্প্যানিশ ফ্রিটার — মুচমুচে খোসায় ক্রিমি চিকেন ক্রোকেট।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bunuelos-de-bacalao",
@@ -5075,7 +5253,11 @@
    "black-pepper"
   ],
   "description": "A Jaleo favourite — fried cod and potato fritters with honey alioli.",
-  "description_bn": "হালেওর প্রিয় — মধু আলিওলিসহ ভাজা কড ও আলুর ফ্রিটার।"
+  "description_bn": "হালেওর প্রিয় — মধু আলিওলিসহ ভাজা কড ও আলুর ফ্রিটার।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pan-con-tomate",
@@ -5175,7 +5357,11 @@
    "black-pepper"
   ],
   "description": "José Andrés's Jaleo staple — toasted bread rubbed with garlic and fresh tomato.",
-  "description_bn": "হোসে আন্দ্রেসের হালেও প্রধান খাবার — রসুন ও তাজা টমেটো মাখা টোস্ট করা রুটি।"
+  "description_bn": "হোসে আন্দ্রেসের হালেও প্রধান খাবার — রসুন ও তাজা টমেটো মাখা টোস্ট করা রুটি।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "deconstructed-spanish-omelette",
@@ -5280,7 +5466,11 @@
   ],
   "optional": [],
   "description": "Adrià's deconstructed tortilla — potato foam, onion purée and egg sabayon served in a small glass.",
-  "description_bn": "আদ্রিয়ার ভেঙে-বানানো টরটিয়া — ছোট গ্লাসে আলুর ফোম, পেঁয়াজের পিউরি ও ডিমের সাবায়ন।"
+  "description_bn": "আদ্রিয়ার ভেঙে-বানানো টরটিয়া — ছোট গ্লাসে আলুর ফোম, পেঁয়াজের পিউরি ও ডিমের সাবায়ন।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "spherical-olives",
@@ -5385,7 +5575,11 @@
    "watercress"
   ],
   "description": "Ferran Adrià's elBulli icon — olive juice turned into a sphere that bursts in the mouth.",
-  "description_bn": "ফেরান আদ্রিয়ার এল বুলি আইকন — জলপাইয়ের রস দিয়ে বানানো গোলক, মুখে ফেটে যায়।"
+  "description_bn": "ফেরান আদ্রিয়ার এল বুলি আইকন — জলপাইয়ের রস দিয়ে বানানো গোলক, মুখে ফেটে যায়।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "spain-churros",
@@ -5499,10 +5693,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Spanish Churros is a Desserts & Sweets dish from Spain.",
+  "description_bn": "স্পেন চুরোস রেসিপি — Spain এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Spain"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5617,10 +5813,12 @@
    "lobon-chikon",
    "crusty-bread"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Spanish Gambas al Ajillo is a Fish & Seafood dish from Spain.",
+  "description_bn": "স্পেন গাম্বাস আল আহিয়ো রেসিপি — Spain এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Spain"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5735,10 +5933,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Spanish Patatas Bravas is a Snacks & Street Food dish from Spain.",
+  "description_bn": "স্পেন পাতাতাস ব্রাভাস রেসিপি — Spain এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Spain"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5838,7 +6038,11 @@
    "lemon"
   ],
   "description": "Valencia's milky tiger-nut drink with cinnamon — sweet, nutty and ice-cold.",
-  "description_bn": "ভ্যালেন্সিয়ার টাইগার নাটের দুধের মতো পানীয়, দারচিনি দিয়ে — মিষ্টি, বাদামের স্বাদ, বরফ-ঠান্ডা।"
+  "description_bn": "ভ্যালেন্সিয়ার টাইগার নাটের দুধের মতো পানীয়, দারচিনি দিয়ে — মিষ্টি, বাদামের স্বাদ, বরফ-ঠান্ডা।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "spain-tortilla-espanola",
@@ -5945,10 +6149,12 @@
    "lobon-chikon"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Spanish Tortilla Española is a Breakfast dish from Spain.",
+  "description_bn": "স্পেন টরটিয়া এস্পানিওলা রেসিপি — Spain এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Spain"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6060,10 +6266,12 @@
   "optional": [
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Spanish Gazpacho is a Soup dish from Spain.",
+  "description_bn": "স্পেন গাসপাচো রেসিপি — Spain এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Spain"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6122,15 +6330,15 @@
   "steps_bn": [
    "Paella রান্নার জন্য সব উপকরণ সাজিয়ে নিন, সাথে বড় হাঁড়ি বা চওড়া প্যান, ঢাকনা, কাটিং বোর্ড ও মাপার কাপ রাখুন৤",
    "চাল ঠান্ডা পানিতে ৩ বার ধুয়ে নিন, হাত দিয়ে নেড়ে পানি প্রায় পরিষ্কার হলে ছেঁকে রাখুন৤",
-   "prawn ভালো করে ধুয়ে প্রস্তুত করুন; মাংস বা সবজি হলে সমান টুকরো করে কাটুন ও মুছে শুকিয়ে নিন, যাতে সমানভাবে সেদ্ধ হয় ও ভাত ভেজা না হয়৤",
+   "চিংড়ি ভালো করে ধুয়ে প্রস্তুত করুন; মাংস বা সবজি হলে সমান টুকরো করে কাটুন ও মুছে শুকিয়ে নিন, যাতে সমানভাবে সেদ্ধ হয় ও ভাত ভেজা না হয়৤",
    "হাঁড়িতে ৩ টেবিল চামচ তেল বা ঘি মাঝারি আঁচে ২ মিনিট গরম করে আস্ত মসলা ৩০ সেকেন্ড ভাজুন, ফুটতে শুরু করলে ও সুগন্ধ উঠলেই হবে৤",
    "কুচি করা পেঁয়াজ দিয়ে মাঝারি আঁচে ৫ মিনিট ভাজুন যতক্ষণ না নরম ও সোনালি হয়, তারপর আদা ও রসুন দিয়ে ১ মিনিট নাড়ুন৤",
-   "prawn (500 g) ও সবজি দিয়ে ৫ মিনিট হালকা নেড়ে রান্না করুন, যতক্ষণ না সুগন্ধ আসে ও টুকরোগুলো তেলে হালকা মাখা দেখায়৤",
+   "চিংড়ি (500 গ্রাম) ও সবজি দিয়ে ৫ মিনিট হালকা নেড়ে রান্না করুন, যতক্ষণ না সুগন্ধ আসে ও টুকরোগুলো তেলে হালকা মাখা দেখায়৤",
    "ছেঁকে রাখা চাল দিয়ে ২ মিনিট হালকা নাড়ুন যাতে প্রতিটি দানা তেলে মাখা হয় ও বাদামের মতো গন্ধ আসে; জোরে নাড়বেন না, দানা ভেঙে যাবে৤",
    "গরম পানি দিন, প্রতি ১ কাপ চালের জন্য প্রায় ১.৫ কাপ পানি, লবণ দিয়ে তলা থেকে একবার মাত্র নাড়ুন৤",
    "বেশি আঁচে ২ মিনিট জোরে ফুটতে দিন, তারপর আঁচ একদম কমিয়ে শক্ত করে ঢেকে ২০ মিনিট রান্না করুন, ঢাকনা তুলবেন না৤",
    "আঁচ বন্ধ করে ঢাকনা দেওয়া অবস্থায় আরও ১০ মিনিট রাখুন; এই বিশ্রামেই ভাত ঝরঝরে হয়৤",
-   "কাঁটাচামচ দিয়ে হালকা করে ভাত ঝরঝরে করুন, চামচ দিয়ে চাপবেন না, আর দেখুন prawn পুরো সেদ্ধ ও নরম হয়েছে কি না৤",
+   "কাঁটাচামচ দিয়ে হালকা করে ভাত ঝরঝরে করুন, চামচ দিয়ে চাপবেন না, আর দেখুন চিংড়ি পুরো সেদ্ধ ও নরম হয়েছে কি না৤",
    "গরম গরম পরিবেশন করুন৤ সতর্কতা: ঢাকনার নিচের ভাপ খুব গরম, মুখ থেকে দূরে সরিয়ে ঢাকনা তুলুন৤ ফ্রিজে ২ দিন ভালো থাকে৤"
   ],
   "photos": [
@@ -6181,10 +6389,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Spanish Paella is a Rice & Biryani dish from Spain.",
+  "description_bn": "স্পেন পায়েয়া (সামুদ্রিক খাবার ও চিকেন) রেসিপি — Spain এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Spain"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6296,10 +6506,12 @@
   "optional": [
    "olive-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Spanish Chicken Paella is a Meat & Chicken dish from Spain.",
+  "description_bn": "স্প্যানিশ চিকেন পায়েয়া রেসিপি — Spain এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Spain"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6417,13 +6629,15 @@
   "optional": [
    "lobon-chikon",
    "black-pepper",
-   "tejpata",
+   "bay-leaf",
    "lebur-rosh"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Spanish Garlic Chicken is a Meat & Chicken dish from Spain.",
+  "description_bn": "স্প্যানিশ গার্লিক চিকেন রেসিপি — Spain এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Spain"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6547,10 +6761,12 @@
    "parsley",
    "mild-olive-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Spanish Patatas Bravas is a Snacks & Street Food dish from Spain.",
+  "description_bn": "স্প্যানিশ পাতাতাস ব্রাভাস রেসিপি — Spain এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Spain"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6665,10 +6881,12 @@
    "apple-cider-vinegar",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Spanish Mixed Salad is a Salad & Sides dish from Spain.",
+  "description_bn": "স্প্যানিশ মিক্সড সালাদ রেসিপি — Spain এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Spain"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6786,10 +7004,12 @@
    "murgi-stock",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Spanish Chicken Curry is a Curry dish from Spain.",
+  "description_bn": "স্প্যানিশ চিকেন কারি রেসিপি — Spain এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Spain"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6904,10 +7124,12 @@
    "crusty-bread",
    "roshun"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Spanish Tortilla de Patatas is a Breakfast dish from Spain.",
+  "description_bn": "স্প্যানিশ টরটিয়া দে পাতাতাস রেসিপি — Spain এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Spain"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7025,10 +7247,12 @@
    "black-pepper",
    "cold-water"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Spanish Gazpacho is a Soup dish from Spain.",
+  "description_bn": "স্প্যানিশ গাজপাচো রেসিপি — Spain এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Spain"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7135,10 +7359,12 @@
    "sea-salt-flakes"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Spanish Pan de Cristal is a Bread & Roti dish from Spain.",
+  "description_bn": "স্প্যানিশ পান দে ক্রিস্তাল রেসিপি — Spain এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Spain"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7246,10 +7472,12 @@
   "optional": [
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Spanish Grilled Prawns is a BBQ & Grill dish from Spain.",
+  "description_bn": "স্প্যানিশ গ্রিলড প্রন রেসিপি — Spain এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Spain"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7354,10 +7582,12 @@
    "parsley"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Spanish Tortilla Española is a Vegetarian dish from Spain.",
+  "description_bn": "স্প্যানিশ টর্টিয়া এসপানিওলা রেসিপি — Spain এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Spain"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7408,8 +7638,7 @@
    "Look, smell and taste as you go: the food should look golden or soft, smell warm and fresh, and if it smells sharp or burnt, turn the heat down to low at once.",
    "Cover the pan and simmer for 25 minutes until the chicken is cooked through and the sauce has thickened slightly. Keep the heat low so the liquid bubbles gently, not hard, and stir now and then so nothing sticks to the bottom of the pot.",
    "Check the pot after 5 minutes: the liquid should bubble gently at the edges, not boil hard, and if it is boiling hard, turn the heat down to low at once.",
-   "Spoon the garlic and pan sauce over the chicken and serve hot. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
-   "Garlic tip: garlic turns bitter in under 1 minute if the heat is too high, so cook it on low heat and take the pan off the heat the moment it turns pale gold."
+   "Spoon the garlic and pan sauce over the chicken and serve hot. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step."
   ],
   "steps_bn": [
    "মুরগির টুকরোগুলোতে লবণ, গোলমরিচ ও পাপরিকা মাখিয়ে ১৫ মিনিট রেখে দিন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
@@ -7422,8 +7651,7 @@
    "দেখুন, গন্ধ শুঁকুন ও স্বাদ দেখে এগিয়ে যান: খাবারটি সোনালি বা নরম দেখাতে হবে, গন্ধ উষ্ণ ও তাজা হতে হবে, এবং তীব্র বা পোড়া গন্ধ পেলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤",
    "কড়াই ঢেকে ২৫ মিনিট ধীরে রান্না করুন, যতক্ষণ না মুরগি ভালোভাবে সেদ্ধ হয় ও ঝোল সামান্য ঘন হয়৤ আঁচ কম রাখুন, যাতে তরলটি জোরে নয়, হালকাভাবে ফোটে, এবং মাঝে মাঝে নাড়ুন, যাতে কিছু পাতিলের তলায় লেগে না যায়৤",
    "৫ মিনিট পর পাতিলটি দেখে নিন: তরলটি কিনারায় হালকাভাবে ফুটতে হবে, জোরে নয়, এবং জোরে ফুটলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤",
-   "রসুন ও ঝোল মুরগির ওপরে ঢেলে গরম গরম পরিবেশন করুন, সঙ্গে রুটি বা ভাত দিন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
-   "রসুনের পরামর্শ: আঁচ বেশি হলে ১ মিনিটের কম সময়ে রসুন তেতো হয়ে যায়, তাই কম আঁচে রান্না করুন এবং হালকা সোনালি হলেই কড়াই আঁচ থেকে নামিয়ে নিন৤"
+   "রসুন ও ঝোল মুরগির ওপরে ঢেলে গরম গরম পরিবেশন করুন, সঙ্গে রুটি বা ভাত দিন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤"
   ],
   "photos": [
    "/img/recipes/pollo-al-ajillo-1.webp",
@@ -7472,10 +7700,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Spanish Garlic Chicken (Pollo al Ajillo) is a Meat & Chicken dish from Spain.",
+  "description_bn": "স্প্যানিশ রসুন মুরগি (পোলো আল আহিয়ো) রেসিপি — Spain এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Spain"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7534,8 +7764,7 @@
    "Let the fish rest for 2 minutes after cooking, so the juices settle and the pieces hold together when you serve them.",
    "Arrange the prawns, mussels, and squid rings over the rice, cover the pan, and cook for 10 more minutes until the rice is tender and the mussels have opened. If the pan looks dry, lower the heat for 2 minutes and let the fish finish gently, instead of turning the heat up.",
    "Taste a small piece before serving to check that it is cooked right through and seasoned the way you like it.",
-   "Take the pan off the heat, rest it covered for 5 minutes, and serve the paella straight from the pan with lemon wedges. This version uses only the halal ingredients listed, with no alcohol at all. Keep the fish cold until you cook it, wash your hands after touching raw fish, and never use the same board for the cooked fish without washing it.",
-   "Use medium heat at first so the fish cooks gently, then raise the heat only if the recipe says so."
+   "Take the pan off the heat, rest it covered for 5 minutes, and serve the paella straight from the pan with lemon wedges. This version uses only the halal ingredients listed, with no alcohol at all. Keep the fish cold until you cook it, wash your hands after touching raw fish, and never use the same board for the cooked fish without washing it."
   ],
   "steps_bn": [
    "মাছের স্টক একটি প্যানে জাফরানসহ গরম করে অল্প আঁচে গরম রাখুন৤ মাছ রান্না না করা পর্যন্ত ঠান্ডায় রাখুন, কাঁচা মাছ ধরার পর হাত ধুয়ে নিন, আর রান্না করা মাছের জন্য ধোয়া ছাড়া একই বোর্ড ব্যবহার করবেন না৤",
@@ -7548,8 +7777,7 @@
    "রান্নার পর মাছ ২ মিনিট রেখে দিন, যাতে রস জমে যায় আর পরিবেশনের সময় টুকরোগুলো একসঙ্গে থাকে৤",
    "চিংড়ি, ঝিনুক ও স্কুইডের রিং চালের ওপর সাজিয়ে প্যান ঢেকে আরও ১০ মিনিট রান্না করুন, যতক্ষণ না চাল নরম হয় ও ঝিনুক খুলে যায়৤ প্যান শুকনো মনে হলে আঁচ কমিয়ে ২ মিনিট রেখে মাছ ধীরে ধীরে শেষ করতে দিন, আঁচ বাড়াবেন না৤",
    "পরিবেশনের আগে একটি ছোট টুকরো খেয়ে দেখুন, যাতে ভেতর পর্যন্ত রান্না হয়েছে আর স্বাদ আপনার পছন্দমতো হয়েছে কি না বোঝা যায়৤",
-   "প্যান আঁচ থেকে নামিয়ে ঢেকে ৫ মিনিট রেখে প্যান থেকেই লেবুর টুকরোসহ পরিবেশন করুন৤ এই রেসিপিতে তালিকাভুক্ত হালাল উপকরণই ব্যবহার করা হয়েছে, এতে কোনো অ্যালকোহল নেই৤ মাছ রান্না না করা পর্যন্ত ঠান্ডায় রাখুন, কাঁচা মাছ ধরার পর হাত ধুয়ে নিন, আর রান্না করা মাছের জন্য ধোয়া ছাড়া একই বোর্ড ব্যবহার করবেন না৤",
-   "প্রথমে মাঝারি আঁচে রান্না করুন, যাতে মাছ ধীরে ধীরে রান্না হয়, আর রেসিপিতে বলা থাকলেই আঁচ বাড়ান৤"
+   "প্যান আঁচ থেকে নামিয়ে ঢেকে ৫ মিনিট রেখে প্যান থেকেই লেবুর টুকরোসহ পরিবেশন করুন৤ এই রেসিপিতে তালিকাভুক্ত হালাল উপকরণই ব্যবহার করা হয়েছে, এতে কোনো অ্যালকোহল নেই৤ মাছ রান্না না করা পর্যন্ত ঠান্ডায় রাখুন, কাঁচা মাছ ধরার পর হাত ধুয়ে নিন, আর রান্না করা মাছের জন্য ধোয়া ছাড়া একই বোর্ড ব্যবহার করবেন না৤"
   ],
   "photos": [
    "/img/recipes/spanish-seafood-paella-1.webp",
@@ -7602,10 +7830,12 @@
    "lobon-chikon",
    "lemon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Spanish Seafood Paella is a Fish & Seafood dish from Spain.",
+  "description_bn": "স্প্যানিশ সিফুড পায়েলা রেসিপি — Spain এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Spain"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7710,10 +7940,12 @@
    "coffee"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Spanish Pan con Tomate is a Breakfast dish from Spain.",
+  "description_bn": "স্প্যানিশ পান কন তোমাতে রেসিপি — Spain এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Spain"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7823,7 +8055,11 @@
    "white-vinegar"
   ],
   "description": "Prawns sizzled in olive oil with garlic and chilli.",
-  "description_bn": "জলপাই তেল, রসুন ও মরিচ দিয়ে ভাজা চিংড়ি।"
+  "description_bn": "জলপাই তেল, রসুন ও মরিচ দিয়ে ভাজা চিংড়ি।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sardines-escabeche",
@@ -7932,7 +8168,7 @@
    "piyaj",
    "gajor",
    "roshun",
-   "tejpata",
+   "bay-leaf",
    "black-pepper"
   ],
   "optional": [
@@ -7940,10 +8176,12 @@
    "lobon-chikon",
    "moida"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Sardines Escabeche is a Fish & Seafood dish from Spain.",
+  "description_bn": "সার্ডিন এস্কাবেচে রেসিপি — Spain এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Spain"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8057,7 +8295,11 @@
    "gajor"
   ],
   "description": "Spain’s ratatouille — slow-cooked tomato, courgette and peppers, often with a fried egg.",
-  "description_bn": "স্পেনের রাতাতুই — ধীরে রান্না টমেটো, জুকিনি ও মরিচ, প্রায়ই ভাজা ডিমসহ।"
+  "description_bn": "স্পেনের রাতাতুই — ধীরে রান্না টমেটো, জুকিনি ও মরিচ, প্রায়ই ভাজা ডিমসহ।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fabada",
@@ -8162,16 +8404,18 @@
    "piyaj",
    "roshun",
    "smoked-paprika",
-   "tejpata",
+   "bay-leaf",
    "lobon-chikon"
   ],
   "optional": [
    "crusty-bread"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Fabada is a Soup dish from Spain.",
+  "description_bn": "ফাবাদা রেসিপি — Spain এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Spain"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8281,7 +8525,11 @@
    "kacha-morich"
   ],
   "description": "Crisp fried potatoes with a spicy tomato sauce, a classic tapa.",
-  "description_bn": "মচমচে ভাজা আলু ঝাল টমেটো সস দিয়ে, একটি ক্লাসিক তাপাস।"
+  "description_bn": "মচমচে ভাজা আলু ঝাল টমেটো সস দিয়ে, একটি ক্লাসিক তাপাস।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gazpacho",
@@ -8395,7 +8643,11 @@
    "jira"
   ],
   "description": "Cold Andalusian tomato soup, served chilled with olive oil.",
-  "description_bn": "ঠান্ডা আন্দালুসিয়ান টমেটোর স্যুপ, জলপাই তেল দিয়ে ঠান্ডা পরিবেশন করা হয়।"
+  "description_bn": "ঠান্ডা আন্দালুসিয়ান টমেটোর স্যুপ, জলপাই তেল দিয়ে ঠান্ডা পরিবেশন করা হয়।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tortilla-espanola",
@@ -8507,7 +8759,11 @@
    "parsley"
   ],
   "description": "Thick Spanish potato and egg omelette, served warm or at room temperature.",
-  "description_bn": "মোটা স্প্যানিশ আলু ও ডিমের অমলেট, গরম বা সাধারণ তাপমাত্রায় পরিবেশন করা হয়।"
+  "description_bn": "মোটা স্প্যানিশ আলু ও ডিমের অমলেট, গরম বা সাধারণ তাপমাত্রায় পরিবেশন করা হয়।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "paella",
@@ -8628,6 +8884,10 @@
    "lemon"
   ],
   "description": "Saffron rice with prawns and chicken, cooked in a wide shallow pan — halal version.",
-  "description_bn": "জাফরান ভাত চিংড়ি ও মুরগি দিয়ে, চওড়া অগভীর কড়াইয়ে রান্না করা — হালাল সংস্করণ।"
+  "description_bn": "জাফরান ভাত চিংড়ি ও মুরগি দিয়ে, চওড়া অগভীর কড়াইয়ে রান্না করা — হালাল সংস্করণ।",
+  "cuisines": [
+   "Spain"
+  ],
+  "unified_from": "both"
  }
 ]

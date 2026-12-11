@@ -1,5 +1,125 @@
 [
  {
+  "id": "malaysia-singapore-laksa",
+  "slug": "malaysia-singapore-laksa",
+  "game_id": "malaysia-singapore-laksa",
+  "title_en": "Malaysian and Singaporean Laksa Recipe",
+  "title_bn": "মালয়েশিয়া ও সিঙ্গাপুর লাকসা রেসিপি",
+  "country": "Malaysia",
+  "country_slug": "malaysia",
+  "category": "Noodles & Pasta",
+  "servings": 4,
+  "source": "both",
+  "has_blog": true,
+  "has_game": true,
+  "ingredients_en": [
+   "Rice Noodles - 150 g",
+   "Coconut Milk - 200 g",
+   "Prawn - 380 g",
+   "Bean Sprouts - 140 g",
+   "Lime - 100 g",
+   "Capsicum - 300 g (optional)",
+   "Egg - 250 g (optional)",
+   "Cooking oil - 3 tablespoons",
+   "Salt - 1 teaspoon (or to taste)",
+   "Water - 1 litre (as needed)"
+  ],
+  "ingredients_bn": [
+   "চালের নুডলস - 150 গ্রাম",
+   "নারকেলের দুধ - 200 গ্রাম",
+   "চিংড়ি - 380 গ্রাম",
+   "মুগের অঙ্কুর - 140 গ্রাম",
+   "কাগজি লেবু - 100 গ্রাম",
+   "ক্যাপসিকাম - 300 গ্রাম (ঐচ্ছিক)",
+   "ডিম - 250 গ্রাম (ঐচ্ছিক)",
+   "রান্নার তেল - ৩ টেবিল চামচ",
+   "লবণ - ১ চা চামচ (স্বাদমতো)",
+   "পানি - 1 লিটার (প্রয়োজনমতো)"
+  ],
+  "steps_en": [
+   "Prepare the broth base first: peel and slice the onion, crush the garlic, and slice the ginger and lemongrass if using. Measure out the stock or water and all the sauces so everything is within reach once the pot is hot.",
+   "Heat 1 tablespoon of oil in a large pot over medium heat. Fry the onion, garlic and ginger for 3 to 4 minutes until soft and fragrant, stirring often. You should smell a warm, sweet aroma and see the onion turn translucent.",
+   "Add the spices and fry for 30 seconds, stirring constantly so they toast without burning. Pour in the stock or water and scrape the bottom of the pot to lift the browned bits, which add deep flavour.",
+   "Add the Prawn and bring the pot to a gentle boil, then lower the heat so it simmers with small bubbles. Skim off any grey foam that rises to the surface with a spoon; this keeps the broth clear and clean-tasting.",
+   "Simmer for 20 to 30 minutes, tasting as you go. The broth should taste rich, balanced and well-seasoned. Add salt a pinch at a time and a squeeze of lemon or lime near the end to brighten it.",
+   "While the broth simmers, cook the noodles or grains in a separate pot of boiling water following the time on the packet, usually 3 to 5 minutes. Drain and rinse briefly so they do not stick together.",
+   "Prepare the toppings: slice the spring onion and fresh herbs, halve the boiled eggs, and slice any vegetables thinly so they cook quickly in the hot broth.",
+   "Taste the broth again and adjust: more salt if flat, more lemon if heavy, a little chilli if you want heat. The broth carries the whole dish, so get it right before you serve.",
+   "Divide the noodles into warm bowls first, then ladle the hot broth and Prawn over them. The broth should be steaming and should just cover the noodles.",
+   "Arrange the toppings on top: egg halves, herbs, spring onion and a wedge of lime. Pouring the hot broth over the toppings wilts them slightly and releases their smell.",
+   "Serve immediately with chopsticks or a fork and a spoon, with extra chilli sauce and lime on the side. Soup noodles go soft quickly, so eat them while they are hot.",
+   "Store leftover broth and noodles separately in the fridge for up to 2 days; combine only when reheating, or the noodles will swell and turn mushy."
+  ],
+  "steps_bn": [
+   "প্রথমে ঝোলের ভিত্তি তৈরি করুন: পেঁয়াজ ছাড়িয়ে কাটুন, রসুন থেঁতো করুন, আদা ও লেমনগ্রাস থাকলে কাটুন৤ স্টক বা পানি ও সব সস মেপে হাতের কাছে রাখুন৤",
+   "বড় পাত্রে মাঝারি আঁচে ১ টেবিল চামচ তেল গরম করুন৤ পেঁয়াজ, রসুন ও আদা ৩-৪ মিনিট ভাজুন, যতক্ষণ না নরম ও সুগন্ধি হয়৤ মিষ্টি গন্ধ আসবে ও পেঁয়াজ স্বচ্ছ হবে৤",
+   "মসলা দিয়ে ৩০ সেকেন্ড নেড়ে ভাজুন, যাতে পুড়ে না যায়৤ স্টক বা পানি ঢেলে পাত্রের তলা চেঁছে বাদামি অংশ তুলে নিন, এতে গভীর স্বাদ আসে৤",
+   "চিংড়ি দিয়ে হালকা ফুটতে দিন, তারপর আঁচ কমিয়ে ছোট বুদবুদে সেদ্ধ করুন৤ উপরে ভেসে ওঠা ধূসর ফেনা চামচে তুলে ফেলুন; এতে ঝোল পরিষ্কার ও স্বাদ ভালো হয়৤",
+   "২০-৩০ মিনিট সেদ্ধ করুন, মাঝে মাঝে চেখে দেখুন৤ ঝোল সমৃদ্ধ, ভারসাম্যপূর্ণ ও ভালো লবণযুক্ত হবে৤ সামান্য করে লবণ দিন, শেষে লেবু বা লাইমের রস দিলে স্বাদ উজ্জ্বল হয়৤",
+   "ঝোল সেদ্ধ হওয়ার সময় নুডলস বা দানা আলাদা পাত্রে ফুটন্ত পানিতে প্যাকেটের সময় অনুযায়ী, সাধারণত ৩-৫ মিনিট, সেদ্ধ করুন৤ ছেঁকে হালকা ধুয়ে নিন, যাতে লেগে না যায়৤",
+   "সাজানোর জিনিস তৈরি করুন: পেঁয়াজকলি ও তাজা পাতা কাটুন, সেদ্ধ ডিম অর্ধেক করুন, সবজি পাতলা করে কাটুন, যাতে গরম ঝোলে দ্রুত সেদ্ধ হয়৤",
+   "ঝোল আবার চেখে ঠিক করুন: স্বাদ ফ্যাকাসে হলে লবণ, ভারী হলে লেবু, ঝাল চাইলে মরিচ৤ ঝোলই পুরো পদের প্রাণ, তাই পরিবেশনের আগেই ঠিক করুন৤",
+   "গরম বাটিতে প্রথমে নুডলস দিন, তারপর গরম ঝোল ও চিংড়ি ঢেলে দিন৤ ঝোল ভাপ ওঠা গরম হবে ও নুডলস ঢেকে যাবে৤",
+   "উপরে সাজান: ডিমের অর্ধেক, পাতা, পেঁয়াজকলি ও লেবুর টুকরো৤ গরম ঝোল ঢাললে সেগুলো হালকা নরম হয় ও সুগন্ধ ছড়ায়৤",
+   "চপস্টিক বা কাঁটাচামচ ও চামচ দিয়ে সঙ্গে সঙ্গে পরিবেশন করুন, পাশে বাড়তি মরিচের সস ও লেবু দিয়ে৤ স্যুপ নুডলস দ্রুত নরম হয়, তাই গরম গরম খান৤",
+   "বেঁচে যাওয়া ঝোল ও নুডলস আলাদা করে ফ্রিজে ২ দিন রাখুন; গরম করার সময়ই মেশান, নইলে নুডলস ফুলে নরম হয়ে যাবে৤"
+  ],
+  "photos": [
+   "/img/recipes/laksa-1.webp",
+   "/img/recipes/laksa-2.webp"
+  ],
+  "video_url": "",
+  "credit": "",
+  "author_name": "Tahnur Nuraiz",
+  "nutrition": {
+   "kcal": 788,
+   "protein": 47,
+   "carbs": 98,
+   "fat": 25,
+   "fiber_g": 12.9,
+   "sugar_g": 17.0,
+   "sodium_mg": 1779,
+   "saturated_fat_g": 9.4,
+   "vitamin_a_mcg": 422.4,
+   "vitamin_c_mg": 51.8,
+   "vitamin_d_mcg": 2.9,
+   "vitamin_e_mg": 7.5,
+   "vitamin_k_mcg": 81.4,
+   "vitamin_b1_mg": 1.0,
+   "vitamin_b6_mg": 1.1,
+   "vitamin_b12_mcg": 4.4,
+   "folate_mcg": 469.8,
+   "iron_mg": 9.5,
+   "calcium_mg": 444.7,
+   "potassium_mg": 1998.0,
+   "magnesium_mg": 221.8,
+   "zinc_mg": 8.2
+  },
+  "nutrition_estimated": false,
+  "nutrition_full_estimated": true,
+  "core": [
+   "rice-noodles",
+   "coconut-milk",
+   "chingri",
+   "bean-sprouts",
+   "lime",
+   "capsicum",
+   "dim",
+   "cooking-oil"
+  ],
+  "optional": [
+   "lobon-chikon",
+   "pani"
+  ],
+  "description": "Malaysian and Singaporean Laksa is a Noodles & Pasta dish from Malaysia.",
+  "description_bn": "মালয়েশিয়া ও সিঙ্গাপুর লাকসা রেসিপি — Malaysia এর একটি Noodles & Pasta খাবার।",
+  "unmatched_ingredients": [],
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "blog"
+ },
+ {
   "id": "ayam-goreng-berempah",
   "slug": "ayam-goreng-berempah",
   "game_id": "ayam-goreng-berempah",
@@ -27,18 +147,18 @@
    "Cooking Oil - 3 tablespoons (45 ml)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g",
-   "লেমনগ্রাস - 10 g",
-   "আদা - 1 tablespoon, কোরানো (15 g)",
-   "রসুন - 4 কোয়া (10 g)",
-   "কারি পাউডার - 1 teaspoon (5 g)",
-   "হলুদ - 1 teaspoon (5 g)",
-   "পেঁয়াজ - 250 g",
+   "মুরগি - 500 গ্রাম",
+   "লেমনগ্রাস - 10 গ্রাম",
+   "আদা - 1 টেবিল চামচ, কোরানো (15 গ্রাম)",
+   "রসুন - 4 কোয়া (10 গ্রাম)",
+   "কারি পাউডার - 1 চা চামচ (5 গ্রাম)",
+   "হলুদ - 1 চা চামচ (5 গ্রাম)",
+   "পেঁয়াজ - 250 গ্রাম",
    "কাগজি লেবু - 2টি (ঐচ্ছিক)",
-   "ক্যাপসিকাম - 400 g (ঐচ্ছিক)",
-   "গোলমরিচ - 1/2 teaspoon (2 g) (ঐচ্ছিক)",
-   "লবণ - 1 teaspoon (5 g)",
-   "রান্নার তেল - 3 tablespoons (45 ml)"
+   "ক্যাপসিকাম - 400 গ্রাম (ঐচ্ছিক)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "লবণ - 1 চা চামচ (5 গ্রাম)",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)"
   ],
   "steps_en": [
    "Prepare the filling or the pieces first: cut the Lemongrass into small even pieces, chop the onion finely, and crush the garlic and ginger. Wash your hands well after touching raw meat, and keep the raw pieces away from cooked food.",
@@ -113,7 +233,11 @@
    "black-pepper"
   ],
   "description": "Malaysian fried chicken marinated in lemongrass, turmeric and spices until crisp.",
-  "description_bn": "লেমনগ্রাস, হলুদ ও মশলায় মাখানো মালয়েশিয়ার ভাজা মুরগি, মচমচে করে ভাজা।"
+  "description_bn": "লেমনগ্রাস, হলুদ ও মশলায় মাখানো মালয়েশিয়ার ভাজা মুরগি, মচমচে করে ভাজা।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bubur-lambuk",
@@ -144,19 +268,19 @@
    "Cooking Oil - 3 tablespoons (45 ml)"
   ],
   "ingredients_bn": [
-   "লম্বা দানার সাদা চাল - 300 g",
-   "গরুর মাংস - 500 g",
-   "নারকেলের দুধ - 300 ml",
-   "লেমনগ্রাস - 10 g",
-   "পেঁয়াজ - 250 g",
-   "রসুন - 4 কোয়া (10 g)",
-   "আদা - 1 tablespoon, কোরানো (15 g)",
-   "ধনেপাতা - 2 teaspoons (10 g) (ঐচ্ছিক)",
-   "ক্যাপসিকাম - 400 g (ঐচ্ছিক)",
-   "গোলমরিচ - 1/2 teaspoon (2 g) (ঐচ্ছিক)",
-   "লবণ - 1 teaspoon (5 g)",
-   "পানি - 1 litre",
-   "রান্নার তেল - 3 tablespoons (45 ml)"
+   "লম্বা দানার সাদা চাল - 300 গ্রাম",
+   "গরুর মাংস - 500 গ্রাম",
+   "নারকেলের দুধ - 300 মিলি",
+   "লেমনগ্রাস - 10 গ্রাম",
+   "পেঁয়াজ - 250 গ্রাম",
+   "রসুন - 4 কোয়া (10 গ্রাম)",
+   "আদা - 1 টেবিল চামচ, কোরানো (15 গ্রাম)",
+   "ধনেপাতা - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "ক্যাপসিকাম - 400 গ্রাম (ঐচ্ছিক)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "লবণ - 1 চা চামচ (5 গ্রাম)",
+   "পানি - 1 লিটার",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)"
   ],
   "steps_en": [
    "Rinse the Long-Grain White Rice in a large bowl under cold running water, swirling it with your hand, and drain. Repeat 3 to 4 times until the water runs mostly clear, then soak it in fresh cold water for 30 minutes. This removes extra starch so the grains stay separate and fluffy instead of sticky.",
@@ -231,7 +355,11 @@
    "black-pepper"
   ],
   "description": "Creamy spiced rice porridge with beef and coconut milk, shared in Ramadan.",
-  "description_bn": "গরুর মাংস ও নারকেলের দুধে ক্রিমি মশলাদার চালের পোরিজ, রমজানে ভাগ করে খাওয়া হয়।"
+  "description_bn": "গরুর মাংস ও নারকেলের দুধে ক্রিমি মশলাদার চালের পোরিজ, রমজানে ভাগ করে খাওয়া হয়।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kuih-ketayap",
@@ -258,15 +386,15 @@
    "Cooking Oil - 3 tablespoons (45 ml)"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
-   "নারকেল - 200 g",
+   "ময়দা - 300 গ্রাম",
+   "নারকেল - 200 গ্রাম",
    "পানদান পাতা - 4টি",
-   "ক্যাস্টার সুগার - 80 g",
-   "ডিম - 4টি (প্রায় 200 g)",
-   "নারকেলের দুধ - 300 ml",
-   "তালের চিনি (পাম সুগার) - 50 g (ঐচ্ছিক)",
-   "পিংক সল্ট - 1 teaspoon (5 g) (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons (45 ml)"
+   "ক্যাস্টার সুগার - 80 গ্রাম",
+   "ডিম - 4টি (প্রায় 200 গ্রাম)",
+   "নারকেলের দুধ - 300 মিলি",
+   "তালের চিনি (পাম সুগার) - 50 গ্রাম (ঐচ্ছিক)",
+   "পিংক সল্ট - 1 চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)"
   ],
   "steps_en": [
    "Mix the batter first: put the Moida (Refined Flour) in a large bowl, add the Coconut and a pinch of salt, and whisk in the water a little at a time until the batter is smooth and flows like thin cream. Let it rest for 15 minutes.",
@@ -339,7 +467,11 @@
    "pink-salt"
   ],
   "description": "Green pandan crepes rolled around sweet coconut and palm sugar.",
-  "description_bn": "মিষ্টি নারকেল ও তালের চিনি ভরা সবুজ পানদান ক্রেপ।"
+  "description_bn": "মিষ্টি নারকেল ও তালের চিনি ভরা সবুজ পানদান ক্রেপ।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tepung-pelita",
@@ -365,14 +497,14 @@
    "Water - 1 litre"
   ],
   "ingredients_bn": [
-   "নারকেলের দুধ - 300 ml",
-   "ক্যাস্টার সুগার - 80 g",
+   "নারকেলের দুধ - 300 মিলি",
+   "ক্যাস্টার সুগার - 80 গ্রাম",
    "পানদান পাতা - 4টি",
-   "কর্ন ফ্লাওয়ার - 150 g",
-   "চালের গুঁড়া - 200 g",
-   "পিংক সল্ট - 1 teaspoon (5 g)",
-   "তালের চিনি (পাম সুগার) - 50 g (ঐচ্ছিক)",
-   "পানি - 1 litre"
+   "কর্ন ফ্লাওয়ার - 150 গ্রাম",
+   "চালের গুঁড়া - 200 গ্রাম",
+   "পিংক সল্ট - 1 চা চামচ (5 গ্রাম)",
+   "তালের চিনি (পাম সুগার) - 50 গ্রাম (ঐচ্ছিক)",
+   "পানি - 1 লিটার"
   ],
   "steps_en": [
    "Measure out all the ingredients and set out small bowls or cups for serving. Lightly grease the cups if the recipe needs to turn out, or leave them plain if you will serve the Tepung Pelita in the cup itself.",
@@ -444,7 +576,11 @@
    "palm-sugar"
   ],
   "description": "Two-layer pandan and coconut custard kuih set in banana-leaf cups.",
-  "description_bn": "কলাপাতার কাপে জমানো পানদান ও নারকেলের দুই স্তরের কাস্টার্ড কুইহ।"
+  "description_bn": "কলাপাতার কাপে জমানো পানদান ও নারকেলের দুই স্তরের কাস্টার্ড কুইহ।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "akok",
@@ -469,13 +605,13 @@
    "Pink Salt - 1 teaspoon (5 g) (optional)"
   ],
   "ingredients_bn": [
-   "ডিম - 4টি (প্রায় 200 g)",
-   "নারকেলের দুধ - 300 ml",
-   "ক্যাস্টার সুগার - 80 g",
-   "তালের চিনি (পাম সুগার) - 50 g",
+   "ডিম - 4টি (প্রায় 200 গ্রাম)",
+   "নারকেলের দুধ - 300 মিলি",
+   "ক্যাস্টার সুগার - 80 গ্রাম",
+   "তালের চিনি (পাম সুগার) - 50 গ্রাম",
    "পানদান পাতা - 4টি",
-   "ময়দা - 300 g",
-   "পিংক সল্ট - 1 teaspoon (5 g) (ঐচ্ছিক)"
+   "ময়দা - 300 গ্রাম",
+   "পিংক সল্ট - 1 চা চামচ (5 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Heat the oven to 180°C and line a baking tray with baking paper. Measure out all the ingredients before you start, because baking goes wrong when you rush to find things halfway through.",
@@ -547,7 +683,11 @@
    "pink-salt"
   ],
   "description": "Soft pandan egg cakes sweetened with palm sugar, a Kelantan kuih.",
-  "description_bn": "তালের চিনিতে মিষ্টি পানদানের নরম ডিমের কেক, কেলান্তানের কুইহ।"
+  "description_bn": "তালের চিনিতে মিষ্টি পানদানের নরম ডিমের কেক, কেলান্তানের কুইহ।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "laksam",
@@ -578,19 +718,19 @@
    "Cooking Oil - 3 tablespoons (45 ml)"
   ],
   "ingredients_bn": [
-   "চালের নুডলস - 150 g",
-   "ম্যাকেরেল মাছ - 500 g",
-   "নারকেলের দুধ - 300 ml",
-   "লেমনগ্রাস - 10 g",
-   "আদা - 1 tablespoon, কোরানো (15 g)",
-   "পেঁয়াজ - 250 g",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "মুগের অঙ্কুর - 150 g (ঐচ্ছিক)",
-   "শসা - 400 g (ঐচ্ছিক)",
-   "শুকনা মরিচ - 1 teaspoon (5 g) (ঐচ্ছিক)",
-   "লবণ - 1 teaspoon (5 g)",
-   "পানি - 1 litre",
-   "রান্নার তেল - 3 tablespoons (45 ml)"
+   "চালের নুডলস - 150 গ্রাম",
+   "ম্যাকেরেল মাছ - 500 গ্রাম",
+   "নারকেলের দুধ - 300 মিলি",
+   "লেমনগ্রাস - 10 গ্রাম",
+   "আদা - 1 টেবিল চামচ, কোরানো (15 গ্রাম)",
+   "পেঁয়াজ - 250 গ্রাম",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "মুগের অঙ্কুর - 150 গ্রাম (ঐচ্ছিক)",
+   "শসা - 400 গ্রাম (ঐচ্ছিক)",
+   "শুকনা মরিচ - 1 চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
+   "লবণ - 1 চা চামচ (5 গ্রাম)",
+   "পানি - 1 লিটার",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)"
   ],
   "steps_en": [
    "Wash and prepare all the vegetables and the Mackerel: peel and chop the onion, crush the garlic and ginger, and cut the Mackerel into even bite-size pieces. Wash your hands well after touching raw meat or fish, and keep the raw pieces away from cooked food.",
@@ -665,7 +805,11 @@
    "shukna-morich"
   ],
   "description": "Flat rice noodles in a creamy white fish gravy with herbs, the Kelantan laksa.",
-  "description_bn": "ক্রিমি সাদা মাছের ঝোলে মশলাসহ চ্যাপ্টা চালের নুডলস, কেলান্তানের লাকসা।"
+  "description_bn": "ক্রিমি সাদা মাছের ঝোলে মশলাসহ চ্যাপ্টা চালের নুডলস, কেলান্তানের লাকসা।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nasi-tumpang",
@@ -778,7 +922,11 @@
    "cucumber"
   ],
   "description": "Kelantan layered rice packed in a cone of banana leaf, with chicken, egg and curry.",
-  "description_bn": "কলাপাতার শঙ্কুতে স্তরে স্তরে ভরা কেলান্তানের ভাত, মুরগি, ডিম ও কারিসহ।"
+  "description_bn": "কলাপাতার শঙ্কুতে স্তরে স্তরে ভরা কেলান্তানের ভাত, মুরগি, ডিম ও কারিসহ।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "satar",
@@ -889,7 +1037,11 @@
    "lemongrass"
   ],
   "description": "Spiced fish paste wrapped in banana leaf and grilled over charcoal, from Terengganu.",
-  "description_bn": "মশলাদার মাছের পেস্ট কলাপাতায় মুড়িয়ে কাঠকয়লায় গ্রিল করা, তেরেঙ্গানু থেকে।"
+  "description_bn": "মশলাদার মাছের পেস্ট কলাপাতায় মুড়িয়ে কাঠকয়লায় গ্রিল করা, তেরেঙ্গানু থেকে।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "keropok-lekor",
@@ -995,7 +1147,11 @@
    "vinegar"
   ],
   "description": "Chewy fish and sago crackers from Terengganu, fried and eaten with chilli sauce.",
-  "description_bn": "তেরেঙ্গানুর মাছ ও সাগোর চিবানো ক্র্যাকার, ভেজে লঙ্কার সসে খাওয়া হয়।"
+  "description_bn": "তেরেঙ্গানুর মাছ ও সাগোর চিবানো ক্র্যাকার, ভেজে লঙ্কার সসে খাওয়া হয়।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sambal-sotong",
@@ -1108,7 +1264,11 @@
    "caster-sugar"
   ],
   "description": "Tender squid in a fiery tomato-chilli sambal with shrimp paste and lime.",
-  "description_bn": "টমেটো-লঙ্কার ঝাল সাম্বালে নরম স্কুইড, চিংড়ির পেস্ট ও লেবু দিয়ে।"
+  "description_bn": "টমেটো-লঙ্কার ঝাল সাম্বালে নরম স্কুইড, চিংড়ির পেস্ট ও লেবু দিয়ে।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sambal-udang",
@@ -1221,7 +1381,11 @@
    "caster-sugar"
   ],
   "description": "Prawns in a fiery tomato-chilli sambal with shrimp paste and lime.",
-  "description_bn": "টমেটো-লঙ্কার ঝাল সাম্বালে চিংড়ি, চিংড়ির পেস্ট ও লেবু দিয়ে।"
+  "description_bn": "টমেটো-লঙ্কার ঝাল সাম্বালে চিংড়ি, চিংড়ির পেস্ট ও লেবু দিয়ে।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sambal-telur",
@@ -1331,7 +1495,11 @@
    "caster-sugar"
   ],
   "description": "Boiled eggs in a fiery sambal of tomato, chilli and shrimp paste, with rice.",
-  "description_bn": "টমেটো, লঙ্কা ও চিংড়ির পেস্টের ঝাল সাম্বালে সেদ্ধ ডিম, ভাতের সঙ্গে।"
+  "description_bn": "টমেটো, লঙ্কা ও চিংড়ির পেস্টের ঝাল সাম্বালে সেদ্ধ ডিম, ভাতের সঙ্গে।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "malaysia-bubur-cha-cha",
@@ -1358,14 +1526,14 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "নারকেলের দুধ - 400 ml",
-   "ক্যাস্টার সুগার - 100 g",
-   "কচু - 300 g",
-   "সাগু (সাবুদানা) - 100 g",
-   "ভ্যানিলা বিন - 1 teaspoon vanilla extract",
-   "পানি - 500 ml",
-   "লেবু - 1 lemon (ঐচ্ছিক)",
-   "কাঠবাদাম - 50 g (ঐচ্ছিক)",
+   "নারকেলের দুধ - 400 মিলি",
+   "ক্যাস্টার সুগার - 100 গ্রাম",
+   "কচু - 300 গ্রাম",
+   "সাগু (সাবুদানা) - 100 গ্রাম",
+   "ভ্যানিলা বিন - 1 চা চামচ ভ্যানিলা এক্সট্রাক্ট",
+   "পানি - 500 মিলি",
+   "লেবু - 1 লেবু (ঐচ্ছিক)",
+   "কাঠবাদাম - 50 গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -1442,10 +1610,12 @@
   "optional": [
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Malaysian Bubur Cha Cha is a Desserts & Sweets dish from Malaysia.",
+  "description_bn": "মালয়েশিয়া বুবুর চা চা রেসিপি — Malaysia এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Malaysia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -1473,14 +1643,14 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "ময়দা - 400 g",
-   "ডিম - 4 eggs",
-   "নারকেলের দুধ - 400 ml",
-   "ক্যাস্টার সুগার - 100 g",
-   "ভ্যানিলা বিন - 1 teaspoon vanilla extract",
-   "পানি - 500 ml",
-   "লেবু - 1 lemon (ঐচ্ছিক)",
-   "কাঠবাদাম - 50 g (ঐচ্ছিক)",
+   "ময়দা - 400 গ্রাম",
+   "ডিম - 4 ডিম",
+   "নারকেলের দুধ - 400 মিলি",
+   "ক্যাস্টার সুগার - 100 গ্রাম",
+   "ভ্যানিলা বিন - 1 চা চামচ ভ্যানিলা এক্সট্রাক্ট",
+   "পানি - 500 মিলি",
+   "লেবু - 1 লেবু (ঐচ্ছিক)",
+   "কাঠবাদাম - 50 গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -1554,7 +1724,11 @@
    "almond"
   ],
   "description": "Malaysian baked coconut cake, the kuih bingka.",
-  "description_bn": "মালয়েশিয়ার বেক করা নারকেলের কেক, কুইহ বিংকা।"
+  "description_bn": "মালয়েশিয়ার বেক করা নারকেলের কেক, কুইহ বিংকা।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kuih-seri-muka",
@@ -1582,15 +1756,15 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "ময়দা - 400 g",
-   "ডিম - 4 eggs",
-   "নারকেলের দুধ - 400 ml",
-   "ক্যাস্টার সুগার - 100 g",
-   "ভ্যানিলা বিন - 1 teaspoon vanilla extract",
-   "পানি - 500 ml",
-   "পানদান পাতা - 2 leaves",
-   "লেবু - 1 lemon (ঐচ্ছিক)",
-   "কাঠবাদাম - 50 g (ঐচ্ছিক)",
+   "ময়দা - 400 গ্রাম",
+   "ডিম - 4 ডিম",
+   "নারকেলের দুধ - 400 মিলি",
+   "ক্যাস্টার সুগার - 100 গ্রাম",
+   "ভ্যানিলা বিন - 1 চা চামচ ভ্যানিলা এক্সট্রাক্ট",
+   "পানি - 500 মিলি",
+   "পানদান পাতা - 2 পাতা",
+   "লেবু - 1 লেবু (ঐচ্ছিক)",
+   "কাঠবাদাম - 50 গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -1665,7 +1839,11 @@
    "almond"
   ],
   "description": "Malaysian layered coconut cake, the kuih seri muka.",
-  "description_bn": "মালয়েশিয়ার স্তরযুক্ত নারকেলের কেক, কুইহ সেরি মুকা।"
+  "description_bn": "মালয়েশিয়ার স্তরযুক্ত নারকেলের কেক, কুইহ সেরি মুকা।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nasi-ulam",
@@ -1694,14 +1872,14 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "বাসমতি চাল (সাধারণ) - 300 g",
-   "পেঁয়াজ - 2 medium (200 g)",
-   "টমেটো - 2 medium (200 g)",
-   "ক্যাপসিকাম - 2 (200 g)",
-   "পার্সলে - 1 small bunch (20 g)",
-   "লেবু - 1 lemon",
-   "চিংড়ি - 300 g (ঐচ্ছিক)",
-   "গোলমরিচ - 1/2 teaspoon (ঐচ্ছিক)",
+   "বাসমতি চাল (সাধারণ) - 300 গ্রাম",
+   "পেঁয়াজ - 2 মাঝারি (200 গ্রাম)",
+   "টমেটো - 2 মাঝারি (200 গ্রাম)",
+   "ক্যাপসিকাম - 2 (200 গ্রাম)",
+   "পার্সলে - 1 ছোট আঁটি (20 গ্রাম)",
+   "লেবু - 1 লেবু",
+   "চিংড়ি - 300 গ্রাম (ঐচ্ছিক)",
+   "গোলমরিচ - 1/2 চা চামচ (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - ৫০০ মিলি (প্রয়োজনমতো)"
@@ -1777,7 +1955,11 @@
    "black-pepper"
   ],
   "description": "Malaysian herb rice with onion and tomato, the nasi ulam.",
-  "description_bn": "পেঁয়াজ ও টমেটো দিয়ে মালয়েশিয়ার ভেষজ ভাত, নাসি উলাম।"
+  "description_bn": "পেঁয়াজ ও টমেটো দিয়ে মালয়েশিয়ার ভেষজ ভাত, নাসি উলাম।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "umai",
@@ -1804,14 +1986,14 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "স্ন্যাপার মাছ - 500 g",
-   "পেঁয়াজ - 2 medium (200 g)",
-   "কাঁচা মরিচ - 2-3 chillies",
-   "লেবু - 1 lemon",
-   "পার্সলে - 1 small bunch (20 g)",
-   "গোলমরিচ - 1/2 teaspoon",
-   "টমেটো - 2 medium (200 g) (ঐচ্ছিক)",
-   "ডিল - 1 small bunch (20 g) (ঐচ্ছিক)",
+   "স্ন্যাপার মাছ - 500 গ্রাম",
+   "পেঁয়াজ - 2 মাঝারি (200 গ্রাম)",
+   "কাঁচা মরিচ - 2-3 মরিচ",
+   "লেবু - 1 লেবু",
+   "পার্সলে - 1 ছোট আঁটি (20 গ্রাম)",
+   "গোলমরিচ - 1/2 চা চামচ",
+   "টমেটো - 2 মাঝারি (200 গ্রাম) (ঐচ্ছিক)",
+   "ডিল - 1 ছোট আঁটি (20 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -1885,7 +2067,11 @@
    "dill"
   ],
   "description": "Sarawak's umai — cured fish salad with onion, chilli and lime.",
-  "description_bn": "সারাওয়াকের উমাই — পেঁয়াজ, মরিচ ও লেবু দিয়ে কিউর করা মাছের সালাদ।"
+  "description_bn": "সারাওয়াকের উমাই — পেঁয়াজ, মরিচ ও লেবু দিয়ে কিউর করা মাছের সালাদ।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ayam-pansuh",
@@ -1914,14 +2100,14 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মুরগির বুকের মাংস - 500 g",
-   "পেঁয়াজ - 2 medium (200 g)",
-   "রসুন - 4 cloves (12 g)",
-   "লেমনগ্রাস - 2 teaspoons (10 g)",
-   "গোলমরিচ - 1/2 teaspoon",
-   "পার্সলে - 1 small bunch (20 g)",
-   "লেবু - 1 lemon (ঐচ্ছিক)",
-   "টমেটো - 2 medium (200 g) (ঐচ্ছিক)",
+   "মুরগির বুকের মাংস - 500 গ্রাম",
+   "পেঁয়াজ - 2 মাঝারি (200 গ্রাম)",
+   "রসুন - 4 কোয়া (12 গ্রাম)",
+   "লেমনগ্রাস - 2 চা চামচ (10 গ্রাম)",
+   "গোলমরিচ - 1/2 চা চামচ",
+   "পার্সলে - 1 ছোট আঁটি (20 গ্রাম)",
+   "লেবু - 1 লেবু (ঐচ্ছিক)",
+   "টমেটো - 2 মাঝারি (200 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - ৫০০ মিলি (প্রয়োজনমতো)"
@@ -1997,7 +2183,11 @@
    "tomato"
   ],
   "description": "Sarawak's bamboo chicken — chicken cooked in bamboo with lemongrass, the ayam pansuh.",
-  "description_bn": "সারাওয়াকের বাঁশের মুরগি — বাঁশে লেমনগ্রাস দিয়ে রান্না মুরগি, আয়াম পানসুহ।"
+  "description_bn": "সারাওয়াকের বাঁশের মুরগি — বাঁশে লেমনগ্রাস দিয়ে রান্না মুরগি, আয়াম পানসুহ।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kampua-mee",
@@ -2026,14 +2216,14 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ডিমের নুডলস - 400 g",
-   "মুরগির বুকের মাংস - 500 g",
-   "পেঁয়াজ - 2 medium (200 g)",
-   "ক্যাপসিকাম - 2 (200 g)",
-   "হালকা সয়া সস - 3 tablespoons",
-   "পার্সলে - 1 small bunch (20 g)",
-   "ডিম - 4 eggs (ঐচ্ছিক)",
-   "গোলমরিচ - 1/2 teaspoon (ঐচ্ছিক)",
+   "ডিমের নুডলস - 400 গ্রাম",
+   "মুরগির বুকের মাংস - 500 গ্রাম",
+   "পেঁয়াজ - 2 মাঝারি (200 গ্রাম)",
+   "ক্যাপসিকাম - 2 (200 গ্রাম)",
+   "হালকা সয়া সস - 3 টেবিল চামচ",
+   "পার্সলে - 1 ছোট আঁটি (20 গ্রাম)",
+   "ডিম - 4 ডিম (ঐচ্ছিক)",
+   "গোলমরিচ - 1/2 চা চামচ (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - ৫০০ মিলি (প্রয়োজনমতো)"
@@ -2109,7 +2299,11 @@
    "black-pepper"
   ],
   "description": "Sarawak's kampua mee — dry noodles with chicken and chilli.",
-  "description_bn": "সারাওয়াকের কামপুয়া মি — মুরগি ও মরিচ দিয়ে শুকনো নুডলস।"
+  "description_bn": "সারাওয়াকের কামপুয়া মি — মুরগি ও মরিচ দিয়ে শুকনো নুডলস।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kolo-mee",
@@ -2138,14 +2332,14 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ডিমের নুডলস - 400 g",
-   "মুরগির বুকের মাংস - 500 g",
-   "পেঁয়াজ - 2 medium (200 g)",
-   "ক্যাপসিকাম - 2 (200 g)",
-   "হালকা সয়া সস - 3 tablespoons",
-   "পার্সলে - 1 small bunch (20 g)",
-   "ডিম - 4 eggs (ঐচ্ছিক)",
-   "গোলমরিচ - 1/2 teaspoon (ঐচ্ছিক)",
+   "ডিমের নুডলস - 400 গ্রাম",
+   "মুরগির বুকের মাংস - 500 গ্রাম",
+   "পেঁয়াজ - 2 মাঝারি (200 গ্রাম)",
+   "ক্যাপসিকাম - 2 (200 গ্রাম)",
+   "হালকা সয়া সস - 3 টেবিল চামচ",
+   "পার্সলে - 1 ছোট আঁটি (20 গ্রাম)",
+   "ডিম - 4 ডিম (ঐচ্ছিক)",
+   "গোলমরিচ - 1/2 চা চামচ (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - ৫০০ মিলি (প্রয়োজনমতো)"
@@ -2221,7 +2415,11 @@
    "black-pepper"
   ],
   "description": "Sarawak's kolo mee — springy noodles with chicken and vegetables.",
-  "description_bn": "সারাওয়াকের কোলো মি — মুরগি ও সবজি দিয়ে স্প্রিং নুডলস।"
+  "description_bn": "সারাওয়াকের কোলো মি — মুরগি ও সবজি দিয়ে স্প্রিং নুডলস।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "laksa-johor",
@@ -2335,7 +2533,11 @@
    "black-pepper"
   ],
   "description": "Johor's laksa with spaghetti and prawns, the laksa Johor.",
-  "description_bn": "স্প্যাগেটি ও চিংড়ি দিয়ে জোহরের লাকসা, লাকসা জোহর।"
+  "description_bn": "স্প্যাগেটি ও চিংড়ি দিয়ে জোহরের লাকসা, লাকসা জোহর।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "laksa-sarawak",
@@ -2449,7 +2651,11 @@
    "black-pepper"
   ],
   "description": "Sarawak's laksa with prawns and coconut milk, the laksa Sarawak.",
-  "description_bn": "চিংড়ি ও নারকেলের দুধ দিয়ে সারাওয়াকের লাকসা, লাকসা সারাওয়াক।"
+  "description_bn": "চিংড়ি ও নারকেলের দুধ দিয়ে সারাওয়াকের লাকসা, লাকসা সারাওয়াক।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mee-bandung",
@@ -2565,7 +2771,11 @@
    "black-pepper"
   ],
   "description": "Malaysian Bandung noodles — egg noodles in a spicy tomato gravy.",
-  "description_bn": "মশলাদার টমেটোর ঝোলে মালয়েশিয়ার বান্দুং নুডলস।"
+  "description_bn": "মশলাদার টমেটোর ঝোলে মালয়েশিয়ার বান্দুং নুডলস।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nasi-goreng-biasa",
@@ -2679,7 +2889,11 @@
    "black-pepper"
   ],
   "description": "Malaysian fried rice with chicken and peppers, the nasi goreng biasa.",
-  "description_bn": "মুরগি ও ক্যাপসিকাম দিয়ে মালয়েশিয়ার ভাজা ভাত, নাসি গোরেং বিয়াসা।"
+  "description_bn": "মুরগি ও ক্যাপসিকাম দিয়ে মালয়েশিয়ার ভাজা ভাত, নাসি গোরেং বিয়াসা।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "roti-telur",
@@ -2789,7 +3003,11 @@
    "dhonepata"
   ],
   "description": "The egg variant of roti canai: the dough folded around a seasoned egg, griddled until golden.",
-  "description_bn": "রোটি কানাইয়ের ডিমের সংস্করণ: ময়দা মসলাদার ডিমের চারপাশে ভাঁজ করে সোনালি হওয়া পর্যন্ত তাওয়ায় সেঁকা।"
+  "description_bn": "রোটি কানাইয়ের ডিমের সংস্করণ: ময়দা মসলাদার ডিমের চারপাশে ভাঁজ করে সোনালি হওয়া পর্যন্ত তাওয়ায় সেঁকা।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "onde-onde",
@@ -2823,7 +3041,7 @@
    "পিংক সল্ট, ০.৫ চা চামচ",
    "তিল, ১ টেবিল চামচ",
    "তালের চিনি (পাম সুগার), ছোট টুকরো করা, ৮০ গ্রাম",
-   "চিনা বাদাম, গুঁড়ো করা, ৪০ গ্রাম (optional)",
+   "চিনা বাদাম, গুঁড়ো করা, ৪০ গ্রাম (ঐচ্ছিক)",
    "পানি, ২০০ মিলি"
   ],
   "steps_en": [
@@ -2897,7 +3115,11 @@
    "peanuts"
   ],
   "description": "Green glutinous rice balls filled with liquid palm sugar, rolled in coconut.",
-  "description_bn": "তরল তালের চিনি ভরা সবুজ আঠালো চালের বল, নারকেলে গড়ানো।"
+  "description_bn": "তরল তালের চিনি ভরা সবুজ আঠালো চালের বল, নারকেলে গড়ানো।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "otak-otak",
@@ -2933,7 +3155,7 @@
    "আদা, কোরানো, ১ টেবিল চামচ",
    "কাঁচা মরিচ, মিহি কুচি করা, ৩টি",
    "হলুদ, ১ চা চামচ",
-   "কাগজি লেবু, রস করা, ১টি (optional)",
+   "কাগজি লেবু, রস করা, ১টি (ঐচ্ছিক)",
    "কলাপাতা, চৌকো করে কাটা, ৮টি",
    "লবণ, ১ চা চামচ",
    "রান্নার তেল, ১ টেবিল চামচ"
@@ -3009,7 +3231,11 @@
    "lime"
   ],
   "description": "Spiced fish paste grilled in a banana leaf parcel, a Johor favourite.",
-  "description_bn": "মসলাদার মাছের পেস্ট কলাপাতার প্যাকেটে গ্রিল করা, জোহরের প্রিয় খাবার।"
+  "description_bn": "মসলাদার মাছের পেস্ট কলাপাতার প্যাকেটে গ্রিল করা, জোহরের প্রিয় খাবার।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kerabu",
@@ -3044,7 +3270,7 @@
    "কাঁচা মরিচ, মিহি করে কাটা, ৩টি",
    "পেঁয়াজ, পাতলা করে কাটা, ২০০ গ্রাম",
    "মাছের সস, ১ টেবিল চামচ",
-   "আম, কাঁচা, সরু করে কাটা, ২০০ গ্রাম (optional)",
+   "আম, কাঁচা, সরু করে কাটা, ২০০ গ্রাম (ঐচ্ছিক)",
    "লবণ, ০.৫ চা চামচ",
    "ব্রাউন সুগার, ১ চা চামচ"
   ],
@@ -3119,7 +3345,11 @@
    "mango"
   ],
   "description": "A fresh Malay salad of herbs, bean sprouts and toasted coconut in a sour lime dressing.",
-  "description_bn": "তাজা মালয় সালাদ: ভেষজ, বিন স্প্রাউট ও ভাজা নারকেল, টক লেবুর ড্রেসিংয়ে।"
+  "description_bn": "তাজা মালয় সালাদ: ভেষজ, বিন স্প্রাউট ও ভাজা নারকেল, টক লেবুর ড্রেসিংয়ে।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sayur-lemak",
@@ -3157,7 +3387,7 @@
    "রসুন, ৪ কোয়া, কুচি করা",
    "আদা, কাটা, ২ টেবিল চামচ",
    "হলুদ, ১ চা চামচ",
-   "টফু, টুকরো করা, ২০০ গ্রাম (optional)",
+   "টফু, টুকরো করা, ২০০ গ্রাম (ঐচ্ছিক)",
    "রান্নার তেল, ২ টেবিল চামচ",
    "লবণ, ১ চা চামচ",
    "পানি, ১ কাপ"
@@ -3234,7 +3464,11 @@
    "tofu"
   ],
   "description": "Mixed vegetables simmered in turmeric coconut milk with tempeh, a Malay home classic.",
-  "description_bn": "হলুদ নারকেলের দুধে মিশ্র সবজি টেম্পেসহ সেদ্ধ, মালয় ঘরোয়া ক্লাসিক।"
+  "description_bn": "হলুদ নারকেলের দুধে মিশ্র সবজি টেম্পেসহ সেদ্ধ, মালয় ঘরোয়া ক্লাসিক।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ayam-masak-merah",
@@ -3270,7 +3504,7 @@
    "আদা, কোরানো, ১ টেবিল চামচ",
    "কাঁচা মরিচ, কাটা, ৩টি",
    "ব্রাউন সুগার, ১ টেবিল চামচ",
-   "নারকেলের দুধ, ২০০ মিলি (optional)",
+   "নারকেলের দুধ, ২০০ মিলি (ঐচ্ছিক)",
    "রান্নার তেল, ৪ টেবিল চামচ",
    "লবণ, ১ চা চামচ",
    "পানি, ১ কাপ"
@@ -3346,7 +3580,11 @@
    "coconut-milk"
   ],
   "description": "Chicken in a rich red tomato-chilli sauce, the Malay wedding favourite.",
-  "description_bn": "সমৃদ্ধ লাল টমেটো-মরিচের সসে মুরগি, মালয় বিয়ের প্রিয় খাবার।"
+  "description_bn": "সমৃদ্ধ লাল টমেটো-মরিচের সসে মুরগি, মালয় বিয়ের প্রিয় খাবার।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ayam-percik",
@@ -3382,7 +3620,7 @@
    "আদা, কোরানো, ২ টেবিল চামচ",
    "কাঁচা মরিচ, কাটা, ৩টি",
    "ব্রাউন সুগার, ১ টেবিল চামচ",
-   "কাগজি লেবু, রস করা, ১টি (optional)",
+   "কাগজি লেবু, রস করা, ১টি (ঐচ্ছিক)",
    "রান্নার তেল, ২ টেবিল চামচ",
    "লবণ, ১ চা চামচ",
    "পানি, ০.৫ কাপ"
@@ -3458,7 +3696,11 @@
    "lime"
   ],
   "description": "Kelantan's grilled chicken basted in a spiced coconut milk sauce.",
-  "description_bn": "কেলানতানের গ্রিলড চিকেন, মসলাদার নারকেলের দুধের সসে মাখানো।"
+  "description_bn": "কেলানতানের গ্রিলড চিকেন, মসলাদার নারকেলের দুধের সসে মাখানো।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sup-kambing",
@@ -3496,7 +3738,7 @@
    "রসুন, ৬ কোয়া, কুচি করা",
    "ধনেপাতা, কুচি করা, ৩০ গ্রাম",
    "গোলমরিচ, ২ চা চামচ",
-   "চাইভস, কুচি করা, ৩০ গ্রাম (optional)",
+   "চাইভস, কুচি করা, ৩০ গ্রাম (ঐচ্ছিক)",
    "লবণ, ১ চা চামচ",
    "পানি, প্রয়োজনমতো",
    "রান্নার তেল, ২ টেবিল চামচ"
@@ -3573,7 +3815,11 @@
    "chives"
   ],
   "description": "A peppery mutton soup with tomato and herbs, a mamak stall classic.",
-  "description_bn": "মরিচযুক্ত মাটনের স্যুপ, টমেটো ও ভেষজসহ, মামাক দোকানের ক্লাসিক।"
+  "description_bn": "মরিচযুক্ত মাটনের স্যুপ, টমেটো ও ভেষজসহ, মামাক দোকানের ক্লাসিক।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sup-tulang",
@@ -3611,7 +3857,7 @@
    "রসুন, ৬ কোয়া, কুচি করা",
    "কাঁচা মরিচ, কাটা, ৪টি",
    "ধনেপাতা, কুচি করা, ৩০ গ্রাম",
-   "চাইভস, কুচি করা, ৩০ গ্রাম (optional)",
+   "চাইভস, কুচি করা, ৩০ গ্রাম (ঐচ্ছিক)",
    "চিলি-গার্লিক সস, ১ টেবিল চামচ",
    "লবণ, ১ চা চামচ",
    "পানি, প্রয়োজনমতো"
@@ -3688,7 +3934,11 @@
    "chives"
   ],
   "description": "A spicy red bone soup with beef ribs, tomato and chillies, a Singapore-Malaysian favourite.",
-  "description_bn": "ঝাল লাল হাড়ের স্যুপ, গরুর পাঁজর, টমেটো ও মরিচসহ, সিঙ্গাপুর-মালয়েশিয়ান প্রিয় খাবার।"
+  "description_bn": "ঝাল লাল হাড়ের স্যুপ, গরুর পাঁজর, টমেটো ও মরিচসহ, সিঙ্গাপুর-মালয়েশিয়ান প্রিয় খাবার।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mee-siam",
@@ -3726,7 +3976,7 @@
    "চাইভস, কুচি করা, ৩০ গ্রাম",
    "মাছের সস, ২ টেবিল চামচ",
    "ব্রাউন সুগার, ২ টেবিল চামচ",
-   "টফু, টুকরো করা, ২০০ গ্রাম (optional)",
+   "টফু, টুকরো করা, ২০০ গ্রাম (ঐচ্ছিক)",
    "রান্নার তেল, ৩ টেবিল চামচ",
    "লবণ, ১ চা চামচ",
    "পানি, ৩ কাপ"
@@ -3803,7 +4053,11 @@
    "tofu"
   ],
   "description": "Rice vermicelli in a tangy tamarind gravy with prawns, egg and bean sprouts.",
-  "description_bn": "চালের ভার্মিসেলি টক তেঁতুলের ঝোলে, চিংড়ি, ডিম ও বিন স্প্রাউটসহ।"
+  "description_bn": "চালের ভার্মিসেলি টক তেঁতুলের ঝোলে, চিংড়ি, ডিম ও বিন স্প্রাউটসহ।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mee-rebus",
@@ -3841,7 +4095,7 @@
    "ডিম, সেদ্ধ করে অর্ধেক করা, ২টি",
    "কাগজি লেবু, টুকরো করা, ১টি",
    "হালকা সয়া সস, ২ টেবিল চামচ",
-   "চাইভস, কুচি করা, ৩০ গ্রাম (optional)",
+   "চাইভস, কুচি করা, ৩০ গ্রাম (ঐচ্ছিক)",
    "রান্নার তেল, ২ টেবিল চামচ",
    "লবণ, ১ চা চামচ",
    "পানি, ৫ কাপ"
@@ -3918,7 +4172,11 @@
    "chives"
   ],
   "description": "Yellow noodles in a thick sweet potato and peanut gravy with beef, egg and bean sprouts.",
-  "description_bn": "হলুদ নুডলস ঘন মিষ্টি আলু ও চিনাবাদামের ঝোলে, গরুর মাংস, ডিম ও বিন স্প্রাউটসহ।"
+  "description_bn": "হলুদ নুডলস ঘন মিষ্টি আলু ও চিনাবাদামের ঝোলে, গরুর মাংস, ডিম ও বিন স্প্রাউটসহ।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "curry-mee",
@@ -3955,7 +4213,7 @@
    "মুগের অঙ্কুর, ২০০ গ্রাম",
    "চিলি-গার্লিক সস, ২ টেবিল চামচ",
    "কাগজি লেবু, টুকরো করা, ১টি",
-   "ডিম, সেদ্ধ, ২টি (optional)",
+   "ডিম, সেদ্ধ, ২টি (ঐচ্ছিক)",
    "রান্নার তেল, ২ টেবিল চামচ",
    "লবণ, ১ চা চামচ",
    "পানি, ৪ কাপ",
@@ -4032,7 +4290,11 @@
    "dim"
   ],
   "description": "A spicy coconut curry noodle soup with chicken, tofu and bean sprouts.",
-  "description_bn": "ঝাল নারকেলের কারি নুডলস স্যুপ, মুরগি, টফু ও বিন স্প্রাউটসহ।"
+  "description_bn": "ঝাল নারকেলের কারি নুডলস স্যুপ, মুরগি, টফু ও বিন স্প্রাউটসহ।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ais-kacang",
@@ -4067,7 +4329,7 @@
    "ভুট্টা, দানা, ২০০ গ্রাম",
    "চিনা বাদাম, গুঁড়ো করা, ৫০ গ্রাম",
    "আগার-আগার, টুকরো করা, ১০০ গ্রাম",
-   "কনডেন্সড মিল্ক, ৬০ মিলি (optional)",
+   "কনডেন্সড মিল্ক, ৬০ মিলি (ঐচ্ছিক)",
    "লাল সিরাপ, ৪ টেবিল চামচ",
    "সবুজ সিরাপ, ৪ টেবিল চামচ"
   ],
@@ -4140,7 +4402,11 @@
    "condensed-milk"
   ],
   "description": "A mountain of shaved ice with red beans, sweetcorn, jelly and syrups, Malaysia's favourite dessert.",
-  "description_bn": "কুচি বরফের পাহাড়, লাল শিম, মিষ্টি ভুট্টা, জেলি ও সিরাপসহ, মালয়েশিয়ার প্রিয় ডেজার্ট।"
+  "description_bn": "কুচি বরফের পাহাড়, লাল শিম, মিষ্টি ভুট্টা, জেলি ও সিরাপসহ, মালয়েশিয়ার প্রিয় ডেজার্ট।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "apam-balik",
@@ -4175,7 +4441,7 @@
    "ভুট্টা, দানা, ২০০ গ্রাম",
    "মাখন, ৩০ গ্রাম",
    "পিংক সল্ট, ০.৫ চা চামচ",
-   "কনডেন্সড মিল্ক, ৪০ মিলি (optional)",
+   "কনডেন্সড মিল্ক, ৪০ মিলি (ঐচ্ছিক)",
    "বেকিং পাউডার, ১ চা চামচ",
    "পানি, ২০০ মিলি"
   ],
@@ -4250,7 +4516,11 @@
    "condensed-milk"
   ],
   "description": "A crisp-edged pancake folded over peanuts, sugar and sweetcorn.",
-  "description_bn": "মচমচে কিনারার প্যানকেক, চিনাবাদাম, চিনি ও মিষ্টি ভুট্টা ভাঁজ করা।"
+  "description_bn": "মচমচে কিনারার প্যানকেক, চিনাবাদাম, চিনি ও মিষ্টি ভুট্টা ভাঁজ করা।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "roti-bakar-kaya",
@@ -4284,7 +4554,7 @@
    "নারকেলের দুধ, ২০০ মিলি",
    "পিংক সল্ট, এক চিমটি",
    "কায়া, ১০০ গ্রাম",
-   "পানদান পাতা, ১টি (optional)",
+   "পানদান পাতা, ১টি (ঐচ্ছিক)",
    "পানি, ২ টেবিল চামচ"
   ],
   "steps_en": [
@@ -4356,7 +4626,11 @@
   ],
   "optional": [],
   "description": "Toasted bread with butter and kaya, the sweet coconut-egg jam of Malaysian coffee shops.",
-  "description_bn": "মাখন ও কায়াসহ টোস্ট করা রুটি, মালয়েশিয়ান কফি শপের মিষ্টি নারকেল-ডিমের জ্যাম।"
+  "description_bn": "মাখন ও কায়াসহ টোস্ট করা রুটি, মালয়েশিয়ান কফি শপের মিষ্টি নারকেল-ডিমের জ্যাম।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "roti-tissue",
@@ -4389,7 +4663,7 @@
    "মাখন, গলানো, ৩০ গ্রাম",
    "পিংক সল্ট, ০.৫ চা চামচ",
    "ঘি, ৩ টেবিল চামচ",
-   "ডার্ক চকলেট, কোরানো, ৩০ গ্রাম (optional)",
+   "ডার্ক চকলেট, কোরানো, ৩০ গ্রাম (ঐচ্ছিক)",
    "হালকা গরম পানি, ১৫০ মিলি",
    "রান্নার তেল, ১ টেবিল চামচ"
   ],
@@ -4463,7 +4737,11 @@
    "dark-chocolate"
   ],
   "description": "A tall, crisp cone of paper-thin roti, sweet with condensed milk and sugar.",
-  "description_bn": "লম্বা, মচমচে কাগজ-পাতলা রোটির শঙ্কু, কনডেন্সড মিল্ক ও চিনিতে মিষ্টি।"
+  "description_bn": "লম্বা, মচমচে কাগজ-পাতলা রোটির শঙ্কু, কনডেন্সড মিল্ক ও চিনিতে মিষ্টি।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "roti-john",
@@ -4499,7 +4777,7 @@
    "চিলি-গার্লিক সস, ২ টেবিল চামচ",
    "শসা, কাটা, ২০০ গ্রাম",
    "মেয়োনিজ, ৩ টেবিল চামচ",
-   "টমেটো, কাটা, ২০০ গ্রাম (optional)",
+   "টমেটো, কাটা, ২০০ গ্রাম (ঐচ্ছিক)",
    "রান্নার তেল, ৩ টেবিল চামচ",
    "লবণ, ১ চা চামচ",
    "গোলমরিচ, ১ চা চামচ"
@@ -4575,7 +4853,11 @@
    "tomato"
   ],
   "description": "A baguette fried with egg and minced meat, topped with chilli sauce and mayonnaise.",
-  "description_bn": "ব্যাগেট ডিম ও কিমা মাংসসহ ভাজা, উপরে মরিচ সস ও মেয়োনিজ।"
+  "description_bn": "ব্যাগেট ডিম ও কিমা মাংসসহ ভাজা, উপরে মরিচ সস ও মেয়োনিজ।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "murtabak",
@@ -4613,7 +4895,7 @@
    "রসুন, ৪ কোয়া, কুচি করা",
    "ধনেপাতা, কুচি করা, ৩০ গ্রাম",
    "কাঁচা মরিচ, মিহি কুচি করা, ৩টি",
-   "শসা, কাটা, ২০০ গ্রাম (optional)",
+   "শসা, কাটা, ২০০ গ্রাম (ঐচ্ছিক)",
    "রান্নার তেল, ৪ টেবিল চামচ",
    "লবণ, ১ চা চামচ",
    "হালকা গরম পানি, ১৫০ মিলি"
@@ -4690,7 +4972,11 @@
    "cucumber"
   ],
   "description": "A thick stuffed pancake of minced meat, egg and onion, folded and griddled.",
-  "description_bn": "মোটা ভরা প্যানকেক: কিমা মাংস, ডিম ও পেঁয়াজ, ভাঁজ করে তাওয়ায় সেঁকা।"
+  "description_bn": "মোটা ভরা প্যানকেক: কিমা মাংস, ডিম ও পেঁয়াজ, ভাঁজ করে তাওয়ায় সেঁকা।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nasi-briyani-gam",
@@ -4729,7 +5015,7 @@
    "রসুন, ৬ কোয়া, কুচি করা",
    "বিরিয়ানি মশলা, ২ টেবিল চামচ",
    "জাফরান, এক চিমটি (প্রায় ০.৫ গ্রাম)",
-   "কাঠবাদাম, কুচি করা, ৪০ গ্রাম (optional)",
+   "কাঠবাদাম, কুচি করা, ৪০ গ্রাম (ঐচ্ছিক)",
    "ময়দা, সিল করার জন্য, ১০০ গ্রাম",
    "ঘি, ৩ টেবিল চামচ",
    "লবণ, ১ চা চামচ",
@@ -4807,7 +5093,11 @@
    "almond"
   ],
   "description": "Johor's sealed-pot chicken biryani, steamed under dough until fragrant.",
-  "description_bn": "জোহরের সিল করা হাঁড়ির মুরগির বিরিয়ানি, ময়দার নিচে সেদ্ধ, সুগন্ধি।"
+  "description_bn": "জোহরের সিল করা হাঁড়ির মুরগির বিরিয়ানি, ময়দার নিচে সেদ্ধ, সুগন্ধি।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nasi-tomato",
@@ -4842,7 +5132,7 @@
    "এলাচ, ৫টি",
    "দারুচিনি, ১টি",
    "মুরগির বুকের মাংস, টুকরো করা, ৫০০ গ্রাম",
-   "কিশমিশ, ৪০ গ্রাম (optional)",
+   "কিশমিশ, ৪০ গ্রাম (ঐচ্ছিক)",
    "লবণ, ১ চা চামচ",
    "পানি, ৪ কাপ"
   ],
@@ -4917,7 +5207,11 @@
    "kishmish"
   ],
   "description": "Fragrant tomato rice with spices and ghee, served with chicken at Malay celebrations.",
-  "description_bn": "সুগন্ধি টমেটোর ভাত, মসলা ও ঘিসহ, মালয় উৎসবে মুরগিসহ পরিবেশন করা হয়।"
+  "description_bn": "সুগন্ধি টমেটোর ভাত, মসলা ও ঘিসহ, মালয় উৎসবে মুরগিসহ পরিবেশন করা হয়।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nasi-ayam",
@@ -4953,7 +5247,7 @@
    "শসা, কাটা, ৩০০ গ্রাম",
    "হালকা সয়া সস, ২ টেবিল চামচ",
    "চিলি-গার্লিক সস, ২ টেবিল চামচ",
-   "টমেটো, কাটা, ২০০ গ্রাম (optional)",
+   "টমেটো, কাটা, ২০০ গ্রাম (ঐচ্ছিক)",
    "রান্নার তেল, ২ টেবিল চামচ",
    "লবণ, ১ চা চামচ",
    "পানি, ৫ কাপ"
@@ -5029,7 +5323,11 @@
    "tomato"
   ],
   "description": "Malaysian chicken rice: poached chicken over ginger rice with chilli sauce and cucumber.",
-  "description_bn": "মালয়েশিয়ান চিকেন রাইস: আদার ভাতের উপর সেদ্ধ মুরগি, মরিচ সস ও শসাসহ।"
+  "description_bn": "মালয়েশিয়ান চিকেন রাইস: আদার ভাতের উপর সেদ্ধ মুরগি, মরিচ সস ও শসাসহ।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "malaysia-nasi-dagang",
@@ -5065,7 +5363,7 @@
    "শসা, কাটা, ৩০০ গ্রাম",
    "কাঁচা মরিচ, কাটা, ৪টি",
    "পেঁয়াজ, কুচি করা, ২০০ গ্রাম",
-   "ডিম, সেদ্ধ, ২টি (optional)",
+   "ডিম, সেদ্ধ, ২টি (ঐচ্ছিক)",
    "রান্নার তেল, ৩ টেবিল চামচ",
    "লবণ, ১ চা চামচ",
    "পানি, ৩ কাপ"
@@ -5146,10 +5444,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Malaysian Nasi Dagang is a Rice & Biryani dish from Malaysia.",
+  "description_bn": "মালয়েশিয়া নাসি দাগাং রেসিপি — Malaysia এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Malaysia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5188,7 +5488,7 @@
    "পেঁয়াজ, কুচি করা, ২০০ গ্রাম",
    "রসুন, ৬ কোয়া, কুচি করা",
    "টমেটো, কুচি করা, ২০০ গ্রাম",
-   "ডিম, সেদ্ধ, ২টি (optional)",
+   "ডিম, সেদ্ধ, ২টি (ঐচ্ছিক)",
    "রান্নার তেল, ৪ টেবিল চামচ",
    "লবণ, ১ চা চামচ",
    "পানি, ৪ কাপ"
@@ -5265,7 +5565,11 @@
    "dim"
   ],
   "description": "Penang's rice plate with a choice of curries, okra and cucumber, from the Indian Muslim stalls.",
-  "description_bn": "পেনাংয়ের ভাতের প্লেট, নানা কারি, ঢেঁড়স ও শসাসহ, ভারতীয় মুসলিম দোকান থেকে।"
+  "description_bn": "পেনাংয়ের ভাতের প্লেট, নানা কারি, ঢেঁড়স ও শসাসহ, ভারতীয় মুসলিম দোকান থেকে।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "asam-laksa",
@@ -5302,7 +5606,7 @@
    "শসা, সরু করে কাটা, ৩০০ গ্রাম",
    "আনারস, টুকরো করা, ২০০ গ্রাম",
    "মাছের সস, ২ টেবিল চামচ",
-   "চিলি-গার্লিক সস, ১ টেবিল চামচ (optional)",
+   "চিলি-গার্লিক সস, ১ টেবিল চামচ (ঐচ্ছিক)",
    "লবণ, ১ চা চামচ",
    "পানি, ৬ কাপ"
   ],
@@ -5378,7 +5682,11 @@
    "chili-garlic-sauce"
   ],
   "description": "Penang's sour fish noodle soup with tamarind, lemongrass, cucumber and pineapple.",
-  "description_bn": "পেনাংয়ের টক মাছের নুডলস স্যুপ, তেঁতুল, লেমনগ্রাস, শসা ও আনারসসহ।"
+  "description_bn": "পেনাংয়ের টক মাছের নুডলস স্যুপ, তেঁতুল, লেমনগ্রাস, শসা ও আনারসসহ।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kuih-lapis",
@@ -5413,7 +5721,7 @@
    "পানদান পাতা, পানিতে বেটে ছেঁকে নেওয়া, ১০০ মিলি",
    "পিংক সল্ট, ০.৫ চা চামচ",
    "গোলাপ জল, ১ চা চামচ",
-   "তিল, ১ টেবিল চামচ (optional)",
+   "তিল, ১ টেবিল চামচ (ঐচ্ছিক)",
    "রান্নার তেল, মাখানোর জন্য, ১ টেবিল চামচ",
    "পানি, ২০০ মিলি"
   ],
@@ -5488,7 +5796,11 @@
    "sesame-seeds"
   ],
   "description": "A colourful Malaysian layered steamed cake of coconut milk and pandan.",
-  "description_bn": "রঙিন মালয়েশিয়ান স্তরযুক্ত ভাপা কেক, নারকেলের দুধ ও পানদানসহ।"
+  "description_bn": "রঙিন মালয়েশিয়ান স্তরযুক্ত ভাপা কেক, নারকেলের দুধ ও পানদানসহ।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "teh-halia",
@@ -5591,7 +5903,11 @@
    "daruchini"
   ],
   "description": "Malaysian ginger milk tea, spicy and warming.",
-  "description_bn": "মালয়েশিয়ার আদার দুধ চা, ঝাল ও উষ্ণ।"
+  "description_bn": "মালয়েশিয়ার আদার দুধ চা, ঝাল ও উষ্ণ।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bandung",
@@ -5694,7 +6010,11 @@
    "soda-pani"
   ],
   "description": "Malaysian rose-syrup milk, pink and sweet — air bandung.",
-  "description_bn": "মালয়েশিয়ার গোলাপ সিরাপের দুধ, গোলাপি ও মিষ্টি — এয়ার বান্দুং।"
+  "description_bn": "মালয়েশিয়ার গোলাপ সিরাপের দুধ, গোলাপি ও মিষ্টি — এয়ার বান্দুং।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "malaysia-roti-jala",
@@ -5721,15 +6041,15 @@
    "Ghee 40 g (optional)"
   ],
   "ingredients_bn": [
-   "ময়দা 300 g",
-   "হলুদ 1 চা চামচ (5 g)",
-   "নারকেলের দুধ 400 ml",
+   "ময়দা 300 গ্রাম",
+   "হলুদ 1 চা চামচ (5 গ্রাম)",
+   "নারকেলের দুধ 400 মিলি",
    "ডিম 4 টি",
-   "মুরগির বুকের মাংস 450 g",
+   "মুরগির বুকের মাংস 450 গ্রাম",
    "রান্নার তেল 3 টেবিল চামচ (45 মিলি)",
    "লবণ 1 চা চামচ (5 গ্রাম)",
-   "কারি পাউডার 1 চা চামচ (5 g) (ঐচ্ছিক)",
-   "ঘি 40 g (ঐচ্ছিক)"
+   "কারি পাউডার 1 চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
+   "ঘি 40 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Mix the Refined Flour with the sugar and yeast in a large bowl, then add warm water a little at a time and stir until a soft dough forms.",
@@ -5805,10 +6125,12 @@
   "optional": [
    "ghee"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Malaysian Roti Jala is a Bread & Roti dish from Malaysia.",
+  "description_bn": "মালয়েশিয়া রোটি জালা রেসিপি — Malaysia এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Malaysia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5839,18 +6161,18 @@
    "Lime 100 g (optional)"
   ],
   "ingredients_bn": [
-   "ম্যাকেরেল মাছ 500 g",
-   "তেঁতুল 100 g",
-   "লাল মরিচ গুঁড়া 4 g",
-   "লেমনগ্রাস 20 g",
-   "টমেটো 200 g",
-   "ঢেঁড়স 200 g",
+   "ম্যাকেরেল মাছ 500 গ্রাম",
+   "তেঁতুল 100 গ্রাম",
+   "লাল মরিচ গুঁড়া 4 গ্রাম",
+   "লেমনগ্রাস 20 গ্রাম",
+   "টমেটো 200 গ্রাম",
+   "ঢেঁড়স 200 গ্রাম",
    "রান্নার তেল 3 টেবিল চামচ (45 মিলি)",
    "লবণ 1 চা চামচ (5 গ্রাম)",
    "পানি 500 মিলি",
-   "হলুদ 1 চা চামচ (5 g) (ঐচ্ছিক)",
-   "ছোট পেঁয়াজ 200 g (ঐচ্ছিক)",
-   "কাগজি লেবু 100 g (ঐচ্ছিক)"
+   "হলুদ 1 চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
+   "ছোট পেঁয়াজ 200 গ্রাম (ঐচ্ছিক)",
+   "কাগজি লেবু 100 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Cut the Mackerel into even, bite-size pieces. If it is raw meat or fish, wash your hands, the knife and the board well afterwards.",
@@ -5926,7 +6248,11 @@
    "lime"
   ],
   "description": "Sour and spicy tamarind fish stew with okra and tomato, from Malacca.",
-  "description_bn": "টক-ঝাল তেঁতুলের মাছের স্টু, ঢেঁড়স ও টমেটো দিয়ে, মালাক্কা থেকে।"
+  "description_bn": "টক-ঝাল তেঁতুলের মাছের স্টু, ঢেঁড়স ও টমেটো দিয়ে, মালাক্কা থেকে।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "malaysia-mee-goreng",
@@ -5957,19 +6283,19 @@
    "Lime 100 g (optional)"
   ],
   "ingredients_bn": [
-   "ডিমের নুডলস 300 g",
-   "মুরগির বুকের মাংস 450 g",
-   "টমেটো 200 g",
-   "আলু 300 g",
-   "সাম্বাল 30 g",
-   "কেচাপ মানিস 30 g",
-   "চিলি-গার্লিক সস 30 g",
+   "ডিমের নুডলস 300 গ্রাম",
+   "মুরগির বুকের মাংস 450 গ্রাম",
+   "টমেটো 200 গ্রাম",
+   "আলু 300 গ্রাম",
+   "সাম্বাল 30 গ্রাম",
+   "কেচাপ মানিস 30 গ্রাম",
+   "চিলি-গার্লিক সস 30 গ্রাম",
    "রান্নার তেল 3 টেবিল চামচ (45 মিলি)",
    "লবণ 1 চা চামচ (5 গ্রাম)",
    "পানি 500 মিলি",
    "ডিম 4 টি (ঐচ্ছিক)",
-   "মুগের অঙ্কুর 200 g (ঐচ্ছিক)",
-   "কাগজি লেবু 100 g (ঐচ্ছিক)"
+   "মুগের অঙ্কুর 200 গ্রাম (ঐচ্ছিক)",
+   "কাগজি লেবু 100 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Bring a large pot of water to a rolling boil, add the Egg Noodles and cook until just tender, usually 4 to 6 minutes. Drain, rinse under cold water and toss with a little oil so the noodles do not stick.",
@@ -6049,10 +6375,12 @@
    "bean-sprouts",
    "lime"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Malaysian Mee Goreng is a Noodles & Pasta dish from Malaysia.",
+  "description_bn": "মালয়েশিয়া মি গোরেং রেসিপি — Malaysia এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Malaysia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6082,17 +6410,17 @@
    "Peanuts 60 g (optional)"
   ],
   "ingredients_bn": [
-   "জেসমিন চাল 300 g",
-   "অপরাজিতা 10 g",
-   "নারকেল 200 g",
-   "মাছের সস 30 g",
-   "শসা 300 g",
-   "মুগের অঙ্কুর 200 g",
+   "জেসমিন চাল 300 গ্রাম",
+   "অপরাজিতা 10 গ্রাম",
+   "নারকেল 200 গ্রাম",
+   "মাছের সস 30 গ্রাম",
+   "শসা 300 গ্রাম",
+   "মুগের অঙ্কুর 200 গ্রাম",
    "লবণ 1 চা চামচ (5 গ্রাম)",
    "পানি 500 মিলি",
-   "চিলি-গার্লিক সস 30 g (ঐচ্ছিক)",
-   "কাগজি লেবু 100 g (ঐচ্ছিক)",
-   "চিনা বাদাম 60 g (ঐচ্ছিক)"
+   "চিলি-গার্লিক সস 30 গ্রাম (ঐচ্ছিক)",
+   "কাগজি লেবু 100 গ্রাম (ঐচ্ছিক)",
+   "চিনা বাদাম 60 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Rinse the Jasmine Rice in cold water 3 or 4 times, until the water runs almost clear, then soak it for 20 minutes and drain well.",
@@ -6170,10 +6498,12 @@
    "lime",
    "peanuts"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Malaysian Nasi Kerabu is a Rice & Biryani dish from Malaysia.",
+  "description_bn": "মালয়েশিয়া নাসি কেরাবু রেসিপি — Malaysia এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Malaysia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6271,10 +6601,12 @@
    "evaporated-milk"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Malaysian Teh Tarik is a Drinks dish from Malaysia.",
+  "description_bn": "মালয়েশিয়া তেহ তারিক রেসিপি — Malaysia এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Malaysia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6392,10 +6724,12 @@
    "warm-water",
    "cooking-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Malaysian Roti Canai is a Bread & Roti dish from Malaysia.",
+  "description_bn": "মালয়েশিয়া রোটি চানাই রেসিপি — Malaysia এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Malaysia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6513,10 +6847,12 @@
    "lobon-chikon",
    "cooking-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Malaysian Char Kway Teow is a Noodles & Pasta dish from Malaysia.",
+  "description_bn": "মালয়েশিয়া চার কোয়ে তিও রেসিপি — Malaysia এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Malaysia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6545,16 +6881,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "আতপ চাল - 300 g",
-   "নারকেলের দুধ - 200 g",
-   "ডিম - 250 g",
-   "চিংড়ি - 380 g",
-   "চিনা বাদাম - 40 g",
-   "সাম্বাল - 1 tablespoon (15 g) (ঐচ্ছিক)",
-   "শসা - 300 g (ঐচ্ছিক)",
+   "আতপ চাল - 300 গ্রাম",
+   "নারকেলের দুধ - 200 গ্রাম",
+   "ডিম - 250 গ্রাম",
+   "চিংড়ি - 380 গ্রাম",
+   "চিনা বাদাম - 40 গ্রাম",
+   "সাম্বাল - 1 টেবিল চামচ (15 গ্রাম) (ঐচ্ছিক)",
+   "শসা - 300 গ্রাম (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the rice in a large bowl under cold running water, swirling with your hand, and drain. Repeat 3 to 4 times until the water runs mostly clear, then soak the rice in fresh cold water for 30 minutes. This removes extra starch so the grains stay separate and fluffy instead of sticky.",
@@ -6631,10 +6967,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Malaysian Nasi Lemak is a Rice & Biryani dish from Malaysia.",
+  "description_bn": "মালয়েশিয়া নাসি লেমাক রেসিপি — Malaysia এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Malaysia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6742,10 +7080,12 @@
    "chilli-flakes"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Malaysian Rojak is a Salad & Sides dish from Malaysia.",
+  "description_bn": "মালয়েশিয়ান রোজাক রেসিপি — Malaysia এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Malaysia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6859,10 +7199,12 @@
   "optional": [
    "white-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Malaysian Kaya Toast is a Breakfast dish from Malaysia.",
+  "description_bn": "মালয়েশিয়ান কায়া টোস্ট রেসিপি — Malaysia এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Malaysia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6976,10 +7318,12 @@
   "optional": [
    "ice"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Malaysian Sago Gula Melaka is a Desserts & Sweets dish from Malaysia.",
+  "description_bn": "মালয়েশিয়ান সাগু গুলা মেলাকা রেসিপি — Malaysia এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Malaysia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7100,10 +7444,12 @@
    "chilli-paste",
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Malaysian Char Kway Teow is a Noodles & Pasta dish from Malaysia.",
+  "description_bn": "মালয়েশিয়ান চার কুয়ে তিউ রেসিপি — Malaysia এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Malaysia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7224,10 +7570,12 @@
    "shukna-morich",
    "tamarind-paste"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Malaysian Chicken Curry is a Curry dish from Malaysia.",
+  "description_bn": "মালয়েশিয়ান চিকেন কারি রেসিপি — Malaysia এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Malaysia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7354,10 +7702,12 @@
    "chilli-paste",
    "lime-juice"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Malaysian Chicken Satay is a BBQ & Grill dish from Malaysia.",
+  "description_bn": "মালয়েশিয়ান চিকেন সাতে রেসিপি — Malaysia এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Malaysia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7484,10 +7834,12 @@
    "roasted-peanuts",
    "anchovy"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Malaysian Nasi Lemak is a Breakfast dish from Malaysia.",
+  "description_bn": "মালয়েশিয়ান নাসি লেমাক রেসিপি — Malaysia এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Malaysia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7602,10 +7954,12 @@
    "butter",
    "dhal"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Malaysian Roti Canai is a Bread & Roti dish from Malaysia.",
+  "description_bn": "মালয়েশিয়ান রুটি চানাই রেসিপি — Malaysia এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Malaysia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7719,10 +8073,12 @@
    "banana-leaves",
    "lime"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Malaysian Ikan Bakar is a BBQ & Grill dish from Malaysia.",
+  "description_bn": "মালয়েশিয়ান ইকান বাকার রেসিপি — Malaysia এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Malaysia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7837,10 +8193,12 @@
    "vegetable-oil",
    "banana-leaves"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Malaysian Kuih Lapis Layered Cake is a Desserts & Sweets dish from Malaysia.",
+  "description_bn": "মালয়েশিয়ান কুইহ লাপিস স্তরযুক্ত কেক রেসিপি — Malaysia এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Malaysia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7895,8 +8253,7 @@
    "Check the pot after 5 minutes: the liquid should bubble gently at the edges, not boil hard, and if it is boiling hard, turn the heat down to low at once.",
    "Cook uncovered on low heat for 45 minutes, stirring now and then, until the sauce is thick and dark and the chicken is tender. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
    "Look, smell and taste as you go: the food should look golden or soft, smell warm and fresh, and if it smells sharp or burnt, turn the heat down to low at once.",
-   "Remove the lemongrass and serve the rendang hot. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
-   "Look, smell and taste as you go: the food should look golden or soft, smell warm and fresh, and if it smells sharp or burnt, turn the heat down to low at once."
+   "Remove the lemongrass and serve the rendang hot. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step."
   ],
   "steps_bn": [
    "ভেজানো মরিচ, ছোট পেঁয়াজ, রসুন ও সামান্য পানি ব্লেন্ড করে মসৃণ মসলার পেস্ট তৈরি করুন৤ স্যুপ গরম থাকলে অল্প অল্প করে ব্লেন্ড করুন, কাপড় দিয়ে ঢাকনা চেপে ধরুন, এবং মিশ্রণটি মসৃণ ও ক্রিমি দেখালে থামুন৤",
@@ -7909,8 +8266,7 @@
    "৫ মিনিট পর পাতিলটি দেখে নিন: তরলটি কিনারায় হালকাভাবে ফুটতে হবে, জোরে নয়, এবং জোরে ফুটলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤",
    "ঢাকনা ছাড়া কম আঁচে ৪৫ মিনিট রান্না করুন, মাঝে মাঝে নেড়ে দিন, যতক্ষণ না ঝোল ঘন ও গাঢ় হয় ও মুরগি নরম হয়৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
    "দেখুন, গন্ধ শুঁকুন ও স্বাদ দেখে এগিয়ে যান: খাবারটি সোনালি বা নরম দেখাতে হবে, গন্ধ উষ্ণ ও তাজা হতে হবে, এবং তীব্র বা পোড়া গন্ধ পেলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤",
-   "লেমনগ্রাস তুলে ফেলে রেনডাং গরম গরম পরিবেশন করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
-   "দেখুন, গন্ধ শুঁকুন ও স্বাদ দেখে এগিয়ে যান: খাবারটি সোনালি বা নরম দেখাতে হবে, গন্ধ উষ্ণ ও তাজা হতে হবে, এবং তীব্র বা পোড়া গন্ধ পেলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤"
+   "লেমনগ্রাস তুলে ফেলে রেনডাং গরম গরম পরিবেশন করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤"
   ],
   "photos": [
    "/img/recipes/malaysian-chicken-rendang-1.webp",
@@ -7961,10 +8317,12 @@
    "shallot",
    "garlic-cloves"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Malaysian Chicken Rendang is a Meat & Chicken dish from Malaysia.",
+  "description_bn": "মালয়েশিয়ান চিকেন রেনডাং রেসিপি — Malaysia এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Malaysia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8085,10 +8443,12 @@
    "lime",
    "dhonepata"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Laksa is a Noodles & Pasta dish from Malaysia.",
+  "description_bn": "লাকসা রেসিপি — Malaysia এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Malaysia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8209,10 +8569,12 @@
    "cooking-oil",
    "peyaj-pata"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kway Teow is a Noodles & Pasta dish from Malaysia.",
+  "description_bn": "কোয়ে তিউ রেসিপি — Malaysia এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Malaysia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8326,7 +8688,11 @@
    "evaporated-milk"
   ],
   "description": "Malaysia's \"pulled\" tea — black tea and condensed milk poured high to make it frothy.",
-  "description_bn": "মালয়েশিয়ার \"টানা\" চা — কালো চা ও কনডেন্সড মিল্ক উঁচু থেকে ঢেলে ফেনা বানানো হয়।"
+  "description_bn": "মালয়েশিয়ার \"টানা\" চা — কালো চা ও কনডেন্সড মিল্ক উঁচু থেকে ঢেলে ফেনা বানানো হয়।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nasi-dagang",
@@ -8439,7 +8805,11 @@
    "dim"
   ],
   "description": "East coast coconut rice with tuna curry, from Terengganu and Kelantan.",
-  "description_bn": "পূর্ব উপকূলের নারকেলের ভাত টুনার কারিসহ, তেরেঙ্গানু ও কেলানতান থেকে।"
+  "description_bn": "পূর্ব উপকূলের নারকেলের ভাত টুনার কারিসহ, তেরেঙ্গানু ও কেলানতান থেকে।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "roti-jala",
@@ -8547,7 +8917,11 @@
    "ghee"
   ],
   "description": "Lacy net crepes poured through a funnel, served with chicken curry.",
-  "description_bn": "ফানেল দিয়ে ঢেলে তৈরি জালের মতো ক্রেপ, মুরগির কারির সঙ্গে।"
+  "description_bn": "ফানেল দিয়ে ঢেলে তৈরি জালের মতো ক্রেপ, মুরগির কারির সঙ্গে।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nasi-kerabu",
@@ -8659,7 +9033,11 @@
    "peanuts"
   ],
   "description": "Blue butterfly-pea rice with herbs, coconut and sambal, from Kelantan.",
-  "description_bn": "নীল অপরাজিতা ভাত, ভেষজ, নারকেল ও সাম্বল দিয়ে, কেলান্তান থেকে।"
+  "description_bn": "নীল অপরাজিতা ভাত, ভেষজ, নারকেল ও সাম্বল দিয়ে, কেলান্তান থেকে।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mee-goreng",
@@ -8778,7 +9156,11 @@
    "lime"
   ],
   "description": "Spicy stir-fried noodles with chicken, potato and tomato in a sambal sauce.",
-  "description_bn": "মুরগি, আলু ও টমেটো দিয়ে সাম্বল সসে ঝাল ভাজা নুডলস।"
+  "description_bn": "মুরগি, আলু ও টমেটো দিয়ে সাম্বল সসে ঝাল ভাজা নুডলস।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "roti-canai",
@@ -8889,7 +9271,11 @@
    "piyaj"
   ],
   "description": "Flaky, stretchy flatbread flipped by hand, torn and dipped in curry.",
-  "description_bn": "হাতে টেনে বানানো পাতলা পরোটা, ছিঁড়ে তরকারিতে ডুবিয়ে খাওয়া হয়।"
+  "description_bn": "হাতে টেনে বানানো পাতলা পরোটা, ছিঁড়ে তরকারিতে ডুবিয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "char-kway-teow",
@@ -9011,7 +9397,11 @@
    "lime"
   ],
   "description": "Smoky stir-fried flat noodles with prawns and egg — Malaysia's wok-fired favourite.",
-  "description_bn": "ধোঁয়ার স্বাদের ভাজা চওড়া নুডলস চিংড়ি ও ডিম দিয়ে — মালয়েশিয়ার প্রিয় খাবার।"
+  "description_bn": "ধোঁয়ার স্বাদের ভাজা চওড়া নুডলস চিংড়ি ও ডিম দিয়ে — মালয়েশিয়ার প্রিয় খাবার।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nasi-lemak",
@@ -9125,6 +9515,10 @@
    "cucumber"
   ],
   "description": "Coconut rice with egg, prawns and spicy sambal — Malaysia's national dish.",
-  "description_bn": "নারকেলের ভাত ডিম, চিংড়ি ও ঝাল সাম্বাল দিয়ে — মালয়েশিয়ার জাতীয় খাবার।"
+  "description_bn": "নারকেলের ভাত ডিম, চিংড়ি ও ঝাল সাম্বাল দিয়ে — মালয়েশিয়ার জাতীয় খাবার।",
+  "cuisines": [
+   "Malaysia"
+  ],
+  "unified_from": "both"
  }
 ]
