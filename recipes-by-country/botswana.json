@@ -103,7 +103,11 @@
    "vanilla-bean"
   ],
   "description": "Botswana Lemon Cake — light lemon cake with a citrus crumb.",
-  "description_bn": "বতসোয়ানা লেবুর কেক — হালকা ও টক-মিষ্টি লেবুর কেক।"
+  "description_bn": "বতসোয়ানা লেবুর কেক — হালকা ও টক-মিষ্টি লেবুর কেক।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-cabbage-salad",
@@ -209,7 +213,11 @@
    "dhonepata"
   ],
   "description": "Botswana Cabbage Salad — crunchy cabbage salad with carrot, lemon and olive oil.",
-  "description_bn": "বতসোয়ানা বাঁধাকপির সালাদ — গাজর, লেবু ও অলিভ অয়েল দিয়ে মুচমুচে বাঁধাকপির সালাদ।"
+  "description_bn": "বতসোয়ানা বাঁধাকপির সালাদ — গাজর, লেবু ও অলিভ অয়েল দিয়ে মুচমুচে বাঁধাকপির সালাদ।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-vegetable-soup",
@@ -319,7 +327,11 @@
    "dhonepata"
   ],
   "description": "Botswana Vegetable Soup — hearty soup with carrot, potato, celery and onion.",
-  "description_bn": "বতসোয়ানা সবজির স্যুপ — গাজর, আলু, সেলারি ও পেঁয়াজ দিয়ে ঘন স্যুপ।"
+  "description_bn": "বতসোয়ানা সবজির স্যুপ — গাজর, আলু, সেলারি ও পেঁয়াজ দিয়ে ঘন স্যুপ।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-beef-soup",
@@ -429,7 +441,11 @@
    "dhonepata"
   ],
   "description": "Botswana Beef Soup — classic beef soup with carrot, celery and onion.",
-  "description_bn": "বতসোয়ানা গরুর স্যুপ — গাজর, সেলারি ও পেঁয়াজ দিয়ে ক্লাসিক গরুর মাংসের স্যুপ।"
+  "description_bn": "বতসোয়ানা গরুর স্যুপ — গাজর, সেলারি ও পেঁয়াজ দিয়ে ক্লাসিক গরুর মাংসের স্যুপ।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-chicken-soup",
@@ -539,7 +555,11 @@
    "dhonepata"
   ],
   "description": "Botswana Chicken Soup — classic chicken soup with carrot, celery and onion.",
-  "description_bn": "বতসোয়ানা মুরগির স্যুপ — গাজর, সেলারি ও পেঁয়াজ দিয়ে ক্লাসিক মুরগির স্যুপ।"
+  "description_bn": "বতসোয়ানা মুরগির স্যুপ — গাজর, সেলারি ও পেঁয়াজ দিয়ে ক্লাসিক মুরগির স্যুপ।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-pumpkin-curry",
@@ -641,7 +661,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "curry-powder",
    "piyaj",
    "tomato",
@@ -654,7 +674,11 @@
    "chilli-powder"
   ],
   "description": "Botswana Pumpkin Curry — pumpkin curry with curry powder and tomato.",
-  "description_bn": "বতসোয়ানা মিষ্টি কুমড়ার কারি — কারি মসলা ও টমেটো দিয়ে মিষ্টি কুমড়ার তরকারি।"
+  "description_bn": "বতসোয়ানা মিষ্টি কুমড়ার কারি — কারি মসলা ও টমেটো দিয়ে মিষ্টি কুমড়ার তরকারি।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-mushroom-curry",
@@ -769,7 +793,11 @@
    "chilli-powder"
   ],
   "description": "Botswana Mushroom Curry — mushroom curry with curry powder and tomato.",
-  "description_bn": "বতসোয়ানা মাশরুমের কারি — কারি মসলা ও টমেটো দিয়ে মাশরুমের তরকারি।"
+  "description_bn": "বতসোয়ানা মাশরুমের কারি — কারি মসলা ও টমেটো দিয়ে মাশরুমের তরকারি।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-vegetable-curry",
@@ -884,7 +912,11 @@
    "chilli-powder"
   ],
   "description": "Botswana Vegetable Curry — mixed vegetable curry with curry powder and tomato.",
-  "description_bn": "বতসোয়ানা সবজির কারি — কারি মসলা ও টমেটো দিয়ে মিশ্র সবজির তরকারি।"
+  "description_bn": "বতসোয়ানা সবজির কারি — কারি মসলা ও টমেটো দিয়ে মিশ্র সবজির তরকারি।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-lamb-curry",
@@ -999,7 +1031,11 @@
    "dhonepata"
   ],
   "description": "Botswana Lamb Curry — lamb curry with coconut milk and curry powder.",
-  "description_bn": "বতসোয়ানা ভেড়ার কারি — নারকেলের দুধ ও কারি মসলা দিয়ে ভেড়ার মাংসের তরকারি।"
+  "description_bn": "বতসোয়ানা ভেড়ার কারি — নারকেলের দুধ ও কারি মসলা দিয়ে ভেড়ার মাংসের তরকারি।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-chicken-curry",
@@ -1114,7 +1150,11 @@
    "dhonepata"
   ],
   "description": "Botswana Chicken Curry — chicken curry with coconut milk and curry powder.",
-  "description_bn": "বতসোয়ানা মুরগির কারি — নারকেলের দুধ ও কারি মসলা দিয়ে মুরগির তরকারি।"
+  "description_bn": "বতসোয়ানা মুরগির কারি — নারকেলের দুধ ও কারি মসলা দিয়ে মুরগির তরকারি।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-fish-okra",
@@ -1230,7 +1270,11 @@
    "dhonepata"
   ],
   "description": "Botswana Fish with Okra — Botswana fish simmered with okra and tomato.",
-  "description_bn": "বতসোয়ানান ঢেঁড়সসহ মাছ — ঢেঁড়স ও টমেটো দিয়ে রান্না করা বতসোয়ানান মাছ।"
+  "description_bn": "বতসোয়ানান ঢেঁড়সসহ মাছ — ঢেঁড়স ও টমেটো দিয়ে রান্না করা বতসোয়ানান মাছ।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-green-soup",
@@ -1348,7 +1392,11 @@
    "celery"
   ],
   "description": "Botswana Green Soup — Botswana light soup of leafy greens with potato and tomato.",
-  "description_bn": "বতসোয়ানান সবুজ স্যুপ — আলু ও টমেটো দিয়ে তৈরি বতসোয়ানান পাতা শাকের হালকা স্যুপ।"
+  "description_bn": "বতসোয়ানান সবুজ স্যুপ — আলু ও টমেটো দিয়ে তৈরি বতসোয়ানান পাতা শাকের হালকা স্যুপ।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-papaya-salad",
@@ -1460,7 +1508,11 @@
    "avocado"
   ],
   "description": "Botswana Papaya Salad — Botswana fresh salad of ripe papaya with tomato, cucumber and chilli.",
-  "description_bn": "বতসোয়ানান পেঁপের সালাদ — টমেটো, শসা ও মরিচ দিয়ে তৈরি বতসোয়ানান পাকা পেঁপের তাজা সালাদ।"
+  "description_bn": "বতসোয়ানান পেঁপের সালাদ — টমেটো, শসা ও মরিচ দিয়ে তৈরি বতসোয়ানান পাকা পেঁপের তাজা সালাদ।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-coconut-rice",
@@ -1582,7 +1634,11 @@
    "kacha-morich"
   ],
   "description": "Botswana Coconut Rice — Botswana fragrant rice cooked in coconut milk with onion and pepper.",
-  "description_bn": "বতসোয়ানান নারকেল ভাত — নারকেল দুধে পেঁয়াজ ও মরিচ দিয়ে রান্না করা বতসোয়ানান সুগন্ধি ভাত।"
+  "description_bn": "বতসোয়ানান নারকেল ভাত — নারকেল দুধে পেঁয়াজ ও মরিচ দিয়ে রান্না করা বতসোয়ানান সুগন্ধি ভাত।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-pumpkin-beans",
@@ -1700,7 +1756,11 @@
    "dhonepata"
   ],
   "description": "Botswana Pumpkin and Bean Stew — Botswana hearty stew of pumpkin and red beans.",
-  "description_bn": "বতসোয়ানান মিষ্টি কুমড়া ও শিমের তরকারি — মিষ্টি কুমড়া ও লাল শিম দিয়ে তৈরি বতসোয়ানান তরকারি।"
+  "description_bn": "বতসোয়ানান মিষ্টি কুমড়া ও শিমের তরকারি — মিষ্টি কুমড়া ও লাল শিম দিয়ে তৈরি বতসোয়ানান তরকারি।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-sweet-potato-beans",
@@ -1818,7 +1878,11 @@
    "dhonepata"
   ],
   "description": "Botswana Sweet Potato and Bean Stew — Botswana hearty stew of sweet potato and red beans.",
-  "description_bn": "বতসোয়ানান মিষ্টি আলু ও শিমের তরকারি — মিষ্টি আলু ও লাল শিম দিয়ে তৈরি বতসোয়ানান তরকারি।"
+  "description_bn": "বতসোয়ানান মিষ্টি আলু ও শিমের তরকারি — মিষ্টি আলু ও লাল শিম দিয়ে তৈরি বতসোয়ানান তরকারি।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-grilled-tilapia",
@@ -1932,7 +1996,11 @@
    "kacha-morich"
   ],
   "description": "Botswana Grilled Tilapia — Botswana fresh tilapia grilled with lemon and garlic.",
-  "description_bn": "বতসোয়ানান ঝলসানো তেলাপিয়া — লেবু ও রসুন দিয়ে তৈরি বতসোয়ানান ঝলসানো তাজা তেলাপিয়া।"
+  "description_bn": "বতসোয়ানান ঝলসানো তেলাপিয়া — লেবু ও রসুন দিয়ে তৈরি বতসোয়ানান ঝলসানো তাজা তেলাপিয়া।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-cucumber-salad",
@@ -2044,7 +2112,11 @@
    "dhonepata"
   ],
   "description": "Botswana Cucumber Salad — Botswana crisp salad of cucumber with onion and vinegar.",
-  "description_bn": "বতসোয়ানান শসার সালাদ — পেঁয়াজ ও ভিনেগার দিয়ে তৈরি বতসোয়ানান মচমচে শসার সালাদ।"
+  "description_bn": "বতসোয়ানান শসার সালাদ — পেঁয়াজ ও ভিনেগার দিয়ে তৈরি বতসোয়ানান মচমচে শসার সালাদ।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-carrot-salad",
@@ -2158,7 +2230,11 @@
    "kacha-morich"
   ],
   "description": "Botswana Carrot Salad — Botswana spiced carrot salad with walnuts and a vinegar dressing.",
-  "description_bn": "বতসোয়ানান গাজরের সালাদ — আখরোট ও ভিনেগার ড্রেসিং দিয়ে তৈরি বতসোয়ানান মসলাদার গাজরের সালাদ।"
+  "description_bn": "বতসোয়ানান গাজরের সালাদ — আখরোট ও ভিনেগার ড্রেসিং দিয়ে তৈরি বতসোয়ানান মসলাদার গাজরের সালাদ।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-tomato-salad",
@@ -2270,7 +2346,11 @@
    "dhonepata"
   ],
   "description": "Botswana Tomato Salad — Botswana simple salad of ripe tomato with onion and olive oil.",
-  "description_bn": "বতসোয়ানান টমেটোর সালাদ — পেঁয়াজ ও জলপাই তেল দিয়ে তৈরি বতসোয়ানান পাকা টমেটোর সালাদ।"
+  "description_bn": "বতসোয়ানান টমেটোর সালাদ — পেঁয়াজ ও জলপাই তেল দিয়ে তৈরি বতসোয়ানান পাকা টমেটোর সালাদ।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "grilled-chicken-bw",
@@ -2376,7 +2456,11 @@
    "piyaj"
   ],
   "description": "Botswana grilled chicken — chicken grilled with lemon, garlic and olive oil.",
-  "description_bn": "বতসোয়ানা গ্রিলড চিকেন — লেবু, রসুন ও জলপাই তেল দিয়ে গ্রিল করা মুরগি।"
+  "description_bn": "বতসোয়ানা গ্রিলড চিকেন — লেবু, রসুন ও জলপাই তেল দিয়ে গ্রিল করা মুরগি।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banana-cake-bw",
@@ -2491,7 +2575,11 @@
    "elach"
   ],
   "description": "Botswana banana cake — moist cake with ripe banana, butter and walnuts.",
-  "description_bn": "বতসোয়ানা ব্যানানা কেক — পাকা কলা, মাখন ও আখরোট দিয়ে তৈরি নরম কেক।"
+  "description_bn": "বতসোয়ানা ব্যানানা কেক — পাকা কলা, মাখন ও আখরোট দিয়ে তৈরি নরম কেক।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pumpkin-stew-bw",
@@ -2604,7 +2692,11 @@
    "capsicum"
   ],
   "description": "Botswana pumpkin stew — pumpkin simmered with peanuts, tomato and onion.",
-  "description_bn": "বতসোয়ানা কুমড়ার স্টিউ — চিনাবাদাম, টমেটো ও পেঁয়াজ দিয়ে রান্না করা কুমড়া।"
+  "description_bn": "বতসোয়ানা কুমড়ার স্টিউ — চিনাবাদাম, টমেটো ও পেঁয়াজ দিয়ে রান্না করা কুমড়া।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sweet-potato-soup-bw",
@@ -2717,7 +2809,11 @@
    "gajor"
   ],
   "description": "Botswana sweet potato soup — sweet potato simmered with ginger, onion and cream.",
-  "description_bn": "বতসোয়ানা মিষ্টি আলুর স্যুপ — আদা, পেঁয়াজ ও ক্রিম দিয়ে রান্না করা মিষ্টি আলুর স্যুপ।"
+  "description_bn": "বতসোয়ানা মিষ্টি আলুর স্যুপ — আদা, পেঁয়াজ ও ক্রিম দিয়ে রান্না করা মিষ্টি আলুর স্যুপ।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mango-salad-bw",
@@ -2823,7 +2919,11 @@
    "avocado"
   ],
   "description": "Botswana mango salad — ripe mango with cucumber, lime, onion and coriander leaves.",
-  "description_bn": "বতসোয়ানা ম্যাঙ্গো সালাদ — পাকা আম, শসা, লেবু, পেঁয়াজ ও ধনেপাতা দিয়ে তৈরি।"
+  "description_bn": "বতসোয়ানা ম্যাঙ্গো সালাদ — পাকা আম, শসা, লেবু, পেঁয়াজ ও ধনেপাতা দিয়ে তৈরি।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "goat-curry-bw",
@@ -2941,7 +3041,11 @@
    "lemon"
   ],
   "description": "Botswana goat curry — goat simmered with tomato, onion, ginger and turmeric.",
-  "description_bn": "বতসোয়ানা ছাগলের ঝোল — টমেটো, পেঁয়াজ, আদা ও হলুদ দিয়ে রান্না করা ছাগলের মাংস।"
+  "description_bn": "বতসোয়ানা ছাগলের ঝোল — টমেটো, পেঁয়াজ, আদা ও হলুদ দিয়ে রান্না করা ছাগলের মাংস।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lamb-stew-bw",
@@ -3057,7 +3161,11 @@
    "alu"
   ],
   "description": "Botswana lamb stew — lamb simmered with tomato, onion, peppers and ginger.",
-  "description_bn": "বতসোয়ানা ভেড়ার স্টিউ — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও আদা দিয়ে রান্না করা ভেড়ার মাংস।"
+  "description_bn": "বতসোয়ানা ভেড়ার স্টিউ — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও আদা দিয়ে রান্না করা ভেড়ার মাংস।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fish-curry-bw",
@@ -3175,7 +3283,11 @@
    "dhonepata"
   ],
   "description": "Botswana fish curry — tilapia simmered in coconut milk with ginger and turmeric.",
-  "description_bn": "বতসোয়ানা মাছের ঝোল — নারকেল দুধে আদা ও হলুদ দিয়ে রান্না করা তেলাপিয়া।"
+  "description_bn": "বতসোয়ানা মাছের ঝোল — নারকেল দুধে আদা ও হলুদ দিয়ে রান্না করা তেলাপিয়া।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beef-curry-bw",
@@ -3293,7 +3405,11 @@
    "alu"
   ],
   "description": "Botswana beef curry — beef simmered with tomato, onion, ginger and turmeric.",
-  "description_bn": "বতসোয়ানা গরুর ঝোল — টমেটো, পেঁয়াজ, আদা ও হলুদ দিয়ে রান্না করা গরুর মাংস।"
+  "description_bn": "বতসোয়ানা গরুর ঝোল — টমেটো, পেঁয়াজ, আদা ও হলুদ দিয়ে রান্না করা গরুর মাংস।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-stew-bw",
@@ -3409,7 +3525,11 @@
    "okra"
   ],
   "description": "Botswana chicken stew — chicken simmered with tomato, onion, peppers and ginger.",
-  "description_bn": "বতসোয়ানা মুরগির স্টিউ — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও আদা দিয়ে রান্না করা মুরগি।"
+  "description_bn": "বতসোয়ানা মুরগির স্টিউ — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও আদা দিয়ে রান্না করা মুরগি।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "okra-stew-botswana",
@@ -3521,7 +3641,11 @@
    "chilli-powder"
   ],
   "description": "Okra stewed with tomato, onion and black pepper until soft, a simple Botswana vegetable stew served with pap.",
-  "description_bn": "ঢেঁড়স টমেটো, পেঁয়াজ ও গোলমরিচ দিয়ে নরম হওয়া পর্যন্ত রান্না করা হয়, পাপের সঙ্গে পরিবেশিত বতসোয়ানার সহজ সবজির ঝোল।"
+  "description_bn": "ঢেঁড়স টমেটো, পেঁয়াজ ও গোলমরিচ দিয়ে নরম হওয়া পর্যন্ত রান্না করা হয়, পাপের সঙ্গে পরিবেশিত বতসোয়ানার সহজ সবজির ঝোল।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "peri-peri-chicken-botswana",
@@ -3629,7 +3753,11 @@
    "peri-peri-seasoning"
   ],
   "description": "Chicken marinated in fiery peri-peri sauce with lemon and garlic, grilled until charred at the edges, a flame-grilled favourite across Botswana.",
-  "description_bn": "মুরগি লেবু, রসুন ও ঝাল পেরি-পেরি সসে মাখিয়ে কিনারা পুড়িয়ে গ্রিল করা হয়, বতসোয়ানার প্রিয় আগুনে-সেঁকা চিকেন।"
+  "description_bn": "মুরগি লেবু, রসুন ও ঝাল পেরি-পেরি সসে মাখিয়ে কিনারা পুড়িয়ে গ্রিল করা হয়, বতসোয়ানার প্রিয় আগুনে-সেঁকা চিকেন।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pumpkin-soup-botswana",
@@ -3728,7 +3856,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "piyaj",
    "roshun",
    "milk",
@@ -3740,7 +3868,11 @@
    "cream"
   ],
   "description": "Smooth pumpkin soup with onion, milk and butter, a gentle Botswana home soup served with bread.",
-  "description_bn": "কুমড়া, পেঁয়াজ, দুধ ও মাখনে তৈরি মসৃণ স্যুপ, রুটির সঙ্গে পরিবেশিত বতসোয়ানার ঘরোয়া মৃদু স্যুপ।"
+  "description_bn": "কুমড়া, পেঁয়াজ, দুধ ও মাখনে তৈরি মসৃণ স্যুপ, রুটির সঙ্গে পরিবেশিত বতসোয়ানার ঘরোয়া মৃদু স্যুপ।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fried-kapenta-botswana",
@@ -3847,7 +3979,11 @@
    "piyaj"
   ],
   "description": "Tiny kapenta fish dusted in flour and fried crisp with lemon, a crunchy northern Botswana snack from the Chobe river.",
-  "description_bn": "ছোট কাপেন্তা মাছ ময়দা মাখিয়ে মুচমুচে করে ভাজা হয় লেবুর সঙ্গে, চোবে নদীর তীরের উত্তর বতসোয়ানার কুড়মুড়ে নাশতা।"
+  "description_bn": "ছোট কাপেন্তা মাছ ময়দা মাখিয়ে মুচমুচে করে ভাজা হয় লেবুর সঙ্গে, চোবে নদীর তীরের উত্তর বতসোয়ানার কুড়মুড়ে নাশতা।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "catfish-stew-botswana",
@@ -3957,7 +4093,11 @@
    "bay-leaf"
   ],
   "description": "Okavango catfish (barbel) stewed with onion, tomato and lemon, a Delta fishermen stew served with pap.",
-  "description_bn": "ওকাভাঙ্গোর ক্যাটফিশ (বারবেল) পেঁয়াজ, টমেটো ও লেবু দিয়ে রান্না করা হয়, পাপের সঙ্গে পরিবেশিত ডেল্টার জেলেদের ঝোল।"
+  "description_bn": "ওকাভাঙ্গোর ক্যাটফিশ (বারবেল) পেঁয়াজ, টমেটো ও লেবু দিয়ে রান্না করা হয়, পাপের সঙ্গে পরিবেশিত ডেল্টার জেলেদের ঝোল।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-gizzard-stew-botswana",
@@ -4067,7 +4207,11 @@
    "gajor"
   ],
   "description": "Chicken gizzards slow-cooked with onion, tomato and black pepper until tender, a hearty Botswana stew served with pap or rice.",
-  "description_bn": "মুরগির গিজার্ড পেঁয়াজ, টমেটো ও গোলমরিচ দিয়ে ধীরে রান্না করে নরম করা হয়, পাপ বা ভাতের সঙ্গে পরিবেশিত বতসোয়ানার পেট-ভরা ঝোল।"
+  "description_bn": "মুরগির গিজার্ড পেঁয়াজ, টমেটো ও গোলমরিচ দিয়ে ধীরে রান্না করে নরম করা হয়, পাপ বা ভাতের সঙ্গে পরিবেশিত বতসোয়ানার পেট-ভরা ঝোল।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-feet-stew-botswana",
@@ -4180,7 +4324,11 @@
    "chilli-powder"
   ],
   "description": "Chicken feet simmered with onion, tomato, ginger and curry spices until tender and sticky, a beloved Botswana street-food stew.",
-  "description_bn": "মুরগির পা পেঁয়াজ, টমেটো, আদা ও কারি মসলা দিয়ে নরম ও আঠালো হওয়া পর্যন্ত রান্না করা হয়, বতসোয়ানার প্রিয় স্ট্রিট-ফুড ঝোল।"
+  "description_bn": "মুরগির পা পেঁয়াজ, টমেটো, আদা ও কারি মসলা দিয়ে নরম ও আঠালো হওয়া পর্যন্ত রান্না করা হয়, বতসোয়ানার প্রিয় স্ট্রিট-ফুড ঝোল।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "oxtail-stew-botswana",
@@ -4296,7 +4444,11 @@
    "bay-leaf"
   ],
   "description": "Oxtail slow-braised with onion, tomato, carrot and potato until the meat falls off the bone, a rich Botswana stew served with pap.",
-  "description_bn": "গরুর লেজ পেঁয়াজ, টমেটো, গাজর ও আলুর সঙ্গে ধীরে রান্না করা হয়, যতক্ষণ না মাংস হাড় থেকে খসে যায় — পাপের সঙ্গে পরিবেশিত বতসোয়ানার সমৃদ্ধ ঝোল।"
+  "description_bn": "গরুর লেজ পেঁয়াজ, টমেটো, গাজর ও আলুর সঙ্গে ধীরে রান্না করা হয়, যতক্ষণ না মাংস হাড় থেকে খসে যায় — পাপের সঙ্গে পরিবেশিত বতসোয়ানার সমৃদ্ধ ঝোল।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chakalaka-botswana",
@@ -4410,7 +4562,11 @@
    "green-beans"
   ],
   "description": "Spicy bean and vegetable relish with carrots, cabbage and curry spices, served beside pap at Botswana braais and gatherings.",
-  "description_bn": "গাজর, বাঁধাকপি ও কারি মসলায় রান্না ঝাল শিম-সবজির ঝোল, বতসোয়ানার ব্রাই ও জমায়েতে পাপের পাশে পরিবেশন করা হয়।"
+  "description_bn": "গাজর, বাঁধাকপি ও কারি মসলায় রান্না ঝাল শিম-সবজির ঝোল, বতসোয়ানার ব্রাই ও জমায়েতে পাপের পাশে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "biltong-botswana",
@@ -4515,7 +4671,11 @@
    "chilli-powder"
   ],
   "description": "Air-dried cured beef strips seasoned with coriander and black pepper, a favourite Botswana snack.",
-  "description_bn": "ধনে ও গোলমরিচ মাখিয়ে বাতাসে শুকিয়ে তৈরি গরুর মাংসের টুকরো, বতসোয়ানার প্রিয় নাশতা।"
+  "description_bn": "ধনে ও গোলমরিচ মাখিয়ে বাতাসে শুকিয়ে তৈরি গরুর মাংসের টুকরো, বতসোয়ানার প্রিয় নাশতা।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tomato-relish-botswana",
@@ -4624,7 +4784,11 @@
    "gajor"
   ],
   "description": "Tomato relish — a sweet-sour cooked relish of tomato, onion and pepper, spooned over pap and grilled meat.",
-  "description_bn": "টমেটো রেলিশ — টমেটো, পেঁয়াজ ও মরিচের মিষ্টি-টক রান্না করা রেলিশ, পাপ ও গ্রিল করা মাংসের ওপর দিয়ে খাওয়া হয়।"
+  "description_bn": "টমেটো রেলিশ — টমেটো, পেঁয়াজ ও মরিচের মিষ্টি-টক রান্না করা রেলিশ, পাপ ও গ্রিল করা মাংসের ওপর দিয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beetroot-salad-botswana",
@@ -4732,7 +4896,11 @@
    "sunflower-oil"
   ],
   "description": "Beetroot salad — sweet beetroot with onion and a sharp vinegar dressing, a bright side for braai and pap.",
-  "description_bn": "বিটরুট সালাদ — পেঁয়াজ ও ঝাঁঝালো ভিনেগার ড্রেসিংয়ে মিষ্টি বিটরুট, ব্রাই ও পাপের সঙ্গে উজ্জ্বল একটি সাইড ডিশ।"
+  "description_bn": "বিটরুট সালাদ — পেঁয়াজ ও ঝাঁঝালো ভিনেগার ড্রেসিংয়ে মিষ্টি বিটরুট, ব্রাই ও পাপের সঙ্গে উজ্জ্বল একটি সাইড ডিশ।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "roasted-mealie-botswana",
@@ -4832,7 +5000,11 @@
    "kacha-morich"
   ],
   "description": "Roasted mealie — fresh maize roasted over coals and rubbed with butter, salt and lemon, a Botswana street snack.",
-  "description_bn": "ভাজা ভুট্টা — তাজা ভুট্টা কয়লায় ভেজে মাখন, লবণ ও লেবু মাখানো, বতসোয়ানার একটি রাস্তার নাশতা।"
+  "description_bn": "ভাজা ভুট্টা — তাজা ভুট্টা কয়লায় ভেজে মাখন, লবণ ও লেবু মাখানো, বতসোয়ানার একটি রাস্তার নাশতা।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sorghum-bread-botswana",
@@ -4941,7 +5113,11 @@
    "milk"
   ],
   "description": "Sorghum bread — a dense, earthy loaf made from Botswana's staple sorghum grain, baked golden.",
-  "description_bn": "জোয়ার রুটি — বতসোয়ানার প্রধান শস্য জোয়ার দিয়ে তৈরি ঘন, মাটির স্বাদের রুটি, সোনালি করে বেক করা হয়।"
+  "description_bn": "জোয়ার রুটি — বতসোয়ানার প্রধান শস্য জোয়ার দিয়ে তৈরি ঘন, মাটির স্বাদের রুটি, সোনালি করে বেক করা হয়।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gemere-botswana",
@@ -5041,7 +5217,11 @@
    "lobongo"
   ],
   "description": "Gemere — Botswana's homemade ginger beer, a fizzy, fiery drink of fresh ginger, lemon and sugar.",
-  "description_bn": "গেমেরে — বতসোয়ানার ঘরে তৈরি আদার পানীয়, তাজা আদা, লেবু ও চিনির ঝাঁঝালো ফিজি পানীয়।"
+  "description_bn": "গেমেরে — বতসোয়ানার ঘরে তৈরি আদার পানীয়, তাজা আদা, লেবু ও চিনির ঝাঁঝালো ফিজি পানীয়।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cow-trotters-botswana",
@@ -5160,7 +5340,11 @@
    "capsicum"
   ],
   "description": "Cow trotters stew — cow feet slow-simmered with potato, carrot and onion into a rich, gelatinous stew.",
-  "description_bn": "গরুর পায়ের স্টু — গরুর পা আলু, গাজর ও পেঁয়াজ দিয়ে ধীরে সেদ্ধ করে ঘন, জেলির মতো স্টু তৈরি করা হয়।"
+  "description_bn": "গরুর পায়ের স্টু — গরুর পা আলু, গাজর ও পেঁয়াজ দিয়ে ধীরে সেদ্ধ করে ঘন, জেলির মতো স্টু তৈরি করা হয়।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "goat-head-stew-botswana",
@@ -5279,7 +5463,11 @@
    "capsicum"
   ],
   "description": "Goat head stew — goat head slow-cooked with potato, carrot and onion until tender, a hearty Botswana stew.",
-  "description_bn": "ছাগলের মাথার স্টু — ছাগলের মাথা আলু, গাজর ও পেঁয়াজ দিয়ে ধীরে রান্না করা হয়, বতসোয়ানার একটি পুষ্টিকর স্টু।"
+  "description_bn": "ছাগলের মাথার স্টু — ছাগলের মাথা আলু, গাজর ও পেঁয়াজ দিয়ে ধীরে রান্না করা হয়, বতসোয়ানার একটি পুষ্টিকর স্টু।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tiger-fish-botswana",
@@ -5390,7 +5578,11 @@
    "parsley"
   ],
   "description": "Okavango tiger fish — the Delta's famous fighting fish, grilled or pan-fried with lemon, onion and tomato.",
-  "description_bn": "ওকাভাঙ্গো টাইগার ফিশ — ডেল্টার বিখ্যাত মাছ, লেবু, পেঁয়াজ ও টমেটো দিয়ে গ্রিল বা ভাজা করে পরিবেশন করা হয়।"
+  "description_bn": "ওকাভাঙ্গো টাইগার ফিশ — ডেল্টার বিখ্যাত মাছ, লেবু, পেঁয়াজ ও টমেটো দিয়ে গ্রিল বা ভাজা করে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ting-botswana",
@@ -5490,7 +5682,11 @@
    "butter"
   ],
   "description": "Ting — Botswana's sour fermented sorghum porridge, served warm with milk and a little sugar.",
-  "description_bn": "টিং — বতসোয়ানার টক গাঁজানো জোয়ারের হালুয়া, দুধ ও সামান্য চিনি দিয়ে গরম গরম পরিবেশন করা হয়।"
+  "description_bn": "টিং — বতসোয়ানার টক গাঁজানো জোয়ারের হালুয়া, দুধ ও সামান্য চিনি দিয়ে গরম গরম পরিবেশন করা হয়।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-spinach-peanuts",
@@ -5517,15 +5713,15 @@
    "Water - 250 ml"
   ],
   "ingredients_bn": [
-   "পালং শাক - 400 g",
-   "চিনাবাদাম - 100 g, গুঁড়া",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 300 g",
+   "পালং শাক - 400 গ্রাম",
+   "চিনাবাদাম - 100 গ্রাম, গুঁড়া",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 300 গ্রাম",
    "পাম তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "কাঁচা মরিচ - ২টি, কুচি (ঐচ্ছিক)",
-   "রসুন - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "পানি - 250 ml"
+   "রসুন - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "পানি - 250 মিলি"
   ],
   "steps_en": [
    "Wash the spinach in several changes of cold water until no grit remains, then chop it roughly and squeeze out a little water.",
@@ -5598,7 +5794,11 @@
    "roshun"
   ],
   "description": "Botswana spinach cooked with ground peanuts, onion and tomato.",
-  "description_bn": "বাদাম, পেঁয়াজ ও টমেটো দিয়ে রান্না করা বতসোয়ানার পালং শাক।"
+  "description_bn": "বাদাম, পেঁয়াজ ও টমেটো দিয়ে রান্না করা বতসোয়ানার পালং শাক।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-cassava-leaves",
@@ -5627,17 +5827,17 @@
    "Water - 300 ml"
   ],
   "ingredients_bn": [
-   "কাসাভা পাতা - 400 g",
-   "কচু শাক - 200 g",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 300 g",
-   "চিনাবাদাম - 100 g, গুঁড়া",
+   "কাসাভা পাতা - 400 গ্রাম",
+   "কচু শাক - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 300 গ্রাম",
+   "চিনাবাদাম - 100 গ্রাম, গুঁড়া",
    "পাম তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "কাঁচা মরিচ - ২টি, কুচি (ঐচ্ছিক)",
-   "রসুন - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "রসুন - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "ধনেপাতা - ২ টেবিল চামচ, কুচি (ঐচ্ছিক)",
-   "পানি - 300 ml"
+   "পানি - 300 মিলি"
   ],
   "steps_en": [
    "Wash the cassava leaves and kochu shak well in several changes of cold water, then chop them roughly.",
@@ -5712,7 +5912,11 @@
    "dhonepata"
   ],
   "description": "Botswana cassava leaves stewed with peanuts, onion and tomato.",
-  "description_bn": "বাদাম, পেঁয়াজ ও টমেটো দিয়ে সেদ্ধ বতসোয়ানার কাসাভা পাতা।"
+  "description_bn": "বাদাম, পেঁয়াজ ও টমেটো দিয়ে সেদ্ধ বতসোয়ানার কাসাভা পাতা।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-bean-leaves",
@@ -5740,16 +5944,16 @@
    "Water - 250 ml"
   ],
   "ingredients_bn": [
-   "সরিষা শাক - 400 g",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 300 g",
-   "চিনাবাদাম - 100 g, গুঁড়া",
+   "সরিষা শাক - 400 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 300 গ্রাম",
+   "চিনাবাদাম - 100 গ্রাম, গুঁড়া",
    "পাম তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "কাঁচা মরিচ - ২টি, কুচি (ঐচ্ছিক)",
-   "রসুন - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "রসুন - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "ধনেপাতা - ২ টেবিল চামচ, কুচি (ঐচ্ছিক)",
-   "পানি - 250 ml"
+   "পানি - 250 মিলি"
   ],
   "steps_en": [
    "Wash the mustard greens in several changes of cold water until no grit remains, then chop them roughly.",
@@ -5823,7 +6027,11 @@
    "dhonepata"
   ],
   "description": "Botswana bean leaves cooked with ground peanuts, onion and tomato.",
-  "description_bn": "বাদাম, পেঁয়াজ ও টমেটো দিয়ে রান্না করা বতসোয়ানার শিম পাতা।"
+  "description_bn": "বাদাম, পেঁয়াজ ও টমেটো দিয়ে রান্না করা বতসোয়ানার শিম পাতা।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-maize-bread",
@@ -5850,15 +6058,15 @@
    "Water - 100 ml, warm"
   ],
   "ingredients_bn": [
-   "ভুট্টার আটা - 300 g",
-   "ময়দা - 200 g",
-   "দুধ - 250 ml",
-   "চিনি - ২ টেবিল চামচ (20 g)",
-   "ইস্ট - ২ চা চামচ (5 g)",
-   "মাখন - 30 g, গলানো",
+   "ভুট্টার আটা - 300 গ্রাম",
+   "ময়দা - 200 গ্রাম",
+   "দুধ - 250 মিলি",
+   "চিনি - ২ টেবিল চামচ (20 গ্রাম)",
+   "ইস্ট - ২ চা চামচ (5 গ্রাম)",
+   "মাখন - 30 গ্রাম, গলানো",
    "ডিম - ১টি (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (ঐচ্ছিক)",
-   "পানি - 100 ml, হালকা গরম"
+   "পানি - 100 মিলি, হালকা গরম"
   ],
   "steps_en": [
    "Warm the milk until it is just lukewarm, about 40 C. Stir in the sugar and yeast and leave for 10 minutes until frothy on top.",
@@ -5931,7 +6139,11 @@
    "lobon-mota"
   ],
   "description": "Botswana maize bread, soft and golden, baked with cornmeal.",
-  "description_bn": "ভুট্টার আটা দিয়ে সেঁকা নরম সোনালি বতসোয়ানার ভুট্টার রুটি।"
+  "description_bn": "ভুট্টার আটা দিয়ে সেঁকা নরম সোনালি বতসোয়ানার ভুট্টার রুটি।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-cabbage-stew",
@@ -5960,17 +6172,17 @@
    "Water - 250 ml"
   ],
   "ingredients_bn": [
-   "বাঁধাকপি - 500 g",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 300 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "গোলমরিচ - ১ চা চামচ (2 g)",
+   "বাঁধাকপি - 500 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 300 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "গোলমরিচ - ১ চা চামচ (2 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "গাজর - 200 g (ঐচ্ছিক)",
-   "ক্যাপসিকাম - 200 g, কুচি (ঐচ্ছিক)",
+   "গাজর - 200 গ্রাম (ঐচ্ছিক)",
+   "ক্যাপসিকাম - 200 গ্রাম, কুচি (ঐচ্ছিক)",
    "ধনেপাতা - ২ টেবিল চামচ, কুচি (ঐচ্ছিক)",
    "রান্নার তেল - ২ টেবিল চামচ",
-   "পানি - 250 ml"
+   "পানি - 250 মিলি"
   ],
   "steps_en": [
    "Remove the tough outer leaves of the cabbage and cut it into thin shreds. Rinse the shreds and drain well.",
@@ -6044,7 +6256,11 @@
    "dhonepata"
   ],
   "description": "Botswana cabbage stew with onion, tomato and garlic, served with pap.",
-  "description_bn": "পেঁয়াজ, টমেটো ও রসুন দিয়ে বতসোয়ানার বাঁধাকপি স্টু, পাপের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "পেঁয়াজ, টমেটো ও রসুন দিয়ে বতসোয়ানার বাঁধাকপি স্টু, পাপের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-dried-fish",
@@ -6071,15 +6287,15 @@
    "Water - 500 ml"
   ],
   "ingredients_bn": [
-   "তেলাপিয়া মাছ - 500 g, শুকনো",
+   "তেলাপিয়া মাছ - 500 গ্রাম, শুকনো",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 300 g",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 300 গ্রাম",
    "কাঁচা মরিচ - ২টি, কুচি",
    "লেবু - ১টি, টুকরো করা (ঐচ্ছিক)",
    "ধনেপাতা - ২ টেবিল চামচ, কুচি (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
-   "পানি - 500 ml"
+   "পানি - 500 মিলি"
   ],
   "steps_en": [
    "Rinse the dried fish briefly in cold water to wash off surface salt and dust, then pat dry.",
@@ -6154,7 +6370,11 @@
    "dhonepata"
   ],
   "description": "Botswana sun-dried fish cooked with onion, tomato and chilli.",
-  "description_bn": "পেঁয়াজ, টমেটো ও মরিচ দিয়ে রান্না করা বতসোয়ানার রোদে শুকনো মাছ।"
+  "description_bn": "পেঁয়াজ, টমেটো ও মরিচ দিয়ে রান্না করা বতসোয়ানার রোদে শুকনো মাছ।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "marula-juice-botswana",
@@ -6179,13 +6399,13 @@
    "Rose Water - 1 teaspoon (5 ml) (optional)"
   ],
   "ingredients_bn": [
-   "মারুলা ফল - 400 g, পাকা",
-   "চিনি - ৩ টেবিল চামচ (30 g)",
-   "পানি - 500 ml",
+   "মারুলা ফল - 400 গ্রাম, পাকা",
+   "চিনি - ৩ টেবিল চামচ (30 গ্রাম)",
+   "পানি - 500 মিলি",
    "লেবু - ১টি, রস করা",
    "লাইম - ১টি, রস করা",
    "পুদিনা - ১০টি পাতা",
-   "গোলাপ জল - ১ চা চামচ (5 ml) (ঐচ্ছিক)"
+   "গোলাপ জল - ১ চা চামচ (5 মিলি) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Choose ripe marula fruit that feels soft and smells sweet and fruity. Wash the fruit well in cold water.",
@@ -6223,7 +6443,7 @@
    "kcal": 75,
    "protein": 1,
    "carbs": 21,
-   "fat": 0,
+   "fat": 0.5,
    "fiber_g": 15.1,
    "sugar_g": 21.0,
    "sodium_mg": 142,
@@ -6256,7 +6476,11 @@
    "rose-water"
   ],
   "description": "Sweet-tart Botswana marula fruit juice with lemon.",
-  "description_bn": "লেবু দিয়ে মিষ্টি-টক বতসোয়ানার মারুলা ফলের জুস।"
+  "description_bn": "লেবু দিয়ে মিষ্টি-টক বতসোয়ানার মারুলা ফলের জুস।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "madila-botswana",
@@ -6280,12 +6504,12 @@
    "Sugar - 1 tablespoon (10 g) (optional)"
   ],
   "ingredients_bn": [
-   "ঘোল - 500 ml",
-   "দুধ - 250 ml",
-   "দই - 200 g",
+   "ঘোল - 500 মিলি",
+   "দুধ - 250 মিলি",
+   "দই - 200 গ্রাম",
    "লবণ - ১/২ চা চামচ (স্বাদমতো)",
-   "ক্রিম - 100 ml",
-   "চিনি - ১ টেবিল চামচ (10 g) (ঐচ্ছিক)"
+   "ক্রিম - 100 মিলি",
+   "চিনি - ১ টেবিল চামচ (10 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Pour the buttermilk and milk into a clean jug and stir them together until smooth.",
@@ -6359,7 +6583,11 @@
    "sugar"
   ],
   "description": "Botswana fermented milk, thick and tangy, eaten with porridge.",
-  "description_bn": "বতসোয়ানার গাঁজানো দুধ, ঘন ও টক, পোরিজের সঙ্গে খাওয়া হয়।"
+  "description_bn": "বতসোয়ানার গাঁজানো দুধ, ঘন ও টক, পোরিজের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "botswana-fried-liver",
@@ -6388,14 +6616,14 @@
    "Cooking Oil - 3 tablespoons"
   ],
   "ingredients_bn": [
-   "গরুর কলিজা - 500 g",
-   "গরুর মাংস - 200 g, কাটা",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 300 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "গোলমরিচ - ১ চা চামচ (2 g)",
+   "গরুর কলিজা - 500 গ্রাম",
+   "গরুর মাংস - 200 গ্রাম, কাটা",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 300 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "গোলমরিচ - ১ চা চামচ (2 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "ক্যাপসিকাম - 200 g, কাটা (ঐচ্ছিক)",
+   "ক্যাপসিকাম - 200 গ্রাম, কাটা (ঐচ্ছিক)",
    "ধনেপাতা - ২ টেবিল চামচ, কুচি (ঐচ্ছিক)",
    "লেবু - ১টি, টুকরো করা (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ"
@@ -6473,7 +6701,11 @@
    "lemon"
   ],
   "description": "Botswana fried beef liver with onion, tomato and black pepper.",
-  "description_bn": "পেঁয়াজ, টমেটো ও কালো মরিচ দিয়ে ভাজা বতসোয়ানার গরুর কলিজা।"
+  "description_bn": "পেঁয়াজ, টমেটো ও কালো মরিচ দিয়ে ভাজা বতসোয়ানার গরুর কলিজা।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "morama-beans-botswana",
@@ -6501,16 +6733,16 @@
    "Water - 250 ml"
   ],
   "ingredients_bn": [
-   "কালো বিনস - 400 g, সিদ্ধ",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 300 g",
+   "কালো বিনস - 400 গ্রাম, সিদ্ধ",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 300 গ্রাম",
    "পাম তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "কাঁচা মরিচ - ২টি, কুচি",
-   "রসুন - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "রসুন - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "ধনেপাতা - ২ টেবিল চামচ, কুচি (ঐচ্ছিক)",
-   "ক্যাপসিকাম - 200 g, কুচি (ঐচ্ছিক)",
-   "পানি - 250 ml"
+   "ক্যাপসিকাম - 200 গ্রাম, কুচি (ঐচ্ছিক)",
+   "পানি - 250 মিলি"
   ],
   "steps_en": [
    "If using dried beans, soak them overnight, then boil in fresh water for 45 minutes until tender and drain. Canned beans just need a rinse.",
@@ -6584,7 +6816,11 @@
    "capsicum"
   ],
   "description": "Botswana morama beans stewed with onion and tomato, a Kalahari staple.",
-  "description_bn": "পেঁয়াজ ও টমেটো দিয়ে সেদ্ধ বতসোয়ানার মোরামা শিম, কালাহারির প্রধান খাবার।"
+  "description_bn": "পেঁয়াজ ও টমেটো দিয়ে সেদ্ধ বতসোয়ানার মোরামা শিম, কালাহারির প্রধান খাবার।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chotlho-botswana",
@@ -6694,7 +6930,11 @@
    "alu"
   ],
   "description": "Slow-braised beef stew with vegetables, a Botswana home-cooking classic served with pap.",
-  "description_bn": "সবজি দিয়ে ধীরে রান্না করা গরুর মাংসের ঝোল, বতসোয়ানার ঘরোয়া ক্লাসিক, পাপের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "সবজি দিয়ে ধীরে রান্না করা গরুর মাংসের ঝোল, বতসোয়ানার ঘরোয়া ক্লাসিক, পাপের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samp-beans-botswana",
@@ -6804,7 +7044,11 @@
    "cabbage"
   ],
   "description": "Cracked maize simmered with sugar beans and tomato, a hearty Botswana staple.",
-  "description_bn": "চিনির শিম ও টমেটো দিয়ে সেদ্ধ ভাঙা ভুট্টা, বতসোয়ানার পেট ভরা প্রধান খাবার।"
+  "description_bn": "চিনির শিম ও টমেটো দিয়ে সেদ্ধ ভাঙা ভুট্টা, বতসোয়ানার পেট ভরা প্রধান খাবার।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "braai-botswana",
@@ -6912,7 +7156,11 @@
    "plantain"
   ],
   "description": "Beef grilled over open coals with onion and lemon, Botswana’s beloved braai.",
-  "description_bn": "খোলা কয়লায় পেঁয়াজ ও লেবু দিয়ে গ্রিল করা গরুর মাংস, বতসোয়ানার প্রিয় ব্রাই।"
+  "description_bn": "খোলা কয়লায় পেঁয়াজ ও লেবু দিয়ে গ্রিল করা গরুর মাংস, বতসোয়ানার প্রিয় ব্রাই।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "phaphatha-botswana",
@@ -7011,7 +7259,11 @@
   ],
   "optional": [],
   "description": "Flat yeast bread cooked on a hot plate, torn and shared beside stews in Botswana homes.",
-  "description_bn": "গরম তাওয়ায় সেঁকা চ্যাপ্টা ইস্টের রুটি, বতসোয়ানার ঘরে ঝোলের পাশে ছিঁড়ে ভাগ করে খাওয়া হয়।"
+  "description_bn": "গরম তাওয়ায় সেঁকা চ্যাপ্টা ইস্টের রুটি, বতসোয়ানার ঘরে ঝোলের পাশে ছিঁড়ে ভাগ করে খাওয়া হয়।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "okavango-fish-stew-botswana",
@@ -7041,18 +7293,18 @@
    "Water - 300 ml"
   ],
   "ingredients_bn": [
-   "তেলাপিয়া মাছ - 500 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "ক্যাপসিকাম - 150 g",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "লবণ - ১ চা চামচ (5 g)",
-   "লেবু - ১টি (প্রায় 50 g রস)",
-   "গাজর - 200 g (ঐচ্ছিক)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "তেলাপিয়া মাছ - 500 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "ক্যাপসিকাম - 150 গ্রাম",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "লবণ - ১ চা চামচ (5 গ্রাম)",
+   "লেবু - ১টি (প্রায় 50 গ্রাম রস)",
+   "গাজর - 200 গ্রাম (ঐচ্ছিক)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
-   "পানি - 300 ml"
+   "পানি - 300 মিলি"
   ],
   "steps_en": [
    "Clean the tilapia, rinse under cold running water and pat dry. Cut into steaks or fillets if the fish is large. Season lightly with salt and lemon juice. Wash your hands after handling raw fish.",
@@ -7071,7 +7323,7 @@
    "পেঁয়াজ ও রসুন মিহি করে কুচি করুন, টমেটো, ক্যাপসিকাম ও গাজর (যদি থাকে) কুচি করুন৤",
    "চওড়া হাঁড়িতে মাঝারি আঁচে তেল গরম করে পেঁয়াজ ৫-৬ মিনিট নাড়তে নাড়তে ভাজুন, যতক্ষণ না নরম ও সোনালি হয়৤",
    "রসুন দিয়ে ১ মিনিট ভাজুন, যতক্ষণ না সুগন্ধ আসে৤ টমেটো ও ক্যাপসিকাম দিয়ে ৪-৫ মিনিট রান্না করুন, যতক্ষণ না টমেটো নরম হয়ে সসে পরিণত হয়৤",
-   "300 ml পানি, গোলমরিচ ও লবণ দিন৤ হালকা ফুটতে দিন ও সস ৫ মিনিট রান্না করুন, যাতে স্বাদ মেশে৤",
+   "300 মিলি পানি, গোলমরিচ ও লবণ দিন৤ হালকা ফুটতে দিন ও সস ৫ মিনিট রান্না করুন, যাতে স্বাদ মেশে৤",
    "মাছের টুকরো ফুটন্ত সসে এক স্তরে সাবধানে রাখুন৤ উপরে কিছু সস ঢেলে দিন৤ এখন নাড়বেন না, নাহলে মাছ ভেঙে যাবে৤",
    "ঢেকে কম আঁচে ১২-১৫ মিনিট মৃদু আঁচে রান্না করুন৤ কাঁটা দিয়ে সহজে খুলে এলে ও মাংস সম্পূর্ণ সাদা হলে মাছ হয়েছে৤ গাজর (যদি থাকে) এই ধাপের শুরুতে দিন, যাতে মাছের সঙ্গে রান্না হয়৤",
    "লবণ দেখে বাকি লেবুর রস চিপে দিন৤ লেবু সমৃদ্ধ টমেটোর সস উজ্জ্বল করে৤",
@@ -7123,7 +7375,11 @@
    "dhonepata"
   ],
   "description": "Delta fish stewed in a tomato and onion sauce over an open fire, served with pap.",
-  "description_bn": "খোলা আগুনে টমেটো ও পেঁয়াজের সসে রান্না ডেল্টার মাছ, পাপের সঙ্গে পরিবেশিত।"
+  "description_bn": "খোলা আগুনে টমেটো ও পেঁয়াজের সসে রান্না ডেল্টার মাছ, পাপের সঙ্গে পরিবেশিত।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vetkoek-botswana",
@@ -7150,15 +7406,15 @@
    "Warm water - 100 ml"
   ],
   "ingredients_bn": [
-   "ময়দা - 400 g",
-   "ইস্ট - ১ চা চামচ (5 g)",
-   "চিনি - ২ চা চামচ (10 g)",
-   "লবণ - ১ চা চামচ (5 g)",
-   "দুধ - 200 ml",
+   "ময়দা - 400 গ্রাম",
+   "ইস্ট - ১ চা চামচ (5 গ্রাম)",
+   "চিনি - ২ চা চামচ (10 গ্রাম)",
+   "লবণ - ১ চা চামচ (5 গ্রাম)",
+   "দুধ - 200 মিলি",
    "সয়াবিন তেল - ভাজার জন্য",
-   "গরুর মাংস (রান্না করা, কিমা) - 300 g (ঐচ্ছিক)",
-   "চেডার পনির - 100 g (ঐচ্ছিক)",
-   "কুসুম গরম পানি - 100 ml"
+   "গরুর মাংস (রান্না করা, কিমা) - 300 গ্রাম (ঐচ্ছিক)",
+   "চেডার পনির - 100 গ্রাম (ঐচ্ছিক)",
+   "কুসুম গরম পানি - 100 মিলি"
   ],
   "steps_en": [
    "Warm the milk and water together until just lukewarm, about 40 degrees C. Hot liquid kills yeast, and cold liquid will not wake it up.",
@@ -7230,7 +7486,11 @@
    "cheddar"
   ],
   "description": "Golden fried dough cakes, eaten plain or filled with mince, a Botswana bakery favourite.",
-  "description_bn": "সোনালি ভাজা ময়দার কেক, খালি বা কিমা ভরে খাওয়া হয়, বতসোয়ানা বেকারির প্রিয় পদ।"
+  "description_bn": "সোনালি ভাজা ময়দার কেক, খালি বা কিমা ভরে খাওয়া হয়, বতসোয়ানা বেকারির প্রিয় পদ।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cowpea-stew-botswana",
@@ -7259,15 +7519,15 @@
    "Water - 1 litre"
   ],
   "ingredients_bn": [
-   "কাউপি শিম - 200 g (শুকনো)",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "লবণ - ১ চা চামচ (5 g)",
-   "ক্যাপসিকাম - 150 g",
-   "গাজর - 200 g (ঐচ্ছিক)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "কাউপি শিম - 200 গ্রাম (শুকনো)",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "লবণ - ১ চা চামচ (5 গ্রাম)",
+   "ক্যাপসিকাম - 150 গ্রাম",
+   "গাজর - 200 গ্রাম (ঐচ্ছিক)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "পানি - ১ লিটার"
   ],
@@ -7288,7 +7548,7 @@
    "কাউপি শিম প্রচুর ঠান্ডা পানিতে সারারাত, অথবা কমপক্ষে ৬ ঘণ্টা ভিজিয়ে রাখুন৤ ভিজিয়ে রাখলে রান্নার সময় কমে ও শিম হজমে সহজ হয়৤ রান্নার আগে পানি ঝরিয়ে ধুয়ে নিন৤",
    "ভেজানো কাউপি শিম ১ লিটার তাজা পানিসহ হাঁড়িতে দিন৤ ফুটতে দিন, ফেনা তুলে ফেলুন, তারপর আঁচ কমিয়ে ৪০-৫০ মিনিট মৃদু আঁচে রান্না করুন, যতক্ষণ না শিম নরম হয় কিন্তু আকৃতি ধরে রাখে৤",
    "শিম রান্না হওয়ার সময় পেঁয়াজ ও রসুন মিহি করে কুচি করুন, টমেটো ও ক্যাপসিকাম কুচি করুন, গাজর (যদি থাকে) কিউব করে কাটুন৤",
-   "রান্না করা শিমের পানি ঝরিয়ে 200 ml রান্নার পানি সংরক্ষণ করুন৤ স্টার্চযুক্ত পানি স্টু ঘন করতে সাহায্য করে৤",
+   "রান্না করা শিমের পানি ঝরিয়ে 200 মিলি রান্নার পানি সংরক্ষণ করুন৤ স্টার্চযুক্ত পানি স্টু ঘন করতে সাহায্য করে৤",
    "বড় হাঁড়িতে মাঝারি আঁচে তেল গরম করে পেঁয়াজ ৫-৬ মিনিট ভাজুন, যতক্ষণ না নরম ও সোনালি হয়, তারপর রসুন দিয়ে ১ মিনিট ভাজুন, যতক্ষণ না সুগন্ধ আসে৤",
    "টমেটো, ক্যাপসিকাম ও গাজর দিয়ে ৪-৫ মিনিট রান্না করুন, যতক্ষণ না টমেটো নরম হয়ে সসে পরিণত হয়৤",
    "রান্না করা কাউপি শিম, সংরক্ষিত রান্নার পানি, গোলমরিচ ও লবণ দিন৤ ভালোভাবে নেড়ে ঢেকে কম আঁচে ১৫-২০ মিনিট রান্না করুন, যাতে স্বাদ মেশে৤",
@@ -7339,7 +7599,11 @@
    "dhonepata"
   ],
   "description": "Slow-cooked cowpea beans with onion and tomato, a protein-rich Setswana staple.",
-  "description_bn": "পেঁয়াজ ও টমেটো দিয়ে ধীরে রান্না কাউপি ডাল, প্রোটিনসমৃদ্ধ সেতসোয়ানা প্রধান খাবার।"
+  "description_bn": "পেঁয়াজ ও টমেটো দিয়ে ধীরে রান্না কাউপি ডাল, প্রোটিনসমৃদ্ধ সেতসোয়ানা প্রধান খাবার।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tswii-botswana",
@@ -7366,15 +7630,15 @@
    "Water - 300 ml"
   ],
   "ingredients_bn": [
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "লবণ - ১ চা চামচ (5 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "লবণ - ১ চা চামচ (5 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
    "সয়াবিন তেল - ৩ টেবিল চামচ",
-   "শাপলা - 400 g",
-   "ক্যাপসিকাম - 150 g (ঐচ্ছিক)",
-   "পানি - 300 ml"
+   "শাপলা - 400 গ্রাম",
+   "ক্যাপসিকাম - 150 গ্রাম (ঐচ্ছিক)",
+   "পানি - 300 মিলি"
   ],
   "steps_en": [
    "Clean the water lily stems well under cold running water, trimming away any tough ends and peeling off the outer skin if it feels fibrous. Cut the stems into pieces about 5 cm long.",
@@ -7394,7 +7658,7 @@
    "পেঁয়াজ ও রসুন মিহি করে কুচি করুন, টমেটো ও ক্যাপসিকাম (যদি থাকে) কুচি করুন৤",
    "হাঁড়িতে মাঝারি আঁচে সয়াবিন তেল গরম করে পেঁয়াজ ৫-৬ মিনিট নাড়তে নাড়তে ভাজুন, যতক্ষণ না নরম ও সোনালি হয়৤",
    "রসুন ও গোলমরিচ দিয়ে ১ মিনিট ভাজুন, যতক্ষণ না সুগন্ধ আসে৤ টমেটো দিয়ে ৪-৫ মিনিট রান্না করুন, যতক্ষণ না নরম হয়ে সসে পরিণত হয়৤",
-   "শাপলার ডাঁটা ও 300 ml পানি দিন৤ ভালোভাবে নাড়ুন, যাতে ডাঁটা সসে ডুবে যায়৤",
+   "শাপলার ডাঁটা ও 300 মিলি পানি দিন৤ ভালোভাবে নাড়ুন, যাতে ডাঁটা সসে ডুবে যায়৤",
    "ফুটতে দিন, তারপর আঁচ কমিয়ে ঢেকে ২৫-৩০ মিনিট মৃদু আঁচে রান্না করুন৤ প্রতি ১০ মিনিটে নাড়ুন, যাতে ডাঁটা সমানভাবে রান্না হয় ও লেগে না যায়৤",
    "কাঁটা দিয়ে ছিদ্র করলে ডাঁটা নরম হলে ও ঢেঁড়সের মতো নরম, সামান্য পিচ্ছিল গঠন হলে সুই হয়েছে৤ লবণ স্বাদ দেখে ঠিক করুন৤",
    "তরল বেশি থাকলে ঢাকনা খুলে মাঝারি আঁচে আরও ৫ মিনিট রান্না করুন, যাতে সস ঘন হয়৤",
@@ -7443,7 +7707,11 @@
    "capsicum"
   ],
   "description": "Water lily tubers stewed with onion and tomato, a traditional dish of the Okavango Delta.",
-  "description_bn": "পেঁয়াজ ও টমেটো দিয়ে রান্না শাপলার কন্দ, ওকাভাঙ্গো ডেল্টার ঐতিহ্যবাহী পদ।"
+  "description_bn": "পেঁয়াজ ও টমেটো দিয়ে রান্না শাপলার কন্দ, ওকাভাঙ্গো ডেল্টার ঐতিহ্যবাহী পদ।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-pap-botswana",
@@ -7472,17 +7740,17 @@
    "Water - 600 ml"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g",
-   "জোয়ার - 300 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "লবণ - ১ চা চামচ (5 g)",
-   "ক্যাপসিকাম - 150 g (ঐচ্ছিক)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "মুরগি - 500 গ্রাম",
+   "জোয়ার - 300 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "লবণ - ১ চা চামচ (5 গ্রাম)",
+   "ক্যাপসিকাম - 150 গ্রাম (ঐচ্ছিক)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
-   "পানি - 600 ml"
+   "পানি - 600 মিলি"
   ],
   "steps_en": [
    "Cut the chicken into even pieces about 4 cm across, rinse briefly and pat dry. Season with salt and black pepper. Wash your hands well after handling raw chicken.",
@@ -7501,8 +7769,8 @@
    "ভারী হাঁড়িতে মাঝারি আঁচে তেল গরম করে মুরগির টুকরো ব্যাচে ব্যাচে প্রতি পাশ ৪-৫ মিনিট ভাজুন, যতক্ষণ না সোনালি বাদামি হয়৤ ভাজা টুকরো আলাদা রাখুন৤",
    "একই হাঁড়িতে কাটা পেঁয়াজ ৫-৬ মিনিট ভাজুন, যতক্ষণ না নরম ও সোনালি হয়, তলায় লেগে থাকা বাদামি অংশ চেঁছে তুলুন৤",
    "রসুন দিয়ে ১ মিনিট ভাজুন, যতক্ষণ না সুগন্ধ আসে৤ কাটা টমেটো ও ক্যাপসিকাম (যদি থাকে) দিয়ে ৪-৫ মিনিট রান্না করুন, যতক্ষণ না টমেটো নরম হয়৤",
-   "মুরগি হাঁড়িতে ফিরিয়ে 300 ml পানি দিন৤ ফুটতে দিন, তারপর আঁচ কমিয়ে ঢেকে ৩০-৩৫ মিনিট মৃদু আঁচে রান্না করুন, যতক্ষণ না মুরগি পুরোপুরি সেদ্ধ হয় ও নরম হয়৤",
-   "মুরগি রান্না হওয়ার সময় পাপ তৈরি করুন৤ আলাদা হাঁড়িতে এক চিমটি লবণসহ 300 ml পানি ফুটান৤ কাঠের চামচ দিয়ে অনবরত নাড়তে নাড়তে ধীরে ধীরে জোয়ারের গুঁড়া ছিটিয়ে দিন, যাতে দলা না হয়৤",
+   "মুরগি হাঁড়িতে ফিরিয়ে 300 মিলি পানি দিন৤ ফুটতে দিন, তারপর আঁচ কমিয়ে ঢেকে ৩০-৩৫ মিনিট মৃদু আঁচে রান্না করুন, যতক্ষণ না মুরগি পুরোপুরি সেদ্ধ হয় ও নরম হয়৤",
+   "মুরগি রান্না হওয়ার সময় পাপ তৈরি করুন৤ আলাদা হাঁড়িতে এক চিমটি লবণসহ 300 মিলি পানি ফুটান৤ কাঠের চামচ দিয়ে অনবরত নাড়তে নাড়তে ধীরে ধীরে জোয়ারের গুঁড়া ছিটিয়ে দিন, যাতে দলা না হয়৤",
    "আঁচ কমিয়ে ঢেকে ১৫-২০ মিনিট রান্না করুন, প্রতি ৫ মিনিটে নাড়ুন৤ পাপ ঘন, মসৃণ হবে ও চামচে আকৃতি ধরে রাখবে৤ বেশি শক্ত হলে একটু গরম পানি দিন৤",
    "সবচেয়ে মোটা টুকরো দেখুন; মাংস সাদা হবে, গোলাপি ভাব থাকবে না ও রস স্বচ্ছ হবে৤ ঝোলের লবণ স্বাদ দেখে ঠিক করুন৤",
    "মুরগির স্টু ঢেকে ৫ মিনিট বিশ্রাম দিন, যাতে স্বাদ মিশে যায়৤",
@@ -7552,7 +7820,11 @@
    "dhonepata"
   ],
   "description": "Grilled or fried chicken with maize porridge and a tomato-onion relish, the standard town meal.",
-  "description_bn": "গ্রিল বা ভাজা মুরগি, ভুট্টার ভাত ও টমেটো-পেঁয়াজের রেলিশ সহ, শহরের মানসম্মত খাবার।"
+  "description_bn": "গ্রিল বা ভাজা মুরগি, ভুট্টার ভাত ও টমেটো-পেঁয়াজের রেলিশ সহ, শহরের মানসম্মত খাবার।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beef-stew-botswana",
@@ -7582,18 +7854,18 @@
    "Water - 800 ml"
   ],
   "ingredients_bn": [
-   "গরুর মাংস - 500 g",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "আলু - 300 g",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "জোয়ার - 300 g",
-   "লবণ - ১ চা চামচ (5 g)",
-   "গাজর - 200 g (ঐচ্ছিক)",
-   "ক্যাপসিকাম - 150 g (ঐচ্ছিক)",
+   "গরুর মাংস - 500 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "আলু - 300 গ্রাম",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "জোয়ার - 300 গ্রাম",
+   "লবণ - ১ চা চামচ (5 গ্রাম)",
+   "গাজর - 200 গ্রাম (ঐচ্ছিক)",
+   "ক্যাপসিকাম - 150 গ্রাম (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
-   "পানি - 800 ml"
+   "পানি - 800 মিলি"
   ],
   "steps_en": [
    "Cut the beef into even pieces about 4 cm across, rinse briefly and pat dry. Season with salt and black pepper. Wash your hands well after handling raw beef.",
@@ -7612,9 +7884,9 @@
    "ভারী হাঁড়িতে মাঝারি-উচ্চ আঁচে তেল গরম করে গরুর মাংস ব্যাচে ব্যাচে প্রতি পাশ ৪-৫ মিনিট ভাজুন, যতক্ষণ না সব দিকে গাঢ় বাদামি হয়৤ হাঁড়ি ভরিয়ে ফেলবেন না৤ ভাজা টুকরো আলাদা রাখুন৤",
    "আঁচ মাঝারি করুন৤ একই হাঁড়িতে কাটা পেঁয়াজ ৫-৬ মিনিট ভাজুন, যতক্ষণ না নরম ও সোনালি হয়, তলায় লেগে থাকা বাদামি অংশ চেঁছে তুলুন৤",
    "রসুন দিয়ে ১ মিনিট ভাজুন, যতক্ষণ না সুগন্ধ আসে৤ কাটা টমেটো দিয়ে ৪-৫ মিনিট রান্না করুন, যতক্ষণ না নরম হয়ে সসে পরিণত হয়৤",
-   "গরুর মাংস হাঁড়িতে ফিরিয়ে 500 ml পানি দিন৤ ফুটতে দিন, তারপর আঁচ কমিয়ে ঢেকে ১ ঘণ্টা মৃদু আঁচে রান্না করুন৤",
+   "গরুর মাংস হাঁড়িতে ফিরিয়ে 500 মিলি পানি দিন৤ ফুটতে দিন, তারপর আঁচ কমিয়ে ঢেকে ১ ঘণ্টা মৃদু আঁচে রান্না করুন৤",
    "আলু ও গাজরের খোসা ছাড়িয়ে টুকরো করুন৤ রান্নার শেষ ৩০ মিনিটে ক্যাপসিকাম (যদি থাকে) সহ হাঁড়িতে দিন, যাতে নরম হয় কিন্তু গলে না যায়৤",
-   "স্টু শেষ হওয়ার সময় পাপ তৈরি করুন৤ আলাদা হাঁড়িতে এক চিমটি লবণসহ 300 ml পানি ফুটান৤ কাঠের চামচ দিয়ে অনবরত নাড়তে নাড়তে ধীরে ধীরে জোয়ারের গুঁড়া ছিটিয়ে দিন, যাতে দলা না হয়৤",
+   "স্টু শেষ হওয়ার সময় পাপ তৈরি করুন৤ আলাদা হাঁড়িতে এক চিমটি লবণসহ 300 মিলি পানি ফুটান৤ কাঠের চামচ দিয়ে অনবরত নাড়তে নাড়তে ধীরে ধীরে জোয়ারের গুঁড়া ছিটিয়ে দিন, যাতে দলা না হয়৤",
    "আঁচ কমিয়ে ঢেকে ১৫-২০ মিনিট রান্না করুন, প্রতি ৫ মিনিটে নাড়ুন৤ পাপ ঘন, মসৃণ হবে ও চামচে আকৃতি ধরে রাখবে৤ বেশি শক্ত হলে একটু গরম পানি দিন৤",
    "কাঁটা দিয়ে ছিদ্র করলে গরুর মাংস নরম হলে ও ঝোল ঘন হলে স্টু হয়েছে৤ লবণ স্বাদ দেখে ঠিক করুন৤",
    "গরম পরিবেশন করুন: প্লেটে পাপ দিন ও উপরে বা পাশে গরুর স্টু ঢালুন৤ স্টুর সঙ্গে পাপ মেখে খান, ঝোল তুলে নিন৤"
@@ -7664,7 +7936,11 @@
    "capsicum"
   ],
   "description": "Beef stewed until tender and served with stiff sorghum porridge, the classic Botswana plate.",
-  "description_bn": "নরম করে রান্না গরুর স্টু, শক্ত জোয়ারের ভাতের সঙ্গে পরিবেশিত — বতসোয়ানার ক্লাসিক থালা।"
+  "description_bn": "নরম করে রান্না গরুর স্টু, শক্ত জোয়ারের ভাতের সঙ্গে পরিবেশিত — বতসোয়ানার ক্লাসিক থালা।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "goat-stew-botswana",
@@ -7694,18 +7970,18 @@
    "Water - 500 ml"
   ],
   "ingredients_bn": [
-   "ছাগলের মাংস - 500 g",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g",
-   "আলু - 300 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "তেজপাতা - ১টি (5 g)",
-   "লবণ - ১ চা চামচ (5 g)",
-   "গাজর - 200 g (ঐচ্ছিক)",
-   "ক্যাপসিকাম - 150 g (ঐচ্ছিক)",
+   "ছাগলের মাংস - 500 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "আলু - 300 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "তেজপাতা - ১টি (5 গ্রাম)",
+   "লবণ - ১ চা চামচ (5 গ্রাম)",
+   "গাজর - 200 গ্রাম (ঐচ্ছিক)",
+   "ক্যাপসিকাম - 150 গ্রাম (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
-   "পানি - 500 ml"
+   "পানি - 500 মিলি"
   ],
   "steps_en": [
    "Cut the goat meat into even pieces about 4 cm across, rinse briefly and pat dry. Season with salt and black pepper. Wash your hands well after handling raw meat.",
@@ -7724,7 +8000,7 @@
    "ভারী হাঁড়িতে মাঝারি-উচ্চ আঁচে তেল গরম করে ছাগলের মাংস ব্যাচে ব্যাচে প্রতি পাশ ৪-৫ মিনিট ভাজুন, যতক্ষণ না সব দিকে গাঢ় বাদামি হয়৤ হাঁড়ি ভরিয়ে ফেলবেন না, তাহলে মাংস বাদামি না হয়ে ভাপে সেদ্ধ হবে৤ ভাজা টুকরো আলাদা রাখুন৤",
    "আঁচ মাঝারি করুন৤ একই হাঁড়িতে কাটা পেঁয়াজ ৫-৬ মিনিট ভাজুন, যতক্ষণ না নরম ও সোনালি হয়, তলায় লেগে থাকা বাদামি অংশ চেঁছে তুলুন৤",
    "রসুন ও তেজপাতা দিয়ে ১ মিনিট ভাজুন, যতক্ষণ না সুগন্ধ আসে৤ কাটা টমেটো দিয়ে ৪-৫ মিনিট রান্না করুন, যতক্ষণ না নরম হয়ে সসে পরিণত হয়৤",
-   "ছাগলের মাংস হাঁড়িতে ফিরিয়ে 500 ml পানি দিন৤ ফুটতে দিন, তারপর আঁচ কমিয়ে ঢেকে ১ ঘণ্টা ১৫ মিনিট মৃদু আঁচে রান্না করুন৤",
+   "ছাগলের মাংস হাঁড়িতে ফিরিয়ে 500 মিলি পানি দিন৤ ফুটতে দিন, তারপর আঁচ কমিয়ে ঢেকে ১ ঘণ্টা ১৫ মিনিট মৃদু আঁচে রান্না করুন৤",
    "প্রতি ২০ মিনিটে নাড়ুন ও হাঁড়ি শুকিয়ে গেলে গরম পানি দিন৤ ছাগলের মাংস চর্বিহীন ও শক্ত, তাই নরম হতে দীর্ঘ, ধীর রান্না দরকার৤",
    "আলু ও গাজরের খোসা ছাড়িয়ে টুকরো করুন৤ রান্নার শেষ ৩০ মিনিটে ক্যাপসিকাম (যদি থাকে) সহ হাঁড়িতে দিন, যাতে নরম হয় কিন্তু গলে না যায়৤",
    "কাঁটা দিয়ে ছিদ্র করলে ছাগলের মাংস নরম হলে ও ঝোল ঘন ও চকচকে হলে স্টু হয়েছে৤ পরিবেশনের আগে তেজপাতা তুলে ফেলুন৤",
@@ -7779,7 +8055,11 @@
    "capsicum"
   ],
   "description": "Slow-cooked goat stew with potatoes and tomato, a hearty Kalahari village dish.",
-  "description_bn": "আলু ও টমেটো দিয়ে ধীরে রান্না ছাগলের স্টু, কালাহারি গ্রামের পুষ্টিকর পদ।"
+  "description_bn": "আলু ও টমেটো দিয়ে ধীরে রান্না ছাগলের স্টু, কালাহারি গ্রামের পুষ্টিকর পদ।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "grilled-bream-botswana",
@@ -7807,15 +8087,15 @@
    "Cooking oil - 2 tablespoons"
   ],
   "ingredients_bn": [
-   "সি ব্রিম মাছ - 500 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "লেবু - ১টি (প্রায় 50 g রস)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "লবণ - ১ চা চামচ (5 g)",
-   "ক্যাপসিকাম - 150 g (ঐচ্ছিক)",
-   "কাঁচা মরিচ - ২টি (10 g) (ঐচ্ছিক)",
+   "সি ব্রিম মাছ - 500 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "লেবু - ১টি (প্রায় 50 গ্রাম রস)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "লবণ - ১ চা চামচ (5 গ্রাম)",
+   "ক্যাপসিকাম - 150 গ্রাম (ঐচ্ছিক)",
+   "কাঁচা মরিচ - ২টি (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ২ টেবিল চামচ"
   ],
   "steps_en": [
@@ -7886,7 +8166,11 @@
    "kacha-morich"
   ],
   "description": "Freshwater bream from the Okavango Delta, grilled whole with a simple tomato relish.",
-  "description_bn": "ওকাভাঙ্গো ডেল্টার মিঠা পানির ব্রিম মাছ, আস্ত গ্রিল করে সাধারণ টমেটোর রেলিশ দিয়ে পরিবেশিত।"
+  "description_bn": "ওকাভাঙ্গো ডেল্টার মিঠা পানির ব্রিম মাছ, আস্ত গ্রিল করে সাধারণ টমেটোর রেলিশ দিয়ে পরিবেশিত।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dombolo-botswana",
@@ -7912,14 +8196,14 @@
    "Warm water - 100 ml"
   ],
   "ingredients_bn": [
-   "ময়দা - 400 g",
-   "ইস্ট - ১ চা চামচ (5 g)",
-   "চিনি - ২ চা চামচ (10 g)",
-   "লবণ - ১ চা চামচ (5 g)",
-   "দুধ - 200 ml",
-   "মাখন - 30 g",
+   "ময়দা - 400 গ্রাম",
+   "ইস্ট - ১ চা চামচ (5 গ্রাম)",
+   "চিনি - ২ চা চামচ (10 গ্রাম)",
+   "লবণ - ১ চা চামচ (5 গ্রাম)",
+   "দুধ - 200 মিলি",
+   "মাখন - 30 গ্রাম",
    "ডিম - ১টি (ঐচ্ছিক)",
-   "কুসুম গরম পানি - 100 ml"
+   "কুসুম গরম পানি - 100 মিলি"
   ],
   "steps_en": [
    "Warm the milk and water together until just lukewarm, about 40 degrees C. Hot liquid kills yeast, and cold liquid will not wake it up.",
@@ -7987,7 +8271,11 @@
    "dim"
   ],
   "description": "Soft steamed bread dumplings, served to mop up rich stews at Botswana family meals.",
-  "description_bn": "নরম ভাপে রান্না রুটির ডাম্পলিং, বতসোয়ানার পারিবারিক খাবারে ঝোলের সঙ্গে পরিবেশিত।"
+  "description_bn": "নরম ভাপে রান্না রুটির ডাম্পলিং, বতসোয়ানার পারিবারিক খাবারে ঝোলের সঙ্গে পরিবেশিত।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "boerewors-botswana",
@@ -8096,7 +8384,11 @@
    "lobongo"
   ],
   "description": "Beef boerewors — spiced coiled halal beef sausage grilled over the braai, a Botswana and southern African barbecue favourite.",
-  "description_bn": "গরুর বোরেওয়ার্স — মশলাদার কুণ্ডলী হালাল গরুর সসেজ ব্রাইয়ে গ্রিল করা, বতসোয়ানা ও দক্ষিণ আফ্রিকার বারবিকিউর প্রিয় খাবার।"
+  "description_bn": "গরুর বোরেওয়ার্স — মশলাদার কুণ্ডলী হালাল গরুর সসেজ ব্রাইয়ে গ্রিল করা, বতসোয়ানা ও দক্ষিণ আফ্রিকার বারবিকিউর প্রিয় খাবার।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ditloo-botswana",
@@ -8205,7 +8497,11 @@
    "dhone-gura"
   ],
   "description": "Bambara groundnuts boiled with onion and tomato — a traditional Botswana legume dish.",
-  "description_bn": "পেঁয়াজ ও টমেটো দিয়ে সেদ্ধ বাম্বারা বাদাম — বতসোয়ানার ঐতিহ্যবাহী ডাল-জাতীয় পদ।"
+  "description_bn": "পেঁয়াজ ও টমেটো দিয়ে সেদ্ধ বাম্বারা বাদাম — বতসোয়ানার ঐতিহ্যবাহী ডাল-জাতীয় পদ।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mogodu-botswana",
@@ -8314,7 +8610,11 @@
    "dhone-gura"
   ],
   "description": "Botswana tripe stew — beef tripe slow-cooked with tomato, onion and ginger, served with pap and morogo.",
-  "description_bn": "বতসোয়ানার ভুঁড়ির তরকারি — টমেটো, পেঁয়াজ ও আদা দিয়ে ধীরে সেদ্ধ গরুর ভুঁড়ি, পাপ ও মোরোগোর সঙ্গে পরিবেশিত।"
+  "description_bn": "বতসোয়ানার ভুঁড়ির তরকারি — টমেটো, পেঁয়াজ ও আদা দিয়ে ধীরে সেদ্ধ গরুর ভুঁড়ি, পাপ ও মোরোগোর সঙ্গে পরিবেশিত।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "segwapa-botswana",
@@ -8421,7 +8721,11 @@
    "piyaj"
   ],
   "description": "Botswana dried meat — strips of beef salted and sun-dried, chewed as a snack or rehydrated into stews.",
-  "description_bn": "বতসোয়ানার শুকনো মাংস — লবণ মাখিয়ে রোদে শুকানো গরুর মাংসের ফালি, স্ন্যাক হিসেবে বা তরকারিতে ভিজিয়ে খাওয়া হয়।"
+  "description_bn": "বতসোয়ানার শুকনো মাংস — লবণ মাখিয়ে রোদে শুকানো গরুর মাংসের ফালি, স্ন্যাক হিসেবে বা তরকারিতে ভিজিয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bogobe-jwa-lerotse",
@@ -8526,7 +8830,11 @@
    "peanuts"
   ],
   "description": "Sorghum porridge cooked with lerotse melon, sweet and creamy, served at weddings.",
-  "description_bn": "লেরোৎসে তরমুজ দিয়ে রান্না জোয়ারের পোরিজ, মিষ্টি ও ক্রিমি, বিয়েতে পরিবেশন।"
+  "description_bn": "লেরোৎসে তরমুজ দিয়ে রান্না জোয়ারের পোরিজ, মিষ্টি ও ক্রিমি, বিয়েতে পরিবেশন।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "magwinya",
@@ -8581,7 +8889,7 @@
    "বাটি পরিষ্কার কাপড়ে ঢেকে গরম জায়গায় ৪৫ থেকে ৬০ মিনিট রাখুন, যতক্ষণ না ডো দ্বিগুণ ফুলে ওঠে৤ রান্নাঘর ঠান্ডা হলে বাটি গরম চুলার কাছে রাখুন, ওপরে নয়৤",
    "ডো আস্তে চেপে বাতাস বের করে ৮টি সমান ভাগে ভাগ করে প্রতিটি মসৃণ গোল বল বানান৤",
    "প্রতিটি বল হাতের তালু বা বেলনা দিয়ে প্রায় ১ সেমি পুরু করে চ্যাপ্টা করুন৤ পুরুত্ব সমান রাখুন, নইলে পাতলা জায়গা পুড়ে যাবে আর মোটা জায়গা কাঁচা থাকবে৤",
-   "গভীর ভারী হাঁড়িতে ৫ সেমি গভীর করে সূর্যমুখী তেল ঢেলে মাঝারি আঁচে ৪ মিনিট গরম করুন, প্রায় ১৭০°C পর্যন্ত৤ একটি ছোট ডো দিয়ে দেখুন: সঙ্গে সঙ্গে ভেসে উঠে বুদবুদ করলে তেল তৈরি৤ গরম তেল বিপজ্জনক, তাই শিশুদের দূরে রাখুন, হাঁড়ি অর্ধেকের বেশি ভরবেন না এবং একা ফেলে যাবেন না৤",
+   "গভীর ভারী হাঁড়িতে ৫ সেমি গভীর করে সূর্যমুখী তেল ঢেলে মাঝারি আঁচে ৪ মিনিট গরম করুন, প্রায় ১৭০°সে পর্যন্ত৤ একটি ছোট ডো দিয়ে দেখুন: সঙ্গে সঙ্গে ভেসে উঠে বুদবুদ করলে তেল তৈরি৤ গরম তেল বিপজ্জনক, তাই শিশুদের দূরে রাখুন, হাঁড়ি অর্ধেকের বেশি ভরবেন না এবং একা ফেলে যাবেন না৤",
    "ছিদ্রযুক্ত চামচে একবারে ৪ থেকে ৫টি ডোর বল তেলে ছাড়ুন, একে অপরের থেকে দূরে রেখে৤ একবার উল্টে ৩ থেকে ৪ মিনিট ভাজুন, যতক্ষণ না সব দিকে গাঢ় সোনালি হয়৤",
    "ছিদ্রযুক্ত চামচে তুলে কাগজের তোয়ালের ওপর তেল ঝরান৤ ভেতরটা নরম ও পুরোপুরি সেদ্ধ হওয়া চাই, ভেজা কাঁচা ডো থাকবে না; বাইরে বেশি তাড়াতাড়ি বাদামি হলে আঁচ কমিয়ে দিন৤",
    "গরম রুটির ওপরে ইচ্ছা হলে হালকা মাখন বা তেল লাগিয়ে পরিষ্কার কাপড়ে মুড়িয়ে রাখুন, যাতে নরম থাকে৤",
@@ -8630,7 +8938,11 @@
    "coconut"
   ],
   "description": "Fat cakes — balls of yeasted dough deep-fried golden, Botswana's best-loved street food.",
-  "description_bn": "ফ্যাট কেক — ইস্টের ডো গোল করে সোনালি ভাজা, বতসোয়ানার প্রিয় স্ট্রিট ফুড।"
+  "description_bn": "ফ্যাট কেক — ইস্টের ডো গোল করে সোনালি ভাজা, বতসোয়ানার প্রিয় স্ট্রিট ফুড।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "serobe",
@@ -8682,7 +8994,7 @@
    "Serve the Serobe hot in bowls with rice, ugali or flatbread. Store leftovers in a covered container in the fridge and eat within 2 days; reheat until steaming hot all the way through."
   ],
   "steps_bn": [
-   "হাত ধুয়ে সব সবজি ধুয়ে নিন৤ Onion ও পেঁয়াজ তালিকা অনুযায়ী কেটে ছোট বাটিতে সাজিয়ে রাখুন, যাতে রান্নার সময় হাতের কাছে পান৤",
+   "হাত ধুয়ে সব সবজি ধুয়ে নিন৤ পেঁয়াজ ও পেঁয়াজ তালিকা অনুযায়ী কেটে ছোট বাটিতে সাজিয়ে রাখুন, যাতে রান্নার সময় হাতের কাছে পান৤",
    "বড় ভারী হাঁড়িতে ৩ টেবিল চামচ তেল মাঝারি আঁচে ২ মিনিট গরম করুন, যতক্ষণ না তেল চকচক করে ওঠে কিন্তু ধোঁয়া না ওঠে৤ গরম তেল ছিটতে পারে, তাই মুখ ও হাত দূরে রাখুন এবং তেল দেওয়ার আগে হাঁড়ি শুকনো রাখুন৤",
    "কুচি করা পেঁয়াজ দিয়ে মাঝারি আঁচে ৫ মিনিট নাড়তে নাড়তে ভাজুন, যতক্ষণ না নরম, মিষ্টি গন্ধ ও হালকা সোনালি হয়৤ বেশি পুড়ে গাঢ় বাদামি হতে দেবেন না, তাহলে তরকারি তেতো হবে৤",
    "রসুন, আদা ও মরিচ (ব্যবহার করলে) দিয়ে আরও ১ মিনিট ভাজুন, যতক্ষণ না সুগন্ধ ছড়ায়৤ এই অল্প ভাজায় মসলার গন্ধ জাগে; পোড়া রসুনের গন্ধ পেলে আঁচ কমিয়ে দিন৤",
@@ -8737,7 +9049,11 @@
    "black-pepper"
   ],
   "description": "Slow-cooked tripe and intestines, chopped fine and simmered until tender — a celebration dish.",
-  "description_bn": "ধীরে রান্না ভুঁড়ি ও নাড়ি, কুচি করে নরম হওয়া পর্যন্ত সেদ্ধ — উৎসবের খাবার।"
+  "description_bn": "ধীরে রান্না ভুঁড়ি ও নাড়ি, কুচি করে নরম হওয়া পর্যন্ত সেদ্ধ — উৎসবের খাবার।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dikgobe",
@@ -8844,7 +9160,11 @@
    "sorghum"
   ],
   "description": "Samp cooked slowly with beans into a thick, filling one-pot dish for gatherings.",
-  "description_bn": "ভাঙা ভুট্টা ডালের সঙ্গে ধীরে রান্না ঘন পেটভরা খাবার, জমায়েতে পরিবেশন।"
+  "description_bn": "ভাঙা ভুট্টা ডালের সঙ্গে ধীরে রান্না ঘন পেটভরা খাবার, জমায়েতে পরিবেশন।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "morogo",
@@ -8894,15 +9214,15 @@
    "Serve the Morogo hot in bowls with rice, ugali or flatbread. Store leftovers in a covered container in the fridge and eat within 2 days; reheat until steaming hot all the way through."
   ],
   "steps_bn": [
-   "হাত ধুয়ে সব সবজি ধুয়ে নিন৤ Tomato ও পেঁয়াজ তালিকা অনুযায়ী কেটে ছোট বাটিতে সাজিয়ে রাখুন, যাতে রান্নার সময় হাতের কাছে পান৤",
+   "হাত ধুয়ে সব সবজি ধুয়ে নিন৤ টমেটো ও পেঁয়াজ তালিকা অনুযায়ী কেটে ছোট বাটিতে সাজিয়ে রাখুন, যাতে রান্নার সময় হাতের কাছে পান৤",
    "বড় ভারী হাঁড়িতে ৩ টেবিল চামচ তেল মাঝারি আঁচে ২ মিনিট গরম করুন, যতক্ষণ না তেল চকচক করে ওঠে কিন্তু ধোঁয়া না ওঠে৤ গরম তেল ছিটতে পারে, তাই মুখ ও হাত দূরে রাখুন এবং তেল দেওয়ার আগে হাঁড়ি শুকনো রাখুন৤",
    "কুচি করা পেঁয়াজ দিয়ে মাঝারি আঁচে ৫ মিনিট নাড়তে নাড়তে ভাজুন, যতক্ষণ না নরম, মিষ্টি গন্ধ ও হালকা সোনালি হয়৤ বেশি পুড়ে গাঢ় বাদামি হতে দেবেন না, তাহলে তরকারি তেতো হবে৤",
    "রসুন, আদা ও মরিচ (ব্যবহার করলে) দিয়ে আরও ১ মিনিট ভাজুন, যতক্ষণ না সুগন্ধ ছড়ায়৤ এই অল্প ভাজায় মসলার গন্ধ জাগে; পোড়া রসুনের গন্ধ পেলে আঁচ কমিয়ে দিন৤",
    "কুচি করা টমেটো দিয়ে ৫ মিনিট রান্না করুন, চামচ দিয়ে চেপে নরম করে ঘন সস বানান৤ কিনারা দিয়ে তেল ছাড়তে শুরু করলে বুঝবেন ঠিক হয়েছে৤",
-   "Spinach দিয়ে ভালো করে নাড়ুন, যাতে প্রতিটি টুকরো টমেটোর মিশ্রণে মাখা হয়৤ ১ চা চামচ লবণ দিয়ে ৩ মিনিট রান্না করুন, টুকরোগুলো উল্টেপাল্টে দিন যাতে লেগে না যায়৤",
+   "পালং শাক দিয়ে ভালো করে নাড়ুন, যাতে প্রতিটি টুকরো টমেটোর মিশ্রণে মাখা হয়৤ ১ চা চামচ লবণ দিয়ে ৩ মিনিট রান্না করুন, টুকরোগুলো উল্টেপাল্টে দিন যাতে লেগে না যায়৤",
    "২ কাপ গরম পানি (প্রায় ৫০০ মিলি) ঢেলে নেড়ে বেশি আঁচে ফুটতে দিন৤ এখন হাঁড়ির তলা চেঁছে নিলে ভাজা স্বাদের অংশগুলো উঠে আসবে৤",
    "আঁচ কমিয়ে ঢাকনা একটু খোলা রেখে ২৫ থেকে ৩০ মিনিট অল্প আঁচে রান্না করুন৤ সস ধীরে ধীরে ফুটবে ও ঘন হবে; প্রতি ১০ মিনিটে নাড়ুন, যাতে তলায় না লাগে৤",
-   "Spinach দেখে নিন: পুরোপুরি নরম ও সেদ্ধ হওয়া চাই, মাংসে কোনো কাঁচা গোলাপি রং বা মাছে কাঁচা গন্ধ থাকবে না৤ শক্ত থাকলে আরও ১০ মিনিট রান্না করুন৤",
+   "পালং শাক দেখে নিন: পুরোপুরি নরম ও সেদ্ধ হওয়া চাই, মাংসে কোনো কাঁচা গোলাপি রং বা মাছে কাঁচা গন্ধ থাকবে না৤ শক্ত থাকলে আরও ১০ মিনিট রান্না করুন৤",
    "সস চেখে লবণ ও ঝাল ঠিক করুন৤ বেশি ঘন হলে একটু পানি দিন, বেশি পাতলা হলে ঢাকনা খুলে ৫ মিনিট রান্না করুন৤",
    "আঁচ বন্ধ করে ঢেকে ৫ মিনিট রেখে দিন৤ এতে স্বাদ বসে যায় এবং সস আরেকটু ঘন হয়৤",
    "Morogo গরম গরম বাটিতে ভাত, উগালি বা রুটির সঙ্গে পরিবেশন করুন৤ বেঁচে যাওয়া খাবার ঢাকা পাত্রে ফ্রিজে রাখুন এবং ২ দিনের মধ্যে খান; গরম করার সময় ভেতর পর্যন্ত ধোঁয়া ওঠা গরম করুন৤"
@@ -8948,7 +9268,11 @@
    "kacha-morich"
   ],
   "description": "Wild and garden leafy greens cooked down with onion, tomato and groundnuts, the standard relish with bogobe.",
-  "description_bn": "বুনো ও বাগানের শাক পেঁয়াজ, টমেটো ও বাদাম দিয়ে রান্না, বোগোবের সঙ্গে পরিবেশিত হয়।"
+  "description_bn": "বুনো ও বাগানের শাক পেঁয়াজ, টমেটো ও বাদাম দিয়ে রান্না, বোগোবের সঙ্গে পরিবেশিত হয়।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bogobe",
@@ -9051,7 +9375,11 @@
    "banana"
   ],
   "description": "Creamy sorghum porridge, eaten sweet with milk or with savoury relish.",
-  "description_bn": "ক্রিমি জোয়ারের পায়েস, দুধ দিয়ে মিষ্টি বা ঝাল তরকারির সাথে খাওয়া হয়।"
+  "description_bn": "ক্রিমি জোয়ারের পায়েস, দুধ দিয়ে মিষ্টি বা ঝাল তরকারির সাথে খাওয়া হয়।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "phaletshe",
@@ -9114,7 +9442,7 @@
    "শাক ৬-৮ মিনিট ঘন ঘন নেড়ে রান্না করুন, যতক্ষণ না নরম, গাঢ় সবুজ ও সেদ্ধ হয়৤ এক চিমটি লবণ ও লেবুর রস দিলে দিন৤",
    "পোরিজ ও শাক দুটোই চেখে লবণ ঠিক করুন৤ পোরিজে লবণ হালকা থাকবে — শাকই মূল স্বাদ দেবে৤",
    "আঁচ বন্ধ করে পোরিজ ৩-৪ মিনিট রেখে দিন৤ আকৃতি দেওয়ার আগে হাত বা চামচ ঠান্ডা পানিতে ভিজিয়ে নিন, যাতে না লাগে৤",
-   "গরম Phaletshe with Morogo প্লেটে সুন্দর ঢিবি করে তুলে পাশে শাক দিন৤ মোরোগো শাক সহ গরম গরম পরিবেশন করুন, হাত বা চামচ দিয়ে গরম অবস্থায় খান৤"
+   "গরম Phaletshe সাথে Morogo প্লেটে সুন্দর ঢিবি করে তুলে পাশে শাক দিন৤ মোরোগো শাক সহ গরম গরম পরিবেশন করুন, হাত বা চামচ দিয়ে গরম অবস্থায় খান৤"
   ],
   "photos": [],
   "video_url": "",
@@ -9159,7 +9487,11 @@
    "roshun"
   ],
   "description": "Botswana's maize porridge with wild spinach — the everyday plate of the country.",
-  "description_bn": "বতসোয়ানার ভুট্টার পিঠা-ভাত বুনো পালং শাক দিয়ে — দেশের প্রতিদিনের খাবার।"
+  "description_bn": "বতসোয়ানার ভুট্টার পিঠা-ভাত বুনো পালং শাক দিয়ে — দেশের প্রতিদিনের খাবার।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "seswaa",
@@ -9269,7 +9601,11 @@
    "capsicum"
   ],
   "description": "Botswana's national dish — beef cooked soft and pounded, eaten with pap.",
-  "description_bn": "বতসোয়ানার জাতীয় খাবার — নরম করে রান্না করে থেঁতলানো গরুর মাংস, পাপের সাথে খাওয়া হয়।"
+  "description_bn": "বতসোয়ানার জাতীয় খাবার — নরম করে রান্না করে থেঁতলানো গরুর মাংস, পাপের সাথে খাওয়া হয়।",
+  "cuisines": [
+   "Botswana"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "phane-botswana",
@@ -9305,17 +9641,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Tomato, Onion and Peanuts (China Badam) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and Pink Salt and stir until fragrant.",
-   "Add Tomato and Peanuts (China Badam) and stir to mix everything together.",
+   "Add Tomato and Peanuts and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Capsicum near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "টমেটো, পেঁয়াজ ও চিনা বাদাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ ও পিংক সল্ট দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "টমেটো ও চিনা বাদাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9327,7 +9663,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 291.5,
    "protein": 12.5,
@@ -9369,7 +9705,10 @@
   "description": "Phane — mopane worms fried with tomato, onion and peanuts, a protein-rich Botswana favourite eaten with pap.",
   "description_bn": "ফানে — টমেটো, পেঁয়াজ ও বাদাম দিয়ে ভাজা মোপানে পোকা, পাপের সঙ্গে খাওয়া বতসোয়ানার প্রোটিনসমৃদ্ধ প্রিয় খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-bean-soup",
@@ -9409,10 +9748,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Black Beans (Cooked), Onion, Tomato, Celery and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Black Beans, Onion, Tomato, Celery and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Black Beans (Cooked), Tomato, Celery and Capsicum and stir to mix everything together.",
+   "Add Black Beans, Tomato, Celery and Capsicum and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Lime, Green Chilli and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -9431,7 +9770,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 407.2,
    "protein": 23.5,
@@ -9475,7 +9814,10 @@
   "description": "Hearty bean soup with tomato, celery and pepper.",
   "description_bn": "টমেটো, সেলারি ও মরিচ দিয়ে তৈরি সমৃদ্ধ শিমের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-lentil-soup",
@@ -9537,7 +9879,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 708.2,
    "protein": 43.3,
@@ -9581,7 +9923,10 @@
   "description": "Bright lentil soup with tomato, carrot and celery.",
   "description_bn": "টমেটো, গাজর ও সেলারি দিয়ে তৈরি উজ্জ্বল মসুরের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-chickpea-soup",
@@ -9621,10 +9966,10 @@
    "পাপরিকা"
   ],
   "steps_en": [
-   "Wash and prepare Chhola, Onion, Tomato and Celery — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chickpeas, Onion, Tomato and Celery — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and Black Pepper and stir until fragrant.",
-   "Add Chhola, Tomato and Celery and stir to mix everything together.",
+   "Add Chickpeas, Tomato and Celery and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Lime, Capsicum and Paprika near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -9643,7 +9988,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 699.3,
    "protein": 35.1,
@@ -9687,7 +10032,10 @@
   "description": "Bright chickpea soup with tomato, celery and herbs.",
   "description_bn": "টমেটো, সেলারি ও ভেষজ দিয়ে তৈরি উজ্জ্বল ছোলার ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-rice-soup",
@@ -9727,10 +10075,10 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Chicken, Onion, Carrot and Celery — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Chicken, Onion, Carrot and Celery — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Basmati Rice (General), Chicken, Carrot and Celery and stir to mix everything together.",
+   "Add Basmati Rice, Chicken, Carrot and Celery and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Tomato, Lime and Black Pepper near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -9749,7 +10097,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1200.2,
    "protein": 81.0,
@@ -9793,7 +10141,10 @@
   "description": "Comforting rice soup with chicken, carrot and celery.",
   "description_bn": "মুরগি, গাজর ও সেলারি দিয়ে তৈরি সান্ত্বনাদায়ক ভাতের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-cabbage-soup",
@@ -9855,7 +10206,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 217.7,
    "protein": 8.3,
@@ -9899,7 +10250,10 @@
   "description": "Light cabbage soup with tomato, celery and herbs.",
   "description_bn": "টমেটো, সেলারি ও ভেষজ দিয়ে তৈরি হালকা বাঁধাকপির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-carrot-soup",
@@ -9961,7 +10315,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 435.7,
    "protein": 9.4,
@@ -10005,7 +10359,10 @@
   "description": "Silky carrot soup with potato, cream and herbs.",
   "description_bn": "আলু, ক্রিম ও ভেষজ দিয়ে তৈরি মসৃণ গাজরের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-potato-soup",
@@ -10067,7 +10424,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 435.7,
    "protein": 9.4,
@@ -10111,7 +10468,10 @@
   "description": "Simple hearty potato soup with carrot, celery and herbs.",
   "description_bn": "গাজর, সেলারি ও ভেষজ দিয়ে তৈরি সরল সমৃদ্ধ আলুর ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-tomato-soup",
@@ -10173,7 +10533,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 313.9,
    "protein": 7.3,
@@ -10217,7 +10577,10 @@
   "description": "Smooth tomato soup with onion, celery and lime.",
   "description_bn": "পেঁয়াজ, সেলারি ও লেবু দিয়ে তৈরি মসৃণ টমেটোর ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-okra-soup",
@@ -10279,7 +10642,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 526.2,
    "protein": 10.7,
@@ -10323,7 +10686,10 @@
   "description": "Southern African okra soup with tomato, celery and herbs.",
   "description_bn": "টমেটো, সেলারি ও ভেষজ দিয়ে তৈরি দক্ষিণ আফ্রিকার ঢেঁড়সের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-sweet-potato-salad",
@@ -10381,7 +10747,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 419.7,
    "protein": 6.8,
@@ -10424,7 +10790,10 @@
   "description": "Roast sweet potato salad with onion, herbs and lime.",
   "description_bn": "পেঁয়াজ, ভেষজ ও লেবু দিয়ে তৈরি রোস্ট মিষ্টি আলুর সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-shrimp-curry",
@@ -10488,7 +10857,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 317.7,
    "protein": 42.5,
@@ -10533,7 +10902,10 @@
   "description": "Shrimp curry simmered with onion, tomato and ginger.",
   "description_bn": "পেঁয়াজ, টমেটো ও আদা দিয়ে রান্না চিংড়ির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-eggplant-curry",
@@ -10575,11 +10947,11 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Turmeric, Cumin and Coriander Leaves and stir until fragrant.",
-   "Add Eggplant (Brinjal) and Tomato and stir to mix everything together.",
-   "Cover and cook on low heat until the Eggplant (Brinjal) is tender and the flavours have come together.",
+   "Add Eggplant and Tomato and stir to mix everything together.",
+   "Cover and cook on low heat until the Eggplant is tender and the flavours have come together.",
    "Stir in Capsicum, Lemon and Black Pepper near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
@@ -10597,7 +10969,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 206.7,
    "protein": 8.0,
@@ -10642,7 +11014,10 @@
   "description": "Eggplant curry simmered with onion, tomato and ginger.",
   "description_bn": "পেঁয়াজ, টমেটো ও আদা দিয়ে রান্না বেগুনের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-okra-curry",
@@ -10706,7 +11081,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 202.2,
    "protein": 8.4,
@@ -10751,7 +11126,10 @@
   "description": "Okra curry simmered with onion, tomato and ginger.",
   "description_bn": "পেঁয়াজ, টমেটো ও আদা দিয়ে রান্না ঢেঁড়সের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-potato-curry",
@@ -10815,7 +11193,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 284.7,
    "protein": 9.5,
@@ -10860,7 +11238,10 @@
   "description": "Potato curry simmered with onion, tomato and ginger.",
   "description_bn": "পেঁয়াজ, টমেটো ও আদা দিয়ে রান্না আলুর ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-mango-chicken",
@@ -10922,7 +11303,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 540.4,
    "protein": 67.7,
@@ -10966,7 +11347,10 @@
   "description": "Chicken simmered with ripe mango, pepper and ginger.",
   "description_bn": "পাকা আম, মরিচ ও আদা দিয়ে রান্না মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-pineapple-chicken",
@@ -11028,7 +11412,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 500.4,
    "protein": 67.0,
@@ -11072,7 +11456,10 @@
   "description": "Chicken cooked with sweet pineapple, pepper and ginger.",
   "description_bn": "মিষ্টি আনারস, মরিচ ও আদা দিয়ে রান্না মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-coconut-fish",
@@ -11134,7 +11521,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 954.4,
    "protein": 61.9,
@@ -11178,7 +11565,10 @@
   "description": "Tilapia in a creamy coconut sauce with sweet pepper.",
   "description_bn": "মিষ্টি মরিচসহ মোলায়েম নারকেলের সসে রান্না তেলাপিয়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-onion-soup",
@@ -11218,17 +11608,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Onion, Egg, Moida (Refined Flour) and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Milk and Parmesan in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Egg, Moida (Refined Flour) and Milk and stir to mix everything together.",
+   "Add Egg, Refined Flour and Milk and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Parmesan and Lemon near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "পেঁয়াজ, ডিম, ময়দা ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, দুধ ও পারমেজান পনির গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ডিম, ময়দা ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11240,7 +11630,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1560.6,
    "protein": 78.2,
@@ -11284,7 +11674,10 @@
   "description": "Silky onion soup thickened with egg and a light roux.",
   "description_bn": "ডিম ও হালকা রু দিয়ে ঘন করা মোলায়েম পেঁয়াজের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-leek-soup",
@@ -11324,7 +11717,7 @@
    "পারমেজান পনির"
   ],
   "steps_en": [
-   "Wash and prepare Leek, Onion, Potato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Leek, Onion and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Cream and Parmesan in a large pot over medium heat.",
    "Add Leek, Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Potato and Cream and stir to mix everything together.",
@@ -11334,7 +11727,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "লিক, পেঁয়াজ, আলু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লিক, পেঁয়াজ ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, ক্রিম ও পারমেজান পনির গরম করুন।",
    "লিক, পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11346,7 +11739,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 963.1,
    "protein": 47.3,
@@ -11390,7 +11783,10 @@
   "description": "Gentle leek soup with potato, butter and cream.",
   "description_bn": "আলু, মাখন ও ক্রিম দিয়ে হালকা লিকের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-zucchini-soup",
@@ -11430,7 +11826,7 @@
    "পারমেজান পনির"
   ],
   "steps_en": [
-   "Wash and prepare Zucchini, Onion, Potato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Zucchini, Onion and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Cream and Parmesan in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Zucchini, Potato and Cream and stir to mix everything together.",
@@ -11440,7 +11836,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "জুকিনি, পেঁয়াজ, আলু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "জুকিনি, পেঁয়াজ ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, ক্রিম ও পারমেজান পনির গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "জুকিনি, আলু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11452,7 +11848,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 927.6,
    "protein": 47.6,
@@ -11496,7 +11892,10 @@
   "description": "Smooth zucchini soup with potato, butter and cream.",
   "description_bn": "আলু, মাখন ও ক্রিম দিয়ে মোলায়েম জুকিনির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-seswaa-rice",
@@ -11558,7 +11957,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1487.3,
    "protein": 71.2,
@@ -11602,7 +12001,10 @@
   "description": "Shredded beef stew served with rice, tomato and pepper.",
   "description_bn": "টমেটো ও ক্যাপসিকাম দিয়ে ভাতের সঙ্গে পরিবেশিত ছেঁড়া গরুর মাংসের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-chicken-pap",
@@ -11642,7 +12044,7 @@
    "পাম তেল"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Cornmeal, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Coriander Leaves and stir until fragrant.",
    "Add Chicken, Cornmeal, Tomato and Capsicum and stir to mix everything together.",
@@ -11652,7 +12054,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, ভুট্টার গুঁড়া, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, ভুট্টার গুঁড়া, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11664,7 +12066,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 949.3,
    "protein": 75.1,
@@ -11708,7 +12110,10 @@
   "description": "Chicken stew served with soft maize pap, tomato and pepper.",
   "description_bn": "টমেটো ও ক্যাপসিকাম দিয়ে নরম ভুট্টার পাপের সঙ্গে পরিবেশিত মুরগির স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-beef-pap",
@@ -11748,7 +12153,7 @@
    "পাম তেল"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Cornmeal, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Coriander Leaves and stir until fragrant.",
    "Add Beef, Cornmeal, Tomato and Capsicum and stir to mix everything together.",
@@ -11758,7 +12163,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, ভুট্টার গুঁড়া, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর মাংস, ভুট্টার গুঁড়া, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11770,7 +12175,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1119.3,
    "protein": 65.1,
@@ -11814,7 +12219,10 @@
   "description": "Beef stew served with soft maize pap, tomato and pepper.",
   "description_bn": "টমেটো ও ক্যাপসিকাম দিয়ে নরম ভুট্টার পাপের সঙ্গে পরিবেশিত গরুর স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-goat-pap",
@@ -11854,7 +12262,7 @@
    "পাম তেল"
   ],
   "steps_en": [
-   "Wash and prepare Mutton, Cornmeal, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mutton, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Coriander Leaves and stir until fragrant.",
    "Add Mutton, Cornmeal, Tomato and Capsicum and stir to mix everything together.",
@@ -11864,7 +12272,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "খাসির মাংস, ভুট্টার গুঁড়া, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "খাসির মাংস, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "খাসির মাংস, ভুট্টার গুঁড়া, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11876,7 +12284,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1207.3,
    "protein": 63.1,
@@ -11920,7 +12328,10 @@
   "description": "Goat stew served with soft maize pap, tomato and pepper.",
   "description_bn": "টমেটো ও ক্যাপসিকাম দিয়ে নরম ভুট্টার পাপের সঙ্গে পরিবেশিত ছাগলের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-spinach-beans",
@@ -11960,10 +12371,10 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Spinach, Rajma, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Spinach, Kidney Beans, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Coriander Leaves and stir until fragrant.",
-   "Add Spinach, Rajma and Tomato and stir to mix everything together.",
+   "Add Spinach, Kidney Beans and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Capsicum near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -11982,7 +12393,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 779.8,
    "protein": 43.3,
@@ -12026,7 +12437,10 @@
   "description": "Spinach and kidney beans stewed with tomato and palm oil.",
   "description_bn": "টমেটো ও পাম তেল দিয়ে রান্না করা পালং শাক ও রাজমা শিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-cabbage-beans",
@@ -12066,10 +12480,10 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Cabbage, Rajma, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cabbage, Kidney Beans, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Sunflower Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Coriander Leaves and stir until fragrant.",
-   "Add Cabbage, Rajma and Tomato and stir to mix everything together.",
+   "Add Cabbage, Kidney Beans and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Capsicum near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -12088,7 +12502,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 838.5,
    "protein": 42.3,
@@ -12132,7 +12546,10 @@
   "description": "Cabbage and kidney beans stewed with tomato.",
   "description_bn": "টমেটো দিয়ে রান্না করা বাঁধাকপি ও রাজমা শিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-maize-pumpkin",
@@ -12172,7 +12589,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Pumpkin, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Sunflower Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Coriander Leaves and stir until fragrant.",
    "Add Cornmeal, Pumpkin and Tomato and stir to mix everything together.",
@@ -12182,7 +12599,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, কুমড়া, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে সূর্যমুখী তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভুট্টার গুঁড়া, কুমড়া ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12194,7 +12611,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 689.5,
    "protein": 14.1,
@@ -12238,7 +12655,10 @@
   "description": "Maize meal with pumpkin, tomato and onion.",
   "description_bn": "কুমড়া, টমেটো ও পেঁয়াজ দিয়ে তৈরি ভুট্টার খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-sweet-potato-leaves-peanuts",
@@ -12278,17 +12698,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Sweet Potato Leaves, Peanuts (China Badam), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sweet Potato Leaves, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Coriander Leaves and stir until fragrant.",
-   "Add Sweet Potato Leaves, Peanuts (China Badam) and Tomato and stir to mix everything together.",
+   "Add Sweet Potato Leaves, Peanuts and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Capsicum near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মিষ্টি আলুর পাতা, চিনা বাদাম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মিষ্টি আলুর পাতা, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মিষ্টি আলুর পাতা, চিনা বাদাম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12300,7 +12720,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 462.4,
    "protein": 16.7,
@@ -12344,7 +12764,10 @@
   "description": "Sweet potato leaves cooked with ground peanuts and tomato.",
   "description_bn": "চিনাবাদাম ও টমেটো দিয়ে রান্না করা মিষ্টি আলুর পাতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-cassava-leaf-stew",
@@ -12384,17 +12807,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Cassava Leaves, Peanuts (China Badam), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cassava Leaves, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Coriander Leaves and stir until fragrant.",
-   "Add Cassava Leaves, Peanuts (China Badam) and Tomato and stir to mix everything together.",
+   "Add Cassava Leaves, Peanuts and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and the stew has thickened a little.",
    "Stir in Lemon and Capsicum near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কাসাভার পাতা, চিনা বাদাম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাসাভার পাতা, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কাসাভার পাতা, চিনা বাদাম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12406,7 +12829,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 464.4,
    "protein": 18.7,
@@ -12450,7 +12873,10 @@
   "description": "Cassava leaves cooked with ground peanuts and tomato.",
   "description_bn": "চিনাবাদাম ও টমেটো দিয়ে রান্না করা কাসাভার পাতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-mango-cake",
@@ -12490,9 +12916,9 @@
    "লেবু"
   ],
   "steps_en": [
-   "Measure out Mango, Moida (Refined Flour), Sugar, Egg, Baking Powder, Vanilla Bean and Lime so everything is ready before you start.",
+   "Measure out Mango, Refined Flour, Sugar, Egg, Baking Powder, Vanilla Bean and Lime so everything is ready before you start.",
    "Melt Butter and mix into the bowl.",
-   "Mix Mango, Moida (Refined Flour), Sugar, Egg, Baking Powder, Vanilla Bean and Lime together in a large bowl until well combined.",
+   "Mix Mango, Refined Flour, Sugar, Egg, Baking Powder, Vanilla Bean and Lime together in a large bowl until well combined.",
    "Fold in Coconut and Lemon.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -12510,7 +12936,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1519.8,
    "protein": 39.1,
@@ -12554,7 +12980,10 @@
   "description": "Soft mango cake with vanilla and lime.",
   "description_bn": "ভ্যানিলা ও লেবু দিয়ে তৈরি নরম আমের কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "ostrich-stew-botswana",
@@ -12614,7 +13043,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 616.7,
    "protein": 40.8,
@@ -12657,7 +13086,10 @@
   "description": "Slow-braised ostrich meat in a rich tomato and onion stew.",
   "description_bn": "টমেটো ও পেঁয়াজের ঘন ঝোলে ধীরে রান্না করা উটপাখির মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "kudu-stew-botswana",
@@ -12695,10 +13127,10 @@
    "গাজর"
   ],
   "steps_en": [
-   "Wash and prepare Venison (Deer), Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Venison, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Bay Leaf and Black Pepper and stir until fragrant.",
-   "Add Venison (Deer) and Tomato and stir to mix everything together.",
+   "Add Venison and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and the stew has thickened a little.",
    "Stir in Potato and Carrot near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12717,7 +13149,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 498.1,
    "protein": 53.1,
@@ -12760,7 +13192,10 @@
   "description": "Hearty stew of kudu game meat simmered with onion, tomato and bay leaf.",
   "description_bn": "পেঁয়াজ, টমেটো ও তেজপাতার সঙ্গে ধীরে রান্না করা কুদু হরিণের মাংসের স্ট্যু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "chicken-peanut-stew-botswana",
@@ -12798,17 +13233,17 @@
    "ঢেঁড়স"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Peanuts (China Badam), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Scotch Bonnet and stir until fragrant.",
-   "Add Chicken, Peanuts (China Badam) and Tomato and stir to mix everything together.",
+   "Add Chicken, Peanuts and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and the stew has thickened a little.",
    "Stir in Potato and Okra near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, চিনা বাদাম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর স্কচ বনেট দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, চিনা বাদাম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12820,7 +13255,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 731.5,
    "protein": 77.6,
@@ -12863,7 +13298,10 @@
   "description": "Chicken simmered in a creamy groundnut sauce with tomato, ginger and chilli.",
   "description_bn": "টমেটো, আদা ও মরিচের সঙ্গে ঘন বাদামের ঝোলে রান্না করা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "bogobe-jwa-dinawa-botswana",
@@ -12897,17 +13335,17 @@
    "চিনা বাদাম"
   ],
   "steps_en": [
-   "Get Sorghum Flour, Cowpea and Water ready before you start.",
+   "Wash and prepare Cowpea — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Butter in a large pot over medium heat.",
-   "Add Lobon Mota (Coarse Salt) and stir until fragrant.",
+   "Add Coarse Salt and stir until fragrant.",
    "Add Sorghum Flour, Cowpea, Water and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Peanuts (China Badam) near the end so it stays fresh.",
+   "Stir in Peanuts near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "জোয়ারের আটা, কাউপি শিম ও পানি প্রস্তুত রাখুন।",
+   "কাউপি শিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "মোটা লবণ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "জোয়ারের আটা, কাউপি শিম, পানি ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12919,7 +13357,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1202.6,
    "protein": 55.8,
@@ -12960,7 +13398,10 @@
   "description": "Sorghum porridge cooked with cowpeas, served soft with milk and butter.",
   "description_bn": "গরুর মটর দিয়ে রান্না করা জোয়ারের দানা, দুধ ও মাখন দিয়ে নরম করে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "mabele-pudding-botswana",
@@ -12994,7 +13435,7 @@
    "দারুচিনি"
   ],
   "steps_en": [
-   "Wash and prepare Sorghum Flour, Sugar, Egg and Vanilla Bean.",
+   "Wash and prepare Egg.",
    "Heat Milk and Butter in a pan over medium heat.",
    "Add Sorghum Flour, Sugar, Egg, Vanilla Bean and Milk and cook gently, stirring often.",
    "Keep cooking gently until thickened and set.",
@@ -13003,7 +13444,7 @@
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "জোয়ারের আটা, চিনি, ডিম ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন।",
+   "ডিম ধুয়ে প্রস্তুত করুন।",
    "কড়াইয়ে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "জোয়ারের আটা, চিনি, ডিম, ভ্যানিলা বিন ও দুধ দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
    "ঘন ও জমাট বাঁধা পর্যন্ত হালকা আঁচে রান্না করতে থাকুন।",
@@ -13014,7 +13455,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 741.6,
    "protein": 25.9,
@@ -13055,7 +13496,10 @@
   "description": "Sweet baked sorghum pudding with milk, egg and vanilla.",
   "description_bn": "দুধ, ডিম ও ভ্যানিলা দিয়ে বেক করা মিষ্টি জোয়ারের পুডিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "maize-pudding-botswana",
@@ -13091,16 +13535,16 @@
    "কিশমিশ"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Sugar, Egg and Vanilla Bean.",
+   "Wash and prepare Egg.",
    "Heat Milk and Butter in a pan over medium heat.",
    "Add Cornmeal, Sugar, Egg, Vanilla Bean and Milk and cook gently, stirring often.",
    "Keep cooking gently until thickened and set.",
-   "Stir in Cinnamon and Kishmish (Raisins) near the end so they stay fresh.",
+   "Stir in Cinnamon and Raisins near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, চিনি, ডিম ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন।",
+   "ডিম ধুয়ে প্রস্তুত করুন।",
    "কড়াইয়ে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "ভুট্টার গুঁড়া, চিনি, ডিম, ভ্যানিলা বিন ও দুধ দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
    "ঘন ও জমাট বাঁধা পর্যন্ত হালকা আঁচে রান্না করতে থাকুন।",
@@ -13111,7 +13555,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 803.4,
    "protein": 25.1,
@@ -13153,7 +13597,10 @@
   "description": "Golden maize meal pudding baked with milk, egg and sugar.",
   "description_bn": "দুধ, ডিম ও চিনি দিয়ে বেক করা সোনালি ভুট্টার পুডিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "pumpkin-fritters-botswana",
@@ -13189,16 +13636,16 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Wash and prepare Pumpkin, Moida (Refined Flour), Egg, Sugar and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Sunflower Oil in a pan over medium heat.",
-   "Add Pumpkin, Moida (Refined Flour), Egg, Sugar and Baking Powder in a single layer and fry until golden on one side.",
+   "Add Pumpkin, Refined Flour, Egg, Sugar and Baking Powder in a single layer and fry until golden on one side.",
    "Turn them over and fry the other side until golden and cooked through.",
    "Stir in Cinnamon and Vanilla Bean near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কুমড়া, ময়দা, ডিম, চিনি ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "কড়াইয়ে মাঝারি আঁচে সূর্যমুখী তেল গরম করুন।",
    "কুমড়া, ময়দা, ডিম, চিনি ও বেকিং পাউডার এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
    "উল্টে অন্য দিকটাও সোনালি ও ভালোভাবে ভাজা হওয়া পর্যন্ত ভাজুন।",
@@ -13209,7 +13656,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1146.5,
    "protein": 34.7,
@@ -13251,7 +13698,10 @@
   "description": "Crisp sweet pumpkin fritters fried golden and dusted with sugar.",
   "description_bn": "চিনি ছিটিয়ে সোনালি করে ভাজা মুচমুচে মিষ্টি কুমড়ার পাকোড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "sweet-potato-fritters-botswana",
@@ -13287,16 +13737,16 @@
    "জায়ফল"
   ],
   "steps_en": [
-   "Wash and prepare Sweet Potato, Moida (Refined Flour), Egg, Sugar and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sweet Potato and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Sunflower Oil in a pan over medium heat.",
-   "Add Sweet Potato, Moida (Refined Flour), Egg, Sugar and Baking Powder in a single layer and fry until golden on one side.",
+   "Add Sweet Potato, Refined Flour, Egg, Sugar and Baking Powder in a single layer and fry until golden on one side.",
    "Turn them over and fry the other side until golden and cooked through.",
    "Stir in Cinnamon and Nutmeg near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মিষ্টি আলু, ময়দা, ডিম, চিনি ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মিষ্টি আলু ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "কড়াইয়ে মাঝারি আঁচে সূর্যমুখী তেল গরম করুন।",
    "মিষ্টি আলু, ময়দা, ডিম, চিনি ও বেকিং পাউডার এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
    "উল্টে অন্য দিকটাও সোনালি ও ভালোভাবে ভাজা হওয়া পর্যন্ত ভাজুন।",
@@ -13307,7 +13757,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1245.6,
    "protein": 36.2,
@@ -13349,7 +13799,10 @@
   "description": "Soft sweet potato fritters fried crisp outside and tender inside.",
   "description_bn": "বাইরে মুচমুচে ও ভেতরে নরম মিষ্টি আলুর পাকোড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "peri-peri-prawns-botswana",
@@ -13385,10 +13838,10 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Lemon and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Lemon and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Garlic and Onion and cook until soft and fragrant, stirring often, then add Scotch Bonnet and stir until fragrant.",
-   "Add Shrimp (Prawns) and Lemon and stir to mix everything together.",
+   "Add Shrimp and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Paprika and Parsley near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
@@ -13407,7 +13860,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 324.2,
    "protein": 33.7,
@@ -13449,7 +13902,10 @@
   "description": "Prawns tossed in fiery peri-peri chilli, garlic, lemon and butter.",
   "description_bn": "ঝাল পেরি পেরি মরিচ, রসুন, লেবু ও মাখনে ভাজা চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "samoosa-botswana",
@@ -13487,17 +13943,17 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Potato, Green Peas and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Green Peas and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Sunflower Oil in a large pot over medium heat.",
    "Add Ginger and Onion and cook until soft and fragrant, stirring often, then add Cumin and stir until fragrant.",
-   "Add Moida (Refined Flour), Potato and Green Peas and stir to mix everything together.",
+   "Add Refined Flour, Potato and Green Peas and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves and Green Chilli near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, আলু, সবুজ মটর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, সবুজ মটর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে সূর্যমুখী তেল গরম করুন।",
    "আদা ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর জিরা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, আলু ও সবুজ মটর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13509,7 +13965,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1214.8,
    "protein": 34.3,
@@ -13552,7 +14008,10 @@
   "description": "Crisp fried pastry triangles filled with spiced potato and peas.",
   "description_bn": "মসলাদার আলু ও মটরশুঁটির পুর ভরা মুচমুচে ভাজা পেস্ট্রি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "mahupu-botswana",
@@ -13588,17 +14047,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
-   "Add Garlic and Onion and cook until soft and fragrant, stirring often, then add Black Pepper and Lobon Mota (Coarse Salt) and stir until fragrant.",
-   "Add Butter, Garlic, Onion, Cream, Parsley, Black Pepper and Lobon Mota (Coarse Salt) and stir to mix everything together.",
+   "Add Garlic and Onion and cook until soft and fragrant, stirring often, then add Black Pepper and Coarse Salt and stir until fragrant.",
+   "Add Butter, Garlic, Onion, Cream, Parsley, Black Pepper and Coarse Salt and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon near the end so it stays fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "রসুন ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও মোটা লবণ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মাখন, রসুন, পেঁয়াজ, ক্রিম, পার্সলে, গোলমরিচ ও মোটা লবণ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13610,7 +14069,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 355.6,
    "protein": 4.3,
@@ -13652,7 +14111,10 @@
   "description": "Kalahari truffles fried in butter with garlic and onion, a rare desert delicacy.",
   "description_bn": "কালাহারি মরুভূমির ট্রাফল মাখনে রসুন ও পেঁয়াজ দিয়ে ভাজা হয়, বিরল মরুর সুস্বাদু খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "bogobe-jwa-madila-botswana",
@@ -13686,11 +14148,11 @@
    "চিনা বাদাম"
   ],
   "steps_en": [
-   "Get Sorghum (Jowar), Sorghum Flour and Brown Sugar ready before you start.",
+   "Get Sorghum, Sorghum Flour and Brown Sugar ready before you start.",
    "Heat Milk, Sour Cream and Butter in a large pot over medium heat.",
-   "Add Sorghum (Jowar), Sorghum Flour, Brown Sugar, Milk and Sour Cream and stir to mix everything together.",
+   "Add Sorghum, Sorghum Flour, Brown Sugar, Milk and Sour Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Peanuts (China Badam) near the end so it stays fresh.",
+   "Stir in Peanuts near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -13706,7 +14168,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1606.6,
    "protein": 44.2,
@@ -13747,7 +14209,10 @@
   "description": "Sorghum porridge stirred with sour milk, a tangy Setswana breakfast.",
   "description_bn": "জোয়ারের পায়েস টক দুধে মিশিয়ে রান্না করা হয়, টক স্বাদের সোয়ানা সকালের নাস্তা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "marula-jelly-botswana",
@@ -13777,7 +14242,7 @@
    "পেকটিন"
   ],
   "steps_en": [
-   "Wash and prepare Brown Sugar, Lemon, Lime, Water and Pectin — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lemon and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Brown Sugar, Lemon, Lime, Water and Pectin and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -13785,7 +14250,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ব্রাউন সুগার, লেবু, কাগজি লেবু, পানি ও পেকটিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লেবু ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "ব্রাউন সুগার, লেবু, কাগজি লেবু, পানি ও পেকটিন দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13795,7 +14260,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 102.8,
    "protein": 0.9,
@@ -13833,7 +14298,10 @@
   "description": "Golden jelly set from marula fruit juice with sugar and lemon.",
   "description_bn": "মারুলা ফলের রস চিনি ও লেবু দিয়ে জমিয়ে সোনালি জেলি তৈরি করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-venison-stew",
@@ -13873,10 +14341,10 @@
    "টমেটো পেস্ট"
   ],
   "steps_en": [
-   "Wash and prepare Venison (Deer), Onion, Tomato, Carrot and Potato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Venison, Onion, Tomato, Carrot and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Bay Leaf and Black Pepper and stir until fragrant.",
-   "Add Venison (Deer), Tomato, Carrot and Potato and stir to mix everything together.",
+   "Add Venison, Tomato, Carrot and Potato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and the stew has thickened a little.",
    "Stir in Capsicum and Tomato Paste near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -13895,7 +14363,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 523.0,
    "protein": 54.7,
@@ -13929,7 +14397,7 @@
    "tomato",
    "gajor",
    "alu",
-   "tejpata",
+   "bay-leaf",
    "black-pepper"
   ],
   "optional": [
@@ -13939,7 +14407,10 @@
   "description": "Game meat stewed slowly with onion, tomato and bay leaf until tender.",
   "description_bn": "হরিণের মাংস পেঁয়াজ, টমেটো ও তেজপাতার সঙ্গে ধীরে রান্না করা হয়, নরম হওয়া পর্যন্ত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-grilled-ostrich-steak",
@@ -13977,8 +14448,8 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Ostrich, Lemon and Parsley — cut them into even pieces so they cook at the same speed.",
-   "Rub Ostrich and Lemon all over with Garlic, Black Pepper and Lobon Mota (Coarse Salt).",
+   "Wash and prepare Ostrich and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Rub Ostrich and Lemon all over with Garlic, Black Pepper and Coarse Salt.",
    "Brush the grill pan with Olive Oil and heat it over medium-high heat.",
    "Grill Ostrich and Lemon until cooked through and lightly charred at the edges, turning once.",
    "Serve with Capsicum and Tomato on the side.",
@@ -13986,7 +14457,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "উটপাখি, লেবু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "উটপাখি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "উটপাখি ও লেবু-এর গায়ে রসুন, গোলমরিচ ও মোটা লবণ ভালো করে মাখুন।",
    "গ্রিল প্যানে জলপাই তেল মাখিয়ে মাঝারি-বেশি আঁচে গরম করুন।",
    "উটপাখি ও লেবু গ্রিল করুন, একবার উল্টে, যতক্ষণ না ভালোভাবে রান্না হয় ও কিনারায় হালকা পোড়া দাগ পড়ে।",
@@ -13997,7 +14468,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 438.3,
    "protein": 36.6,
@@ -14040,7 +14511,10 @@
   "description": "Lean ostrich steak grilled over coals with lemon, garlic and herbs.",
   "description_bn": "চর্বিহীন অস্ট্রিচ স্টেক কয়লার আগুনে লেবু, রসুন ও ভেষজ দিয়ে ঝলসানো হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-guinea-fowl-stew",
@@ -14080,9 +14554,9 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Guinea Fowl, Onion, Tomato and Tomato Paste — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Guinea Fowl, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Black Pepper and Lobon Mota (Coarse Salt) and stir until fragrant.",
+   "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Black Pepper and Coarse Salt and stir until fragrant.",
    "Add Guinea Fowl, Tomato and Tomato Paste and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and the stew has thickened a little.",
    "Stir in Carrot and Capsicum near the end so they stay fresh.",
@@ -14090,7 +14564,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গিনি ফাউল, পেঁয়াজ, টমেটো ও টমেটো পেস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গিনি ফাউল, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও মোটা লবণ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গিনি ফাউল, টমেটো ও টমেটো পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14102,7 +14576,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 334.2,
    "protein": 36.8,
@@ -14146,7 +14620,10 @@
   "description": "Guinea fowl simmered in a spiced tomato sauce, a festive Botswana dish.",
   "description_bn": "গিনি ফাউল মশলাদার টমেটোর সসে রান্না করা হয়, বতসোয়ানার উৎসবের খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "tilapia-peanut-sauce-botswana",
@@ -14184,17 +14661,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Tilapia Fish, Peanuts (China Badam), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tilapia Fish, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and Lobon Mota (Coarse Salt) and stir until fragrant.",
-   "Add Tilapia Fish, Peanuts (China Badam) and Tomato and stir to mix everything together.",
+   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and Coarse Salt and stir until fragrant.",
+   "Add Tilapia Fish, Peanuts and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "তেলাপিয়া মাছ, চিনা বাদাম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "তেলাপিয়া মাছ, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ ও মোটা লবণ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "তেলাপিয়া মাছ, চিনা বাদাম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14206,7 +14683,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 537.3,
    "protein": 64.1,
@@ -14249,7 +14726,10 @@
   "description": "Fried tilapia simmered in a rich ground peanut sauce with chilli.",
   "description_bn": "ভাজা তেলাপিয়া বাদামের ঘন সসে মরিচ দিয়ে রান্না করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "motogo-botswana",
@@ -14287,7 +14767,7 @@
    "Heat Milk and Butter in a large pot over medium heat.",
    "Add Cornmeal, Brown Sugar, Water and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Peanuts (China Badam) and Banana near the end so they stay fresh.",
+   "Stir in Peanuts and Banana near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -14303,7 +14783,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 846.6,
    "protein": 20.3,
@@ -14344,7 +14824,10 @@
   "description": "Soft smooth maize porridge served warm with milk and sugar.",
   "description_bn": "নরম মসৃণ ভুট্টার পায়েস গরম দুধ ও চিনি দিয়ে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-chicken-liver-stew",
@@ -14380,7 +14863,7 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Chicken Liver, Onion, Tomato, Capsicum and Tomato Paste — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken Liver, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Chicken Liver, Tomato, Capsicum and Tomato Paste and stir to mix everything together.",
@@ -14390,7 +14873,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগির কলিজা, পেঁয়াজ, টমেটো, ক্যাপসিকাম ও টমেটো পেস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগির কলিজা, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগির কলিজা, টমেটো, ক্যাপসিকাম ও টমেটো পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14402,7 +14885,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 302.7,
    "protein": 30.4,
@@ -14444,7 +14927,10 @@
   "description": "Chicken livers stewed with onion, tomato and pepper, served with pap.",
   "description_bn": "মুরগির কলিজা পেঁয়াজ, টমেটো ও গোলমরিচ দিয়ে রান্না করা হয়, পাপের সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  },
  {
   "id": "botswana-goat-trotters",
@@ -14482,10 +14968,10 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Goat Trotters (Paya), Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Goat Trotters, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Black Pepper and Lobon Mota (Coarse Salt) and stir until fragrant.",
-   "Add Goat Trotters (Paya) and Tomato and stir to mix everything together.",
+   "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Black Pepper and Coarse Salt and stir until fragrant.",
+   "Add Goat Trotters and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Capsicum near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -14504,7 +14990,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 359.9,
    "protein": 37.7,
@@ -14547,6 +15033,9 @@
   "description": "Goat trotters slow cooked with onion, ginger and tomato until gelatinous and rich.",
   "description_bn": "ছাগলের পায়া পেঁয়াজ, আদা ও টমেটোর সঙ্গে ধীরে রান্না করা হয়, ঘন ও সুস্বাদু হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Botswana"
+  ]
  }
 ]
