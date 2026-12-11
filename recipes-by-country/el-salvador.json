@@ -115,7 +115,11 @@
    "cream"
   ],
   "description": "Sopa de Vegetales — Salvadoran vegetable soup with garlic and herbs.",
-  "description_bn": "সোপা দে ভেহেতালেস — রসুন ও ভেষজ দিয়ে তৈরি এল সালভাদরের সবজির স্যুপ।"
+  "description_bn": "সোপা দে ভেহেতালেস — রসুন ও ভেষজ দিয়ে তৈরি এল সালভাদরের সবজির স্যুপ।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "empanadas-de-frijoles-sv",
@@ -228,7 +232,11 @@
    "tomato"
   ],
   "description": "Empanadas de Frijoles — Salvadoran sweet bean empanadas with onion.",
-  "description_bn": "এমপানাদাস দে ফ্রিহোলেস — পেঁয়াজ দিয়ে তৈরি এল সালভাদরের মিষ্টি শিমের এমপানাদা।"
+  "description_bn": "এমপানাদাস দে ফ্রিহোলেস — পেঁয়াজ দিয়ে তৈরি এল সালভাদরের মিষ্টি শিমের এমপানাদা।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pan-dulce-salvadoreno",
@@ -339,7 +347,11 @@
    "sesame-seeds"
   ],
   "description": "Pan Dulce Salvadoreño — Salvadoran sweet bread with cinnamon and vanilla.",
-  "description_bn": "পান দুলসে সালভাদোরেনিও — দারুচিনি ও ভ্যানিলা দিয়ে তৈরি এল সালভাদরের মিষ্টি রুটি।"
+  "description_bn": "পান দুলসে সালভাদোরেনিও — দারুচিনি ও ভ্যানিলা দিয়ে তৈরি এল সালভাদরের মিষ্টি রুটি।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fresco-de-tamarindo-sv",
@@ -406,7 +418,7 @@
    "kcal": 173,
    "protein": 2,
    "carbs": 46,
-   "fat": 0,
+   "fat": 0.4,
    "fiber_g": 12.0,
    "sugar_g": 46.0,
    "sodium_mg": 87,
@@ -441,7 +453,11 @@
    "pineapple"
   ],
   "description": "Fresco de Tamarindo — Salvadoran tamarind drink with lime and ice.",
-  "description_bn": "ফ্রেসকো দে তামারিন্দো — লেবু ও বরফ দিয়ে তৈরি এল সালভাদরের তেঁতুলের পানীয়।"
+  "description_bn": "ফ্রেসকো দে তামারিন্দো — লেবু ও বরফ দিয়ে তৈরি এল সালভাদরের তেঁতুলের পানীয়।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fresco-de-ensalada-sv",
@@ -546,7 +562,11 @@
    "ice"
   ],
   "description": "Fresco de Ensalada — Salvadoran fresh fruit salad drink with lime.",
-  "description_bn": "ফ্রেসকো দে এনসালাদা — লেবু দিয়ে তৈরি এল সালভাদরের তাজা ফলের সালাদের পানীয়।"
+  "description_bn": "ফ্রেসকো দে এনসালাদা — লেবু দিয়ে তৈরি এল সালভাদরের তাজা ফলের সালাদের পানীয়।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "camarones-a-la-plancha-sv",
@@ -659,7 +679,11 @@
    "tomato"
   ],
   "description": "Camarones a la Plancha — Salvadoran griddled shrimp with garlic and lime.",
-  "description_bn": "কামারোনেস আ লা প্লানচা — রসুন ও লেবু দিয়ে তৈরি এল সালভাদরের গ্রিডলে ভাজা চিংড়ি।"
+  "description_bn": "কামারোনেস আ লা প্লানচা — রসুন ও লেবু দিয়ে তৈরি এল সালভাদরের গ্রিডলে ভাজা চিংড়ি।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pescado-en-salsa-sv",
@@ -775,7 +799,11 @@
    "corn"
   ],
   "description": "Pescado en Salsa — Salvadoran fish in tomato and pepper sauce.",
-  "description_bn": "পেসকাদো এন সালসা — টমেটো ও মরিচের সসে রান্না করা এল সালভাদরের মাছ।"
+  "description_bn": "পেসকাদো এন সালসা — টমেটো ও মরিচের সসে রান্না করা এল সালভাদরের মাছ।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pollo-en-crema-sv",
@@ -891,7 +919,11 @@
    "lime"
   ],
   "description": "Pollo en Crema — Salvadoran chicken simmered in creamy pepper sauce.",
-  "description_bn": "পোলো এন ক্রেমা — ক্রিমি মরিচের সসে রান্না করা এল সালভাদরের মুরগি।"
+  "description_bn": "পোলো এন ক্রেমা — ক্রিমি মরিচের সসে রান্না করা এল সালভাদরের মুরগি।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-con-vegetales-sv",
@@ -1009,7 +1041,11 @@
    "dhonepata"
   ],
   "description": "Arroz con Vegetales — Salvadoran rice cooked with mixed vegetables.",
-  "description_bn": "আরোজ কন ভেহেতালেস — মিশ্র সবজি দিয়ে রান্না করা এল সালভাদরের ভাত।"
+  "description_bn": "আরোজ কন ভেহেতালেস — মিশ্র সবজি দিয়ে রান্না করা এল সালভাদরের ভাত।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tamales-de-pollo-sv",
@@ -1129,7 +1165,11 @@
    "dhonepata"
   ],
   "description": "Tamales de Pollo — Salvadoran corn dough parcels filled with chicken.",
-  "description_bn": "তামালেস দে পোলো — মুরগি ভরা এল সালভাদরের ভুট্টার ডোর পার্সেল।"
+  "description_bn": "তামালেস দে পোলো — মুরগি ভরা এল সালভাদরের ভুট্টার ডোর পার্সেল।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pescado-a-la-plancha-salvador",
@@ -1238,7 +1278,11 @@
    "piyaj"
   ],
   "description": "Pescado a la Plancha — Salvadoran grilled fish with lemon, garlic and parsley.",
-  "description_bn": "পেসকাদো আ লা প্লানচা — লেবু, রসুন ও পার্সলে দিয়ে গ্রিল করা সালভাদরের মাছ।"
+  "description_bn": "পেসকাদো আ লা প্লানচা — লেবু, রসুন ও পার্সলে দিয়ে গ্রিল করা সালভাদরের মাছ।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ensalada-de-frutas-salvador",
@@ -1345,7 +1389,11 @@
    "pistachio"
   ],
   "description": "Ensalada de Frutas — Salvadoran mixed fruit salad with mango, papaya and pineapple.",
-  "description_bn": "এনসালাদা দে ফ্রুতাস — আম, পেঁপে ও আনারস দিয়ে তৈরি সালভাদরের মিশ্র ফলের সালাদ।"
+  "description_bn": "এনসালাদা দে ফ্রুতাস — আম, পেঁপে ও আনারস দিয়ে তৈরি সালভাদরের মিশ্র ফলের সালাদ।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "platanos-fritos",
@@ -1446,7 +1494,11 @@
    "vanilla-bean"
   ],
   "description": "Plátanos Fritos — Salvadoran fried ripe plantains with sugar and cinnamon.",
-  "description_bn": "প্লাতানোস ফ্রিতোস — চিনি ও দারুচিনি দিয়ে ভাজা সালভাদরের পাকা প্ল্যানটেইন।"
+  "description_bn": "প্লাতানোস ফ্রিতোস — চিনি ও দারুচিনি দিয়ে ভাজা সালভাদরের পাকা প্ল্যানটেইন।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "atol-de-maiz",
@@ -1552,7 +1604,11 @@
    "kishmish"
   ],
   "description": "Atol de Maíz — Salvadoran warm cornmeal drink with milk, cinnamon and vanilla.",
-  "description_bn": "আতোল দে মাইস — দুধ, দারুচিনি ও ভ্যানিলা দিয়ে তৈরি সালভাদরের গরম ভুট্টার আটার পানীয়।"
+  "description_bn": "আতোল দে মাইস — দুধ, দারুচিনি ও ভ্যানিলা দিয়ে তৈরি সালভাদরের গরম ভুট্টার আটার পানীয়।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "elotes-asados",
@@ -1658,7 +1714,11 @@
    "piyaj"
   ],
   "description": "Elotes Asados — Salvadoran grilled corn on the cob with butter, lemon and chilli.",
-  "description_bn": "এলোতেস আসাদোস — মাখন, লেবু ও কাঁচা মরিচ দিয়ে গ্রিল করা সালভাদরের ভুট্টা।"
+  "description_bn": "এলোতেস আসাদোস — মাখন, লেবু ও কাঁচা মরিচ দিয়ে গ্রিল করা সালভাদরের ভুট্টা।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yuca-con-salsa",
@@ -1767,7 +1827,11 @@
    "cucumber"
   ],
   "description": "Yuca con Salsa — Salvadoran boiled cassava served with a fresh tomato salsa.",
-  "description_bn": "ইউকা কন সালসা — তাজা টমেটোর সালসার সঙ্গে পরিবেশিত সালভাদরের সেদ্ধ কাসাভা।"
+  "description_bn": "ইউকা কন সালসা — তাজা টমেটোর সালসার সঙ্গে পরিবেশিত সালভাদরের সেদ্ধ কাসাভা।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-con-camarones-salvador",
@@ -1883,7 +1947,11 @@
    "gajor"
   ],
   "description": "Arroz con Camarones — Salvadoran rice cooked with shrimp, pepper and tomato.",
-  "description_bn": "আরোস কন কামারোনেস — চিংড়ি, ক্যাপসিকাম ও টমেটো দিয়ে রান্না করা সালভাদরের ভাত।"
+  "description_bn": "আরোস কন কামারোনেস — চিংড়ি, ক্যাপসিকাম ও টমেটো দিয়ে রান্না করা সালভাদরের ভাত।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pescado-en-salsa-de-coco",
@@ -1995,7 +2063,11 @@
    "thyme"
   ],
   "description": "Pescado en Salsa de Coco — Salvadoran fish in a coconut milk sauce with tomato and onion.",
-  "description_bn": "পেসকাদো এন সালসা দে কোকো — টমেটো ও পেঁয়াজ দিয়ে নারকেলের দুধের সসে রান্না করা সালভাদরের মাছ।"
+  "description_bn": "পেসকাদো এন সালসা দে কোকো — টমেটো ও পেঁয়াজ দিয়ে নারকেলের দুধের সসে রান্না করা সালভাদরের মাছ।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "camarones-en-salsa-de-coco",
@@ -2107,7 +2179,11 @@
    "thyme"
   ],
   "description": "Camarones en Salsa de Coco — Salvadoran shrimp in a coconut milk sauce with tomato and onion.",
-  "description_bn": "কামারোনেস এন সালসা দে কোকো — টমেটো ও পেঁয়াজ দিয়ে নারকেলের দুধের সসে রান্না করা সালভাদরের চিংড়ি।"
+  "description_bn": "কামারোনেস এন সালসা দে কোকো — টমেটো ও পেঁয়াজ দিয়ে নারকেলের দুধের সসে রান্না করা সালভাদরের চিংড়ি।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pupusas-de-queso",
@@ -2218,7 +2294,11 @@
    "lemon"
   ],
   "description": "Pupusas de Queso — Salvadoran thick corn cakes stuffed with melted cheese.",
-  "description_bn": "পুপুসাস দে কেসো — গলানো পনিরের পুর ভরা সালভাদরের ঘন ভুট্টার কেক।"
+  "description_bn": "পুপুসাস দে কেসো — গলানো পনিরের পুর ভরা সালভাদরের ঘন ভুট্টার কেক।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "carne-guisada",
@@ -2336,7 +2416,11 @@
    "bay-leaf"
   ],
   "description": "Carne guisada — beef stewed slowly with potato, carrot, tomato and onion until tender, a comforting Salvadoran home dish.",
-  "description_bn": "কার্নে গিসাদা — আলু, গাজর, টমেটো ও পেঁয়াজের সঙ্গে গরুর মাংস ধীরে ধীরে সেদ্ধ করা হয়, যতক্ষণ না নরম হয়; সালভাদরের একটি আরামদায়ক ঘরোয়া খাবার।"
+  "description_bn": "কার্নে গিসাদা — আলু, গাজর, টমেটো ও পেঁয়াজের সঙ্গে গরুর মাংস ধীরে ধীরে সেদ্ধ করা হয়, যতক্ষণ না নরম হয়; সালভাদরের একটি আরামদায়ক ঘরোয়া খাবার।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-camarones",
@@ -2451,7 +2535,11 @@
    "dhonepata"
   ],
   "description": "Sopa de camarones — a bright shrimp soup simmered with tomato, onion, sweet pepper and vegetables, a Salvadoran coastal favourite.",
-  "description_bn": "সোপা দে কামারোনেস — টমেটো, পেঁয়াজ, মিষ্টি মরিচ ও সবজি দিয়ে চিংড়ির একটি উজ্জ্বল স্যুপ, সালভাদর উপকূলের একটি প্রিয় খাবার।"
+  "description_bn": "সোপা দে কামারোনেস — টমেটো, পেঁয়াজ, মিষ্টি মরিচ ও সবজি দিয়ে চিংড়ির একটি উজ্জ্বল স্যুপ, সালভাদর উপকূলের একটি প্রিয় খাবার।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ticucos-sv",
@@ -2566,7 +2654,11 @@
    "cream"
   ],
   "description": "Ticucos — cornmeal dough parcels filled with beans and fresh cheese, steamed until tender, a hearty Salvadoran tamal.",
-  "description_bn": "তিকুকোস — ভুট্টার আটার মণ্ডে শিম ও তাজা পনির ভরে ভাপে নরম করা হয়, সালভাদরের একটি পেট-ভরা তামাল।"
+  "description_bn": "তিকুকোস — ভুট্টার আটার মণ্ডে শিম ও তাজা পনির ভরে ভাপে নরম করা হয়, সালভাদরের একটি পেট-ভরা তামাল।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tortas-de-pescado",
@@ -2681,7 +2773,11 @@
    "dhonepata"
   ],
   "description": "Tortas de pescado — flaked fish bound with egg and flour, fried into golden cakes and served with tomato sauce, a Salvadoran Lenten favourite.",
-  "description_bn": "তোর্তাস দে পেসকাদো — মাছের টুকরো ডিম ও ময়দা দিয়ে মেখে সোনালি করে ভাজা হয়, টমেটো সসের সঙ্গে পরিবেশন করা হয়; সালভাদরের লেন্টের একটি প্রিয় খাবার।"
+  "description_bn": "তোর্তাস দে পেসকাদো — মাছের টুকরো ডিম ও ময়দা দিয়ে মেখে সোনালি করে ভাজা হয়, টমেটো সসের সঙ্গে পরিবেশন করা হয়; সালভাদরের লেন্টের একটি প্রিয় খাবার।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pescado-frito",
@@ -2794,7 +2890,11 @@
    "kacha-morich"
   ],
   "description": "Pescado frito — whole tilapia fried crisp and golden, served with boiled cassava and a fresh tomato and onion salad, a Pacific coast classic.",
-  "description_bn": "পেসকাদো ফ্রিতো — গোটা তেলাপিয়া মুচমুচে করে সোনালি ভাজা হয়, সেদ্ধ কাসাভা ও তাজা টমেটো-পেঁয়াজের সালাদের সঙ্গে পরিবেশন করা হয়; প্রশান্ত উপকূলের একটি ক্লাসিক পদ।"
+  "description_bn": "পেসকাদো ফ্রিতো — গোটা তেলাপিয়া মুচমুচে করে সোনালি ভাজা হয়, সেদ্ধ কাসাভা ও তাজা টমেটো-পেঁয়াজের সালাদের সঙ্গে পরিবেশন করা হয়; প্রশান্ত উপকূলের একটি ক্লাসিক পদ।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "huevos-con-loroco",
@@ -2905,7 +3005,11 @@
    "dhonepata"
   ],
   "description": "Huevos con loroco — eggs scrambled with tomato, onion, sweet pepper and fresh cheese, lifted by loroco flower buds, a Salvadoran breakfast dish.",
-  "description_bn": "উয়েভোস কন লোরোকো — টমেটো, পেঁয়াজ, মিষ্টি মরিচ ও তাজা পনিরের সঙ্গে ভাজা ডিম, লোরোকো ফুলের কুঁড়ির স্বাদ যুক্ত; সালভাদরের একটি সকালের খাবার।"
+  "description_bn": "উয়েভোস কন লোরোকো — টমেটো, পেঁয়াজ, মিষ্টি মরিচ ও তাজা পনিরের সঙ্গে ভাজা ডিম, লোরোকো ফুলের কুঁড়ির স্বাদ যুক্ত; সালভাদরের একটি সকালের খাবার।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "frijoles-volteados-sv",
@@ -3015,7 +3119,11 @@
    "dhonepata"
   ],
   "description": "Frijoles volteados — black beans mashed and fried until thick and smooth, finished with cream and fresh cheese, a Salvadoran table staple.",
-  "description_bn": "ফ্রিহোলেস ভোল্তেয়াদোস — কালো শিম ভর্তা করে ভেজে ঘন ও মসৃণ করা হয়, ক্রিম ও তাজা পনির দিয়ে শেষ করা হয়; সালভাদরের টেবিলের একটি অপরিহার্য পদ।"
+  "description_bn": "ফ্রিহোলেস ভোল্তেয়াদোস — কালো শিম ভর্তা করে ভেজে ঘন ও মসৃণ করা হয়, ক্রিম ও তাজা পনির দিয়ে শেষ করা হয়; সালভাদরের টেবিলের একটি অপরিহার্য পদ।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pastel-de-tres-leches",
@@ -3073,7 +3181,7 @@
    "Dust with the cinnamon, if using, slice and serve cold. Keep leftovers covered in the fridge and eat within 2 days."
   ],
   "steps_bn": [
-   "ওভেন 180°C-এ গরম করুন৤ মাঝারি বেকিং ছাঁচে তেল মাখিয়ে হালকা ময়দা ছিটিয়ে নিন৤",
+   "ওভেন 180°সে-এ গরম করুন৤ মাঝারি বেকিং ছাঁচে তেল মাখিয়ে হালকা ময়দা ছিটিয়ে নিন৤",
    "ময়দা, বেকিং পাউডার ও লবণ একসঙ্গে চেলে একটি বাটিতে নিন৤",
    "ডিমের কুসুম অর্ধেক চিনি দিয়ে প্রায় 3 মিনিট ফেটুন যতক্ষণ না হালকা ও ঘন হয়৤ ভ্যানিলা এসেন্স মেশান৤",
    "পরিষ্কার শুকনো বাটিতে ডিমের সাদা অংশ নরম শিখর হওয়া পর্যন্ত ফেটুন, তারপর বাকি চিনি এক চামচ করে দিয়ে চকচকে ও শক্ত হওয়া পর্যন্ত ফেটুন৤",
@@ -3131,7 +3239,11 @@
    "kishmish"
   ],
   "description": "Pastel de tres leches — a soft sponge cake soaked in three milks until moist and creamy, scented with vanilla, a beloved Salvadoran dessert.",
-  "description_bn": "পাস্তেল দে ত্রেস লেচেস — তিন রকমের দুধে ভিজিয়ে নরম ও ক্রিমি করা একটি স্পঞ্জ কেক, ভ্যানিলার সুগন্ধযুক্ত, সালভাদরের একটি প্রিয় মিষ্টি।"
+  "description_bn": "পাস্তেল দে ত্রেস লেচেস — তিন রকমের দুধে ভিজিয়ে নরম ও ক্রিমি করা একটি স্পঞ্জ কেক, ভ্যানিলার সুগন্ধযুক্ত, সালভাদরের একটি প্রিয় মিষ্টি।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "panes-con-pavo",
@@ -3246,7 +3358,11 @@
    "watercress"
   ],
   "description": "Panes con pavo — roast turkey layered in a baguette with tomato sauce, onion and cucumber, the classic Salvadoran festive sandwich.",
-  "description_bn": "পানেস কন পাভো — টমেটো সস, পেঁয়াজ ও শসার সঙ্গে ব্যাগেটে সাজানো রোস্ট টার্কির স্যান্ডউইচ, সালভাদরের একটি ক্লাসিক উৎসবের খাবার।"
+  "description_bn": "পানেস কন পাভো — টমেটো সস, পেঁয়াজ ও শসার সঙ্গে ব্যাগেটে সাজানো রোস্ট টার্কির স্যান্ডউইচ, সালভাদরের একটি ক্লাসিক উৎসবের খাবার।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-pito",
@@ -3366,7 +3482,11 @@
    "alu"
   ],
   "description": "Sopa de pito — a homely chicken soup simmered with pito flower buds, tomato, onion and vegetables, a seasonal Salvadoran favourite.",
-  "description_bn": "সোপা দে পিতো — পিতো ফুলের কুঁড়ি, টমেটো, পেঁয়াজ ও সবজি দিয়ে মুরগির একটি ঘরোয়া স্যুপ, সালভাদরের একটি মৌসুমি প্রিয় খাবার।"
+  "description_bn": "সোপা দে পিতো — পিতো ফুলের কুঁড়ি, টমেটো, পেঁয়াজ ও সবজি দিয়ে মুরগির একটি ঘরোয়া স্যুপ, সালভাদরের একটি মৌসুমি প্রিয় খাবার।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pollo-con-loroco-sv",
@@ -3477,7 +3597,11 @@
    "capsicum"
   ],
   "description": "Pollo con loroco — chicken simmered in a creamy tomato sauce with loroco, the fragrant flower bud of El Salvador.",
-  "description_bn": "পোয়ো কন লোরোকো — লোরোকো ফুলের কুঁড়ি দিয়ে ক্রিমি টমেটোর ঝোলে রান্না করা মুরগি, এল সালভাদরের সুগন্ধি খাবার।"
+  "description_bn": "পোয়ো কন লোরোকো — লোরোকো ফুলের কুঁড়ি দিয়ে ক্রিমি টমেটোর ঝোলে রান্না করা মুরগি, এল সালভাদরের সুগন্ধি খাবার।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "empanadas-de-leche-sv",
@@ -3585,7 +3709,11 @@
    "vanilla-powder"
   ],
   "description": "Empanadas de leche — sweet Salvadoran fried pastries filled with a cinnamon milk custard.",
-  "description_bn": "এমপানাদাস দে লেচে — দারুচিনির দুধের কাস্টার্ড ভরা এল সালভাদরের মিষ্টি ভাজা পিঠা।"
+  "description_bn": "এমপানাদাস দে লেচে — দারুচিনির দুধের কাস্টার্ড ভরা এল সালভাদরের মিষ্টি ভাজা পিঠা।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "platanos-en-gloria-sv",
@@ -3685,7 +3813,11 @@
    "queso-fresco"
   ],
   "description": "Platanos en gloria — ripe plantains simmered in a sweet panela syrup with cinnamon and clove.",
-  "description_bn": "প্লাতানোস এন গ্লোরিয়া — দারুচিনি ও লবঙ্গ দিয়ে পানেলার মিষ্টি শিরায় রান্না করা পাকা কলা।"
+  "description_bn": "প্লাতানোস এন গ্লোরিয়া — দারুচিনি ও লবঙ্গ দিয়ে পানেলার মিষ্টি শিরায় রান্না করা পাকা কলা।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-con-pollo-sv",
@@ -3806,7 +3938,11 @@
    "green-beans"
   ],
   "description": "Arroz con pollo — Salvadoran chicken and rice cooked together with vegetables and achiote, a family favourite.",
-  "description_bn": "আরোস কন পোয়ো — সবজি ও আচিওতের সঙ্গে একসঙ্গে রান্না করা এল সালভাদরের মুরগি ও ভাত, পরিবারের প্রিয় খাবার।"
+  "description_bn": "আরোস কন পোয়ো — সবজি ও আচিওতের সঙ্গে একসঙ্গে রান্না করা এল সালভাদরের মুরগি ও ভাত, পরিবারের প্রিয় খাবার।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-mondongo-sv",
@@ -3919,7 +4055,11 @@
    "lime"
   ],
   "description": "Sopa de mondongo — a rich Salvadoran soup of beef tripe simmered with potato, carrot and vegetables.",
-  "description_bn": "সোপা দে মন্দোঙ্গো — আলু, গাজর ও সবজি দিয়ে ধীরে রান্না করা গরুর ভুঁড়ির ঘন স্যুপ, এল সালভাদরের খাবার।"
+  "description_bn": "সোপা দে মন্দোঙ্গো — আলু, গাজর ও সবজি দিয়ে ধীরে রান্না করা গরুর ভুঁড়ির ঘন স্যুপ, এল সালভাদরের খাবার।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "camarones-al-ajillo-sv",
@@ -4026,7 +4166,11 @@
    "kacha-morich"
   ],
   "description": "Camarones al ajillo — shrimp quickly cooked in garlic butter with lime and parsley, a Salvadoran coastal favourite.",
-  "description_bn": "কামারোনেস আল আহিয়ো — রসুনের মাখন, লেবু ও পার্সলেতে রান্না করা চিংড়ি, এল সালভাদরের উপকূলের জনপ্রিয় খাবার।"
+  "description_bn": "কামারোনেস আল আহিয়ো — রসুনের মাখন, লেবু ও পার্সলেতে রান্না করা চিংড়ি, এল সালভাদরের উপকূলের জনপ্রিয় খাবার।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "carne-asada-sv",
@@ -4137,7 +4281,11 @@
    "kacha-morich"
   ],
   "description": "Carne asada — Salvadoran grilled beef marinated in lime and garlic, served with rice, beans and tortillas.",
-  "description_bn": "কার্নে আসাদা — লেবু ও রসুনে মাখানো এল সালভাদরের গ্রিল করা গরুর মাংস, ভাত, ডাল ও টরটিয়ার সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "কার্নে আসাদা — লেবু ও রসুনে মাখানো এল সালভাদরের গ্রিল করা গরুর মাংস, ভাত, ডাল ও টরটিয়ার সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "leche-poleada-sv",
@@ -4238,7 +4386,11 @@
   ],
   "optional": [],
   "description": "Leche poleada — a smooth Salvadoran milk custard flavoured with cinnamon and vanilla, served chilled.",
-  "description_bn": "লেচে পোলেয়াদা — দারুচিনি ও ভ্যানিলার সুগন্ধে এল সালভাদরের মসৃণ দুধের কাস্টার্ড, ঠান্ডা পরিবেশন করা হয়।"
+  "description_bn": "লেচে পোলেয়াদা — দারুচিনি ও ভ্যানিলার সুগন্ধে এল সালভাদরের মসৃণ দুধের কাস্টার্ড, ঠান্ডা পরিবেশন করা হয়।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "marquesote-sv",
@@ -4343,7 +4495,11 @@
    "daruchini"
   ],
   "description": "Marquesote — a light, airy Salvadoran sponge cake, traditionally served with coffee or chocolate.",
-  "description_bn": "মারকেসোতে — এল সালভাদরের হালকা স্পঞ্জ কেক, ঐতিহ্যগতভাবে কফি বা চকলেটের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "মারকেসোতে — এল সালভাদরের হালকা স্পঞ্জ কেক, ঐতিহ্যগতভাবে কফি বা চকলেটের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-frijoles-sv",
@@ -4458,7 +4614,11 @@
    "corn"
   ],
   "description": "Sopa de frijoles — a hearty Salvadoran bean soup with onion, tomato and cream, served with tortillas.",
-  "description_bn": "সোপা দে ফ্রিহোলেস — পেঁয়াজ, টমেটো ও ক্রিম দিয়ে এল সালভাদরের পুষ্টিকর ডালের স্যুপ, টরটিয়ার সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "সোপা দে ফ্রিহোলেস — পেঁয়াজ, টমেটো ও ক্রিম দিয়ে এল সালভাদরের পুষ্টিকর ডালের স্যুপ, টরটিয়ার সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "coctel-conchas-sv",
@@ -4564,7 +4724,11 @@
    "lime"
   ],
   "description": "Chilled shellfish cocktail in tomato, onion and lime, a seaside Salvadoran favourite.",
-  "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে ঠান্ডা শামুকের ককটেল, এল সালভাদরের সমুদ্রতীরের প্রিয় খাবার।"
+  "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে ঠান্ডা শামুকের ককটেল, এল সালভাদরের সমুদ্রতীরের প্রিয় খাবার।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ayote-en-miel-sv",
@@ -4629,7 +4793,7 @@
    "kcal": 226,
    "protein": 1,
    "carbs": 58,
-   "fat": 0,
+   "fat": 1.6,
    "fiber_g": 5.0,
    "sugar_g": 26.0,
    "sodium_mg": 92,
@@ -4660,7 +4824,11 @@
   ],
   "optional": [],
   "description": "Squash slowly cooked in panela honey syrup with cinnamon and clove, a Salvadoran dessert.",
-  "description_bn": "পানেলা মধুর সিরাপে দারচিনি ও লবঙ্গ দিয়ে ধীরে রান্না করা কুমড়া, এল সালভাদরের মিষ্টি।"
+  "description_bn": "পানেলা মধুর সিরাপে দারচিনি ও লবঙ্গ দিয়ে ধীরে রান্না করা কুমড়া, এল সালভাদরের মিষ্টি।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "semita-sv",
@@ -4764,7 +4932,11 @@
    "daruchini"
   ],
   "description": "Sweet Salvadoran coffee bread filled with pineapple jam, baked golden for breakfast.",
-  "description_bn": "আনারসের জ্যাম ভরা এল সালভাদরের মিষ্টি কফি রুটি, সকালের জন্য সোনালি করে বেক করা হয়।"
+  "description_bn": "আনারসের জ্যাম ভরা এল সালভাদরের মিষ্টি কফি রুটি, সকালের জন্য সোনালি করে বেক করা হয়।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ensalada-sv",
@@ -4864,7 +5036,11 @@
    "ice"
   ],
   "description": "Chopped tropical fruit in sweetened juice, a refreshing Salvadoran fruit drink.",
-  "description_bn": "মিষ্টি রসে কাটা গ্রীষ্মমণ্ডলীয় ফল, এল সালভাদরের সতেজ ফলের পানীয়।"
+  "description_bn": "মিষ্টি রসে কাটা গ্রীষ্মমণ্ডলীয় ফল, এল সালভাদরের সতেজ ফলের পানীয়।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "horchata-sv",
@@ -4963,7 +5139,11 @@
   ],
   "optional": [],
   "description": "Cool rice horchata with cinnamon, the sweet milky drink served with Salvadoran meals.",
-  "description_bn": "দারচিনি দিয়ে ঠান্ডা চালের ওরচাতা, এল সালভাদরের খাবারের সঙ্গে পরিবেশন করা মিষ্টি দুধের পানীয়।"
+  "description_bn": "দারচিনি দিয়ে ঠান্ডা চালের ওরচাতা, এল সালভাদরের খাবারের সঙ্গে পরিবেশন করা মিষ্টি দুধের পানীয়।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "atol-shuco-sv",
@@ -5065,7 +5245,11 @@
    "dhonepata"
   ],
   "description": "Savoury purple corn atole with beans and chilli, a traditional Salvadoran street drink.",
-  "description_bn": "শিম ও মরিচ দিয়ে বেগুনি ভুট্টার ঝাল আতোল, এল সালভাদরের ঐতিহ্যবাহী স্ট্রিট পানীয়।"
+  "description_bn": "শিম ও মরিচ দিয়ে বেগুনি ভুট্টার ঝাল আতোল, এল সালভাদরের ঐতিহ্যবাহী স্ট্রিট পানীয়।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "atol-de-pina-sv",
@@ -5163,7 +5347,11 @@
   ],
   "optional": [],
   "description": "Thick warm pineapple atole of ground corn and milk, a sweet Salvadoran morning drink.",
-  "description_bn": "ভুট্টা ও দুধ দিয়ে তৈরি ঘন উষ্ণ আনারসের আতোল, এল সালভাদরের মিষ্টি সকালের পানীয়।"
+  "description_bn": "ভুট্টা ও দুধ দিয়ে তৈরি ঘন উষ্ণ আনারসের আতোল, এল সালভাদরের মিষ্টি সকালের পানীয়।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pollo-en-salsa-sv",
@@ -5275,7 +5463,11 @@
    "dhonepata"
   ],
   "description": "Chicken simmered in a tomato sauce with onion, garlic and ginger, served with rice and tortillas.",
-  "description_bn": "পেঁয়াজ, রসুন ও আদা দিয়ে টমেটোর সসে সেদ্ধ মুরগি, ভাত ও টর্টিয়ার সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "পেঁয়াজ, রসুন ও আদা দিয়ে টমেটোর সসে সেদ্ধ মুরগি, ভাত ও টর্টিয়ার সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "queso-con-loroco-sv",
@@ -5385,7 +5577,11 @@
    "capsicum"
   ],
   "description": "Melted cheese cooked with loroco flower buds, tomato and chilli, a Salvadoran favourite filling.",
-  "description_bn": "লোরোকো ফুলের কুঁড়ি, টমেটো ও মরিচ দিয়ে রান্না করা গলানো পনির, এল সালভাদরের প্রিয় পুর।"
+  "description_bn": "লোরোকো ফুলের কুঁড়ি, টমেটো ও মরিচ দিয়ে রান্না করা গলানো পনির, এল সালভাদরের প্রিয় পুর।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "frijoles-con-crema-sv",
@@ -5494,7 +5690,11 @@
    "dhonepata"
   ],
   "description": "Refried black beans finished with cream, a rich Salvadoran side for tortillas and rice.",
-  "description_bn": "ক্রিম দিয়ে শেষ করা ভাজা কালো শিম, টর্টিয়া ও ভাতের সঙ্গে এল সালভাদরের পুষ্টিকর সাইড ডিশ।"
+  "description_bn": "ক্রিম দিয়ে শেষ করা ভাজা কালো শিম, টর্টিয়া ও ভাতের সঙ্গে এল সালভাদরের পুষ্টিকর সাইড ডিশ।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-chipilin-sv",
@@ -5607,7 +5807,11 @@
    "white-rice-long-grain"
   ],
   "description": "Chicken soup with cornmeal dumplings and chipilín leaves, a comforting Salvadoran home soup.",
-  "description_bn": "ভুট্টার আটার ডাম্পলিং ও চিপিলিন পাতা দিয়ে মুরগির স্যুপ, সালভাদরের ঘরোয়া আরামের স্যুপ।"
+  "description_bn": "ভুট্টার আটার ডাম্পলিং ও চিপিলিন পাতা দিয়ে মুরগির স্যুপ, সালভাদরের ঘরোয়া আরামের স্যুপ।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chilate-sv",
@@ -5710,7 +5914,11 @@
    "vanilla-bean"
   ],
   "description": "Warm corn and cacao drink, lightly sweetened and spiced with cinnamon — an ancient Salvadoran drink.",
-  "description_bn": "ভুট্টা ও কাকাওয়ের গরম পানীয়, হালকা মিষ্টি ও দারচিনি দেওয়া — সালভাদরের প্রাচীন পানীয়।"
+  "description_bn": "ভুট্টা ও কাকাওয়ের গরম পানীয়, হালকা মিষ্টি ও দারচিনি দেওয়া — সালভাদরের প্রাচীন পানীয়।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "torrejas-sv",
@@ -5820,7 +6028,11 @@
    "orange-zest"
   ],
   "description": "Fried bread soaked in sweet panela syrup with cinnamon — El Salvador’s Holy Week dessert.",
-  "description_bn": "দারচিনি দিয়ে মিষ্টি পানেলা সিরাপে ভেজানো ভাজা পাউরুটি — এল সালভাদরের পবিত্র সপ্তাহের মিষ্টি।"
+  "description_bn": "দারচিনি দিয়ে মিষ্টি পানেলা সিরাপে ভেজানো ভাজা পাউরুটি — এল সালভাদরের পবিত্র সপ্তাহের মিষ্টি।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "empanadas-platano-sv",
@@ -5928,7 +6140,11 @@
    "butter"
   ],
   "description": "Sweet empanadas of ripe plantain dough filled with cinnamon milk custard, a Salvadoran street snack.",
-  "description_bn": "দারচিনি দুধের কাস্টার্ড ভরা পাকা কলার ময়দার মিষ্টি এমপানাদাস, সালভাদরের রাস্তার নাশতা।"
+  "description_bn": "দারচিনি দুধের কাস্টার্ড ভরা পাকা কলার ময়দার মিষ্টি এমপানাদাস, সালভাদরের রাস্তার নাশতা।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ceviche-salvadoreno",
@@ -6046,7 +6262,11 @@
    "lebur-rosh"
   ],
   "description": "Fresh fish and shrimp cured in lime juice with onion, tomato and chilli, a coastal favourite.",
-  "description_bn": "লেবুর রসে ভেজানো তাজা মাছ ও চিংড়ি, পেঁয়াজ, টমেটো ও মরিচের সঙ্গে — উপকূলের প্রিয় খাবার।"
+  "description_bn": "লেবুর রসে ভেজানো তাজা মাছ ও চিংড়ি, পেঁয়াজ, টমেটো ও মরিচের সঙ্গে — উপকূলের প্রিয় খাবার।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tamal-de-elote",
@@ -6157,7 +6377,11 @@
    "vanilla-bean"
   ],
   "description": "Sweet fresh-corn tamales ground and steamed in their own husks, faintly sweet.",
-  "description_bn": "তাজা মিষ্টি ভুট্টা পিষে নিজের খোসায় ভাপানো মিষ্টি তামাল।"
+  "description_bn": "তাজা মিষ্টি ভুট্টা পিষে নিজের খোসায় ভাপানো মিষ্টি তামাল।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nuegados",
@@ -6266,7 +6490,11 @@
    "elach"
   ],
   "description": "Sweet deep-fried yuca or corn dough balls drizzled with panela honey, served with hot chilate.",
-  "description_bn": "প্যানেলা মধু ঢেলে দেওয়া মিষ্টি ডিপ-ফ্রাই করা ইউকা বা ভুট্টার ময়দার বল, গরম চিলাতের সঙ্গে পরিবেশিত।"
+  "description_bn": "প্যানেলা মধু ঢেলে দেওয়া মিষ্টি ডিপ-ফ্রাই করা ইউকা বা ভুট্টার ময়দার বল, গরম চিলাতের সঙ্গে পরিবেশিত।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mariscada",
@@ -6385,7 +6613,11 @@
    "dhonepata"
   ],
   "description": "A generous creamy seafood soup of shrimp, crab and fish, the Pacific coast's special-occasion dish.",
-  "description_bn": "চিংড়ি, কাঁকড়া ও মাছের ঘন ক্রিমি সামুদ্রিক স্যুপ, প্রশান্ত উপকূলের বিশেষ অনুষ্ঠানের খাবার।"
+  "description_bn": "চিংড়ি, কাঁকড়া ও মাছের ঘন ক্রিমি সামুদ্রিক স্যুপ, প্রশান্ত উপকূলের বিশেষ অনুষ্ঠানের খাবার।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "elote-loco-sv",
@@ -6497,7 +6729,11 @@
    "dhonepata"
   ],
   "description": "Grilled corn on the cob slathered with mayonnaise, ketchup, mustard and grated cheese, a fairground favourite.",
-  "description_bn": "মেয়োনিজ, কেচাপ, সরিষা ও কুচানো পনির মাখানো গ্রিল করা ভুট্টা, মেলার প্রিয় খাবার।"
+  "description_bn": "মেয়োনিজ, কেচাপ, সরিষা ও কুচানো পনির মাখানো গ্রিল করা ভুট্টা, মেলার প্রিয় খাবার।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "salpicon-sv",
@@ -6609,7 +6845,11 @@
    "capsicum"
   ],
   "description": "Cold minced beef tossed with radish, onion, mint and lime, served with rice.",
-  "description_bn": "মূলা, পেঁয়াজ, পুদিনা ও লেবুর সঙ্গে মেশানো ঠান্ডা কিমা গরুর মাংস, ভাতের সঙ্গে পরিবেশিত।"
+  "description_bn": "মূলা, পেঁয়াজ, পুদিনা ও লেবুর সঙ্গে মেশানো ঠান্ডা কিমা গরুর মাংস, ভাতের সঙ্গে পরিবেশিত।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "casamiento",
@@ -6723,7 +6963,11 @@
    "capsicum"
   ],
   "description": "Rice and black beans fried together, the everyday breakfast and dinner side.",
-  "description_bn": "ভাত ও কালো শিম একসঙ্গে ভাজা, প্রতিদিনের প্রাতঃরাশ ও রাতের খাবারের সঙ্গী।"
+  "description_bn": "ভাত ও কালো শিম একসঙ্গে ভাজা, প্রতিদিনের প্রাতঃরাশ ও রাতের খাবারের সঙ্গী।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pastelitos-sv",
@@ -6842,7 +7086,11 @@
    "gajor"
   ],
   "description": "Fried orange-tinted masa turnovers filled with picadillo, an afternoon snack.",
-  "description_bn": "পিকাদিলো ভরা কমলা রঙের ভাজা মাসা টার্নওভার, বিকেলের স্ন্যাকস।"
+  "description_bn": "পিকাদিলো ভরা কমলা রঙের ভাজা মাসা টার্নওভার, বিকেলের স্ন্যাকস।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "riguas",
@@ -6951,7 +7199,11 @@
    "dhonepata"
   ],
   "description": "Fresh-corn patties griddled on a banana leaf in corn season, topped with crema and fresh cheese.",
-  "description_bn": "ভুট্টার মৌসুমে কলাপাতায় সেঁকা তাজা ভুট্টার প্যাটি, ক্রিমা ও তাজা পনিরের সঙ্গে।"
+  "description_bn": "ভুট্টার মৌসুমে কলাপাতায় সেঁকা তাজা ভুট্টার প্যাটি, ক্রিমা ও তাজা পনিরের সঙ্গে।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tamales-pisques-sv",
@@ -6980,17 +7232,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "রাজমা - 200 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "কাঁচা মরিচ - 2-3, chopped (10 g)",
-   "ধনে গুঁড়া - 1 teaspoon (5 g)",
-   "মাসা হারিনা - 300 g",
-   "আদা - 2 teaspoons (10 g) (ঐচ্ছিক)",
+   "রাজমা - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "কাঁচা মরিচ - 2-3, কুচি করা (10 গ্রাম)",
+   "ধনে গুঁড়া - 1 চা চামচ (5 গ্রাম)",
+   "মাসা হারিনা - 300 গ্রাম",
+   "আদা - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cook the filling first: cut the Red Kidney Beans into small pieces and cook it with onion, garlic, tomato and spices on medium heat for 15 minutes until tender and well seasoned. Let it cool completely for 15 minutes, or the hot filling will melt the masa and tear the wrapping.",
@@ -7063,7 +7315,11 @@
    "ada"
   ],
   "description": "Salvadoran tamales of seasoned corn masa mixed with refried beans, wrapped in plantain leaves.",
-  "description_bn": "কলা পাতায় মোড়ানো মশলাদার ভুট্টার আটা ও ভাজা বিনের সালভাদোরান তামালেস।"
+  "description_bn": "কলা পাতায় মোড়ানো মশলাদার ভুট্টার আটা ও ভাজা বিনের সালভাদোরান তামালেস।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "curtido-sv",
@@ -7092,17 +7348,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ফুলকপি - 300 g",
-   "গাজর - 200 g",
-   "পেঁয়াজ - 200 g",
-   "ভিনেগার - 2 tablespoons (30 ml)",
-   "কাঁচা মরিচ - 2-3, chopped (10 g)",
-   "ধনে গুঁড়া - 1 teaspoon (5 g)",
-   "রসুন - 2 teaspoons (10 g) (ঐচ্ছিক)",
-   "লেবুর রস - 2 tablespoons (30 ml) (ঐচ্ছিক)",
+   "ফুলকপি - 300 গ্রাম",
+   "গাজর - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "ভিনেগার - 2 টেবিল চামচ (30 মিলি)",
+   "কাঁচা মরিচ - 2-3, কুচি করা (10 গ্রাম)",
+   "ধনে গুঁড়া - 1 চা চামচ (5 গ্রাম)",
+   "রসুন - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "লেবুর রস - 2 টেবিল চামচ (30 মিলি) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash all the vegetables for the Curtido very well under cold running water. Peel the Cauliflower and cut it into thin, even slices or small dice so every bite has the same texture and the dressing coats it evenly.",
@@ -7163,7 +7419,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "fulkopi",
+   "cauliflower",
    "gajor",
    "piyaj",
    "vinegar",
@@ -7175,7 +7431,11 @@
    "lebur-rosh"
   ],
   "description": "Salvadoran pickled cabbage slaw with carrot and chilli — the tangy, essential companion to pupusas.",
-  "description_bn": "গাজর ও মরিচ দিয়ে আচার করা সালভাদোরান বাঁধাকপির সালাদ — পুপুসার অপরিহার্য টক সঙ্গী।"
+  "description_bn": "গাজর ও মরিচ দিয়ে আচার করা সালভাদোরান বাঁধাকপির সালাদ — পুপুসার অপরিহার্য টক সঙ্গী।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "quesadilla-salvadorena",
@@ -7206,19 +7466,19 @@
    "Water - 100 ml"
   ],
   "ingredients_bn": [
-   "ময়দা - ৪০০ g",
-   "মোজারেলা - ২০০ g",
-   "কেসো ফ্রেস্কো - ২০০ g",
-   "ক্যাস্টার সুগার - ১০০ g",
+   "ময়দা - ৪০০ গ্রাম",
+   "মোজারেলা - ২০০ গ্রাম",
+   "কেসো ফ্রেস্কো - ২০০ গ্রাম",
+   "ক্যাস্টার সুগার - ১০০ গ্রাম",
    "ডিম - ৪টি",
-   "দুধ - ২৫০ ml",
-   "মাখন - ৬০ g",
-   "তিল - ২ টেবিল চামচ (20 g)",
+   "দুধ - ২৫০ মিলি",
+   "মাখন - ৬০ গ্রাম",
+   "তিল - ২ টেবিল চামচ (20 গ্রাম)",
    "ভ্যানিলা বিন - ১ চা চামচ ভ্যানিলা এসেন্স (ঐচ্ছিক)",
-   "বেকিং পাউডার - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "বেকিং পাউডার - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ২ টেবিল চামচ (মাখানোর জন্য)",
    "লবণ - ১/২ চা চামচ",
-   "পানি - ১০০ ml"
+   "পানি - ১০০ মিলি"
   ],
   "steps_en": [
    "Heat the oven to 180°C and line a baking tray with baking paper or grease it lightly with butter. Measure out all the ingredients before you start.",
@@ -7235,7 +7495,7 @@
    "Serve warm with hot coffee. Store leftovers in a covered container for up to 2 days; warm slices in the oven for 5 minutes before serving again."
   ],
   "steps_bn": [
-   "ওভেন ১৮০°C-এ গরম করুন এবং বেকিং ট্রেতে বেকিং কাগজ বিছান বা হালকা মাখন মাখিয়ে নিন৤ শুরু করার আগে সব উপকরণ মেপে নিন৤",
+   "ওভেন ১৮০°সে-এ গরম করুন এবং বেকিং ট্রেতে বেকিং কাগজ বিছান বা হালকা মাখন মাখিয়ে নিন৤ শুরু করার আগে সব উপকরণ মেপে নিন৤",
    "বড় বাটিতে ময়দা, চিনি, বেকিং পাউডার ও লবণ মেশান৤ চামচ দিয়ে নাড়ুন, যতক্ষণ না সমানভাবে মিশে যায়, বেকিং পাউডারের ডেলা না থাকে৤",
    "আলাদা বাটিতে ডিম, দুধ ও গলানো মাখন ফেটিয়ে নিন, যতক্ষণ না মসৃণ ও হালকা হলুদ হয়৤",
    "ভেজা মিশ্রণ শুকনো উপকরণে ঢেলে চামচ দিয়ে আলতো করে নাড়ুন, যতক্ষণ না মিশে যায়৤ শুকনো ময়দা দেখা না গেলেই থামুন: বেশি নাড়লে বেক শক্ত হয়ে যায়৤",
@@ -7293,7 +7553,11 @@
    "baking-powder"
   ],
   "description": "A sweet cheese cake from El Salvador, made with rice flour and cheese and topped with sesame seeds. A beloved Salvadoran dessert, eaten with coffee.",
-  "description_bn": "এল সালভাদরের মিষ্টি পনিরের কেক, চালের আটা ও পনির দিয়ে তৈরি, উপরে তিল। প্রিয় সালভাদোরীয় মিষ্টি, কফির সঙ্গে খাওয়া হয়।"
+  "description_bn": "এল সালভাদরের মিষ্টি পনিরের কেক, চালের আটা ও পনির দিয়ে তৈরি, উপরে তিল। প্রিয় সালভাদোরীয় মিষ্টি, কফির সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "enchiladas-salvadorenas",
@@ -7324,16 +7588,16 @@
   ],
   "ingredients_bn": [
    "ভুট্টার টরটিয়া - ৮টি",
-   "গরুর কিমা - ৫০০ g",
+   "গরুর কিমা - ৫০০ গ্রাম",
    "ডিম - ৪টি",
-   "বাঁধাকপি - ৪০০ g",
-   "গাজর - ২০০ g",
-   "পেঁয়াজ - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "টমেটো - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "মোজারেলা - ২০০ g",
-   "ক্যাপসিকাম - ৩০০ g (প্রায় ২টি বড়) (ঐচ্ছিক)",
+   "বাঁধাকপি - ৪০০ গ্রাম",
+   "গাজর - ২০০ গ্রাম",
+   "পেঁয়াজ - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "টমেটো - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "মোজারেলা - ২০০ গ্রাম",
+   "ক্যাপসিকাম - ৩০০ গ্রাম (প্রায় ২টি বড়) (ঐচ্ছিক)",
    "কাগজি লেবু - ২টি (ঐচ্ছিক)",
-   "রান্নার তেল - ৫০০ ml (ডুবো ভাজার জন্য)",
+   "রান্নার তেল - ৫০০ মিলি (ডুবো ভাজার জন্য)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -7355,7 +7619,7 @@
    "গরুর কিমা তৈরি করুন: মাংস হলে ঠান্ডা পানিতে ধুয়ে সমান টুকরো করে কেটে মুছে নিন৤ ১ চা চামচ লবণ ও এক চিমটি গোলমরিচ মাখান৤ কাঁচা মাংস ধরার পর হাত ধুয়ে নিন৤",
    "প্যানে মাঝারি-উচ্চ আঁচে ৩ টেবিল চামচ তেল গরম করে গরুর কিমা ৫-৬ মিনিট রান্না করুন, টুকরো উল্টে দিন, যতক্ষণ না বাইরে বাদামি হয় ও ভেতরে সেদ্ধ হয়, কোনো গোলাপি অংশ নেই৤ প্লেটে তুলে রাখুন৤",
    "তাজা সালাদ তৈরি করুন: কাটা বাঁধাকপি, গাজর ও পেঁয়াজ লেবুর রস, এক চিমটি লবণ ও একটু ভিনেগার দিয়ে মেশান৤ ১০ মিনিট রেখে দিন, যাতে একটু নরম হয় ও টক ভাব আসে৤",
-   "গভীর প্যানে মাঝারি-উচ্চ আঁচে প্রায় ৫০০ ml তেল গরম করুন৤ ছোট এক টুকরো তর্তিয়া ফেলে পরীক্ষা করুন: সঙ্গে সঙ্গে সিজল করে ভেসে উঠতে হবে৤ কয়েক সেকেন্ডে বাদামি হয়ে গেলে তেল বেশি গরম৤",
+   "গভীর প্যানে মাঝারি-উচ্চ আঁচে প্রায় ৫০০ মিলি তেল গরম করুন৤ ছোট এক টুকরো তর্তিয়া ফেলে পরীক্ষা করুন: সঙ্গে সঙ্গে সিজল করে ভেসে উঠতে হবে৤ কয়েক সেকেন্ডে বাদামি হয়ে গেলে তেল বেশি গরম৤",
    "তর্তিয়া বা কাসাভা একবারে এক-দুটি করে প্রতি পাশে ১-২ মিনিট ভাজুন, যতক্ষণ না মুচমুচে ও সোনালি হয়৤ মুখ ও হাত প্যান থেকে দূরে রাখুন: গরম তেল ছিটতে পারে৤ চিমটা ব্যবহার করুন, আঙুল নয়৤",
    "চিমটা বা ছিদ্রযুক্ত চামচ দিয়ে তুলে কাগজের তোয়ালেতে তেল ঝরিয়ে নিন৤ গরম থাকতেই একটু লবণ ছিটিয়ে দিন, যাতে লেগে যায়৤",
    "পরিষ্কার প্যানে অল্প তেলে ডিম ২-৩ মিনিট ভাজুন, উপরের দিক না উল্টে, যতক্ষণ না সাদা অংশ জমাট বাঁধে ও কুসুম নরম থাকে৤",
@@ -7409,7 +7673,11 @@
    "lime"
   ],
   "description": "Salvadoran enchiladas, crisp fried tortillas topped with beef, egg, cabbage, carrot and cheese. A beloved Salvadoran street food.",
-  "description_bn": "সালভাদোরীয় এনচিলাদাস, মুচমুচে ভাজা তর্তিয়ার উপর গরু, ডিম, বাঁধাকপি, গাজর ও পনির। প্রিয় সালভাদোরীয় স্ট্রিট ফুড।"
+  "description_bn": "সালভাদোরীয় এনচিলাদাস, মুচমুচে ভাজা তর্তিয়ার উপর গরু, ডিম, বাঁধাকপি, গাজর ও পনির। প্রিয় সালভাদোরীয় স্ট্রিট ফুড।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tamales-de-gallina",
@@ -7441,20 +7709,20 @@
    "Water - 500 ml"
   ],
   "ingredients_bn": [
-   "ভুট্টার গুঁড়া - ২০০ g",
-   "মুরগির বুকের মাংস - ৫০০ g",
-   "আলু - ৪০০ g",
-   "পেঁয়াজ - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "রসুন - ৪ কোয়া (10 g)",
-   "টমেটো - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "ক্যাপসিকাম - ৩০০ g (প্রায় ২টি বড়)",
-   "ধনেপাতা - ১ ছোট আঁটি (10 g)",
-   "আচিওটে (অ্যানাটো) - ১ চা চামচ (2 g)",
-   "সবুজ জলপাই - ১০০ g (ঐচ্ছিক)",
+   "ভুট্টার গুঁড়া - ২০০ গ্রাম",
+   "মুরগির বুকের মাংস - ৫০০ গ্রাম",
+   "আলু - ৪০০ গ্রাম",
+   "পেঁয়াজ - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "রসুন - ৪ কোয়া (10 গ্রাম)",
+   "টমেটো - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "ক্যাপসিকাম - ৩০০ গ্রাম (প্রায় ২টি বড়)",
+   "ধনেপাতা - ১ ছোট আঁটি (10 গ্রাম)",
+   "আচিওটে (অ্যানাটো) - ১ চা চামচ (2 গ্রাম)",
+   "সবুজ জলপাই - ১০০ গ্রাম (ঐচ্ছিক)",
    "কাগজি লেবু - ২টি (ঐচ্ছিক)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - ৫০০ ml"
+   "পানি - ৫০০ মিলি"
   ],
   "steps_en": [
    "Prepare the filling: cook the chicken with onion, garlic, tomato and capsicum in a pan until tender and well seasoned, then shred or chop it into small pieces. Let it cool for 10 minutes.",
@@ -7478,7 +7746,7 @@
    "মাসার মাঝখানে ২ টেবিল চামচ পুর দিন এবং উপরে একটু সস বা এক টুকরো ক্যাপসিকাম দিন৤",
    "পাতার লম্বা দিক দুটি পুরের উপর ভাঁজ করে দিন, যাতে একে অপরের উপর পড়ে, তারপর প্রান্ত দুটি উপরে ভাঁজ করে সুন্দর প্যাকেট বানান৤ মাসা ভেতরে বন্ধ থাকবে, পুর বেরিয়ে আসবে না৤",
    "প্রতিটি প্যাকেট পাতার সরু ফালি বা রান্নাঘরের সুতো দিয়ে আলগা করে বেঁধে দিন, যাতে আকৃতি ধরে রাখে কিন্তু ভাপ ভেতরে ঢুকতে পারে৤",
-   "বড় স্টিমার পাত্রে প্রায় ৫০০ ml পানি দিয়ে ফুটিয়ে নিন৤ প্যাকেটগুলো স্টিমারের ঝুড়িতে খাড়া করে বা এক স্তরে সাজান, মাঝে ফাঁকা রেখে৤",
+   "বড় স্টিমার পাত্রে প্রায় ৫০০ মিলি পানি দিয়ে ফুটিয়ে নিন৤ প্যাকেটগুলো স্টিমারের ঝুড়িতে খাড়া করে বা এক স্তরে সাজান, মাঝে ফাঁকা রেখে৤",
    "টাইট ঢাকনা দিয়ে মাঝারি আঁচে ৪৫-৬০ মিনিট ভাপে রান্না করুন৤ প্রতি ২০ মিনিটে পানির মাত্রা দেখুন এবং কমে গেলে ফুটন্ত পানি দিন, নইলে পাত্র পুড়ে যাবে৤",
    "একটি প্যাকেট পরীক্ষা করুন: খুলে দেখুন মাসা শক্ত, পুরো সেদ্ধ হয়েছে এবং পাতা থেকে সহজে ছাড়ছে কি না৤ এখনও নরম বা আঠালো থাকলে আরও ১৫ মিনিট ভাপ দিন৤",
    "চিমটা দিয়ে প্যাকেট সাবধানে তুলে ৫ মিনিট রেখে দিন৤ একটু ঠান্ডা হলে শক্ত হয়ে যাবে৤",
@@ -7530,7 +7798,11 @@
    "lime"
   ],
   "description": "Salvadoran tamales of cornmeal filled with chicken, potato and vegetables, wrapped in banana leaves and steamed. A classic of Salvadoran celebrations.",
-  "description_bn": "সালভাদোরীয় তামালে — ভুট্টার ময়দায় মুরগি, আলু ও সবজির পুর, কলার পাতায় মুড়িয়ে ভাপে রান্না করা। সালভাদোরীয় উদযাপনের ক্লাসিক পদ।"
+  "description_bn": "সালভাদোরীয় তামালে — ভুট্টার ময়দায় মুরগি, আলু ও সবজির পুর, কলার পাতায় মুড়িয়ে ভাপে রান্না করা। সালভাদোরীয় উদযাপনের ক্লাসিক পদ।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-pata-sv",
@@ -7562,17 +7834,17 @@
    "Water - 1 litre (as needed)"
   ],
   "ingredients_bn": [
-   "গরুর ভুঁড়ি (বট) - ৫০০ g",
-   "কাসাভা - ৪০০ g",
-   "ভুট্টা - ৩০০ g (প্রায় ২ কাপ)",
-   "প্লান্টেন - ৪০০ g (প্রায় ৩টি)",
-   "পেঁয়াজ - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "রসুন - ৪ কোয়া (10 g)",
-   "টমেটো - ৩০০ g (প্রায় ৩টি মাঝারি)",
+   "গরুর ভুঁড়ি (বট) - ৫০০ গ্রাম",
+   "কাসাভা - ৪০০ গ্রাম",
+   "ভুট্টা - ৩০০ গ্রাম (প্রায় ২ কাপ)",
+   "প্লান্টেন - ৪০০ গ্রাম (প্রায় ৩টি)",
+   "পেঁয়াজ - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "রসুন - ৪ কোয়া (10 গ্রাম)",
+   "টমেটো - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
    "কাগজি লেবু - ২টি",
-   "ধনেপাতা - ১ ছোট আঁটি (10 g)",
-   "ক্যাপসিকাম - ৩০০ g (প্রায় ২টি বড়) (ঐচ্ছিক)",
-   "কাঁচা মরিচ - ২-৩টি (10 g) (ঐচ্ছিক)",
+   "ধনেপাতা - ১ ছোট আঁটি (10 গ্রাম)",
+   "ক্যাপসিকাম - ৩০০ গ্রাম (প্রায় ২টি বড়) (ঐচ্ছিক)",
+   "কাঁচা মরিচ - ২-৩টি (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - ১ লিটার (প্রয়োজনমতো)"
@@ -7651,7 +7923,11 @@
    "kacha-morich"
   ],
   "description": "A rich cow foot and tripe soup from El Salvador, with cassava, corn and plantain in a tomato broth. A traditional Salvadoran soup.",
-  "description_bn": "এল সালভাদরের সমৃদ্ধ গরুর পা ও ট্রাইপের স্যুপ, কাসাভা, ভুট্টা ও কলা টমেটোর ঝোলে। ঐতিহ্যবাহী সালভাদোরীয় স্যুপ।"
+  "description_bn": "এল সালভাদরের সমৃদ্ধ গরুর পা ও ট্রাইপের স্যুপ, কাসাভা, ভুট্টা ও কলা টমেটোর ঝোলে। ঐতিহ্যবাহী সালভাদোরীয় স্যুপ।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-res-sv",
@@ -7683,17 +7959,17 @@
    "Water - 1 litre (as needed)"
   ],
   "ingredients_bn": [
-   "গরুর নলা - ৫০০ g",
-   "কাসাভা - ৪০০ g",
-   "ভুট্টা - ৩০০ g (প্রায় ২ কাপ)",
-   "আলু - ৪০০ g",
-   "প্লান্টেন - ৪০০ g (প্রায় ৩টি)",
-   "পেঁয়াজ - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "রসুন - ৪ কোয়া (10 g)",
-   "টমেটো - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "ধনেপাতা - ১ ছোট আঁটি (10 g)",
+   "গরুর নলা - ৫০০ গ্রাম",
+   "কাসাভা - ৪০০ গ্রাম",
+   "ভুট্টা - ৩০০ গ্রাম (প্রায় ২ কাপ)",
+   "আলু - ৪০০ গ্রাম",
+   "প্লান্টেন - ৪০০ গ্রাম (প্রায় ৩টি)",
+   "পেঁয়াজ - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "রসুন - ৪ কোয়া (10 গ্রাম)",
+   "টমেটো - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "ধনেপাতা - ১ ছোট আঁটি (10 গ্রাম)",
    "কাগজি লেবু - ২টি (ঐচ্ছিক)",
-   "ক্যাপসিকাম - ৩০০ g (প্রায় ২টি বড়) (ঐচ্ছিক)",
+   "ক্যাপসিকাম - ৩০০ গ্রাম (প্রায় ২টি বড়) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - ১ লিটার (প্রয়োজনমতো)"
@@ -7772,7 +8048,11 @@
    "capsicum"
   ],
   "description": "A hearty beef soup from El Salvador, with cassava, corn, potato and plantain in a rich broth. A beloved Salvadoran family soup.",
-  "description_bn": "এল সালভাদরের হৃদয়গ্রাহী গরুর স্যুপ, কাসাভা, ভুট্টা, আলু ও কলা ঘন ঝোলে। প্রিয় সালভাদোরীয় পারিবারিক স্যুপ।"
+  "description_bn": "এল সালভাদরের হৃদয়গ্রাহী গরুর স্যুপ, কাসাভা, ভুট্টা, আলু ও কলা ঘন ঝোলে। প্রিয় সালভাদোরীয় পারিবারিক স্যুপ।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yuca-frita-sv",
@@ -7802,17 +8082,17 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "কাসাভা - ৪০০ g",
-   "বাঁধাকপি - ৪০০ g",
-   "গাজর - ২০০ g",
-   "পেঁয়াজ - ৩০০ g (প্রায় ৩টি মাঝারি)",
+   "কাসাভা - ৪০০ গ্রাম",
+   "বাঁধাকপি - ৪০০ গ্রাম",
+   "গাজর - ২০০ গ্রাম",
+   "পেঁয়াজ - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
    "কাগজি লেবু - ২টি",
-   "ভিনেগার - ২ টেবিল চামচ (30 ml)",
-   "কাঁচা মরিচ - ২-৩টি (10 g)",
-   "ধনেপাতা - ১ ছোট আঁটি (10 g)",
-   "টমেটো - ৩০০ g (প্রায় ৩টি মাঝারি) (ঐচ্ছিক)",
-   "ক্যাপসিকাম - ৩০০ g (প্রায় ২টি বড়) (ঐচ্ছিক)",
-   "রান্নার তেল - ৫০০ ml (ডুবো ভাজার জন্য)",
+   "ভিনেগার - ২ টেবিল চামচ (30 মিলি)",
+   "কাঁচা মরিচ - ২-৩টি (10 গ্রাম)",
+   "ধনেপাতা - ১ ছোট আঁটি (10 গ্রাম)",
+   "টমেটো - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি) (ঐচ্ছিক)",
+   "ক্যাপসিকাম - ৩০০ গ্রাম (প্রায় ২টি বড়) (ঐচ্ছিক)",
+   "রান্নার তেল - ৫০০ মিলি (ডুবো ভাজার জন্য)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -7834,7 +8114,7 @@
    "কাসাভার খোসা ছাড়িয়ে প্রায় ৮ সেমি লম্বা পুরু টুকরো করে কাটুন৤ লবণ পানিতে ফুটিয়ে ১৫ মিনিট রান্না করুন, যতক্ষণ না একটু নরম হয়, তারপর পানি ঝরিয়ে ভালো করে মুছে নিন৤",
    "সেদ্ধ কাসাভা পরিষ্কার কাপড় দিয়ে খুব ভালো করে মুছে শুকিয়ে নিন৤ ভেজা কাসাভা গরম তেলে জোরে ছিটে, তাই সময় নিয়ে প্রতিটি টুকরো শুকিয়ে নিন৤",
    "তাজা সালাদ তৈরি করুন: কাটা বাঁধাকপি, গাজর ও পেঁয়াজ লেবুর রস, এক চিমটি লবণ ও একটু ভিনেগার দিয়ে মেশান৤ ১০ মিনিট রেখে দিন, যাতে একটু নরম হয় ও টক ভাব আসে৤",
-   "গভীর প্যানে মাঝারি-উচ্চ আঁচে প্রায় ৫০০ ml তেল গরম করুন৤ ছোট এক টুকরো তর্তিয়া ফেলে পরীক্ষা করুন: সঙ্গে সঙ্গে সিজল করে ভেসে উঠতে হবে৤ কয়েক সেকেন্ডে বাদামি হয়ে গেলে তেল বেশি গরম৤",
+   "গভীর প্যানে মাঝারি-উচ্চ আঁচে প্রায় ৫০০ মিলি তেল গরম করুন৤ ছোট এক টুকরো তর্তিয়া ফেলে পরীক্ষা করুন: সঙ্গে সঙ্গে সিজল করে ভেসে উঠতে হবে৤ কয়েক সেকেন্ডে বাদামি হয়ে গেলে তেল বেশি গরম৤",
    "তর্তিয়া বা কাসাভা একবারে এক-দুটি করে প্রতি পাশে ১-২ মিনিট ভাজুন, যতক্ষণ না মুচমুচে ও সোনালি হয়৤ মুখ ও হাত প্যান থেকে দূরে রাখুন: গরম তেল ছিটতে পারে৤ চিমটা ব্যবহার করুন, আঙুল নয়৤",
    "চিমটা বা ছিদ্রযুক্ত চামচ দিয়ে তুলে কাগজের তোয়ালেতে তেল ঝরিয়ে নিন৤ গরম থাকতেই একটু লবণ ছিটিয়ে দিন, যাতে লেগে যায়৤",
    "ভাজা কাসাভা বাইরে মুচমুচে ও সোনালি এবং ভেতরে ফুলে ওঠা হওয়া উচিত৤ কোনো টুকরো মাঝখানে এখনও শক্ত থাকলে আরও ১ মিনিট ভাজুন৤",
@@ -7888,7 +8168,11 @@
    "capsicum"
   ],
   "description": "Fried cassava from El Salvador, served with curtido, a pickled cabbage and carrot slaw. A beloved Salvadoran street food, served in the halal version without the usual pork topping.",
-  "description_bn": "এল সালভাদরের ভাজা কাসাভা, কুর্তিদো — আচার করা বাঁধাকপি ও গাজরের সালাদের সঙ্গে। প্রিয় সালভাদোরীয় স্ট্রিট ফুড, হালাল সংস্করণে শুয়োরের মাংসের টপিং ছাড়া পরিবেশন করা হয়।"
+  "description_bn": "এল সালভাদরের ভাজা কাসাভা, কুর্তিদো — আচার করা বাঁধাকপি ও গাজরের সালাদের সঙ্গে। প্রিয় সালভাদোরীয় স্ট্রিট ফুড, হালাল সংস্করণে শুয়োরের মাংসের টপিং ছাড়া পরিবেশন করা হয়।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "atol-de-elote",
@@ -7912,12 +8196,12 @@
    "Cornmeal 200 g (optional)"
   ],
   "ingredients_bn": [
-   "ভুট্টা 300 g",
-   "দুধ 500 ml",
-   "ক্যাস্টার সুগার 60 g (4 tablespoons)",
-   "দারুচিনি 1/2 teaspoon",
-   "ভ্যানিলা বিন 1 teaspoon",
-   "ভুট্টার গুঁড়া 200 g (optional)"
+   "ভুট্টা 300 গ্রাম",
+   "দুধ 500 মিলি",
+   "ক্যাস্টার সুগার 60 গ্রাম (4 টেবিল চামচ)",
+   "দারুচিনি 1/2 চা চামচ",
+   "ভ্যানিলা বিন 1 চা চামচ",
+   "ভুট্টার গুঁড়া 200 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Read the whole recipe for Atol de Elote once, rinse the cups or glasses, and measure the tea, coffee, milk and sweetener so everything is ready.",
@@ -7984,7 +8268,11 @@
    "cornmeal"
   ],
   "description": "A warm, sweet corn drink thickened with fresh corn and cinnamon.",
-  "description_bn": "তাজা ভুট্টা ও দারুচিনি দিয়ে ঘন করা উষ্ণ মিষ্টি ভুট্টার পানীয়।"
+  "description_bn": "তাজা ভুট্টা ও দারুচিনি দিয়ে ঘন করা উষ্ণ মিষ্টি ভুট্টার পানীয়।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "panes-con-pollo",
@@ -8012,14 +8300,14 @@
    "Salt 1 teaspoon"
   ],
   "ingredients_bn": [
-   "মুরগির বুকের মাংস 500 g",
-   "ব্যাগেট 200 g",
-   "টমেটো 200 g",
-   "পেঁয়াজ 200 g",
-   "শসা 300 g",
-   "মেয়োনিজ 2 tablespoons",
-   "ক্যাপসিকাম 300 g (optional)",
-   "কাগজি লেবু 1 whole (optional)",
+   "মুরগির বুকের মাংস 500 গ্রাম",
+   "ব্যাগেট 200 গ্রাম",
+   "টমেটো 200 গ্রাম",
+   "পেঁয়াজ 200 গ্রাম",
+   "শসা 300 গ্রাম",
+   "মেয়োনিজ 2 টেবিল চামচ",
+   "ক্যাপসিকাম 300 গ্রাম (ঐচ্ছিক)",
+   "কাগজি লেবু 1 গোটা (ঐচ্ছিক)",
    "রান্নার তেল 3 টেবিল চামচ",
    "লবণ 1 চা চামচ"
   ],
@@ -8097,7 +8385,11 @@
    "lime"
   ],
   "description": "A Salvadoran chicken sandwich with tomato sauce, cucumber and onion.",
-  "description_bn": "টমেটো সস, শসা ও পেঁয়াজ দেওয়া সালভাদরীয় মুরগির স্যান্ডউইচ।"
+  "description_bn": "টমেটো সস, শসা ও পেঁয়াজ দেওয়া সালভাদরীয় মুরগির স্যান্ডউইচ।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-gallina-sv",
@@ -8206,7 +8498,11 @@
    "dhonepata"
   ],
   "description": "Salvadoran hen soup with corn and potato, served for family gatherings.",
-  "description_bn": "সালভাদরের মুরগির স্যুপ ভুট্টা ও আলু দিয়ে, পারিবারিক আড্ডার খাবার।"
+  "description_bn": "সালভাদরের মুরগির স্যুপ ভুট্টা ও আলু দিয়ে, পারিবারিক আড্ডার খাবার।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "el-salvador-pupusas",
@@ -8313,10 +8609,12 @@
    "lobon-chikon"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Salvadoran Pupusas is a Snacks & Street Food dish from El Salvador.",
+  "description_bn": "এল সালভাদর পুপুসা রেসিপি — El Salvador এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "El Salvador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8428,10 +8726,12 @@
   "optional": [
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Salvadoran Carne Asada is a BBQ & Grill dish from El Salvador.",
+  "description_bn": "সালভাদোরান কার্নে আসাদা রেসিপি — El Salvador এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "El Salvador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8558,10 +8858,12 @@
    "black-pepper",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Salvadoran Arroz con Pollo is a Rice & Biryani dish from El Salvador.",
+  "description_bn": "সালভাদোরান আরোস কন পোয়ো রেসিপি — El Salvador এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "El Salvador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8691,10 +8993,12 @@
    "halal-vegetarian-rennet-cheese",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Salvadoran Chicken Spaghetti is a Noodles & Pasta dish from El Salvador.",
+  "description_bn": "সালভাদোরান চিকেন স্প্যাগেটি রেসিপি — El Salvador এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "El Salvador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8814,17 +9118,19 @@
    "oregano"
   ],
   "optional": [
-   "tejpata",
+   "bay-leaf",
    "sweet-paprika",
    "vegetable-oil",
    "lobon-chikon",
    "black-pepper",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Salvadoran Gallina en Salsa is a Curry dish from El Salvador.",
+  "description_bn": "সালভাদোরান গায়িনা এন সালসা রেসিপি — El Salvador এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "El Salvador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8939,10 +9245,12 @@
    "white-vinegar",
    "oregano"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Salvadoran Cheese Pupusas is a Vegetarian dish from El Salvador.",
+  "description_bn": "সালভাদোরান চিজ পুপুসাস রেসিপি — El Salvador এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "El Salvador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9063,10 +9371,12 @@
    "lobon-chikon",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Salvadoran Pollo en Crema is a Meat & Chicken dish from El Salvador.",
+  "description_bn": "সালভাদোরান পোলো এন ক্রেমা রেসিপি — El Salvador এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "El Salvador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9184,10 +9494,12 @@
    "lobon-chikon",
    "sesame-seeds"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Salvadoran Quesadilla Bread is a Bread & Roti dish from El Salvador.",
+  "description_bn": "সালভাদোরান কেসাদিয়া রুটি রেসিপি — El Salvador এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "El Salvador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9295,10 +9607,12 @@
    "black-pepper"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Salvadoran Tomato Salad is a Salad & Sides dish from El Salvador.",
+  "description_bn": "সালভাদোরান টমেটো সালাদ রেসিপি — El Salvador এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "El Salvador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9417,10 +9731,12 @@
    "lime",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Salvadoran Sopa de Gallina is a Soup dish from El Salvador.",
+  "description_bn": "সালভাদোরান সোপা দে গাইয়িনা রেসিপি — El Salvador এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "El Salvador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9538,10 +9854,12 @@
    "black-pepper",
    "cabbage-slaw"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Salvadoran Pastelitos is a Snacks & Street Food dish from El Salvador.",
+  "description_bn": "সালভাদোরান পাস্তেলিতোস রেসিপি — El Salvador এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "El Salvador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9657,10 +9975,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Salvadoran Grilled Chicken is a BBQ & Grill dish from El Salvador.",
+  "description_bn": "এল সালভাদরের গ্রিলড চিকেন রেসিপি — El Salvador এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "El Salvador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9775,10 +10095,12 @@
    "corn-husks",
    "soured-cream"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Salvadoran Tamales de Elote is a Breakfast dish from El Salvador.",
+  "description_bn": "সালভাদোরান তামালেস দে এলোতে রেসিপি — El Salvador এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "El Salvador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9900,10 +10222,12 @@
    "bashmoti",
    "cilantro"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Salvadoran Sopa de Gallina is a Soup dish from El Salvador.",
+  "description_bn": "সালভাদোরান সোপা দে গায়িনা রেসিপি — El Salvador এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "El Salvador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10011,10 +10335,12 @@
    "dhonepata"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Salvadoran Cucumber Salad is a Salad & Sides dish from El Salvador.",
+  "description_bn": "সালভাদরান শসার সালাদ রেসিপি — El Salvador এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "El Salvador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10124,10 +10450,12 @@
   "optional": [
    "scrambled-eggs"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Salvadoran Casamiento is a Breakfast dish from El Salvador.",
+  "description_bn": "সালভাদোরান কাসামিয়েন্তো রেসিপি — El Salvador এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "El Salvador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10242,10 +10570,12 @@
    "black-pepper",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Salvadoran Potato Salad is a Salad & Sides dish from El Salvador.",
+  "description_bn": "সালভাদোরান আলু সালাদ রেসিপি — El Salvador এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "El Salvador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10353,10 +10683,12 @@
   "optional": [
    "sesame-seeds"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Salvadoran Pan de Yema is a Bread & Roti dish from El Salvador.",
+  "description_bn": "সালভাদোরান পান দে ইয়েমা রেসিপি — El Salvador এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "El Salvador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10471,10 +10803,12 @@
    "gajor",
    "white-vinegar"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Salvadoran Bean & Cheese Pupusas is a Vegetarian dish from El Salvador.",
+  "description_bn": "সালভাদোরান বিন ও চিজ পুপুসাস রেসিপি — El Salvador এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "El Salvador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10589,10 +10923,12 @@
    "vanilla-extract",
    "sesame-seeds"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Salvadoran Quesadilla is a Breakfast dish from El Salvador.",
+  "description_bn": "সালভাদোরান কেসাদিয়া রেসিপি — El Salvador এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "El Salvador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10669,7 +11005,7 @@
    "kcal": 160,
    "protein": 4,
    "carbs": 32,
-   "fat": 0,
+   "fat": 0.3,
    "fiber_g": 6.2,
    "sugar_g": 15.2,
    "sodium_mg": 1842,
@@ -10704,10 +11040,12 @@
   "optional": [
    "chini-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Salvadoran Curtido is a Salad & Sides dish from El Salvador.",
+  "description_bn": "সালভাদোরান কুর্তিদো রেসিপি — El Salvador এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "El Salvador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10823,10 +11161,12 @@
    "dhone-gura",
    "pudina"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Salvadoran Sopa de Fideos is a Noodles & Pasta dish from El Salvador.",
+  "description_bn": "সালভাদোরান সোপা দে ফিদেওস রেসিপি — El Salvador এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "El Salvador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10932,7 +11272,11 @@
    "capsicum"
   ],
   "description": "El Salvador's national dish — thick corn cakes stuffed with cheese and beans.",
-  "description_bn": "এল সালভাদরের জাতীয় খাবার — পনির ও ডাল ভরা মোটা ভুট্টার কেক।"
+  "description_bn": "এল সালভাদরের জাতীয় খাবার — পনির ও ডাল ভরা মোটা ভুট্টার কেক।",
+  "cuisines": [
+   "El Salvador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pupusas-de-frijol-con-queso-sv",
@@ -10968,17 +11312,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Red Kidney Beans, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Red Kidney Beans, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Mozzarella and Canola Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Moida (Refined Flour), Red Kidney Beans and Tomato and stir to mix everything together.",
+   "Add Refined Flour, Red Kidney Beans and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Garlic and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, লাল রাজমা শিম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লাল রাজমা শিম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মোজারেলা ও ক্যানোলা তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ময়দা, লাল রাজমা শিম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10990,7 +11334,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1425.3,
    "protein": 59.0,
@@ -11032,7 +11376,10 @@
   "description": "Pupusas de Frijol con Queso — Salvadoran corn cakes stuffed with beans and cheese.",
   "description_bn": "পুপুসাস দে ফ্রিহোল কোন কেসো — শিম ও পনির ভরা সালভাদরের ভুট্টার পিঠা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "pupusas-de-pollo-sv",
@@ -11068,17 +11415,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Chicken, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Mozzarella and Canola Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Moida (Refined Flour), Chicken and Tomato and stir to mix everything together.",
+   "Add Refined Flour, Chicken and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Garlic and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, মুরগি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মোজারেলা ও ক্যানোলা তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ময়দা, মুরগি ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11090,7 +11437,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1564.8,
    "protein": 107.6,
@@ -11132,7 +11479,10 @@
   "description": "Pupusas de Pollo — Salvadoran corn cakes stuffed with chicken and cheese.",
   "description_bn": "পুপুসাস দে পোয়ো — মুরগি ও পনির ভরা সালভাদরের ভুট্টার পিঠা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "pupusas-de-camaron-sv",
@@ -11168,17 +11518,17 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Prawn, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Prawn, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Mozzarella and Canola Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Moida (Refined Flour), Prawn and Tomato and stir to mix everything together.",
+   "Add Refined Flour, Prawn and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Garlic and Green Chilli near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চিংড়ি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মোজারেলা ও ক্যানোলা তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ময়দা, চিংড়ি ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11190,7 +11540,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1385.0,
    "protein": 81.6,
@@ -11232,7 +11582,10 @@
   "description": "Pupusas de Camarón — Salvadoran corn cakes stuffed with prawns and cheese.",
   "description_bn": "পুপুসাস দে কামারোন — চিংড়ি ও পনির ভরা সালভাদরের ভুট্টার পিঠা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "tamales-de-frijoles-sv",
@@ -11268,7 +11621,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Red Kidney Beans, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Red Kidney Beans, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Canola Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Cornmeal, Red Kidney Beans and Capsicum and stir to mix everything together.",
@@ -11278,7 +11631,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, লাল রাজমা শিম, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লাল রাজমা শিম, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্যানোলা তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ভুট্টার গুঁড়া, লাল রাজমা শিম ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11290,7 +11643,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 790.3,
    "protein": 25.7,
@@ -11332,7 +11685,10 @@
   "description": "Tamales de Frijoles — Salvadoran cornmeal tamales filled with beans.",
   "description_bn": "তামালেস দে ফ্রিহোলেস — শিমের পুর ভরা সালভাদরের ভুট্টার তামাল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "sopa-de-pollo-sv",
@@ -11370,17 +11726,17 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Murgir Stock (Chicken Stock), Potato, Carrot and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Potato, Carrot and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Chicken, Murgir Stock (Chicken Stock), Potato and Carrot and stir to mix everything together.",
+   "Add Chicken, Chicken Stock, Potato and Carrot and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum and Lime near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, মুরগির স্টক, আলু, গাজর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, আলু, গাজর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, মুরগির স্টক, আলু ও গাজর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11392,7 +11748,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 600.7,
    "protein": 70.8,
@@ -11435,7 +11791,10 @@
   "description": "Sopa de Pollo — Salvadoran chicken soup with potato, carrot and herbs.",
   "description_bn": "সোপা দে পোয়ো — আলু, গাজর ও ভেষজ দিয়ে রান্না সালভাদরের মুরগির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "sopa-de-queso-sv",
@@ -11495,7 +11854,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 851.7,
    "protein": 37.1,
@@ -11538,7 +11897,10 @@
   "description": "Sopa de Queso — Salvadoran cheese soup with potato, milk and herbs.",
   "description_bn": "সোপা দে কেসো — আলু, দুধ ও ভেষজ দিয়ে রান্না সালভাদরের পনিরের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "arroz-con-frijoles-sv",
@@ -11598,7 +11960,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1045.7,
    "protein": 32.3,
@@ -11641,7 +12003,10 @@
   "description": "Arroz con Frijoles — Salvadoran rice cooked with red beans and peppers.",
   "description_bn": "আরোস কোন ফ্রিহোলেস — লাল শিম ও মরিচ দিয়ে রান্না সালভাদরের ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "arroz-con-leche-sv",
@@ -11675,17 +12040,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Get Long-Grain White Rice, Chini Chikon (Fine Sugar) and Vanilla Bean ready before you start.",
+   "Wash and prepare Long-Grain White Rice — cut them into even pieces so they cook at the same speed.",
    "Heat Milk in a large pot over medium heat.",
    "Add Cinnamon and Cloves and stir until fragrant.",
-   "Add Long-Grain White Rice, Chini Chikon (Fine Sugar), Vanilla Bean and Milk and stir to mix everything together.",
+   "Add Long-Grain White Rice, Fine Sugar, Vanilla Bean and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "লম্বা দানার সাদা চাল, চিকন চিনি ও ভ্যানিলা বিন প্রস্তুত রাখুন।",
+   "লম্বা দানার সাদা চাল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ গরম করুন।",
    "দারুচিনি ও লবঙ্গ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "লম্বা দানার সাদা চাল, চিকন চিনি, ভ্যানিলা বিন ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11697,7 +12062,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 888.4,
    "protein": 18.2,
@@ -11738,7 +12103,10 @@
   "description": "Arroz con Leche — Salvadoran rice pudding with milk, cinnamon and vanilla.",
   "description_bn": "আরোস কোন লেচে — দুধ, দারুচিনি ও ভ্যানিলা দিয়ে রান্না সালভাদরের চালের পায়েস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "pollo-guisado-sv",
@@ -11798,7 +12166,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 574.5,
    "protein": 70.3,
@@ -11841,7 +12209,10 @@
   "description": "Pollo Guisado — Salvadoran chicken stewed in a tomato and cumin sauce.",
   "description_bn": "পোয়ো গিসাদো — টমেটো ও জিরার ঝোলে রান্না সালভাদরের মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "pollo-asado-sv",
@@ -11901,7 +12272,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 588.1,
    "protein": 66.9,
@@ -11944,7 +12315,10 @@
   "description": "Pollo Asado — Salvadoran roast chicken marinated in lemon and cumin.",
   "description_bn": "পোয়ো আসাদো — লেবু ও জিরায় মাখিয়ে সেঁকা সালভাদরের মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "pupusas-de-loroco-sv",
@@ -11980,7 +12354,7 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Masa Harina, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Mozzarella and Queso Fresco in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
    "Add Masa Harina and Tomato and stir to mix everything together.",
@@ -11990,7 +12364,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মাসা হারিনা, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মোজারেলা ও কেসো ফ্রেস্কো গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মাসা হারিনা ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12002,7 +12376,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1423.2,
    "protein": 59.1,
@@ -12044,7 +12418,10 @@
   "description": "Corn pupusa stuffed with cheese and loroco flower buds.",
   "description_bn": "পনির ও লোরোকো ফুলের কুঁড়ি ভরা ভুট্টার পুপুসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "pupusas-de-ayote-sv",
@@ -12080,7 +12457,7 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Masa Harina, Pumpkin, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Mozzarella in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
    "Add Masa Harina, Pumpkin and Tomato and stir to mix everything together.",
@@ -12090,7 +12467,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মাসা হারিনা, কুমড়া, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মোজারেলা গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মাসা হারিনা, কুমড়া ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12102,7 +12479,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1150.2,
    "protein": 41.4,
@@ -12144,7 +12521,10 @@
   "description": "Corn pupusa stuffed with squash and cheese.",
   "description_bn": "কুমড়া ও পনির ভরা ভুট্টার পুপুসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "pupusas-de-chipilin-sv",
@@ -12180,7 +12560,7 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Masa Harina, Chipilín Leaves, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chipilín Leaves, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Mozzarella in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
    "Add Masa Harina, Chipilín Leaves and Tomato and stir to mix everything together.",
@@ -12190,7 +12570,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মাসা হারিনা, চিপিলিন পাতা, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিপিলিন পাতা, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মোজারেলা গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মাসা হারিনা, চিপিলিন পাতা ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12202,7 +12582,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1135.7,
    "protein": 41.9,
@@ -12244,7 +12624,10 @@
   "description": "Corn pupusa stuffed with chipilin greens and cheese.",
   "description_bn": "চিপিলিন শাক ও পনির ভরা ভুট্টার পুপুসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "sopa-de-ejotes-sv",
@@ -12304,7 +12687,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 640.7,
    "protein": 74.3,
@@ -12347,7 +12730,10 @@
   "description": "Green bean soup with chicken, tomato and onion.",
   "description_bn": "মুরগি, টমেটো ও পেঁয়াজের সঙ্গে সবুজ শিমের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "gallina-en-salsa-sv",
@@ -12407,7 +12793,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 598.2,
    "protein": 71.8,
@@ -12450,7 +12836,10 @@
   "description": "Hen braised in a rich tomato and pepper sauce.",
   "description_bn": "ঘন টমেটো ও মরিচের সসে রান্না করা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "carne-en-salsa-sv",
@@ -12510,7 +12899,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 652.8,
    "protein": 57.6,
@@ -12553,7 +12942,10 @@
   "description": "Beef braised in a rich tomato and pepper sauce.",
   "description_bn": "ঘন টমেটো ও মরিচের সসে রান্না করা গরুর মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "tamal-de-chipilin-sv",
@@ -12589,7 +12981,7 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Chipilín Leaves, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chipilín Leaves, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Queso Fresco in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Cornmeal, Chipilín Leaves and Tomato and stir to mix everything together.",
@@ -12599,7 +12991,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, চিপিলিন পাতা, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিপিলিন পাতা, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে কেসো ফ্রেস্কো গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ভুট্টার গুঁড়া, চিপিলিন পাতা ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12611,7 +13003,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 751.7,
    "protein": 31.3,
@@ -12653,7 +13045,10 @@
   "description": "Corn tamal filled with chipilin greens and fresh cheese.",
   "description_bn": "চিপিলিন শাক ও তাজা পনির ভরা ভুট্টার তামাল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "ensalada-de-ejotes-sv",
@@ -12709,7 +13104,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 333.6,
    "protein": 6.8,
@@ -12751,7 +13146,10 @@
   "description": "Fresh green bean salad with tomato, onion and lime.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবুর সঙ্গে তাজা সবুজ শিমের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "atol-de-platano-sv",
@@ -12785,7 +13183,7 @@
    "কর্ন ফ্লাওয়ার"
   ],
   "steps_en": [
-   "Wash and prepare Plantain, Sugar and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Plantain — cut them into even pieces so they cook at the same speed.",
    "Heat Milk in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
    "Add Plantain, Sugar, Water and Milk and stir to mix everything together.",
@@ -12795,7 +13193,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "প্লান্টেন, চিনি ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "প্লান্টেন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "প্লান্টেন, চিনি, পানি ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12807,7 +13205,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 663.0,
    "protein": 12.1,
@@ -12848,7 +13246,10 @@
   "description": "Warm plantain atol drink with milk, sugar and cinnamon.",
   "description_bn": "দুধ, চিনি ও দারুচিনির সঙ্গে গরম কলার আতোল পানীয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "pan-de-banano-sv",
@@ -12886,17 +13287,17 @@
    "বেকিং পাউডার"
   ],
   "steps_en": [
-   "Wash and prepare Banana, Moida (Refined Flour), Sugar and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Banana and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Banana, Moida (Refined Flour), Sugar and Egg and stir to mix everything together.",
+   "Add Banana, Refined Flour, Sugar and Egg and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Walnut, Vanilla Bean and Baking Powder near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কলা, ময়দা, চিনি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কলা ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কলা, ময়দা, চিনি ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12908,7 +13309,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1336.4,
    "protein": 39.5,
@@ -12951,7 +13352,10 @@
   "description": "Moist banana bread with cinnamon, a Salvadoran bakery favourite.",
   "description_bn": "দারুচিনির সঙ্গে নরম কলার রুটি, সালভাদরের বেকারির প্রিয় পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "sopa-de-gallina-con-loroco-sv",
@@ -13007,7 +13411,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 476.2,
    "protein": 67.1,
@@ -13048,7 +13452,10 @@
   "description": "Hen soup with loroco flower buds and vegetables.",
   "description_bn": "লোরোকো ফুলের কুঁড়ি ও সবজি দিয়ে মুরগির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "pollo-con-chipilin-sv",
@@ -13104,7 +13511,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 476.2,
    "protein": 67.1,
@@ -13145,7 +13552,10 @@
   "description": "Chicken stewed with chipilin leaves and tomato.",
   "description_bn": "চিপিলিন পাতা ও টমেটো দিয়ে রান্না করা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "frijoles-con-loroco-sv",
@@ -13177,10 +13587,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Black Beans (Cooked), Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Black Beans, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Black Beans (Cooked), Tomato and Capsicum and stir to mix everything together.",
+   "Add Black Beans, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves near the end so it stays fresh.",
    "Give it one last gentle stir.",
@@ -13199,7 +13609,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 369.2,
    "protein": 22.0,
@@ -13239,7 +13649,10 @@
   "description": "Black beans cooked with loroco flower buds.",
   "description_bn": "লোরোকো ফুলের কুঁড়ি দিয়ে রান্না করা কালো মটরশুঁটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "arroz-con-chipilin-sv",
@@ -13271,10 +13684,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Basmati Rice (General), Tomato and Capsicum and stir to mix everything together.",
+   "Add Basmati Rice, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves near the end so it stays fresh.",
    "Give it one last gentle stir.",
@@ -13293,7 +13706,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 825.2,
    "protein": 18.2,
@@ -13333,7 +13746,10 @@
   "description": "Rice cooked with chipilin leaves and tomato.",
   "description_bn": "চিপিলিন পাতা ও টমেটো দিয়ে রান্না করা ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "tamal-de-loroco-sv",
@@ -13365,7 +13781,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Corn Flour, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Corn Flour, Tomato and Capsicum and stir to mix everything together.",
@@ -13375,7 +13791,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কর্ন ফ্লাওয়ার, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "কর্ন ফ্লাওয়ার, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13387,7 +13803,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 466.2,
    "protein": 11.1,
@@ -13427,7 +13843,10 @@
   "description": "Corn tamal filled with loroco flower buds.",
   "description_bn": "লোরোকো ফুলের কুঁড়ি ভরা ভুট্টার তামাল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "queso-con-chipilin-sv",
@@ -13481,7 +13900,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 404.2,
    "protein": 26.4,
@@ -13521,7 +13940,10 @@
   "description": "Melted cheese with chipilin leaves and tomato.",
   "description_bn": "চিপিলিন পাতা ও টমেটো দিয়ে গলানো পনির।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "huevos-con-chipilin-sv",
@@ -13575,7 +13997,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 260.2,
    "protein": 17.2,
@@ -13615,7 +14037,10 @@
   "description": "Scrambled eggs with chipilin leaves and tomato.",
   "description_bn": "চিপিলিন পাতা ও টমেটো দিয়ে ডিম ভাজি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "platanos-en-miel-sv",
@@ -13647,29 +14072,27 @@
    "নারকেল"
   ],
   "steps_en": [
-   "Wash and prepare Plantain, Sugar, Lemon and Coconut — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Plantain, Lemon and Coconut — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
    "Add Plantain, Sugar, Lemon and Coconut and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Coconut near the end so it stays fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "প্লান্টেন, চিনি, লেবু ও নারকেল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "প্লান্টেন, লেবু ও নারকেল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "প্লান্টেন, চিনি, লেবু ও নারকেল দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
-   "শেষের দিকে নারকেল মিশিয়ে নিন, যাতে তাজা থাকে।",
    "পরিবেশনের ঠিক আগে লেবু দিন।",
    "গরম গরম পরিবেশন করুন।"
   ],
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 949.1,
    "protein": 9.2,
@@ -13703,13 +14126,14 @@
    "lemon",
    "coconut"
   ],
-  "optional": [
-   "coconut"
-  ],
+  "optional": [],
   "description": "Plantain simmered in a sweet honey syrup.",
   "description_bn": "মধুর মিষ্টি সিরায় রান্না করা কলা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "sopa-de-ayote-sv",
@@ -13767,7 +14191,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 420.2,
    "protein": 10.6,
@@ -13809,7 +14233,10 @@
   "description": "Hearty squash soup with onion, tomato and herbs.",
   "description_bn": "পেঁয়াজ, টমেটো ও ভেষজ দিয়ে ভরপুর কুমড়ার স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "pan-de-elote-sv",
@@ -13843,7 +14270,7 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Wash and prepare Corn Flour, Sugar, Egg and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Milk in a large pot over medium heat.",
    "Add Corn Flour, Sugar, Egg, Baking Powder and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -13852,7 +14279,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কর্ন ফ্লাওয়ার, চিনি, ডিম ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও দুধ গরম করুন।",
    "কর্ন ফ্লাওয়ার, চিনি, ডিম, বেকিং পাউডার ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13863,7 +14290,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 740.3,
    "protein": 23.2,
@@ -13904,7 +14331,10 @@
   "description": "Sweet corn bread baked until golden.",
   "description_bn": "সোনালি করে বেক করা মিষ্টি ভুট্টার রুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "platano-con-frijoles-sv",
@@ -13938,10 +14368,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Plantain, Black Beans (Cooked) and Onion — cut them into even pieces so they cook at the same speed.",
-   "Heat Queso Fresco, Crema (Mexican Sour Cream) and Sour Cream in a large pot over medium heat.",
+   "Wash and prepare Plantain, Black Beans and Onion — cut them into even pieces so they cook at the same speed.",
+   "Heat Queso Fresco, Crema and Sour Cream in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Plantain, Black Beans (Cooked), Crema (Mexican Sour Cream) and Sour Cream and stir to mix everything together.",
+   "Add Plantain, Black Beans, Crema and Sour Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Sour Cream and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -13960,7 +14390,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1081.3,
    "protein": 43.2,
@@ -14001,7 +14431,10 @@
   "description": "Fried ripe plantain served with refried beans, cream and fresh cheese.",
   "description_bn": "ভাজা পাকা কলার সঙ্গে মাখানো শিম, ক্রিম ও তাজা পনির।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "huevos-revueltos-con-frijoles-sv",
@@ -14037,12 +14470,12 @@
    "ক্রেমা"
   ],
   "steps_en": [
-   "Wash and prepare Egg, Black Beans (Cooked), Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
-   "Heat Queso Fresco and Crema (Mexican Sour Cream) in a large pot over medium heat.",
+   "Wash and prepare Egg, Black Beans, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Heat Queso Fresco and Crema in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Egg, Black Beans (Cooked), Tomato, Capsicum and Crema (Mexican Sour Cream) and stir to mix everything together.",
+   "Add Egg, Black Beans, Tomato, Capsicum and Crema and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Coriander Leaves and Crema (Mexican Sour Cream) near the end so they stay fresh.",
+   "Stir in Coriander Leaves and Crema near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -14059,7 +14492,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 908.3,
    "protein": 54.1,
@@ -14101,7 +14534,10 @@
   "description": "Scrambled eggs with beans, onion and tomato, a classic Salvadoran breakfast.",
   "description_bn": "শিম, পেঁয়াজ ও টমেটোসহ ডিম ভাজি, সালভাদরের জনপ্রিয় সকালের খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "crema-de-elote-sv",
@@ -14159,7 +14595,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 856.6,
    "protein": 31.2,
@@ -14201,7 +14637,10 @@
   "description": "Velvety sweet corn cream soup with butter and onion.",
   "description_bn": "মাখন ও পেঁয়াজ দিয়ে রান্না করা মিষ্টি ভুট্টার ঘন ক্রিম সুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "sopa-de-tortilla-salvadorena-sv",
@@ -14239,17 +14678,17 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Corn Tortilla, Tomato, Onion, Capsicum and Murgir Stock (Chicken Stock) — cut them into even pieces so they cook at the same speed.",
-   "Heat Queso Fresco and Crema (Mexican Sour Cream) in a large pot over medium heat.",
+   "Wash and prepare Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Heat Queso Fresco and Crema in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Corn Tortilla, Tomato, Capsicum, Murgir Stock (Chicken Stock) and Crema (Mexican Sour Cream) and stir to mix everything together.",
+   "Add Corn Tortilla, Tomato, Capsicum, Chicken Stock and Crema and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Queso Fresco, Crema (Mexican Sour Cream) and Lime near the end so they stay fresh.",
+   "Stir in Queso Fresco, Crema and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার টরটিয়া, টমেটো, পেঁয়াজ, ক্যাপসিকাম ও মুরগির স্টক ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে কেসো ফ্রেস্কো ও ক্রেমা গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ভুট্টার টরটিয়া, টমেটো, ক্যাপসিকাম, মুরগির স্টক ও ক্রেমা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14261,7 +14700,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 746.9,
    "protein": 31.0,
@@ -14304,7 +14743,10 @@
   "description": "Crisp tortilla strips in a rich tomato broth with cheese and cream.",
   "description_bn": "পনির ও ক্রিমসহ ঘন টমেটোর ঝোলে মচমচে তোর্তিয়ার টুকরো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "camarones-con-loroco-sv",
@@ -14340,10 +14782,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Shrimp (Prawns), Tomato, Capsicum and Cream and stir to mix everything together.",
+   "Add Shrimp, Tomato, Capsicum and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lime and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -14362,7 +14804,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 417.7,
    "protein": 36.1,
@@ -14404,7 +14846,10 @@
   "description": "Shrimp sauteed with loroco flower buds in a light cream sauce.",
   "description_bn": "লোরোকো ফুলের কুঁড়িসহ হালকা ক্রিম সসে ভাজা চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "frijoles-con-chipilin-sv",
@@ -14440,12 +14885,12 @@
    "কেসো ফ্রেস্কো"
   ],
   "steps_en": [
-   "Wash and prepare Black Beans (Cooked), Chipilín Leaves, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
-   "Heat Crema (Mexican Sour Cream) and Queso Fresco in a large pot over medium heat.",
+   "Wash and prepare Black Beans, Chipilín Leaves, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Heat Crema and Queso Fresco in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Black Beans (Cooked), Chipilín Leaves, Tomato, Capsicum and Crema (Mexican Sour Cream) and stir to mix everything together.",
+   "Add Black Beans, Chipilín Leaves, Tomato, Capsicum and Crema and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Crema (Mexican Sour Cream) and Queso Fresco near the end so they stay fresh.",
+   "Stir in Crema and Queso Fresco near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -14462,7 +14907,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 777.4,
    "protein": 42.9,
@@ -14504,7 +14949,10 @@
   "description": "Beans simmered with fragrant chipilin leaves, onion and tomato.",
   "description_bn": "সুগন্ধি চিপিলিন পাতা, পেঁয়াজ ও টমেটোসহ রান্না করা শিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "arroz-con-loroco-sv",
@@ -14562,7 +15010,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1241.7,
    "protein": 37.2,
@@ -14604,7 +15052,10 @@
   "description": "Rice cooked with loroco flower buds, onion and sweet pepper.",
   "description_bn": "লোরোকো ফুলের কুঁড়ি, পেঁয়াজ ও মিষ্টি মরিচ দিয়ে রান্না করা ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "atol-de-arroz-sv",
@@ -14638,7 +15089,7 @@
    "এলাচ"
   ],
   "steps_en": [
-   "Get Long-Grain White Rice, Sugar and Vanilla Bean ready before you start.",
+   "Wash and prepare Long-Grain White Rice — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Evaporated Milk in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
    "Add Long-Grain White Rice, Sugar, Vanilla Bean, Milk and Evaporated Milk and stir to mix everything together.",
@@ -14648,7 +15099,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "লম্বা দানার সাদা চাল, চিনি ও ভ্যানিলা বিন প্রস্তুত রাখুন।",
+   "লম্বা দানার সাদা চাল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও বাষ্পীভূত দুধ গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "লম্বা দানার সাদা চাল, চিনি, ভ্যানিলা বিন, দুধ ও বাষ্পীভূত দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14660,7 +15111,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 989.3,
    "protein": 24.5,
@@ -14701,7 +15152,10 @@
   "description": "Warm rice atol with milk, sugar and cinnamon, a comforting Salvadoran drink.",
   "description_bn": "দুধ, চিনি ও দারুচিনি দিয়ে রান্না করা গরম ভাতের আতোল, আরামদায়ক পানীয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "fresco-de-chan-sv",
@@ -14733,7 +15187,7 @@
    "পুদিনা"
   ],
   "steps_en": [
-   "Wash and prepare Water, Lime, Sugar, Ice Cubes and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lime and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Water, Lime, Sugar, Ice Cubes and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -14742,7 +15196,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "পানি, কাগজি লেবু, চিনি, বরফ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাগজি লেবু ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পানি, কাগজি লেবু, চিনি, বরফ ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14753,7 +15207,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 75.2,
    "protein": 1.3,
@@ -14793,7 +15247,10 @@
   "description": "Cooling lime drink with swollen chan seeds, a traditional Salvadoran fresco.",
   "description_bn": "ফোলা চান বীজসহ ঠান্ডা লেবুর পানীয়, সালভাদরের ঐতিহ্যবাহী ফ্রেসকো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "jocotes-en-miel-sv",
@@ -14827,7 +15284,7 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Wash and prepare Panela, Water, Sugar and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
    "Add Panela, Water, Sugar and Lime and stir to mix everything together.",
@@ -14837,7 +15294,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "পানেলা, পানি, চিনি ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "পানেলা, পানি, চিনি ও কাগজি লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14849,7 +15306,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 269.3,
    "protein": 0.6,
@@ -14890,7 +15347,10 @@
   "description": "Hog plums simmered in panela syrup with cinnamon, served as a sweet snack.",
   "description_bn": "দারুচিনিসহ পানেলার শিরায় রান্না করা হগ প্লাম, মিষ্টি নাশতা হিসেবে খাওয়া হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "pupusas-de-jalapeno-sv",
@@ -14924,7 +15384,7 @@
    "গাজর"
   ],
   "steps_en": [
-   "Wash and prepare Masa Harina, Jalapeno, Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Jalapeno, Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Mozzarella in a large pot over medium heat.",
    "Add Spanish Yellow Onion and cook until soft and fragrant, stirring often.",
    "Add Masa Harina, Jalapeno and Tomato and stir to mix everything together.",
@@ -14934,7 +15394,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মাসা হারিনা, হালাপেনো, টমেটো ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "হালাপেনো, টমেটো ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মোজারেলা গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মাসা হারিনা, হালাপেনো ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14946,7 +15406,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1184.5,
    "protein": 42.0,
@@ -14987,7 +15447,10 @@
   "description": "Corn pupusa stuffed with cheese and spicy jalapeño, served with curtido.",
   "description_bn": "পনির ও ঝাল হালাপেনিও ভরা ভুট্টার পুপুসা, কুর্তিদোর সঙ্গে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "tamales-de-camaron-sv",
@@ -15023,17 +15486,17 @@
    "সবুজ জলপাই"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Shrimp (Prawns), Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Cornmeal, Shrimp (Prawns), Tomato and Capsicum and stir to mix everything together.",
+   "Add Cornmeal, Shrimp, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Green Olives near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, চিংড়ি, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ভুট্টার গুঁড়া, চিংড়ি, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15045,7 +15508,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 742.4,
    "protein": 43.4,
@@ -15087,7 +15550,10 @@
   "description": "Corn tamal filled with shrimp in tomato sauce, steamed in leaves.",
   "description_bn": "টমেটো সসে চিংড়ি ভরা ভুট্টার তামাল, পাতায় ভাপে রান্না।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "sopa-de-pescado-sv",
@@ -15147,7 +15613,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 775.2,
    "protein": 59.5,
@@ -15190,7 +15656,10 @@
   "description": "Fish soup with tomato, plantain and cassava in a lime broth.",
   "description_bn": "টমেটো, কাঁচকলা ও কাসাভা দিয়ে লেবুর ঝোলে রান্না মাছের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "sopa-de-elote-sv",
@@ -15248,7 +15717,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 405.1,
    "protein": 12.0,
@@ -15290,7 +15759,10 @@
   "description": "Creamy sweet corn soup with onion and butter.",
   "description_bn": "পেঁয়াজ ও মাখন দিয়ে তৈরি ক্রিমি মিষ্টি ভুট্টার স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "arroz-con-pescado-sv",
@@ -15348,7 +15820,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1109.9,
    "protein": 70.7,
@@ -15390,7 +15862,10 @@
   "description": "Rice cooked with fish, tomato and sweet pepper.",
   "description_bn": "মাছ, টমেটো ও মিষ্টি মরিচ দিয়ে রান্না ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "pollo-en-salsa-de-coco-sv",
@@ -15448,7 +15923,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 681.9,
    "protein": 68.8,
@@ -15490,7 +15965,10 @@
   "description": "Chicken simmered in coconut milk with tomato and sweet pepper.",
   "description_bn": "টমেটো ও মিষ্টি মরিচ দিয়ে নারকেলের দুধে রান্না মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "camarones-empanizados-sv",
@@ -15526,17 +16004,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Breadcrumbs, Egg and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Egg and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Shrimp (Prawns), Breadcrumbs, Egg and Lime and stir to mix everything together.",
+   "Add Shrimp, Breadcrumbs, Egg and Lime and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Parsley near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিংড়ি, ব্রেডক্রাম্ব, ডিম ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, ডিম ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "চিংড়ি, ব্রেডক্রাম্ব, ডিম ও কাগজি লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15548,7 +16026,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 521.0,
    "protein": 51.5,
@@ -15590,7 +16068,10 @@
   "description": "Crisp breaded shrimp with garlic and lime.",
   "description_bn": "রসুন ও লেবু দিয়ে তৈরি মুচমুচে ব্রেডক্রাম্বে মোড়া চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "atol-de-coco-sv",
@@ -15624,17 +16105,17 @@
    "জায়ফল"
   ],
   "steps_en": [
-   "Get Long-Grain White Rice, Sugar and Vanilla Bean ready before you start.",
+   "Wash and prepare Long-Grain White Rice — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
    "Add Long-Grain White Rice, Sugar, Vanilla Bean and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Honey (Modhu) and Nutmeg near the end so they stay fresh.",
+   "Stir in Honey and Nutmeg near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "লম্বা দানার সাদা চাল, চিনি ও ভ্যানিলা বিন প্রস্তুত রাখুন।",
+   "লম্বা দানার সাদা চাল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "লম্বা দানার সাদা চাল, চিনি, ভ্যানিলা বিন ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15646,7 +16127,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1074.1,
    "protein": 16.7,
@@ -15687,7 +16168,10 @@
   "description": "Warm coconut and rice atol with cinnamon and vanilla.",
   "description_bn": "দারুচিনি ও ভ্যানিলা দিয়ে তৈরি গরম নারকেল ও চালের আতোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "pan-de-coco-sv",
@@ -15723,16 +16207,16 @@
    "দারুচিনি"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Coconut, Sugar and Yeast — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Coconut — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Milk in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Coconut, Sugar, Yeast and Milk and stir to mix everything together.",
+   "Add Refined Flour, Coconut, Sugar, Yeast and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean and Cinnamon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, নারকেল, চিনি ও ইস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "নারকেল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও দুধ গরম করুন।",
    "ময়দা, নারকেল, চিনি, ইস্ট ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15743,7 +16227,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1324.8,
    "protein": 29.3,
@@ -15785,7 +16269,10 @@
   "description": "Soft sweet bread studded with coconut.",
   "description_bn": "নারকেল দিয়ে তৈরি নরম মিষ্টি রুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "ensalada-de-papa-sv",
@@ -15821,15 +16308,15 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash Potato, Egg, Mayonnaise, Mustard (Prepared), Spanish Yellow Onion and Parsley and cut into even pieces.",
-   "Put Potato, Egg, Mayonnaise and Mustard (Prepared) in a large bowl.",
-   "Drizzle over Mayonnaise and Mustard (Prepared) and toss gently.",
-   "Add Pickled Cucumber (Gherkin) and Black Pepper and mix once more.",
+   "Wash Potato, Egg and Spanish Yellow Onion and cut into even pieces.",
+   "Put Potato, Egg, Mayonnaise and Mustard in a large bowl.",
+   "Drizzle over Mayonnaise and Mustard and toss gently.",
+   "Add Pickled Cucumber and Black Pepper and mix once more.",
    "Sprinkle over Parsley just before serving.",
    "Serve fresh."
   ],
   "steps_bn": [
-   "আলু, ডিম, মেয়োনিজ, সরষে সস, স্প্যানিশ হলুদ পেঁয়াজ ও পার্সলে ধুয়ে সমান টুকরো করে কাটুন।",
+   "আলু, ডিম ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে আলু, ডিম, মেয়োনিজ ও সরষে সস রাখুন।",
    "উপরে মেয়োনিজ ও সরষে সস ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "ঘেরকিন আচার ও গোলমরিচ যোগ করে আরও একবার মিশিয়ে নিন।",
@@ -15839,7 +16326,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 433.2,
    "protein": 18.2,
@@ -15881,7 +16368,10 @@
   "description": "Creamy potato salad with egg, onion and mustard.",
   "description_bn": "ডিম, পেঁয়াজ ও সরষে দিয়ে তৈরি ক্রিমি আলুর সালাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "coctel-de-camarones-salvadoreno-el-salvador",
@@ -15921,17 +16411,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Tomato, Onion, Lime and Ketchup — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Tomato, Onion and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Coriander Leaves and Green Chilli and stir until fragrant.",
-   "Add Shrimp (Prawns), Tomato, Lime and Ketchup and stir to mix everything together.",
+   "Add Shrimp, Tomato, Lime and Ketchup and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Avocado, Lemon and Black Pepper near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves and squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিংড়ি, টমেটো, পেঁয়াজ, কাগজি লেবু ও কেচাপ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, টমেটো, পেঁয়াজ ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা ও কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "চিংড়ি, টমেটো, কাগজি লেবু ও কেচাপ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15943,7 +16433,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 481.5,
    "protein": 36.9,
@@ -15987,7 +16477,10 @@
   "description": "Chilled shrimp in a tangy tomato and lime cocktail sauce with onion and chilli.",
   "description_bn": "টমেটো ও লেবুর টক-ঝাল সসে পেঁয়াজ ও মরিচ দিয়ে ঠান্ডা চিংড়ির ককটেল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "fresco-de-jamaica-el-salvador",
@@ -16021,16 +16514,16 @@
    "পুদিনা"
   ],
   "steps_en": [
-   "Wash and prepare Hibiscus (Roselle Calyces), Sugar, Water, Lime and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lime and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Hibiscus (Roselle Calyces), Sugar, Water, Lime and Lemon and stir to mix everything together.",
+   "Add Hibiscus, Sugar, Water, Lime and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Ginger and Mint near the end so they stay fresh.",
    "Squeeze over Lime and Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "জবা (রোজেল), চিনি, পানি, কাগজি লেবু ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাগজি লেবু ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "জবা (রোজেল), চিনি, পানি, কাগজি লেবু ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -16041,7 +16534,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 88.1,
    "protein": 1.6,
@@ -16082,7 +16575,10 @@
   "description": "A tart red hibiscus flower drink sweetened with sugar and brightened with lime.",
   "description_bn": "চিনি দিয়ে মিষ্টি করা ও লেবু দিয়ে টক-মিষ্টি লাল জবা ফুলের পানীয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "nuegados-de-yuca-el-salvador",
@@ -16122,17 +16618,17 @@
    "জায়ফল"
   ],
   "steps_en": [
-   "Wash and prepare Cassava, Sugar, Moida (Refined Flour), Egg, Water and Yeast — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cassava and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Cassava, Sugar, Moida (Refined Flour), Egg, Water and Yeast and stir to mix everything together.",
+   "Add Cassava, Sugar, Refined Flour, Egg, Water and Yeast and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Honey (Modhu), Vanilla Bean and Nutmeg near the end so they stay fresh.",
+   "Stir in Honey, Vanilla Bean and Nutmeg near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কাসাভা, চিনি, ময়দা, ডিম, পানি ও ইস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাসাভা ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কাসাভা, চিনি, ময়দা, ডিম, পানি ও ইস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16144,7 +16640,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1253.4,
    "protein": 38.0,
@@ -16188,7 +16684,10 @@
   "description": "Sweet cassava fritters dusted with cinnamon sugar, crisp outside and soft inside.",
   "description_bn": "দারুচিনি চিনি ছিটানো মিষ্টি কাসাভার ফ্রিটার, বাইরে মচমচে ভেতরে নরম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "panes-con-gallina-el-salvador",
@@ -16228,7 +16727,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Bread Loaf, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
    "Add Chicken, Bread Loaf, Tomato and Capsicum and stir to mix everything together.",
@@ -16238,7 +16737,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, পাউরুটি, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, পাউরুটি, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16250,7 +16749,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 875.2,
    "protein": 81.3,
@@ -16294,7 +16793,10 @@
   "description": "A Salvadoran chicken sandwich with tomato, peppers and onion in a soft roll.",
   "description_bn": "টমেটো, মরিচ ও পেঁয়াজ দিয়ে নরম রুটির ভেতরে সালভাদোরের মুরগির স্যান্ডউইচ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "arroz-con-mariscos-el-salvador",
@@ -16334,10 +16836,10 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Long-Grain White Rice, Shrimp (Prawns), Mussels, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Long-Grain White Rice, Shrimp, Mussels, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Long-Grain White Rice, Shrimp (Prawns), Mussels, Tomato and Capsicum and stir to mix everything together.",
+   "Add Long-Grain White Rice, Shrimp, Mussels, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lime, Coriander Leaves and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -16356,7 +16858,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1111.7,
    "protein": 67.0,
@@ -16400,7 +16902,10 @@
   "description": "Rice cooked with shrimp and mussels in a tomato, pepper and garlic sauce.",
   "description_bn": "টমেটো, মরিচ ও রসুনের সসে চিংড়ি ও ঝিনুক দিয়ে রান্না করা ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "pan-de-yema-el-salvador",
@@ -16440,16 +16945,16 @@
    "তিল"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Egg, Sugar, Yeast and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Milk in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Egg, Sugar, Yeast, Vanilla Bean and Milk and stir to mix everything together.",
+   "Add Refined Flour, Egg, Sugar, Yeast, Vanilla Bean and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Nutmeg, Lemon Zest and Sesame Seeds near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, ডিম, চিনি, ইস্ট ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও দুধ গরম করুন।",
    "ময়দা, ডিম, চিনি, ইস্ট, ভ্যানিলা বিন ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -16460,7 +16965,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1162.4,
    "protein": 40.0,
@@ -16504,7 +17009,10 @@
   "description": "A soft golden egg bread made with butter, milk and vanilla, baked until lightly browned.",
   "description_bn": "মাখন, দুধ ও ভ্যানিলা দিয়ে তৈরি নরম সোনালি ডিমের রুটি, হালকা বাদামি করে বেক করা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "pupusas-de-frijoles-con-loroco-el-salvador",
@@ -16542,17 +17050,17 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Get Cornmeal, Black Beans (Cooked), Moida (Refined Flour) and Water ready before you start.",
+   "Wash and prepare Black Beans — cut them into even pieces so they cook at the same speed.",
    "Heat Queso Fresco in a large pot over medium heat.",
-   "Add Lobon Mota (Coarse Salt) and stir until fragrant.",
-   "Add Cornmeal, Black Beans (Cooked), Moida (Refined Flour) and Water and stir to mix everything together.",
+   "Add Coarse Salt and stir until fragrant.",
+   "Add Cornmeal, Black Beans, Refined Flour and Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Onion, Garlic and Tomato near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, কালো ডাল, ময়দা ও পানি প্রস্তুত রাখুন।",
+   "কালো ডাল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে কেসো ফ্রেস্কো গরম করুন।",
    "মোটা লবণ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভুট্টার গুঁড়া, কালো ডাল, ময়দা ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16564,7 +17072,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1725.9,
    "protein": 67.8,
@@ -16607,7 +17115,10 @@
   "description": "A thick corn cake griddled with black beans, fresh cheese and loroco flower.",
   "description_bn": "কালো শিম, তাজা পনির ও লোরোকো ফুল দিয়ে তাওয়ায় সেঁকা মোটা ভুট্টার পিঠা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "carne-guisada-con-papas-el-salvador",
@@ -16669,7 +17180,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 781.7,
    "protein": 60.7,
@@ -16713,7 +17224,10 @@
   "description": "Beef stewed with potato, tomato and peppers in a savoury onion sauce.",
   "description_bn": "আলু, টমেটো ও মরিচ দিয়ে পেঁয়াজের ঝোলে রান্না করা গরুর মাংসের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "camarones-en-salsa-de-ajo-y-limon-el-salvador",
@@ -16753,17 +17267,17 @@
    "লম্বা দানার সাদা চাল"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Lemon, Onion, Parsley and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Lemon, Onion and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Garlic and Onion and cook until soft and fragrant, stirring often.",
-   "Add Shrimp (Prawns), Lemon and Lime and stir to mix everything together.",
+   "Add Shrimp, Lemon and Lime and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum, Black Pepper and Long-Grain White Rice near the end so they stay fresh.",
    "Sprinkle over Parsley and squeeze over Lemon and Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিংড়ি, লেবু, পেঁয়াজ, পার্সলে ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, লেবু, পেঁয়াজ ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "রসুন ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "চিংড়ি, লেবু ও কাগজি লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16775,7 +17289,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1088.1,
    "protein": 49.0,
@@ -16819,7 +17333,10 @@
   "description": "Shrimp sauteed in garlic butter with lemon, parsley and onion.",
   "description_bn": "রসুনের মাখনে লেবু, পার্সলে ও পেঁয়াজ দিয়ে ভাজা চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  },
  {
   "id": "fresco-de-maranon-el-salvador",
@@ -16853,7 +17370,7 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Wash and prepare Cashew Nuts, Sugar, Water, Lime and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lime and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Cashew Nuts, Sugar, Water, Lime and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -16862,7 +17379,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কাজু বাদাম, চিনি, পানি, কাগজি লেবু ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাগজি লেবু ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "কাজু বাদাম, চিনি, পানি, কাগজি লেবু ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -16873,7 +17390,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 366.1,
    "protein": 10.4,
@@ -16914,6 +17431,9 @@
   "description": "A refreshing drink made from cashew fruit, sweetened with sugar and lime.",
   "description_bn": "কাজু ফল দিয়ে তৈরি সতেজ পানীয়, চিনি ও লেবু দিয়ে মিষ্টি করা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "El Salvador"
+  ]
  }
 ]

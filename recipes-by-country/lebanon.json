@@ -108,7 +108,11 @@
    "lemon"
   ],
   "description": "Burghul bil Bandoura — Lebanese bulgur wheat cooked in tomato sauce.",
-  "description_bn": "বুরঘুল বিল বান্দুরা — টমেটো সসে রান্না করা লেবানিজ বুলগুর গম।"
+  "description_bn": "বুরঘুল বিল বান্দুরা — টমেটো সসে রান্না করা লেবানিজ বুলগুর গম।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "freekeh-bil-djej",
@@ -219,7 +223,11 @@
    "almonds"
   ],
   "description": "Freekeh bil Djej — Lebanese smoked green wheat pilaf with chicken.",
-  "description_bn": "ফ্রিকেহ বিল দজেজ — মুরগি দিয়ে রান্না করা লেবানিজ ধোঁয়াটে গমের পোলাও।"
+  "description_bn": "ফ্রিকেহ বিল দজেজ — মুরগি দিয়ে রান্না করা লেবানিজ ধোঁয়াটে গমের পোলাও।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "djej-mashwi",
@@ -326,7 +334,11 @@
    "capsicum"
   ],
   "description": "Djej Mashwi — Lebanese grilled chicken marinated with lemon and garlic.",
-  "description_bn": "দজেজ মাশউই — লেবু ও রসুনে ম্যারিনেট করা লেবানিজ গ্রিল মুরগি।"
+  "description_bn": "দজেজ মাশউই — লেবু ও রসুনে ম্যারিনেট করা লেবানিজ গ্রিল মুরগি।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kafta-mashwiyeh",
@@ -435,7 +447,11 @@
    "tomato"
   ],
   "description": "Kafta Mashwiyeh — Lebanese grilled kafta skewers with onion and herbs.",
-  "description_bn": "কাফতা মাশউইয়েহ — পেঁয়াজ ও ভেষজ দিয়ে তৈরি লেবানিজ গ্রিল করা কাফতা।"
+  "description_bn": "কাফতা মাশউইয়েহ — পেঁয়াজ ও ভেষজ দিয়ে তৈরি লেবানিজ গ্রিল করা কাফতা।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kafta-bi-bandoura",
@@ -546,7 +562,11 @@
    "capsicum"
   ],
   "description": "Kafta bi Bandoura — Lebanese kafta patties baked in tomato sauce.",
-  "description_bn": "কাফতা বি বান্দুরা — টমেটো সসে বেক করা লেবানিজ কাফতা।"
+  "description_bn": "কাফতা বি বান্দুরা — টমেটো সসে বেক করা লেবানিজ কাফতা।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lebanese-vegetable-soup",
@@ -657,7 +677,11 @@
    "celery"
   ],
   "description": "Lebanese Vegetable Soup — Lebanese soup with carrot, potato and zucchini.",
-  "description_bn": "লেবানিজ সবজির স্যুপ — গাজর, আলু ও জুকিনি দিয়ে তৈরি লেবানিজ সবজির স্যুপ।"
+  "description_bn": "লেবানিজ সবজির স্যুপ — গাজর, আলু ও জুকিনি দিয়ে তৈরি লেবানিজ সবজির স্যুপ।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shorbat-djej",
@@ -768,7 +792,11 @@
    "celery"
   ],
   "description": "Shorbat Djej — Lebanese chicken soup with vermicelli, carrot and lemon.",
-  "description_bn": "শোরবাত দজেজ — সেমাই, গাজর ও লেবু দিয়ে তৈরি লেবানিজ মুরগির স্যুপ।"
+  "description_bn": "শোরবাত দজেজ — সেমাই, গাজর ও লেবু দিয়ে তৈরি লেবানিজ মুরগির স্যুপ।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "felfel-mahshi",
@@ -879,7 +907,11 @@
    "tomato-paste"
   ],
   "description": "Felfel Mahshi — Lebanese peppers stuffed with spiced minced beef and rice.",
-  "description_bn": "ফেলফেল মাহশি — মসলাদার কিমা ও ভাত ভরা লেবানিজ ক্যাপসিকাম।"
+  "description_bn": "ফেলফেল মাহশি — মসলাদার কিমা ও ভাত ভরা লেবানিজ ক্যাপসিকাম।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "batinjan-mahshi",
@@ -990,7 +1022,11 @@
    "tomato-paste"
   ],
   "description": "Batinjan Mahshi — Lebanese eggplant stuffed with spiced minced beef and rice.",
-  "description_bn": "বাতিনজান মাহশি — মসলাদার কিমা ও ভাত ভরা লেবানিজ বেগুন।"
+  "description_bn": "বাতিনজান মাহশি — মসলাদার কিমা ও ভাত ভরা লেবানিজ বেগুন।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bamia-bil-lahm",
@@ -1101,7 +1137,11 @@
    "lemon"
   ],
   "description": "Bamia bil Lahm — Lebanese okra stewed with lamb in tomato sauce.",
-  "description_bn": "বামিয়া বিল লাহম — টমেটো সসে ভেড়ার মাংস দিয়ে রান্না করা লেবানিজ ঢেঁড়স।"
+  "description_bn": "বামিয়া বিল লাহম — টমেটো সসে ভেড়ার মাংস দিয়ে রান্না করা লেবানিজ ঢেঁড়স।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sfiha-baalbakiyeh",
@@ -1219,7 +1259,11 @@
    "roshun"
   ],
   "description": "Sfiha Baalbakiyeh — Baalbek-style Lebanese meat pies with tomato and tahini.",
-  "description_bn": "সফিহা বাআলবাকিয়েহ — টমেটো ও তাহিনি দিয়ে তৈরি বাআলবেক ধাঁচের লেবানিজ মাংসের পাই।"
+  "description_bn": "সফিহা বাআলবাকিয়েহ — টমেটো ও তাহিনি দিয়ে তৈরি বাআলবেক ধাঁচের লেবানিজ মাংসের পাই।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sambousek-jibneh-lebanon",
@@ -1334,7 +1378,11 @@
    "capsicum"
   ],
   "description": "Sambousek Jibneh — Lebanese crisp cheese pastries with onion and parsley.",
-  "description_bn": "সামবুসেক জিবনেহ — পেঁয়াজ ও পার্সলে দিয়ে তৈরি লেবানিজ মুচমুচে পনিরের পেস্ট্রি।"
+  "description_bn": "সামবুসেক জিবনেহ — পেঁয়াজ ও পার্সলে দিয়ে তৈরি লেবানিজ মুচমুচে পনিরের পেস্ট্রি।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samkeh-mashwiyeh",
@@ -1450,7 +1498,11 @@
    "jira"
   ],
   "description": "Samkeh Mashwiyeh — Lebanese grilled sea bass with lemon, garlic and parsley.",
-  "description_bn": "সামকেহ মাশউইয়েহ — লেবু, রসুন ও পার্সলে দিয়ে গ্রিল করা লেবানিজ সি বাস।"
+  "description_bn": "সামকেহ মাশউইয়েহ — লেবু, রসুন ও পার্সলে দিয়ে গ্রিল করা লেবানিজ সি বাস।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "batata-mashwiyeh",
@@ -1566,7 +1618,11 @@
    "jira"
   ],
   "description": "Batata Mashwiyeh — Lebanese roasted potatoes with garlic, lemon and parsley.",
-  "description_bn": "বাতাতা মাশউইয়েহ — রসুন, লেবু ও পার্সলে দিয়ে ভাজা লেবানিজ আলু।"
+  "description_bn": "বাতাতা মাশউইয়েহ — রসুন, লেবু ও পার্সলে দিয়ে ভাজা লেবানিজ আলু।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fatayer-jibneh-lebanon",
@@ -1681,7 +1737,11 @@
    "capsicum"
   ],
   "description": "Fatayer Jibneh — Lebanese cheese pastries with parsley and onion.",
-  "description_bn": "ফাতায়ের জিবনেহ — পার্সলে ও পেঁয়াজ দিয়ে তৈরি লেবানিজ পনিরের পেস্ট্রি।"
+  "description_bn": "ফাতায়ের জিবনেহ — পার্সলে ও পেঁয়াজ দিয়ে তৈরি লেবানিজ পনিরের পেস্ট্রি।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "manakish-zaatar-lebanon",
@@ -1796,7 +1856,11 @@
    "feta"
   ],
   "description": "Manakish Zaatar — Lebanese flatbread topped with zaatar and olive oil.",
-  "description_bn": "মানাকিশ জাআতার — জাআতার ও জলপাই তেল দিয়ে সাজানো লেবানিজ রুটি।"
+  "description_bn": "মানাকিশ জাআতার — জাআতার ও জলপাই তেল দিয়ে সাজানো লেবানিজ রুটি।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "loubieh-bil-lahm",
@@ -1912,7 +1976,11 @@
    "parsley"
   ],
   "description": "Loubieh bil Lahm — Lebanese green beans stewed with lamb and tomato.",
-  "description_bn": "লুবিয়েহ বিল লাহম — খাসির মাংস ও টমেটো দিয়ে রান্না করা লেবানিজ সবুজ শিম।"
+  "description_bn": "লুবিয়েহ বিল লাহম — খাসির মাংস ও টমেটো দিয়ে রান্না করা লেবানিজ সবুজ শিম।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kousa-mahshi-lebanon",
@@ -2030,7 +2098,11 @@
    "capsicum"
   ],
   "description": "Kousa Mahshi — Lebanese zucchini stuffed with spiced rice and minced beef.",
-  "description_bn": "কুসা মাহশি — মসলাযুক্ত ভাত ও কিমা গরুর মাংসের পুর ভরা লেবানিজ জুকিনি।"
+  "description_bn": "কুসা মাহশি — মসলাযুক্ত ভাত ও কিমা গরুর মাংসের পুর ভরা লেবানিজ জুকিনি।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kafta-bi-tahini",
@@ -2148,7 +2220,11 @@
    "alu"
   ],
   "description": "Kafta bi Tahini — Lebanese minced beef patties baked in a tahini sauce.",
-  "description_bn": "কাফতা বি তাহিনি — তাহিনির সসে সেঁকা লেবানিজ কিমা গরুর মাংসের প্যাটি।"
+  "description_bn": "কাফতা বি তাহিনি — তাহিনির সসে সেঁকা লেবানিজ কিমা গরুর মাংসের প্যাটি।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shawarma-lahm-lebanon",
@@ -2268,7 +2344,11 @@
    "tahini"
   ],
   "description": "Shawarma Lahm — Lebanese lamb shawarma with onion, tomato and lemon in pita.",
-  "description_bn": "শাওয়ারমা লাহম — পেঁয়াজ, টমেটো ও লেবু দিয়ে পিটায় মোড়ানো লেবানিজ খাসির শাওয়ারমা।"
+  "description_bn": "শাওয়ারমা লাহম — পেঁয়াজ, টমেটো ও লেবু দিয়ে পিটায় মোড়ানো লেবানিজ খাসির শাওয়ারমা।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "halawet-el-jibn-lebanon",
@@ -2381,7 +2461,11 @@
    "lemon"
   ],
   "description": "Halawet el jibn — soft cheese and semolina rolls in rose-water syrup, filled with cream and pistachio, a Lebanese sweet-shop classic.",
-  "description_bn": "হালাওয়াত এল জিবন — নরম পনির ও সুজির রোল গোলাপজলের সিরায় ভিজিয়ে ক্রিম ও পেস্তায় ভরা হয়, লেবাননের মিষ্টির দোকানের একটি ক্লাসিক খাবার।"
+  "description_bn": "হালাওয়াত এল জিবন — নরম পনির ও সুজির রোল গোলাপজলের সিরায় ভিজিয়ে ক্রিম ও পেস্তায় ভরা হয়, লেবাননের মিষ্টির দোকানের একটি ক্লাসিক খাবার।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "maamoul-lebanon",
@@ -2497,7 +2581,11 @@
    "almond"
   ],
   "description": "Maamoul — buttery semolina cookies filled with dates and scented with rose water, baked for Eid and Easter in Lebanon.",
-  "description_bn": "মামুল — মাখনের সুজির কুকি খেজুর ভরে গোলাপজলে সুবাসিত করা হয়, লেবাননে ঈদ ও ইস্টারে সেঁকা হয়।"
+  "description_bn": "মামুল — মাখনের সুজির কুকি খেজুর ভরে গোলাপজলে সুবাসিত করা হয়, লেবাননে ঈদ ও ইস্টারে সেঁকা হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kaak-lebanon",
@@ -2610,7 +2698,11 @@
    "rose-water"
   ],
   "description": "Kaak — sesame-coated bread rings baked crisp outside and soft inside, sold from street carts across Lebanon.",
-  "description_bn": "কাআক — তিলে মোড়ানো রুটির আংটি বাইরে মুচমুচে ও ভিতরে নরম করে সেঁকা হয়, লেবাননের রাস্তার দোকানে বিক্রি হয়।"
+  "description_bn": "কাআক — তিলে মোড়ানো রুটির আংটি বাইরে মুচমুচে ও ভিতরে নরম করে সেঁকা হয়, লেবাননের রাস্তার দোকানে বিক্রি হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kousa-bil-laban",
@@ -2726,7 +2818,11 @@
    "tomato"
   ],
   "description": "Kousa bil laban — courgettes stuffed with rice and simmered in a garlic and mint yogurt sauce, a Lebanese home favourite.",
-  "description_bn": "কুসা বিল লাবান — ঝিঙেতে ভাত ভরে রসুন ও পুদিনার দইয়ের ঝোলে রান্না করা হয়, লেবাননের ঘরোয়া একটি প্রিয় খাবার।"
+  "description_bn": "কুসা বিল লাবান — ঝিঙেতে ভাত ভরে রসুন ও পুদিনার দইয়ের ঝোলে রান্না করা হয়, লেবাননের ঘরোয়া একটি প্রিয় খাবার।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shorbat-adas-lebanon",
@@ -2842,7 +2938,11 @@
    "black-pepper"
   ],
   "description": "Shorbat adas — smooth red lentil soup with onion, cumin and lemon, a warming Lebanese starter served with bread.",
-  "description_bn": "শোরবাত আদাস — পেঁয়াজ, জিরা ও লেবু দিয়ে মসৃণ লাল মসুরের স্যুপ, রুটির সঙ্গে পরিবেশন করা লেবাননের একটি উষ্ণ শুরুয়াতের খাবার।"
+  "description_bn": "শোরবাত আদাস — পেঁয়াজ, জিরা ও লেবু দিয়ে মসৃণ লাল মসুরের স্যুপ, রুটির সঙ্গে পরিবেশন করা লেবাননের একটি উষ্ণ শুরুয়াতের খাবার।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kibbeh-bil-laban",
@@ -2960,7 +3060,11 @@
    "white-rice-long-grain"
   ],
   "description": "Kibbeh bil laban — small kibbeh dumplings poached in a warm garlic yogurt sauce, a comforting Lebanese family dish.",
-  "description_bn": "কিব্বে বিল লাবান — ছোট কিব্বের ডাম্পলিং গরম রসুনের দইয়ের ঝোলে রান্না করা হয়, লেবাননের পারিবারিক একটি আরামদায়ক খাবার।"
+  "description_bn": "কিব্বে বিল লাবান — ছোট কিব্বের ডাম্পলিং গরম রসুনের দইয়ের ঝোলে রান্না করা হয়, লেবাননের পারিবারিক একটি আরামদায়ক খাবার।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fatteh-lebanon",
@@ -3076,7 +3180,11 @@
    "pine-nuts"
   ],
   "description": "Fatteh — warm chickpeas layered over crisp pita and creamy yogurt-tahini, a hearty Lebanese breakfast and mezze dish.",
-  "description_bn": "ফাত্তেহ — গরম ছোলা মুচমুচে পিটার উপর সাজিয়ে ক্রিমি দই-তাহিনি ঢেলে পরিবেশন করা হয়, লেবাননের একটি পুষ্টিকর সকালের নাশতা ও মেজের খাবার।"
+  "description_bn": "ফাত্তেহ — গরম ছোলা মুচমুচে পিটার উপর সাজিয়ে ক্রিমি দই-তাহিনি ঢেলে পরিবেশন করা হয়, লেবাননের একটি পুষ্টিকর সকালের নাশতা ও মেজের খাবার।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "moutabal-lebanon",
@@ -3191,7 +3299,11 @@
    "pudina"
   ],
   "description": "Moutabal — smoky roasted eggplant whipped with tahini, lemon and garlic into a silky dip, served with warm bread in Lebanon.",
-  "description_bn": "মুতাব্বাল — ধোঁয়াটে ভাজা বেগুন তাহিনি, লেবু ও রসুনে মসৃণ করে মেশানো হয়, লেবাননে গরম রুটির সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "মুতাব্বাল — ধোঁয়াটে ভাজা বেগুন তাহিনি, লেবু ও রসুনে মসৃণ করে মেশানো হয়, লেবাননে গরম রুটির সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "warak-enab-lebanon",
@@ -3307,7 +3419,11 @@
    "black-pepper"
   ],
   "description": "Warak enab — vine leaves rolled around rice, tomato and herbs, simmered in lemon and olive oil, a Lebanese mezze classic.",
-  "description_bn": "ওয়ারাক এনাব — আঙুর পাতায় ভাত, টমেটো ও ভেষজ মুড়ে লেবু ও জলপাই তেলে রান্না করা হয়, লেবাননের মেজের একটি ক্লাসিক খাবার।"
+  "description_bn": "ওয়ারাক এনাব — আঙুর পাতায় ভাত, টমেটো ও ভেষজ মুড়ে লেবু ও জলপাই তেলে রান্না করা হয়, লেবাননের মেজের একটি ক্লাসিক খাবার।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kibbeh-nayyeh-lebanon",
@@ -3425,7 +3541,11 @@
    "capsicum"
   ],
   "description": "Kibbeh nayyeh — finely pounded raw lamb kneaded with bulgur, onion and herbs, the celebrated festive kibbeh of Lebanon.",
-  "description_bn": "কিব্বে নাইয়ে — মিহি করে থেঁতলানো কাঁচা ভেড়ার মাংস বুলগুর, পেঁয়াজ ও ভেষজে মাখানো হয়, লেবাননের বিখ্যাত উৎসবের কিব্বে।"
+  "description_bn": "কিব্বে নাইয়ে — মিহি করে থেঁতলানো কাঁচা ভেড়ার মাংস বুলগুর, পেঁয়াজ ও ভেষজে মাখানো হয়, লেবাননের বিখ্যাত উৎসবের কিব্বে।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ghriba-lebanon",
@@ -3530,7 +3650,11 @@
    "almond"
   ],
   "description": "Ghriba — crumbly melt-in-the-mouth Lebanese shortbread cookies, rich with butter and vanilla.",
-  "description_bn": "গ্রিবা — মুখে গলে যাওয়া ভঙ্গুর লেবাননের শর্টব্রেড বিস্কুট, মাখন ও ভ্যানিলায় ভরপুর।"
+  "description_bn": "গ্রিবা — মুখে গলে যাওয়া ভঙ্গুর লেবাননের শর্টব্রেড বিস্কুট, মাখন ও ভ্যানিলায় ভরপুর।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khiyar-bi-laban",
@@ -3638,7 +3762,11 @@
    "black-pepper"
   ],
   "description": "Khiyar bi laban — cool cucumber folded into garlic yogurt with dried mint and olive oil, a refreshing Lebanese salad.",
-  "description_bn": "খিয়ার বি লাবান — শসা রসুনের দইয়ে শুকনো পুদিনা ও জলপাই তেল দিয়ে মেশানো হয়, লেবাননের সতেজ সালাদ।"
+  "description_bn": "খিয়ার বি লাবান — শসা রসুনের দইয়ে শুকনো পুদিনা ও জলপাই তেল দিয়ে মেশানো হয়, লেবাননের সতেজ সালাদ।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "riz-bi-shaariyeh",
@@ -3741,7 +3869,11 @@
    "dhonepata"
   ],
   "description": "Riz bi shaariyeh — Lebanese rice pilaf with toasted vermicelli noodles, nutty and fluffy, the everyday rice of Lebanon.",
-  "description_bn": "রিজ বি শারিয়েহ — ভাজা ভার্মিসেলি দিয়ে লেবাননের ভাতের পোলাও, বাদামি স্বাদের ও ঝরঝরে, লেবাননের প্রতিদিনের ভাত।"
+  "description_bn": "রিজ বি শারিয়েহ — ভাজা ভার্মিসেলি দিয়ে লেবাননের ভাতের পোলাও, বাদামি স্বাদের ও ঝরঝরে, লেবাননের প্রতিদিনের ভাত।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "namoura",
@@ -3853,7 +3985,11 @@
    "lemon"
   ],
   "description": "Namoura — golden semolina cake soaked in sugar syrup, topped with almonds and cut into diamonds.",
-  "description_bn": "নামুরা — চিনির শিরায় ভেজানো সোনালি সুজির কেক, ওপরে বাদাম দিয়ে হীরের আকারে কাটা হয়।"
+  "description_bn": "নামুরা — চিনির শিরায় ভেজানো সোনালি সুজির কেক, ওপরে বাদাম দিয়ে হীরের আকারে কাটা হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "adas-bi-hamod",
@@ -3966,7 +4102,11 @@
    "spinach"
   ],
   "description": "Adas bi hamod — Lebanese lentil soup with potato and lemon, bright and sour, finished with olive oil and coriander.",
-  "description_bn": "আদাস বি হামোদ — আলু ও লেবু দিয়ে লেবাননের মসুর ডালের স্যুপ, টক-তাজা স্বাদের, জলপাই তেল ও ধনেপাতা দিয়ে শেষ করা হয়।"
+  "description_bn": "আদাস বি হামোদ — আলু ও লেবু দিয়ে লেবাননের মসুর ডালের স্যুপ, টক-তাজা স্বাদের, জলপাই তেল ও ধনেপাতা দিয়ে শেষ করা হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bamia-bil-zeit",
@@ -4076,7 +4216,11 @@
    "kacha-morich"
   ],
   "description": "Bamia bil zeit — okra braised in olive oil with tomato, onion and garlic, finished with lemon and served at room temperature.",
-  "description_bn": "বামিয়া বিল জেইত — জলপাই তেলে টমেটো, পেঁয়াজ ও রসুন দিয়ে ঢেঁড়স রান্না করা হয়, লেবু দিয়ে শেষ করে কক্ষ তাপমাত্রায় পরিবেশন করা হয়।"
+  "description_bn": "বামিয়া বিল জেইত — জলপাই তেলে টমেটো, পেঁয়াজ ও রসুন দিয়ে ঢেঁড়স রান্না করা হয়, লেবু দিয়ে শেষ করে কক্ষ তাপমাত্রায় পরিবেশন করা হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "malfouf-mahshi",
@@ -4189,7 +4333,11 @@
    "pudina"
   ],
   "description": "Malfouf mahshi — cabbage leaves rolled around beef and rice, simmered in tomato and lemon until tender.",
-  "description_bn": "মালফুফ মাহশি — বাঁধাকপির পাতায় গরুর মাংস ও ভাত মুড়ে টমেটো ও লেবুর ঝোলে নরম হওয়া পর্যন্ত রান্না করা হয়।"
+  "description_bn": "মালফুফ মাহশি — বাঁধাকপির পাতায় গরুর মাংস ও ভাত মুড়ে টমেটো ও লেবুর ঝোলে নরম হওয়া পর্যন্ত রান্না করা হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "moghrabieh",
@@ -4302,7 +4450,11 @@
    "dhonepata"
   ],
   "description": "Moghrabieh — pearl couscous simmered in a chicken broth with chickpeas and carrot, a Lebanese celebration stew.",
-  "description_bn": "মোগরাবিয়েহ — মুরগির ঝোলে ছোলা ও গাজর দিয়ে সেদ্ধ করা মুক্তোর মতো কুসকুস, লেবাননের উৎসবের ঝোল।"
+  "description_bn": "মোগরাবিয়েহ — মুরগির ঝোলে ছোলা ও গাজর দিয়ে সেদ্ধ করা মুক্তোর মতো কুসকুস, লেবাননের উৎসবের ঝোল।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arnabeet-mekleh",
@@ -4412,7 +4564,11 @@
    "dhonepata"
   ],
   "description": "Arnabeet mekleh — cauliflower florets fried crisp with cumin and garlic, served with lemon and tahini.",
-  "description_bn": "আরনাবিত মেকলেহ — জিরা ও রসুন দিয়ে ফুলকপির টুকরো মুচমুচে করে ভাজা হয়, লেবু ও তাহিনির সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "আরনাবিত মেকলেহ — জিরা ও রসুন দিয়ে ফুলকপির টুকরো মুচমুচে করে ভাজা হয়, লেবু ও তাহিনির সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sayadieh",
@@ -4525,7 +4681,11 @@
    "dhonepata"
   ],
   "description": "Sayadieh — spiced rice cooked with caramelised onion and topped with fried fish, lemon and toasted pine nuts.",
-  "description_bn": "সায়াদিয়েহ — ক্যারামেল করা পেঁয়াজ দিয়ে মসলাদার ভাত রান্না করে ওপরে ভাজা মাছ, লেবু ও ভাজা পাইন বাদাম সাজানো হয়।"
+  "description_bn": "সায়াদিয়েহ — ক্যারামেল করা পেঁয়াজ দিয়ে মসলাদার ভাত রান্না করে ওপরে ভাজা মাছ, লেবু ও ভাজা পাইন বাদাম সাজানো হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kibbeh-mishwiyyeh",
@@ -4639,7 +4799,11 @@
    "parsley"
   ],
   "description": "Kibbeh mishwiyyeh — bulgur and minced lamb shells stuffed with walnut and pine nut, grilled until crisp outside and juicy inside.",
-  "description_bn": "কিব্বেহ মিশউইয়্যেহ — বুলগুর ও কিমার খোসার ভেতরে আখরোট ও পাইন বাদামের পুর, গ্রিল করে বাইরে মচমচে ও ভেতরে রসালো করা হয়।"
+  "description_bn": "কিব্বেহ মিশউইয়্যেহ — বুলগুর ও কিমার খোসার ভেতরে আখরোট ও পাইন বাদামের পুর, গ্রিল করে বাইরে মচমচে ও ভেতরে রসালো করা হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bazella-w-riz",
@@ -4757,7 +4921,11 @@
    "capsicum"
   ],
   "description": "Bazella w riz — green peas and tender beef stewed with carrot and tomato in cinnamon, served over rice, a classic Lebanese home dish.",
-  "description_bn": "বাজেল্লা ও রিজ — গাজর ও টমেটোর সঙ্গে দারুচিনিতে সেদ্ধ মটরশুঁটি ও নরম গরুর মাংস, ভাতের ওপরে পরিবেশন করা হয়, লেবানিজ ঘরোয়া খাবারের ক্লাসিক পদ।"
+  "description_bn": "বাজেল্লা ও রিজ — গাজর ও টমেটোর সঙ্গে দারুচিনিতে সেদ্ধ মটরশুঁটি ও নরম গরুর মাংস, ভাতের ওপরে পরিবেশন করা হয়, লেবানিজ ঘরোয়া খাবারের ক্লাসিক পদ।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samkeh-harra",
@@ -4871,7 +5039,11 @@
    "capsicum"
   ],
   "description": "Samkeh harra — Lebanese spicy baked fish topped with a rich tahini, walnut and chilli sauce, finished with lemon and coriander.",
-  "description_bn": "সামকেহ হাররা — তাহিনি, আখরোট ও শুকনা মরিচের ঝাল সস দিয়ে বেক করা লেবানিজ মাছ, লেবু ও ধনেপাতা দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "সামকেহ হাররা — তাহিনি, আখরোট ও শুকনা মরিচের ঝাল সস দিয়ে বেক করা লেবানিজ মাছ, লেবু ও ধনেপাতা দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "loubieh-bi-zeit",
@@ -4979,7 +5151,11 @@
    "capsicum"
   ],
   "description": "Loubieh bi zeit — green beans braised in olive oil with tomato, onion and garlic, served at room temperature as a Lebanese mezze.",
-  "description_bn": "লুবিয়েহ বি জেইত — জলপাই তেলে টমেটো, পেঁয়াজ ও রসুন দিয়ে সেদ্ধ সবুজ শিম, লেবানিজ মেজে হিসেবে হালকা গরম বা ঠান্ডা পরিবেশন করা হয়।"
+  "description_bn": "লুবিয়েহ বি জেইত — জলপাই তেলে টমেটো, পেঁয়াজ ও রসুন দিয়ে সেদ্ধ সবুজ শিম, লেবানিজ মেজে হিসেবে হালকা গরম বা ঠান্ডা পরিবেশন করা হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kafta-bil-saniyeh",
@@ -5095,7 +5271,11 @@
    "sumac"
   ],
   "description": "Kafta bil saniyeh — spiced minced beef patties baked in a tray with potato and tomato, drizzled with tahini, a Lebanese family favourite.",
-  "description_bn": "কাফতা বিল সানিয়েহ — মশলা মেশানো কিমার প্যাটি আলু ও টমেটোর সঙ্গে ট্রেতে বেক করা হয়, ওপরে তাহিনি দেওয়া হয়, লেবানিজ পরিবারের প্রিয় পদ।"
+  "description_bn": "কাফতা বিল সানিয়েহ — মশলা মেশানো কিমার প্যাটি আলু ও টমেটোর সঙ্গে ট্রেতে বেক করা হয়, ওপরে তাহিনি দেওয়া হয়, লেবানিজ পরিবারের প্রিয় পদ।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yakhnet-batata",
@@ -5214,7 +5394,11 @@
    "capsicum"
   ],
   "description": "Yakhnet batata — Lebanese potato stew with tender beef simmered in tomato and cinnamon, finished with coriander and lemon, served with rice.",
-  "description_bn": "ইয়াখনেত বাতাতা — টমেটো ও দারুচিনিতে সেদ্ধ নরম গরুর মাংসের সঙ্গে লেবানিজ আলুর ঝোল, ধনেপাতা ও লেবু দিয়ে শেষ করা হয়, ভাতের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "ইয়াখনেত বাতাতা — টমেটো ও দারুচিনিতে সেদ্ধ নরম গরুর মাংসের সঙ্গে লেবানিজ আলুর ঝোল, ধনেপাতা ও লেবু দিয়ে শেষ করা হয়, ভাতের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "layali-lubnan",
@@ -5320,7 +5504,11 @@
    "sugar-syrup"
   ],
   "description": "Layali Lubnan — \"Lebanese nights\", a chilled semolina milk pudding layered with cream and pistachio, served cold with syrup.",
-  "description_bn": "লায়ালি লুবনান — \"লেবানিজ রাত\", ঠান্ডা সেমোলিনা-দুধের পুডিং, ওপরে ক্রিম ও পেস্তা, সিরাপ দিয়ে ঠান্ডা পরিবেশন করা হয়।"
+  "description_bn": "লায়ালি লুবনান — \"লেবানিজ রাত\", ঠান্ডা সেমোলিনা-দুধের পুডিং, ওপরে ক্রিম ও পেস্তা, সিরাপ দিয়ে ঠান্ডা পরিবেশন করা হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sfouf",
@@ -5429,7 +5617,11 @@
    "pistachio"
   ],
   "description": "Sfouf — golden Lebanese turmeric cake made with semolina, lightly sweet and fragrant, topped with sesame seeds and cut into squares.",
-  "description_bn": "সফুফ — সেমোলিনা দিয়ে তৈরি সোনালি লেবানিজ হলুদের কেক, হালকা মিষ্টি ও সুগন্ধি, তিল দিয়ে সাজিয়ে চৌকো করে কাটা হয়।"
+  "description_bn": "সফুফ — সেমোলিনা দিয়ে তৈরি সোনালি লেবানিজ হলুদের কেক, হালকা মিষ্টি ও সুগন্ধি, তিল দিয়ে সাজিয়ে চৌকো করে কাটা হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kanafeh",
@@ -5538,7 +5730,11 @@
    "almond"
   ],
   "description": "Kanafeh — crisp shredded pastry layered with melted cheese, soaked in sweet syrup and topped with pistachio, a beloved Levantine dessert.",
-  "description_bn": "কানাফেহ — মচমচে সেমাইয়ের মতো পেস্ট্রির ভেতরে গলানো পনির, মিষ্টি সিরাপে ভেজানো ও পেস্তা দিয়ে সাজানো, লেভান্তের প্রিয় মিষ্টি।"
+  "description_bn": "কানাফেহ — মচমচে সেমাইয়ের মতো পেস্ট্রির ভেতরে গলানো পনির, মিষ্টি সিরাপে ভেজানো ও পেস্তা দিয়ে সাজানো, লেভান্তের প্রিয় মিষ্টি।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kebbe-bil-saniyeh",
@@ -5646,7 +5842,11 @@
    "tomato"
   ],
   "description": "Baked kibbeh in a tray — bulgur and beef layers around pine nuts, cut into diamonds.",
-  "description_bn": "ট্রেতে বেক করা কিব্বে — বুলগুর ও গরুর মাংসের স্তরে পাইন বাদাম, হীরার আকারে কাটা।"
+  "description_bn": "ট্রেতে বেক করা কিব্বে — বুলগুর ও গরুর মাংসের স্তরে পাইন বাদাম, হীরার আকারে কাটা।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shorbat-freekeh",
@@ -5758,7 +5958,11 @@
    "tomato"
   ],
   "description": "A nourishing soup of smoky green wheat with chicken, a Lebanese winter warmer.",
-  "description_bn": "মুরগি দিয়ে ধোঁয়াটে সবুজ গমের পুষ্টিকর স্যুপ, লেবাননের শীতের উষ্ণ খাবার।"
+  "description_bn": "মুরগি দিয়ে ধোঁয়াটে সবুজ গমের পুষ্টিকর স্যুপ, লেবাননের শীতের উষ্ণ খাবার।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "aish-el-saraya",
@@ -5869,7 +6073,11 @@
    "almond"
   ],
   "description": "A royal semolina and bread pudding soaked in syrup and topped with cream and pistachio.",
-  "description_bn": "সিরাপে ভেজানো সুজি ও রুটির রাজকীয় পুডিং, উপরে ক্রিম ও পেস্তা।"
+  "description_bn": "সিরাপে ভেজানো সুজি ও রুটির রাজকীয় পুডিং, উপরে ক্রিম ও পেস্তা।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "meghli",
@@ -5974,7 +6182,11 @@
    "almond"
   ],
   "description": "A spiced rice pudding with caraway and cinnamon, made in Lebanon to celebrate a new baby.",
-  "description_bn": "জিরা ও দারুচিনি দিয়ে মশলাদার চালের পুডিং, লেবাননে নবজাতকের জন্ম উদযাপনে তৈরি।"
+  "description_bn": "জিরা ও দারুচিনি দিয়ে মশলাদার চালের পুডিং, লেবাননে নবজাতকের জন্ম উদযাপনে তৈরি।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hindbeh",
@@ -6079,7 +6291,11 @@
    "sumac"
   ],
   "description": "Bitter greens sautéed with caramelised onion and lemon, a Lebanese mezze of the hills.",
-  "description_bn": "ক্যারামেলাইজড পেঁয়াজ ও লেবু দিয়ে ভাজা তেতো শাক, লেবাননের পাহাড়ি মেজে।"
+  "description_bn": "ক্যারামেলাইজড পেঁয়াজ ও লেবু দিয়ে ভাজা তেতো শাক, লেবাননের পাহাড়ি মেজে।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fasoulia",
@@ -6187,7 +6403,11 @@
    "tomato-paste"
   ],
   "description": "White beans simmered in tomato and garlic, a homely Lebanese stew served with rice.",
-  "description_bn": "টমেটো ও রসুনে সেদ্ধ সাদা শিম, ঘরোয়া লেবাননের স্টু, ভাতের সঙ্গে পরিবেশন।"
+  "description_bn": "টমেটো ও রসুনে সেদ্ধ সাদা শিম, ঘরোয়া লেবাননের স্টু, ভাতের সঙ্গে পরিবেশন।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "riz-a-djej",
@@ -6295,7 +6515,11 @@
    "almond"
   ],
   "description": "Lebanese chicken rice — spiced rice topped with shredded chicken and toasted almonds.",
-  "description_bn": "লেবাননের মুরগির ভাত — মশলাদার ভাতের উপর ছেঁড়া মুরগি ও ভাজা বাদাম।"
+  "description_bn": "লেবাননের মুরগির ভাত — মশলাদার ভাতের উপর ছেঁড়া মুরগি ও ভাজা বাদাম।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sambousek",
@@ -6406,7 +6630,11 @@
    "parsley"
   ],
   "description": "Crisp half-moon pastries filled with spiced minced beef and pine nuts, a Lebanese mezze favourite.",
-  "description_bn": "মশলাদার কিমা গরুর মাংস ও পাইন বাদাম ভরা মচমচে অর্ধচন্দ্র পেস্ট্রি, লেবাননের মেজে প্রিয়।"
+  "description_bn": "মশলাদার কিমা গরুর মাংস ও পাইন বাদাম ভরা মচমচে অর্ধচন্দ্র পেস্ট্রি, লেবাননের মেজে প্রিয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mloukhieh",
@@ -6519,7 +6747,11 @@
    "tomato"
   ],
   "description": "A silky green leaf stew with chicken and lots of garlic, served with rice and lemon.",
-  "description_bn": "মুরগি ও প্রচুর রসুন দিয়ে রেশমি সবুজ পাতার স্টু, ভাত ও লেবুর সঙ্গে পরিবেশন।"
+  "description_bn": "মুরগি ও প্রচুর রসুন দিয়ে রেশমি সবুজ পাতার স্টু, ভাত ও লেবুর সঙ্গে পরিবেশন।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "batata-harra",
@@ -6627,7 +6859,11 @@
    "capsicum"
   ],
   "description": "Spicy fried potatoes tossed with garlic, coriander and chilli, finished with lemon.",
-  "description_bn": "রসুন, ধনেপাতা ও লঙ্কায় মাখানো ঝাল ভাজা আলু, লেবু দিয়ে শেষ করা।"
+  "description_bn": "রসুন, ধনেপাতা ও লঙ্কায় মাখানো ঝাল ভাজা আলু, লেবু দিয়ে শেষ করা।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "labneh-lebanon",
@@ -6730,7 +6966,11 @@
    "zaatar"
   ],
   "description": "Thick strained yoghurt drizzled with olive oil, eaten with bread and cucumber at breakfast.",
-  "description_bn": "ঘন ছাঁকা দই, অলিভ অয়েল ছিটিয়ে, প্রাতঃরাশে রুটি ও শসার সঙ্গে খাওয়া হয়।"
+  "description_bn": "ঘন ছাঁকা দই, অলিভ অয়েল ছিটিয়ে, প্রাতঃরাশে রুটি ও শসার সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shawarma-lebanon",
@@ -6838,7 +7078,11 @@
    "capsicum"
   ],
   "description": "Chicken shaved off the spit into a pita with garlic, pickles and tahini — Lebanon’s street wrap.",
-  "description_bn": "ঘূর্ণায়মান শিক থেকে কাটা মুরগি পিটার ভেতরে রসুন, আচার ও তাহিনি সহ — লেবাননের রাস্তার র‍্যাপ।"
+  "description_bn": "ঘূর্ণায়মান শিক থেকে কাটা মুরগি পিটার ভেতরে রসুন, আচার ও তাহিনি সহ — লেবাননের রাস্তার র‍্যাপ।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fatayer-bi-sabanekh",
@@ -6950,7 +7194,11 @@
    "black-pepper"
   ],
   "description": "Lebanese spinach pies, triangular pastries with lemony spinach, onion and sumac.",
-  "description_bn": "লেবাননের পালং শাকের পাই, ত্রিভুজাকার পেস্ট্রি, লেবুর পালং, পেঁয়াজ ও সুমাক দিয়ে।"
+  "description_bn": "লেবাননের পালং শাকের পাই, ত্রিভুজাকার পেস্ট্রি, লেবুর পালং, পেঁয়াজ ও সুমাক দিয়ে।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shish-tawook-lebanon",
@@ -7067,7 +7315,11 @@
    "parsley"
   ],
   "description": "Lebanese chicken skewers marinated in yogurt, lemon and garlic, grilled with a char.",
-  "description_bn": "লেবাননের মুরগির শিক কাবাব, দই, লেবু ও রসুনে মাখিয়ে, পোড়া দাগ দিয়ে গ্রিল করা।"
+  "description_bn": "লেবাননের মুরগির শিক কাবাব, দই, লেবু ও রসুনে মাখিয়ে, পোড়া দাগ দিয়ে গ্রিল করা।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "baba-ganoush",
@@ -7180,7 +7432,11 @@
    "paprika"
   ],
   "description": "Lebanese smoky mashed eggplant with tahini, lemon and garlic.",
-  "description_bn": "লেবাননের ধোঁয়াটে মাখানো বেগুন, তাহিনি, লেবু ও রসুন দিয়ে।"
+  "description_bn": "লেবাননের ধোঁয়াটে মাখানো বেগুন, তাহিনি, লেবু ও রসুন দিয়ে।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hummus-lebanon",
@@ -7294,7 +7550,11 @@
    "chilli-powder"
   ],
   "description": "Lebanese creamy chickpea and tahini dip with lemon and garlic, eaten with bread.",
-  "description_bn": "লেবাননের ক্রিমি ছোলা ও তাহিনির ডিপ, লেবু ও রসুন দিয়ে, রুটির সঙ্গে খাওয়া হয়।"
+  "description_bn": "লেবাননের ক্রিমি ছোলা ও তাহিনির ডিপ, লেবু ও রসুন দিয়ে, রুটির সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kafta",
@@ -7404,7 +7664,11 @@
    "tomato"
   ],
   "description": "Grilled skewers of spiced minced beef and lamb with onion and parsley.",
-  "description_bn": "পেঁয়াজ ও ধনেপাতাসহ মসলাদার কিমা গরু ও ভেড়ার গ্রিল করা শিক।"
+  "description_bn": "পেঁয়াজ ও ধনেপাতাসহ মসলাদার কিমা গরু ও ভেড়ার গ্রিল করা শিক।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "limonana",
@@ -7509,7 +7773,11 @@
    "lemon"
   ],
   "description": "Levantine frozen mint lemonade, slushy and refreshing.",
-  "description_bn": "লেভান্তাইন পুদিনা-লেবুর পানীয়, বরফকুচি দিয়ে ঠান্ডা ও সতেজ।"
+  "description_bn": "লেভান্তাইন পুদিনা-লেবুর পানীয়, বরফকুচি দিয়ে ঠান্ডা ও সতেজ।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mujadara",
@@ -7615,7 +7883,11 @@
    "parsley"
   ],
   "description": "Lentils and rice topped with caramelised onions, served with yogurt or salad.",
-  "description_bn": "মসুর ও ভাতের উপর ক্যারামেল করা পেঁয়াজ, দই বা সালাদসহ পরিবেশন করা হয়।"
+  "description_bn": "মসুর ও ভাতের উপর ক্যারামেল করা পেঁয়াজ, দই বা সালাদসহ পরিবেশন করা হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sfiha",
@@ -7729,7 +8001,11 @@
    "parsley"
   ],
   "description": "Open flatbread topped with spiced minced meat, tomato and onion.",
-  "description_bn": "খোলা রুটির উপর মসলাদার কিমা মাংস, টমেটো ও পেঁয়াজ দেওয়া হয়।"
+  "description_bn": "খোলা রুটির উপর মসলাদার কিমা মাংস, টমেটো ও পেঁয়াজ দেওয়া হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shish-barak",
@@ -7841,7 +8117,11 @@
    "lemon"
   ],
   "description": "Tiny meat dumplings simmered in a warm garlic yogurt sauce.",
-  "description_bn": "ছোট মাংসের ডাম্পলিং গরম রসুন-দইয়ের সসে রান্না করা হয়।"
+  "description_bn": "ছোট মাংসের ডাম্পলিং গরম রসুন-দইয়ের সসে রান্না করা হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lebanon-fattoush",
@@ -7954,10 +8234,12 @@
    "pudina",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Lebanese Fattoush is a Salad & Sides dish from Lebanon.",
+  "description_bn": "লেবানন ফাত্তুশ রেসিপি — Lebanon এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Lebanon"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8058,10 +8340,12 @@
    "ice"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Lebanese Jallab is a Drinks dish from Lebanon.",
+  "description_bn": "লেবানন জাল্লাব রেসিপি — Lebanon এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Lebanon"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8178,10 +8462,12 @@
    "warm-water",
    "cooking-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Lebanese Manakish is a Bread & Roti dish from Lebanon.",
+  "description_bn": "লেবানন মানাকিশ রেসিপি — Lebanon এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Lebanon"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8293,10 +8579,12 @@
   "optional": [
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Lebanese Kibbeh is a Meat & Chicken dish from Lebanon.",
+  "description_bn": "লেবানন কিব্বে রেসিপি — Lebanon এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Lebanon"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8325,14 +8613,14 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "গরুর কিমা - 380 g",
-   "পেঁয়াজ - 200 g",
-   "ধনেপাতা - 2 teaspoons (10 g)",
-   "জিরা - 1 teaspoon (5 g)",
-   "রসুন - 2 teaspoons (10 g)",
-   "টমেটো - 200 g (ঐচ্ছিক)",
-   "ক্যাপসিকাম - 300 g (ঐচ্ছিক)",
-   "কাঁচা মরিচ - 2 teaspoons (10 g) (ঐচ্ছিক)",
+   "গরুর কিমা - 380 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "ধনেপাতা - 2 চা চামচ (10 গ্রাম)",
+   "জিরা - 1 চা চামচ (5 গ্রাম)",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "টমেটো - 200 গ্রাম (ঐচ্ছিক)",
+   "ক্যাপসিকাম - 300 গ্রাম (ঐচ্ছিক)",
+   "কাঁচা মরিচ - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
@@ -8410,7 +8698,11 @@
    "kacha-morich"
   ],
   "description": "Spiced minced meat shaped on skewers and grilled — halal beef version.",
-  "description_bn": "মশলা দেওয়া কিমা শিকে গেঁথে গ্রিল করা হয় — হালাল গরুর মাংসের সংস্করণ।"
+  "description_bn": "মশলা দেওয়া কিমা শিকে গেঁথে গ্রিল করা হয় — হালাল গরুর মাংসের সংস্করণ।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "middle-east-shish-tawook",
@@ -8437,13 +8729,13 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g",
-   "দই - 200 g",
-   "লেবু - 100 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "পাপরিকা - 1 teaspoon (5 g)",
-   "টমেটো - 200 g (ঐচ্ছিক)",
-   "পেঁয়াজ - 200 g (ঐচ্ছিক)",
+   "মুরগি - 500 গ্রাম",
+   "দই - 200 গ্রাম",
+   "লেবু - 100 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "পাপরিকা - 1 চা চামচ (5 গ্রাম)",
+   "টমেটো - 200 গ্রাম (ঐচ্ছিক)",
+   "পেঁয়াজ - 200 গ্রাম (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
@@ -8521,10 +8813,12 @@
   "optional": [
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Lebanese Shish Tawook is a BBQ & Grill dish from Lebanon.",
+  "description_bn": "লেবানন শিশ তাউক রেসিপি — Lebanon এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Lebanon"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8550,12 +8844,12 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "বেগুন - 300 g",
-   "তাহিনি - 1 tablespoon (15 g)",
-   "লেবু - 100 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "জলপাই তেল - 40 g",
-   "পাপরিকা - 1 teaspoon (5 g) (ঐচ্ছিক)",
+   "বেগুন - 300 গ্রাম",
+   "তাহিনি - 1 টেবিল চামচ (15 গ্রাম)",
+   "লেবু - 100 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "জলপাই তেল - 40 গ্রাম",
+   "পাপরিকা - 1 চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -8630,7 +8924,11 @@
    "paprika"
   ],
   "description": "Smoky mashed roasted aubergine with tahini and lemon.",
-  "description_bn": "ধোঁয়ার স্বাদের ভাজা বেগুন তাহিনি ও লেবু দিয়ে মেখে বানানো ডিপ।"
+  "description_bn": "ধোঁয়ার স্বাদের ভাজা বেগুন তাহিনি ও লেবু দিয়ে মেখে বানানো ডিপ।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lebanon-tabbouleh",
@@ -8656,13 +8954,13 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "বুলগুর - 220 g",
-   "টমেটো - 200 g",
-   "ধনেপাতা - 2 teaspoons (10 g)",
-   "লেবু - 100 g",
-   "পেঁয়াজ - 200 g",
-   "শসা - 300 g (ঐচ্ছিক)",
-   "জলপাই তেল - 40 g (ঐচ্ছিক)",
+   "বুলগুর - 220 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "ধনেপাতা - 2 চা চামচ (10 গ্রাম)",
+   "লেবু - 100 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "শসা - 300 গ্রাম (ঐচ্ছিক)",
+   "জলপাই তেল - 40 গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -8737,10 +9035,12 @@
    "lobon-chikon"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Lebanese Tabbouleh is a Salad & Sides dish from Lebanon.",
+  "description_bn": "লেবানন তাবুলে রেসিপি — Lebanon এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Lebanon"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8766,12 +9066,12 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "ছোলা - 300 g",
-   "তাহিনি - 1 tablespoon (15 g)",
-   "লেবু - 100 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "জলপাই তেল - 40 g",
-   "পাপরিকা - 1 teaspoon (5 g) (ঐচ্ছিক)",
+   "ছোলা - 300 গ্রাম",
+   "তাহিনি - 1 টেবিল চামচ (15 গ্রাম)",
+   "লেবু - 100 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "জলপাই তেল - 40 গ্রাম",
+   "পাপরিকা - 1 চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -8845,10 +9145,12 @@
    "lobon-chikon"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Lebanese Hummus is a Salad & Sides dish from Lebanon.",
+  "description_bn": "লেবানন হুমুস রেসিপি — Lebanon এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Lebanon"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8878,15 +9180,15 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g",
-   "পিটা রুটি - 200 g",
-   "দই - 200 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "লেবু - 100 g",
-   "তুম - 100 g",
-   "টমেটো - 200 g (ঐচ্ছিক)",
-   "পেঁয়াজ - 200 g (ঐচ্ছিক)",
-   "ধনেপাতা - 2 teaspoons (10 g) (ঐচ্ছিক)",
+   "মুরগি - 500 গ্রাম",
+   "পিটা রুটি - 200 গ্রাম",
+   "দই - 200 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "লেবু - 100 গ্রাম",
+   "তুম - 100 গ্রাম",
+   "টমেটো - 200 গ্রাম (ঐচ্ছিক)",
+   "পেঁয়াজ - 200 গ্রাম (ঐচ্ছিক)",
+   "ধনেপাতা - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
@@ -8965,7 +9267,11 @@
    "dhonepata"
   ],
   "description": "Spiced chicken, slow-roasted and wrapped in pita with garlic sauce.",
-  "description_bn": "মশলা দেওয়া মুরগি ধীরে রোস্ট করে রসুনের সস দিয়ে পিটায় মোড়ানো হয়।"
+  "description_bn": "মশলা দেওয়া মুরগি ধীরে রোস্ট করে রসুনের সস দিয়ে পিটায় মোড়ানো হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lentil-soup",
@@ -8997,20 +9303,20 @@
    "Water - 1 litre (as needed)"
   ],
   "ingredients_bn": [
-   "মসুর ডাল - 210 g",
-   "পেঁয়াজ - 200 g",
-   "আদা - 2 teaspoons (10 g)",
-   "রসুন - 2 teaspoons (10 g)",
-   "হলুদ - 1 teaspoon (5 g)",
-   "জিরা - 1 teaspoon (5 g)",
-   "টমেটো - 200 g",
-   "লেবু - 100 g",
-   "ধনেপাতা - 2 teaspoons (10 g) (ঐচ্ছিক)",
-   "কাঁচা মরিচ - 2 teaspoons (10 g) (ঐচ্ছিক)",
-   "ঘি - 40 g (ঐচ্ছিক)",
+   "মসুর ডাল - 210 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "আদা - 2 চা চামচ (10 গ্রাম)",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "হলুদ - 1 চা চামচ (5 গ্রাম)",
+   "জিরা - 1 চা চামচ (5 গ্রাম)",
+   "টমেটো - 200 গ্রাম",
+   "লেবু - 100 গ্রাম",
+   "ধনেপাতা - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "কাঁচা মরিচ - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "ঘি - 40 গ্রাম (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 1 litre (প্রয়োজনমতো)"
+   "পানি - 1 লিটার (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Prepare the broth base first: peel and slice the onion, crush the garlic, and slice the ginger and lemongrass if using. Measure out the stock or water and all the sauces so everything is within reach once the pot is hot.",
@@ -9092,7 +9398,11 @@
    "black-pepper"
   ],
   "description": "Golden lentil soup with lemon and cumin, a Middle Eastern staple.",
-  "description_bn": "লেবু ও জিরা দিয়ে সোনালি ডালের স্যুপ, মধ্যপ্রাচ্যের প্রিয় পদ।"
+  "description_bn": "লেবু ও জিরা দিয়ে সোনালি ডালের স্যুপ, মধ্যপ্রাচ্যের প্রিয় পদ।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lebanese-baba-ghanoush",
@@ -9199,10 +9509,12 @@
    "pomegranate-seeds"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Lebanese Baba Ghanoush is a Salad & Sides dish from Lebanon.",
+  "description_bn": "লেবানিজ বাবা গানুশ রেসিপি — Lebanon এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Lebanon"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9310,10 +9622,12 @@
    "tomato"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Lebanese Manakish Zaatar is a Breakfast dish from Lebanon.",
+  "description_bn": "লেবানিজ মানাকিশ জাআতার রেসিপি — Lebanon এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Lebanon"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9431,10 +9745,12 @@
    "rose-petals",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Lebanese Mahalabia is a Desserts & Sweets dish from Lebanon.",
+  "description_bn": "লেবানিজ মহলাবিয়া রেসিপি — Lebanon এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Lebanon"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9549,10 +9865,12 @@
    "lobon-chikon",
    "flatbreads"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Lebanese Chicken Shish Tawook is a BBQ & Grill dish from Lebanon.",
+  "description_bn": "লেবানিজ চিকেন শিশ তাউক রেসিপি — Lebanon এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Lebanon"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9667,10 +9985,12 @@
    "pani",
    "flat-leaf-parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Lebanese Mujadara is a Vegetarian dish from Lebanon.",
+  "description_bn": "লেবানিজ মুজাদারা রেসিপি — Lebanon এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Lebanon"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9792,10 +10112,12 @@
    "toum",
    "flatbreads"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Lebanese Shish Tawook is a BBQ & Grill dish from Lebanon.",
+  "description_bn": "লেবানিজ শিশ তাউক রেসিপি — Lebanon এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Lebanon"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9915,10 +10237,12 @@
    "cucumber",
    "mint-leaves"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Lebanese Manakish is a Breakfast dish from Lebanon.",
+  "description_bn": "লেবানিজ মানাকিশ রেসিপি — Lebanon এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Lebanon"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10048,10 +10372,12 @@
    "lemon",
    "pine-nuts"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Lebanese Samke Harra is a Fish & Seafood dish from Lebanon.",
+  "description_bn": "লেবানিজ সামকে হাররা রেসিপি — Lebanon এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Lebanon"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10163,10 +10489,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Lebanese Rishta is a Noodles & Pasta dish from Lebanon.",
+  "description_bn": "লেবানিজ রিশতা রেসিপি — Lebanon এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Lebanon"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10285,10 +10613,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Lebanese Lentil Soup is a Soup dish from Lebanon.",
+  "description_bn": "লেবানিজ মসুর ডালের স্যুপ রেসিপি — Lebanon এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Lebanon"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10407,7 +10737,11 @@
    "piyaj"
   ],
   "description": "Yogurt-marinated chicken cubes grilled on skewers.",
-  "description_bn": "দইয়ে মেরিনেট করা মুরগির টুকরো শিকে গেঁথে গ্রিল করা হয়।"
+  "description_bn": "দইয়ে মেরিনেট করা মুরগির টুকরো শিকে গেঁথে গ্রিল করা হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lebanese-fattoush",
@@ -10533,10 +10867,12 @@
    "sumac",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Fattoush is a Salad & Sides dish from Lebanon.",
+  "description_bn": "ফাত্তুশ রেসিপি — Lebanon এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Lebanon"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10651,10 +10987,12 @@
    "black-pepper",
    "lettuce-leaves"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Tabbouleh is a Salad & Sides dish from Lebanon.",
+  "description_bn": "তাববুলে রেসিপি — Lebanon এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Lebanon"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10770,7 +11108,11 @@
    "orange-blossom-jol"
   ],
   "description": "Grape molasses drink with rose water and raisins, served over crushed ice.",
-  "description_bn": "আঙুরের গুড়, গোলাপজল ও কিশমিশের পানীয়, গুঁড়ো বরফের উপরে পরিবেশন করা হয়।"
+  "description_bn": "আঙুরের গুড়, গোলাপজল ও কিশমিশের পানীয়, গুঁড়ো বরফের উপরে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "muhammara",
@@ -10880,7 +11222,11 @@
    "jira"
   ],
   "description": "Roasted pepper and walnut dip with pomegranate molasses, from Aleppo.",
-  "description_bn": "ভাজা মরিচ ও আখরোটের ডিপ ডালিমের গুড় দিয়ে, আলেপ্পো থেকে।"
+  "description_bn": "ভাজা মরিচ ও আখরোটের ডিপ ডালিমের গুড় দিয়ে, আলেপ্পো থেকে।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "manakish",
@@ -10987,7 +11333,11 @@
    "tomato"
   ],
   "description": "Warm flatbread brushed with za'atar and olive oil — Lebanon's breakfast bread.",
-  "description_bn": "জাতার ও জলপাই তেল মাখানো গরম ফ্ল্যাটব্রেড — লেবাননের সকালের রুটি।"
+  "description_bn": "জাতার ও জলপাই তেল মাখানো গরম ফ্ল্যাটব্রেড — লেবাননের সকালের রুটি।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kibbeh",
@@ -11101,7 +11451,11 @@
    "dhonepata"
   ],
   "description": "Baked bulgur and minced beef pie with pine nuts — Lebanon's national dish.",
-  "description_bn": "বুলগুর ও কিমা দিয়ে বেক করা পাই, পাইন বাদাম দিয়ে — লেবাননের জাতীয় খাবার।"
+  "description_bn": "বুলগুর ও কিমা দিয়ে বেক করা পাই, পাইন বাদাম দিয়ে — লেবাননের জাতীয় খাবার।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fattoush",
@@ -11220,7 +11574,11 @@
    "pudina"
   ],
   "description": "Chopped salad with toasted pita chips, herbs and a lemon-sumac dressing.",
-  "description_bn": "লেবু-সুমাক ড্রেসিংয়ে ভেষজসহ কাটা সালাদ, উপরে ভাজা পিটা চিপস দেওয়া হয়।"
+  "description_bn": "লেবু-সুমাক ড্রেসিংয়ে ভেষজসহ কাটা সালাদ, উপরে ভাজা পিটা চিপস দেওয়া হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tabbouleh",
@@ -11328,7 +11686,11 @@
    "olive-oil"
   ],
   "description": "Fresh parsley and bulgur salad with tomato and lemon.",
-  "description_bn": "তাজা ধনেপাতা ও বুলগুরের সালাদ, টমেটো ও লেবু দিয়ে।"
+  "description_bn": "তাজা ধনেপাতা ও বুলগুরের সালাদ, টমেটো ও লেবু দিয়ে।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-shawarma",
@@ -11449,10 +11811,12 @@
    "black-pepper",
    "pita"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Chicken Shawarma is a BBQ & Grill dish from Lebanon.",
+  "description_bn": "চিকেন শাওয়ারমা রেসিপি — Lebanon এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Lebanon"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11568,7 +11932,11 @@
    "paprika"
   ],
   "description": "Smooth chickpea and tahini dip, served with olive oil and warm pita.",
-  "description_bn": "ছোলা ও তাহিনির মসৃণ ডিপ, জলপাই তেল ও গরম পিটার সাথে পরিবেশন করা হয়।"
+  "description_bn": "ছোলা ও তাহিনির মসৃণ ডিপ, জলপাই তেল ও গরম পিটার সাথে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Lebanon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kibbeh-arnabiyeh",
@@ -11606,17 +11974,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Beef Mince (Keema), Bulgur, Onion, Tahini and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Beef Mince (Keema), Bulgur, Tahini and Lemon and stir to mix everything together.",
+   "Add Beef Mince, Bulgur, Tahini and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper and Capsicum near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর কিমা, বুলগুর, পেঁয়াজ, তাহিনি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর কিমা, বুলগুর, তাহিনি ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11628,7 +11996,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1031.5,
    "protein": 53.0,
@@ -11671,7 +12039,10 @@
   "description": "Kibbeh Arnabiyeh — baked kibbeh served in a lemony tahini sauce.",
   "description_bn": "কিব্বেহ আরনাবিয়েহ — লেবুর তাহিনি সসে পরিবেশিত সেঁকা কিব্বেহ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "kibbeh-batata",
@@ -11709,7 +12080,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Bulgur, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
    "Add Potato, Bulgur and Lemon and stir to mix everything together.",
@@ -11719,7 +12090,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, বুলগুর, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, বুলগুর ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11731,7 +12102,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 912.0,
    "protein": 25.5,
@@ -11774,7 +12145,10 @@
   "description": "Kibbeh Batata — potato kibbeh with onion, garlic and fresh herbs.",
   "description_bn": "কিব্বেহ বাতাতা — পেঁয়াজ, রসুন ও তাজা ভেষজ দিয়ে তৈরি আলুর কিব্বেহ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "samak-bi-tahini",
@@ -11812,7 +12186,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Tilapia Fish, Tahini, Lemon and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tilapia Fish, Lemon and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and Onion and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
    "Add Tilapia Fish, Tahini and Lemon and stir to mix everything together.",
@@ -11822,7 +12196,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "তেলাপিয়া মাছ, তাহিনি, লেবু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "তেলাপিয়া মাছ, লেবু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "তেলাপিয়া মাছ, তাহিনি ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11834,7 +12208,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 630.8,
    "protein": 58.6,
@@ -11877,7 +12251,10 @@
   "description": "Samak bi Tahini — fish baked in a creamy tahini and lemon sauce.",
   "description_bn": "সামাক বি তাহিনি — ক্রিমি তাহিনি ও লেবুর সসে সেঁকা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "yakhnet-batinjan",
@@ -11915,10 +12292,10 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Tomato, Onion, Canned Chickpeas and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant, Tomato, Onion, Canned Chickpeas and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Eggplant (Brinjal), Tomato, Canned Chickpeas and Lemon and stir to mix everything together.",
+   "Add Eggplant, Tomato, Canned Chickpeas and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves and Black Pepper near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
@@ -11937,7 +12314,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 448.0,
    "protein": 12.1,
@@ -11980,7 +12357,10 @@
   "description": "Yakhnet Batinjan — eggplant stewed with tomato, chickpeas and lemon.",
   "description_bn": "ইয়াখনেত বাতিনজান — টমেটো, ছোলা ও লেবু দিয়ে রান্না করা বেগুনের তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "yakhnet-sabanekh",
@@ -12040,7 +12420,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 433.5,
    "protein": 13.5,
@@ -12083,7 +12463,10 @@
   "description": "Yakhnet Sabanekh — spinach stewed with onion, garlic and lemon.",
   "description_bn": "ইয়াখনেত সাবানেখ — পেঁয়াজ, রসুন ও লেবু দিয়ে রান্না করা পালং শাকের তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "shorbat-burghul",
@@ -12121,7 +12504,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Bulgur, Tomato, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
    "Add Bulgur, Tomato and Lemon and stir to mix everything together.",
@@ -12131,7 +12514,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "বুলগুর, টমেটো, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বুলগুর, টমেটো ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12143,7 +12526,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 814.5,
    "protein": 23.4,
@@ -12186,7 +12569,10 @@
   "description": "Shorbat Burghul — light bulgur soup with tomato, lemon and herbs.",
   "description_bn": "শোরবাত বুরগুল — টমেটো, লেবু ও ভেষজ দিয়ে রান্না করা হালকা বুলগুরের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "fatayer-batata",
@@ -12222,17 +12608,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Potato, Onion and Yeast — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Moida (Refined Flour), Potato and Yeast and stir to mix everything together.",
+   "Add Refined Flour, Potato and Yeast and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper and Lemon near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, আলু, পেঁয়াজ ও ইস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, আলু ও ইস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12244,7 +12630,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1098.4,
    "protein": 27.7,
@@ -12286,7 +12672,10 @@
   "description": "Fatayer Batata — baked pastries filled with spiced potato and onion.",
   "description_bn": "ফাতায়ের বাতাতা — মসলাদার আলু ও পেঁয়াজের পুর ভরা সেঁকা পেস্ট্রি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "sambousek-lahm",
@@ -12324,17 +12713,17 @@
    "সুমাক"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Beef Mince (Keema), Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and Coriander Leaves and stir until fragrant.",
-   "Add Moida (Refined Flour), Beef Mince (Keema) and Tomato and stir to mix everything together.",
+   "Add Refined Flour, Beef Mince and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Sumac near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, গরুর কিমা, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, গরুর কিমা ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12346,7 +12735,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1319.1,
    "protein": 51.7,
@@ -12389,7 +12778,10 @@
   "description": "Sambousek Lahm — crisp pastries filled with spiced minced beef and onion.",
   "description_bn": "সাম্বুসেক লাহম — মসলাদার কিমা করা গরুর মাংস ও পেঁয়াজের পুর ভরা মচমচে পেস্ট্রি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "balila-lb",
@@ -12449,7 +12841,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 444.4,
    "protein": 12.2,
@@ -12492,7 +12884,10 @@
   "description": "Balila — warm chickpeas dressed with lemon, cumin and olive oil.",
   "description_bn": "বালিলা — লেবু, জিরা ও অলিভ অয়েল দিয়ে মাখা গরম ছোলা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "znood-el-sit",
@@ -12528,9 +12923,9 @@
    "কাঠবাদাম"
   ],
   "steps_en": [
-   "Get Moida (Refined Flour), Sugar, Rose Water and Pistachio (Pesta Badam) ready before you start.",
+   "Get Refined Flour, Sugar, Rose Water and Pistachio ready before you start.",
    "Heat Milk and Cream in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Sugar, Rose Water, Pistachio (Pesta Badam), Milk and Cream and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Rose Water, Pistachio, Milk and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean and Almond near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12548,7 +12943,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1353.8,
    "protein": 37.6,
@@ -12590,7 +12985,10 @@
   "description": "Znood el Sit — crisp pastry rolls filled with sweet cream and pistachio.",
   "description_bn": "জনুদ এল সিত — মিষ্টি ক্রিম ও পেস্তার পুর ভরা মচমচে পেস্ট্রি রোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "lahm-bi-ajin-lebanon",
@@ -12628,17 +13026,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Beef Mince (Keema), Tomato, Onion, Capsicum and Tomato Paste — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Moida (Refined Flour), Beef Mince (Keema), Tomato, Capsicum and Tomato Paste and stir to mix everything together.",
+   "Add Refined Flour, Beef Mince, Tomato, Capsicum and Tomato Paste and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper, Parsley and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, গরুর কিমা, টমেটো, পেঁয়াজ, ক্যাপসিকাম ও টমেটো পেস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ময়দা, গরুর কিমা, টমেটো, ক্যাপসিকাম ও টমেটো পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12650,7 +13048,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1173.9,
    "protein": 53.6,
@@ -12693,7 +13091,10 @@
   "description": "Thin flatbread topped with spiced minced beef and tomato, baked crisp.",
   "description_bn": "মসলাদার গরুর কিমা ও টমেটো দিয়ে মচমচে বেক করা পাতলা রুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "shawarma-djej-lebanon",
@@ -12753,7 +13154,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 632.8,
    "protein": 67.0,
@@ -12796,7 +13197,10 @@
   "description": "Marinated chicken shaved off the spit, served in flatbread with garlic.",
   "description_bn": "রসুনের সঙ্গে ফ্ল্যাটব্রেডে পরিবেশিত ম্যারিনেট করা মুরগির শাওয়ারমা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "kibbeh-bi-bandoura-lebanon",
@@ -12834,17 +13238,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Beef Mince (Keema), Bulgur, Tomato, Onion and Tomato Paste — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Beef Mince (Keema), Bulgur, Tomato and Tomato Paste and stir to mix everything together.",
+   "Add Beef Mince, Bulgur, Tomato and Tomato Paste and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper, Parsley and Capsicum near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর কিমা, বুলগুর, টমেটো, পেঁয়াজ ও টমেটো পেস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "গরুর কিমা, বুলগুর, টমেটো ও টমেটো পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12856,7 +13260,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 959.3,
    "protein": 51.5,
@@ -12899,7 +13303,10 @@
   "description": "Bulgur and beef kibbeh simmered in a rich tomato sauce.",
   "description_bn": "ঘন টমেটোর ঝোলে রান্না করা বুলগুর ও গরুর কিব্বে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "kafta-bi-laban-lebanon",
@@ -12937,10 +13344,10 @@
    "পুদিনা"
   ],
   "steps_en": [
-   "Wash and prepare Beef Mince (Keema), Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
-   "Heat Yogurt (Doi) in a large pot over medium heat.",
+   "Wash and prepare Beef Mince, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Heat Yogurt in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Beef Mince (Keema), Tomato and Capsicum and stir to mix everything together.",
+   "Add Beef Mince, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper, Parsley and Mint near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12959,7 +13366,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 502.0,
    "protein": 36.3,
@@ -13002,7 +13409,10 @@
   "description": "Grilled beef kafta simmered in warm garlic yoghurt sauce.",
   "description_bn": "গরম রসুন-দইয়ের সসে রান্না করা গ্রিল করা গরুর কাফতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "sabanekh-bi-zeit-lebanon",
@@ -13060,7 +13470,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 322.2,
    "protein": 7.6,
@@ -13102,7 +13512,10 @@
   "description": "Wilted spinach with onion and lemon in good olive oil, served cool.",
   "description_bn": "জলপাই তেলে পেঁয়াজ ও লেবু দিয়ে নরম করা পালং শাক, ঠান্ডা পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "salatat-jazar-lebanon",
@@ -13140,7 +13553,7 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash Carrot, Lemon, Parsley and Capsicum and cut into even pieces.",
+   "Wash Carrot, Lemon and Capsicum and cut into even pieces.",
    "Put Carrot, Lemon and Capsicum in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Sprinkle over Garlic and toss once more.",
@@ -13149,7 +13562,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "গাজর, লেবু, পার্সলে ও ক্যাপসিকাম ধুয়ে সমান টুকরো করে কাটুন।",
+   "গাজর, লেবু ও ক্যাপসিকাম ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে গাজর, লেবু ও ক্যাপসিকাম রাখুন।",
    "উপরে জলপাই তেল ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে রসুন ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -13160,7 +13573,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 310.8,
    "protein": 5.2,
@@ -13203,7 +13616,10 @@
   "description": "Grated carrot salad with garlic, lemon and parsley.",
   "description_bn": "রসুন, লেবু ও পার্সলে দিয়ে কুচানো গাজরের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "salatat-khiyar-lebanon",
@@ -13261,7 +13677,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 317.4,
    "protein": 5.8,
@@ -13304,7 +13720,10 @@
   "description": "Fresh cucumber and tomato salad with mint and lemon dressing.",
   "description_bn": "পুদিনা ও লেবুর ড্রেসিংয়ে তাজা শসা ও টমেটোর সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "salatat-batata-lebanon",
@@ -13342,7 +13761,7 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash Potato, Lemon, Parsley and Capsicum and cut into even pieces.",
+   "Wash Potato, Lemon and Capsicum and cut into even pieces.",
    "Put Potato, Lemon and Capsicum in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Sprinkle over Garlic and toss once more.",
@@ -13351,7 +13770,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "আলু, লেবু, পার্সলে ও ক্যাপসিকাম ধুয়ে সমান টুকরো করে কাটুন।",
+   "আলু, লেবু ও ক্যাপসিকাম ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে আলু, লেবু ও ক্যাপসিকাম রাখুন।",
    "উপরে জলপাই তেল ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে রসুন ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -13362,7 +13781,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 385.3,
    "protein": 7.3,
@@ -13405,7 +13824,10 @@
   "description": "Warm potato salad dressed with lemon, garlic and olive oil.",
   "description_bn": "লেবু, রসুন ও জলপাই তেলে মাখানো গরম আলুর সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "foul-moudammas-lebanon",
@@ -13443,7 +13865,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Broad Beans, Lemon, Tomato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Broad Beans, Lemon and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often.",
    "Add Broad Beans, Lemon and Tomato and stir to mix everything together.",
@@ -13453,7 +13875,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ব্রড বিনস, লেবু, টমেটো ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ব্রড বিনস, লেবু ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ব্রড বিনস, লেবু ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13465,7 +13887,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 413.6,
    "protein": 16.8,
@@ -13508,7 +13930,10 @@
   "description": "Slow-cooked fava beans with lemon, garlic and olive oil, a Lebanese breakfast.",
   "description_bn": "লেবু, রসুন ও জলপাই তেলে ধীরে রান্না করা ফাভা শিম, লেবানিজ নাস্তা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "qatayef-lebanon",
@@ -13546,11 +13971,11 @@
    "দারুচিনি"
   ],
   "steps_en": [
-   "Get Moida (Refined Flour), Yeast, Sugar and Rose Water ready before you start.",
+   "Get Refined Flour, Yeast, Sugar and Rose Water ready before you start.",
    "Heat Milk and Mozzarella in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Yeast, Sugar, Rose Water and Milk and stir to mix everything together.",
+   "Add Refined Flour, Yeast, Sugar, Rose Water and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Walnut, Pistachio (Pesta Badam) and Cinnamon near the end so they stay fresh.",
+   "Stir in Walnut, Pistachio and Cinnamon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -13566,7 +13991,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1512.1,
    "protein": 58.7,
@@ -13609,7 +14034,10 @@
   "description": "Small stuffed pancakes filled with cheese, soaked in rose syrup.",
   "description_bn": "পনির ভরা ছোট প্যানকেক, গোলাপের সিরায় ভেজানো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "arnabeet-bil-tahini",
@@ -13647,7 +14075,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Cauliflower, Tahini, Lemon and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cauliflower and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Cauliflower, Tahini and Lemon and stir to mix everything together.",
@@ -13657,7 +14085,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ফুলকপি, তাহিনি, লেবু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ফুলকপি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ফুলকপি, তাহিনি ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13669,7 +14097,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 385.7,
    "protein": 9.2,
@@ -13712,7 +14140,10 @@
   "description": "Fried cauliflower dressed in lemon tahini sauce with garlic and parsley.",
   "description_bn": "রসুন ও পার্সলে দিয়ে লেবুর তাহিনি সসে মাখানো ভাজা ফুলকপি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "batinjan-bil-laban-lebanon",
@@ -13750,17 +14181,17 @@
    "পুদিনা"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Lemon, Tahini and Parsley — cut them into even pieces so they cook at the same speed.",
-   "Heat Yogurt (Doi) and Olive Oil in a large pot over medium heat.",
+   "Wash and prepare Eggplant and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Heat Yogurt and Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often.",
-   "Add Eggplant (Brinjal), Lemon and Tahini and stir to mix everything together.",
+   "Add Eggplant, Lemon and Tahini and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Paprika and Mint near the end so they stay fresh.",
    "Sprinkle over Parsley and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেগুন, লেবু, তাহিনি ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বেগুন ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দই ও জলপাই তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "বেগুন, লেবু ও তাহিনি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13772,7 +14203,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 418.7,
    "protein": 10.1,
@@ -13815,7 +14246,10 @@
   "description": "Roasted eggplant in garlic yogurt with tahini, lemon and olive oil.",
   "description_bn": "রসুনের দই, তাহিনি, লেবু ও জলপাই তেলে ভাজা বেগুন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "fatayer-bi-djej-lebanon",
@@ -13853,17 +14287,17 @@
    "পাইন বাদাম"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Chicken, Onion, Lemon and Yeast — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Moida (Refined Flour), Chicken, Lemon and Yeast and stir to mix everything together.",
+   "Add Refined Flour, Chicken, Lemon and Yeast and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Pine Nut near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, মুরগি, পেঁয়াজ, লেবু ও ইস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, মুরগি, লেবু ও ইস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13875,7 +14309,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1516.1,
    "protein": 90.9,
@@ -13918,7 +14352,10 @@
   "description": "Soft dough pastries filled with spiced chicken, onion and lemon.",
   "description_bn": "মসলা মাখানো মুরগি, পেঁয়াজ ও লেবুর পুর ভরা নরম ময়দার পিঠা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "kibbeh-bi-tahini",
@@ -13956,17 +14393,17 @@
    "পাইন বাদাম"
   ],
   "steps_en": [
-   "Wash and prepare Bulgur, Beef Mince (Keema), Tahini, Lemon and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince, Lemon and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Bulgur, Beef Mince (Keema), Tahini and Lemon and stir to mix everything together.",
+   "Add Bulgur, Beef Mince, Tahini and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Pine Nut near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বুলগুর, গরুর কিমা, তাহিনি, লেবু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা, লেবু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বুলগুর, গরুর কিমা, তাহিনি ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13978,7 +14415,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1204.7,
    "protein": 55.8,
@@ -14021,7 +14458,10 @@
   "description": "Baked kibbeh of bulgur and minced beef, served with lemon tahini sauce.",
   "description_bn": "বুলগুর ও কিমার বেক করা কিব্বে, লেবুর তাহিনি সস দিয়ে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "kibbeh-bil-yaqtin",
@@ -14059,17 +14499,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Pumpkin, Bulgur, Chhola and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin, Chickpeas and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Pumpkin, Bulgur and Chhola and stir to mix everything together.",
+   "Add Pumpkin, Bulgur and Chickpeas and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tahini and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কুমড়া, বুলগুর, ছোলা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া, ছোলা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুমড়া, বুলগুর ও ছোলা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14081,7 +14521,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1414.6,
    "protein": 53.2,
@@ -14124,7 +14564,10 @@
   "description": "Pumpkin and bulgur kibbeh with chickpeas, onion and olive oil, baked golden.",
   "description_bn": "কুমড়া ও বুলগুরের কিব্বে, ছোলা, পেঁয়াজ ও জলপাই তেল দিয়ে সোনালি করে বেক করা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "shorbat-hummus-lebanon",
@@ -14164,17 +14607,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Chhola, Onion, Carrot, Tomato and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chickpeas, Onion, Carrot and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Cumin and Black Pepper and stir until fragrant.",
-   "Add Chhola, Carrot, Tomato and Water and stir to mix everything together.",
+   "Add Chickpeas, Carrot, Tomato and Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ছোলা, পেঁয়াজ, গাজর, টমেটো ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ছোলা, পেঁয়াজ, গাজর ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর জিরা ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ছোলা, গাজর, টমেটো ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14186,7 +14629,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 701.8,
    "protein": 34.4,
@@ -14230,7 +14673,10 @@
   "description": "Warming chickpea soup with carrot, tomato, cumin and onion.",
   "description_bn": "গাজর, টমেটো, জিরা ও পেঁয়াজ দিয়ে তৈরি উষ্ণ ছোলার স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "freekeh-bil-lahm",
@@ -14268,7 +14714,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Freekeh, Lamb, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lamb, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Cinnamon and Black Pepper and stir until fragrant.",
    "Add Freekeh, Lamb and Tomato and stir to mix everything together.",
@@ -14278,7 +14724,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ফ্রিকে, ভেড়ার মাংস, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার মাংস, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর দারুচিনি ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ফ্রিকে, ভেড়ার মাংস ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14290,7 +14736,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1436.2,
    "protein": 72.6,
@@ -14333,7 +14779,10 @@
   "description": "Smoky freekeh wheat cooked with lamb, onion, cinnamon and tomato.",
   "description_bn": "ভেড়ার মাংস, পেঁয়াজ, দারুচিনি ও টমেটো দিয়ে রান্না করা ধোঁয়াটে ফ্রিকে গম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "hummus-bil-lahm",
@@ -14371,17 +14820,17 @@
    "পাপরিকা"
   ],
   "steps_en": [
-   "Wash and prepare Chhola, Tahini, Lemon and Beef Mince (Keema) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chickpeas, Lemon and Beef Mince — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Chhola, Tahini, Lemon and Beef Mince (Keema) and stir to mix everything together.",
+   "Add Chickpeas, Tahini, Lemon and Beef Mince and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Paprika near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ছোলা, তাহিনি, লেবু ও গরুর কিমা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ছোলা, লেবু ও গরুর কিমা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ছোলা, তাহিনি, লেবু ও গরুর কিমা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14393,7 +14842,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1186.7,
    "protein": 61.8,
@@ -14436,7 +14885,10 @@
   "description": "Creamy hummus topped with spiced minced beef, lemon and olive oil.",
   "description_bn": "মসলা মাখানো কিমা, লেবু ও জলপাই তেল দিয়ে সাজানো ক্রিমি হুমুস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "fatteh-bi-djej",
@@ -14474,17 +14926,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Bread Loaf, Chicken, Chhola, Tahini and Lemon — cut them into even pieces so they cook at the same speed.",
-   "Heat Yogurt (Doi) in a large pot over medium heat.",
+   "Wash and prepare Chicken, Chickpeas and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Heat Yogurt in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often.",
-   "Add Bread Loaf, Chicken, Chhola, Tahini and Lemon and stir to mix everything together.",
+   "Add Bread Loaf, Chicken, Chickpeas, Tahini and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Pine Nut and Parsley near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "পাউরুটি, মুরগি, ছোলা, তাহিনি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, ছোলা ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দই গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "পাউরুটি, মুরগি, ছোলা, তাহিনি ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14496,7 +14948,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1658.7,
    "protein": 116.1,
@@ -14539,7 +14991,10 @@
   "description": "Toasted bread layered with chicken, chickpeas and garlic yogurt.",
   "description_bn": "মুরগি, ছোলা ও রসুনের দইয়ের স্তরে ভাজা রুটির ফাত্তে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "muhallabia-lebanon",
@@ -14575,9 +15030,9 @@
    "দারুচিনি"
   ],
   "steps_en": [
-   "Get Sugar, Rose Water, Vanilla Bean and Pistachio (Pesta Badam) ready before you start.",
+   "Get Sugar, Rose Water, Vanilla Bean and Pistachio ready before you start.",
    "Heat Milk and Cream in a large pot over medium heat.",
-   "Add Sugar, Rose Water, Vanilla Bean, Pistachio (Pesta Badam), Milk and Cream and stir to mix everything together.",
+   "Add Sugar, Rose Water, Vanilla Bean, Pistachio, Milk and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Almond and Cinnamon near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -14595,7 +15050,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 630.7,
    "protein": 17.1,
@@ -14637,7 +15092,10 @@
   "description": "Silky milk pudding scented with rose water and vanilla, topped with pistachio.",
   "description_bn": "গোলাপ জল ও ভ্যানিলার সুগন্ধি মসৃণ দুধের পুডিং, পেস্তা দিয়ে সাজানো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "makdous-lebanon",
@@ -14673,17 +15131,17 @@
    "সুমাক"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Walnut and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Red Chilli Powder and stir until fragrant.",
-   "Add Eggplant (Brinjal), Walnut and Lemon and stir to mix everything together.",
+   "Add Eggplant, Walnut and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Sumac near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেগুন, আখরোট ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বেগুন ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর লাল মরিচ গুঁড়া দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বেগুন, আখরোট ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14695,7 +15153,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 461.1,
    "protein": 8.0,
@@ -14737,7 +15195,10 @@
   "description": "Baby eggplants stuffed with walnut and garlic, preserved in olive oil and served as a mezze.",
   "description_bn": "আখরোট ও রসুন ভরা ছোট বেগুন জলপাই তেলে সংরক্ষণ করে মেজে হিসেবে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "harees-lebanon",
@@ -14773,7 +15234,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Wheat Berries, Chicken Breast and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken Breast and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Bay Leaf and Black Pepper and stir until fragrant.",
    "Add Wheat Berries and Chicken Breast and stir to mix everything together.",
@@ -14783,7 +15244,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গমের দানা, মুরগির বুকের মাংস ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগির বুকের মাংস ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর তেজপাতা ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গমের দানা ও মুরগির বুকের মাংস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14795,7 +15256,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1047.7,
    "protein": 62.6,
@@ -14837,7 +15298,10 @@
   "description": "Slow cooked cracked wheat porridge with chicken, finished with butter and served warm.",
   "description_bn": "মুরগি দিয়ে ধীরে রান্না করা ভাঙা গমের ঘন জাউ মাখন দিয়ে গরম পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "batata-wa-bayd-lebanon",
@@ -14875,7 +15339,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Egg, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Potato and Egg and stir to mix everything together.",
@@ -14885,7 +15349,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, ডিম, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14897,7 +15361,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 558.8,
    "protein": 20.5,
@@ -14940,7 +15404,10 @@
   "description": "Pan fried potatoes with eggs, onion and garlic, a simple Lebanese breakfast hash.",
   "description_bn": "ডিম, পেঁয়াজ ও রসুন দিয়ে ভাজা আলু, লেবাননের সহজ নাশতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "salatat-malfouf-lebanon",
@@ -14974,7 +15441,7 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash Cabbage, Carrot, Lemon and Parsley and cut into even pieces.",
+   "Wash Cabbage, Carrot and Lemon and cut into even pieces.",
    "Put Cabbage, Carrot and Lemon in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Sprinkle over Dried Mint and toss once more.",
@@ -14983,7 +15450,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "বাঁধাকপি, গাজর, লেবু ও পার্সলে ধুয়ে সমান টুকরো করে কাটুন।",
+   "বাঁধাকপি, গাজর ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে বাঁধাকপি, গাজর ও লেবু রাখুন।",
    "উপরে জলপাই তেল ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে শুকনো পুদিনা ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -14994,7 +15461,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 305.7,
    "protein": 5.6,
@@ -15035,7 +15502,10 @@
   "description": "Shredded cabbage salad with carrot, lemon, olive oil and mint, crisp and bright.",
   "description_bn": "গাজর, লেবু, জলপাই তেল ও পুদিনা দিয়ে কাটা বাঁধাকপির মুচমুচে সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "batata-mahshiyeh-lebanon",
@@ -15073,17 +15543,17 @@
    "বাহারাত"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Beef Mince (Keema), Onion, Tomato, Tomato Paste and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Beef Mince, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Potato, Beef Mince (Keema), Tomato and Tomato Paste and stir to mix everything together.",
+   "Add Potato, Beef Mince, Tomato and Tomato Paste and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Pine Nuts (Chilgoza) and Baharat near the end so they stay fresh.",
+   "Stir in Pine Nuts and Baharat near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, গরুর কিমা, পেঁয়াজ, টমেটো, টমেটো পেস্ট ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, গরুর কিমা, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, গরুর কিমা, টমেটো ও টমেটো পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15095,7 +15565,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 735.1,
    "protein": 38.9,
@@ -15138,7 +15608,10 @@
   "description": "Potatoes hollowed and stuffed with spiced beef mince, baked in tomato sauce.",
   "description_bn": "মশলা দেওয়া গরুর কিমা ভরা আলু টমেটো সসে বেক করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "kousa-bil-bandoura-lebanon",
@@ -15198,7 +15671,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 312.6,
    "protein": 6.5,
@@ -15241,7 +15714,10 @@
   "description": "Zucchini simmered in tomato sauce with garlic and dried mint.",
   "description_bn": "রসুন ও শুকনো পুদিনা দিয়ে টমেটো সসে রান্না করা জুকিনি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "mashawi-lebanon",
@@ -15303,7 +15779,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1227.8,
    "protein": 109.2,
@@ -15347,7 +15823,10 @@
   "description": "Mixed grill of beef, chicken and lamb skewers served with onion, tomato and lemon.",
   "description_bn": "পেঁয়াজ, টমেটো ও লেবুর সঙ্গে গরু, মুরগি ও ভেড়ার মাংসের মিশ্র গ্রিল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "sahlab-lebanon",
@@ -15381,10 +15860,10 @@
    "ভ্যানিলা পাউডার"
   ],
   "steps_en": [
-   "Get Sugar, Rose Water and Pistachio (Pesta Badam) ready before you start.",
+   "Get Sugar, Rose Water and Pistachio ready before you start.",
    "Heat Milk in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Sugar, Rose Water, Pistachio (Pesta Badam) and Milk and stir to mix everything together.",
+   "Add Sugar, Rose Water, Pistachio and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Almond and Vanilla Powder near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -15403,7 +15882,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 458.8,
    "protein": 15.7,
@@ -15444,7 +15923,10 @@
   "description": "Warm thickened milk drink with sahlab powder, cinnamon and chopped pistachio on top.",
   "description_bn": "সাহলাব গুঁড়া, দারচিনি ও পেস্তা দিয়ে ঘন করা গরম দুধের পানীয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "tamriyeh-lebanon",
@@ -15482,11 +15964,11 @@
    "আইসিং সুগার"
   ],
   "steps_en": [
-   "Get Semolina (Suji), Sugar, Rose Water, Whole Wheat Flour (Atta) and Yeast ready before you start.",
+   "Get Semolina, Sugar, Rose Water, Whole Wheat Flour and Yeast ready before you start.",
    "Heat Milk and Sunflower Oil in a large pot over medium heat.",
-   "Add Semolina (Suji), Sugar, Rose Water, Whole Wheat Flour (Atta), Yeast and Milk and stir to mix everything together.",
+   "Add Semolina, Sugar, Rose Water, Whole Wheat Flour, Yeast and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Pistachio (Pesta Badam) and Icing Sugar near the end so they stay fresh.",
+   "Stir in Pistachio and Icing Sugar near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -15502,7 +15984,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1219.1,
    "protein": 37.2,
@@ -15545,7 +16027,10 @@
   "description": "Crisp fried pastry filled with semolina milk custard scented with rose water.",
   "description_bn": "গোলাপ জলের সুগন্ধি সুজির দুধের পুর ভরা মুচমুচে ভাজা পিঠা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "maakroun-lebanon",
@@ -15583,17 +16068,17 @@
    "তিল"
   ],
   "steps_en": [
-   "Wash and prepare Semolina (Suji), Dates, Sugar, Yeast and Rose Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Dates — cut them into even pieces so they cook at the same speed.",
    "Heat Sunflower Oil in a large pot over medium heat.",
-   "Add Anise Seeds (Mouri) and stir until fragrant.",
-   "Add Semolina (Suji), Dates, Sugar, Yeast and Rose Water and stir to mix everything together.",
+   "Add Anise Seeds and stir until fragrant.",
+   "Add Semolina, Dates, Sugar, Yeast and Rose Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Date Syrup and Sesame Seeds near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "সুজি, খেজুর, চিনি, ইস্ট ও গোলাপ জল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "খেজুর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে সূর্যমুখী তেল গরম করুন।",
    "মৌরি বীজ (অ্যানিস) দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "সুজি, খেজুর, চিনি, ইস্ট ও গোলাপ জল দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15605,7 +16090,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 974.6,
    "protein": 19.2,
@@ -15648,7 +16133,10 @@
   "description": "Fried semolina cookies filled with spiced date paste and scented with anise.",
   "description_bn": "মশলা দেওয়া খেজুরের পুর ভরা ভাজা সুজির বিস্কুট, মৌরির সুগন্ধি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "ras-asfour-lebanon",
@@ -15688,17 +16176,17 @@
    "অলস্পাইস"
   ],
   "steps_en": [
-   "Wash and prepare Beef Sirloin, Tomato, Tomato Paste, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Sirloin, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Beef Sirloin, Tomato and Tomato Paste and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Capsicum, Lemon and Allspice (Ground) near the end so they stay fresh.",
+   "Stir in Capsicum, Lemon and Allspice near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর সারলয়েন, টমেটো, টমেটো পেস্ট, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর সারলয়েন, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর সারলয়েন, টমেটো ও টমেটো পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15710,7 +16198,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 418.5,
    "protein": 39.4,
@@ -15754,7 +16242,10 @@
   "description": "Tender cubes of beef simmered in a rich tomato sauce with onion, garlic and black pepper.",
   "description_bn": "পেঁয়াজ, রসুন ও কালো মরিচ দিয়ে ঘন টমেটো সসে রান্না করা নরম গরুর মাংসের টুকরো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "batata-bil-kizbara-lebanon",
@@ -15812,7 +16303,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 350.9,
    "protein": 5.6,
@@ -15854,7 +16345,10 @@
   "description": "Crisp fried potatoes tossed with garlic, ground coriander and fresh lemon juice.",
   "description_bn": "রসুন, ধনে গুঁড়ো ও তাজা লেবুর রসে মাখানো মুচমুচে ভাজা আলু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "djej-bil-toum-lebanon",
@@ -15891,7 +16385,7 @@
   ],
   "steps_en": [
    "Wash and prepare Chicken Breast and Lemon — cut them into even pieces so they cook at the same speed.",
-   "Heat Olive Oil and Yogurt (Doi) in a large pot over medium heat.",
+   "Heat Olive Oil and Yogurt in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often.",
    "Add Chicken Breast and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -15912,7 +16406,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 469.9,
    "protein": 39.7,
@@ -15954,7 +16448,10 @@
   "description": "Grilled chicken marinated in lemon and garlic, served with a creamy garlic yogurt sauce.",
   "description_bn": "লেবু ও রসুনে মাখিয়ে গ্রিল করা মুরগি, ক্রিমি রসুন-দই সসের সঙ্গে পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "awarma-lebanon",
@@ -16010,7 +16507,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 887.6,
    "protein": 53.1,
@@ -16051,7 +16548,10 @@
   "description": "Traditional Lebanese preserved lamb cooked in its own fat and served with fried eggs.",
   "description_bn": "ঐতিহ্যবাহী লেবানিজ সংরক্ষিত ভেড়ার মাংস নিজের চর্বিতে রান্না করে ভাজা ডিমের সঙ্গে পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "kibbeh-samak-lebanon",
@@ -16089,7 +16589,7 @@
    "পাইন বাদাম"
   ],
   "steps_en": [
-   "Wash and prepare Tilapia Fish, Bulgur and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tilapia Fish and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Seeds and Black Pepper and stir until fragrant.",
    "Add Tilapia Fish and Bulgur and stir to mix everything together.",
@@ -16099,7 +16599,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "তেলাপিয়া মাছ, বুলগুর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "তেলাপিয়া মাছ ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনে বীজ ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "তেলাপিয়া মাছ ও বুলগুর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16111,7 +16611,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1065.8,
    "protein": 78.0,
@@ -16154,7 +16654,10 @@
   "description": "Fish kibbeh from Tripoli, made with minced white fish and bulgur wheat, fried until golden.",
   "description_bn": "ত্রিপোলির মাছের কিব্বেহ, কিমা করা সাদা মাছ ও বুলগুর গম দিয়ে তৈরি, সোনালি করে ভাজা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "shanklish-lebanon",
@@ -16190,7 +16693,7 @@
    "শসা"
   ],
   "steps_en": [
-   "Wash and prepare Tomato, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Za'atar and stir until fragrant.",
    "Add Tomato and stir to mix everything together.",
@@ -16200,7 +16703,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "টমেটো, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর জা’তার দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16212,7 +16715,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 293.7,
    "protein": 4.6,
@@ -16254,7 +16757,10 @@
   "description": "Crumbled aged shanklish cheese tossed with tomato, onion, zaatar and olive oil.",
   "description_bn": "টমেটো, পেঁয়াজ, জাতার ও জলপাই তেলের সঙ্গে মাখানো গুঁড়ো করা পুরোনো শাংকলিশ পনির।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "ashta-bil-asal-lebanon",
@@ -16288,11 +16794,11 @@
    "সুজি"
   ],
   "steps_en": [
-   "Get Sugar, Rose Water and Pistachio (Pesta Badam) ready before you start.",
+   "Get Sugar, Rose Water and Pistachio ready before you start.",
    "Heat Cream and Milk in a large pot over medium heat.",
-   "Add Sugar, Rose Water, Pistachio (Pesta Badam), Cream and Milk and stir to mix everything together.",
+   "Add Sugar, Rose Water, Pistachio, Cream and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Almond and Semolina (Suji) near the end so they stay fresh.",
+   "Stir in Almond and Semolina near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -16308,7 +16814,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 971.4,
    "protein": 29.7,
@@ -16349,7 +16855,10 @@
   "description": "Silky Lebanese clotted cream drizzled with honey and scattered with crushed pistachios.",
   "description_bn": "মধু ঢেলে ও গুঁড়ো পেস্তা ছিটিয়ে পরিবেশিত মসৃণ লেবানিজ জমাট ক্রিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "kaak-bi-halib-lebanon",
@@ -16383,12 +16892,12 @@
    "মাখন"
   ],
   "steps_en": [
-   "Get Moida (Refined Flour), Sugar and Dry Yeast ready before you start.",
+   "Get Refined Flour, Sugar and Dry Yeast ready before you start.",
    "Heat Milk and Butter in a large pot over medium heat.",
    "Add Sesame Seeds and stir until fragrant.",
-   "Add Moida (Refined Flour), Sugar, Dry Yeast and Milk and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Dry Yeast and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Anise Seeds (Mouri) and Butter near the end so they stay fresh.",
+   "Stir in Anise Seeds and Butter near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -16405,7 +16914,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1013.9,
    "protein": 28.6,
@@ -16446,7 +16955,10 @@
   "description": "Soft sweet milk bread rings coated in sesame seeds, baked golden for breakfast.",
   "description_bn": "তিলে মোড়ানো নরম মিষ্টি দুধের রুটির রিং, সকালের নাশতার জন্য সোনালি করে বেক করা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "salatat-zeitoun-lebanon",
@@ -16484,7 +16996,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash Green Olives, Black Olives, Tomato, Onion, Parsley and Lemon and cut into even pieces.",
+   "Wash Green Olives, Black Olives, Tomato, Onion and Lemon and cut into even pieces.",
    "Put Green Olives, Black Olives, Tomato and Lemon in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Add Olive Oil, Sumac and Capsicum and mix once more.",
@@ -16492,7 +17004,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "সবুজ জলপাই, কালো জলপাই, টমেটো, পেঁয়াজ, পার্সলে ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
+   "সবুজ জলপাই, কালো জলপাই, টমেটো, পেঁয়াজ ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে সবুজ জলপাই, কালো জলপাই, টমেটো ও লেবু রাখুন।",
    "উপরে জলপাই তেল ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "জলপাই তেল, সুমাক ও ক্যাপসিকাম যোগ করে আরও একবার মিশিয়ে নিন।",
@@ -16502,7 +17014,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 555.9,
    "protein": 6.2,
@@ -16545,7 +17057,10 @@
   "description": "Bright olive salad with tomato, onion and parsley dressed in lemon and olive oil.",
   "description_bn": "টমেটো, পেঁয়াজ ও পার্সলে দিয়ে লেবু ও জলপাই তেলের ড্রেসিংয়ে মাখানো উজ্জ্বল জলপাই সালাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  },
  {
   "id": "sheikh-el-mahshi-lebanon",
@@ -16583,10 +17098,10 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Lamb Mince (Keema), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
-   "Heat Yogurt (Doi) in a large pot over medium heat.",
+   "Wash and prepare Eggplant, Lamb Mince, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Heat Yogurt in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Eggplant (Brinjal), Lamb Mince (Keema) and Tomato and stir to mix everything together.",
+   "Add Eggplant, Lamb Mince and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Pine Nut, Parsley and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -16605,7 +17120,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 725.4,
    "protein": 39.3,
@@ -16648,6 +17163,9 @@
   "description": "Stuffed eggplants filled with spiced minced lamb and baked in a creamy yogurt sauce.",
   "description_bn": "মসলাদার কিমা করা ভেড়ার মাংসে ভরা বেগুন, ক্রিমি দইয়ের সসে বেক করা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Lebanon"
+  ]
  }
 ]
