@@ -111,7 +111,11 @@
    "lemon"
   ],
   "description": "Qulwa — Ethiopian pan-fried beef with berbere and spiced butter.",
-  "description_bn": "কুলওয়া — বেরবেরে ও মসলাদার মাখন দিয়ে তৈরি ইথিওপিয়ার ভাজা গরুর মাংস।"
+  "description_bn": "কুলওয়া — বেরবেরে ও মসলাদার মাখন দিয়ে তৈরি ইথিওপিয়ার ভাজা গরুর মাংস।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "enkulal-tibs-ethiopia",
@@ -225,7 +229,11 @@
    "lemon"
   ],
   "description": "Enkulal Tibs — Ethiopian eggs scrambled with pan-fried beef.",
-  "description_bn": "এনকুলাল তিবস — ভাজা গরুর মাংসের সঙ্গে মেশানো ইথিওপিয়ার ডিমের তরকারি।"
+  "description_bn": "এনকুলাল তিবস — ভাজা গরুর মাংসের সঙ্গে মেশানো ইথিওপিয়ার ডিমের তরকারি।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "enkulal-be-gomen-ethiopia",
@@ -339,7 +347,11 @@
    "tomato"
   ],
   "description": "Enkulal be Gomen — Ethiopian eggs scrambled with stewed greens.",
-  "description_bn": "এনকুলাল বে গোমেন — রান্না করা শাকের সঙ্গে মেশানো ইথিওপিয়ার ডিমের তরকারি।"
+  "description_bn": "এনকুলাল বে গোমেন — রান্না করা শাকের সঙ্গে মেশানো ইথিওপিয়ার ডিমের তরকারি।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ayib-be-doro-ethiopia",
@@ -453,7 +465,11 @@
    "lemon"
   ],
   "description": "Ayib be Doro — Ethiopian fresh ayib cheese with pan-fried chicken.",
-  "description_bn": "আইয়িব বে দোরো — ভাজা মুরগির সঙ্গে খাওয়া ইথিওপিয়ার তাজা আইয়িব পনির।"
+  "description_bn": "আইয়িব বে দোরো — ভাজা মুরগির সঙ্গে খাওয়া ইথিওপিয়ার তাজা আইয়িব পনির।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ayib-be-gomen-ethiopia",
@@ -567,7 +583,11 @@
    "tomato"
   ],
   "description": "Ayib be Gomen — Ethiopian fresh ayib cheese with stewed greens.",
-  "description_bn": "আইয়িব বে গোমেন — রান্না করা শাকের সঙ্গে খাওয়া ইথিওপিয়ার তাজা আইয়িব পনির।"
+  "description_bn": "আইয়িব বে গোমেন — রান্না করা শাকের সঙ্গে খাওয়া ইথিওপিয়ার তাজা আইয়িব পনির।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "selata-ethiopia",
@@ -681,7 +701,11 @@
    "ayib"
   ],
   "description": "Selata — Ethiopian fresh tomato and pepper salad with lemon.",
-  "description_bn": "সেলাতা — লেবু দিয়ে তৈরি ইথিওপিয়ার তাজা টমেটো ও মরিচের সালাদ।"
+  "description_bn": "সেলাতা — লেবু দিয়ে তৈরি ইথিওপিয়ার তাজা টমেটো ও মরিচের সালাদ।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "misir-firfir-ethiopia",
@@ -797,7 +821,11 @@
    "ayib"
   ],
   "description": "Misir Firfir — Ethiopian lentil stew torn over injera flatbread.",
-  "description_bn": "মিসির ফিরফির — ইনজেরা ফ্ল্যাটব্রেডের ওপর ছেঁড়া মসুর ডালের তরকারি, ইথিওপিয়া।"
+  "description_bn": "মিসির ফিরফির — ইনজেরা ফ্ল্যাটব্রেডের ওপর ছেঁড়া মসুর ডালের তরকারি, ইথিওপিয়া।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kik-firfir-ethiopia",
@@ -913,7 +941,11 @@
    "tomato"
   ],
   "description": "Kik Firfir — Ethiopian split pea stew torn over injera flatbread.",
-  "description_bn": "কিক ফিরফির — ইনজেরা ফ্ল্যাটব্রেডের ওপর ছেঁড়া মটর ডালের তরকারি, ইথিওপিয়া।"
+  "description_bn": "কিক ফিরফির — ইনজেরা ফ্ল্যাটব্রেডের ওপর ছেঁড়া মটর ডালের তরকারি, ইথিওপিয়া।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yebeg-firfir-ethiopia",
@@ -1029,7 +1061,11 @@
    "ayib"
   ],
   "description": "Yebeg Firfir — Ethiopian lamb stew torn over injera flatbread.",
-  "description_bn": "ইয়েবেগ ফিরফির — ইনজেরা ফ্ল্যাটব্রেডের ওপর ছেঁড়া ভেড়ার মাংসের তরকারি, ইথিওপিয়া।"
+  "description_bn": "ইয়েবেগ ফিরফির — ইনজেরা ফ্ল্যাটব্রেডের ওপর ছেঁড়া ভেড়ার মাংসের তরকারি, ইথিওপিয়া।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "doro-firfir-ethiopia",
@@ -1145,7 +1181,11 @@
    "ayib"
   ],
   "description": "Doro Firfir — Ethiopian chicken stew torn over injera flatbread.",
-  "description_bn": "দোরো ফিরফির — ইনজেরা ফ্ল্যাটব্রেডের ওপর ছেঁড়া মুরগির তরকারি, ইথিওপিয়া।"
+  "description_bn": "দোরো ফিরফির — ইনজেরা ফ্ল্যাটব্রেডের ওপর ছেঁড়া মুরগির তরকারি, ইথিওপিয়া।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "genfo-be-shiro",
@@ -1251,7 +1291,11 @@
    "lemon"
   ],
   "description": "Genfo Be Shiro — Ethiopian barley porridge with chickpea stew and melted butter.",
-  "description_bn": "গেনফো বে শিরো — ছোলার ঝোল ও গলানো মাখনের সঙ্গে পরিবেশিত ইথিওপিয়ার বার্লির পোরিজ।"
+  "description_bn": "গেনফো বে শিরো — ছোলার ঝোল ও গলানো মাখনের সঙ্গে পরিবেশিত ইথিওপিয়ার বার্লির পোরিজ।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "atakilt-be-siga",
@@ -1363,7 +1407,11 @@
    "lemon"
   ],
   "description": "Atakilt Be Siga — Ethiopian cabbage, potato and carrot cooked with lamb and onion.",
-  "description_bn": "আতাকিলত বে সিগা — ভেড়ার মাংস ও পেঁয়াজ দিয়ে রান্না করা ইথিওপিয়ার বাঁধাকপি, আলু ও গাজর।"
+  "description_bn": "আতাকিলত বে সিগা — ভেড়ার মাংস ও পেঁয়াজ দিয়ে রান্না করা ইথিওপিয়ার বাঁধাকপি, আলু ও গাজর।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fosolia-be-siga",
@@ -1475,7 +1523,11 @@
    "lemon"
   ],
   "description": "Fosolia Be Siga — Ethiopian green beans cooked with lamb, onion and tomato.",
-  "description_bn": "ফোসোলিয়া বে সিগা — ভেড়ার মাংস, পেঁয়াজ ও টমেটো দিয়ে রান্না করা ইথিওপিয়ার সবুজ শিম।"
+  "description_bn": "ফোসোলিয়া বে সিগা — ভেড়ার মাংস, পেঁয়াজ ও টমেটো দিয়ে রান্না করা ইথিওপিয়ার সবুজ শিম।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shiro-be-gomen",
@@ -1587,7 +1639,11 @@
    "lemon"
   ],
   "description": "Shiro Be Gomen — Ethiopian chickpea stew cooked with collard greens, onion and tomato.",
-  "description_bn": "শিরো বে গোমেন — সবুজ শাক, পেঁয়াজ ও টমেটো দিয়ে রান্না করা ইথিওপিয়ার ছোলার ঝোল।"
+  "description_bn": "শিরো বে গোমেন — সবুজ শাক, পেঁয়াজ ও টমেটো দিয়ে রান্না করা ইথিওপিয়ার ছোলার ঝোল।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "misir-be-gomen",
@@ -1699,7 +1755,11 @@
    "lemon"
   ],
   "description": "Misir Be Gomen — Ethiopian lentils cooked with collard greens, onion and tomato.",
-  "description_bn": "মিসির বে গোমেন — সবুজ শাক, পেঁয়াজ ও টমেটো দিয়ে রান্না করা ইথিওপিয়ার ডাল।"
+  "description_bn": "মিসির বে গোমেন — সবুজ শাক, পেঁয়াজ ও টমেটো দিয়ে রান্না করা ইথিওপিয়ার ডাল।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dinich-be-gomen",
@@ -1811,7 +1871,11 @@
    "lemon"
   ],
   "description": "Dinich Be Gomen — Ethiopian potato cooked with collard greens, ginger and onion.",
-  "description_bn": "দিনিচ বে গোমেন — সবুজ শাক, আদা ও পেঁয়াজ দিয়ে রান্না করা ইথিওপিয়ার আলু।"
+  "description_bn": "দিনিচ বে গোমেন — সবুজ শাক, আদা ও পেঁয়াজ দিয়ে রান্না করা ইথিওপিয়ার আলু।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "asa-be-gomen",
@@ -1923,7 +1987,11 @@
    "lemon"
   ],
   "description": "Asa Be Gomen — Ethiopian fish cooked with collard greens, onion and tomato.",
-  "description_bn": "আসা বে গোমেন — সবুজ শাক, পেঁয়াজ ও টমেটো দিয়ে রান্না করা ইথিওপিয়ার মাছ।"
+  "description_bn": "আসা বে গোমেন — সবুজ শাক, পেঁয়াজ ও টমেটো দিয়ে রান্না করা ইথিওপিয়ার মাছ।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tibs-be-gomen",
@@ -2033,7 +2101,11 @@
    "lemon"
   ],
   "description": "Tibs Be Gomen — Ethiopian sautéed beef with collard greens, ginger and onion.",
-  "description_bn": "তিবস বে গোমেন — সবুজ শাক, আদা ও পেঁয়াজ দিয়ে ভাজা ইথিওপিয়ার গরুর মাংস।"
+  "description_bn": "তিবস বে গোমেন — সবুজ শাক, আদা ও পেঁয়াজ দিয়ে ভাজা ইথিওপিয়ার গরুর মাংস।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yebeg-be-gomen",
@@ -2145,7 +2217,11 @@
    "lemon"
   ],
   "description": "Yebeg Be Gomen — Ethiopian lamb cooked with collard greens, ginger and onion.",
-  "description_bn": "ইয়েবেগ বে গোমেন — সবুজ শাক, আদা ও পেঁয়াজ দিয়ে রান্না করা ইথিওপিয়ার ভেড়ার মাংস।"
+  "description_bn": "ইয়েবেগ বে গোমেন — সবুজ শাক, আদা ও পেঁয়াজ দিয়ে রান্না করা ইথিওপিয়ার ভেড়ার মাংস।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "doro-be-gomen",
@@ -2257,7 +2333,11 @@
    "lemon"
   ],
   "description": "Doro Be Gomen — Ethiopian chicken cooked with collard greens, ginger and onion.",
-  "description_bn": "দোরো বে গোমেন — সবুজ শাক, আদা ও পেঁয়াজ দিয়ে রান্না করা ইথিওপিয়ার মুরগি।"
+  "description_bn": "দোরো বে গোমেন — সবুজ শাক, আদা ও পেঁয়াজ দিয়ে রান্না করা ইথিওপিয়ার মুরগি।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "anchote-wat",
@@ -2375,7 +2455,11 @@
    "lemon"
   ],
   "description": "Anchote wat — the Oromo tuber anchote simmered in a rich berbere sauce, a hearty stew from western Ethiopia served with injera.",
-  "description_bn": "আনচোতে ওয়াট — ওরোমো কন্দ আনচোতে ঘন বেরবেরের ঝোলে রান্না করা হয়, পশ্চিম ইথিওপিয়ার একটি পেট-ভরা ঝোল, ইনজেরার সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "আনচোতে ওয়াট — ওরোমো কন্দ আনচোতে ঘন বেরবেরের ঝোলে রান্না করা হয়, পশ্চিম ইথিওপিয়ার একটি পেট-ভরা ঝোল, ইনজেরার সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dinich-alicha",
@@ -2489,7 +2573,11 @@
    "dhonepata"
   ],
   "description": "Dinich alicha — potatoes simmered gently in a mild turmeric sauce with onion, ginger and cumin, the non-spicy counterpart of dinich wat.",
-  "description_bn": "দিনিচ আলিচা — আলু হালকা হলুদের ঝোলে পেঁয়াজ, আদা ও জিরা দিয়ে ধীরে ধীরে রান্না করা হয়, দিনিচ ওয়াটের ঝালহীন সংস্করণ।"
+  "description_bn": "দিনিচ আলিচা — আলু হালকা হলুদের ঝোলে পেঁয়াজ, আদা ও জিরা দিয়ে ধীরে ধীরে রান্না করা হয়, দিনিচ ওয়াটের ঝালহীন সংস্করণ।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lebleb",
@@ -2588,7 +2676,11 @@
    "piyaj"
   ],
   "description": "Lebleb — chickpeas roasted until crisp and tossed in berbere and chilli, a crunchy snack sold by the handful with coffee.",
-  "description_bn": "লেবলেব — ছোলা মুচমুচে করে ভেজে বেরবেরে ও মরিচে মাখানো হয়, কফির সঙ্গে মুঠোভরে খাওয়া একটি কুরকুরে নাশতা।"
+  "description_bn": "লেবলেব — ছোলা মুচমুচে করে ভেজে বেরবেরে ও মরিচে মাখানো হয়, কফির সঙ্গে মুঠোভরে খাওয়া একটি কুরকুরে নাশতা।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "atmit",
@@ -2689,7 +2781,11 @@
    "yogurt"
   ],
   "description": "Atmit — a thin, warming porridge of oats cooked in milk with butter and sugar, served in a bowl with a swirl of spiced butter.",
-  "description_bn": "আতমিত — দুধে রান্না ওটসের পাতলা, উষ্ণ পোরিজ, মাখন ও চিনি দিয়ে তৈরি, বাটিতে মশলাদার মাখনের ধার দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "আতমিত — দুধে রান্না ওটসের পাতলা, উষ্ণ পোরিজ, মাখন ও চিনি দিয়ে তৈরি, বাটিতে মশলাদার মাখনের ধার দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "atakilt-alicha",
@@ -2806,7 +2902,11 @@
    "jira"
   ],
   "description": "Atakilt alicha — the mild, turmeric-gold version of atakilt wat: potato, carrot and green beans simmered gently without berbere.",
-  "description_bn": "আতাকিল্ট আলিচা — আতাকিল্ট ওয়াটের হালকা, হলুদ-সোনালি সংস্করণ: আলু, গাজর ও শিম বেরবেরে ছাড়া ধীরে ধীরে রান্না করা হয়।"
+  "description_bn": "আতাকিল্ট আলিচা — আতাকিল্ট ওয়াটের হালকা, হলুদ-সোনালি সংস্করণ: আলু, গাজর ও শিম বেরবেরে ছাড়া ধীরে ধীরে রান্না করা হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shimbra-asa",
@@ -2920,7 +3020,11 @@
    "lemon"
   ],
   "description": "Shimbra asa — chickpea-flour fritters shaped like little fish, fried and served in berbere sauce, a fasting-day favourite.",
-  "description_bn": "শিমব্রা আসা — ছোলার আটার ছোট মাছের আকৃতির বড়া ভেজে বেরবেরের ঝোলে পরিবেশন করা হয়, উপোসের দিনের প্রিয় খাবার।"
+  "description_bn": "শিমব্রা আসা — ছোলার আটার ছোট মাছের আকৃতির বড়া ভেজে বেরবেরের ঝোলে পরিবেশন করা হয়, উপোসের দিনের প্রিয় খাবার।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "misir-alicha",
@@ -3031,7 +3135,11 @@
    "jira"
   ],
   "description": "Misir alicha — the mild, golden sister of misir wat: red lentils simmered with turmeric, ginger and onion, with no berbere heat.",
-  "description_bn": "মিসির আলিচা — মিসির ওয়াটের হালকা, সোনালি সংস্করণ: লাল মসুর ডাল হলুদ, আদা ও পেঁয়াজ দিয়ে রান্না করা হয়, বেরবেরের ঝাল ছাড়া।"
+  "description_bn": "মিসির আলিচা — মিসির ওয়াটের হালকা, সোনালি সংস্করণ: লাল মসুর ডাল হলুদ, আদা ও পেঁয়াজ দিয়ে রান্না করা হয়, বেরবেরের ঝাল ছাড়া।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "minchet-abish",
@@ -3141,7 +3249,11 @@
    "lemon"
   ],
   "description": "Minchet abish — spiced minced beef cooked in niter kibbeh with onion, garlic and berbere, scooped up with injera.",
-  "description_bn": "মিনচেত আবিশ — মশলাদার গরুর মাংসের কিমা নিতের কিববেহে পেঁয়াজ, রসুন ও বেরবেরে দিয়ে রান্না করা হয়, ইনজেরা দিয়ে তুলে খাওয়া হয়।"
+  "description_bn": "মিনচেত আবিশ — মশলাদার গরুর মাংসের কিমা নিতের কিববেহে পেঁয়াজ, রসুন ও বেরবেরে দিয়ে রান্না করা হয়, ইনজেরা দিয়ে তুলে খাওয়া হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "awaze-tibs",
@@ -3251,7 +3363,11 @@
    "tomato"
   ],
   "description": "Awaze tibs — beef cubes seared with onion and garlic, then coated in awaze, the thick berbere paste that gives the dish its heat.",
-  "description_bn": "আওয়াজে টিবস — গরুর মাংসের টুকরো পেঁয়াজ ও রসুন দিয়ে ভেজে ঘন বেরবেরের পেস্ট আওয়াজেতে মাখানো হয়, যা এই খাবারের ঝালের উৎস।"
+  "description_bn": "আওয়াজে টিবস — গরুর মাংসের টুকরো পেঁয়াজ ও রসুন দিয়ে ভেজে ঘন বেরবেরের পেস্ট আওয়াজেতে মাখানো হয়, যা এই খাবারের ঝালের উৎস।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gored-gored",
@@ -3360,7 +3476,11 @@
    "black-pepper"
   ],
   "description": "Gored gored — cubes of raw beef tossed in fiery mitmita and melted niter kibbeh, eaten with injera and ayib cheese.",
-  "description_bn": "গোরেদ গোরেদ — কাঁচা গরুর মাংসের টুকরো ঝাল মিটমিটা ও গলানো নিতের কিববেহে মাখানো হয়, ইনজেরা ও আয়িব পনিরের সঙ্গে খাওয়া হয়।"
+  "description_bn": "গোরেদ গোরেদ — কাঁচা গরুর মাংসের টুকরো ঝাল মিটমিটা ও গলানো নিতের কিববেহে মাখানো হয়, ইনজেরা ও আয়িব পনিরের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bula",
@@ -3463,7 +3583,11 @@
    "injera"
   ],
   "description": "Bula — soft enset porridge served warm with melted butter and yogurt, a Gurage staple.",
-  "description_bn": "বুলা — নরম এনসেতের পোরিজ গলানো মাখন ও দই দিয়ে গরম পরিবেশন করা হয়, গুরাগে অঞ্চলের প্রধান খাবার।"
+  "description_bn": "বুলা — নরম এনসেতের পোরিজ গলানো মাখন ও দই দিয়ে গরম পরিবেশন করা হয়, গুরাগে অঞ্চলের প্রধান খাবার।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tibs-firfir",
@@ -3569,7 +3693,11 @@
    "capsicum"
   ],
   "description": "Tibs Firfir — torn injera tossed with sizzling tibs and spiced butter until it soaks up the sauce.",
-  "description_bn": "টিবস ফিরফির — ছেঁড়া ইনজেরা গরম টিবস ও মশলাদার মাখনে মিশিয়ে ঝোল শুষে নেওয়া হয়।"
+  "description_bn": "টিবস ফিরফির — ছেঁড়া ইনজেরা গরম টিবস ও মশলাদার মাখনে মিশিয়ে ঝোল শুষে নেওয়া হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shiro-fit-fit",
@@ -3677,7 +3805,11 @@
    "ada"
   ],
   "description": "Shiro Fit-fit — torn injera soaked in warm shiro stew, eaten with the hands as a hearty breakfast.",
-  "description_bn": "শিরো ফিট-ফিট — ছেঁড়া ইনজেরা গরম শিরোর ঝোলে ভিজিয়ে হাতে খাওয়া হয়, ভারী প্রাতঃরাশ।"
+  "description_bn": "শিরো ফিট-ফিট — ছেঁড়া ইনজেরা গরম শিরোর ঝোলে ভিজিয়ে হাতে খাওয়া হয়, ভারী প্রাতঃরাশ।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kik-wat",
@@ -3785,7 +3917,11 @@
    "injera"
   ],
   "description": "Kik Wat — yellow split peas simmered in a spicy berbere sauce, the wat version of kik alicha.",
-  "description_bn": "কিক ওয়াট — হলুদ মটর ডাল বেরবেরের ঝাল ঝোলে সেদ্ধ করা হয়, কিক আলিচার ওয়াট সংস্করণ।"
+  "description_bn": "কিক ওয়াট — হলুদ মটর ডাল বেরবেরের ঝাল ঝোলে সেদ্ধ করা হয়, কিক আলিচার ওয়াট সংস্করণ।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "qey-sir",
@@ -3893,7 +4029,11 @@
    "injera"
   ],
   "description": "Qey Sir — earthy beetroot stewed with onion, ginger and berbere into a deep red wat.",
-  "description_bn": "কেয়ে সির — বিটরুট পিয়াজ, আদা ও বেরবেরে দিয়ে গাঢ় লাল ঝোলে রান্না করা হয়।"
+  "description_bn": "কেয়ে সির — বিটরুট পিয়াজ, আদা ও বেরবেরে দিয়ে গাঢ় লাল ঝোলে রান্না করা হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "duba-wat",
@@ -4001,7 +4141,11 @@
    "injera"
   ],
   "description": "Duba Wat — sweet pumpkin simmered in a spiced berbere sauce, a fasting-day favourite.",
-  "description_bn": "দুবা ওয়াট — মিষ্টি কুমড়া বেরবেরের মশলাদার ঝোলে সেদ্ধ করা হয়, উপোসের দিনের প্রিয় পদ।"
+  "description_bn": "দুবা ওয়াট — মিষ্টি কুমড়া বেরবেরের মশলাদার ঝোলে সেদ্ধ করা হয়, উপোসের দিনের প্রিয় পদ।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yebeg-wat",
@@ -4110,7 +4254,11 @@
    "lemon"
   ],
   "description": "Yebeg Wat — lamb slowly stewed in a fiery berbere sauce until tender, served with injera.",
-  "description_bn": "ইয়েবেগ ওয়াট — ভেড়ার মাংস বেরবেরের ঝাল ঝোলে ধীরে ধীরে নরম করে রান্না করা হয়, ইনজেরার সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "ইয়েবেগ ওয়াট — ভেড়ার মাংস বেরবেরের ঝাল ঝোলে ধীরে ধীরে নরম করে রান্না করা হয়, ইনজেরার সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "doro-alicha",
@@ -4219,7 +4367,11 @@
    "injera"
   ],
   "description": "Doro Alicha — mild golden chicken stew with turmeric and ginger, the gentle alicha version of doro wat.",
-  "description_bn": "দোরো আলিচা — হলুদ ও আদায় হালকা সোনালি মুরগির ঝোল, দোরো ওয়াটের নরম আলিচা সংস্করণ।"
+  "description_bn": "দোরো আলিচা — হলুদ ও আদায় হালকা সোনালি মুরগির ঝোল, দোরো ওয়াটের নরম আলিচা সংস্করণ।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "derek-tibs",
@@ -4326,7 +4478,11 @@
    "injera"
   ],
   "description": "Derek Tibs — beef fried dry and crisp with onion, peppers and berbere, the drier, spicier cousin of tibs.",
-  "description_bn": "দেরেক টিবস — পিয়াজ, মরিচ ও বেরবেরে দিয়ে শুকনো করে ভাজা মুচমুচে গরুর মাংস, টিবসের শুকনো ও ঝাল সংস্করণ।"
+  "description_bn": "দেরেক টিবস — পিয়াজ, মরিচ ও বেরবেরে দিয়ে শুকনো করে ভাজা মুচমুচে গরুর মাংস, টিবসের শুকনো ও ঝাল সংস্করণ।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bozena-shiro",
@@ -4435,7 +4591,11 @@
    "injera"
   ],
   "description": "Bozena Shiro — tender beef simmered in a smooth chickpea-flour sauce with berbere, a rich Ethiopian stew served with injera.",
-  "description_bn": "বোজেনা শিরো — বেরবেরে মশলায় ছোলার আটার মসৃণ ঝোলে নরম গরুর মাংস রান্না করা হয়, ইনজেরার সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "বোজেনা শিরো — বেরবেরে মশলায় ছোলার আটার মসৃণ ঝোলে নরম গরুর মাংস রান্না করা হয়, ইনজেরার সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fatira",
@@ -4541,7 +4701,11 @@
    "banana"
   ],
   "description": "Fatira — crisp fried pastry layers drizzled with honey, a sweet Ethiopian breakfast treat.",
-  "description_bn": "ফাতিরা — মুচমুচে ভাজা পেস্ট্রির স্তরে মধু ছিটানো, ইথিওপিয়ার মিষ্টি সকালের নাশতা।"
+  "description_bn": "ফাতিরা — মুচমুচে ভাজা পেস্ট্রির স্তরে মধু ছিটানো, ইথিওপিয়ার মিষ্টি সকালের নাশতা।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ambasha",
@@ -4647,7 +4811,11 @@
    "teff-flour"
   ],
   "description": "Ambasha — soft, lightly spiced flatbread, torn and shared with stews or eaten with honey.",
-  "description_bn": "আমবাশা — নরম, হালকা মসলাদার ফ্ল্যাটব্রেড, ছিঁড়ে ঝোলের সঙ্গে ভাগ করে খাওয়া হয় বা মধু দিয়ে খাওয়া হয়।"
+  "description_bn": "আমবাশা — নরম, হালকা মসলাদার ফ্ল্যাটব্রেড, ছিঁড়ে ঝোলের সঙ্গে ভাগ করে খাওয়া হয় বা মধু দিয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tikil-gomen",
@@ -4765,7 +4933,11 @@
    "black-pepper"
   ],
   "description": "Tikil gomen — cabbage, potato and carrot simmered with ginger and turmeric, a mild fasting-day favourite.",
-  "description_bn": "টিকিল গোমেন — বাঁধাকপি, আলু ও গাজর আদা ও হলুদ দিয়ে রান্না করা, উপবাসের দিনের মৃদু প্রিয় খাবার।"
+  "description_bn": "টিকিল গোমেন — বাঁধাকপি, আলু ও গাজর আদা ও হলুদ দিয়ে রান্না করা, উপবাসের দিনের মৃদু প্রিয় খাবার।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "quanta-firfir",
@@ -4884,7 +5056,11 @@
    "capsicum"
   ],
   "description": "Quanta firfir — shredded injera soaked in a spicy stew of dried beef, berbere and spiced butter.",
-  "description_bn": "কোয়ান্টা ফিরফির — ছেঁড়া ইনজেরা শুকনো গরুর মাংস, বেরবেরে ও মসলাদার মাখনের ঝাল ঝোলে ভিজিয়ে পরিবেশন করা হয়।"
+  "description_bn": "কোয়ান্টা ফিরফির — ছেঁড়া ইনজেরা শুকনো গরুর মাংস, বেরবেরে ও মসলাদার মাখনের ঝাল ঝোলে ভিজিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "asa-wat",
@@ -4999,7 +5175,11 @@
    "capsicum"
   ],
   "description": "Asa wat — fish stewed in a rich berbere sauce with onion and tomato, served with injera.",
-  "description_bn": "আসা ওয়াট — মাছ বেরবেরের ঘন ঝোলে পেঁয়াজ ও টমেটো দিয়ে রান্না করা, ইনজেরার সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "আসা ওয়াট — মাছ বেরবেরের ঘন ঝোলে পেঁয়াজ ও টমেটো দিয়ে রান্না করা, ইনজেরার সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gomen-be-siga",
@@ -5112,7 +5292,11 @@
    "berbere"
   ],
   "description": "Gomen be siga — collard greens simmered with beef and spiced butter, a hearty everyday wat with injera.",
-  "description_bn": "গোমেন বে সিগা — শাক গরুর মাংস ও মসলাদার মাখন দিয়ে রান্না করা, প্রতিদিনের ভরপুর ওয়াট, ইনজেরার সঙ্গে খাওয়া হয়।"
+  "description_bn": "গোমেন বে সিগা — শাক গরুর মাংস ও মসলাদার মাখন দিয়ে রান্না করা, প্রতিদিনের ভরপুর ওয়াট, ইনজেরার সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yebeg-alicha",
@@ -5225,7 +5409,11 @@
    "black-pepper"
   ],
   "description": "Yebeg alicha — mild lamb stew with onion, ginger and turmeric, gently spiced and served with injera.",
-  "description_bn": "ইয়েবেগ আলিচা — পেঁয়াজ, আদা ও হলুদ দিয়ে মৃদু মসলার ভেড়ার মাংসের ঝোল, ইনজেরার সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "ইয়েবেগ আলিচা — পেঁয়াজ, আদা ও হলুদ দিয়ে মৃদু মসলার ভেড়ার মাংসের ঝোল, ইনজেরার সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "asa-tibs",
@@ -5336,7 +5524,11 @@
    "tomato"
   ],
   "description": "Asa tibs — fish fillets sautéed with onion, pepper and berbere, a lighter tibs served with injera and lemon.",
-  "description_bn": "আসা টিবস — মাছের ফিলে পেঁয়াজ, মরিচ ও বেরবেরে দিয়ে ভাজা, হালকা টিবস, ইনজেরা ও লেবুর সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "আসা টিবস — মাছের ফিলে পেঁয়াজ, মরিচ ও বেরবেরে দিয়ে ভাজা, হালকা টিবস, ইনজেরা ও লেবুর সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "doro-tibs",
@@ -5445,7 +5637,11 @@
    "ada"
   ],
   "description": "Doro tibs — chicken pieces pan-fried with onion, green pepper and berbere until juicy, served with injera.",
-  "description_bn": "দোরো টিবস — মুরগির টুকরো পেঁয়াজ, কাঁচা মরিচ ও বেরবেরে দিয়ে ভাজা, রসালো হয়, ইনজেরার সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "দোরো টিবস — মুরগির টুকরো পেঁয়াজ, কাঁচা মরিচ ও বেরবেরে দিয়ে ভাজা, রসালো হয়, ইনজেরার সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yebeg-tibs",
@@ -5554,7 +5750,11 @@
    "lemon"
   ],
   "description": "Yebeg tibs — tender lamb cubes sautéed with onion, pepper and berbere, a festive favourite served with injera.",
-  "description_bn": "ইয়েবেগ টিবস — নরম ভেড়ার মাংসের টুকরো পেঁয়াজ, মরিচ ও বেরবেরে দিয়ে ভাজা, উৎসবের প্রিয় খাবার, ইনজেরার সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "ইয়েবেগ টিবস — নরম ভেড়ার মাংসের টুকরো পেঁয়াজ, মরিচ ও বেরবেরে দিয়ে ভাজা, উৎসবের প্রিয় খাবার, ইনজেরার সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tere-siga",
@@ -5660,7 +5860,11 @@
    "roshun"
   ],
   "description": "Tere siga — cubes of raw prime beef eaten with fiery mitmita and injera, a celebratory dish for special occasions.",
-  "description_bn": "তেরে সিগা — ভালো মানের কাঁচা গরুর মাংসের টুকরো ঝাল মিতমিতা ও ইনজেরা দিয়ে খাওয়া হয়, বিশেষ অনুষ্ঠানের উৎসবের খাবার।"
+  "description_bn": "তেরে সিগা — ভালো মানের কাঁচা গরুর মাংসের টুকরো ঝাল মিতমিতা ও ইনজেরা দিয়ে খাওয়া হয়, বিশেষ অনুষ্ঠানের উৎসবের খাবার।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zilzil-tibs",
@@ -5769,7 +5973,11 @@
    "lemon"
   ],
   "description": "Zilzil tibs — long strips of beef flash-fried with onion, green pepper and berbere, served sizzling with injera.",
-  "description_bn": "জিলজিল টিবস — গরুর মাংসের লম্বা টুকরো পেঁয়াজ, কাঁচা মরিচ ও বেরবেরে দিয়ে দ্রুত ভাজা, গরম গরম ইনজেরার সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "জিলজিল টিবস — গরুর মাংসের লম্বা টুকরো পেঁয়াজ, কাঁচা মরিচ ও বেরবেরে দিয়ে দ্রুত ভাজা, গরম গরম ইনজেরার সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beyaynetu",
@@ -5893,7 +6101,11 @@
    "tomato"
   ],
   "description": "Beyaynetu — Ethiopia's fasting platter, a colourful spread of lentil, cabbage, potato and collard-green wats scooped up with injera.",
-  "description_bn": "বেয়ায়নেতু — ইথিওপিয়ার উপবাসের থালা, মসুর, বাঁধাকপি, আলু ও শাকের ওয়াটের রঙিন সমাহার, ইনজেরা দিয়ে তুলে খাওয়া হয়।"
+  "description_bn": "বেয়ায়নেতু — ইথিওপিয়ার উপবাসের থালা, মসুর, বাঁধাকপি, আলু ও শাকের ওয়াটের রঙিন সমাহার, ইনজেরা দিয়ে তুলে খাওয়া হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "alicha-doro-wat",
@@ -5924,19 +6136,19 @@
    "Cooking Oil - 3 tablespoons (45 ml)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g",
-   "পেঁয়াজ - 250 g",
-   "রসুন - 4 কোয়া (10 g)",
-   "আদা - 1 tablespoon, কোরানো (15 g)",
-   "নিতের কিব্বে - 50 g",
-   "হলুদ - 1 teaspoon (5 g)",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "ডিম - 4টি (প্রায় 200 g)",
+   "মুরগি - 500 গ্রাম",
+   "পেঁয়াজ - 250 গ্রাম",
+   "রসুন - 4 কোয়া (10 গ্রাম)",
+   "আদা - 1 টেবিল চামচ, কোরানো (15 গ্রাম)",
+   "নিতের কিব্বে - 50 গ্রাম",
+   "হলুদ - 1 চা চামচ (5 গ্রাম)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "ডিম - 4টি (প্রায় 200 গ্রাম)",
    "লেবু - 2টি (ঐচ্ছিক)",
-   "ইনজেরা - 300 g (ঐচ্ছিক)",
-   "লবণ - 1 teaspoon (5 g)",
-   "পানি - 1 litre",
-   "রান্নার তেল - 3 tablespoons (45 ml)"
+   "ইনজেরা - 300 গ্রাম (ঐচ্ছিক)",
+   "লবণ - 1 চা চামচ (5 গ্রাম)",
+   "পানি - 1 লিটার",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)"
   ],
   "steps_en": [
    "Wash and prepare all the vegetables and the Onion: peel and chop the onion, crush the garlic and ginger, and cut the Onion into even bite-size pieces. Wash your hands well after touching raw meat or fish, and keep the raw pieces away from cooked food.",
@@ -6011,7 +6223,11 @@
    "injera"
   ],
   "description": "A mild golden chicken stew with turmeric and boiled eggs, gentler than doro wat.",
-  "description_bn": "হলুদ ও সেদ্ধ ডিমের হালকা সোনালি মুরগির তরকারি, দোরো ওয়াতের চেয়ে নরম।"
+  "description_bn": "হলুদ ও সেদ্ধ ডিমের হালকা সোনালি মুরগির তরকারি, দোরো ওয়াতের চেয়ে নরম।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dinich-wat",
@@ -6040,17 +6256,17 @@
    "Cooking Oil - 3 tablespoons (45 ml)"
   ],
   "ingredients_bn": [
-   "আলু - 400 g",
-   "পেঁয়াজ - 250 g",
-   "রসুন - 4 কোয়া (10 g)",
-   "আদা - 1 tablespoon, কোরানো (15 g)",
-   "বেরবেরে - 1 teaspoon (5 g)",
-   "টমেটো - 250 g",
-   "ইনজেরা - 300 g (ঐচ্ছিক)",
-   "ধনেপাতা - 2 teaspoons (10 g) (ঐচ্ছিক)",
-   "লবণ - 1 teaspoon (5 g)",
-   "পানি - 1 litre",
-   "রান্নার তেল - 3 tablespoons (45 ml)"
+   "আলু - 400 গ্রাম",
+   "পেঁয়াজ - 250 গ্রাম",
+   "রসুন - 4 কোয়া (10 গ্রাম)",
+   "আদা - 1 টেবিল চামচ, কোরানো (15 গ্রাম)",
+   "বেরবেরে - 1 চা চামচ (5 গ্রাম)",
+   "টমেটো - 250 গ্রাম",
+   "ইনজেরা - 300 গ্রাম (ঐচ্ছিক)",
+   "ধনেপাতা - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "লবণ - 1 চা চামচ (5 গ্রাম)",
+   "পানি - 1 লিটার",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)"
   ],
   "steps_en": [
    "Wash and prepare all the vegetables and the Onion: peel and chop the onion, crush the garlic and ginger, and cut the Onion into even bite-size pieces. Wash your hands well after touching raw meat or fish, and keep the raw pieces away from cooked food.",
@@ -6126,7 +6342,11 @@
    "dhonepata"
   ],
   "description": "Potatoes stewed in berbere with onion and tomato, scooped up with injera.",
-  "description_bn": "বেরবেরেতে পেঁয়াজ ও টমেটোসহ সেদ্ধ আলু, ইনজেরা দিয়ে তুলে খাওয়া হয়।"
+  "description_bn": "বেরবেরেতে পেঁয়াজ ও টমেটোসহ সেদ্ধ আলু, ইনজেরা দিয়ে তুলে খাওয়া হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fosolia",
@@ -6154,16 +6374,16 @@
    "Cooking Oil - 3 tablespoons (45 ml)"
   ],
   "ingredients_bn": [
-   "সবুজ শিম - 200 g",
-   "পেঁয়াজ - 250 g",
-   "রসুন - 4 কোয়া (10 g)",
-   "আদা - 1 tablespoon, কোরানো (15 g)",
-   "টমেটো - 250 g",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "শুকনা মরিচ - 1 teaspoon (5 g) (ঐচ্ছিক)",
+   "সবুজ শিম - 200 গ্রাম",
+   "পেঁয়াজ - 250 গ্রাম",
+   "রসুন - 4 কোয়া (10 গ্রাম)",
+   "আদা - 1 টেবিল চামচ, কোরানো (15 গ্রাম)",
+   "টমেটো - 250 গ্রাম",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "শুকনা মরিচ - 1 চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
    "লেবু - 2টি (ঐচ্ছিক)",
-   "লবণ - 1 teaspoon (5 g)",
-   "রান্নার তেল - 3 tablespoons (45 ml)"
+   "লবণ - 1 চা চামচ (5 গ্রাম)",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)"
   ],
   "steps_en": [
    "Wash the Green Beans well and cut it into even pieces. Wash your hands after touching raw meat, and keep the raw pieces on a separate board away from vegetables that will be eaten raw.",
@@ -6236,7 +6456,11 @@
    "lemon"
   ],
   "description": "Green beans simmered with onion, garlic and ginger, a mild wat for fasting days.",
-  "description_bn": "পেঁয়াজ, রসুন ও আদায় সেদ্ধ সবুজ শিম, উপোসের দিনের হালকা ওয়াত।"
+  "description_bn": "পেঁয়াজ, রসুন ও আদায় সেদ্ধ সবুজ শিম, উপোসের দিনের হালকা ওয়াত।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sambusa-ethiopia",
@@ -6264,16 +6488,16 @@
    "Cooking Oil - 3 tablespoons (45 ml)"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
-   "বাদামি মসুর ডাল - 200 g",
-   "পেঁয়াজ - 250 g",
-   "রসুন - 4 কোয়া (10 g)",
-   "আদা - 1 tablespoon, কোরানো (15 g)",
-   "শুকনা মরিচ - 1 teaspoon (5 g)",
-   "বেরবেরে - 1 teaspoon (5 g) (ঐচ্ছিক)",
+   "ময়দা - 300 গ্রাম",
+   "বাদামি মসুর ডাল - 200 গ্রাম",
+   "পেঁয়াজ - 250 গ্রাম",
+   "রসুন - 4 কোয়া (10 গ্রাম)",
+   "আদা - 1 টেবিল চামচ, কোরানো (15 গ্রাম)",
+   "শুকনা মরিচ - 1 চা চামচ (5 গ্রাম)",
+   "বেরবেরে - 1 চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
    "লেবু - 2টি (ঐচ্ছিক)",
-   "লবণ - 1 teaspoon (5 g)",
-   "রান্নার তেল - 3 tablespoons (45 ml)"
+   "লবণ - 1 চা চামচ (5 গ্রাম)",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)"
   ],
   "steps_en": [
    "Prepare the filling or the pieces first: cut the Brown Lentil into small even pieces, chop the onion finely, and crush the garlic and ginger. Wash your hands well after touching raw meat, and keep the raw pieces away from cooked food.",
@@ -6346,7 +6570,11 @@
    "lemon"
   ],
   "description": "Crisp lentil-filled pastries fried golden, sold at markets and for fasting feasts.",
-  "description_bn": "ডাল ভরা মচমচে পেস্ট্রি, বাজারে বিক্রি হয় ও উপোসের ভোজে খাওয়া হয়।"
+  "description_bn": "ডাল ভরা মচমচে পেস্ট্রি, বাজারে বিক্রি হয় ও উপোসের ভোজে খাওয়া হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kolo-ethiopia",
@@ -6371,13 +6599,13 @@
    "Sunflower Seeds - 50 g (optional)"
   ],
   "ingredients_bn": [
-   "যব - 300 g",
-   "টেফ - 300 g",
-   "ছোলা - 200 g",
-   "চিনা বাদাম - 50 g",
-   "পিংক সল্ট - 1 teaspoon (5 g)",
-   "তিল - 1 teaspoon (5 g) (ঐচ্ছিক)",
-   "সূর্যমুখীর বীজ - 50 g (ঐচ্ছিক)"
+   "যব - 300 গ্রাম",
+   "টেফ - 300 গ্রাম",
+   "ছোলা - 200 গ্রাম",
+   "চিনা বাদাম - 50 গ্রাম",
+   "পিংক সল্ট - 1 চা চামচ (5 গ্রাম)",
+   "তিল - 1 চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
+   "সূর্যমুখীর বীজ - 50 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Rinse the Barley and the Teff well under cold water and drain them. Pick out any stones or damaged grains by hand and spread the grains on a clean cloth to dry for 10 minutes.",
@@ -6449,7 +6677,11 @@
    "sunflower-seeds"
   ],
   "description": "Crunchy roasted barley, chickpeas and peanuts, the snack carried on Ethiopian journeys.",
-  "description_bn": "মচমচে ভাজা যব, ছোলা ও চিনাবাদাম, ইথিওপিয়ার ভ্রমণের নাশতা।"
+  "description_bn": "মচমচে ভাজা যব, ছোলা ও চিনাবাদাম, ইথিওপিয়ার ভ্রমণের নাশতা।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chechebsa",
@@ -6476,15 +6708,15 @@
    "Cooking Oil - 3 tablespoons (45 ml)"
   ],
   "ingredients_bn": [
-   "টেফের আটা - 150 g",
-   "নিতের কিব্বে - 50 g",
-   "মধু - 30 g",
-   "পিংক সল্ট - 1 teaspoon (5 g)",
-   "বেরবেরে - 1 teaspoon (5 g)",
-   "কিতা রুটি - 200 g",
-   "দই - 300 g (ঐচ্ছিক)",
-   "আইয়িব - 200 g (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons (45 ml)"
+   "টেফের আটা - 150 গ্রাম",
+   "নিতের কিব্বে - 50 গ্রাম",
+   "মধু - 30 গ্রাম",
+   "পিংক সল্ট - 1 চা চামচ (5 গ্রাম)",
+   "বেরবেরে - 1 চা চামচ (5 গ্রাম)",
+   "কিতা রুটি - 200 গ্রাম",
+   "দই - 300 গ্রাম (ঐচ্ছিক)",
+   "আইয়িব - 200 গ্রাম (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)"
   ],
   "steps_en": [
    "Mix the batter first: put the Teff Flour in a large bowl, add the Niter Kibbeh and a pinch of salt, and whisk in the water a little at a time until the batter is smooth and flows like thin cream. Let it rest for 15 minutes.",
@@ -6557,7 +6789,11 @@
    "ayib"
   ],
   "description": "Torn flatbread tossed in spiced butter and honey, eaten warm for breakfast.",
-  "description_bn": "মশলাদার মাখন ও মধুতে মাখানো ছেঁড়া রুটি, প্রাতঃরাশে গরম খাওয়া হয়।"
+  "description_bn": "মশলাদার মাখন ও মধুতে মাখানো ছেঁড়া রুটি, প্রাতঃরাশে গরম খাওয়া হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ethiopia-kinche",
@@ -6583,14 +6819,14 @@
    "Water - 1 litre"
   ],
   "ingredients_bn": [
-   "যব - 300 g",
-   "দুধ - 300 ml",
-   "মাখন - 60 g",
-   "ক্যাস্টার সুগার - 80 g",
-   "পিংক সল্ট - 1 teaspoon (5 g)",
-   "দই - 300 g (ঐচ্ছিক)",
-   "মধু - 30 g (ঐচ্ছিক)",
-   "পানি - 1 litre"
+   "যব - 300 গ্রাম",
+   "দুধ - 300 মিলি",
+   "মাখন - 60 গ্রাম",
+   "ক্যাস্টার সুগার - 80 গ্রাম",
+   "পিংক সল্ট - 1 চা চামচ (5 গ্রাম)",
+   "দই - 300 গ্রাম (ঐচ্ছিক)",
+   "মধু - 30 গ্রাম (ঐচ্ছিক)",
+   "পানি - 1 লিটার"
   ],
   "steps_en": [
    "Rinse the Barley in a large bowl under cold running water, swirling it with your hand, and drain. Repeat 3 to 4 times until the water runs mostly clear, then soak it in fresh cold water for 30 minutes. This removes extra starch so the grains stay separate and fluffy instead of sticky.",
@@ -6664,10 +6900,12 @@
    "pani"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Ethiopian Kinche is a Breakfast dish from Ethiopia.",
+  "description_bn": "ইথিওপিয়া কিনচে রেসিপি — Ethiopia এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ethiopia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6694,14 +6932,14 @@
    "Salt - 1 teaspoon (5 g)"
   ],
   "ingredients_bn": [
-   "বাদামি মসুর ডাল - 200 g",
-   "পেঁয়াজ - 250 g",
+   "বাদামি মসুর ডাল - 200 গ্রাম",
+   "পেঁয়াজ - 250 গ্রাম",
    "লেবু - 2টি",
-   "শুকনা মরিচ - 1 teaspoon (5 g)",
-   "জলপাই তেল - 60 ml (4 tablespoons)",
-   "টমেটো - 250 g (ঐচ্ছিক)",
-   "ধনেপাতা - 2 teaspoons (10 g) (ঐচ্ছিক)",
-   "লবণ - 1 teaspoon (5 g)"
+   "শুকনা মরিচ - 1 চা চামচ (5 গ্রাম)",
+   "জলপাই তেল - 60 মিলি (4 টেবিল চামচ)",
+   "টমেটো - 250 গ্রাম (ঐচ্ছিক)",
+   "ধনেপাতা - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "লবণ - 1 চা চামচ (5 গ্রাম)"
   ],
   "steps_en": [
    "Prepare all the fillings first and keep them in separate small bowls: chop the Onion finely, grate the carrot, shred the cabbage, and slice the Lemon. Having everything ready makes the assembly quick and tidy.",
@@ -6776,7 +7014,11 @@
    "dhonepata"
   ],
   "description": "A cool green lentil salad with onion, lemon and chilli, a fasting-day favourite.",
-  "description_bn": "পেঁয়াজ, লেবু ও লঙ্কার ঠান্ডা সবুজ ডালের সালাদ, উপোসের দিনের প্রিয় খাবার।"
+  "description_bn": "পেঁয়াজ, লেবু ও লঙ্কার ঠান্ডা সবুজ ডালের সালাদ, উপোসের দিনের প্রিয় খাবার।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dulet",
@@ -6806,18 +7048,18 @@
    "Cooking Oil - 3 tablespoons (45 ml)"
   ],
   "ingredients_bn": [
-   "গরুর কিমা - 400 g",
-   "রসুন - 4 কোয়া (10 g)",
-   "আদা - 1 tablespoon, কোরানো (15 g)",
-   "মিটমিটা - 1/2 teaspoon (2 g)",
-   "পেঁয়াজ - 250 g",
+   "গরুর কিমা - 400 গ্রাম",
+   "রসুন - 4 কোয়া (10 গ্রাম)",
+   "আদা - 1 টেবিল চামচ, কোরানো (15 গ্রাম)",
+   "মিটমিটা - 1/2 চা চামচ (2 গ্রাম)",
+   "পেঁয়াজ - 250 গ্রাম",
    "লেবু - 2টি",
-   "গরুর ভুঁড়ি (বট) - 400 g",
-   "গরুর কলিজা - 400 g",
-   "ইনজেরা - 300 g (ঐচ্ছিক)",
-   "শুকনা মরিচ - 1 teaspoon (5 g) (ঐচ্ছিক)",
-   "লবণ - 1 teaspoon (5 g)",
-   "রান্নার তেল - 3 tablespoons (45 ml)"
+   "গরুর ভুঁড়ি (বট) - 400 গ্রাম",
+   "গরুর কলিজা - 400 গ্রাম",
+   "ইনজেরা - 300 গ্রাম (ঐচ্ছিক)",
+   "শুকনা মরিচ - 1 চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
+   "লবণ - 1 চা চামচ (5 গ্রাম)",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)"
   ],
   "steps_en": [
    "Wash the Beef Mince (Keema) well and cut it into even pieces. Wash your hands after touching raw meat, and keep the raw pieces on a separate board away from vegetables that will be eaten raw.",
@@ -6897,7 +7139,11 @@
    "shukna-morich"
   ],
   "description": "A sizzling mix of tripe, liver and lean beef with garlic and mitmita, eaten with injera.",
-  "description_bn": "ট্রাইপ, কলিজা ও চর্বিহীন গরুর মাংসের মিশ্রণ, রসুন ও মিটমিটা দিয়ে, ইনজেরার সঙ্গে খাওয়া হয়।"
+  "description_bn": "ট্রাইপ, কলিজা ও চর্বিহীন গরুর মাংসের মিশ্রণ, রসুন ও মিটমিটা দিয়ে, ইনজেরার সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kitfo",
@@ -6924,15 +7170,15 @@
    "Cooking Oil - 3 tablespoons (45 ml)"
   ],
   "ingredients_bn": [
-   "গরুর কিমা - 400 g",
-   "মিটমিটা - 1/2 teaspoon (2 g)",
-   "নিতের কিব্বে - 50 g",
-   "আইয়িব - 200 g",
-   "পিংক সল্ট - 1 teaspoon (5 g)",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "ইনজেরা - 300 g (ঐচ্ছিক)",
-   "ধনেপাতা - 2 teaspoons (10 g) (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons (45 ml)"
+   "গরুর কিমা - 400 গ্রাম",
+   "মিটমিটা - 1/2 চা চামচ (2 গ্রাম)",
+   "নিতের কিব্বে - 50 গ্রাম",
+   "আইয়িব - 200 গ্রাম",
+   "পিংক সল্ট - 1 চা চামচ (5 গ্রাম)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "ইনজেরা - 300 গ্রাম (ঐচ্ছিক)",
+   "ধনেপাতা - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)"
   ],
   "steps_en": [
    "Wash the Beef Mince (Keema) well and cut it into even pieces. Wash your hands after touching raw meat, and keep the raw pieces on a separate board away from vegetables that will be eaten raw.",
@@ -7007,7 +7253,11 @@
    "dhonepata"
   ],
   "description": "Finely minced raw beef seasoned with mitmita and niter kibbeh, served with ayib cheese.",
-  "description_bn": "মিটমিটা ও নিতের কিববেহে মাখানো কুঁচি কাঁচা গরুর মাংস, আয়িব পনিরের সঙ্গে পরিবেশিত হয়।"
+  "description_bn": "মিটমিটা ও নিতের কিববেহে মাখানো কুঁচি কাঁচা গরুর মাংস, আয়িব পনিরের সঙ্গে পরিবেশিত হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ethiopia-genfo",
@@ -7110,10 +7360,12 @@
    "pani"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Ethiopian Genfo is a Breakfast dish from Ethiopia.",
+  "description_bn": "ইথিওপিয়া গেনফো রেসিপি — Ethiopia এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ethiopia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7219,7 +7471,11 @@
    "kacha-morich"
   ],
   "description": "Torn injera soaked in sauce and spiced butter, a hearty Ethiopian breakfast.",
-  "description_bn": "ছেঁড়া ইনজেরা সস ও মসলাযুক্ত মাখনে ভিজিয়ে রান্না, ইথিওপিয়ার পেটভরা নাস্তা।"
+  "description_bn": "ছেঁড়া ইনজেরা সস ও মসলাযুক্ত মাখনে ভিজিয়ে রান্না, ইথিওপিয়ার পেটভরা নাস্তা।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kik-alicha",
@@ -7326,7 +7582,11 @@
    "tomato"
   ],
   "description": "Mild yellow split-pea stew with turmeric and ginger, no berbere.",
-  "description_bn": "হলুদ ও আদায় হালকা হলুদ মটর ডালের ঝোল, বেরবেরে ছাড়া।"
+  "description_bn": "হলুদ ও আদায় হালকা হলুদ মটর ডালের ঝোল, বেরবেরে ছাড়া।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "key-wat",
@@ -7433,7 +7693,11 @@
    "ghee"
   ],
   "description": "Fiery beef stew in berbere, served over injera.",
-  "description_bn": "বেরবেরেতে রান্না ঝাল গরুর মাংসের ঝোল, ইনজেরার উপর পরিবেশন।"
+  "description_bn": "বেরবেরেতে রান্না ঝাল গরুর মাংসের ঝোল, ইনজেরার উপর পরিবেশন।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "buna",
@@ -7501,7 +7765,7 @@
    "kcal": 109,
    "protein": 0,
    "carbs": 29,
-   "fat": 0,
+   "fat": 0.6,
    "fiber_g": 4.6,
    "sugar_g": 12.5,
    "sodium_mg": 19,
@@ -7534,7 +7798,11 @@
    "popcorn-snack"
   ],
   "description": "Ethiopian coffee served in the traditional buna ceremony, black and strong.",
-  "description_bn": "ইথিওপিয়ান কফি, ঐতিহ্যবাহী বুনা অনুষ্ঠানে কালো ও কড়া করে পরিবেশন করা হয়।"
+  "description_bn": "ইথিওপিয়ান কফি, ঐতিহ্যবাহী বুনা অনুষ্ঠানে কালো ও কড়া করে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "atakilt-wat",
@@ -7646,7 +7914,11 @@
    "niter-kibbeh"
   ],
   "description": "Mild cabbage, carrot and potato stew, served with injera.",
-  "description_bn": "হালকা বাঁধাকপি, গাজর ও আলুর তরকারি, ইনজেরার সাথে পরিবেশন করা হয়।"
+  "description_bn": "হালকা বাঁধাকপি, গাজর ও আলুর তরকারি, ইনজেরার সাথে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gomen",
@@ -7757,7 +8029,11 @@
    "lemon"
   ],
   "description": "Collard greens simmered with garlic, ginger and spiced butter.",
-  "description_bn": "রসুন, আদা ও মশলাদার মাখনে রান্না করা কলার্ড শাক।"
+  "description_bn": "রসুন, আদা ও মশলাদার মাখনে রান্না করা কলার্ড শাক।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ethiopia-misir-wat",
@@ -7874,10 +8150,12 @@
    "pani",
    "cooking-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ethiopian Misir Wat is a Vegetarian dish from Ethiopia.",
+  "description_bn": "ইথিওপিয়া মিসির ওয়াট রেসিপি — Ethiopia এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ethiopia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7938,7 +8216,7 @@
    "পেঁয়াজ খোসা ছাড়িয়ে কুচি করুন, টমেটো কাটুন, বাকি সবজি সমান টুকরা করুন৤ টুকরা সমান হলে কোনোটি বেশি সেদ্ধ হবে না, কোনোটি কাঁচা থাকবে না৤",
    "বড় ভারী হাঁড়িতে মাঝারি আঁচে ৩ টেবিল চামচ রান্নার তেল প্রায় ২ মিনিট গরম করুন, যতক্ষণ না তেল চকচক করে৤ গরম তেল ছিটতে পারে, তাই একটু দূরে দাঁড়ান ও হাতল ভেতরের দিকে রাখুন৤",
    "কাটা পেঁয়াজ দিয়ে ৫-৬ মিনিট ঘন ঘন নেড়ে ভাজুন, যতক্ষণ না নরম ও সোনালি হয়৤ এই ধীরে ভাজা পুরো তরকারির মিষ্টি ভিত্তি তৈরি করে, তাই তাড়াহুড়ো করবেন না৤",
-   "মসলাদার উপকরণ ও মসলা (বেরবেরে and রসুন) দিয়ে ১-২ মিনিট ভাজুন, যতক্ষণ না রান্নাঘরে উষ্ণ সুগন্ধ ছড়ায় ও মসলা এক ধাপ গাঢ় হয়৤ মসলা দ্রুত পোড়ে, তাই নাড়তে থাকুন, ধোঁয়া উঠলে আঁচ কমান৤",
+   "মসলাদার উপকরণ ও মসলা (বেরবেরে ও রসুন) দিয়ে ১-২ মিনিট ভাজুন, যতক্ষণ না রান্নাঘরে উষ্ণ সুগন্ধ ছড়ায় ও মসলা এক ধাপ গাঢ় হয়৤ মসলা দ্রুত পোড়ে, তাই নাড়তে থাকুন, ধোঁয়া উঠলে আঁচ কমান৤",
    "ছোলার বেসনের মিশ্রণ হাঁড়িতে ধীরে ধীরে ঢেলে একটানা নাড়ুন, যাতে দলা না হয়৤ মসৃণ ক্রিমি ওয়াট হয়ে ঘন না হওয়া পর্যন্ত ২-৩ মিনিট নাড়তে থাকুন৤",
    "২২৫ গ্রাম বেসন (ছোলার আটা) দিয়ে ৩-৪ মিনিট নাড়ুন, যাতে প্রতিটি টুকরা সসে মাখা হয় ও বাইরেটা হালকা সিল হয়৤ কাঁচা মাংস বা মাছ ধরার পর হাত ভালো করে ধুয়ে নিন, একই চামচ না ধুয়ে কাঁচা ও রান্না খাবারে ব্যবহার করবেন না৤",
    "৫০০ মিলি পানি ঢেলে তলা থেকে নেড়ে নিন, যাতে কিছু লেগে না যায়৤ বেশি আঁচে হালকা ফুটতে দিন, বুদবুদ উঠলেই আঁচ কমিয়ে দিন৤",
@@ -7990,7 +8268,11 @@
    "ada"
   ],
   "description": "Ethiopia's smooth chickpea-flour stew — a fasting-day favourite with injera.",
-  "description_bn": "ইথিওপিয়ার মসৃণ ছোলার আটার স্টু — উপোসের দিনের প্রিয় খাবার, ইনজেরার সাথে।"
+  "description_bn": "ইথিওপিয়ার মসৃণ ছোলার আটার স্টু — উপোসের দিনের প্রিয় খাবার, ইনজেরার সাথে।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ethiopia-tibs",
@@ -8050,7 +8332,7 @@
    "৫০০ গ্রাম গরুর মাংস এক স্তরে দিয়ে ২-৩ মিনিট না নেড়ে রাখুন, যাতে তলা বাদামি হয়৤ এখনো নাড়বেন না — এই বাদামি হওয়াই খাবারের স্বাদ তৈরি করে৤",
    "মাংস আরও ৩-৪ মিনিট ভাজুন, টুকরা উল্টে সবদিক বাদামি করুন৤ কাঁচা মাংস ধরার পর হাত ভালো করে ধুয়ে নিন, কাঁচা মাংসের প্লেট রান্না খাবার থেকে দূরে রাখুন৤",
    "মাংস প্যানের কিনারায় সরিয়ে মাঝখানে কাটা পেঁয়াজ দিন৤ ২-৩ মিনিট নেড়ে ভাজুন, যতক্ষণ না পেঁয়াজ নরম ও কিনারা সোনালি হয়৤",
-   "মসলাদার উপকরণ ও মসলা (বেরবেরে and রসুন) দিয়ে ১ মিনিট ভাজুন, যতক্ষণ না সুগন্ধ ছড়ায়৤ বেশি আঁচে মসলা মুহূর্তে পুড়ে যায়, তাই খাবার নাড়তে থাকুন, ধোঁয়া উঠলে আঁচ কমান৤",
+   "মসলাদার উপকরণ ও মসলা (বেরবেরে ও রসুন) দিয়ে ১ মিনিট ভাজুন, যতক্ষণ না সুগন্ধ ছড়ায়৤ বেশি আঁচে মসলা মুহূর্তে পুড়ে যায়, তাই খাবার নাড়তে থাকুন, ধোঁয়া উঠলে আঁচ কমান৤",
    "কাটা টমেটো ও ক্যাপসিকাম ফালি দিয়ে ৩-৪ মিনিট ভাজুন, যতক্ষণ না টমেটো নরম হয় ও ক্যাপসিকাম সেদ্ধ কিন্তু একটু মচমচে থাকে৤ এটি কামড়ে ধরার মতো থাকবে, নেতিয়ে যাবে না৤",
    "আঁচ মাঝারি করে আরও ৩-৪ মিনিট ঘন ঘন নেড়ে রান্না করুন, যতক্ষণ না ৫০০ গ্রাম গরুর মাংস ভেতর পর্যন্ত সেদ্ধ হয়৤ সবচেয়ে মোটা টুকরা কেটে দেখুন — ভেতরে গোলাপি কাঁচা অংশ থাকবে না৤",
    "চেখে দেখুন, এক চিমটি করে লবণ দিন, তারপর প্যানে লেবুর রস চিপে আরেকবার নেড়ে নিন৤ লেবু সমৃদ্ধ মসলাদার স্বাদকে উজ্জ্বল করে৤",
@@ -8104,10 +8386,12 @@
    "cooking-oil",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ethiopian Tibs is a Meat & Chicken dish from Ethiopia.",
+  "description_bn": "ইথিওপিয়া টিবস রেসিপি — Ethiopia এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ethiopia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8136,16 +8420,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g",
-   "বেরবেরে - 1 teaspoon (5 g)",
-   "পেঁয়াজ - 200 g",
-   "ডিম - 250 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "লেবু - 100 g (ঐচ্ছিক)",
-   "আদা - 2 teaspoons (10 g) (ঐচ্ছিক)",
+   "মুরগি - 500 গ্রাম",
+   "বেরবেরে - 1 চা চামচ (5 গ্রাম)",
+   "পেঁয়াজ - 200 গ্রাম",
+   "ডিম - 250 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "লেবু - 100 গ্রাম (ঐচ্ছিক)",
+   "আদা - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Prepare the Chicken: cut it into even pieces about 3 to 4 cm across, rinse briefly, and pat dry. Wash your hands and the cutting board well after handling raw meat, and keep raw meat away from foods you will eat without cooking.",
@@ -8222,10 +8506,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ethiopian Doro Wat is a Curry dish from Ethiopia.",
+  "description_bn": "ইথিওপিয়া দোরো ওয়াট রেসিপি — Ethiopia এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ethiopia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8254,16 +8540,16 @@
    "Water - 1 litre (as needed)"
   ],
   "ingredients_bn": [
-   "ইনজেরা - 220 g",
-   "মসুর ডাল - 210 g",
-   "পেঁয়াজ - 200 g",
-   "বেরবেরে - 1 teaspoon (5 g)",
-   "রসুন - 2 teaspoons (10 g)",
-   "টমেটো - 200 g (ঐচ্ছিক)",
-   "আদা - 2 teaspoons (10 g) (ঐচ্ছিক)",
+   "ইনজেরা - 220 গ্রাম",
+   "মসুর ডাল - 210 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "বেরবেরে - 1 চা চামচ (5 গ্রাম)",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "টমেটো - 200 গ্রাম (ঐচ্ছিক)",
+   "আদা - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 1 litre (প্রয়োজনমতো)"
+   "পানি - 1 লিটার (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the lentils or beans in a colander under cold water, picking out any small stones or broken pieces you can see. Rinse until the water runs clear, then drain well.",
@@ -8338,7 +8624,11 @@
    "ada"
   ],
   "description": "Spicy lentil stew scooped up with soft, sour injera flatbread.",
-  "description_bn": "ঝাল ডালের তরকারি নরম, টক ইনজেরা রুটি দিয়ে তুলে খাওয়া হয়।"
+  "description_bn": "ঝাল ডালের তরকারি নরম, টক ইনজেরা রুটি দিয়ে তুলে খাওয়া হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ethiopian-beef-tibs",
@@ -8449,10 +8739,12 @@
   "optional": [
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ethiopian Beef Tibs is a BBQ & Grill dish from Ethiopia.",
+  "description_bn": "ইথিওপিয়ান বিফ টিবস রেসিপি — Ethiopia এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ethiopia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8579,10 +8871,12 @@
    "lemon",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ethiopian Doro Wat with Rice is a Rice & Biryani dish from Ethiopia.",
+  "description_bn": "ইথিওপিয়ান দোরো ওয়াট ও ভাত রেসিপি — Ethiopia এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ethiopia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8709,10 +9003,12 @@
    "kacha-morich",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ethiopian Spaghetti is a Noodles & Pasta dish from Ethiopia.",
+  "description_bn": "ইথিওপিয়ান স্প্যাগেটি রেসিপি — Ethiopia এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ethiopia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8833,10 +9129,12 @@
    "lemon",
    "injera"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ethiopian Shiro Wat is a Curry dish from Ethiopia.",
+  "description_bn": "ইথিওপিয়ান শিরো ওয়াট রেসিপি — Ethiopia এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ethiopia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8951,10 +9249,12 @@
    "tomato-paste",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ethiopian Misir Wat is a Vegetarian dish from Ethiopia.",
+  "description_bn": "ইথিওপিয়ান মিসির ওয়াট রেসিপি — Ethiopia এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ethiopia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9075,10 +9375,12 @@
    "vegetable-oil",
    "injera"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ethiopian Tibs Beef is a Meat & Chicken dish from Ethiopia.",
+  "description_bn": "ইথিওপিয়ান টিবস বিফ রেসিপি — Ethiopia এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ethiopia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9193,10 +9495,12 @@
    "lobon-chikon",
    "lemon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ethiopian Asa Wat is a Fish & Seafood dish from Ethiopia.",
+  "description_bn": "ইথিওপিয়ান আসা ওয়াট রেসিপি — Ethiopia এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ethiopia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9311,10 +9615,12 @@
    "vegetable-oil",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ethiopian Cabbage Salad is a Salad & Sides dish from Ethiopia.",
+  "description_bn": "ইথিওপিয়ান বাঁধাকপির সালাদ রেসিপি — Ethiopia এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ethiopia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9434,10 +9740,12 @@
    "lentils",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ethiopian Sambusa is a Snacks & Street Food dish from Ethiopia.",
+  "description_bn": "ইথিওপিয়ান সাম্বুসা রেসিপি — Ethiopia এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ethiopia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9558,10 +9866,12 @@
    "lobon-chikon",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ethiopian Fried Rice is a Rice & Biryani dish from Ethiopia.",
+  "description_bn": "ইথিওপিয়ান ফ্রায়েড রাইস রেসিপি — Ethiopia এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ethiopia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9683,10 +9993,12 @@
    "lebur-rosh",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ethiopian Doro Wat is a Curry dish from Ethiopia.",
+  "description_bn": "ইথিওপিয়ান দোরো ওয়াট রেসিপি — Ethiopia এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ethiopia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9738,9 +10050,7 @@
    "Add the rinsed lentils and the vegetable stock, then bring the soup to a boil. Keep the heat low so the liquid bubbles gently, not hard, and stir now and then so nothing sticks to the bottom of the pot.",
    "Check the pot after 5 minutes: the liquid should bubble gently at the edges, not boil hard, and if it is boiling hard, turn the heat down to low at once.",
    "Lower the heat and simmer for 25 minutes until the lentils are completely soft. Keep the heat low so the liquid bubbles gently, not hard, and stir now and then so nothing sticks to the bottom of the pot.",
-   "Check the pot after 5 minutes: the liquid should bubble gently at the edges, not boil hard, and if it is boiling hard, turn the heat down to low at once.",
-   "Stir in the lemon juice and salt, then serve hot. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
-   "Look, smell and taste as you go: the food should look golden or soft, smell warm and fresh, and if it smells sharp or burnt, turn the heat down to low at once."
+   "Stir in the lemon juice and salt, then serve hot. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step."
   ],
   "steps_bn": [
    "একটি বড় পাতিলে মাঝারি আঁচে সবজির তেল গরম করে পেঁয়াজ নরম ও সোনালি হওয়া পর্যন্ত ভাজুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
@@ -9752,9 +10062,7 @@
    "ধোয়া মসুর ডাল ও সবজির ঝোল দিয়ে স্যুপ ফুটতে দিন৤ আঁচ কম রাখুন, যাতে তরলটি জোরে নয়, হালকাভাবে ফোটে, এবং মাঝে মাঝে নাড়ুন, যাতে কিছু পাতিলের তলায় লেগে না যায়৤",
    "৫ মিনিট পর পাতিলটি দেখে নিন: তরলটি কিনারায় হালকাভাবে ফুটতে হবে, জোরে নয়, এবং জোরে ফুটলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤",
    "আঁচ কমিয়ে ২৫ মিনিট রান্না করুন, যতক্ষণ না ডাল পুরোপুরি নরম হয়৤ আঁচ কম রাখুন, যাতে তরলটি জোরে নয়, হালকাভাবে ফোটে, এবং মাঝে মাঝে নাড়ুন, যাতে কিছু পাতিলের তলায় লেগে না যায়৤",
-   "৫ মিনিট পর পাতিলটি দেখে নিন: তরলটি কিনারায় হালকাভাবে ফুটতে হবে, জোরে নয়, এবং জোরে ফুটলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤",
-   "লেবুর রস ও লবণ মিশিয়ে গরম গরম পরিবেশন করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
-   "দেখুন, গন্ধ শুঁকুন ও স্বাদ দেখে এগিয়ে যান: খাবারটি সোনালি বা নরম দেখাতে হবে, গন্ধ উষ্ণ ও তাজা হতে হবে, এবং তীব্র বা পোড়া গন্ধ পেলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤"
+   "লেবুর রস ও লবণ মিশিয়ে গরম গরম পরিবেশন করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤"
   ],
   "photos": [
    "/img/recipes/ethiopian-lentil-soup-1.webp",
@@ -9804,10 +10112,12 @@
    "lebur-rosh",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ethiopian Lentil Soup is a Soup dish from Ethiopia.",
+  "description_bn": "ইথিওপিয়ান মসুর ডালের স্যুপ রেসিপি — Ethiopia এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ethiopia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9929,10 +10239,12 @@
    "lemon-wedges",
    "cilantro"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ethiopian Shorba Lentil Soup is a Soup dish from Ethiopia.",
+  "description_bn": "ইথিওপিয়ান শোরবা মসুর ডালের স্যুপ রেসিপি — Ethiopia এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ethiopia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10056,10 +10368,12 @@
    "green-peas",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ethiopian Spiced Pilaf Rice is a Rice & Biryani dish from Ethiopia.",
+  "description_bn": "ইথিওপীয় মসলাদার পিলাফ ভাত রেসিপি — Ethiopia এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ethiopia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10164,10 +10478,12 @@
    "popcorn-snack"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Ethiopian Buna Coffee is a Drinks dish from Ethiopia.",
+  "description_bn": "ইথিওপিয়ান বুনা কফি রেসিপি — Ethiopia এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ethiopia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10275,10 +10591,12 @@
   "optional": [
    "moida"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ethiopian Dabo is a Bread & Roti dish from Ethiopia.",
+  "description_bn": "ইথিওপিয়ান দাবো রেসিপি — Ethiopia এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ethiopia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10391,7 +10709,11 @@
    "modhu"
   ],
   "description": "Cracked wheat porridge simmered in milk and butter, the gentle Ethiopian breakfast.",
-  "description_bn": "দুধ ও মাখনে সেদ্ধ ভাঙা গমের হালুয়া, ইথিওপিয়ার নরম প্রাতঃরাশ।"
+  "description_bn": "দুধ ও মাখনে সেদ্ধ ভাঙা গমের হালুয়া, ইথিওপিয়ার নরম প্রাতঃরাশ।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "misir-wat",
@@ -10502,7 +10824,11 @@
    "niter-kibbeh"
   ],
   "description": "Spicy red lentil stew, a staple of the Ethiopian fasting table.",
-  "description_bn": "ঝাল লাল মসুর ডালের তরকারি, ইথিওপিয়ার রোজার খাবারের প্রধান পদ।"
+  "description_bn": "ঝাল লাল মসুর ডালের তরকারি, ইথিওপিয়ার রোজার খাবারের প্রধান পদ।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "genfo",
@@ -10605,7 +10931,11 @@
    "ghee"
   ],
   "description": "Stiff barley porridge with a well of butter and berbere, yogurt on the side.",
-  "description_bn": "শক্ত বার্লি পোরিজ, মাঝে মাখন ও বেরবেরের গর্ত, পাশে দই।"
+  "description_bn": "শক্ত বার্লি পোরিজ, মাঝে মাখন ও বেরবেরের গর্ত, পাশে দই।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tibs",
@@ -10718,7 +11048,11 @@
    "tomato"
   ],
   "description": "Ethiopia's sautéed meat with berbere and peppers, eaten with injera.",
-  "description_bn": "ইথিওপিয়ার ভাজা মাংস বেরবেরে ও মরিচ দিয়ে, ইনজেরার সাথে খাওয়া হয়।"
+  "description_bn": "ইথিওপিয়ার ভাজা মাংস বেরবেরে ও মরিচ দিয়ে, ইনজেরার সাথে খাওয়া হয়।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "injera-with-misir-wat",
@@ -10832,10 +11166,12 @@
    "roshun",
    "ada"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Injera with Misir Wat is a Vegetarian dish from Ethiopia.",
+  "description_bn": "ইনজেরা ও মিসির ওয়াট রেসিপি — Ethiopia এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ethiopia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10952,7 +11288,11 @@
    "ada"
   ],
   "description": "Ethiopia's famous spicy chicken stew with berbere and boiled egg.",
-  "description_bn": "ইথিওপিয়ার বিখ্যাত ঝাল মুরগির তরকারি, বেরবেরে মশলা ও সেদ্ধ ডিম দিয়ে।"
+  "description_bn": "ইথিওপিয়ার বিখ্যাত ঝাল মুরগির তরকারি, বেরবেরে মশলা ও সেদ্ধ ডিম দিয়ে।",
+  "cuisines": [
+   "Ethiopia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tibs-be-doro-ethiopia",
@@ -11012,7 +11352,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 889.5,
    "protein": 72.8,
@@ -11055,7 +11395,10 @@
   "description": "Tibs be Doro — Ethiopian chicken tibs fried with berbere, onion and tomato.",
   "description_bn": "তিবস বে দোরো — বেরবেরে, পেঁয়াজ ও টমেটো দিয়ে ভাজা ইথিওপিয়ার মুরগির তিবস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "doro-be-shiro-ethiopia",
@@ -11093,17 +11436,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Besan (Chickpea Flour), Chicken, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
-   "Add Besan (Chickpea Flour), Chicken and Tomato and stir to mix everything together.",
+   "Add Chickpea Flour, Chicken and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Injera and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেসন (ছোলার আটা), মুরগি, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বেসন (ছোলার আটা), মুরগি ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11115,7 +11458,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1290.0,
    "protein": 106.4,
@@ -11158,7 +11501,10 @@
   "description": "Doro be Shiro — Ethiopian chickpea-flour stew with chicken and berbere.",
   "description_bn": "দোরো বে শিরো — মুরগি ও বেরবেরে দিয়ে রান্না ইথিওপিয়ার ছোলার বেসনের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "yebeg-be-shiro-ethiopia",
@@ -11196,17 +11542,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Besan (Chickpea Flour), Lamb, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lamb, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
-   "Add Besan (Chickpea Flour), Lamb and Tomato and stir to mix everything together.",
+   "Add Chickpea Flour, Lamb and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Injera and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেসন (ছোলার আটা), ভেড়ার মাংস, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার মাংস, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বেসন (ছোলার আটা), ভেড়ার মাংস ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11218,7 +11564,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1446.0,
    "protein": 82.0,
@@ -11261,7 +11607,10 @@
   "description": "Yebeg be Shiro — Ethiopian chickpea-flour stew with lamb and berbere.",
   "description_bn": "ইয়েবেগ বে শিরো — ভেড়ার মাংস ও বেরবেরে দিয়ে রান্না ইথিওপিয়ার ছোলার বেসনের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "gomen-be-doro-ethiopia",
@@ -11321,7 +11670,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 651.5,
    "protein": 69.0,
@@ -11364,7 +11713,10 @@
   "description": "Gomen be Doro — Ethiopian collard greens stewed with chicken and berbere.",
   "description_bn": "গোমেন বে দোরো — মুরগি ও বেরবেরে দিয়ে রান্না ইথিওপিয়ার শাকের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "dinich-be-siga-ethiopia",
@@ -11424,7 +11776,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 892.8,
    "protein": 58.7,
@@ -11467,7 +11819,10 @@
   "description": "Dinich be Siga — Ethiopian potato stew with beef and berbere.",
   "description_bn": "দিনিচ বে সিগা — গরুর মাংস ও বেরবেরে দিয়ে রান্না ইথিওপিয়ার আলুর ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "kik-be-doro-ethiopia",
@@ -11505,10 +11860,10 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Split Peas (Yellow), Chicken, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Split Peas, Chicken, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
-   "Add Split Peas (Yellow), Chicken and Tomato and stir to mix everything together.",
+   "Add Split Peas, Chicken and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Injera and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -11527,7 +11882,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1221.0,
    "protein": 109.7,
@@ -11570,7 +11925,10 @@
   "description": "Kik be Doro — Ethiopian split pea stew with chicken and berbere.",
   "description_bn": "কিক বে দোরো — মুরগি ও বেরবেরে দিয়ে রান্না ইথিওপিয়ার ভাঙা মটরের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "misir-be-siga-ethiopia",
@@ -11630,7 +11988,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1407.5,
    "protein": 99.7,
@@ -11673,7 +12031,10 @@
   "description": "Misir be Siga — Ethiopian red lentil stew with beef and berbere.",
   "description_bn": "মিসির বে সিগা — গরুর মাংস ও বেরবেরে দিয়ে রান্না ইথিওপিয়ার লাল মসুরের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "fosolia-be-doro-ethiopia",
@@ -11733,7 +12094,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 756.0,
    "protein": 75.5,
@@ -11776,7 +12137,10 @@
   "description": "Fosolia be Doro — Ethiopian green bean stew with chicken and berbere.",
   "description_bn": "ফোসোলিয়া বে দোরো — মুরগি ও বেরবেরে দিয়ে রান্না ইথিওপিয়ার সবুজ শিমের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "fosolia-be-shiro-ethiopia",
@@ -11814,17 +12178,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Green Beans, Besan (Chickpea Flour), Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Green Beans, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
-   "Add Green Beans, Besan (Chickpea Flour) and Tomato and stir to mix everything together.",
+   "Add Green Beans, Chickpea Flour and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Injera and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "সবুজ শিম, বেসন (ছোলার আটা), পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সবুজ শিম, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "সবুজ শিম, বেসন (ছোলার আটা) ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11836,7 +12200,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1006.5,
    "protein": 47.1,
@@ -11879,7 +12243,10 @@
   "description": "Fosolia be Shiro — Ethiopian green beans in a chickpea-flour stew.",
   "description_bn": "ফোসোলিয়া বে শিরো — ছোলার বেসনের ঝোলে রান্না ইথিওপিয়ার সবুজ শিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "enkulal-be-doro-ethiopia",
@@ -11939,7 +12306,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 852.3,
    "protein": 85.5,
@@ -11982,7 +12349,10 @@
   "description": "Enkulal be Doro — Ethiopian eggs cooked with chicken and berbere.",
   "description_bn": "এনকুলাল বে দোরো — মুরগি ও বেরবেরে দিয়ে রান্না ইথিওপিয়ার ডিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "yebeg-be-dinich-ethiopia",
@@ -12042,7 +12412,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 728.8,
    "protein": 45.7,
@@ -12085,7 +12455,10 @@
   "description": "Lamb stewed with potato, onion and berbere spice.",
   "description_bn": "আলু, পেঁয়াজ ও বেরবেরে মসলার সঙ্গে রান্না করা ভেড়ার মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "doro-be-dinich-ethiopia",
@@ -12145,7 +12518,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 572.8,
    "protein": 70.1,
@@ -12188,7 +12561,10 @@
   "description": "Chicken stewed with potato, onion and berbere spice.",
   "description_bn": "আলু, পেঁয়াজ ও বেরবেরে মসলার সঙ্গে রান্না করা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "siga-be-dinich-ethiopia",
@@ -12248,7 +12624,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 742.8,
    "protein": 60.1,
@@ -12291,7 +12667,10 @@
   "description": "Beef stewed with potato, onion and berbere spice.",
   "description_bn": "আলু, পেঁয়াজ ও বেরবেরে মসলার সঙ্গে রান্না করা গরুর মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "asa-be-dinich-ethiopia",
@@ -12351,7 +12730,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 507.3,
    "protein": 60.4,
@@ -12394,7 +12773,10 @@
   "description": "Fish stewed with potato, onion and berbere spice.",
   "description_bn": "আলু, পেঁয়াজ ও বেরবেরে মসলার সঙ্গে রান্না করা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "fosolia-be-dinich-ethiopia",
@@ -12454,7 +12836,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 289.3,
    "protein": 10.8,
@@ -12497,7 +12879,10 @@
   "description": "Green beans stewed with potato and berbere spice.",
   "description_bn": "আলু ও বেরবেরে মসলার সঙ্গে রান্না করা সবুজ শিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "qey-sir-be-dinich-ethiopia",
@@ -12557,7 +12942,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 307.3,
    "protein": 10.5,
@@ -12600,7 +12985,10 @@
   "description": "Beetroot stewed with potato and berbere spice.",
   "description_bn": "আলু ও বেরবেরে মসলার সঙ্গে রান্না করা বিট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "duba-be-dinich-ethiopia",
@@ -12660,7 +13048,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 268.8,
    "protein": 9.1,
@@ -12703,7 +13091,10 @@
   "description": "Pumpkin stewed with potato and berbere spice.",
   "description_bn": "আলু ও বেরবেরে মসলার সঙ্গে রান্না করা কুমড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "tibs-be-ayib-ethiopia",
@@ -12763,7 +13154,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 734.3,
    "protein": 68.2,
@@ -12806,7 +13197,10 @@
   "description": "Spiced beef tibs served with fresh ayib curd cheese.",
   "description_bn": "তাজা আইব দই-পনিরের সঙ্গে মসলাদার গরুর মাংসের টিবস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "kitfo-be-ayib-ethiopia",
@@ -12864,7 +13258,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 955.2,
    "protein": 66.5,
@@ -12906,7 +13300,10 @@
   "description": "Minced raw beef seasoned with mitmita, served with ayib cheese.",
   "description_bn": "মিটমিটা মসলায় মাখানো কিমা করা গরুর মাংস, আইব পনিরের সঙ্গে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "quanta-be-shiro-ethiopia",
@@ -12944,17 +13341,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Besan (Chickpea Flour), Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Niter Kibbeh in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
-   "Add Beef, Besan (Chickpea Flour) and Tomato and stir to mix everything together.",
+   "Add Beef, Chickpea Flour and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves, Niter Kibbeh and Capsicum near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, বেসন (ছোলার আটা), পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নিতের কিব্বে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর মাংস, বেসন (ছোলার আটা) ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12966,7 +13363,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1462.6,
    "protein": 90.5,
@@ -13009,7 +13406,10 @@
   "description": "Dried beef simmered in a chickpea flour stew.",
   "description_bn": "ছোলার বেসনের ঝোলে রান্না করা শুকনো গরুর মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "gomen-be-dinich-ethiopia",
@@ -13067,7 +13467,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 509.0,
    "protein": 15.9,
@@ -13109,7 +13509,10 @@
   "description": "Collard greens with spiced potatoes and berbere.",
   "description_bn": "বেরবেরে দিয়ে মশলাদার আলু ও কোলার্ড শাক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "kik-be-dinich-ethiopia",
@@ -13145,10 +13548,10 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Split Peas (Yellow), Potato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Split Peas, Potato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Turmeric and stir until fragrant.",
-   "Add Split Peas (Yellow) and Potato and stir to mix everything together.",
+   "Add Split Peas and Potato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Injera and Tomato near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -13167,7 +13570,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 995.6,
    "protein": 50.0,
@@ -13209,7 +13612,10 @@
   "description": "Yellow split peas with potatoes and turmeric.",
   "description_bn": "হলুদ দিয়ে হলুদ মটরশুঁটি ও আলু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "tibs-be-dinich-ethiopia",
@@ -13267,7 +13673,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 967.9,
    "protein": 64.4,
@@ -13309,7 +13715,10 @@
   "description": "Beef tibs with potatoes, onion and spices.",
   "description_bn": "আলু, পেঁয়াজ ও মশলা দিয়ে গরুর মাংসের টিবস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "asa-be-shiro-ethiopia",
@@ -13347,17 +13756,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Tilapia Fish, Besan (Chickpea Flour), Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tilapia Fish, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
-   "Add Tilapia Fish, Besan (Chickpea Flour) and Tomato and stir to mix everything together.",
+   "Add Tilapia Fish, Chickpea Flour and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Injera and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "তেলাপিয়া মাছ, বেসন (ছোলার আটা), পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "তেলাপিয়া মাছ, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "তেলাপিয়া মাছ, বেসন (ছোলার আটা) ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13369,7 +13778,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1218.0,
    "protein": 96.4,
@@ -13412,7 +13821,10 @@
   "description": "Fish with chickpea flour stew and berbere.",
   "description_bn": "বেরবেরে দিয়ে ছোলার আটার তরকারি ও মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "shiro-be-dinich-ethiopia",
@@ -13450,17 +13862,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Besan (Chickpea Flour), Potato, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
-   "Add Besan (Chickpea Flour), Potato and Tomato and stir to mix everything together.",
+   "Add Chickpea Flour, Potato and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Injera and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেসন (ছোলার আটা), আলু, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বেসন (ছোলার আটা), আলু ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13472,7 +13884,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1075.5,
    "protein": 47.4,
@@ -13515,7 +13927,10 @@
   "description": "Chickpea flour stew with potatoes and berbere.",
   "description_bn": "বেরবেরে দিয়ে আলু ও ছোলার আটার তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "misir-be-dinich-ethiopia",
@@ -13573,7 +13988,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1005.0,
    "protein": 49.8,
@@ -13615,7 +14030,10 @@
   "description": "Red lentils with potatoes and berbere.",
   "description_bn": "বেরবেরে দিয়ে আলু ও লাল মসুর ডাল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "atakilt-be-dinich-ethiopia",
@@ -13673,7 +14091,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 530.9,
    "protein": 14.7,
@@ -13715,7 +14133,10 @@
   "description": "Mixed vegetables with potatoes, carrot and cabbage.",
   "description_bn": "আলু, গাজর ও বাঁধাকপি দিয়ে মিশ্র সবজি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "fosolia-be-ayib-ethiopia",
@@ -13752,7 +14173,7 @@
   ],
   "steps_en": [
    "Wash and prepare Green Beans and Onion — cut them into even pieces so they cook at the same speed.",
-   "Heat Yogurt (Doi) in a large pot over medium heat.",
+   "Heat Yogurt in a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Green Beans and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -13773,7 +14194,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 463.4,
    "protein": 16.0,
@@ -13815,7 +14236,10 @@
   "description": "Green beans with fresh cheese and onion.",
   "description_bn": "তাজা পনির ও পেঁয়াজ দিয়ে সবুজ মটরশুঁটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "ayib-be-shiro-ethiopia",
@@ -13851,17 +14275,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Besan (Chickpea Flour) and Onion — cut them into even pieces so they cook at the same speed.",
-   "Heat Yogurt (Doi) in a large pot over medium heat.",
+   "Wash and prepare Onion — cut them into even pieces so they cook at the same speed.",
+   "Heat Yogurt in a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Besan (Chickpea Flour) and stir to mix everything together.",
+   "Add Chickpea Flour and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Injera and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেসন (ছোলার আটা) ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দই গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বেসন (ছোলার আটা) দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13873,7 +14297,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 993.9,
    "protein": 46.5,
@@ -13915,7 +14339,10 @@
   "description": "Fresh cheese with chickpea flour stew.",
   "description_bn": "ছোলার আটার তরকারি দিয়ে তাজা পনির।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "enkulal-be-shiro-ethiopia",
@@ -13951,17 +14378,17 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Egg, Besan (Chickpea Flour) and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Egg and Besan (Chickpea Flour) and stir to mix everything together.",
+   "Add Egg and Chickpea Flour and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Injera and Tomato near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ডিম, বেসন (ছোলার আটা) ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ডিম ও বেসন (ছোলার আটা) দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13973,7 +14400,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1091.4,
    "protein": 56.4,
@@ -14015,7 +14442,10 @@
   "description": "Eggs with chickpea flour stew and spices.",
   "description_bn": "ছোলার আটার তরকারি ও মশলা দিয়ে ডিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "tihlo-ethiopia",
@@ -14053,17 +14483,17 @@
    "গরুর মাংস"
   ],
   "steps_en": [
-   "Wash and prepare Barley, Moida (Refined Flour) and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Niter Kibbeh in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
-   "Add Barley and Moida (Refined Flour) and stir to mix everything together.",
+   "Add Barley and Refined Flour and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tomato, Mitmita and Beef near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "যব, ময়দা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নিতের কিব্বে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "যব ও ময়দা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14075,7 +14505,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 2291.4,
    "protein": 101.2,
@@ -14118,7 +14548,10 @@
   "description": "Roasted barley dough balls served with spicy meat stew, a Tigray speciality.",
   "description_bn": "মসলাদার মাংসের স্টুর সঙ্গে পরিবেশিত ভাজা যবের আটার বল, তিগ্রায়ের বিশেষ খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "himbasha-ethiopia",
@@ -14156,10 +14589,10 @@
    "ব্রাউন সুগার"
   ],
   "steps_en": [
-   "Get Moida (Refined Flour), Yeast and Caster Sugar ready before you start.",
+   "Get Refined Flour, Yeast and Caster Sugar ready before you start.",
    "Heat Milk and Butter in a large pot over medium heat.",
    "Add Cardamom and Cinnamon and stir until fragrant.",
-   "Add Moida (Refined Flour), Yeast, Caster Sugar and Milk and stir to mix everything together.",
+   "Add Refined Flour, Yeast, Caster Sugar and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Butter, Almond and Brown Sugar near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -14178,7 +14611,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1348.2,
    "protein": 32.6,
@@ -14221,7 +14654,10 @@
   "description": "Sweet spiced round bread baked for Ethiopian celebrations and holidays.",
   "description_bn": "ইথিওপিয়ার উৎসব ও ছুটির দিনে বেক করা মিষ্টি মসলাদার গোল রুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "shimbra-wat",
@@ -14281,7 +14717,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 635.7,
    "protein": 10.7,
@@ -14324,7 +14760,10 @@
   "description": "Chickpea stew simmered in berbere with onion and garlic, served with injera.",
   "description_bn": "বেরবেরে মসলায় পেঁয়াজ ও রসুন দিয়ে রান্না করা ছোলার স্টু, ইনজেরার সঙ্গে পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "fosolia-alicha",
@@ -14384,7 +14823,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 679.7,
    "protein": 13.0,
@@ -14427,7 +14866,10 @@
   "description": "Mild golden green bean stew with ginger and garlic, the gentle version of fosolia.",
   "description_bn": "আদা ও রসুন দিয়ে হালকা সোনালি সবুজ শিমের স্টু, ফোসোলিয়ার মৃদু সংস্করণ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "quanta-wat",
@@ -14487,7 +14929,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1133.4,
    "protein": 62.5,
@@ -14530,7 +14972,10 @@
   "description": "Sun-dried beef stewed in rich berbere sauce, a traditional Ethiopian dish.",
   "description_bn": "রোদে শুকানো গরুর মাংস বেরবেরে ঝোলে রান্না করা ঐতিহ্যবাহী ইথিওপীয় খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "enkulal-wat",
@@ -14590,7 +15035,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 788.4,
    "protein": 23.5,
@@ -14633,7 +15078,10 @@
   "description": "Eggs simmered in spicy berbere sauce, served with injera.",
   "description_bn": "মসলাদার বেরবেরে ঝোলে রান্না করা ডিম, ইনজেরার সঙ্গে পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "timatim-selata",
@@ -14691,7 +15139,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 121.2,
    "protein": 4.9,
@@ -14733,7 +15181,10 @@
   "description": "Fresh Ethiopian tomato salad with onion, chilli and lemon.",
   "description_bn": "পেঁয়াজ, কাঁচা মরিচ ও লেবু দিয়ে তাজা ইথিওপীয় টমেটো সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "shiro-alicha",
@@ -14771,17 +15222,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Besan (Chickpea Flour), Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Niter Kibbeh in a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often.",
-   "Add Besan (Chickpea Flour) and Tomato and stir to mix everything together.",
+   "Add Chickpea Flour and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Mitmita, Injera and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেসন (ছোলার আটা), পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নিতের কিব্বে গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "বেসন (ছোলার আটা) ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14793,7 +15244,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1202.1,
    "protein": 43.7,
@@ -14836,7 +15287,10 @@
   "description": "Mild golden chickpea flour stew, a gentle version of shiro wat.",
   "description_bn": "হালকা সোনালি ছোলার আটার স্টু, শিরো ওয়াতের মৃদু সংস্করণ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "fendisha",
@@ -14870,17 +15324,17 @@
    "দুধ"
   ],
   "steps_en": [
-   "Wash and prepare Corn, Caster Sugar and Barley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Corn — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Milk in a large pot over medium heat.",
-   "Add Lobon Mota (Coarse Salt) and stir until fragrant.",
+   "Add Coarse Salt and stir until fragrant.",
    "Add Corn, Caster Sugar, Barley and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Peanuts (China Badam) and Milk near the end so they stay fresh.",
+   "Stir in Peanuts and Milk near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টা, ক্যাস্টার সুগার ও যব ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভুট্টা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও দুধ গরম করুন।",
    "মোটা লবণ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভুট্টা, ক্যাস্টার সুগার, যব ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14892,7 +15346,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1384.1,
    "protein": 41.2,
@@ -14933,7 +15387,10 @@
   "description": "Popped corn served with Ethiopian coffee, a beloved snack of the coffee ceremony.",
   "description_bn": "ইথিওপীয় কফির সঙ্গে পরিবেশিত পপকর্ন, কফি অনুষ্ঠানের প্রিয় নাশতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "ethiopian-avocado-salad",
@@ -14989,7 +15446,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 346.3,
    "protein": 7.2,
@@ -15031,7 +15488,10 @@
   "description": "Creamy avocado tossed with tomato, onion and lemon, a fresh Ethiopian salad.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবুর সঙ্গে মেশানো ক্রিমি অ্যাভোকাডো, তাজা ইথিওপীয় সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "tibs-be-shiro-ethiopia",
@@ -15067,17 +15527,17 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Besan (Chickpea Flour), Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
-   "Add Beef, Besan (Chickpea Flour) and Tomato and stir to mix everything together.",
+   "Add Beef, Chickpea Flour and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Injera and Green Chilli near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, বেসন (ছোলার আটা), টমেটো ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, টমেটো ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর মাংস, বেসন (ছোলার আটা) ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15089,7 +15549,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1441.5,
    "protein": 95.9,
@@ -15131,7 +15591,10 @@
   "description": "Beef tibs simmered with chickpea shiro, tomato and berbere.",
   "description_bn": "ছোলার শিরো, টমেটো ও বেরবেরে মশলায় রান্না গরুর মাংসের টিবস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "tibs-be-kik-ethiopia",
@@ -15189,7 +15652,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1384.5,
    "protein": 96.6,
@@ -15231,7 +15694,10 @@
   "description": "Beef tibs with yellow split peas, tomato and berbere.",
   "description_bn": "হলুদ মটর ডাল, টমেটো ও বেরবেরে মশলায় রান্না গরুর মাংসের টিবস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "tibs-be-misir-ethiopia",
@@ -15289,7 +15755,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1389.0,
    "protein": 99.2,
@@ -15331,7 +15797,10 @@
   "description": "Beef tibs with red lentils, tomato and berbere.",
   "description_bn": "লাল মসুর ডাল, টমেটো ও বেরবেরে মশলায় রান্না গরুর মাংসের টিবস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "doro-be-kik-ethiopia",
@@ -15389,7 +15858,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1365.5,
    "protein": 119.4,
@@ -15431,7 +15900,10 @@
   "description": "Chicken with yellow split peas, tomato and berbere.",
   "description_bn": "হলুদ মটর ডাল, টমেটো ও বেরবেরে মশলায় রান্না মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "doro-be-misir-ethiopia",
@@ -15489,7 +15961,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1370.0,
    "protein": 122.0,
@@ -15531,7 +16003,10 @@
   "description": "Chicken with red lentils, tomato and berbere.",
   "description_bn": "লাল মসুর ডাল, টমেটো ও বেরবেরে মশলায় রান্না মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "yebeg-be-kik-ethiopia",
@@ -15589,7 +16064,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1370.5,
    "protein": 82.2,
@@ -15631,7 +16106,10 @@
   "description": "Lamb with yellow split peas, tomato and berbere.",
   "description_bn": "হলুদ মটর ডাল, টমেটো ও বেরবেরে মশলায় রান্না ভেড়ার মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "asa-be-kik-ethiopia",
@@ -15689,7 +16167,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1142.5,
    "protein": 96.6,
@@ -15731,7 +16209,10 @@
   "description": "Fish with yellow split peas, tomato and berbere.",
   "description_bn": "হলুদ মটর ডাল, টমেটো ও বেরবেরে মশলায় রান্না মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "gomen-be-kik-ethiopia",
@@ -15789,7 +16270,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 916.5,
    "protein": 47.6,
@@ -15831,7 +16312,10 @@
   "description": "Collard greens with yellow split peas, tomato and berbere.",
   "description_bn": "হলুদ মটর ডাল, টমেটো ও বেরবেরে মশলায় রান্না কলার্ড শাক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "enkulal-be-kik-ethiopia",
@@ -15889,7 +16373,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1039.5,
    "protein": 57.6,
@@ -15931,7 +16415,10 @@
   "description": "Eggs with yellow split peas, tomato and berbere.",
   "description_bn": "হলুদ মটর ডাল, টমেটো ও বেরবেরে মশলায় রান্না ডিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "ayib-be-kik-ethiopia",
@@ -15989,7 +16476,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 984.5,
    "protein": 55.6,
@@ -16031,7 +16518,10 @@
   "description": "Ayib cheese with yellow split peas, tomato and berbere.",
   "description_bn": "হলুদ মটর ডাল, টমেটো ও বেরবেরে মশলায় রান্না আয়িব পনির।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "kita-firfir-ethiopia",
@@ -16071,17 +16561,17 @@
    "ইনজেরা"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Onion and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Niter Kibbeh in a large pot over medium heat.",
-   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Berbere and Lobon Mota (Coarse Salt) and stir until fragrant.",
-   "Add Moida (Refined Flour) and Water and stir to mix everything together.",
+   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Berbere and Coarse Salt and stir until fragrant.",
+   "Add Refined Flour and Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tomato, Lemon and Injera near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, পেঁয়াজ ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নিতের কিব্বে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে ও মোটা লবণ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16093,7 +16583,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1362.3,
    "protein": 31.2,
@@ -16137,7 +16627,10 @@
   "description": "Ethiopian torn kita flatbread soaked in spicy berbere stew with onion and spiced butter.",
   "description_bn": "পেঁয়াজ ও মসলাযুক্ত মাখন দিয়ে রান্না করা ঝাল বেরবেরে স্টুতে ভেজানো ছেঁড়া কিটা রুটির ইথিওপিয়ান পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "besso-porridge-ethiopia",
@@ -16191,7 +16684,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1093.9,
    "protein": 34.8,
@@ -16232,7 +16725,10 @@
   "description": "Ethiopian porridge of roasted barley flour cooked with milk, butter and sugar.",
   "description_bn": "দুধ, মাখন ও চিনি দিয়ে রান্না করা ভাজা বার্লি ময়দার ইথিওপিয়ান পোরিজ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "yebeg-be-misir-ethiopia",
@@ -16294,7 +16790,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1656.3,
    "protein": 85.3,
@@ -16338,7 +16834,10 @@
   "description": "Ethiopian lamb stewed with red lentils, onion and berbere in spiced butter.",
   "description_bn": "লাল মসুর ডাল, পেঁয়াজ ও বেরবেরে মসলায় মসলাযুক্ত মাখনে রান্না করা ইথিওপিয়ান খাসির মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "gomen-be-misir-ethiopia",
@@ -16398,7 +16897,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 922.2,
    "protein": 43.5,
@@ -16441,7 +16940,10 @@
   "description": "Ethiopian collard greens cooked with red lentils, onion, garlic and ginger.",
   "description_bn": "লাল মসুর ডাল, পেঁয়াজ, রসুন ও আদা দিয়ে রান্না করা ইথিওপিয়ান কলার্ড শাক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "asa-be-misir-ethiopia",
@@ -16503,7 +17005,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1195.5,
    "protein": 101.0,
@@ -16547,7 +17049,10 @@
   "description": "Ethiopian tilapia cooked with red lentils, tomato and berbere spice.",
   "description_bn": "লাল মসুর ডাল, টমেটো ও বেরবেরে মসলায় রান্না করা ইথিওপিয়ান তেলাপিয়া মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "kik-be-misir-ethiopia",
@@ -16587,10 +17092,10 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Split Peas (Yellow), Red Lentil Split, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Split Peas, Red Lentil Split, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Niter Kibbeh in a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
-   "Add Split Peas (Yellow), Red Lentil Split and Tomato and stir to mix everything together.",
+   "Add Split Peas, Red Lentil Split and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Niter Kibbeh, Injera and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -16609,7 +17114,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1681.8,
    "protein": 84.6,
@@ -16653,7 +17158,10 @@
   "description": "Ethiopian split peas and red lentils simmered with onion, garlic and berbere.",
   "description_bn": "পেঁয়াজ, রসুন ও বেরবেরে মসলায় ধীরে রান্না করা ইথিওপিয়ান ভাঙা মটর ও লাল মসুর ডাল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "misir-be-ayib-ethiopia",
@@ -16715,7 +17223,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1270.3,
    "protein": 58.7,
@@ -16759,7 +17267,10 @@
   "description": "Ethiopian red lentils served with fresh ayib cheese, onion and spiced butter.",
   "description_bn": "পেঁয়াজ ও মসলাযুক্ত মাখনের সঙ্গে তাজা আইব পনির দিয়ে পরিবেশন করা ইথিওপিয়ান লাল মসুর ডাল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "dinich-be-ayib-ethiopia",
@@ -16821,7 +17332,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 857.8,
    "protein": 24.8,
@@ -16865,7 +17376,10 @@
   "description": "Ethiopian potatoes cooked with onion, garlic and ginger, served with fresh ayib cheese.",
   "description_bn": "পেঁয়াজ, রসুন ও আদা দিয়ে রান্না করা ইথিওপিয়ান আলু, তাজা আইব পনিরের সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "doro-be-ayib-ethiopia",
@@ -16927,7 +17441,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1072.3,
    "protein": 83.8,
@@ -16971,7 +17485,10 @@
   "description": "Ethiopian chicken stewed with berbere and onion, served with fresh ayib cheese.",
   "description_bn": "বেরবেরে মসলা ও পেঁয়াজ দিয়ে রান্না করা ইথিওপিয়ান মুরগি, তাজা আইব পনিরের সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  },
  {
   "id": "fosolia-be-misir-ethiopia",
@@ -17033,7 +17550,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1216.8,
    "protein": 50.4,
@@ -17077,6 +17594,9 @@
   "description": "Ethiopian green beans simmered with red lentils, tomato and berbere spice.",
   "description_bn": "লাল মসুর ডাল, টমেটো ও বেরবেরে মসলায় ধীরে রান্না করা ইথিওপিয়ান সবুজ শিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ethiopia"
+  ]
  }
 ]
