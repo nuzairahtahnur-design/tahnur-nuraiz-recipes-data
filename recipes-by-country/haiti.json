@@ -108,7 +108,11 @@
    "avocado"
   ],
   "description": "Salad Konkonm — Haitian cucumber salad with tomato, lime and onion.",
-  "description_bn": "সালাদ কনকনম — টমেটো, লেবু ও পেঁয়াজ দিয়ে তৈরি হাইতির শসার সালাদ।"
+  "description_bn": "সালাদ কনকনম — টমেটো, লেবু ও পেঁয়াজ দিয়ে তৈরি হাইতির শসার সালাদ।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "salad-kawot-haiti",
@@ -219,7 +223,11 @@
    "tomato"
   ],
   "description": "Salad Kawot — Haitian carrot salad with lime, onion and herbs.",
-  "description_bn": "সালাদ কাওত — লেবু, পেঁয়াজ ও ভেষজ দিয়ে তৈরি হাইতির গাজরের সালাদ।"
+  "description_bn": "সালাদ কাওত — লেবু, পেঁয়াজ ও ভেষজ দিয়ে তৈরি হাইতির গাজরের সালাদ।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "legim-ak-vyann-haiti",
@@ -339,7 +347,11 @@
    "lime"
   ],
   "description": "Legim ak Vyann — Haitian vegetable stew with beef, eggplant and cabbage.",
-  "description_bn": "লেগিম আক ভিয়ান — গরুর মাংস, বেগুন ও বাঁধাকপি দিয়ে তৈরি হাইতির সবজির স্ট্যু।"
+  "description_bn": "লেগিম আক ভিয়ান — গরুর মাংস, বেগুন ও বাঁধাকপি দিয়ে তৈরি হাইতির সবজির স্ট্যু।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kabrit-ak-sos-pwa-haiti",
@@ -459,7 +471,11 @@
    "lime"
   ],
   "description": "Kabrit ak Sos Pwa — Haitian goat with bean sauce, tomato and thyme.",
-  "description_bn": "কাব্রিত আক সস পোয়া — শিমের সস, টমেটো ও থাইম দিয়ে তৈরি হাইতির ছাগলের মাংস।"
+  "description_bn": "কাব্রিত আক সস পোয়া — শিমের সস, টমেটো ও থাইম দিয়ে তৈরি হাইতির ছাগলের মাংস।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pwason-ak-sos-pwa-haiti",
@@ -579,7 +595,11 @@
    "lime"
   ],
   "description": "Pwason ak Sos Pwa — Haitian fish with bean sauce, tomato and thyme.",
-  "description_bn": "পোয়াসোঁ আক সস পোয়া — শিমের সস, টমেটো ও থাইম দিয়ে তৈরি হাইতির মাছ।"
+  "description_bn": "পোয়াসোঁ আক সস পোয়া — শিমের সস, টমেটো ও থাইম দিয়ে তৈরি হাইতির মাছ।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poul-ak-sos-pwa-haiti",
@@ -699,7 +719,11 @@
    "lime"
   ],
   "description": "Poul ak Sos Pwa — Haitian chicken with bean sauce, tomato and thyme.",
-  "description_bn": "পুল আক সস পোয়া — শিমের সস, টমেটো ও থাইম দিয়ে তৈরি হাইতির মুরগি।"
+  "description_bn": "পুল আক সস পোয়া — শিমের সস, টমেটো ও থাইম দিয়ে তৈরি হাইতির মুরগি।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "diri-ak-bannann-haiti",
@@ -815,7 +839,11 @@
    "lime"
   ],
   "description": "Diri ak Bannann — Haitian rice with plantain, tomato and thyme.",
-  "description_bn": "দিরি আক বান্নান — প্ল্যান্টেইন, টমেটো ও থাইম দিয়ে তৈরি হাইতির ভাত।"
+  "description_bn": "দিরি আক বান্নান — প্ল্যান্টেইন, টমেটো ও থাইম দিয়ে তৈরি হাইতির ভাত।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "diri-ak-zaboka-haiti",
@@ -931,7 +959,11 @@
    "cucumber"
   ],
   "description": "Diri ak Zaboka — Haitian rice with avocado, tomato and lime.",
-  "description_bn": "দিরি আক জাবোকা — অ্যাভোকাডো, টমেটো ও লেবু দিয়ে তৈরি হাইতির ভাত।"
+  "description_bn": "দিরি আক জাবোকা — অ্যাভোকাডো, টমেটো ও লেবু দিয়ে তৈরি হাইতির ভাত।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soup-vyann-haiti",
@@ -1049,7 +1081,11 @@
    "dhonepata"
   ],
   "description": "Soup Vyann — Haitian meat soup with potato, carrot and thyme.",
-  "description_bn": "সুপ ভিয়ান — আলু, গাজর ও থাইম দিয়ে তৈরি হাইতির মাংসের স্যুপ।"
+  "description_bn": "সুপ ভিয়ান — আলু, গাজর ও থাইম দিয়ে তৈরি হাইতির মাংসের স্যুপ।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soup-pwa-haiti",
@@ -1167,7 +1203,11 @@
    "coconut-milk"
   ],
   "description": "Soup Pwa — Haitian bean soup with onion, tomato and thyme.",
-  "description_bn": "সুপ পোয়া — পেঁয়াজ, টমেটো ও থাইম দিয়ে তৈরি হাইতির শিমের স্যুপ।"
+  "description_bn": "সুপ পোয়া — পেঁয়াজ, টমেটো ও থাইম দিয়ে তৈরি হাইতির শিমের স্যুপ।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "salad-avoka",
@@ -1278,7 +1318,11 @@
    "roshun"
   ],
   "description": "Salad Avoka — Haitian avocado salad with onion, tomato and lemon.",
-  "description_bn": "সালাদ আভোকা — পেঁয়াজ, টমেটো ও লেবু দিয়ে তৈরি হাইতির অ্যাভোকাডোর সালাদ।"
+  "description_bn": "সালাদ আভোকা — পেঁয়াজ, টমেটো ও লেবু দিয়ে তৈরি হাইতির অ্যাভোকাডোর সালাদ।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mayi-moulen-ak-pwason",
@@ -1393,7 +1437,11 @@
    "capsicum"
   ],
   "description": "Mayi Moulen ak Pwason — Haitian cornmeal served with fish in tomato sauce.",
-  "description_bn": "মাই মুলেন আক পোয়াসোঁ — টমেটোর সসে মাছের সঙ্গে পরিবেশিত হাইতির ভুট্টার আটার খাবার।"
+  "description_bn": "মাই মুলেন আক পোয়াসোঁ — টমেটোর সসে মাছের সঙ্গে পরিবেশিত হাইতির ভুট্টার আটার খাবার।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "diri-ak-vyann",
@@ -1513,7 +1561,11 @@
    "gajor"
   ],
   "description": "Diri ak Vyann — Haitian rice cooked with beef, tomato and pepper.",
-  "description_bn": "দিরি আক ভিয়ান — গরুর মাংস, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা হাইতির ভাত।"
+  "description_bn": "দিরি আক ভিয়ান — গরুর মাংস, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা হাইতির ভাত।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "diri-ak-poul",
@@ -1633,7 +1685,11 @@
    "gajor"
   ],
   "description": "Diri ak Poul — Haitian rice cooked with chicken, tomato and pepper.",
-  "description_bn": "দিরি আক পুল — মুরগি, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা হাইতির ভাত।"
+  "description_bn": "দিরি আক পুল — মুরগি, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা হাইতির ভাত।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "diri-ak-pwason",
@@ -1753,7 +1809,11 @@
    "gajor"
   ],
   "description": "Diri ak Pwason — Haitian rice cooked with fish, tomato and pepper.",
-  "description_bn": "দিরি আক পোয়াসোঁ — মাছ, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা হাইতির ভাত।"
+  "description_bn": "দিরি আক পোয়াসোঁ — মাছ, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা হাইতির ভাত।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "crevettes-creoles-haiti",
@@ -1869,7 +1929,11 @@
    "gajor"
   ],
   "description": "Crevettes Créoles — Haitian Creole shrimp stewed with tomato, pepper and onion.",
-  "description_bn": "ক্রেভেত ক্রেয়োল — টমেটো, ক্যাপসিকাম ও পেঁয়াজ দিয়ে রান্না করা হাইতির ক্রেয়োল চিংড়ি।"
+  "description_bn": "ক্রেভেত ক্রেয়োল — টমেটো, ক্যাপসিকাম ও পেঁয়াজ দিয়ে রান্না করা হাইতির ক্রেয়োল চিংড়ি।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lambi-creole-haiti",
@@ -1985,7 +2049,11 @@
    "gajor"
   ],
   "description": "Lambi Créole — Haitian Creole conch stewed with tomato, pepper and onion.",
-  "description_bn": "লাম্বি ক্রেয়োল — টমেটো, ক্যাপসিকাম ও পেঁয়াজ দিয়ে রান্না করা হাইতির ক্রেয়োল শঙ্খ।"
+  "description_bn": "লাম্বি ক্রেয়োল — টমেটো, ক্যাপসিকাম ও পেঁয়াজ দিয়ে রান্না করা হাইতির ক্রেয়োল শঙ্খ।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poisson-creole-haiti",
@@ -2101,7 +2169,11 @@
    "gajor"
   ],
   "description": "Poisson Créole — Haitian Creole fish stewed with tomato, pepper and onion.",
-  "description_bn": "পোয়াসোঁ ক্রেয়োল — টমেটো, ক্যাপসিকাম ও পেঁয়াজ দিয়ে রান্না করা হাইতির ক্রেয়োল মাছ।"
+  "description_bn": "পোয়াসোঁ ক্রেয়োল — টমেটো, ক্যাপসিকাম ও পেঁয়াজ দিয়ে রান্না করা হাইতির ক্রেয়োল মাছ।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "boeuf-creole-haiti",
@@ -2217,7 +2289,11 @@
    "gajor"
   ],
   "description": "Bœuf Créole — Haitian Creole beef stewed with tomato, pepper and onion.",
-  "description_bn": "বোফ ক্রেয়োল — টমেটো, ক্যাপসিকাম ও পেঁয়াজ দিয়ে রান্না করা হাইতির ক্রেয়োল গরুর মাংস।"
+  "description_bn": "বোফ ক্রেয়োল — টমেটো, ক্যাপসিকাম ও পেঁয়াজ দিয়ে রান্না করা হাইতির ক্রেয়োল গরুর মাংস।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poulet-creole-haiti",
@@ -2333,7 +2409,11 @@
    "gajor"
   ],
   "description": "Poulet Créole — Haitian Creole chicken stewed with tomato, pepper and onion.",
-  "description_bn": "পুলে ক্রেয়োল — টমেটো, ক্যাপসিকাম ও পেঁয়াজ দিয়ে রান্না করা হাইতির ক্রেয়োল মুরগি।"
+  "description_bn": "পুলে ক্রেয়োল — টমেটো, ক্যাপসিকাম ও পেঁয়াজ দিয়ে রান্না করা হাইতির ক্রেয়োল মুরগি।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kabrit-nan-sos-haiti",
@@ -2365,20 +2445,20 @@
    "Water - 400 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ছাগলের মাংস - 500 g",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "আদা - ২ চা চামচ (10 g)",
-   "থাইম - ১/২ চা চামচ (2 g)",
-   "স্কচ বনেট - ১টি (প্রায় 5 g)",
-   "ক্যাপসিকাম - 150 g",
+   "ছাগলের মাংস - 500 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "আদা - ২ চা চামচ (10 গ্রাম)",
+   "থাইম - ১/২ চা চামচ (2 গ্রাম)",
+   "স্কচ বনেট - ১টি (প্রায় 5 গ্রাম)",
+   "ক্যাপসিকাম - 150 গ্রাম",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "কাগজি লেবু - ১টি (প্রায় 50 g) (ঐচ্ছিক)",
-   "ঢেঁড়স - 200 g (ঐচ্ছিক)",
-   "পানি - 400 ml (প্রয়োজনমতো)"
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "কাগজি লেবু - ১টি (প্রায় 50 গ্রাম) (ঐচ্ছিক)",
+   "ঢেঁড়স - 200 গ্রাম (ঐচ্ছিক)",
+   "পানি - 400 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the 500 g of goat meat into even pieces about 5 cm across if it is not already cut, rinse briefly and pat completely dry. Dry meat browns properly, while wet meat steams and stays pale. Wash your hands well after touching raw meat.",
@@ -2454,7 +2534,11 @@
    "okra"
   ],
   "description": "Kabrit nan sos — goat meat braised in a rich tomato sauce with onion, garlic, ginger, thyme and scotch bonnet, served with rice.",
-  "description_bn": "কাবরি নান সস — ছাগলের মাংস পেঁয়াজ, রসুন, আদা, থাইম ও স্কচ বনেট দিয়ে ঘন টমেটোর ঝোলে রান্না করা হয়, ভাতের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "কাবরি নান সস — ছাগলের মাংস পেঁয়াজ, রসুন, আদা, থাইম ও স্কচ বনেট দিয়ে ঘন টমেটোর ঝোলে রান্না করা হয়, ভাতের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dous-let-haiti",
@@ -2483,15 +2567,15 @@
   ],
   "ingredients_bn": [
    "দুধ - ১ লিটার",
-   "চিনি - 150 g",
-   "কনডেন্সড মিল্ক - 100 g",
-   "কাগজি লেবু - ১টি (প্রায় 50 g)",
-   "দারুচিনি - ১/২ চা চামচ (2 g)",
-   "জায়ফল - ১/৪ চা চামচ (1 g)",
-   "মাখন - ১ টেবিল চামচ (15 g)",
-   "নারকেলের দুধ - 200 ml (ঐচ্ছিক)",
-   "এলাচ - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
-   "আদা - ২ চা চামচ (10 g) (ঐচ্ছিক)"
+   "চিনি - 150 গ্রাম",
+   "কনডেন্সড মিল্ক - 100 গ্রাম",
+   "কাগজি লেবু - ১টি (প্রায় 50 গ্রাম)",
+   "দারুচিনি - ১/২ চা চামচ (2 গ্রাম)",
+   "জায়ফল - ১/৪ চা চামচ (1 গ্রাম)",
+   "মাখন - ১ টেবিল চামচ (15 গ্রাম)",
+   "নারকেলের দুধ - 200 মিলি (ঐচ্ছিক)",
+   "এলাচ - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "আদা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Lightly grease a shallow square tray or dish about 20 cm across with the butter, so the fudge lifts out cleanly later. Set it aside where you can reach it quickly.",
@@ -2568,7 +2652,11 @@
    "ada"
   ],
   "description": "Dous lèt — milk and sugar cooked down slowly with lime, cinnamon and nutmeg into a soft, sweet Haitian milk fudge.",
-  "description_bn": "দুস লেত — দুধ ও চিনি লেবু, দারচিনি ও জায়ফলের সঙ্গে ধীরে ধীরে জ্বাল দিয়ে নরম মিষ্টি দুধের বরফি বানানো হয়।"
+  "description_bn": "দুস লেত — দুধ ও চিনি লেবু, দারচিনি ও জায়ফলের সঙ্গে ধীরে ধীরে জ্বাল দিয়ে নরম মিষ্টি দুধের বরফি বানানো হয়।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chokola-ayisyen-haiti",
@@ -2595,15 +2683,15 @@
    "Coconut Milk - 200 ml (optional)"
   ],
   "ingredients_bn": [
-   "কোকো পাউডার - 30 g",
-   "দুধ - 500 ml",
-   "চিনি - 60 g",
-   "দারুচিনি - ১/২ চা চামচ (2 g)",
-   "জায়ফল - ১/৪ চা চামচ (1 g)",
-   "আদা - ২ চা চামচ (10 g)",
-   "এলাচ - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
-   "লবঙ্গ - ১/৪ চা চামচ (1 g) (ঐচ্ছিক)",
-   "নারকেলের দুধ - 200 ml (ঐচ্ছিক)"
+   "কোকো পাউডার - 30 গ্রাম",
+   "দুধ - 500 মিলি",
+   "চিনি - 60 গ্রাম",
+   "দারুচিনি - ১/২ চা চামচ (2 গ্রাম)",
+   "জায়ফল - ১/৪ চা চামচ (1 গ্রাম)",
+   "আদা - ২ চা চামচ (10 গ্রাম)",
+   "এলাচ - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "লবঙ্গ - ১/৪ চা চামচ (1 গ্রাম) (ঐচ্ছিক)",
+   "নারকেলের দুধ - 200 মিলি (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Peel and finely grate the ginger, and measure the cocoa powder, sugar, cinnamon, nutmeg and the optional cardamom and cloves into a small bowl. Having everything measured before you start means the milk will not boil over while you search for spices.",
@@ -2677,7 +2765,11 @@
    "coconut-milk"
   ],
   "description": "Chokola ayisyen — thick Haitian hot chocolate made with cocoa, milk and sugar, spiced with cinnamon, nutmeg and ginger.",
-  "description_bn": "চোকোলা আইসিয়েন — কোকো, দুধ ও চিনি দিয়ে তৈরি ঘন হাইতিয়ান হট চকলেট, দারচিনি, জায়ফল ও আদার মশলায় সুগন্ধযুক্ত।"
+  "description_bn": "চোকোলা আইসিয়েন — কোকো, দুধ ও চিনি দিয়ে তৈরি ঘন হাইতিয়ান হট চকলেট, দারচিনি, জায়ফল ও আদার মশলায় সুগন্ধযুক্ত।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tablette-kokoye-haiti",
@@ -2703,14 +2795,14 @@
    "Molasses - 1 tablespoon (15 g) (optional)"
   ],
   "ingredients_bn": [
-   "নারকেল - 200 g",
-   "চিনি - 150 g",
-   "আদা - ২ চা চামচ (10 g)",
-   "জায়ফল - ১/৪ চা চামচ (1 g)",
-   "কাগজি লেবু - ১টি (প্রায় 50 g)",
-   "পানি - 100 ml",
-   "দারুচিনি - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
-   "মোলাসেস (চিটাগুড়) - ১ টেবিল চামচ (15 g) (ঐচ্ছিক)"
+   "নারকেল - 200 গ্রাম",
+   "চিনি - 150 গ্রাম",
+   "আদা - ২ চা চামচ (10 গ্রাম)",
+   "জায়ফল - ১/৪ চা চামচ (1 গ্রাম)",
+   "কাগজি লেবু - ১টি (প্রায় 50 গ্রাম)",
+   "পানি - 100 মিলি",
+   "দারুচিনি - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "মোলাসেস (চিটাগুড়) - ১ টেবিল চামচ (15 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Crack a fresh coconut and drain out the water, then prise the white flesh away from the shell with a knife. Grate the flesh on the coarse side of a box grater until you have 200 g of fluffy grated coconut.",
@@ -2785,7 +2877,11 @@
    "molasses"
   ],
   "description": "Tablette kokoye — grated coconut cooked with sugar, ginger and nutmeg into a crisp, sweet brittle, a classic Haitian market candy.",
-  "description_bn": "তাবলেত কোকোয়ে — কোরানো নারকেল চিনি, আদা ও জায়ফলের সঙ্গে রান্না করে মুচমুচে মিষ্টি বরফি বানানো হয়, হাইতির বাজারের একটি জনপ্রিয় মিষ্টি।"
+  "description_bn": "তাবলেত কোকোয়ে — কোরানো নারকেল চিনি, আদা ও জায়ফলের সঙ্গে রান্না করে মুচমুচে মিষ্টি বরফি বানানো হয়, হাইতির বাজারের একটি জনপ্রিয় মিষ্টি।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bonbon-siwo-haiti",
@@ -2815,18 +2911,18 @@
    "Cardamom - 1/2 teaspoon (2 g) (optional)"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
-   "মোলাসেস (চিটাগুড়) - 100 g",
-   "আদা - ২ চা চামচ (10 g)",
-   "দারুচিনি - ১/২ চা চামচ (2 g)",
-   "জায়ফল - ১/৪ চা চামচ (1 g)",
-   "চিনি - 50 g",
-   "ডিম - 100 g (২টি ডিম)",
+   "ময়দা - 300 গ্রাম",
+   "মোলাসেস (চিটাগুড়) - 100 গ্রাম",
+   "আদা - ২ চা চামচ (10 গ্রাম)",
+   "দারুচিনি - ১/২ চা চামচ (2 গ্রাম)",
+   "জায়ফল - ১/৪ চা চামচ (1 গ্রাম)",
+   "চিনি - 50 গ্রাম",
+   "ডিম - 100 গ্রাম (২টি ডিম)",
    "মাখন - ৩ টেবিল চামচ",
-   "বেকিং সোডা - ১ চা চামচ (5 g)",
-   "দুধ - 100 ml",
-   "লবঙ্গ - ১/৪ চা চামচ (1 g) (ঐচ্ছিক)",
-   "এলাচ - ১/২ চা চামচ (2 g) (ঐচ্ছিক)"
+   "বেকিং সোডা - ১ চা চামচ (5 গ্রাম)",
+   "দুধ - 100 মিলি",
+   "লবঙ্গ - ১/৪ চা চামচ (1 গ্রাম) (ঐচ্ছিক)",
+   "এলাচ - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Heat the oven to 180°C (about 350°F). Grease a loaf tin or a round cake tin about 20 cm across with butter and line the bottom with baking paper so the cake comes out cleanly.",
@@ -2902,7 +2998,11 @@
    "elach"
   ],
   "description": "Bonbon siwo — a dark, moist Haitian gingerbread cake sweetened with molasses syrup and warmed with ginger, cinnamon and nutmeg.",
-  "description_bn": "বনবন সিরো — গুড়ের সিরায় মিষ্টি করা গাঢ়, নরম একটি হাইতিয়ান আদা-কেক, আদা, দারচিনি ও জায়ফলের উষ্ণ স্বাদযুক্ত।"
+  "description_bn": "বনবন সিরো — গুড়ের সিরায় মিষ্টি করা গাঢ়, নরম একটি হাইতিয়ান আদা-কেক, আদা, দারচিনি ও জায়ফলের উষ্ণ স্বাদযুক্ত।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "diri-ak-pwa-kongo-haiti",
@@ -2934,20 +3034,20 @@
    "Water - 600 ml (as needed)"
   ],
   "ingredients_bn": [
-   "বাসমতি চাল (সাধারণ) - 300 g",
-   "কবুতরের ডাল - 300 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "আদা - ২ চা চামচ (10 g)",
-   "থাইম - ১/২ চা চামচ (2 g)",
-   "ক্যাপসিকাম - 150 g",
-   "স্কচ বনেট - ১টি (প্রায় 5 g)",
+   "বাসমতি চাল (সাধারণ) - 300 গ্রাম",
+   "কবুতরের ডাল - 300 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "আদা - ২ চা চামচ (10 গ্রাম)",
+   "থাইম - ১/২ চা চামচ (2 গ্রাম)",
+   "ক্যাপসিকাম - 150 গ্রাম",
+   "স্কচ বনেট - ১টি (প্রায় 5 গ্রাম)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "নারকেলের দুধ - 200 ml (ঐচ্ছিক)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "টমেটো - 200 g (ঐচ্ছিক)",
-   "পানি - 600 ml (প্রয়োজনমতো)"
+   "নারকেলের দুধ - 200 মিলি (ঐচ্ছিক)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "টমেটো - 200 গ্রাম (ঐচ্ছিক)",
+   "পানি - 600 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the 300 g of basmati rice under cold running water, swirling with your hand, and drain. Repeat 3 times until the water runs mostly clear, then soak the rice in cold water for 20 minutes so the grains cook up long and separate.",
@@ -3023,7 +3123,11 @@
    "tomato"
   ],
   "description": "Diri ak pwa kongo — rice cooked with Congo peas, onion, garlic, ginger and thyme, a fragrant Haitian rice dish served with meat or fish.",
-  "description_bn": "দিরি আক পোয়া কঙ্গো — কঙ্গো মটর, পেঁয়াজ, রসুন, আদা ও থাইম দিয়ে রান্না করা সুগন্ধি ভাত, মাংস বা মাছের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "দিরি আক পোয়া কঙ্গো — কঙ্গো মটর, পেঁয়াজ, রসুন, আদা ও থাইম দিয়ে রান্না করা সুগন্ধি ভাত, মাংস বা মাছের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pwason-fri-haiti",
@@ -3054,19 +3158,19 @@
    "Vinegar - 1 tablespoon (10 g) (optional)"
   ],
   "ingredients_bn": [
-   "স্ন্যাপার মাছ - 500 g",
-   "কাগজি লেবু - ১টি (প্রায় 50 g)",
-   "রসুন - ২ চা চামচ (10 g)",
-   "আদা - ২ চা চামচ (10 g)",
-   "স্কচ বনেট - ১টি (প্রায় 5 g)",
-   "পেঁয়াজ - 200 g",
-   "ধনেপাতা - ২ চা চামচ (10 g)",
-   "ময়দা - 100 g",
-   "রান্নার তেল - 500 ml (ভাজার জন্য)",
+   "স্ন্যাপার মাছ - 500 গ্রাম",
+   "কাগজি লেবু - ১টি (প্রায় 50 গ্রাম)",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "আদা - ২ চা চামচ (10 গ্রাম)",
+   "স্কচ বনেট - ১টি (প্রায় 5 গ্রাম)",
+   "পেঁয়াজ - 200 গ্রাম",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম)",
+   "ময়দা - 100 গ্রাম",
+   "রান্নার তেল - 500 মিলি (ভাজার জন্য)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "টমেটো - 200 g (ঐচ্ছিক)",
-   "ক্যাপসিকাম - 150 g (ঐচ্ছিক)",
-   "ভিনেগার - ১ টেবিল চামচ (10 g) (ঐচ্ছিক)"
+   "টমেটো - 200 গ্রাম (ঐচ্ছিক)",
+   "ক্যাপসিকাম - 150 গ্রাম (ঐচ্ছিক)",
+   "ভিনেগার - ১ টেবিল চামচ (10 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Ask the fish seller to clean and scale the 500 g of snapper, leaving it whole, and to score 3 shallow diagonal cuts on each side. Rinse the fish under cold water and pat it completely dry with paper towel, because a dry fish fries crisp instead of steaming.",
@@ -3142,7 +3246,11 @@
    "vinegar"
   ],
   "description": "Pwason fri — whole fish rubbed with lime, garlic, ginger and scotch bonnet, dusted with flour and fried crisp, a Haitian seaside classic.",
-  "description_bn": "পোয়াসন ফ্রি — আস্ত মাছে লেবু, রসুন, আদা ও স্কচ বনেট মাখিয়ে ময়দা ছড়িয়ে মুচমুচে করে ভাজা হয়, হাইতির সমুদ্রতীরের একটি জনপ্রিয় খাবার।"
+  "description_bn": "পোয়াসন ফ্রি — আস্ত মাছে লেবু, রসুন, আদা ও স্কচ বনেট মাখিয়ে ময়দা ছড়িয়ে মুচমুচে করে ভাজা হয়, হাইতির সমুদ্রতীরের একটি জনপ্রিয় খাবার।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soup-pye-bef-haiti",
@@ -3174,19 +3282,19 @@
    "Water - 1.5 litres (as needed)"
   ],
   "ingredients_bn": [
-   "গরুর মাংস (গরুর পায়া) - 500 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "আদা - ২ চা চামচ (10 g)",
-   "গাজর - 200 g",
-   "ঢেঁড়স - 200 g",
-   "থাইম - ১/২ চা চামচ (2 g)",
-   "স্কচ বনেট - ১টি (প্রায় 5 g)",
-   "ধনেপাতা - ২ চা চামচ (10 g)",
+   "গরুর মাংস (গরুর পায়া) - 500 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "আদা - ২ চা চামচ (10 গ্রাম)",
+   "গাজর - 200 গ্রাম",
+   "ঢেঁড়স - 200 গ্রাম",
+   "থাইম - ১/২ চা চামচ (2 গ্রাম)",
+   "স্কচ বনেট - ১টি (প্রায় 5 গ্রাম)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "প্লান্টেন - 150 g (ঐচ্ছিক)",
-   "কাগজি লেবু - ১টি (প্রায় 50 g) (ঐচ্ছিক)",
-   "টমেটো - 200 g (ঐচ্ছিক)",
+   "প্লান্টেন - 150 গ্রাম (ঐচ্ছিক)",
+   "কাগজি লেবু - ১টি (প্রায় 50 গ্রাম) (ঐচ্ছিক)",
+   "টমেটো - 200 গ্রাম (ঐচ্ছিক)",
    "পানি - ১.৫ লিটার (প্রয়োজনমতো)"
   ],
   "steps_en": [
@@ -3263,7 +3371,11 @@
    "tomato"
   ],
   "description": "Soup pye bèf — cow foot simmered for hours with onion, garlic, ginger, carrot and okra into a thick, rich Haitian soup.",
-  "description_bn": "সুপ পিয়ে বেফ — গরুর পায়া পেঁয়াজ, রসুন, আদা, গাজর ও ঢেঁড়স দিয়ে ঘণ্টার পর ঘণ্টা সেদ্ধ করে ঘন ও স্বাদে ভরপুর হাইতিয়ান সুপ বানানো হয়।"
+  "description_bn": "সুপ পিয়ে বেফ — গরুর পায়া পেঁয়াজ, রসুন, আদা, গাজর ও ঢেঁড়স দিয়ে ঘণ্টার পর ঘণ্টা সেদ্ধ করে ঘন ও স্বাদে ভরপুর হাইতিয়ান সুপ বানানো হয়।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pwa-kongo-haiti",
@@ -3294,19 +3406,19 @@
    "Water - 300 ml (as needed)"
   ],
   "ingredients_bn": [
-   "কবুতরের ডাল - 400 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "আদা - ২ চা চামচ (10 g)",
-   "টমেটো - 200 g",
-   "থাইম - ১/২ চা চামচ (2 g)",
-   "স্কচ বনেট - ১টি (প্রায় 5 g)",
-   "ক্যাপসিকাম - 150 g",
+   "কবুতরের ডাল - 400 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "আদা - ২ চা চামচ (10 গ্রাম)",
+   "টমেটো - 200 গ্রাম",
+   "থাইম - ১/২ চা চামচ (2 গ্রাম)",
+   "স্কচ বনেট - ১টি (প্রায় 5 গ্রাম)",
+   "ক্যাপসিকাম - 150 গ্রাম",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "নারকেলের দুধ - 200 ml (ঐচ্ছিক)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "পানি - 300 ml (প্রয়োজনমতো)"
+   "নারকেলের দুধ - 200 মিলি (ঐচ্ছিক)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "পানি - 300 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "If you are starting from dried pigeon peas, soak 200 g overnight, then boil them in fresh water for 40 to 45 minutes until tender and drain. This recipe uses 400 g of cooked peas, so tinned peas are a quick substitute: drain and rinse them well.",
@@ -3381,7 +3493,11 @@
    "dhonepata"
   ],
   "description": "Pwa kongo — Congo peas stewed with onion, garlic, ginger, tomato and thyme until soft and savoury, a hearty Haitian bean dish.",
-  "description_bn": "পোয়া কঙ্গো — কঙ্গো মটর পেঁয়াজ, রসুন, আদা, টমেটো ও থাইম দিয়ে নরম ও সুস্বাদু করে রান্না করা হয়, হাইতির একটি পেট-ভরা ডালের খাবার।"
+  "description_bn": "পোয়া কঙ্গো — কঙ্গো মটর পেঁয়াজ, রসুন, আদা, টমেটো ও থাইম দিয়ে নরম ও সুস্বাদু করে রান্না করা হয়, হাইতির একটি পেট-ভরা ডালের খাবার।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chiktay-haiti",
@@ -3413,19 +3529,19 @@
    "Water - 1 litre (as needed)"
   ],
   "ingredients_bn": [
-   "লবণ দেওয়া কড মাছ - 400 g",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g",
-   "স্কচ বনেট - ১টি (প্রায় 5 g)",
-   "কাগজি লেবু - ১টি (প্রায় 50 g)",
-   "রসুন - ২ চা চামচ (10 g)",
-   "আদা - ২ চা চামচ (10 g)",
-   "ধনেপাতা - ২ চা চামচ (10 g)",
+   "লবণ দেওয়া কড মাছ - 400 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "স্কচ বনেট - ১টি (প্রায় 5 গ্রাম)",
+   "কাগজি লেবু - ১টি (প্রায় 50 গ্রাম)",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "আদা - ২ চা চামচ (10 গ্রাম)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১/২ চা চামচ (স্বাদমতো)",
-   "ক্যাপসিকাম - 150 g (ঐচ্ছিক)",
-   "ভিনেগার - ১ টেবিল চামচ (10 g) (ঐচ্ছিক)",
-   "পার্সলে - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "ক্যাপসিকাম - 150 গ্রাম (ঐচ্ছিক)",
+   "ভিনেগার - ১ টেবিল চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "পানি - ১ লিটার (প্রয়োজনমতো)"
   ],
   "steps_en": [
@@ -3505,7 +3621,11 @@
    "parsley"
   ],
   "description": "Chiktay — salted cod shredded and tossed with onion, tomato, scotch bonnet, lime and herbs, a spicy Haitian spread eaten with bread or plantain.",
-  "description_bn": "চিকতায় — লবণ দেওয়া কড মাছ ছিঁড়ে পেঁয়াজ, টমেটো, স্কচ বনেট, লেবু ও ভেষজের সঙ্গে মেশানো হয়, রুটি বা কলা দিয়ে খাওয়ার একটি ঝাল হাইতিয়ান স্প্রেড।"
+  "description_bn": "চিকতায় — লবণ দেওয়া কড মাছ ছিঁড়ে পেঁয়াজ, টমেটো, স্কচ বনেট, লেবু ও ভেষজের সঙ্গে মেশানো হয়, রুটি বা কলা দিয়ে খাওয়ার একটি ঝাল হাইতিয়ান স্প্রেড।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "manba-haiti",
@@ -3608,7 +3728,11 @@
    "piyaj"
   ],
   "description": "Manba — Haitian spicy peanut butter blended with hot pepper, garlic and lime, spread on bread or served with plantain.",
-  "description_bn": "মানবা — ঝাল মরিচ, রসুন ও লেবু দিয়ে মেশানো হাইতির ঝাল বাদামের মাখন, রুটি বা কলার সঙ্গে খাওয়া হয়।"
+  "description_bn": "মানবা — ঝাল মরিচ, রসুন ও লেবু দিয়ে মেশানো হাইতির ঝাল বাদামের মাখন, রুটি বা কলার সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "salad-betrav-haiti",
@@ -3719,7 +3843,11 @@
    "mustard"
   ],
   "description": "Salad betrav — Haitian beet, potato and carrot salad dressed with lime and olive oil, served at festive meals.",
-  "description_bn": "সালাদ বেত্রাভ — লেবু ও জলপাই তেলে মেশানো হাইতির বিট, আলু ও গাজরের সালাদ, উৎসবের খাবারে পরিবেশন করা হয়।"
+  "description_bn": "সালাদ বেত্রাভ — লেবু ও জলপাই তেলে মেশানো হাইতির বিট, আলু ও গাজরের সালাদ, উৎসবের খাবারে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pen-mayi-haiti",
@@ -3830,7 +3958,11 @@
    "daruchini"
   ],
   "description": "Pen mayi — moist Haitian cornbread made with coconut milk and nutmeg, eaten with coffee or as a snack.",
-  "description_bn": "পেন মাই — নারকেলের দুধ ও জায়ফল দিয়ে তৈরি নরম হাইতির ভুট্টার রুটি, নাশতা হিসেবে খাওয়া হয়।"
+  "description_bn": "পেন মাই — নারকেলের দুধ ও জায়ফল দিয়ে তৈরি নরম হাইতির ভুট্টার রুটি, নাশতা হিসেবে খাওয়া হয়।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "krab-haiti",
@@ -3945,7 +4077,11 @@
    "coconut-milk"
   ],
   "description": "Krab — Haitian stewed crab in a rich tomato, pepper and thyme sauce with lime and hot pepper.",
-  "description_bn": "ক্রাব — লেবু ও ঝাল মরিচ দিয়ে টমেটো, মরিচ ও থাইমের ঘন সসে রান্না করা হাইতির কাঁকড়া।"
+  "description_bn": "ক্রাব — লেবু ও ঝাল মরিচ দিয়ে টমেটো, মরিচ ও থাইমের ঘন সসে রান্না করা হাইতির কাঁকড়া।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kribich-haiti",
@@ -4063,7 +4199,11 @@
    "dhonepata"
   ],
   "description": "Kribich — Haitian shrimp simmered in a spicy tomato and pepper sauce with thyme and lime.",
-  "description_bn": "ক্রিবিচ — থাইম ও লেবু দিয়ে ঝাল টমেটো ও মরিচের সসে রান্না করা হাইতির চিংড়ি।"
+  "description_bn": "ক্রিবিচ — থাইম ও লেবু দিয়ে ঝাল টমেটো ও মরিচের সসে রান্না করা হাইতির চিংড়ি।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "labouyi-mayi-haiti",
@@ -4174,7 +4314,11 @@
    "coconut-milk"
   ],
   "description": "Labouyi mayi — smooth, sweet Haitian cornmeal porridge with cinnamon, nutmeg and lime, a comforting breakfast.",
-  "description_bn": "লাবুই মাই — দারুচিনি, জায়ফল ও লেবু দিয়ে মসৃণ, মিষ্টি হাইতির ভুট্টার হালুয়া, সকালের সান্ত্বনাদায়ক খাবার।"
+  "description_bn": "লাবুই মাই — দারুচিনি, জায়ফল ও লেবু দিয়ে মসৃণ, মিষ্টি হাইতির ভুট্টার হালুয়া, সকালের সান্ত্বনাদায়ক খাবার।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "macaroni-au-gratin-haiti",
@@ -4288,7 +4432,11 @@
    "mustard"
   ],
   "description": "Macaroni au gratin — Haitian baked macaroni in a creamy cheddar sauce with a golden crust, a festive favourite.",
-  "description_bn": "ম্যাকারনি ও গ্র্যাটিন — ক্রিমি চেডার সসে সোনালি আবরণসহ বেক করা হাইতির ম্যাকারনি, উৎসবের প্রিয় খাবার।"
+  "description_bn": "ম্যাকারনি ও গ্র্যাটিন — ক্রিমি চেডার সসে সোনালি আবরণসহ বেক করা হাইতির ম্যাকারনি, উৎসবের প্রিয় খাবার।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soup-poul-haiti",
@@ -4407,7 +4555,11 @@
    "dhonepata"
   ],
   "description": "Soup poul — hearty Haitian chicken soup with potato, carrot and pumpkin in a lime-brightened broth.",
-  "description_bn": "সুপ পুল — আলু, গাজর ও মিষ্টি কুমড়া দিয়ে লেবুর সতেজতায় ভরপুর হাইতির মুরগির সুপ।"
+  "description_bn": "সুপ পুল — আলু, গাজর ও মিষ্টি কুমড়া দিয়ে লেবুর সতেজতায় ভরপুর হাইতির মুরগির সুপ।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ragou-de-boeuf-haiti",
@@ -4528,7 +4680,11 @@
    "lime"
   ],
   "description": "Ragou de boeuf — Haitian beef stew slowly braised in a tomato sauce with thyme and peppers until tender.",
-  "description_bn": "রাগু দে বোফ — থাইম ও মরিচ দিয়ে টমেটোর ঝোলে ধীরে ধীরে নরম করে রান্না করা হাইতির গরুর মাংসের স্টু।"
+  "description_bn": "রাগু দে বোফ — থাইম ও মরিচ দিয়ে টমেটোর ঝোলে ধীরে ধীরে নরম করে রান্না করা হাইতির গরুর মাংসের স্টু।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "diri-ak-sos-pwa",
@@ -4646,7 +4802,11 @@
    "lime"
   ],
   "description": "Diri ak sos pwa — white rice served with a rich, creamy bean sauce seasoned with thyme and hot pepper, Haiti's everyday meal.",
-  "description_bn": "দিরি আক সস পোয়া — থাইম ও ঝাল মরিচে মসলা দেওয়া ঘন, ক্রিমি ডালের সসের সঙ্গে সাদা ভাত, হাইতির প্রতিদিনের খাবার।"
+  "description_bn": "দিরি আক সস পোয়া — থাইম ও ঝাল মরিচে মসলা দেওয়া ঘন, ক্রিমি ডালের সসের সঙ্গে সাদা ভাত, হাইতির প্রতিদিনের খাবার।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kasav-haiti",
@@ -4753,7 +4913,11 @@
    "butter"
   ],
   "description": "Thin Haitian cassava flatbread made with coconut milk and sugar, crisp and lightly sweet.",
-  "description_bn": "নারকেলের দুধ ও চিনি দিয়ে তৈরি হাইতির পাতলা কাসাভা রুটি, মুচমুচে ও হালকা মিষ্টি।"
+  "description_bn": "নারকেলের দুধ ও চিনি দিয়ে তৈরি হাইতির পাতলা কাসাভা রুটি, মুচমুচে ও হালকা মিষ্টি।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bannann-bouyi-zaboka",
@@ -4865,7 +5029,11 @@
    "black-pepper"
   ],
   "description": "Boiled green plantain served with creamy avocado and saltfish, a simple Haitian breakfast.",
-  "description_bn": "সেদ্ধ সবুজ কলা, ক্রিমি অ্যাভোকাডো ও লবণ মাছের সঙ্গে পরিবেশিত হাইতির সহজ নাশতা।"
+  "description_bn": "সেদ্ধ সবুজ কলা, ক্রিমি অ্যাভোকাডো ও লবণ মাছের সঙ্গে পরিবেশিত হাইতির সহজ নাশতা।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sos-ti-malice",
@@ -4940,7 +5108,7 @@
    "kcal": 79,
    "protein": 2,
    "carbs": 20,
-   "fat": 0,
+   "fat": 2.0,
    "fiber_g": 8.7,
    "sugar_g": 17.7,
    "sodium_mg": 1223,
@@ -4975,7 +5143,11 @@
    "thyme"
   ],
   "description": "Fiery Haitian hot sauce of Scotch bonnet, onion and lime juice, spooned over fried food and rice.",
-  "description_bn": "স্কচ বনেট, পেঁয়াজ ও লেবুর রসের ঝাল হাইতির সস, ভাজা খাবার ও ভাতের ওপরে দেওয়া হয়।"
+  "description_bn": "স্কচ বনেট, পেঁয়াজ ও লেবুর রসের ঝাল হাইতির সস, ভাজা খাবার ও ভাতের ওপরে দেওয়া হয়।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tablette-pistache",
@@ -5078,7 +5250,11 @@
    "lemon-zest"
   ],
   "description": "Crunchy Haitian peanut brittle with ginger and vanilla, broken into slabs and eaten as a sweet.",
-  "description_bn": "আদা ও ভ্যানিলা দিয়ে হাইতির মুচমুচে বাদামের মিষ্টি, টুকরো করে ভেঙে খাওয়া হয়।"
+  "description_bn": "আদা ও ভ্যানিলা দিয়ে হাইতির মুচমুচে বাদামের মিষ্টি, টুকরো করে ভেঙে খাওয়া হয়।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fresko-haiti",
@@ -5183,7 +5359,11 @@
    "guava"
   ],
   "description": "Haitian shaved ice with sweet fruit syrups — mango, coconut and pineapple — sold on hot days.",
-  "description_bn": "আম, নারকেল ও আনারসের মিষ্টি সিরাপ দিয়ে হাইতির কুঁচি করা বরফ, গরমের দিনে বিক্রি হয়।"
+  "description_bn": "আম, নারকেল ও আনারসের মিষ্টি সিরাপ দিয়ে হাইতির কুঁচি করা বরফ, গরমের দিনে বিক্রি হয়।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "akasan-haiti",
@@ -5287,7 +5467,11 @@
    "nutmeg"
   ],
   "description": "Warm Haitian cornmeal drink with milk, cinnamon, star anise and vanilla, drunk for breakfast.",
-  "description_bn": "দুধ, দারচিনি, স্টার অ্যানিস ও ভ্যানিলা দিয়ে তৈরি হাইতির গরম ভুট্টার পানীয়, নাশতায় খাওয়া হয়।"
+  "description_bn": "দুধ, দারচিনি, স্টার অ্যানিস ও ভ্যানিলা দিয়ে তৈরি হাইতির গরম ভুট্টার পানীয়, নাশতায় খাওয়া হয়।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lanmori-haiti",
@@ -5403,7 +5587,11 @@
    "plantain"
   ],
   "description": "Salted cod flaked and sauteed with onion, tomato, pepper and lime — a classic Haitian dish.",
-  "description_bn": "লবণ দেওয়া কড মাছ পেঁয়াজ, টমেটো, মরিচ ও লেবুর সঙ্গে ভাজা — হাইতির ক্লাসিক পদ।"
+  "description_bn": "লবণ দেওয়া কড মাছ পেঁয়াজ, টমেটো, মরিচ ও লেবুর সঙ্গে ভাজা — হাইতির ক্লাসিক পদ।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pwason-boukannen",
@@ -5519,7 +5707,11 @@
    "lemon"
   ],
   "description": "Whole red snapper grilled over coals with lime, garlic and hot pepper, a Haitian seaside favourite.",
-  "description_bn": "লেবু, রসুন ও ঝাল মরিচ দিয়ে কয়লায় গ্রিল করা পুরো লাল স্ন্যাপার, হাইতির সমুদ্রতীরের প্রিয় পদ।"
+  "description_bn": "লেবু, রসুন ও ঝাল মরিচ দিয়ে কয়লায় গ্রিল করা পুরো লাল স্ন্যাপার, হাইতির সমুদ্রতীরের প্রিয় পদ।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tchaka-haiti",
@@ -5635,7 +5827,11 @@
    "lime"
   ],
   "description": "Hearty Haitian stew of corn, red beans, pumpkin and beef simmered together until thick.",
-  "description_bn": "ভুট্টা, লাল শিম, কুমড়ো ও গরুর মাংস একসঙ্গে ঘন করে সেদ্ধ করা হাইতির হৃদয়গ্রাহী স্টু।"
+  "description_bn": "ভুট্টা, লাল শিম, কুমড়ো ও গরুর মাংস একসঙ্গে ঘন করে সেদ্ধ করা হাইতির হৃদয়গ্রাহী স্টু।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poul-fri",
@@ -5751,7 +5947,11 @@
    "corn-flour"
   ],
   "description": "Haitian fried chicken marinated in lime, garlic and Scotch bonnet, coated and fried crisp.",
-  "description_bn": "লেবু, রসুন ও স্কচ বনেটে মেরিনেট করা হাইতির ভাজা মুরগি, মুচমুচে করে ভাজা হয়।"
+  "description_bn": "লেবু, রসুন ও স্কচ বনেটে মেরিনেট করা হাইতির ভাজা মুরগি, মুচমুচে করে ভাজা হয়।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pwason-nan-sos",
@@ -5864,7 +6064,11 @@
    "white-rice-long-grain"
   ],
   "description": "Fish simmered in a Creole tomato sauce with onion, garlic and hot pepper.",
-  "description_bn": "পেঁয়াজ, রসুন ও ঝাল মরিচ দিয়ে ক্রিওল টমেটোর সসে সেদ্ধ মাছ।"
+  "description_bn": "পেঁয়াজ, রসুন ও ঝাল মরিচ দিয়ে ক্রিওল টমেটোর সসে সেদ্ধ মাছ।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dous-kokoye",
@@ -5966,7 +6170,11 @@
    "daruchini"
   ],
   "description": "Chewy coconut candy cooked with sugar, ginger and lime — sold at Haitian markets.",
-  "description_bn": "চিনি, আদা ও লেবু দিয়ে রান্না করা চিবানো যায় এমন নারকেলের মিষ্টি — হাইতির বাজারে বিক্রি হয়।"
+  "description_bn": "চিনি, আদা ও লেবু দিয়ে রান্না করা চিবানো যায় এমন নারকেলের মিষ্টি — হাইতির বাজারে বিক্রি হয়।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tonmtonm-haiti",
@@ -6072,7 +6280,11 @@
    "crab"
   ],
   "description": "Mashed breadfruit served with a slippery okra sauce — a hearty dish from Haiti’s south.",
-  "description_bn": "ভর্তা করা ব্রেডফ্রুট পিচ্ছিল ঢ্যাঁড়সের ঝোলের সঙ্গে — হাইতির দক্ষিণের ভারী খাবার।"
+  "description_bn": "ভর্তা করা ব্রেডফ্রুট পিচ্ছিল ঢ্যাঁড়সের ঝোলের সঙ্গে — হাইতির দক্ষিণের ভারী খাবার।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tassot-de-cabri",
@@ -6184,7 +6396,11 @@
    "plantain"
   ],
   "description": "Goat meat marinated in sour orange and lime, then fried crisp — Haiti’s festive fried meat.",
-  "description_bn": "টক কমলা ও লেবুতে মাখানো ছাগলের মাংস মুচমুচে করে ভাজা — হাইতির উৎসবের ভাজা মাংস।"
+  "description_bn": "টক কমলা ও লেবুতে মাখানো ছাগলের মাংস মুচমুচে করে ভাজা — হাইতির উৎসবের ভাজা মাংস।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "labouyi-bannann",
@@ -6288,7 +6504,11 @@
    "coconut-milk"
   ],
   "description": "A warm plantain porridge with milk, sugar and cinnamon, a Haitian breakfast.",
-  "description_bn": "দুধ, চিনি ও দারুচিনি দিয়ে তৈরি গরম কলার পোরিজ, হাইতির নাশতা।"
+  "description_bn": "দুধ, চিনি ও দারুচিনি দিয়ে তৈরি গরম কলার পোরিজ, হাইতির নাশতা।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banann-peze",
@@ -6389,7 +6609,11 @@
    "scotch-bonnet"
   ],
   "description": "Twice-fried flattened plantains, crisp outside and soft inside.",
-  "description_bn": "দুবার ভাজা চাপা কলা, বাইরে মুচমুচে ভেতরে নরম।"
+  "description_bn": "দুবার ভাজা চাপা কলা, বাইরে মুচমুচে ভেতরে নরম।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dous-makos",
@@ -6488,7 +6712,11 @@
    "daruchini"
   ],
   "description": "Haitian milk fudge, slow-cooked until firm and cut into sweet squares.",
-  "description_bn": "হাইতির দুধের ফাজ, ধীরে রান্না করে জমিয়ে মিষ্টি টুকরো করে কাটা হয়।"
+  "description_bn": "হাইতির দুধের ফাজ, ধীরে রান্না করে জমিয়ে মিষ্টি টুকরো করে কাটা হয়।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pain-patate",
@@ -6595,7 +6823,11 @@
    "ada"
   ],
   "description": "A dense sweet-potato pudding with coconut milk and cinnamon, served as dessert.",
-  "description_bn": "নারকেল দুধ ও দারুচিনি দিয়ে তৈরি ঘন মিষ্টি আলুর পুডিং, মিষ্টান্ন হিসেবে পরিবেশিত।"
+  "description_bn": "নারকেল দুধ ও দারুচিনি দিয়ে তৈরি ঘন মিষ্টি আলুর পুডিং, মিষ্টান্ন হিসেবে পরিবেশিত।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "marinad",
@@ -6704,7 +6936,11 @@
    "dhonepata"
   ],
   "description": "Crisp savoury fritters of flour, onion and chilli, a beloved Haitian street snack.",
-  "description_bn": "ময়দা, পেঁয়াজ ও মরিচের মুচমুচে ভাজা পিঠা, হাইতির জনপ্রিয় স্ট্রিট স্ন্যাক।"
+  "description_bn": "ময়দা, পেঁয়াজ ও মরিচের মুচমুচে ভাজা পিঠা, হাইতির জনপ্রিয় স্ট্রিট স্ন্যাক।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poisson-gros-sel",
@@ -6811,7 +7047,11 @@
    "capsicum"
   ],
   "description": "Whole fish rubbed with coarse salt and grilled, served with onion and lime.",
-  "description_bn": "মোটা লবণ মাখিয়ে গ্রিল করা গোটা মাছ, পেঁয়াজ ও লেবুর সঙ্গে পরিবেশিত।"
+  "description_bn": "মোটা লবণ মাখিয়ে গ্রিল করা গোটা মাছ, পেঁয়াজ ও লেবুর সঙ্গে পরিবেশিত।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kalalou",
@@ -6918,7 +7158,11 @@
    "scotch-bonnet"
   ],
   "description": "Okra stewed with chicken and tomatoes, a silky Creole classic.",
-  "description_bn": "মুরগি ও টমেটোর সঙ্গে রান্না ঢেঁড়সের ঝোল, ক্রিওল রান্নার ক্লাসিক খাবার।"
+  "description_bn": "মুরগি ও টমেটোর সঙ্গে রান্না ঢেঁড়সের ঝোল, ক্রিওল রান্নার ক্লাসিক খাবার।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bouillon-haiti",
@@ -7037,7 +7281,11 @@
    "kacha-morich"
   ],
   "description": "A rich beef soup with root vegetables and flour dumplings, a Sunday favourite in Haiti.",
-  "description_bn": "গরুর মাংস, কন্দমূল সবজি ও ময়দার ডাম্পলিং দিয়ে রান্না ঘন স্যুপ, হাইতিতে রবিবারের প্রিয় খাবার।"
+  "description_bn": "গরুর মাংস, কন্দমূল সবজি ও ময়দার ডাম্পলিং দিয়ে রান্না ঘন স্যুপ, হাইতিতে রবিবারের প্রিয় খাবার।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "diri-ak-lalo",
@@ -7147,7 +7395,11 @@
    "tomato"
   ],
   "description": "Rice cooked with jute leaves and beef, a hearty everyday Haitian plate.",
-  "description_bn": "পাটশাক ও গরুর মাংস দিয়ে রান্না ভাত, হাইতির প্রতিদিনের ভারী খাবার।"
+  "description_bn": "পাটশাক ও গরুর মাংস দিয়ে রান্না ভাত, হাইতির প্রতিদিনের ভারী খাবার।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mayi-moulen-haiti",
@@ -7176,17 +7428,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "রাজমা - 200 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "কাঁচা মরিচ - 2-3, chopped (10 g)",
-   "মাখন - 2 tablespoons (30 g)",
-   "ভুট্টার গুঁড়া - 200 g",
-   "ধনে গুঁড়া - 1 teaspoon (5 g) (ঐচ্ছিক)",
-   "লেবুর রস - 2 tablespoons (30 ml) (ঐচ্ছিক)",
+   "রাজমা - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "কাঁচা মরিচ - 2-3, কুচি করা (10 গ্রাম)",
+   "মাখন - 2 টেবিল চামচ (30 গ্রাম)",
+   "ভুট্টার গুঁড়া - 200 গ্রাম",
+   "ধনে গুঁড়া - 1 চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
+   "লেবুর রস - 2 টেবিল চামচ (30 মিলি) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the Red Kidney Beans into even pieces about 4 cm across if it is not already cut, rinse briefly, and pat dry with a clean cloth. Even pieces cook at the same speed. Wash your hands well after touching raw meat or fish, and keep the raw Red Kidney Beans away from ready-to-eat food.",
@@ -7260,7 +7512,11 @@
    "lebur-rosh"
   ],
   "description": "Haitian cornmeal porridge cooked with beans — a hearty, everyday Haitian staple.",
-  "description_bn": "বিন দিয়ে রান্না হাইতির ভুট্টার আটার পোরিজ — পেটভরা দৈনন্দিন হাইতির প্রধান খাবার।"
+  "description_bn": "বিন দিয়ে রান্না হাইতির ভুট্টার আটার পোরিজ — পেটভরা দৈনন্দিন হাইতির প্রধান খাবার।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pikliz-haiti",
@@ -7289,17 +7545,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ফুলকপি - 300 g",
-   "গাজর - 200 g",
-   "পেঁয়াজ - 200 g",
-   "কাঁচা মরিচ - 2-3, chopped (10 g)",
-   "ভিনেগার - 2 tablespoons (30 ml)",
-   "লেবুর রস - 2 tablespoons (30 ml)",
-   "ধনে গুঁড়া - 1 teaspoon (5 g) (ঐচ্ছিক)",
-   "রসুন - 2 teaspoons (10 g) (ঐচ্ছিক)",
+   "ফুলকপি - 300 গ্রাম",
+   "গাজর - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "কাঁচা মরিচ - 2-3, কুচি করা (10 গ্রাম)",
+   "ভিনেগার - 2 টেবিল চামচ (30 মিলি)",
+   "লেবুর রস - 2 টেবিল চামচ (30 মিলি)",
+   "ধনে গুঁড়া - 1 চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
+   "রসুন - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash all the vegetables for the Pikliz very well under cold running water. Peel the Cauliflower and cut it into thin, even slices or small dice so every bite has the same texture and the dressing coats it evenly.",
@@ -7360,7 +7616,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "fulkopi",
+   "cauliflower",
    "gajor",
    "piyaj",
    "kacha-morich",
@@ -7372,7 +7628,11 @@
    "roshun"
   ],
   "description": "Spicy pickled cabbage slaw with carrot, onion and scotch bonnet — the fiery Haitian condiment served with fried food.",
-  "description_bn": "গাজর, পেঁয়াজ ও স্কচ বনেট মরিচ দিয়ে মশলাদার আচার করা বাঁধাকপির সালাদ — ভাজা খাবারের সঙ্গে খাওয়া হাইতির ঝাল আচার।"
+  "description_bn": "গাজর, পেঁয়াজ ও স্কচ বনেট মরিচ দিয়ে মশলাদার আচার করা বাঁধাকপির সালাদ — ভাজা খাবারের সঙ্গে খাওয়া হাইতির ঝাল আচার।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lambi",
@@ -7403,19 +7663,19 @@
    "Water - 250 ml"
   ],
   "ingredients_bn": [
-   "শঙ্খ শামুক - ৫০০ g",
-   "টমেটো - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "পেঁয়াজ - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "রসুন - ৪ কোয়া (10 g)",
-   "ক্যাপসিকাম - ৩০০ g (প্রায় ২টি বড়)",
-   "ধনেপাতা - ১ ছোট আঁটি (10 g)",
+   "শঙ্খ শামুক - ৫০০ গ্রাম",
+   "টমেটো - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "পেঁয়াজ - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "রসুন - ৪ কোয়া (10 গ্রাম)",
+   "ক্যাপসিকাম - ৩০০ গ্রাম (প্রায় ২টি বড়)",
+   "ধনেপাতা - ১ ছোট আঁটি (10 গ্রাম)",
    "কাগজি লেবু - ২টি",
    "স্কচ বনেট - ১টি আস্ত",
-   "কাঁচা মরিচ - ২-৩টি (10 g) (ঐচ্ছিক)",
-   "মাখন - ৬০ g (ঐচ্ছিক)",
+   "কাঁচা মরিচ - ২-৩টি (10 গ্রাম) (ঐচ্ছিক)",
+   "মাখন - ৬০ গ্রাম (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - ২৫০ ml"
+   "পানি - ২৫০ মিলি"
   ],
   "steps_en": [
    "Prepare the conch: rinse under cold water, cut into even pieces about 4 cm across, and pat dry with a clean cloth. Season with 1 teaspoon of salt and a pinch of black pepper. Wash your hands well after touching raw meat or fish.",
@@ -7437,7 +7697,7 @@
    "বড় ভারী পাত্রে মাঝারি-উচ্চ আঁচে ৩ টেবিল চামচ তেল গরম করুন৤ শঙ্খ এক স্তরে দিয়ে ৪-৫ মিনিট ভাজুন, একবার উল্টে, যতক্ষণ না বাইরে বাদামি হয়৤ পাত্র বেশি ভরবেন না, তাহলে ভাপে সেদ্ধ হবে, ভাজা হবে না; প্রয়োজনে দুই বারে ভাজুন৤",
    "শঙ্খ তুলে প্লেটে রাখুন৤ একই পাত্রে পেঁয়াজ ও রসুন দিয়ে মাঝারি আঁচে ৩-৪ মিনিট ভাজুন, যতক্ষণ না নরম ও সোনালি হয়৤",
    "টমেটো ও ক্যাপসিকাম দিয়ে ৪ মিনিট নেড়ে রান্না করুন, তলার বাদামি অংশ চেঁছে নিন, যতক্ষণ না টমেটো গলে ঘন সস হয়৤",
-   "শঙ্খ আবার পাত্রে দিয়ে নাড়ুন, যাতে প্রতিটি টুকরো সসে মাখা হয়৤ প্রায় ২৫০ ml গরম পানি দিয়ে একবার নাড়ুন৤",
+   "শঙ্খ আবার পাত্রে দিয়ে নাড়ুন, যাতে প্রতিটি টুকরো সসে মাখা হয়৤ প্রায় ২৫০ মিলি গরম পানি দিয়ে একবার নাড়ুন৤",
    "হালকা ফুটিয়ে আঁচ কমিয়ে ঢাকনা দিয়ে ঢেকে দিন৤ ২৫-৩০ মিনিট মৃদু আঁচে রান্না করুন, মাঝে একবার নাড়ুন, যতক্ষণ না ছুরি দিয়ে খোঁচালে শঙ্খ নরম লাগে৤",
    "আলু বা সবজি থাকলে এখন দিয়ে আরও ১০-১৫ মিনিট রান্না করুন, যতক্ষণ না নরম হয় তবে আকৃতি ধরে রাখে৤",
    "ঢাকনা তুলে সস দেখুন: চামচে লেগে থাকার মতো ঘন হওয়া উচিত৤ বেশি পাতলা হলে ঢাকনা ছাড়া ৫ মিনিট রান্না করুন; বেশি ঘন হলে একটু গরম পানি দিন৤",
@@ -7490,7 +7750,11 @@
    "butter"
   ],
   "description": "Haitian conch stewed in a Creole tomato sauce with onion, peppers and hot chilli. A beloved Haitian seafood dish, served with rice.",
-  "description_bn": "হাইতির শঙ্খের ঝোল, ক্রিওল টমেটোর সসে পেঁয়াজ, মরিচ ও ঝাল মরিচ দিয়ে রান্না করা। প্রিয় হাইতির সামুদ্রিক পদ, ভাতের সঙ্গে খাওয়া হয়।"
+  "description_bn": "হাইতির শঙ্খের ঝোল, ক্রিওল টমেটোর সসে পেঁয়াজ, মরিচ ও ঝাল মরিচ দিয়ে রান্না করা। প্রিয় হাইতির সামুদ্রিক পদ, ভাতের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pate-haitien",
@@ -7521,16 +7785,16 @@
    "Water - 2 tablespoons (for sealing)"
   ],
   "ingredients_bn": [
-   "ময়দা - ৪০০ g",
-   "মুরগির বুকের মাংস - ৫০০ g",
-   "পেঁয়াজ - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "রসুন - ৪ কোয়া (10 g)",
-   "ক্যাপসিকাম - ৩০০ g (প্রায় ২টি বড়)",
-   "টমেটো - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "মাখন - ৬০ g",
+   "ময়দা - ৪০০ গ্রাম",
+   "মুরগির বুকের মাংস - ৫০০ গ্রাম",
+   "পেঁয়াজ - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "রসুন - ৪ কোয়া (10 গ্রাম)",
+   "ক্যাপসিকাম - ৩০০ গ্রাম (প্রায় ২টি বড়)",
+   "টমেটো - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "মাখন - ৬০ গ্রাম",
    "ডিম - ৪টি",
-   "কাঁচা মরিচ - ২-৩টি (10 g) (ঐচ্ছিক)",
-   "ধনেপাতা - ১ ছোট আঁটি (10 g) (ঐচ্ছিক)",
+   "কাঁচা মরিচ - ২-৩টি (10 গ্রাম) (ঐচ্ছিক)",
+   "ধনেপাতা - ১ ছোট আঁটি (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১/২ চা চামচ",
    "পানি - ২ টেবিল চামচ (বন্ধ করার জন্য)"
@@ -7554,7 +7818,7 @@
    "মুরগি দিয়ে ৬-৮ মিনিট রান্না করুন, নাড়ুন ও ছোট টুকরো করে ভাঙুন, যতক্ষণ না বাদামি হয় ও ভেতর পর্যন্ত সেদ্ধ হয়, গোলাপি অংশ না থাকে৤ লবণ ও গোলমরিচ দিন৤",
    "টমেটো ও ক্যাপসিকাম দিয়ে আরও ৩ মিনিট রান্না করুন, যতক্ষণ না টমেটো নরম হয়৤ লেবুর রস ও কাটা ধনেপাতা দিয়ে প্যান আঁচ থেকে নামিয়ে নিন৤",
    "পুর কমপক্ষে ২০ মিনিট পুরো ঠান্ডা হতে দিন৤ গরম পুর পেস্ট্রি গলিয়ে নরম করে দেবে, তাই এই ধাপে তাড়াহুড়ো করবেন না৤",
-   "ওভেন ২০০°C-এ গরম করুন এবং বেকিং ট্রেতে বেকিং কাগজ বিছান৤ হালকা ময়দা ছিটানো জায়গায় পেস্ট্রি বা ময়দা প্রায় ৩ মিমি পুরু করে বেলুন৤",
+   "ওভেন ২০০°সে-এ গরম করুন এবং বেকিং ট্রেতে বেকিং কাগজ বিছান৤ হালকা ময়দা ছিটানো জায়গায় পেস্ট্রি বা ময়দা প্রায় ৩ মিমি পুরু করে বেলুন৤",
    "পেস্ট্রি প্রায় ১২ সেমি বর্গাকার করে কাটুন৤ প্রতিটির মাঝখানে ২ টেবিল চামচ পুর দিন, কিনারা পরিষ্কার রেখে৤",
    "প্রতিটি বর্গক্ষেত্রের কিনারায় একটু ফেটানো ডিম বা পানি মাখিয়ে এক কোণা ভাঁজ করে ত্রিভুজ বানান এবং কাঁটা চামচ দিয়ে কিনারা শক্ত করে চেপে বন্ধ করুন৤",
    "পেস্ট্রি ট্রেতে ফাঁকা রেখে রাখুন৤ প্রতিটির উপরে কাঁটা চামচ দিয়ে একবার ছিদ্র করুন, যাতে ভাপ বেরিয়ে যায় ও পেস্ট্রি ফেটে না যায়৤",
@@ -7608,7 +7872,11 @@
    "dhonepata"
   ],
   "description": "A Haitian puff pastry turnover filled with seasoned chicken, a beloved Haitian snack and party food. A classic of Haitian bakeries.",
-  "description_bn": "মসলা মাখা মুরগির পুর ভরা হাইতির পাফ পেস্ট্রি, প্রিয় হাইতির স্ন্যাকস ও পার্টির খাবার। হাইতির বেকারির ক্লাসিক পদ।"
+  "description_bn": "মসলা মাখা মুরগির পুর ভরা হাইতির পাফ পেস্ট্রি, প্রিয় হাইতির স্ন্যাকস ও পার্টির খাবার। হাইতির বেকারির ক্লাসিক পদ।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "akra",
@@ -7639,19 +7907,19 @@
    "Water - 100 ml"
   ],
   "ingredients_bn": [
-   "ময়দা - ৪০০ g",
-   "পেঁয়াজ - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "রসুন - ৪ কোয়া (10 g)",
-   "কাঁচা মরিচ - ২-৩টি (10 g)",
-   "ধনেপাতা - ১ ছোট আঁটি (10 g)",
+   "ময়দা - ৪০০ গ্রাম",
+   "পেঁয়াজ - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "রসুন - ৪ কোয়া (10 গ্রাম)",
+   "কাঁচা মরিচ - ২-৩টি (10 গ্রাম)",
+   "ধনেপাতা - ১ ছোট আঁটি (10 গ্রাম)",
    "কাগজি লেবু - ২টি",
-   "গোলমরিচ - ১ চা চামচ (2 g)",
-   "মালাঙ্গা - ৪০০ g",
-   "লবণ মাছ - ২০০ g (ঐচ্ছিক)",
-   "ক্যাপসিকাম - ৩০০ g (প্রায় ২টি বড়) (ঐচ্ছিক)",
-   "রান্নার তেল - ৫০০ ml (ডুবো ভাজার জন্য)",
+   "গোলমরিচ - ১ চা চামচ (2 গ্রাম)",
+   "মালাঙ্গা - ৪০০ গ্রাম",
+   "লবণ মাছ - ২০০ গ্রাম (ঐচ্ছিক)",
+   "ক্যাপসিকাম - ৩০০ গ্রাম (প্রায় ২টি বড়) (ঐচ্ছিক)",
+   "রান্নার তেল - ৫০০ মিলি (ডুবো ভাজার জন্য)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - ১০০ ml"
+   "পানি - ১০০ মিলি"
   ],
   "steps_en": [
    "Prepare the filling: finely chop the onion, mince the garlic and slice the green chillies. Grate or mash the main ingredient (malanga) and put it in a large mixing bowl.",
@@ -7672,7 +7940,7 @@
    "বাটিতে ময়দা, ডিম, কাটা পেঁয়াজ, রসুন, মরিচ, ধনেপাতা, লেবুর রস, ১ চা চামচ লবণ ও এক চিমটি গোলমরিচ দিন৤",
    "চামচ বা পরিষ্কার হাত দিয়ে মেশান, যতক্ষণ না ঘন, আঠালো ব্যাটার হয় যা চাপলে একসঙ্গে লেগে থাকে৤ বেশি শুকনো হলে একবারে ১ টেবিল চামচ করে পানি দিন; বেশি পাতলা হলে এক চামচ ময়দা দিন৤",
    "ব্যাটার ১০ মিনিট রেখে দিন, যাতে ময়দা পানি শুষে নেয় ও স্বাদ মিশে যায়৤ এর মধ্যে প্লেটে কাগজের তোয়ালে বিছিয়ে নিন৤",
-   "গভীর প্যানে মাঝারি-উচ্চ আঁচে প্রায় ৫০০ ml তেল গরম করুন৤ একটু ব্যাটার ফেলে দেখুন: সঙ্গে সঙ্গে সিজল করে ভেসে উঠতে হবে৤ কয়েক সেকেন্ডে বাদামি হলে আঁচ কমিয়ে দিন৤",
+   "গভীর প্যানে মাঝারি-উচ্চ আঁচে প্রায় ৫০০ মিলি তেল গরম করুন৤ একটু ব্যাটার ফেলে দেখুন: সঙ্গে সঙ্গে সিজল করে ভেসে উঠতে হবে৤ কয়েক সেকেন্ডে বাদামি হলে আঁচ কমিয়ে দিন৤",
    "হাত হালকা ভিজিয়ে এক চামচ ব্যাটার নিয়ে প্রায় ৫ সেমি ছোট চ্যাপ্টা কেক আকারে গড়ুন৤ হাত গরম তেল থেকে দূরে রাখুন৤",
    "একবারে ৪-৫টি ফ্রিটার আলতো করে তেলে ছাড়ুন, নিজের থেকে দূরে, যাতে তেল আপনার দিকে না ছিটে৤ প্যান বেশি ভরবেন না৤",
    "৩-৪ মিনিট ভাজুন, চিমটা দিয়ে একবার উল্টে দিন, যতক্ষণ না দুই পাশে গাঢ় সোনালি ও মুচমুচে হয়৤ ভেতর পুরো সেদ্ধ ও ফুলে ওঠা হওয়া উচিত, ভেজা বা কাঁচা নয়৤",
@@ -7726,7 +7994,11 @@
    "capsicum"
   ],
   "description": "Haitian fritters of grated malanga root, seasoned with onion, garlic and hot pepper, fried until crisp. A beloved Haitian snack and appetizer.",
-  "description_bn": "হাইতির মালাঙ্গা মূলের ফ্রিটার, পেঁয়াজ, রসুন ও ঝাল মরিচে মসলা দিয়ে, মুচমুচে করে ভাজা। প্রিয় হাইতির স্ন্যাকস ও অ্যাপেটাইজার।"
+  "description_bn": "হাইতির মালাঙ্গা মূলের ফ্রিটার, পেঁয়াজ, রসুন ও ঝাল মরিচে মসলা দিয়ে, মুচমুচে করে ভাজা। প্রিয় হাইতির স্ন্যাকস ও অ্যাপেটাইজার।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "legim",
@@ -7759,21 +8031,21 @@
    "Water - 500 ml"
   ],
   "ingredients_bn": [
-   "বেগুন - ৪০০ g",
-   "বাঁধাকপি - ৪০০ g",
-   "গাজর - ২০০ g",
-   "পেঁয়াজ - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "রসুন - ৪ কোয়া (10 g)",
-   "টমেটো - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "ক্যাপসিকাম - ৩০০ g (প্রায় ২টি বড়)",
-   "ধনেপাতা - ১ ছোট আঁটি (10 g)",
+   "বেগুন - ৪০০ গ্রাম",
+   "বাঁধাকপি - ৪০০ গ্রাম",
+   "গাজর - ২০০ গ্রাম",
+   "পেঁয়াজ - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "রসুন - ৪ কোয়া (10 গ্রাম)",
+   "টমেটো - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "ক্যাপসিকাম - ৩০০ গ্রাম (প্রায় ২টি বড়)",
+   "ধনেপাতা - ১ ছোট আঁটি (10 গ্রাম)",
    "কাগজি লেবু - ২টি",
-   "চায়োটে - ৩০০ g",
-   "গরুর নলা - ৫০০ g (ঐচ্ছিক)",
-   "কাঁচা মরিচ - ২-৩টি (10 g) (ঐচ্ছিক)",
+   "চায়োটে - ৩০০ গ্রাম",
+   "গরুর নলা - ৫০০ গ্রাম (ঐচ্ছিক)",
+   "কাঁচা মরিচ - ২-৩টি (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - ৫০০ ml"
+   "পানি - ৫০০ মিলি"
   ],
   "steps_en": [
    "Wash and peel all the vegetables. Cut the brinjal, cabbage, carrot and chayote into large even chunks about 4 cm across.",
@@ -7791,12 +8063,12 @@
   ],
   "steps_bn": [
    "সব সবজি ধুয়ে খোসা ছাড়িয়ে নিন৤ বেগুন, বাঁধাকপি, গাজর ও চায়োটে প্রায় ৪ সেমি সমান বড় টুকরো করে কাটুন৤",
-   "কাটা সবজি বড় পাত্রে প্রায় ৫০০ ml পানি ও ১ চা চামচ লবণ দিয়ে উচ্চ আঁচে ফুটিয়ে নিন৤",
+   "কাটা সবজি বড় পাত্রে প্রায় ৫০০ মিলি পানি ও ১ চা চামচ লবণ দিয়ে উচ্চ আঁচে ফুটিয়ে নিন৤",
    "আঁচ মাঝারি করে ঢেকে ২০ মিনিট রান্না করুন, যতক্ষণ না চামচ দিয়ে চাপলে সবজি খুব নরম লাগে৤",
    "রান্না হওয়ার সময় পেঁয়াজ কুচি করুন, রসুন কুচি করুন ও টমেটো ছোট করে কাটুন৤ ধনেপাতা ও লেবু আলাদা রাখুন৤",
    "আলাদা প্যানে মাঝারি আঁচে ২ টেবিল চামচ তেল গরম করে পেঁয়াজ ও রসুন ৩-৪ মিনিট ভাজুন, যতক্ষণ না নরম ও সোনালি হয়৤",
    "টমেটো ও ক্যাপসিকাম দিয়ে ৩ মিনিট রান্না করুন, যতক্ষণ না টমেটো নরম হয়ে সস হয়৤ এক চিমটি গোলমরিচ দিন৤",
-   "সেদ্ধ সবজির পানি ঝরিয়ে ১০০ ml রান্নার পানি রেখে দিয়ে সবজি আবার পাত্রে ফিরিয়ে নিন৤",
+   "সেদ্ধ সবজির পানি ঝরিয়ে ১০০ মিলি রান্নার পানি রেখে দিয়ে সবজি আবার পাত্রে ফিরিয়ে নিন৤",
    "আলু ম্যাশার বা বড় চামচের পেছন দিয়ে সবজি মোটামুটি মেখে নিন, কিছু টুকরো রেখে দিন, যাতে গঠন থাকে৤ ঘন ও গ্রাম্য হওয়া উচিত, পিউরির মতো মসৃণ নয়৤",
    "ভাজা পেঁয়াজ, টমেটো ও ক্যাপসিকামের মিশ্রণ এবং রেখে দেওয়া রান্নার পানি মিশিয়ে কম আঁচে ১০ মিনিট রান্না করুন, ঘন ঘন নাড়ুন, যাতে লেগে না যায়৤",
    "চেখে লবণ ও লেবুর রস ঠিক করুন৤ ঝোল তাজা, মজাদার ও হালকা টক হওয়া উচিত, সবজির প্রাকৃতিক মিষ্টি ভাব থাকবে৤",
@@ -7850,7 +8122,11 @@
    "kacha-morich"
   ],
   "description": "A Haitian vegetable stew of eggplant, cabbage, carrot and chayote, mashed together and seasoned with herbs. A classic Haitian side dish.",
-  "description_bn": "হাইতির সবজির ঝোল — বেগুন, বাঁধাকপি, গাজর ও চায়োতে একসঙ্গে মাখিয়ে ভেষজে মসলা দেওয়া। ক্লাসিক হাইতির সাইড ডিশ।"
+  "description_bn": "হাইতির সবজির ঝোল — বেগুন, বাঁধাকপি, গাজর ও চায়োতে একসঙ্গে মাখিয়ে ভেষজে মসলা দেওয়া। ক্লাসিক হাইতির সাইড ডিশ।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poulet-nan-sos",
@@ -7881,19 +8157,19 @@
    "Water - 250 ml"
   ],
   "ingredients_bn": [
-   "মুরগির বুকের মাংস - ৫০০ g",
-   "টমেটো - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "পেঁয়াজ - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "রসুন - ৪ কোয়া (10 g)",
-   "ক্যাপসিকাম - ৩০০ g (প্রায় ২টি বড়)",
-   "ধনেপাতা - ১ ছোট আঁটি (10 g)",
+   "মুরগির বুকের মাংস - ৫০০ গ্রাম",
+   "টমেটো - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "পেঁয়াজ - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "রসুন - ৪ কোয়া (10 গ্রাম)",
+   "ক্যাপসিকাম - ৩০০ গ্রাম (প্রায় ২টি বড়)",
+   "ধনেপাতা - ১ ছোট আঁটি (10 গ্রাম)",
    "কাগজি লেবু - ২টি",
    "স্কচ বনেট - ১টি আস্ত",
-   "কাঁচা মরিচ - ২-৩টি (10 g) (ঐচ্ছিক)",
-   "গোলমরিচ - ১ চা চামচ (2 g) (ঐচ্ছিক)",
+   "কাঁচা মরিচ - ২-৩টি (10 গ্রাম) (ঐচ্ছিক)",
+   "গোলমরিচ - ১ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - ২৫০ ml"
+   "পানি - ২৫০ মিলি"
   ],
   "steps_en": [
    "Prepare the chicken: rinse under cold water, cut into even pieces about 4 cm across, and pat dry with a clean cloth. Season with 1 teaspoon of salt and a pinch of black pepper. Wash your hands well after touching raw meat or fish.",
@@ -7915,7 +8191,7 @@
    "বড় ভারী পাত্রে মাঝারি-উচ্চ আঁচে ৩ টেবিল চামচ তেল গরম করুন৤ মুরগি এক স্তরে দিয়ে ৪-৫ মিনিট ভাজুন, একবার উল্টে, যতক্ষণ না বাইরে বাদামি হয়৤ পাত্র বেশি ভরবেন না, তাহলে ভাপে সেদ্ধ হবে, ভাজা হবে না; প্রয়োজনে দুই বারে ভাজুন৤",
    "মুরগি তুলে প্লেটে রাখুন৤ একই পাত্রে পেঁয়াজ ও রসুন দিয়ে মাঝারি আঁচে ৩-৪ মিনিট ভাজুন, যতক্ষণ না নরম ও সোনালি হয়৤",
    "টমেটো ও ক্যাপসিকাম দিয়ে ৪ মিনিট নেড়ে রান্না করুন, তলার বাদামি অংশ চেঁছে নিন, যতক্ষণ না টমেটো গলে ঘন সস হয়৤",
-   "মুরগি আবার পাত্রে দিয়ে নাড়ুন, যাতে প্রতিটি টুকরো সসে মাখা হয়৤ প্রায় ২৫০ ml গরম পানি দিয়ে একবার নাড়ুন৤",
+   "মুরগি আবার পাত্রে দিয়ে নাড়ুন, যাতে প্রতিটি টুকরো সসে মাখা হয়৤ প্রায় ২৫০ মিলি গরম পানি দিয়ে একবার নাড়ুন৤",
    "হালকা ফুটিয়ে আঁচ কমিয়ে ঢাকনা দিয়ে ঢেকে দিন৤ ২৫-৩০ মিনিট মৃদু আঁচে রান্না করুন, মাঝে একবার নাড়ুন, যতক্ষণ না ছুরি দিয়ে খোঁচালে মুরগি নরম লাগে৤",
    "আলু বা সবজি থাকলে এখন দিয়ে আরও ১০-১৫ মিনিট রান্না করুন, যতক্ষণ না নরম হয় তবে আকৃতি ধরে রাখে৤",
    "ঢাকনা তুলে সস দেখুন: চামচে লেগে থাকার মতো ঘন হওয়া উচিত৤ বেশি পাতলা হলে ঢাকনা ছাড়া ৫ মিনিট রান্না করুন; বেশি ঘন হলে একটু গরম পানি দিন৤",
@@ -7968,7 +8244,11 @@
    "black-pepper"
   ],
   "description": "Haitian stewed chicken in a rich Creole sauce of tomato, onion and peppers, served with rice and beans. A classic Haitian Sunday dish.",
-  "description_bn": "হাইতির মুরগির ঝোল, টমেটো, পেঁয়াজ ও মরিচের সমৃদ্ধ ক্রিওল সসে, ভাত ও ডালের সঙ্গে খাওয়া হয়। ক্লাসিক হাইতির রবিবারের পদ।"
+  "description_bn": "হাইতির মুরগির ঝোল, টমেটো, পেঁয়াজ ও মরিচের সমৃদ্ধ ক্রিওল সসে, ভাত ও ডালের সঙ্গে খাওয়া হয়। ক্লাসিক হাইতির রবিবারের পদ।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "diri-ak-djon-djon",
@@ -8000,20 +8280,20 @@
    "Water - 600 ml"
   ],
   "ingredients_bn": [
-   "বাসমতি চাল (সাধারণ) - ৩০০ g",
-   "পেঁয়াজ - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "রসুন - ৪ কোয়া (10 g)",
-   "ক্যাপসিকাম - ৩০০ g (প্রায় ২টি বড়)",
-   "ধনেপাতা - ১ ছোট আঁটি (10 g)",
+   "বাসমতি চাল (সাধারণ) - ৩০০ গ্রাম",
+   "পেঁয়াজ - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "রসুন - ৪ কোয়া (10 গ্রাম)",
+   "ক্যাপসিকাম - ৩০০ গ্রাম (প্রায় ২টি বড়)",
+   "ধনেপাতা - ১ ছোট আঁটি (10 গ্রাম)",
    "কাগজি লেবু - ২টি",
-   "গোলমরিচ - ১ চা চামচ (2 g)",
-   "মাখন - ৬০ g",
-   "জঁ জঁ মাশরুম - ৩০ g",
-   "মুরগির বুকের মাংস - ৫০০ g (ঐচ্ছিক)",
-   "টমেটো - ৩০০ g (প্রায় ৩টি মাঝারি) (ঐচ্ছিক)",
+   "গোলমরিচ - ১ চা চামচ (2 গ্রাম)",
+   "মাখন - ৬০ গ্রাম",
+   "জঁ জঁ মাশরুম - ৩০ গ্রাম",
+   "মুরগির বুকের মাংস - ৫০০ গ্রাম (ঐচ্ছিক)",
+   "টমেটো - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - ৬০০ ml"
+   "পানি - ৬০০ মিলি"
   ],
   "steps_en": [
    "Rinse the rice in a large bowl under cold running water, swirling with your hand, and drain. Repeat 3 to 4 times until the water runs mostly clear, then soak the rice in fresh cold water for 20 minutes and drain.",
@@ -8031,7 +8311,7 @@
   ],
   "steps_bn": [
    "চাল বড় পাত্রে ঠান্ডা পানিতে হাত দিয়ে নাড়িয়ে ধুয়ে পানি ফেলে দিন৤ পানি প্রায় পরিষ্কার না হওয়া পর্যন্ত ৩-৪ বার ধুয়ে ২০ মিনিট তাজা ঠান্ডা পানিতে ভিজিয়ে রেখে পানি ঝরিয়ে নিন৤",
-   "জঁ জঁ মাশরুম ৬০০ ml হালকা গরম পানিতে ২০ মিনিট ভিজিয়ে রাখুন, যতক্ষণ না পানি গাঢ় হয়৤ গাঢ় তরল মিহি কাপড় দিয়ে ছেঁকে জগে রেখে দিন; মাশরুম ফেলে দিন৤",
+   "জঁ জঁ মাশরুম ৬০০ মিলি হালকা গরম পানিতে ২০ মিনিট ভিজিয়ে রাখুন, যতক্ষণ না পানি গাঢ় হয়৤ গাঢ় তরল মিহি কাপড় দিয়ে ছেঁকে জগে রেখে দিন; মাশরুম ফেলে দিন৤",
    "বড় ভারী পাত্রে মাঝারি আঁচে ৩ টেবিল চামচ তেল গরম করুন৤ পেঁয়াজ ও রসুন দিয়ে ৪-৫ মিনিট ভাজুন, যতক্ষণ না পেঁয়াজ নরম ও কিনারা সোনালি হয়৤",
    "টমেটো, ক্যাপসিকাম ও গাজর দিয়ে ৩ মিনিট নেড়ে রান্না করুন, যতক্ষণ না সবজি নরম হয় ও মিষ্টি গন্ধ আসে৤",
    "গাঢ় মাশরুমের তরল পেঁয়াজ ও সবজিসহ পাত্রে ঢেলে ফুটিয়ে নিন৤ এই তরলই ভাতে কালো রঙ ও মাটির স্বাদ দেয়৤",
@@ -8089,7 +8369,11 @@
    "tomato"
   ],
   "description": "Haitian black mushroom rice, cooked in a dark broth of djon djon mushrooms with onion and peppers. A classic Haitian celebration dish.",
-  "description_bn": "হাইতির কালো মাশরুমের ভাত, জোন জোন মাশরুমের গাঢ় ঝোলে পেঁয়াজ ও মরিচ দিয়ে রান্না করা। ক্লাসিক হাইতির উদযাপনের পদ।"
+  "description_bn": "হাইতির কালো মাশরুমের ভাত, জোন জোন মাশরুমের গাঢ় ঝোলে পেঁয়াজ ও মরিচ দিয়ে রান্না করা। ক্লাসিক হাইতির উদযাপনের পদ।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soup-joumou",
@@ -8117,13 +8401,13 @@
    "Water 1 litre"
   ],
   "ingredients_bn": [
-   "কুমড়া 300 g",
-   "গরুর নলা 500 g",
-   "আলু 300 g",
-   "গাজর 200 g",
-   "বাঁধাকপি 300 g",
-   "কাগজি লেবু 1 whole",
-   "পেঁয়াজ 200 g (optional)",
+   "কুমড়া 300 গ্রাম",
+   "গরুর নলা 500 গ্রাম",
+   "আলু 300 গ্রাম",
+   "গাজর 200 গ্রাম",
+   "বাঁধাকপি 300 গ্রাম",
+   "কাগজি লেবু 1 গোটা",
+   "পেঁয়াজ 200 গ্রাম (ঐচ্ছিক)",
    "রান্নার তেল 3 টেবিল চামচ",
    "লবণ 1 চা চামচ",
    "পানি 1 লিটার"
@@ -8143,7 +8427,7 @@
    "Ladle the hot Soup Joumou into bowls, garnish with fresh herbs if you have them, and serve at once; let leftovers cool before storing them in the fridge."
   ],
   "steps_bn": [
-   "Soup Joumou-এর পুরো রেসিপি একবার পড়ুন, সব উপকরণ মেপে নিন এবং বড় পাত্র, ডাবু ও ধারালো ছুরি টেবিলে প্রস্তুত রাখুন৤",
+   "স্যুপ Joumou-এর পুরো রেসিপি একবার পড়ুন, সব উপকরণ মেপে নিন এবং বড় পাত্র, ডাবু ও ধারালো ছুরি টেবিলে প্রস্তুত রাখুন৤",
    "ভাঙা মটর, শিম বা প্রধান সবজি ঠান্ডা পানিতে ভালো করে ধুয়ে নিন এবং চোখে পড়া ছোট পাথর বা নষ্ট টুকরো বেছে ফেলুন৤",
    "পেঁয়াজ, গাজর ও অন্যান্য সবজির খোসা ছাড়িয়ে মটরের মতো ছোট সমান টুকরো করে কাটুন, যাতে সব একসঙ্গে নরম হয়৤",
    "রেসিপিতে মাংস থাকলে কুমড়া ধুয়ে টুকরো করে হালকা লবণ মাখান; কাঁচা মাংস ধরার পর হাত ও ছুরি ভালো করে ধুয়ে নিন৤",
@@ -8154,7 +8438,7 @@
    "আঁচ কমিয়ে ঢাকনা দিয়ে ৪০ থেকে ৫০ মিনিট সেদ্ধ করুন, প্রতি ১০ মিনিটে নাড়ুন, যতক্ষণ না মটর বা মাংস পুরোপুরি নরম হয়৤",
    "ঘনত্ব পরীক্ষা করুন: স্যুপ ঘন ও ভরপুর হওয়া উচিত; বেশি ঘন হলে আধা কাপ গরম পানি দিন, আর পাতলা হলে ঢাকনা খুলে আরও ১০ মিনিট সেদ্ধ করুন৤",
    "চেখে লবণ ঠিক করুন এবং চাইলে লেবুর রস দিন, যা স্বাদে তাজা ভাব আনে; মসলা অল্প অল্প করে দিয়ে প্রতিবার চেখে নিন৤",
-   "গরম Soup Joumou বাটিতে ঢেলে ওপরে তাজা ভেষজ ছড়িয়ে সঙ্গে সঙ্গে পরিবেশন করুন; বেঁচে যাওয়া স্যুপ ঠান্ডা করে ফ্রিজে রাখুন৤"
+   "গরম স্যুপ Joumou বাটিতে ঢেলে ওপরে তাজা ভেষজ ছড়িয়ে সঙ্গে সঙ্গে পরিবেশন করুন; বেঁচে যাওয়া স্যুপ ঠান্ডা করে ফ্রিজে রাখুন৤"
   ],
   "photos": [],
   "video_url": "",
@@ -8187,7 +8471,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "beef-shank",
    "alu",
    "gajor",
@@ -8198,7 +8482,11 @@
    "piyaj"
   ],
   "description": "Haiti’s independence pumpkin soup with beef and vegetables.",
-  "description_bn": "গরুর মাংস ও সবজি দিয়ে হাইতির স্বাধীনতার কুমড়ার স্যুপ।"
+  "description_bn": "গরুর মাংস ও সবজি দিয়ে হাইতির স্বাধীনতার কুমড়ার স্যুপ।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tassot-de-boeuf",
@@ -8226,14 +8514,14 @@
    "Salt 1 teaspoon"
   ],
   "ingredients_bn": [
-   "গরুর সারলয়েন 500 g",
-   "কাগজি লেবু 1 whole",
-   "পেঁয়াজ 200 g",
-   "রসুন 2 teaspoons",
-   "স্কচ বনেট 1 teaspoon",
-   "গোলমরিচ 1/2 teaspoon",
-   "প্লান্টেন 300 g (optional)",
-   "বাসমতি চাল (সাধারণ) 300 g (optional)",
+   "গরুর সারলয়েন 500 গ্রাম",
+   "কাগজি লেবু 1 গোটা",
+   "পেঁয়াজ 200 গ্রাম",
+   "রসুন 2 চা চামচ",
+   "স্কচ বনেট 1 চা চামচ",
+   "গোলমরিচ 1/2 চা চামচ",
+   "প্লান্টেন 300 গ্রাম (ঐচ্ছিক)",
+   "বাসমতি চাল (সাধারণ) 300 গ্রাম (ঐচ্ছিক)",
    "রান্নার তেল 3 টেবিল চামচ",
    "লবণ 1 চা চামচ"
   ],
@@ -8310,7 +8598,11 @@
    "bashmoti"
   ],
   "description": "Haitian twice-cooked fried beef, marinated in citrus and scotch bonnet.",
-  "description_bn": "লেবু ও স্কচ বনেটে মাখিয়ে দুবার রান্না করা হাইতির ভাজা গরুর মাংস।"
+  "description_bn": "লেবু ও স্কচ বনেটে মাখিয়ে দুবার রান্না করা হাইতির ভাজা গরুর মাংস।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "diri-ak-pwa",
@@ -8416,7 +8708,11 @@
    "capsicum"
   ],
   "description": "Haiti's everyday rice and red beans in coconut milk.",
-  "description_bn": "হাইতির প্রতিদিনের ভাত ও লাল ডাল নারকেলের দুধে।"
+  "description_bn": "হাইতির প্রতিদিনের ভাত ও লাল ডাল নারকেলের দুধে।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poulet-aux-noix",
@@ -8525,7 +8821,11 @@
    "tomato"
   ],
   "description": "Haitian chicken stewed with cashew nuts and lime.",
-  "description_bn": "হাইতির মুরগির তরকারি কাজু বাদাম ও লেবু দিয়ে।"
+  "description_bn": "হাইতির মুরগির তরকারি কাজু বাদাম ও লেবু দিয়ে।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "haitian-bbq-chicken",
@@ -8632,10 +8932,12 @@
    "vegetable-oil"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Haitian BBQ Chicken is a BBQ & Grill dish from Haiti.",
+  "description_bn": "হাইতিয়ান বারবিকিউ চিকেন রেসিপি — Haiti এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Haiti"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8753,10 +9055,12 @@
    "lobongo",
    "peyaj-pata"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Haitian Pikliz Salad is a Salad & Sides dish from Haiti.",
+  "description_bn": "হাইতিয়ান পিকলিজ সালাদ রেসিপি — Haiti এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Haiti"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8874,10 +9178,12 @@
    "ripe-bananas",
    "coconut"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Haitian Mayi Moulen is a Breakfast dish from Haiti.",
+  "description_bn": "হাইতিয়ান মায়ি মুলেন রেসিপি — Haiti এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Haiti"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8992,10 +9298,12 @@
    "lobon-chikon",
    "peanuts"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Haitian Douce Lait is a Desserts & Sweets dish from Haiti.",
+  "description_bn": "হাইতিয়ান দুস লে রেসিপি — Haiti এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Haiti"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9072,7 +9380,7 @@
    "kcal": 584,
    "protein": 4,
    "carbs": 148,
-   "fat": 0,
+   "fat": 29.3,
    "fiber_g": 14.4,
    "sugar_g": 148.0,
    "sodium_mg": 1189,
@@ -9107,10 +9415,12 @@
   "optional": [
    "mint-leaves"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Haitian Sugarcane Juice is a Drinks dish from Haiti.",
+  "description_bn": "হাইতিয়ান আখের রস রেসিপি — Haiti এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Haiti"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9225,10 +9535,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Haitian Diri ak Pwa is a Rice & Biryani dish from Haiti.",
+  "description_bn": "হাইতিয়ান দিরি আক পোয়া রেসিপি — Haiti এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Haiti"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9343,10 +9655,12 @@
    "thyme",
    "murgi-stock"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Haitian Chicken Curry is a Curry dish from Haiti.",
+  "description_bn": "হাইতিয়ান চিকেন কারি রেসিপি — Haiti এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Haiti"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9463,10 +9777,12 @@
    "kishmish",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Haitian Pain Patate is a Desserts & Sweets dish from Haiti.",
+  "description_bn": "হাইতিয়ান প্যাঁ পাতাত রেসিপি — Haiti এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Haiti"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9574,10 +9890,12 @@
    "lobon-chikon"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Haitian Akasan is a Drinks dish from Haiti.",
+  "description_bn": "হাইতিয়ান আকাসান রেসিপি — Haiti এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Haiti"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9696,10 +10014,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Haitian Fried Fish with Pikliz is a Fish & Seafood dish from Haiti.",
+  "description_bn": "হাইতিয়ান ভাজা মাছ ও পিকলিজ রেসিপি — Haiti এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Haiti"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9778,7 +10098,7 @@
    "kcal": 164,
    "protein": 4,
    "carbs": 32,
-   "fat": 0,
+   "fat": 0.9,
    "fiber_g": 11.9,
    "sugar_g": 7.9,
    "sodium_mg": 1251,
@@ -9814,10 +10134,12 @@
    "lobongo",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Haitian Pikliz is a Salad & Sides dish from Haiti.",
+  "description_bn": "হাইতিয়ান পিকলিজ রেসিপি — Haiti এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Haiti"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9938,10 +10260,12 @@
    "dim",
    "cooking-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Haitian Poulet Frit is a Meat & Chicken dish from Haiti.",
+  "description_bn": "হাইতিয়ান পুলে ফ্রি রেসিপি — Haiti এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Haiti"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10062,10 +10386,12 @@
    "black-pepper",
    "scotch-bonnet-chilli"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Haitian Spaghetti with Chicken is a Noodles & Pasta dish from Haiti.",
+  "description_bn": "হাইতিয়ান চিকেন স্প্যাগেটি রেসিপি — Haiti এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Haiti"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10142,7 +10468,7 @@
    "kcal": 296,
    "protein": 12,
    "carbs": 64,
-   "fat": 0,
+   "fat": 0.1,
    "fiber_g": 16.6,
    "sugar_g": 28.3,
    "sodium_mg": 2048,
@@ -10178,10 +10504,12 @@
    "roshun",
    "peyaj-pata"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Haitian Spicy Pikliz is a Salad & Sides dish from Haiti.",
+  "description_bn": "হাইতিয়ান ঝাল পিকলিজ রেসিপি — Haiti এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Haiti"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10296,10 +10624,12 @@
    "chilli-flakes",
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Haitian Espageti is a Noodles & Pasta dish from Haiti.",
+  "description_bn": "হাইতিয়ান এসপাগেতি রেসিপি — Haiti এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Haiti"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10414,10 +10744,12 @@
    "murgi-stock",
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Haitian Rice and Beans is a Rice & Biryani dish from Haiti.",
+  "description_bn": "হাইতিয়ান ভাত ও ডাল রেসিপি — Haiti এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Haiti"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10491,30 +10823,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 5056,
-   "protein": 12,
-   "carbs": 144,
-   "fat": 504,
-   "fiber_g": 39.0,
-   "sugar_g": 55.2,
-   "sodium_mg": 5044,
-   "saturated_fat_g": 140.2,
-   "vitamin_a_mcg": 1045.5,
-   "vitamin_c_mg": 285.2,
+   "kcal": 806.6,
+   "protein": 16.9,
+   "carbs": 172.2,
+   "fat": 7.8,
+   "fiber_g": 19.5,
+   "sugar_g": 27.6,
+   "sodium_mg": 2522,
+   "saturated_fat_g": 5.6,
+   "vitamin_a_mcg": 522.8,
+   "vitamin_c_mg": 142.6,
    "vitamin_d_mcg": 0.0,
-   "vitamin_e_mg": 156.2,
-   "vitamin_k_mcg": 1158.0,
-   "vitamin_b1_mg": 0.9,
-   "vitamin_b6_mg": 1.9,
+   "vitamin_e_mg": 10.6,
+   "vitamin_k_mcg": 534.0,
+   "vitamin_b1_mg": 0.5,
+   "vitamin_b6_mg": 1.0,
    "vitamin_b12_mcg": 0.0,
-   "folate_mcg": 391.7,
-   "iron_mg": 11.9,
-   "calcium_mg": 630.7,
-   "potassium_mg": 4786.0,
-   "magnesium_mg": 306.5,
-   "zinc_mg": 4.0
+   "folate_mcg": 195.9,
+   "iron_mg": 5.5,
+   "calcium_mg": 315.3,
+   "potassium_mg": 2393.0,
+   "magnesium_mg": 153.3,
+   "zinc_mg": 2.0
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "malanga",
@@ -10529,10 +10861,12 @@
   "optional": [
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Haitian Akra is a Snacks & Street Food dish from Haiti.",
+  "description_bn": "হাইতিয়ান আকরা রেসিপি — Haiti এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Haiti"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10611,7 +10945,7 @@
    "kcal": 328,
    "protein": 12,
    "carbs": 72,
-   "fat": 0,
+   "fat": 0.9,
    "fiber_g": 23.4,
    "sugar_g": 39.2,
    "sodium_mg": 3421,
@@ -10647,10 +10981,12 @@
    "black-pepper",
    "roshun"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Haitian Pikliz is a Salad & Sides dish from Haiti.",
+  "description_bn": "হাইতিয়ান পিকলিজ রেসিপি — Haiti এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Haiti"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10769,7 +11105,11 @@
    "lime"
   ],
   "description": "Haitian spaghetti in a rich tomato and epis sauce with shredded chicken and hot pepper.",
-  "description_bn": "সমৃদ্ধ টমেটো ও এপি সসে ছেঁড়া মুরগি ও ঝাল মরিচ দিয়ে তৈরি হাইতিয়ান স্প্যাগেটি।"
+  "description_bn": "সমৃদ্ধ টমেটো ও এপি সসে ছেঁড়া মুরগি ও ঝাল মরিচ দিয়ে তৈরি হাইতিয়ান স্প্যাগেটি।",
+  "cuisines": [
+   "Haiti"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "haitian-fried-fish",
@@ -10883,10 +11223,12 @@
    "capsicum",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Haitian Fried Fish is a Fish & Seafood dish from Haiti.",
+  "description_bn": "হাইতিয়ান ভাজা মাছ রেসিপি — Haiti এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Haiti"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11003,10 +11345,12 @@
    "dodo",
    "pikliz"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Griot is a Meat & Chicken dish from Haiti.",
+  "description_bn": "গ্রিয়ট রেসিপি — Haiti এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Haiti"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11067,7 +11411,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1291.4,
    "protein": 35.6,
@@ -11110,7 +11454,10 @@
   "description": "Haitian rice cooked with white beans, onion, garlic and coconut milk, a comforting everyday plate.",
   "description_bn": "সাদা মটরশুঁটি, পেঁয়াজ, রসুন ও নারকেলের দুধ দিয়ে রান্না হাইতির ভাত, প্রতিদিনের আরামদায়ক খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "diri-ak-legim-haiti",
@@ -11148,10 +11495,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Long-Grain White Rice, Eggplant (Brinjal), Spinach, Carrot, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Long-Grain White Rice, Eggplant, Spinach, Carrot, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Long-Grain White Rice, Eggplant (Brinjal), Spinach, Carrot and Tomato and stir to mix everything together.",
+   "Add Long-Grain White Rice, Eggplant, Spinach, Carrot and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cabbage and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -11170,7 +11517,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 956.9,
    "protein": 24.4,
@@ -11213,7 +11560,10 @@
   "description": "Haitian rice served with legim, a slow-cooked stew of eggplant, spinach and carrots.",
   "description_bn": "বেগুন, পালং শাক ও গাজরের ধীরে রান্না লেজিমের সঙ্গে পরিবেশিত হাইতির ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "diri-ak-krab-haiti",
@@ -11273,7 +11623,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1256.9,
    "protein": 57.2,
@@ -11316,7 +11666,10 @@
   "description": "Haitian rice with crab cooked in coconut milk, onion, garlic and sweet pepper.",
   "description_bn": "কাঁকড়া, পেঁয়াজ, রসুন, ক্যাপসিকাম ও নারকেলের দুধ দিয়ে রান্না হাইতির ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "diri-ak-lambi-haiti",
@@ -11376,7 +11729,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1214.9,
    "protein": 45.8,
@@ -11419,7 +11772,10 @@
   "description": "Haitian rice with conch simmered in coconut milk with onion, garlic and sweet pepper.",
   "description_bn": "শঙ্খ, পেঁয়াজ, রসুন, ক্যাপসিকাম ও নারকেলের দুধ দিয়ে রান্না হাইতির ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "soup-kalalou-haiti",
@@ -11457,10 +11813,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Okra, Eggplant (Brinjal), Carrot, Potato, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Okra, Eggplant, Carrot, Potato, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Okra, Eggplant (Brinjal), Carrot, Potato and Tomato and stir to mix everything together.",
+   "Add Okra, Eggplant, Carrot, Potato and Tomato and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Spinach and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -11479,7 +11835,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 337.9,
    "protein": 13.2,
@@ -11522,7 +11878,10 @@
   "description": "Haitian okra soup with eggplant, carrots and potatoes in a savoury tomato broth.",
   "description_bn": "ঢেঁড়স, বেগুন, গাজর ও আলুর টমেটোর ঝোলে রান্না হাইতির সুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "soup-krab-haiti",
@@ -11582,7 +11941,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 678.4,
    "protein": 46.7,
@@ -11625,7 +11984,10 @@
   "description": "Haitian crab soup with potatoes, carrots and sweet pepper in a rich tomato broth.",
   "description_bn": "কাঁকড়া, আলু, গাজর ও ক্যাপসিকামের সমৃদ্ধ টমেটোর ঝোলে রান্না হাইতির সুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "soup-lambi-haiti",
@@ -11685,7 +12047,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 636.4,
    "protein": 35.3,
@@ -11728,7 +12090,10 @@
   "description": "Haitian conch soup with potatoes, carrots and sweet pepper in a savoury tomato broth.",
   "description_bn": "শঙ্খ, আলু, গাজর ও ক্যাপসিকামের টমেটোর ঝোলে রান্না হাইতির সুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "soup-legim-haiti",
@@ -11766,10 +12131,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Spinach, Carrot, Potato, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant, Spinach, Carrot, Potato, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Eggplant (Brinjal), Spinach, Carrot, Potato and Tomato and stir to mix everything together.",
+   "Add Eggplant, Spinach, Carrot, Potato and Tomato and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Cabbage and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -11788,7 +12153,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 342.4,
    "protein": 13.2,
@@ -11831,7 +12196,10 @@
   "description": "Haitian vegetable soup of eggplant, spinach, carrots and potatoes in tomato broth.",
   "description_bn": "বেগুন, পালং শাক, গাজর ও আলুর টমেটোর ঝোলে রান্না হাইতির সবজির সুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "legim-ak-poul-haiti",
@@ -11869,10 +12237,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Eggplant (Brinjal), Spinach, Carrot, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Eggplant, Spinach, Carrot, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Chicken, Eggplant (Brinjal), Spinach, Carrot and Tomato and stir to mix everything together.",
+   "Add Chicken, Eggplant, Spinach, Carrot and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cabbage and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -11891,7 +12259,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 556.9,
    "protein": 72.2,
@@ -11934,7 +12302,10 @@
   "description": "Haitian chicken legim, a slow-cooked stew of chicken with eggplant, spinach and carrots.",
   "description_bn": "মুরগি, বেগুন, পালং শাক ও গাজরের ধীরে রান্না হাইতির লেজিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "legim-ak-pwason-haiti",
@@ -11972,10 +12343,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Tilapia Fish, Eggplant (Brinjal), Spinach, Carrot, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tilapia Fish, Eggplant, Spinach, Carrot, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Tilapia Fish, Eggplant (Brinjal), Spinach, Carrot and Tomato and stir to mix everything together.",
+   "Add Tilapia Fish, Eggplant, Spinach, Carrot and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cabbage and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -11994,7 +12365,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 484.9,
    "protein": 62.2,
@@ -12037,7 +12408,10 @@
   "description": "Haitian fish legim, a slow-cooked stew of fish with eggplant, spinach and carrots.",
   "description_bn": "মাছ, বেগুন, পালং শাক ও গাজরের ধীরে রান্না হাইতির লেজিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "diri-ak-mayi-haiti",
@@ -12097,7 +12471,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 998.2,
    "protein": 24.1,
@@ -12140,7 +12514,10 @@
   "description": "Rice cooked with corn, tomato and onion.",
   "description_bn": "ভুট্টা, টমেটো ও পেঁয়াজের সঙ্গে রান্না করা ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "legim-ak-krab-haiti",
@@ -12178,10 +12555,10 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Cabbage, Brinjal, Onion, Crab and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cabbage, Eggplant, Onion, Crab and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Cabbage, Brinjal, Crab and Tomato and stir to mix everything together.",
+   "Add Cabbage, Eggplant, Crab and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves, Lime and Green Chilli near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12200,7 +12577,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 343.2,
    "protein": 43.1,
@@ -12243,7 +12620,10 @@
   "description": "Vegetable stew with crab, cabbage and eggplant, a Haitian legim.",
   "description_bn": "কাঁকড়া, বাঁধাকপি ও বেগুনের সঙ্গে সবজির ঝোল, হাইতির লেজিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "legim-ak-lambi-haiti",
@@ -12281,10 +12661,10 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Cabbage, Brinjal, Onion, Conch and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cabbage, Eggplant, Onion, Conch and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Cabbage, Brinjal, Conch and Tomato and stir to mix everything together.",
+   "Add Cabbage, Eggplant, Conch and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves, Lime and Green Chilli near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12303,7 +12683,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 301.2,
    "protein": 31.6,
@@ -12346,7 +12726,10 @@
   "description": "Vegetable stew with conch, cabbage and eggplant, a Haitian legim.",
   "description_bn": "শঙ্খ, বাঁধাকপি ও বেগুনের সঙ্গে সবজির ঝোল, হাইতির লেজিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "soup-mayi-haiti",
@@ -12406,7 +12789,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 329.2,
    "protein": 13.1,
@@ -12449,7 +12832,10 @@
   "description": "Sweet corn soup with milk, tomato and onion.",
   "description_bn": "দুধ, টমেটো ও পেঁয়াজের সঙ্গে মিষ্টি ভুট্টার স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "soup-bannann-haiti",
@@ -12509,7 +12895,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 637.2,
    "protein": 68.7,
@@ -12552,7 +12938,10 @@
   "description": "Plantain soup with chicken, tomato and onion.",
   "description_bn": "মুরগি, টমেটো ও পেঁয়াজের সঙ্গে কলার স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "poul-ak-krab-haiti",
@@ -12612,7 +13001,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 628.2,
    "protein": 102.9,
@@ -12655,7 +13044,10 @@
   "description": "Chicken stewed with crab, tomato and onion.",
   "description_bn": "কাঁকড়া, টমেটো ও পেঁয়াজের সঙ্গে রান্না করা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "pwason-ak-krab-haiti",
@@ -12715,7 +13107,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 421.2,
    "protein": 67.8,
@@ -12758,7 +13150,10 @@
   "description": "Fish stewed with crab, tomato and onion.",
   "description_bn": "কাঁকড়া, টমেটো ও পেঁয়াজের সঙ্গে রান্না করা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "kabrit-ak-bannann-haiti",
@@ -12818,7 +13213,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 593.2,
    "protein": 60.7,
@@ -12861,7 +13256,10 @@
   "description": "Goat stewed with plantain, tomato and onion.",
   "description_bn": "কলা, টমেটো ও পেঁয়াজের সঙ্গে রান্না করা ছাগলের মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "tassot-de-poul-haiti",
@@ -12921,7 +13319,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 459.2,
    "protein": 67.0,
@@ -12964,7 +13362,10 @@
   "description": "Fried chicken marinated in lime with onion and pepper, Haitian tassot.",
   "description_bn": "পেঁয়াজ ও মরিচের সঙ্গে লেবুতে ম্যারিনেট করা ভাজা মুরগি, হাইতির তাসো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "tassot-de-pwason-haiti",
@@ -13024,7 +13425,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 252.2,
    "protein": 31.8,
@@ -13067,7 +13468,10 @@
   "description": "Fried fish marinated in lime with onion and pepper, Haitian tassot.",
   "description_bn": "পেঁয়াজ ও মরিচের সঙ্গে লেবুতে ম্যারিনেট করা ভাজা মাছ, হাইতির তাসো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "diri-ak-kabrit-haiti",
@@ -13101,10 +13505,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Goat Meat, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Goat Meat, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Basmati Rice (General), Goat Meat, Tomato and Capsicum and stir to mix everything together.",
+   "Add Basmati Rice, Goat Meat, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves near the end so it stays fresh.",
    "Give it one last gentle stir.",
@@ -13123,7 +13527,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1111.2,
    "protein": 72.2,
@@ -13164,7 +13568,10 @@
   "description": "Rice with goat meat, tomato and peppers.",
   "description_bn": "টমেটো ও মরিচ দিয়ে ছাগলের মাংসের ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "diri-ak-tassot-haiti",
@@ -13198,10 +13605,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Beef, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Beef, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Basmati Rice (General), Beef, Tomato and Capsicum and stir to mix everything together.",
+   "Add Basmati Rice, Beef, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves near the end so it stays fresh.",
    "Give it one last gentle stir.",
@@ -13220,7 +13627,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1325.2,
    "protein": 70.2,
@@ -13261,7 +13668,10 @@
   "description": "Rice with fried beef tassot and peppers.",
   "description_bn": "মরিচ দিয়ে ভাজা গরুর মাংসের ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "legim-ak-kabrit-haiti",
@@ -13300,7 +13710,7 @@
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Cabbage, Goat Meat, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Eggplant (Brinjal) near the end so it stays fresh.",
+   "Stir in Eggplant near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -13317,7 +13727,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 463.9,
    "protein": 61.4,
@@ -13358,7 +13768,10 @@
   "description": "Stewed vegetables with goat meat.",
   "description_bn": "ছাগলের মাংস দিয়ে রান্না করা সবজি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "soup-kabrit-haiti",
@@ -13414,7 +13827,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 517.7,
    "protein": 60.8,
@@ -13455,7 +13868,10 @@
   "description": "Goat meat soup with vegetables and herbs.",
   "description_bn": "সবজি ও ভেষজ দিয়ে ছাগলের মাংসের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "soup-tassot-haiti",
@@ -13511,7 +13927,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 731.7,
    "protein": 58.8,
@@ -13552,7 +13968,10 @@
   "description": "Fried beef soup with vegetables and herbs.",
   "description_bn": "সবজি ও ভেষজ দিয়ে ভাজা গরুর মাংসের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "poul-ak-lambi-haiti",
@@ -13608,7 +14027,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 615.2,
    "protein": 104.0,
@@ -13649,7 +14068,10 @@
   "description": "Chicken with lobster in tomato sauce.",
   "description_bn": "টমেটোর সসে গলদা চিংড়ি দিয়ে মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "pwason-ak-lambi-haiti",
@@ -13705,7 +14127,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 543.2,
    "protein": 94.0,
@@ -13746,7 +14168,10 @@
   "description": "Fish with lobster in tomato sauce.",
   "description_bn": "টমেটোর সসে গলদা চিংড়ি দিয়ে মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "tassot-de-lambi-haiti",
@@ -13802,7 +14227,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 299.7,
    "protein": 42.5,
@@ -13843,7 +14268,10 @@
   "description": "Fried lobster with tomato, onion and peppers.",
   "description_bn": "টমেটো, পেঁয়াজ ও মরিচ দিয়ে ভাজা গলদা চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "tassot-de-krab-haiti",
@@ -13899,7 +14327,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 293.7,
    "protein": 41.0,
@@ -13940,7 +14368,10 @@
   "description": "Fried crab with tomato, onion and peppers.",
   "description_bn": "টমেটো, পেঁয়াজ ও মরিচ দিয়ে ভাজা কাঁকড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "mayi-moulen-ak-kabrit-haiti",
@@ -13974,7 +14405,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Corn Flour, Goat Meat, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Goat Meat, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Corn Flour, Goat Meat, Tomato and Capsicum and stir to mix everything together.",
@@ -13984,7 +14415,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কর্ন ফ্লাওয়ার, ছাগলের মাংস, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ছাগলের মাংস, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "কর্ন ফ্লাওয়ার, ছাগলের মাংস, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13996,7 +14427,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 752.2,
    "protein": 65.1,
@@ -14037,7 +14468,10 @@
   "description": "Cornmeal porridge with goat meat stew.",
   "description_bn": "ছাগলের মাংসের তরকারি দিয়ে ভুট্টার হালুয়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "labouyi-pitimi-haiti",
@@ -14073,10 +14507,10 @@
    "নারকেলের দুধ"
   ],
   "steps_en": [
-   "Get Millet (Proso Millet), Sugar, Vanilla Bean and Water ready before you start.",
+   "Get Millet, Sugar, Vanilla Bean and Water ready before you start.",
    "Heat Milk and Coconut Milk in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Millet (Proso Millet), Sugar, Vanilla Bean, Water, Milk and Coconut Milk and stir to mix everything together.",
+   "Add Millet, Sugar, Vanilla Bean, Water, Milk and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Nutmeg and Coconut Milk near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -14095,7 +14529,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 926.5,
    "protein": 22.2,
@@ -14137,7 +14571,10 @@
   "description": "Creamy Haitian millet porridge simmered in milk with cinnamon and vanilla, served warm for breakfast.",
   "description_bn": "দুধে দারুচিনি ও ভ্যানিলা দিয়ে ধীরে রান্না করা হাইতির ক্রিমি বাজরার পোরিজ, গরম গরম সকালের নাস্তায় পরিবেশিত হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "soup-patat-dous-haiti",
@@ -14199,7 +14636,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 474.4,
    "protein": 41.6,
@@ -14243,7 +14680,10 @@
   "description": "Hearty Haitian sweet potato soup with chicken and garden vegetables, seasoned with thyme and black pepper.",
   "description_bn": "মুরগি ও বাগানের সবজি দিয়ে তৈরি হাইতির মিষ্টি আলুর হৃদয়গ্রাহী স্যুপ, থাইম ও গোলমরিচে মসলা দেওয়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "oma-kreyol-haiti",
@@ -14283,7 +14723,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Lobster, Tomato, Onion, Capsicum, Lime and Tomato Paste — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lobster, Tomato, Onion, Capsicum and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Lobster, Tomato, Capsicum, Lime and Tomato Paste and stir to mix everything together.",
@@ -14293,7 +14733,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "লবস্টার, টমেটো, পেঁয়াজ, ক্যাপসিকাম, কাগজি লেবু ও টমেটো পেস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লবস্টার, টমেটো, পেঁয়াজ, ক্যাপসিকাম ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "লবস্টার, টমেটো, ক্যাপসিকাম, কাগজি লেবু ও টমেটো পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14305,7 +14745,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 319.5,
    "protein": 43.3,
@@ -14349,7 +14789,10 @@
   "description": "Fresh lobster simmered in a Haitian Creole tomato sauce with onion, garlic, sweet pepper and lime.",
   "description_bn": "পেঁয়াজ, রসুন, মিষ্টি মরিচ ও লেবু দিয়ে হাইতিয়ান ক্রেয়ল টমেটো সসে রান্না করা তাজা লবস্টার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "kribich-ak-kokoye-haiti",
@@ -14387,10 +14830,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Tomato, Onion, Capsicum and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Tomato, Onion, Capsicum and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Shrimp (Prawns), Tomato, Capsicum, Lime and Coconut Milk and stir to mix everything together.",
+   "Add Shrimp, Tomato, Capsicum, Lime and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Scotch Bonnet and Coriander Leaves near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
@@ -14409,7 +14852,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 479.7,
    "protein": 37.1,
@@ -14452,7 +14895,10 @@
   "description": "Haitian shrimp simmered in coconut milk with tomato, onion and sweet pepper until rich and fragrant.",
   "description_bn": "টমেটো, পেঁয়াজ ও মিষ্টি মরিচ দিয়ে নারকেলের দুধে রান্না করা হাইতির চিংড়ি, সমৃদ্ধ ও সুগন্ধি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "lam-veritab-fri-haiti",
@@ -14490,7 +14936,7 @@
   "steps_en": [
    "Wash and prepare Breadfruit and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
-   "Add Garlic and cook until soft and fragrant, stirring often, then add Lobon Mota (Coarse Salt) and Black Pepper and stir until fragrant.",
+   "Add Garlic and cook until soft and fragrant, stirring often, then add Coarse Salt and Black Pepper and stir until fragrant.",
    "Add Breadfruit and Lime and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Coriander Leaves near the end so they stay fresh.",
@@ -14510,7 +14956,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 372.5,
    "protein": 3.3,
@@ -14552,7 +14998,10 @@
   "description": "Crisp fried breadfruit slices seasoned with garlic, salt and lime, a classic Haitian side dish.",
   "description_bn": "রসুন, লবণ ও লেবু দিয়ে মসলা দেওয়া মুচমুচে ভাজা ব্রেডফ্রুটের টুকরো, হাইতির একটি ক্লাসিক পার্শ্বখাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "te-jenjanm-haiti",
@@ -14586,17 +15035,17 @@
    "মধু"
   ],
   "steps_en": [
-   "Wash and prepare Water, Sugar and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Ginger and cook until soft and fragrant, stirring often, then add Cinnamon and stir until fragrant.",
    "Add Water, Sugar and Lime and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Lemon and Honey (Modhu) near the end so they stay fresh.",
+   "Stir in Lemon and Honey near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "পানি, চিনি ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "পানি, চিনি ও কাগজি লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14608,7 +15057,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 126.7,
    "protein": 1.2,
@@ -14649,7 +15098,10 @@
   "description": "Warming Haitian ginger tea brewed with cinnamon and lime, sweetened and served hot.",
   "description_bn": "দারুচিনি ও লেবু দিয়ে তৈরি হাইতির উষ্ণ আদা চা, মিষ্টি করে গরম পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "ji-korosol-haiti",
@@ -14683,7 +15135,7 @@
    "জায়ফল"
   ],
   "steps_en": [
-   "Wash and prepare Soursop, Sugar, Lime, Vanilla Bean and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Soursop and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Milk in a large pot over medium heat.",
    "Add Soursop, Sugar, Lime, Vanilla Bean, Water and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -14692,7 +15144,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "সাওয়ারসপ, চিনি, কাগজি লেবু, ভ্যানিলা বিন ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সাওয়ারসপ ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ গরম করুন।",
    "সাওয়ারসপ, চিনি, কাগজি লেবু, ভ্যানিলা বিন, পানি ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14703,7 +15155,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 205.6,
    "protein": 4.7,
@@ -14744,7 +15196,10 @@
   "description": "Creamy Haitian soursop drink blended with milk, sugar, lime and vanilla until smooth and refreshing.",
   "description_bn": "দুধ, চিনি, লেবু ও ভ্যানিলা দিয়ে মিশিয়ে তৈরি হাইতির ক্রিমি সোরসপ পানীয়, মসৃণ ও সতেজ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "gato-bannann-haiti",
@@ -14782,17 +15237,17 @@
    "জায়ফল"
   ],
   "steps_en": [
-   "Wash and prepare Banana, Moida (Refined Flour), Sugar, Egg and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Banana and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Banana, Moida (Refined Flour), Sugar, Egg and Baking Powder and stir to mix everything together.",
+   "Add Banana, Refined Flour, Sugar, Egg and Baking Powder and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean and Nutmeg near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কলা, ময়দা, চিনি, ডিম ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কলা ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কলা, ময়দা, চিনি, ডিম ও বেকিং পাউডার দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14804,7 +15259,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1150.7,
    "protein": 35.0,
@@ -14847,7 +15302,10 @@
   "description": "Moist Haitian banana cake spiced with cinnamon, baked until golden and tender.",
   "description_bn": "দারুচিনিতে মসলা দেওয়া হাইতির নরম কলার কেক, সোনালি ও কোমল হওয়া পর্যন্ত বেক করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "salad-bannann-vet-haiti",
@@ -14905,7 +15363,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 485.0,
    "protein": 6.7,
@@ -14948,7 +15406,10 @@
   "description": "Haitian green banana salad with onion, lime and herbs, bright and tangy.",
   "description_bn": "পেঁয়াজ, লেবু ও ভেষজ দিয়ে তৈরি হাইতির সবুজ কলার সালাদ, উজ্জ্বল ও টক-মিষ্টি স্বাদের।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "diri-ak-kribich-haiti",
@@ -14984,10 +15445,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Long-Grain White Rice, Shrimp (Prawns), Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Long-Grain White Rice, Shrimp, Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Long-Grain White Rice, Shrimp (Prawns), Tomato and Capsicum and stir to mix everything together.",
+   "Add Long-Grain White Rice, Shrimp, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -15006,7 +15467,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 979.4,
    "protein": 48.9,
@@ -15048,7 +15509,10 @@
   "description": "Rice with shrimp, tomato and sweet pepper.",
   "description_bn": "চিংড়ি, টমেটো ও মিষ্টি মরিচ দিয়ে রান্না ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "legim-ak-kribich-haiti",
@@ -15086,10 +15550,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Cabbage, Carrot, Shrimp (Prawns), Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant, Cabbage, Carrot, Shrimp, Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Eggplant (Brinjal), Cabbage, Carrot, Shrimp (Prawns) and Tomato and stir to mix everything together.",
+   "Add Eggplant, Cabbage, Carrot, Shrimp and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -15108,7 +15572,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 335.4,
    "protein": 37.7,
@@ -15151,7 +15615,10 @@
   "description": "Legim vegetable stew with shrimp, eggplant and cabbage.",
   "description_bn": "চিংড়ি, বেগুন ও বাঁধাকপি দিয়ে তৈরি লেগিম সবজির স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "soup-kribich-haiti",
@@ -15187,10 +15654,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Tomato, Spanish Yellow Onion, Lime and Carrot — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Tomato, Spanish Yellow Onion, Lime and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Shrimp (Prawns), Tomato, Lime and Carrot and stir to mix everything together.",
+   "Add Shrimp, Tomato, Lime and Carrot and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Green Chilli and Coriander Leaves near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
@@ -15209,7 +15676,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 262.7,
    "protein": 34.5,
@@ -15251,7 +15718,10 @@
   "description": "Shrimp soup with tomato, lime and carrot.",
   "description_bn": "টমেটো, লেবু ও গাজর দিয়ে তৈরি চিংড়ির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "tassot-de-kribich-haiti",
@@ -15287,10 +15757,10 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Lime and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Lime and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Garlic and Spanish Yellow Onion and cook until soft and fragrant, stirring often, then add Black Pepper and Green Chilli and stir until fragrant.",
-   "Add Shrimp (Prawns) and Lime and stir to mix everything together.",
+   "Add Shrimp and Lime and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tomato and Parsley near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
@@ -15309,7 +15779,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 228.0,
    "protein": 33.8,
@@ -15351,7 +15821,10 @@
   "description": "Fried shrimp tassot marinated in lime, garlic and chilli.",
   "description_bn": "লেবু, রসুন ও মরিচে মাখানো ভাজা চিংড়ির তাসো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "pwason-ak-kribich-haiti",
@@ -15387,10 +15860,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Tilapia Fish, Shrimp (Prawns), Tomato, Spanish Yellow Onion and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tilapia Fish, Shrimp, Tomato, Spanish Yellow Onion and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Tilapia Fish, Shrimp (Prawns), Tomato and Lime and stir to mix everything together.",
+   "Add Tilapia Fish, Shrimp, Tomato and Lime and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Coriander Leaves near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
@@ -15409,7 +15882,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 479.7,
    "protein": 85.5,
@@ -15451,7 +15924,10 @@
   "description": "Fish and shrimp stewed in tomato with onion and lime.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবুতে চিংড়ির সঙ্গে রান্না মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "kribich-nan-sos-haiti",
@@ -15487,10 +15963,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Tomato, Spanish Yellow Onion, Lime and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Tomato, Spanish Yellow Onion, Lime and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Shrimp (Prawns), Tomato, Lime and Capsicum and stir to mix everything together.",
+   "Add Shrimp, Tomato, Lime and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Coriander Leaves near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
@@ -15509,7 +15985,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 251.7,
    "protein": 34.9,
@@ -15551,7 +16027,10 @@
   "description": "Shrimp in a spicy tomato sauce with onion and lime.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে ঝাল সসে রান্না চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "mayi-moulen-ak-poul-haiti",
@@ -15587,7 +16066,7 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Chicken, Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Cornmeal, Chicken, Tomato and Capsicum and stir to mix everything together.",
@@ -15597,7 +16076,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, মুরগি, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ভুট্টার গুঁড়া, মুরগি, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15609,7 +16088,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 813.9,
    "protein": 74.6,
@@ -15651,7 +16130,10 @@
   "description": "Cornmeal mayi moulen with stewed chicken and tomato.",
   "description_bn": "টমেটো দিয়ে রান্না মুরগির সঙ্গে ভুট্টার মায়ি মুলেন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "labouyi-patat-dous-haiti",
@@ -15685,17 +16167,17 @@
    "জায়ফল"
   ],
   "steps_en": [
-   "Wash and prepare Sweet Potato, Sugar and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sweet Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Milk in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
    "Add Sweet Potato, Sugar, Vanilla Bean and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Honey (Modhu) and Nutmeg near the end so they stay fresh.",
+   "Stir in Honey and Nutmeg near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মিষ্টি আলু, চিনি ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মিষ্টি আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মিষ্টি আলু, চিনি, ভ্যানিলা বিন ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15707,7 +16189,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 304.1,
    "protein": 5.8,
@@ -15748,7 +16230,10 @@
   "description": "Warm sweet potato porridge with cinnamon and vanilla.",
   "description_bn": "দারুচিনি ও ভ্যানিলা দিয়ে তৈরি গরম মিষ্টি আলুর পোরিজ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "dous-bannann-haiti",
@@ -15782,17 +16267,17 @@
    "জায়ফল"
   ],
   "steps_en": [
-   "Wash and prepare Banana, Sugar and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Banana — cut them into even pieces so they cook at the same speed.",
    "Heat Milk in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
    "Add Banana, Sugar, Vanilla Bean and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Honey (Modhu) and Nutmeg near the end so they stay fresh.",
+   "Stir in Honey and Nutmeg near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কলা, চিনি ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কলা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কলা, চিনি, ভ্যানিলা বিন ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15804,7 +16289,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 264.1,
    "protein": 4.5,
@@ -15845,7 +16330,10 @@
   "description": "Sweet banana pudding with cinnamon and vanilla.",
   "description_bn": "দারুচিনি ও ভ্যানিলা দিয়ে তৈরি মিষ্টি কলার পুডিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "salad-kribich-haiti",
@@ -15881,8 +16369,8 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash Shrimp (Prawns), Avocado, Tomato, Spanish Yellow Onion and Lime and cut into even pieces.",
-   "Put Shrimp (Prawns), Avocado, Tomato and Lime in a large bowl.",
+   "Wash Shrimp, Avocado, Tomato, Spanish Yellow Onion and Lime and cut into even pieces.",
+   "Put Shrimp, Avocado, Tomato and Lime in a large bowl.",
    "Drizzle over Olive Oil and Lime and toss gently.",
    "Add Green Chilli and Parsley and mix once more.",
    "Squeeze over Lime just before serving.",
@@ -15899,7 +16387,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 624.9,
    "protein": 36.0,
@@ -15941,7 +16429,10 @@
   "description": "Fresh shrimp salad with avocado, tomato and lime.",
   "description_bn": "অ্যাভোকাডো, টমেটো ও লেবু দিয়ে তৈরি তাজা চিংড়ির সালাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "diri-ak-pwa-wouj-haiti",
@@ -15979,10 +16470,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Rajma and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Kidney Beans and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Thyme and Scotch Bonnet and stir until fragrant.",
-   "Add Basmati Rice (General), Rajma and Coconut Milk and stir to mix everything together.",
+   "Add Basmati Rice, Kidney Beans and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -16001,7 +16492,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1556.9,
    "protein": 55.4,
@@ -16044,7 +16535,10 @@
   "description": "Rice cooked with red kidney beans in coconut milk with onion, garlic and thyme.",
   "description_bn": "পেঁয়াজ, রসুন ও থাইম দিয়ে নারকেলের দুধে লাল রাজমা দিয়ে রান্না করা ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "mayi-moulen-ak-vyann-haiti",
@@ -16080,7 +16574,7 @@
    "স্কচ বনেট"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Beef, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Cornmeal, Beef, Tomato and Capsicum and stir to mix everything together.",
@@ -16090,7 +16584,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, গরুর মাংস, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ভুট্টার গুঁড়া, গরুর মাংস, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16102,7 +16596,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 972.4,
    "protein": 64.4,
@@ -16144,7 +16638,10 @@
   "description": "Creamy cornmeal porridge served with stewed beef, onion, tomato and sweet pepper.",
   "description_bn": "পেঁয়াজ, টমেটো ও মিষ্টি মরিচ দিয়ে রান্না করা গরুর মাংসের সঙ্গে পরিবেশিত নরম ভুট্টার হালুয়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "mayi-moulen-ak-sos-pwa-haiti",
@@ -16180,17 +16677,17 @@
    "নারকেলের দুধ"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Rajma, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Kidney Beans, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Thyme and stir until fragrant.",
-   "Add Cornmeal, Rajma, Tomato and Coconut Milk and stir to mix everything together.",
+   "Add Cornmeal, Kidney Beans, Tomato and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Scotch Bonnet and Coconut Milk near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, রাজমা, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "রাজমা, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর থাইম দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভুট্টার গুঁড়া, রাজমা, টমেটো ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16202,7 +16699,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1171.9,
    "protein": 48.7,
@@ -16244,7 +16741,10 @@
   "description": "Smooth cornmeal porridge topped with a rich red bean sauce flavoured with thyme.",
   "description_bn": "থাইমের সুগন্ধে ঘন লাল শিমের ঝোল দিয়ে পরিবেশিত মসৃণ ভুট্টার হালুয়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "labouyi-ble-haiti",
@@ -16280,10 +16780,10 @@
    "মাখন"
   ],
   "steps_en": [
-   "Get Cracked Wheat (Jareesh), Caster Sugar and Vanilla Bean ready before you start.",
+   "Get Cracked Wheat, Caster Sugar and Vanilla Bean ready before you start.",
    "Heat Milk and Butter in a large pot over medium heat.",
    "Add Cinnamon and Nutmeg and stir until fragrant.",
-   "Add Cracked Wheat (Jareesh), Caster Sugar, Vanilla Bean and Milk and stir to mix everything together.",
+   "Add Cracked Wheat, Caster Sugar, Vanilla Bean and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lime and Butter near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -16302,7 +16802,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 916.9,
    "protein": 21.9,
@@ -16344,7 +16844,10 @@
   "description": "Warm wheat porridge cooked in milk with sugar, cinnamon, nutmeg and vanilla.",
   "description_bn": "চিনি, দারচিনি, জায়ফল ও ভ্যানিলা দিয়ে দুধে রান্না করা গরম গমের হালুয়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "kalalou-ak-vyann-haiti",
@@ -16404,7 +16907,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 658.4,
    "protein": 58.5,
@@ -16447,7 +16950,10 @@
   "description": "Okra stewed with beef, tomato, onion and garlic, finished with lime juice.",
   "description_bn": "টমেটো, পেঁয়াজ ও রসুন দিয়ে গরুর মাংসের সঙ্গে রান্না করা ঢেঁড়সের ঝোল, লেবুর রস দিয়ে শেষ করা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "lalo-ak-krab-haiti",
@@ -16507,7 +17013,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 532.4,
    "protein": 43.7,
@@ -16550,7 +17056,10 @@
   "description": "Leafy green stew with crab, okra and tomato, seasoned with chilli and lime.",
   "description_bn": "কাঁকড়া, ঢেঁড়স ও টমেটো দিয়ে রান্না করা পাতা শাকের ঝোল, মরিচ ও লেবু দিয়ে মশলা করা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "ji-papay-haiti",
@@ -16582,7 +17091,7 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Wash and prepare Papaya, Water, Sugar and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Papaya and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Milk in a large pot over medium heat.",
    "Add Papaya, Water, Sugar, Lime and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -16591,7 +17100,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "পেঁপে, পানি, চিনি ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁপে ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ গরম করুন।",
    "পেঁপে, পানি, চিনি, কাগজি লেবু ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -16602,7 +17111,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 193.6,
    "protein": 4.3,
@@ -16642,7 +17151,10 @@
   "description": "Fresh papaya blended with water, sugar and lime into a smooth chilled drink.",
   "description_bn": "পানি, চিনি ও লেবু দিয়ে মিশিয়ে তৈরি করা তাজা পেঁপের ঠান্ডা পানীয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "diri-ak-kalalou-haiti",
@@ -16680,10 +17192,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Okra, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Okra, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Thyme and stir until fragrant.",
-   "Add Basmati Rice (General), Okra, Tomato and Coconut Milk and stir to mix everything together.",
+   "Add Basmati Rice, Okra, Tomato and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Scotch Bonnet and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -16702,7 +17214,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1078.4,
    "protein": 21.5,
@@ -16745,7 +17257,10 @@
   "description": "Rice cooked with okra, tomato and onion in coconut milk with thyme.",
   "description_bn": "থাইম দিয়ে নারকেলের দুধে ঢেঁড়স, টমেটো ও পেঁয়াজ দিয়ে রান্না করা ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "pwason-ak-bannann-haiti",
@@ -16805,7 +17320,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 508.4,
    "protein": 47.6,
@@ -16848,7 +17363,10 @@
   "description": "Fried snapper served with ripe plantain in a tomato, onion and lime sauce.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবুর ঝোলে পাকা কলা দিয়ে পরিবেশিত ভাজা স্ন্যাপার মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  },
  {
   "id": "poul-ak-bannann-haiti",
@@ -16908,7 +17426,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 638.4,
    "protein": 68.6,
@@ -16951,6 +17469,9 @@
   "description": "Chicken stewed with ripe plantain, tomato, onion and thyme.",
   "description_bn": "পাকা কলা, টমেটো, পেঁয়াজ ও থাইম দিয়ে রান্না করা মুরগির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Haiti"
+  ]
  }
 ]

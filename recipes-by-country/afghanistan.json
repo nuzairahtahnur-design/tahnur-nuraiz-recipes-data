@@ -107,7 +107,11 @@
    "capsicum"
   ],
   "description": "Afghan Cucumber Salad — cool cucumber and yogurt salad with herbs.",
-  "description_bn": "আফগান শসার সালাদ — দই, ভেষজ ও লেবু দিয়ে ঠান্ডা শসার সালাদ।"
+  "description_bn": "আফগান শসার সালাদ — দই, ভেষজ ও লেবু দিয়ে ঠান্ডা শসার সালাদ।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sheer-chai",
@@ -210,7 +214,11 @@
    "pistachio"
   ],
   "description": "Sheer Chai — Afghan milk tea with cardamom, served sweet and hot.",
-  "description_bn": "শির চায় — এলাচ দিয়ে তৈরি মিষ্টি আফগান দুধ চা।"
+  "description_bn": "শির চায় — এলাচ দিয়ে তৈরি মিষ্টি আফগান দুধ চা।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "afghan-saffron-tea",
@@ -310,7 +318,11 @@
    "elach"
   ],
   "description": "Afghan Saffron Tea — black tea brewed with saffron and lemon.",
-  "description_bn": "আফগান জাফরান চা — জাফরান ও লেবু দিয়ে তৈরি আফগান কালো চা।"
+  "description_bn": "আফগান জাফরান চা — জাফরান ও লেবু দিয়ে তৈরি আফগান কালো চা।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kachaloo-qorma",
@@ -425,7 +437,11 @@
    "lemon"
   ],
   "description": "Kachaloo Qorma — Afghan potato stew with onion, tomato and spices.",
-  "description_bn": "কাচালু কোরমা — পেঁয়াজ, টমেটো ও মসলা দিয়ে রান্না আফগান আলুর তরকারি।"
+  "description_bn": "কাচালু কোরমা — পেঁয়াজ, টমেটো ও মসলা দিয়ে রান্না আফগান আলুর তরকারি।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "badenjan-qorma",
@@ -540,7 +556,11 @@
    "goru"
   ],
   "description": "Badenjan Qorma — Afghan eggplant stewed in a rich tomato sauce.",
-  "description_bn": "বাদেনজান কোরমা — টমেটোর ঝোলে রান্না আফগান বেগুনের তরকারি।"
+  "description_bn": "বাদেনজান কোরমা — টমেটোর ঝোলে রান্না আফগান বেগুনের তরকারি।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "alu-bukhara-qorma",
@@ -660,7 +680,11 @@
    "capsicum"
   ],
   "description": "Alu Bukhara Qorma — Afghan beef and potato stew with sweet dried plums.",
-  "description_bn": "আলু বোখারা কোরমা — শুকনো আলুবোখারা দিয়ে রান্না আফগান গরুর মাংস ও আলুর তরকারি।"
+  "description_bn": "আলু বোখারা কোরমা — শুকনো আলুবোখারা দিয়ে রান্না আফগান গরুর মাংস ও আলুর তরকারি।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "afghan-torshi",
@@ -772,7 +796,11 @@
    "dhonepata"
   ],
   "description": "Afghan Torshi — tangy pickled cauliflower, carrots and cucumber.",
-  "description_bn": "আফগান তরশি — টক-ঝাল আচারে ভেজানো ফুলকপি, গাজর ও শসা।"
+  "description_bn": "আফগান তরশি — টক-ঝাল আচারে ভেজানো ফুলকপি, গাজর ও শসা।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolani-kadu",
@@ -873,7 +901,7 @@
   "nutrition_full_estimated": true,
   "core": [
    "moida",
-   "kumra",
+   "pumpkin",
    "piyaj",
    "dhonepata",
    "black-pepper",
@@ -884,7 +912,11 @@
    "capsicum"
   ],
   "description": "Bolani Kadu — Afghan pan-fried flatbread stuffed with spiced pumpkin.",
-  "description_bn": "বোলানি কাদু — মসলাদার মিষ্টি কুমড়া ভরা আফগান তাওয়ায় ভাজা রুটি।"
+  "description_bn": "বোলানি কাদু — মসলাদার মিষ্টি কুমড়া ভরা আফগান তাওয়ায় ভাজা রুটি।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolani-gandana",
@@ -996,7 +1028,11 @@
    "roshun"
   ],
   "description": "Bolani Gandana — Afghan pan-fried flatbread stuffed with leeks and herbs.",
-  "description_bn": "বোলানি গান্দানা — পেঁয়াজকলি ও ভেষজ ভরা আফগান তাওয়ায় ভাজা রুটি।"
+  "description_bn": "বোলানি গান্দানা — পেঁয়াজকলি ও ভেষজ ভরা আফগান তাওয়ায় ভাজা রুটি।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shor-nakhod",
@@ -1111,7 +1147,11 @@
    "lemon"
   ],
   "description": "Shor Nakhod — Afghan chickpea stew with onion, tomato and warming spices.",
-  "description_bn": "শোর নখোদ — পেঁয়াজ, টমেটো ও মসলা দিয়ে রান্না আফগান ছোলার তরকারি।"
+  "description_bn": "শোর নখোদ — পেঁয়াজ, টমেটো ও মসলা দিয়ে রান্না আফগান ছোলার তরকারি।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "afghani-egg-curry",
@@ -1229,7 +1269,11 @@
    "capsicum"
   ],
   "description": "Afghani Egg Curry — Afghan home-style egg curry simmered with tomato, onion and cumin.",
-  "description_bn": "আফগান ডিমের তরকারি — টমেটো, পেঁয়াজ ও জিরা দিয়ে রান্না করা আফগান ঘরোয়া ডিমের তরকারি।"
+  "description_bn": "আফগান ডিমের তরকারি — টমেটো, পেঁয়াজ ও জিরা দিয়ে রান্না করা আফগান ঘরোয়া ডিমের তরকারি।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "afghani-date-cake",
@@ -1341,7 +1385,11 @@
    "elach"
   ],
   "description": "Afghani Date Cake — Afghan soft baked cake sweetened with dates.",
-  "description_bn": "আফগান খেজুরের কেক — খেজুর দিয়ে মিষ্টি করা আফগান নরম কেক।"
+  "description_bn": "আফগান খেজুরের কেক — খেজুর দিয়ে মিষ্টি করা আফগান নরম কেক।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "afghani-red-lentil-soup",
@@ -1459,7 +1507,11 @@
    "celery"
   ],
   "description": "Afghani Red Lentil Soup — Afghan warming soup of red lentils with carrot, tomato and cumin.",
-  "description_bn": "আফগান মুসুর ডালের স্যুপ — গাজর, টমেটো ও জিরা দিয়ে রান্না করা আফগান মুসুর ডালের স্যুপ।"
+  "description_bn": "আফগান মুসুর ডালের স্যুপ — গাজর, টমেটো ও জিরা দিয়ে রান্না করা আফগান মুসুর ডালের স্যুপ।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "afghani-cauliflower-stew",
@@ -1577,7 +1629,11 @@
    "lemon"
   ],
   "description": "Afghani Cauliflower Stew — Afghan cauliflower simmered with tomato, ginger and cumin.",
-  "description_bn": "আফগান ফুলকপির তরকারি — টমেটো, আদা ও জিরা দিয়ে রান্না করা আফগান ফুলকপির তরকারি।"
+  "description_bn": "আফগান ফুলকপির তরকারি — টমেটো, আদা ও জিরা দিয়ে রান্না করা আফগান ফুলকপির তরকারি।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "afghani-fried-tilapia",
@@ -1695,7 +1751,11 @@
    "kacha-morich"
   ],
   "description": "Afghani Fried Tilapia — Afghan crisp fried river fish seasoned with cumin and lemon.",
-  "description_bn": "আফগান ভাজা তেলাপিয়া — জিরা ও লেবু দিয়ে মসলা মাখানো আফগান মুচমুচে ভাজা মাছ।"
+  "description_bn": "আফগান ভাজা তেলাপিয়া — জিরা ও লেবু দিয়ে মসলা মাখানো আফগান মুচমুচে ভাজা মাছ।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "afghani-tomato-chutney",
@@ -1776,7 +1836,7 @@
    "kcal": 86,
    "protein": 3,
    "carbs": 19,
-   "fat": 0,
+   "fat": 2.0,
    "fiber_g": 9.5,
    "sugar_g": 18.2,
    "sodium_mg": 1248,
@@ -1813,7 +1873,11 @@
    "ada"
   ],
   "description": "Afghani Tomato Chutney — Afghan sharp tomato chutney with green chilli and vinegar.",
-  "description_bn": "আফগান টমেটোর চাটনি — কাঁচা মরিচ ও ভিনেগার দিয়ে তৈরি আফগান ঝাল টমেটোর চাটনি।"
+  "description_bn": "আফগান টমেটোর চাটনি — কাঁচা মরিচ ও ভিনেগার দিয়ে তৈরি আফগান ঝাল টমেটোর চাটনি।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "afghani-chickpea-salad",
@@ -1929,7 +1993,11 @@
    "radish"
   ],
   "description": "Afghani Chickpea Salad — Afghan fresh salad of chickpeas with tomato, cucumber and lemon.",
-  "description_bn": "আফগান ছোলার সালাদ — টমেটো, শসা ও লেবু দিয়ে তৈরি আফগান ছোলার তাজা সালাদ।"
+  "description_bn": "আফগান ছোলার সালাদ — টমেটো, শসা ও লেবু দিয়ে তৈরি আফগান ছোলার তাজা সালাদ।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "afghani-kidney-bean-stew",
@@ -2047,7 +2115,11 @@
    "capsicum"
   ],
   "description": "Afghani Kidney Bean Stew — Afghan hearty stew of red kidney beans with tomato and cumin.",
-  "description_bn": "আফগান রাজমার তরকারি — টমেটো ও জিরা দিয়ে রান্না করা আফগান রাজমার তরকারি।"
+  "description_bn": "আফগান রাজমার তরকারি — টমেটো ও জিরা দিয়ে রান্না করা আফগান রাজমার তরকারি।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "morgh-karahi",
@@ -2163,7 +2235,11 @@
    "capsicum"
   ],
   "description": "Morgh Karahi — Afghan chicken karahi simmered with tomato, ginger and cumin.",
-  "description_bn": "মুরগ কারাহি — টমেটো, আদা ও জিরা দিয়ে রান্না করা আফগান মুরগির কারাহি।"
+  "description_bn": "মুরগ কারাহি — টমেটো, আদা ও জিরা দিয়ে রান্না করা আফগান মুরগির কারাহি।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "afghani-omelette",
@@ -2277,7 +2353,11 @@
    "kacha-morich"
   ],
   "description": "Afghani Omelette — Afghan home-style omelette with tomato, onion and potato.",
-  "description_bn": "আফগান অমলেট — টমেটো, পেঁয়াজ ও আলু দিয়ে তৈরি আফগান ঘরোয়া অমলেট।"
+  "description_bn": "আফগান অমলেট — টমেটো, পেঁয়াজ ও আলু দিয়ে তৈরি আফগান ঘরোয়া অমলেট।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "morgh-palaw",
@@ -2396,7 +2476,11 @@
    "lemon"
   ],
   "description": "Morgh Palaw — Afghan chicken pulao with carrot, cardamom and long-grain rice.",
-  "description_bn": "মুরগ পালাও — গাজর, এলাচ ও লম্বা চালের সঙ্গে রান্না করা আফগান মুরগির পোলাও।"
+  "description_bn": "মুরগ পালাও — গাজর, এলাচ ও লম্বা চালের সঙ্গে রান্না করা আফগান মুরগির পোলাও।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zardalu-qorma",
@@ -2512,7 +2596,11 @@
    "dhonepata"
   ],
   "description": "Zardalu Qorma — Afghan lamb stew with dried apricots, onion and turmeric.",
-  "description_bn": "জারদালু কোরমা — শুকনো এপ্রিকট, পেঁয়াজ ও হলুদ দিয়ে রান্না করা আফগান ভেড়ার মাংসের ঝোল।"
+  "description_bn": "জারদালু কোরমা — শুকনো এপ্রিকট, পেঁয়াজ ও হলুদ দিয়ে রান্না করা আফগান ভেড়ার মাংসের ঝোল।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "borani-esfenaj",
@@ -2619,7 +2707,11 @@
    "dhonepata"
   ],
   "description": "Borani Esfenaj — Afghan spinach folded into garlicky yogurt with olive oil.",
-  "description_bn": "বোরানি এসফেনাজ — রসুন-দই ও জলপাই তেলে মেশানো আফগান পালং।"
+  "description_bn": "বোরানি এসফেনাজ — রসুন-দই ও জলপাই তেলে মেশানো আফগান পালং।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lavash-afghani",
@@ -2726,7 +2818,11 @@
    "kalojira"
   ],
   "description": "Lavash — Afghan thin flatbread baked soft, usually topped with sesame seeds.",
-  "description_bn": "লাভাশ — তিল ছিটিয়ে বেক করা আফগান পাতলা নরম রুটি।"
+  "description_bn": "লাভাশ — তিল ছিটিয়ে বেক করা আফগান পাতলা নরম রুটি।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kabab-e-gosht",
@@ -2837,7 +2933,11 @@
    "dhonepata"
   ],
   "description": "Kabab-e Gosht — Afghan grilled beef kabab marinated in yogurt, onion and lemon.",
-  "description_bn": "গরুর কাবাব — দই, পেঁয়াজ ও লেবুতে মাখানো আফগান গ্রিল করা গরুর কাবাব।"
+  "description_bn": "গরুর কাবাব — দই, পেঁয়াজ ও লেবুতে মাখানো আফগান গ্রিল করা গরুর কাবাব।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "qorma-e-morgh",
@@ -2953,7 +3053,11 @@
    "lemon"
   ],
   "description": "Qorma-e Morgh — Afghan chicken stew with onion, tomato, ginger and turmeric.",
-  "description_bn": "মুরগির কোরমা — পেঁয়াজ, টমেটো, আদা ও হলুদ দিয়ে রান্না করা আফগান মুরগির ঝোল।"
+  "description_bn": "মুরগির কোরমা — পেঁয়াজ, টমেটো, আদা ও হলুদ দিয়ে রান্না করা আফগান মুরগির ঝোল।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "baklava-afghani",
@@ -3066,7 +3170,11 @@
    "lemon"
   ],
   "description": "Baklava — Afghan layered pastry filled with pistachios and walnuts in sugar syrup.",
-  "description_bn": "বাকলাভা — চিনির সিরায় ভেজানো পেস্তা ও আখরোট ভরা আফগান স্তরযুক্ত মিষ্টি।"
+  "description_bn": "বাকলাভা — চিনির সিরায় ভেজানো পেস্তা ও আখরোট ভরা আফগান স্তরযুক্ত মিষ্টি।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jalebi-afghani",
@@ -3177,7 +3285,11 @@
    "pistachio"
   ],
   "description": "Jalebi — Afghan crisp syrup-soaked spirals flavoured with saffron and cardamom.",
-  "description_bn": "জিলাপি — জাফরান ও এলাচের সুবাসে ভেজানো আফগান মুচমুচে রসের মিষ্টি।"
+  "description_bn": "জিলাপি — জাফরান ও এলাচের সুবাসে ভেজানো আফগান মুচমুচে রসের মিষ্টি।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sheer-khurma-afghani",
@@ -3290,7 +3402,11 @@
    "saffron"
   ],
   "description": "Sheer Khurma — Afghan vermicelli milk pudding with dates, pistachios and almonds.",
-  "description_bn": "শির খুরমা — খেজুর, পেস্তা ও বাদাম দিয়ে রান্না করা আফগান সেমাইয়ের দুধের মিষ্টি।"
+  "description_bn": "শির খুরমা — খেজুর, পেস্তা ও বাদাম দিয়ে রান্না করা আফগান সেমাইয়ের দুধের মিষ্টি।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "qorma-e-sabzi",
@@ -3406,7 +3522,11 @@
    "lemon"
   ],
   "description": "Qorma-e Sabzi — Afghan spinach and lamb stew with onion, garlic and turmeric.",
-  "description_bn": "সবজি কোরমা — পেঁয়াজ, রসুন ও হলুদ দিয়ে রান্না করা আফগান পালং ও ভেড়ার মাংসের ঝোল।"
+  "description_bn": "সবজি কোরমা — পেঁয়াজ, রসুন ও হলুদ দিয়ে রান্না করা আফগান পালং ও ভেড়ার মাংসের ঝোল।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "seekh-kabab-afghani",
@@ -3529,7 +3649,11 @@
    "lemon"
   ],
   "description": "Seekh kabab — spiced minced lamb pressed onto skewers and grilled over charcoal, served hot with naan and onion.",
-  "description_bn": "সিখ কাবাব — মশলাদার মাটনের কিমা শিকে চেপে কয়লার আগুনে ঝলসানো হয়, গরম গরম নান ও পেঁয়াজের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "সিখ কাবাব — মশলাদার মাটনের কিমা শিকে চেপে কয়লার আগুনে ঝলসানো হয়, গরম গরম নান ও পেঁয়াজের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pacha-afghanistan",
@@ -3650,7 +3774,11 @@
    "lemon"
   ],
   "description": "Pacha — goat trotters simmered for hours with onion, garlic and spices until the broth turns thick and rich, a traditional Afghan breakfast soup.",
-  "description_bn": "পাচা — ছাগলের পায়া পেঁয়াজ, রসুন ও মশলা দিয়ে ঘণ্টার পর ঘণ্টা সেদ্ধ করা হয়, যতক্ষণ না ঝোল ঘন ও স্বাদে ভরপুর হয়; আফগানদের একটি ঐতিহ্যবাহী সকালের স্যুপ।"
+  "description_bn": "পাচা — ছাগলের পায়া পেঁয়াজ, রসুন ও মশলা দিয়ে ঘণ্টার পর ঘণ্টা সেদ্ধ করা হয়, যতক্ষণ না ঝোল ঘন ও স্বাদে ভরপুর হয়; আফগানদের একটি ঐতিহ্যবাহী সকালের স্যুপ।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "halwa-e-zardak",
@@ -3765,7 +3893,11 @@
    "kishmish"
   ],
   "description": "Halwa-e zardak — grated carrots cooked down slowly with milk, sugar and ghee into a rich halwa, scented with cardamom and topped with nuts.",
-  "description_bn": "হালওয়া-ই জারদাক — কোরানো গাজর দুধ, চিনি ও ঘি দিয়ে ধীরে ধীরে রান্না করে ঘন হালওয়া বানানো হয়, এলাচের সুগন্ধ ও উপরে বাদাম ছড়িয়ে পরিবেশন করা হয়।"
+  "description_bn": "হালওয়া-ই জারদাক — কোরানো গাজর দুধ, চিনি ও ঘি দিয়ে ধীরে ধীরে রান্না করে ঘন হালওয়া বানানো হয়, এলাচের সুগন্ধ ও উপরে বাদাম ছড়িয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "afghani-biryani",
@@ -3895,7 +4027,11 @@
    "lemon"
   ],
   "description": "Afghani biryani — spiced chicken layered with fragrant basmati rice and browned onions, steamed together until the rice takes on the masala.",
-  "description_bn": "আফগান বিরিয়ানি — মশলাদার মুরগি সুগন্ধি বাসমতী ভাত ও ভাজা পেঁয়াজের সঙ্গে স্তরে স্তরে সাজিয়ে একসঙ্গে ভাপে রান্না করা হয়, যাতে ভাতে মশলার স্বাদ মিশে যায়।"
+  "description_bn": "আফগান বিরিয়ানি — মশলাদার মুরগি সুগন্ধি বাসমতী ভাত ও ভাজা পেঁয়াজের সঙ্গে স্তরে স্তরে সাজিয়ে একসঙ্গে ভাপে রান্না করা হয়, যাতে ভাতে মশলার স্বাদ মিশে যায়।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zardalu-palaw",
@@ -4014,7 +4150,11 @@
    "walnut"
   ],
   "description": "Zardalu palaw — fragrant basmati rice layered with sweet dried apricots, carrots, raisins and nuts, a festive Afghan pilaf.",
-  "description_bn": "জারদালু পালাও — সুগন্ধি বাসমতী ভাতে মিষ্টি শুকনো খুবানি, গাজর, কিশমিশ ও বাদাম মেশানো হয়, উৎসবের একটি আফগান পালাও।"
+  "description_bn": "জারদালু পালাও — সুগন্ধি বাসমতী ভাতে মিষ্টি শুকনো খুবানি, গাজর, কিশমিশ ও বাদাম মেশানো হয়, উৎসবের একটি আফগান পালাও।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "qorma-e-dal-nakhod",
@@ -4135,7 +4275,11 @@
    "ghee"
   ],
   "description": "Qorma-e dal nakhod — chickpeas and lentils stewed together in a spiced tomato sauce, a hearty meat-free Afghan qorma.",
-  "description_bn": "কোরমা-ই ডাল নাখোদ — ছোলা ও ডাল মশলাদার টমেটোর ঝোলে একসঙ্গে রান্না করা হয়, মাংস ছাড়া একটি পেট-ভরা আফগান কোরমা।"
+  "description_bn": "কোরমা-ই ডাল নাখোদ — ছোলা ও ডাল মশলাদার টমেটোর ঝোলে একসঙ্গে রান্না করা হয়, মাংস ছাড়া একটি পেট-ভরা আফগান কোরমা।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "qorma-e-bamya",
@@ -4256,7 +4400,11 @@
    "lemon"
   ],
   "description": "Qorma-e bamya — okra simmered in a spiced tomato sauce with tender lamb, a homely Afghan qorma served with rice.",
-  "description_bn": "কোরমা-ই বামিয়া — মশলাদার টমেটোর ঝোলে নরম মাটনের সঙ্গে ঢেঁড়স রান্না করা হয়, ভাতের সঙ্গে পরিবেশন করা একটি ঘরোয়া আফগান কোরমা।"
+  "description_bn": "কোরমা-ই বামিয়া — মশলাদার টমেটোর ঝোলে নরম মাটনের সঙ্গে ঢেঁড়স রান্না করা হয়, ভাতের সঙ্গে পরিবেশন করা একটি ঘরোয়া আফগান কোরমা।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gosht-karahi",
@@ -4374,7 +4522,11 @@
    "holud"
   ],
   "description": "Gosht karahi — lamb seared in a wok-like karahi with tomatoes, ginger, garlic and green chillies, finished with fresh coriander.",
-  "description_bn": "গোশত কারাহি — কারাহিতে মাটন ভেজে টমেটো, আদা, রসুন ও কাঁচা মরিচ দিয়ে রান্না করা হয়, শেষে তাজা ধনেপাতা ছড়িয়ে পরিবেশন করা হয়।"
+  "description_bn": "গোশত কারাহি — কারাহিতে মাটন ভেজে টমেটো, আদা, রসুন ও কাঁচা মরিচ দিয়ে রান্না করা হয়, শেষে তাজা ধনেপাতা ছড়িয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shabdeg",
@@ -4492,7 +4644,11 @@
    "dhonepata"
   ],
   "description": "Shabdeg — lamb and turnip cooked slowly overnight in a sealed pot until the meat falls apart, a warming Kabul winter stew.",
-  "description_bn": "শবদেগ — মাটন ও শালগম ঢাকা হাঁড়িতে সারা রাত ধীরে ধীরে রান্না করা হয়, যতক্ষণ না মাংস নরম হয়ে খুলে যায়; কাবুলের শীতের একটি উষ্ণ স্ট্যু।"
+  "description_bn": "শবদেগ — মাটন ও শালগম ঢাকা হাঁড়িতে সারা রাত ধীরে ধীরে রান্না করা হয়, যতক্ষণ না মাংস নরম হয়ে খুলে যায়; কাবুলের শীতের একটি উষ্ণ স্ট্যু।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chapli-kabab",
@@ -4610,7 +4766,11 @@
    "holud"
   ],
   "description": "Chapli kabab — a flat, pan-fried minced beef kabab topped with tomato and onion, sharpened with pomegranate seeds and green chilli, a Pashtun favourite.",
-  "description_bn": "চাপলি কাবাব — টমেটো ও পেঁয়াজ দিয়ে সাজানো চ্যাপ্টা ভাজা গরুর মাংসের কিমার কাবাব, ডালিমের বীজ ও কাঁচা মরিচের ঝাল যুক্ত, পশতুনদের একটি প্রিয় খাবার।"
+  "description_bn": "চাপলি কাবাব — টমেটো ও পেঁয়াজ দিয়ে সাজানো চ্যাপ্টা ভাজা গরুর মাংসের কিমার কাবাব, ডালিমের বীজ ও কাঁচা মরিচের ঝাল যুক্ত, পশতুনদের একটি প্রিয় খাবার।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "doogh-afghani",
@@ -4716,7 +4876,11 @@
    "lemon"
   ],
   "description": "Doogh — chilled yogurt drink with mint and a pinch of salt, refreshing beside rich kabab and pulao.",
-  "description_bn": "দুগ — পুদিনা ও এক চিমটি লবণ দিয়ে ঠান্ডা দইয়ের পানীয়, মসলাদার কাবাব ও পোলাওয়ের পাশে সতেজ করে।"
+  "description_bn": "দুগ — পুদিনা ও এক চিমটি লবণ দিয়ে ঠান্ডা দইয়ের পানীয়, মসলাদার কাবাব ও পোলাওয়ের পাশে সতেজ করে।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "qatlama",
@@ -4822,7 +4986,11 @@
    "sunflower-oil"
   ],
   "description": "Qatlama — flaky layered flatbread brushed with ghee and sprinkled with sesame, torn and shared warm.",
-  "description_bn": "কাতলামা — ঘি মাখানো ও তিল ছিটানো স্তরযুক্ত মুচমুচে ফ্ল্যাটব্রেড, গরম গরম ছিঁড়ে ভাগ করে খাওয়া হয়।"
+  "description_bn": "কাতলামা — ঘি মাখানো ও তিল ছিটানো স্তরযুক্ত মুচমুচে ফ্ল্যাটব্রেড, গরম গরম ছিঁড়ে ভাগ করে খাওয়া হয়।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "malida",
@@ -4928,7 +5096,11 @@
    "kishmish"
   ],
   "description": "Malida — sweet crumbled flatbread mixed with ghee, sugar and cardamom, topped with pistachio.",
-  "description_bn": "মালিদা — ঘি, চিনি ও এলাচ মাখানো গুঁড়ো করা মিষ্টি রুটি, ওপরে পেস্তাবাদাম দেওয়া হয়।"
+  "description_bn": "মালিদা — ঘি, চিনি ও এলাচ মাখানো গুঁড়ো করা মিষ্টি রুটি, ওপরে পেস্তাবাদাম দেওয়া হয়।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shami-kabab-afghani",
@@ -5045,7 +5217,11 @@
    "black-pepper"
   ],
   "description": "Shami kabab — tender patties of minced beef and split lentils, pan-fried until crisp outside and soft inside.",
-  "description_bn": "শামি কাবাব — কিমা করা গরুর মাংস ও ডালের নরম টিকিয়া, বাইরে মুচমুচে ও ভেতরে নরম করে ভাজা হয়।"
+  "description_bn": "শামি কাবাব — কিমা করা গরুর মাংস ও ডালের নরম টিকিয়া, বাইরে মুচমুচে ও ভেতরে নরম করে ভাজা হয়।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mastawa",
@@ -5156,7 +5332,11 @@
    "kacha-morich"
   ],
   "description": "Mastawa — comforting rice soup simmered in yogurt with beef, chickpeas and dried mint.",
-  "description_bn": "মাস্তাওয়া — দইয়ে সেদ্ধ চালের স্যুপ, গরুর মাংস, ছোলা ও শুকনো পুদিনা দিয়ে রান্না করা আরামদায়ক খাবার।"
+  "description_bn": "মাস্তাওয়া — দইয়ে সেদ্ধ চালের স্যুপ, গরুর মাংস, ছোলা ও শুকনো পুদিনা দিয়ে রান্না করা আরামদায়ক খাবার।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sambosa-afghani",
@@ -5218,7 +5398,7 @@
    "ডো পাতলা বেলে লম্বা আয়তাকার, প্রায় 10 সেমি বাই 25 সেমি, কাটুন৤",
    "প্রতিটি আয়তাকার অর্ধেক করে দুটি ফিতা বানান৤ এক প্রান্ত ভাঁজ করে ত্রিভুজ পকেট বানান৤",
    "পকেটে এক চামচ পুর ভরে ফিতা বারবার ভাঁজ করে ত্রিভুজ বানান, শেষ কিনারা সামান্য পানি দিয়ে বন্ধ করুন৤",
-   "গভীর কড়াইয়ে তেল 175°C তাপে গরম করুন৤ এক চিমটি ডো দিলে সঙ্গে সঙ্গে শব্দ করবে৤",
+   "গভীর কড়াইয়ে তেল 175°সে তাপে গরম করুন৤ এক চিমটি ডো দিলে সঙ্গে সঙ্গে শব্দ করবে৤",
    "সামবোসা কয়েকটি করে প্রতি দিকে 3 মিনিট ভাজুন, মচমচে ও সোনালি হওয়া পর্যন্ত৤ সাবধানে তেলে ছাড়ুন; গরম তেল ছিটকে আসে৤",
    "কিচেন পেপারে তেল ঝরিয়ে গরম থাকতে সামান্য লবণ ছিটান৤",
    "চাটনির সঙ্গে গরম পরিবেশন করুন৤ সেরা মচমচে ভাবের জন্য সঙ্গে সঙ্গে খান৤"
@@ -5267,7 +5447,11 @@
    "roshun"
   ],
   "description": "Sambosa — crisp fried pastry stuffed with spiced potato, onion and coriander, an Afghan tea-time favourite.",
-  "description_bn": "সামবোসা — মসলাদার আলু, পেঁয়াজ ও ধনেপাতা ভরে মুচমুচে ভাজা পেস্ট্রি, আফগানদের চায়ের সময়ের প্রিয় নাশতা।"
+  "description_bn": "সামবোসা — মসলাদার আলু, পেঁয়াজ ও ধনেপাতা ভরে মুচমুচে ভাজা পেস্ট্রি, আফগানদের চায়ের সময়ের প্রিয় নাশতা।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rote",
@@ -5319,14 +5503,14 @@
    "Store in a tin for up to 3 days; toast slices the next day."
   ],
   "steps_bn": [
-   "দুধ প্রায় 40°C তাপে হালকা গরম করে ইস্ট ও এক চা চামচ চিনি মেশান৤ 10 মিনিট রাখুন, ফেনা ওঠা পর্যন্ত৤",
+   "দুধ প্রায় 40°সে তাপে হালকা গরম করে ইস্ট ও এক চা চামচ চিনি মেশান৤ 10 মিনিট রাখুন, ফেনা ওঠা পর্যন্ত৤",
    "ডিম, চিনি, এলাচ ও ভ্যানিলা (ব্যবহার করলে) ফেটান, হালকা হওয়া পর্যন্ত৤",
    "ইস্টের মিশ্রণ ও গলানো মাখন ঢেলে নাড়ুন৤",
    "ময়দা দিয়ে নরম ডো বানিয়ে 8 মিনিট মেখে মসৃণ ও স্থিতিস্থাপক করুন৤",
    "ঢেকে গরম জায়গায় 1 ঘণ্টা রাখুন, দ্বিগুণ হওয়া পর্যন্ত৤",
    "ডো হালকা চেপে ঘি মাখানো ট্রেতে গোল রুটির আকার দিন৤",
    "ঢেকে 30 মিনিট ফুলতে দিন৤",
-   "ওভেন 180°C তাপে গরম করুন৤ উপরে সামান্য দুধ লাগিয়ে তিল (ব্যবহার করলে) ছড়িয়ে দিন৤",
+   "ওভেন 180°সে তাপে গরম করুন৤ উপরে সামান্য দুধ লাগিয়ে তিল (ব্যবহার করলে) ছড়িয়ে দিন৤",
    "25 থেকে 30 মিনিট বেক করুন, গাঢ় সোনালি ও তলায় টোকা দিলে ফাঁপা শব্দ হওয়া পর্যন্ত৤",
    "কাটার আগে তারের র্যাকে 15 মিনিট ঠান্ডা করুন৤",
    "চা, মাখন বা জ্যামের সঙ্গে গরম পরিবেশন করুন৤",
@@ -5376,7 +5560,11 @@
    "vanilla-powder"
   ],
   "description": "Rote — soft, sweet Afghan bread flavoured with cardamom, baked golden and shared with tea.",
-  "description_bn": "রোটে — এলাচের সুগন্ধে নরম মিষ্টি আফগান রুটি, সোনালি করে বেক করে চায়ের সঙ্গে ভাগ করে খাওয়া হয়।"
+  "description_bn": "রোটে — এলাচের সুগন্ধে নরম মিষ্টি আফগান রুটি, সোনালি করে বেক করে চায়ের সঙ্গে ভাগ করে খাওয়া হয়।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shola-e-zard",
@@ -5487,7 +5675,11 @@
    "kishmish"
   ],
   "description": "Shola-e-zard — golden saffron rice pudding with cardamom and rose water, garnished with pistachio.",
-  "description_bn": "শোলা-ই-জারদ — জাফরান, এলাচ ও গোলাপজলে সোনালি চালের পুডিং, ওপরে পেস্তাবাদাম ছিটানো হয়।"
+  "description_bn": "শোলা-ই-জারদ — জাফরান, এলাচ ও গোলাপজলে সোনালি চালের পুডিং, ওপরে পেস্তাবাদাম ছিটানো হয়।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chutney-gashneez",
@@ -5597,7 +5789,11 @@
    "pink-salt"
   ],
   "description": "Chutney gashneez — bright green coriander chutney with walnut, vinegar and chilli, served with kabab and pulao.",
-  "description_bn": "চাটনি গাশনিজ — আখরোট, ভিনেগার ও মরিচ দিয়ে বানানো সবুজ ধনেপাতার চাটনি, কাবাব ও পোলাওয়ের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "চাটনি গাশনিজ — আখরোট, ভিনেগার ও মরিচ দিয়ে বানানো সবুজ ধনেপাতার চাটনি, কাবাব ও পোলাওয়ের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "salata-afghani",
@@ -5707,7 +5903,11 @@
    "roshun"
   ],
   "description": "Afghan salad — crisp tomato, cucumber and onion tossed with lemon, fresh coriander and green chilli.",
-  "description_bn": "আফগান সালাদ — টমেটো, শসা ও পেঁয়াজ লেবু, তাজা ধনেপাতা ও কাঁচা মরিচ দিয়ে মাখানো মুচমুচে সালাদ।"
+  "description_bn": "আফগান সালাদ — টমেটো, শসা ও পেঁয়াজ লেবু, তাজা ধনেপাতা ও কাঁচা মরিচ দিয়ে মাখানো মুচমুচে সালাদ।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sheer-pira",
@@ -5818,7 +6018,11 @@
    "kishmish"
   ],
   "description": "Milk fudge cut into diamonds, an Afghan festive sweet.",
-  "description_bn": "হীরার আকারে কাটা দুধের বরফি, আফগান উৎসবের মিষ্টি।"
+  "description_bn": "হীরার আকারে কাটা দুধের বরফি, আফগান উৎসবের মিষ্টি।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "qurut-afghan",
@@ -5926,7 +6130,11 @@
    "mint-chutney"
   ],
   "description": "Sun-dried sour yoghurt balls rehydrated into a tangy sauce over rice.",
-  "description_bn": "রোদে শুকানো টক দইয়ের বল ভিজিয়ে টক সস, ভাতের ওপর পরিবেশিত।"
+  "description_bn": "রোদে শুকানো টক দইয়ের বল ভিজিয়ে টক সস, ভাতের ওপর পরিবেশিত।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "qaymaq",
@@ -6035,7 +6243,11 @@
    "almond"
   ],
   "description": "Thick clotted cream served with honey and bread, an Afghan breakfast luxury.",
-  "description_bn": "মধু ও রুটির সঙ্গে ঘন জমাট ক্রিম, আফগান নাশতার বিলাসিতা।"
+  "description_bn": "মধু ও রুটির সঙ্গে ঘন জমাট ক্রিম, আফগান নাশতার বিলাসিতা।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gosh-e-fil",
@@ -6146,7 +6358,11 @@
    "saffron"
   ],
   "description": "\"Elephant ear\" pastry dusted with pistachio, an Afghan sweet.",
-  "description_bn": "\"হাতির কান\" পেস্ট্রি পেস্তা ছড়ানো, আফগান মিষ্টি।"
+  "description_bn": "\"হাতির কান\" পেস্ট্রি পেস্তা ছড়ানো, আফগান মিষ্টি।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "saji",
@@ -6256,7 +6472,11 @@
    "green-chilli-paste"
   ],
   "description": "Slow-roasted lamb or chicken, an Afghan southern-border speciality.",
-  "description_bn": "ধীরে রোস্ট করা ভেড়া বা মুরগি, আফগান দক্ষিণ সীমান্তের বিশেষত্ব।"
+  "description_bn": "ধীরে রোস্ট করা ভেড়া বা মুরগি, আফগান দক্ষিণ সীমান্তের বিশেষত্ব।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "haft-mewa",
@@ -6364,7 +6584,11 @@
    "cashew"
   ],
   "description": "\"Seven fruits\" compote of dried fruits and nuts, a Nowruz speciality.",
-  "description_bn": "\"সাত ফল\" শুকনো ফল ও বাদামের মিশ্রণ, নওরোজের বিশেষত্ব।"
+  "description_bn": "\"সাত ফল\" শুকনো ফল ও বাদামের মিশ্রণ, নওরোজের বিশেষত্ব।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "albalo-palaw",
@@ -6482,7 +6706,11 @@
    "kishmish"
   ],
   "description": "Sweet rice with sour cherries, an Afghan festive palaw.",
-  "description_bn": "টক চেরি দিয়ে মিষ্টি ভাত, আফগান উৎসবের পালাও।"
+  "description_bn": "টক চেরি দিয়ে মিষ্টি ভাত, আফগান উৎসবের পালাও।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mash-palaw",
@@ -6601,7 +6829,11 @@
    "lemon"
   ],
   "description": "Sweet-and-sour vegetarian pilaf with mung beans, apricots and bulgur.",
-  "description_bn": "মুগ ডাল, খুবানি ও বুলগুর দিয়ে টক-মিষ্টি নিরামিষ পুলাও।"
+  "description_bn": "মুগ ডাল, খুবানি ও বুলগুর দিয়ে টক-মিষ্টি নিরামিষ পুলাও।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bonjan-e-roomi-palaw",
@@ -6713,7 +6945,11 @@
    "mutton"
   ],
   "description": "Red rice coloured with tomato qorma, an Afghan festive palaw.",
-  "description_bn": "টমেটো কোরমায় রাঙানো লাল ভাত, আফগান উৎসবের পালাও।"
+  "description_bn": "টমেটো কোরমায় রাঙানো লাল ভাত, আফগান উৎসবের পালাও।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zamarod-palaw",
@@ -6829,7 +7065,11 @@
    "mutton"
   ],
   "description": "Emerald-green spinach rice with herbs, an Afghan festive palaw.",
-  "description_bn": "ভেষজ দিয়ে পান্না সবুজ পালং ভাত, আফগান উৎসবের পালাও।"
+  "description_bn": "ভেষজ দিয়ে পান্না সবুজ পালং ভাত, আফগান উৎসবের পালাও।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "landi-palaw",
@@ -6938,7 +7178,11 @@
    "lemon"
   ],
   "description": "Rice with sun-dried salted meat, a traditional Afghan winter meal.",
-  "description_bn": "রোদে শুকানো লবণ মাংস দিয়ে ভাত, আফগান ঐতিহ্যবাহী শীতের খাবার।"
+  "description_bn": "রোদে শুকানো লবণ মাংস দিয়ে ভাত, আফগান ঐতিহ্যবাহী শীতের খাবার।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "maash-palaw",
@@ -7053,7 +7297,11 @@
    "lemon"
   ],
   "description": "Rice with mung beans and meat, an Afghan festive palaw.",
-  "description_bn": "মুগ ডাল ও মাংস দিয়ে ভাত, আফগান উৎসবের পালাও।"
+  "description_bn": "মুগ ডাল ও মাংস দিয়ে ভাত, আফগান উৎসবের পালাও।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "narenj-palaw",
@@ -7174,7 +7422,11 @@
    "kishmish"
   ],
   "description": "Fragrant rice with bitter orange peel, nuts and chicken, a festive palaw.",
-  "description_bn": "তেতো কমলার খোসা, বাদাম ও মুরগি দিয়ে সুগন্ধি ভাত, উৎসবের পালাও।"
+  "description_bn": "তেতো কমলার খোসা, বাদাম ও মুরগি দিয়ে সুগন্ধি ভাত, উৎসবের পালাও।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kichiri-quroot",
@@ -7291,7 +7543,11 @@
    "dill"
   ],
   "description": "Rice and mung beans with tangy dried-yoghurt sauce, an Afghan comfort dish.",
-  "description_bn": "টক শুকনো দইয়ের সসে চাল ও মুগ ডাল, আফগান আরামের পদ।"
+  "description_bn": "টক শুকনো দইয়ের সসে চাল ও মুগ ডাল, আফগান আরামের পদ।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mashawa",
@@ -7410,7 +7666,11 @@
    "dill"
   ],
   "description": "Thick soup of beans, lentils and herbs, an Afghan winter warmer.",
-  "description_bn": "শিম, ডাল ও ভেষজের ঘন স্যুপ, আফগান শীতের উষ্ণকারী।"
+  "description_bn": "শিম, ডাল ও ভেষজের ঘন স্যুপ, আফগান শীতের উষ্ণকারী।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kofta-challow",
@@ -7529,7 +7789,11 @@
    "lemon"
   ],
   "description": "Spiced meatballs in tomato sauce with white rice, an Afghan home classic.",
-  "description_bn": "টমেটো সসে মশলাদার মিটবল সাদা ভাতের সঙ্গে, আফগান ঘরোয়া ক্লাসিক।"
+  "description_bn": "টমেটো সসে মশলাদার মিটবল সাদা ভাতের সঙ্গে, আফগান ঘরোয়া ক্লাসিক।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sabzi-challow",
@@ -7648,7 +7912,11 @@
    "mutton"
   ],
   "description": "Dark green spinach stew served over white rice, an Afghan everyday dish.",
-  "description_bn": "সাদা ভাতের ওপর গাঢ় সবুজ পালং শাকের ঝোল, আফগান প্রতিদিনের পদ।"
+  "description_bn": "সাদা ভাতের ওপর গাঢ় সবুজ পালং শাকের ঝোল, আফগান প্রতিদিনের পদ।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shola",
@@ -7764,7 +8032,11 @@
    "coriander-seeds"
   ],
   "description": "Soft creamy rice dish with meat, lentils or beans, an Afghan comfort food.",
-  "description_bn": "মাংস, ডাল বা শিম দিয়ে নরম ক্রিমি ভাত, আফগান আরামের খাবার।"
+  "description_bn": "মাংস, ডাল বা শিম দিয়ে নরম ক্রিমি ভাত, আফগান আরামের খাবার।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dopiaza",
@@ -7881,7 +8153,11 @@
    "lemon"
   ],
   "description": "\"Two onions\" meat dish with double onion flavour, an Afghan classic.",
-  "description_bn": "\"দুই পেঁয়াজ\" মাংসের পদ, আফগান ক্লাসিক।"
+  "description_bn": "\"দুই পেঁয়াজ\" মাংসের পদ, আফগান ক্লাসিক।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lawang",
@@ -8001,7 +8277,11 @@
    "pistachio"
   ],
   "description": "Celebratory stuffed chicken with raisins and nuts, an eastern Afghan dish.",
-  "description_bn": "কিশমিশ ও বাদাম ভরা উৎসবের মুরগি, পূর্ব আফগানিস্তানের পদ।"
+  "description_bn": "কিশমিশ ও বাদাম ভরা উৎসবের মুরগি, পূর্ব আফগানিস্তানের পদ।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "halwa-e-aurd-e-sujee",
@@ -8106,7 +8386,11 @@
    "kishmish"
   ],
   "description": "Afghan semolina halwa with ghee, cardamom and nuts.",
-  "description_bn": "আফগান সুজির হালওয়া, ঘি, এলাচ ও বাদামসহ।"
+  "description_bn": "আফগান সুজির হালওয়া, ঘি, এলাচ ও বাদামসহ।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sheer-yakh",
@@ -8211,7 +8495,11 @@
    "almond"
   ],
   "description": "Afghanistan's cardamom ice cream with pistachio and rose water.",
-  "description_bn": "আফগানিস্তানের এলাচের আইসক্রিম, পেস্তা ও গোলাপজলসহ।"
+  "description_bn": "আফগানিস্তানের এলাচের আইসক্রিম, পেস্তা ও গোলাপজলসহ।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "naan-e-afghani",
@@ -8316,7 +8604,11 @@
    "butter"
   ],
   "description": "Afghanistan's long, thin tandoor bread with a sesame sprinkle.",
-  "description_bn": "আফগানিস্তানের লম্বা, পাতলা তন্দুরি রুটি, তিল ছড়ানো।"
+  "description_bn": "আফগানিস্তানের লম্বা, পাতলা তন্দুরি রুটি, তিল ছড়ানো।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kabab-e-lulu",
@@ -8426,7 +8718,11 @@
    "kacha-morich"
   ],
   "description": "A Kabul chicken kebab, spiced with cardamom and grilled on skewers.",
-  "description_bn": "কাবুলের মুরগির কাবাব, এলাচে মসলাদার, শিকে গ্রিল করা।"
+  "description_bn": "কাবুলের মুরগির কাবাব, এলাচে মসলাদার, শিকে গ্রিল করা।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chopan-kabab",
@@ -8534,7 +8830,11 @@
    "capsicum"
   ],
   "description": "Afghan lamb chops marinated in onion and lemon, grilled over charcoal.",
-  "description_bn": "আফগান মাটনের চপ, পেঁয়াজ ও লেবুতে মাখানো, কয়লায় গ্রিল করা।"
+  "description_bn": "আফগান মাটনের চপ, পেঁয়াজ ও লেবুতে মাখানো, কয়লায় গ্রিল করা।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "aush",
@@ -8646,7 +8946,11 @@
    "dried-mint"
   ],
   "description": "Afghanistan's thick noodle soup with beans, herbs and kashk.",
-  "description_bn": "আফগানিস্তানের ঘন নুডলস স্যুপ, শিম, ভেষজ ও কাশকসহ।"
+  "description_bn": "আফগানিস্তানের ঘন নুডলস স্যুপ, শিম, ভেষজ ও কাশকসহ।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kaddo-borwani",
@@ -8756,7 +9060,11 @@
    "kacha-morich"
   ],
   "description": "Sweet-savoury pumpkin in tomato sauce with garlic yogurt, an Afghan classic.",
-  "description_bn": "মিষ্টি-ঝাল কুমড়ো টমেটোর সসে রসুনের দইসহ, আফগান ক্লাসিক।"
+  "description_bn": "মিষ্টি-ঝাল কুমড়ো টমেটোর সসে রসুনের দইসহ, আফগান ক্লাসিক।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "borani-banjan",
@@ -8866,7 +9174,11 @@
    "kacha-morich"
   ],
   "description": "Fried eggplant in a tomato sauce, layered with garlic yogurt.",
-  "description_bn": "টমেটোর সসে ভাজা বেগুন, রসুনের দইয়ের স্তরসহ।"
+  "description_bn": "টমেটোর সসে ভাজা বেগুন, রসুনের দইয়ের স্তরসহ।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shorwa",
@@ -8978,7 +9290,11 @@
    "chives"
   ],
   "description": "A hearty Afghan soup of mutton, chickpeas, potato and carrot.",
-  "description_bn": "হৃদয়গ্রাহী আফগান স্যুপ: মাটন, ছোলা, আলু ও গাজর।"
+  "description_bn": "হৃদয়গ্রাহী আফগান স্যুপ: মাটন, ছোলা, আলু ও গাজর।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "qorma",
@@ -9093,7 +9409,11 @@
    "almond"
   ],
   "description": "Afghanistan's classic meat curry with onion, tomato and warm spices.",
-  "description_bn": "আফগানিস্তানের ক্লাসিক মাংসের কারি, পেঁয়াজ, টমেটো ও গরম মসলাসহ।"
+  "description_bn": "আফগানিস্তানের ক্লাসিক মাংসের কারি, পেঁয়াজ, টমেটো ও গরম মসলাসহ।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "firni",
@@ -9204,7 +9524,11 @@
    "kishmish"
   ],
   "description": "Silky milk pudding set in small bowls, scented with cardamom and nuts.",
-  "description_bn": "ছোট বাটিতে জমানো নরম দুধের পুডিং, এলাচ ও বাদামের সুগন্ধ।"
+  "description_bn": "ছোট বাটিতে জমানো নরম দুধের পুডিং, এলাচ ও বাদামের সুগন্ধ।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "afghanistan-ashak",
@@ -9324,10 +9648,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Afghan Ashak is a Snacks & Street Food dish from Afghanistan.",
+  "description_bn": "আফগানিস্তান আশাক রেসিপি — Afghanistan এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Afghanistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9440,10 +9766,12 @@
    "chillies-green-chilli",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Afghan Bolani is a Bread & Roti dish from Afghanistan.",
+  "description_bn": "আফগানিস্তান বোলানি রেসিপি — Afghanistan এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Afghanistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9505,7 +9833,7 @@
    "Mantu বানানোর জন্য সব উপকরণ সাজিয়ে নিন, সাথে বড় বাটি, বেলন, স্টিমার বা ঢাকনাসহ বড় হাঁড়ি ও ভেজা কাপড় রাখুন৤",
    "বাটিতে ময়দা নিয়ে এক চিমটি লবণ দিন ও অল্প অল্প করে গরম পানি মেশান, হাত দিয়ে মাখতে থাকুন যতক্ষণ না নরম ময়দার তাল হয় ও আঙুলে লেগে না থাকে৤",
    "পরিষ্কার জায়গায় ৫ মিনিট ময়দা মথুন যতক্ষণ না মসৃণ ও নরম হয়, তারপর ভেজা কাপড়ে ঢেকে ৩০ মিনিট রাখুন৤",
-   "ময়দা রাখার ফাঁকে পুর তৈরি করুন: beef (500 g) এর সাথে কুচি করা পেঁয়াজ, আদা, রসুন ও মসলা মিশিয়ে একদিকে ২ মিনিট নাড়ুন যতক্ষণ না জমাট বাঁধে৤",
+   "ময়দা রাখার ফাঁকে পুর তৈরি করুন: গরুর মাংস (500 গ্রাম) এর সাথে কুচি করা পেঁয়াজ, আদা, রসুন ও মসলা মিশিয়ে একদিকে ২ মিনিট নাড়ুন যতক্ষণ না জমাট বাঁধে৤",
    "ময়দা ১৬টি সমান বল করুন, প্রতিটি বল প্রায় ৮ সেমি চওড়া পাতলা গোল করে বেলুন, ধার মাঝখানের চেয়ে পাতলা রাখুন৤",
    "প্রতিটি গোলের মাঝখানে ১ টেবিল চামচ পুর দিন; বেশি পুর দেবেন না, নইলে রান্নার সময় ফেটে যাবে৤",
    "গোলটি অর্ধেক ভাঁজ করে ধারগুলো শক্ত করে চেপে বন্ধ করুন, আঙুলে ছোট ভাঁজ দিন যাতে পুর বের হতে না পারে৤",
@@ -9564,10 +9892,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Afghan Mantu is a Snacks & Street Food dish from Afghanistan.",
+  "description_bn": "আফগানিস্তান মান্তু রেসিপি — Afghanistan এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Afghanistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9630,15 +9960,15 @@
   "steps_bn": [
    "Kabuli Pulao রান্নার জন্য সব উপকরণ সাজিয়ে নিন, সাথে বড় হাঁড়ি বা চওড়া প্যান, ঢাকনা, কাটিং বোর্ড ও মাপার কাপ রাখুন৤",
    "চাল ঠান্ডা পানিতে ৩ বার ধুয়ে নিন, হাত দিয়ে নেড়ে পানি প্রায় পরিষ্কার হলে ছেঁকে রাখুন৤",
-   "beef ভালো করে ধুয়ে প্রস্তুত করুন; মাংস বা সবজি হলে সমান টুকরো করে কাটুন ও মুছে শুকিয়ে নিন, যাতে সমানভাবে সেদ্ধ হয় ও ভাত ভেজা না হয়৤",
+   "গরুর মাংস ভালো করে ধুয়ে প্রস্তুত করুন; মাংস বা সবজি হলে সমান টুকরো করে কাটুন ও মুছে শুকিয়ে নিন, যাতে সমানভাবে সেদ্ধ হয় ও ভাত ভেজা না হয়৤",
    "হাঁড়িতে ৩ টেবিল চামচ তেল বা ঘি মাঝারি আঁচে ২ মিনিট গরম করে আস্ত মসলা ৩০ সেকেন্ড ভাজুন, ফুটতে শুরু করলে ও সুগন্ধ উঠলেই হবে৤",
    "কুচি করা পেঁয়াজ দিয়ে মাঝারি আঁচে ৫ মিনিট ভাজুন যতক্ষণ না নরম ও সোনালি হয়, তারপর আদা ও রসুন দিয়ে ১ মিনিট নাড়ুন৤",
-   "beef (500 g) ও সবজি দিয়ে ৫ মিনিট হালকা নেড়ে রান্না করুন, যতক্ষণ না সুগন্ধ আসে ও টুকরোগুলো তেলে হালকা মাখা দেখায়৤",
+   "গরুর মাংস (500 গ্রাম) ও সবজি দিয়ে ৫ মিনিট হালকা নেড়ে রান্না করুন, যতক্ষণ না সুগন্ধ আসে ও টুকরোগুলো তেলে হালকা মাখা দেখায়৤",
    "ছেঁকে রাখা চাল দিয়ে ২ মিনিট হালকা নাড়ুন যাতে প্রতিটি দানা তেলে মাখা হয় ও বাদামের মতো গন্ধ আসে; জোরে নাড়বেন না, দানা ভেঙে যাবে৤",
    "গরম পানি দিন, প্রতি ১ কাপ চালের জন্য প্রায় ১.৫ কাপ পানি, লবণ দিয়ে তলা থেকে একবার মাত্র নাড়ুন৤",
    "বেশি আঁচে ২ মিনিট জোরে ফুটতে দিন, তারপর আঁচ একদম কমিয়ে শক্ত করে ঢেকে ২০ মিনিট রান্না করুন, ঢাকনা তুলবেন না৤",
    "আঁচ বন্ধ করে ঢাকনা দেওয়া অবস্থায় আরও ১০ মিনিট রাখুন; এই বিশ্রামেই ভাত ঝরঝরে হয়৤",
-   "কাঁটাচামচ দিয়ে হালকা করে ভাত ঝরঝরে করুন, চামচ দিয়ে চাপবেন না, আর দেখুন beef পুরো সেদ্ধ ও নরম হয়েছে কি না৤",
+   "কাঁটাচামচ দিয়ে হালকা করে ভাত ঝরঝরে করুন, চামচ দিয়ে চাপবেন না, আর দেখুন গরুর মাংস পুরো সেদ্ধ ও নরম হয়েছে কি না৤",
    "গরম গরম পরিবেশন করুন৤ সতর্কতা: ঢাকনার নিচের ভাপ খুব গরম, মুখ থেকে দূরে সরিয়ে ঢাকনা তুলুন৤ ফ্রিজে ২ দিন ভালো থাকে৤"
   ],
   "photos": [
@@ -9691,10 +10021,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Afghan Kabuli Pulao is a Rice & Biryani dish from Afghanistan.",
+  "description_bn": "আফগানিস্তান কাবুলি পোলাও রেসিপি — Afghanistan এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Afghanistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9806,10 +10138,12 @@
   "optional": [
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Afghan Fish Kebab is a Fish & Seafood dish from Afghanistan.",
+  "description_bn": "আফগান ফিশ কাবাব রেসিপি — Afghanistan এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Afghanistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9887,30 +10221,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 6172,
-   "protein": 44,
-   "carbs": 320,
-   "fat": 532,
-   "fiber_g": 62.9,
-   "sugar_g": 48.2,
-   "sodium_mg": 9506,
-   "saturated_fat_g": 151.5,
-   "vitamin_a_mcg": 200.9,
-   "vitamin_c_mg": 320.1,
+   "kcal": 1763.0,
+   "protein": 51.7,
+   "carbs": 381.3,
+   "fat": 20.0,
+   "fiber_g": 29.6,
+   "sugar_g": 23.9,
+   "sodium_mg": 1257,
+   "saturated_fat_g": 10.2,
+   "vitamin_a_mcg": 96.7,
+   "vitamin_c_mg": 159.3,
    "vitamin_d_mcg": 0.0,
-   "vitamin_e_mg": 161.9,
-   "vitamin_k_mcg": 321.8,
-   "vitamin_b1_mg": 1.9,
-   "vitamin_b6_mg": 4.1,
+   "vitamin_e_mg": 13.3,
+   "vitamin_k_mcg": 108.4,
+   "vitamin_b1_mg": 0.9,
+   "vitamin_b6_mg": 2.0,
    "vitamin_b12_mcg": 0.0,
-   "folate_mcg": 448.7,
-   "iron_mg": 30.3,
-   "calcium_mg": 638.2,
-   "potassium_mg": 7000.1,
-   "magnesium_mg": 632.3,
-   "zinc_mg": 9.6
+   "folate_mcg": 220.6,
+   "iron_mg": 13.6,
+   "calcium_mg": 286.9,
+   "potassium_mg": 3409.3,
+   "magnesium_mg": 297.3,
+   "zinc_mg": 4.7
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "plain-flour",
@@ -9925,10 +10259,12 @@
   "optional": [
    "chilli-flakes"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Afghan Sambosa is a Snacks & Street Food dish from Afghanistan.",
+  "description_bn": "আফগান সাম্বোসা রেসিপি — Afghanistan এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Afghanistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10051,10 +10387,12 @@
    "lemon",
    "naan-breads"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Afghan Grilled Trout is a Fish & Seafood dish from Afghanistan.",
+  "description_bn": "আফগান গ্রিলড ট্রাউট রেসিপি — Afghanistan এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Afghanistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10174,10 +10512,12 @@
    "lemon",
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Afghan Fried Fish is a Fish & Seafood dish from Afghanistan.",
+  "description_bn": "আফগান ভাজা মাছ রেসিপি — Afghanistan এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Afghanistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10292,10 +10632,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Afghan Tomato Cucumber Salad is a Salad & Sides dish from Afghanistan.",
+  "description_bn": "আফগান টমেটো-শসা সালাদ রেসিপি — Afghanistan এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Afghanistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10413,10 +10755,12 @@
    "saffron-threads",
    "rose-water"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Afghan Sheer Khurma is a Desserts & Sweets dish from Afghanistan.",
+  "description_bn": "আফগান শির খুরমা রেসিপি — Afghanistan এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Afghanistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10527,7 +10871,11 @@
    "saffron"
   ],
   "description": "Green tea brewed with cardamom and served sweet with lemon and fresh mint.",
-  "description_bn": "এলাচ দিয়ে তৈরি সবুজ চা, লেবু ও পুদিনা পাতা দিয়ে মিষ্টি করে পরিবেশন করা হয়।"
+  "description_bn": "এলাচ দিয়ে তৈরি সবুজ চা, লেবু ও পুদিনা পাতা দিয়ে মিষ্টি করে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "afghan-kabab",
@@ -10641,10 +10989,12 @@
    "lebur-rosh",
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Afghan Kabab is a BBQ & Grill dish from Afghanistan.",
+  "description_bn": "আফগান কাবাব রেসিপি — Afghanistan এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Afghanistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10760,10 +11110,12 @@
   "optional": [
    "chilli-flakes"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Afghan Bolani is a Snacks & Street Food dish from Afghanistan.",
+  "description_bn": "আফগান বোলানি রেসিপি — Afghanistan এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Afghanistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10883,10 +11235,12 @@
    "vegetable-oil",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Afghan Chicken Pulao is a Rice & Biryani dish from Afghanistan.",
+  "description_bn": "আফগান চিকেন পুলাও রেসিপি — Afghanistan এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Afghanistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11007,10 +11361,12 @@
    "vegetable-oil",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Afghan Chicken Qorma is a Curry dish from Afghanistan.",
+  "description_bn": "আফগান চিকেন কোরমা রেসিপি — Afghanistan এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Afghanistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11060,9 +11416,7 @@
    "Stir in the rinsed lentils and the water or stock and bring to a boil. Keep the heat low so the liquid bubbles gently, not hard, and stir now and then so nothing sticks to the bottom of the pot.",
    "Check the pot after 5 minutes: the liquid should bubble gently at the edges, not boil hard, and if it is boiling hard, turn the heat down to low at once.",
    "Lower the heat and simmer for 30 minutes until the lentils are soft and the soup is thick. Keep the heat low so the liquid bubbles gently, not hard, and stir now and then so nothing sticks to the bottom of the pot.",
-   "Check the pot after 5 minutes: the liquid should bubble gently at the edges, not boil hard, and if it is boiling hard, turn the heat down to low at once.",
-   "Season with salt and black pepper and serve hot. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
-   "Look, smell and taste as you go: the food should look golden or soft, smell warm and fresh, and if it smells sharp or burnt, turn the heat down to low at once."
+   "Season with salt and black pepper and serve hot. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step."
   ],
   "steps_bn": [
    "একটি বড় পাতিলে সবজির তেল গরম করে পেঁয়াজ নরম ও হালকা সোনালি হওয়া পর্যন্ত ভাজুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
@@ -11074,9 +11428,7 @@
    "ধোয়া ডাল ও পানি বা ঝোল দিয়ে ফুটতে দিন৤ আঁচ কম রাখুন, যাতে তরলটি জোরে নয়, হালকাভাবে ফোটে, এবং মাঝে মাঝে নাড়ুন, যাতে কিছু পাতিলের তলায় লেগে না যায়৤",
    "৫ মিনিট পর পাতিলটি দেখে নিন: তরলটি কিনারায় হালকাভাবে ফুটতে হবে, জোরে নয়, এবং জোরে ফুটলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤",
    "আঁচ কমিয়ে ৩০ মিনিট রান্না করুন, যতক্ষণ না ডাল নরম হয় ও স্যুপ ঘন হয়৤ আঁচ কম রাখুন, যাতে তরলটি জোরে নয়, হালকাভাবে ফোটে, এবং মাঝে মাঝে নাড়ুন, যাতে কিছু পাতিলের তলায় লেগে না যায়৤",
-   "৫ মিনিট পর পাতিলটি দেখে নিন: তরলটি কিনারায় হালকাভাবে ফুটতে হবে, জোরে নয়, এবং জোরে ফুটলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤",
-   "লবণ ও গোলমরিচ দিয়ে গরম গরম পরিবেশন করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
-   "দেখুন, গন্ধ শুঁকুন ও স্বাদ দেখে এগিয়ে যান: খাবারটি সোনালি বা নরম দেখাতে হবে, গন্ধ উষ্ণ ও তাজা হতে হবে, এবং তীব্র বা পোড়া গন্ধ পেলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤"
+   "লবণ ও গোলমরিচ দিয়ে গরম গরম পরিবেশন করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤"
   ],
   "photos": [
    "/img/recipes/afghan-lentil-soup-1.webp",
@@ -11126,10 +11478,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Afghan Lentil Soup is a Soup dish from Afghanistan.",
+  "description_bn": "আফগান মসুর ডালের স্যুপ রেসিপি — Afghanistan এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Afghanistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11247,10 +11601,12 @@
    "butter",
    "rose-petals"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Afghan Firni is a Desserts & Sweets dish from Afghanistan.",
+  "description_bn": "আফগান ফিরনি রেসিপি — Afghanistan এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Afghanistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11358,10 +11714,12 @@
    "elach"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Afghan Qaymaq Breakfast is a Breakfast dish from Afghanistan.",
+  "description_bn": "আফগান কায়মাক নাস্তা রেসিপি — Afghanistan এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Afghanistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11441,30 +11799,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 4440,
-   "protein": 372,
-   "carbs": 176,
-   "fat": 232,
-   "fiber_g": 25.9,
-   "sugar_g": 15.8,
-   "sodium_mg": 2306,
-   "saturated_fat_g": 90.5,
-   "vitamin_a_mcg": 255.9,
-   "vitamin_c_mg": 24.5,
-   "vitamin_d_mcg": 7.0,
-   "vitamin_e_mg": 11.7,
-   "vitamin_k_mcg": 176.0,
+   "kcal": 4268.5,
+   "protein": 375.6,
+   "carbs": 186.2,
+   "fat": 209.0,
+   "fiber_g": 24.9,
+   "sugar_g": 15.2,
+   "sodium_mg": 2217,
+   "saturated_fat_g": 86.1,
+   "vitamin_a_mcg": 246.0,
+   "vitamin_c_mg": 23.6,
+   "vitamin_d_mcg": 6.7,
+   "vitamin_e_mg": 11.2,
+   "vitamin_k_mcg": 169.2,
    "vitamin_b1_mg": 2.3,
-   "vitamin_b6_mg": 6.3,
-   "vitamin_b12_mcg": 82.0,
-   "folate_mcg": 246.7,
-   "iron_mg": 44.0,
-   "calcium_mg": 659.0,
-   "potassium_mg": 6164.3,
-   "magnesium_mg": 579.8,
-   "zinc_mg": 87.1
+   "vitamin_b6_mg": 6.0,
+   "vitamin_b12_mcg": 78.8,
+   "folate_mcg": 237.2,
+   "iron_mg": 42.3,
+   "calcium_mg": 633.5,
+   "potassium_mg": 5926.2,
+   "magnesium_mg": 557.4,
+   "zinc_mg": 83.7
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "wheat-noodles",
@@ -11482,10 +11840,12 @@
    "black-pepper",
    "dill"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Afghan Aush is a Soup dish from Afghanistan.",
+  "description_bn": "আফগান আউশ রেসিপি — Afghanistan এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Afghanistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11597,10 +11957,12 @@
   "optional": [
    "rose-petals"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Afghan Firni is a Desserts & Sweets dish from Afghanistan.",
+  "description_bn": "আফগান ফিরনি রেসিপি — Afghanistan এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Afghanistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11702,7 +12064,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "plain-yoghurt",
    "piyaj",
    "garlic-cloves",
@@ -11715,10 +12077,12 @@
    "vegetable-oil",
    "pudina"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Afghan Kadu Borani is a Vegetarian dish from Afghanistan.",
+  "description_bn": "আফগান কদু বোরানি রেসিপি — Afghanistan এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Afghanistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11833,10 +12197,12 @@
    "egg-yolk",
    "moida"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Afghan Naan is a Bread & Roti dish from Afghanistan.",
+  "description_bn": "আফগান নান রেসিপি — Afghanistan এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Afghanistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11951,7 +12317,11 @@
    "black-pepper"
   ],
   "description": "Steamed leek dumplings topped with garlic yogurt and a spicy tomato sauce.",
-  "description_bn": "পেঁয়াজকলির ভাপের ডাম্পলিং, রসুনের দই ও ঝাল টমেটো সসের সঙ্গে।"
+  "description_bn": "পেঁয়াজকলির ভাপের ডাম্পলিং, রসুনের দই ও ঝাল টমেটো সসের সঙ্গে।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolani",
@@ -12065,7 +12435,11 @@
    "kacha-morich"
   ],
   "description": "Crisp stuffed flatbread with potato and leek, served with yogurt.",
-  "description_bn": "আলু ও পেঁয়াজকলি ভরা মচমচে রুটি, দইয়ের সঙ্গে পরিবেশন।"
+  "description_bn": "আলু ও পেঁয়াজকলি ভরা মচমচে রুটি, দইয়ের সঙ্গে পরিবেশন।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mantu",
@@ -12142,30 +12516,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 5324,
-   "protein": 212,
-   "carbs": 896,
-   "fat": 84,
-   "fiber_g": 37.9,
-   "sugar_g": 28.0,
-   "sodium_mg": 5644,
-   "saturated_fat_g": 25.3,
-   "vitamin_a_mcg": 473.6,
-   "vitamin_c_mg": 48.3,
-   "vitamin_d_mcg": 1.6,
-   "vitamin_e_mg": 4.7,
-   "vitamin_k_mcg": 445.5,
-   "vitamin_b1_mg": 3.4,
-   "vitamin_b6_mg": 2.2,
-   "vitamin_b12_mcg": 17.5,
-   "folate_mcg": 855.1,
-   "iron_mg": 26.8,
-   "calcium_mg": 718.4,
-   "potassium_mg": 3594.0,
-   "magnesium_mg": 543.1,
-   "zinc_mg": 26.4
+   "kcal": 5712.5,
+   "protein": 245.2,
+   "carbs": 977.6,
+   "fat": 74.6,
+   "fiber_g": 39.8,
+   "sugar_g": 30.0,
+   "sodium_mg": 6062,
+   "saturated_fat_g": 27.1,
+   "vitamin_a_mcg": 507.1,
+   "vitamin_c_mg": 51.6,
+   "vitamin_d_mcg": 1.7,
+   "vitamin_e_mg": 5.0,
+   "vitamin_k_mcg": 475.1,
+   "vitamin_b1_mg": 3.6,
+   "vitamin_b6_mg": 2.4,
+   "vitamin_b12_mcg": 18.8,
+   "folate_mcg": 917.2,
+   "iron_mg": 28.2,
+   "calcium_mg": 757.1,
+   "potassium_mg": 3817.6,
+   "magnesium_mg": 574.3,
+   "zinc_mg": 28.3
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "moida",
@@ -12181,7 +12555,11 @@
    "ada"
   ],
   "description": "Steamed dumplings filled with spiced meat, topped with yogurt and tomato sauce.",
-  "description_bn": "মশলাদার মাংস ভরা ভাপের ডাম্পলিং, দই ও টমেটো সস দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "মশলাদার মাংস ভরা ভাপের ডাম্পলিং, দই ও টমেটো সস দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kabuli-pulao",
@@ -12262,30 +12640,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 4024,
-   "protein": 144,
-   "carbs": 544,
-   "fat": 140,
-   "fiber_g": 57.9,
-   "sugar_g": 107.7,
-   "sodium_mg": 1013,
-   "saturated_fat_g": 44.2,
-   "vitamin_a_mcg": 166.4,
-   "vitamin_c_mg": 22.3,
-   "vitamin_d_mcg": 1.5,
-   "vitamin_e_mg": 108.7,
-   "vitamin_k_mcg": 76.3,
-   "vitamin_b1_mg": 1.4,
-   "vitamin_b6_mg": 2.3,
-   "vitamin_b12_mcg": 15.2,
-   "folate_mcg": 277.3,
-   "iron_mg": 26.7,
-   "calcium_mg": 1420.6,
-   "potassium_mg": 4759.4,
-   "magnesium_mg": 1269.1,
-   "zinc_mg": 31.6
+   "kcal": 4460.2,
+   "protein": 186.5,
+   "carbs": 581.9,
+   "fat": 148.3,
+   "fiber_g": 21.8,
+   "sugar_g": 65.2,
+   "sodium_mg": 1714,
+   "saturated_fat_g": 46.8,
+   "vitamin_a_mcg": 270.9,
+   "vitamin_c_mg": 44.3,
+   "vitamin_d_mcg": 2.8,
+   "vitamin_e_mg": 21.4,
+   "vitamin_k_mcg": 142.9,
+   "vitamin_b1_mg": 1.2,
+   "vitamin_b6_mg": 3.3,
+   "vitamin_b12_mcg": 30.1,
+   "folate_mcg": 177.8,
+   "iron_mg": 22.6,
+   "calcium_mg": 568.7,
+   "potassium_mg": 3616.2,
+   "magnesium_mg": 458.8,
+   "zinc_mg": 38.8
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "bashmoti",
@@ -12303,7 +12681,11 @@
    "lobongo"
   ],
   "description": "Afghanistan's national dish — fragrant rice with carrots, raisins and tender meat.",
-  "description_bn": "আফগানিস্তানের জাতীয় খাবার — গাজর, কিশমিশ ও নরম মাংস দিয়ে সুগন্ধি ভাত।"
+  "description_bn": "আফগানিস্তানের জাতীয় খাবার — গাজর, কিশমিশ ও নরম মাংস দিয়ে সুগন্ধি ভাত।",
+  "cuisines": [
+   "Afghanistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rosh-afghanistan",
@@ -12365,7 +12747,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 873.7,
    "protein": 44.0,
@@ -12409,7 +12791,10 @@
   "description": "Slow-cooked lamb with potatoes, onion and tomato, a Nangarhar speciality.",
   "description_bn": "আলু, পেঁয়াজ ও টমেটো দিয়ে ধীরে রান্না করা ভেড়ার মাংস, নানগারহারের বিশেষ পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "tashkabab-afghanistan",
@@ -12471,7 +12856,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 887.7,
    "protein": 58.4,
@@ -12515,7 +12900,10 @@
   "description": "Baked beef and potato kebab layered with tomato and onion.",
   "description_bn": "টমেটো ও পেঁয়াজের স্তরে সাজিয়ে বেক করা গরুর মাংস ও আলুর কাবাব।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "shir-berenj-afghanistan",
@@ -12551,17 +12939,17 @@
    "দারুচিনি"
   ],
   "steps_en": [
-   "Get Basmati Rice (General), Sugar and Pistachio (Pesta Badam) ready before you start.",
+   "Wash and prepare Basmati Rice — cut them into even pieces so they cook at the same speed.",
    "Heat Milk in a large pot over medium heat.",
    "Add Cardamom and stir until fragrant.",
-   "Add Basmati Rice (General), Sugar, Pistachio (Pesta Badam), Milk and Rose Water and stir to mix everything together.",
+   "Add Basmati Rice, Sugar, Pistachio, Milk and Rose Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Almond, Rose Water and Cinnamon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বাসমতি চাল (সাধারণ), চিনি ও পেস্তা বাদাম প্রস্তুত রাখুন।",
+   "বাসমতি চাল (সাধারণ) ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ গরম করুন।",
    "এলাচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বাসমতি চাল (সাধারণ), চিনি, পেস্তা বাদাম, দুধ ও গোলাপ জল দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12573,7 +12961,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1172.6,
    "protein": 29.9,
@@ -12615,7 +13003,10 @@
   "description": "Creamy milk rice pudding scented with cardamom and pistachio.",
   "description_bn": "এলাচ ও পেস্তার সুগন্ধে দুধ দিয়ে রান্না করা মিষ্টি ভাতের পুডিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "naan-e-roghani",
@@ -12653,12 +13044,12 @@
    "দই"
   ],
   "steps_en": [
-   "Mix Moida (Refined Flour), Sugar and Yeast and knead into a soft dough.",
+   "Mix Refined Flour, Sugar and Yeast and knead into a soft dough.",
    "Rest the dough for a few minutes.",
-   "Heat Milk, Ghee and Yogurt (Doi) in a pan over medium heat.",
+   "Heat Milk, Ghee and Yogurt in a pan over medium heat.",
    "Add Sesame Seeds and stir until fragrant.",
    "Roll out portions of the dough and cook each one in the pan until golden spots appear on both sides.",
-   "Serve with Egg, Poppy Seeds and Yogurt (Doi) on the side.",
+   "Serve with Egg, Poppy Seeds and Yogurt on the side.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -12675,7 +13066,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1294.8,
    "protein": 44.1,
@@ -12718,7 +13109,10 @@
   "description": "Soft sesame-topped Afghan flatbread baked golden.",
   "description_bn": "তিলের প্রলেপ দেওয়া নরম সোনালি আফগান রুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "yakhni-palaw-afghanistan",
@@ -12758,10 +13152,10 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Beef and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Beef and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Ghee in a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Cardamom and stir until fragrant.",
-   "Add Basmati Rice (General) and Beef and stir to mix everything together.",
+   "Add Basmati Rice and Beef and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cinnamon, Cloves and Tomato near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12780,7 +13174,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1497.5,
    "protein": 69.2,
@@ -12824,7 +13218,10 @@
   "description": "Fragrant rice cooked in rich meat stock with whole spices.",
   "description_bn": "গোটা মশলা ও মাংসের ঝোলে রান্না করা সুগন্ধি ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "ash-e-doogh-afghanistan",
@@ -12864,10 +13261,10 @@
    "ডিম"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Chhola, Spinach and Onion — cut them into even pieces so they cook at the same speed.",
-   "Heat Yogurt (Doi) in a large pot over medium heat.",
+   "Wash and prepare Basmati Rice, Chickpeas, Spinach and Onion — cut them into even pieces so they cook at the same speed.",
+   "Heat Yogurt in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Coriander Leaves and Mint and stir until fragrant.",
-   "Add Basmati Rice (General), Chhola and Spinach and stir to mix everything together.",
+   "Add Basmati Rice, Chickpeas and Spinach and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Garlic, Green Chilli and Egg near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves and Mint just before serving.",
@@ -12886,7 +13283,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1573.2,
    "protein": 64.9,
@@ -12930,7 +13327,10 @@
   "description": "Cooling yogurt soup with rice, chickpeas, spinach and fresh herbs.",
   "description_bn": "ভাত, ছোলা, পালং শাক ও তাজা ভেষজ দিয়ে তৈরি ঠান্ডা দইয়ের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "kabab-e-badenjan",
@@ -12968,12 +13368,12 @@
    "দই"
   ],
   "steps_en": [
-   "Wash and prepare Brinjal, Beef, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
-   "Heat Yogurt (Doi) in a large pot over medium heat.",
+   "Wash and prepare Eggplant, Beef, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Heat Yogurt in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Brinjal, Beef and Tomato and stir to mix everything together.",
+   "Add Eggplant, Beef and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Green Chilli, Ginger and Yogurt (Doi) near the end so they stay fresh.",
+   "Stir in Green Chilli, Ginger and Yogurt near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
@@ -12990,7 +13390,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 685.7,
    "protein": 60.2,
@@ -13033,7 +13433,10 @@
   "description": "Aubergine layered with spiced minced beef and tomato.",
   "description_bn": "মশলাদার কিমা করা গরুর মাংস ও টমেটোর স্তরে সাজানো বেগুন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "chutney-e-seb",
@@ -13071,8 +13474,8 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Apple, Onion, Kishmish (Raisins), Vinegar and Sugar.",
-   "Put Apple, Kishmish (Raisins), Vinegar and Sugar in a bowl and mix well.",
+   "Wash and prepare Apple and Onion.",
+   "Put Apple, Raisins, Vinegar and Sugar in a bowl and mix well.",
    "Stir in Green Chilli and mix well.",
    "Leave it to sit for a few minutes so the flavours come together.",
    "Stir in Ginger, Coriander Leaves and Tomato near the end so they stay fresh.",
@@ -13080,7 +13483,7 @@
    "Serve with the main dish."
   ],
   "steps_bn": [
-   "আপেল, পেঁয়াজ, কিশমিশ, ভিনেগার ও চিনি ধুয়ে প্রস্তুত করুন।",
+   "আপেল ও পেঁয়াজ ধুয়ে প্রস্তুত করুন।",
    "বাটিতে আপেল, কিশমিশ, ভিনেগার ও চিনি ভালো করে মিশিয়ে নিন।",
    "কাঁচা মরিচ মিশিয়ে ভালো করে নাড়ুন।",
    "কিছুক্ষণ রেখে দিন, যাতে স্বাদগুলো মিশে যায়।",
@@ -13091,7 +13494,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 224.6,
    "protein": 3.5,
@@ -13134,7 +13537,10 @@
   "description": "Sweet and sour apple chutney with onion, raisins and chilli.",
   "description_bn": "পেঁয়াজ, কিশমিশ ও মরিচ দিয়ে তৈরি টক-মিষ্টি আপেলের চাটনি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "chutney-e-anar",
@@ -13170,8 +13576,8 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Kishmish (Raisins), Onion, Vinegar and Sugar.",
-   "Put Kishmish (Raisins), Vinegar and Sugar in a bowl and mix well.",
+   "Wash and prepare Onion.",
+   "Put Raisins, Vinegar and Sugar in a bowl and mix well.",
    "Stir in Green Chilli and mix well.",
    "Leave it to sit for a few minutes so the flavours come together.",
    "Stir in Ginger, Coriander Leaves and Tomato near the end so they stay fresh.",
@@ -13179,7 +13585,7 @@
    "Serve with the main dish."
   ],
   "steps_bn": [
-   "কিশমিশ, পেঁয়াজ, ভিনেগার ও চিনি ধুয়ে প্রস্তুত করুন।",
+   "পেঁয়াজ ধুয়ে প্রস্তুত করুন।",
    "বাটিতে কিশমিশ, ভিনেগার ও চিনি ভালো করে মিশিয়ে নিন।",
    "কাঁচা মরিচ মিশিয়ে ভালো করে নাড়ুন।",
    "কিছুক্ষণ রেখে দিন, যাতে স্বাদগুলো মিশে যায়।",
@@ -13190,7 +13596,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 172.6,
    "protein": 3.2,
@@ -13232,7 +13638,10 @@
   "description": "Tangy pomegranate chutney with onion and raisins.",
   "description_bn": "পেঁয়াজ ও কিশমিশ দিয়ে তৈরি টক-ঝাল ডালিমের চাটনি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "sherbet-e-narenj",
@@ -13266,29 +13675,25 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Lemon, Sugar, Rose Water and Water — cut them into even pieces so they cook at the same speed.",
-   "Heat a large pot over medium heat.",
-   "Add Mint and stir until fragrant.",
-   "Add Lemon, Sugar, Rose Water and Water and stir to mix everything together.",
-   "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Saffron and Lime near the end so they stay fresh.",
-   "Sprinkle over Mint and squeeze over Lemon just before serving.",
-   "Serve hot."
+   "Wash and prepare Lemon.",
+   "Put Lemon, Sugar, Rose Water, Water and Mint in a blender or jug and blend until smooth.",
+   "Stir in Mint.",
+   "Add Saffron and Lime and mix once more.",
+   "Stir in Lemon just before serving.",
+   "Serve chilled."
   ],
   "steps_bn": [
-   "লেবু, চিনি, গোলাপ জল ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
-   "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
-   "পুদিনা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
-   "লেবু, চিনি, গোলাপ জল ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
-   "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
-   "শেষের দিকে জাফরান ও কাগজি লেবু মিশিয়ে নিন, যাতে তাজা থাকে।",
-   "পরিবেশনের ঠিক আগে উপরে পুদিনা ছড়িয়ে লেবু দিন।",
-   "গরম গরম পরিবেশন করুন।"
+   "লেবু ধুয়ে প্রস্তুত করুন।",
+   "ব্লেন্ডার বা জগে লেবু, চিনি, গোলাপ জল, পানি ও পুদিনা দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
+   "পুদিনা মিশিয়ে নিন।",
+   "জাফরান ও কাগজি লেবু যোগ করে আরও একবার মিশিয়ে নিন।",
+   "পরিবেশনের ঠিক আগে লেবু মিশিয়ে নিন।",
+   "ঠান্ডা করে পরিবেশন করুন।"
   ],
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 78.3,
    "protein": 1.4,
@@ -13329,7 +13734,10 @@
   "description": "Refreshing bitter orange sherbet with rose water and mint.",
   "description_bn": "গোলাপজল ও পুদিনা দিয়ে তৈরি সতেজ তিক্ত কমলার শরবত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "dolma-afghani",
@@ -13369,10 +13777,10 @@
    "পুদিনা"
   ],
   "steps_en": [
-   "Wash and prepare Grape Leaves, Basmati Rice (General), Beef, Onion, Tomato and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Grape Leaves, Basmati Rice, Beef, Onion, Tomato and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Grape Leaves, Basmati Rice (General), Beef, Tomato and Lemon and stir to mix everything together.",
+   "Add Grape Leaves, Basmati Rice, Beef, Tomato and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper and Mint near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves and squeeze over Lemon just before serving.",
@@ -13391,7 +13799,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1414.7,
    "protein": 75.6,
@@ -13435,7 +13843,10 @@
   "description": "Grape leaves stuffed with rice and minced meat, gently steamed.",
   "description_bn": "ভাত ও কিমা মাংস ভরা আঙুর পাতা, হালকা ভাপে রান্না।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "badam-palaw",
@@ -13475,17 +13886,17 @@
    "লবঙ্গ"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Almond, Carrot, Kishmish (Raisins) and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat Ghee in a large pot over medium heat.",
    "Add Cardamom and Cinnamon and stir until fragrant.",
-   "Add Basmati Rice (General), Almond, Carrot, Kishmish (Raisins) and Sugar and stir to mix everything together.",
+   "Add Basmati Rice, Almond, Carrot, Raisins and Sugar and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Saffron and Cloves near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বাসমতি চাল (সাধারণ), কাঠবাদাম, গাজর, কিশমিশ ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বাসমতি চাল (সাধারণ) ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ঘি গরম করুন।",
    "এলাচ ও দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বাসমতি চাল (সাধারণ), কাঠবাদাম, গাজর, কিশমিশ ও চিনি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13497,7 +13908,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1232.9,
    "protein": 22.4,
@@ -13541,7 +13952,10 @@
   "description": "Fragrant almond rice pilaf with carrots, raisins and warm spices.",
   "description_bn": "গাজর, কিশমিশ ও গরম মশলা দিয়ে সুগন্ধি বাদামের পোলাও।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "ash-e-shalgham",
@@ -13603,7 +14017,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 862.4,
    "protein": 42.3,
@@ -13647,7 +14061,10 @@
   "description": "Hearty turnip and lentil soup with onion, tomato and fresh herbs.",
   "description_bn": "পেঁয়াজ, টমেটো ও তাজা ভেষজ দিয়ে শালগম ও ডালের ঘন স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "palaw-e-sabz",
@@ -13687,10 +14104,10 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Spinach, Leek and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Spinach, Leek and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Ghee in a large pot over medium heat.",
    "Add Leek, Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and Mint and stir until fragrant.",
-   "Add Basmati Rice (General) and Spinach and stir to mix everything together.",
+   "Add Basmati Rice and Spinach and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper and Lemon near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves and Mint just before serving.",
@@ -13709,7 +14126,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1067.7,
    "protein": 21.5,
@@ -13753,7 +14170,10 @@
   "description": "Green herb rice pilaf with spinach, coriander, mint and leek.",
   "description_bn": "পালং, ধনেপাতা, পুদিনা ও লিক দিয়ে সবুজ ভেষজ পোলাও।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "shorba-e-morgh",
@@ -13815,7 +14235,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 598.9,
    "protein": 70.0,
@@ -13859,7 +14279,10 @@
   "description": "Clear chicken soup with potato, carrot and fresh coriander.",
   "description_bn": "আলু, গাজর ও তাজা ধনেপাতা দিয়ে পরিষ্কার মুরগির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "qeema-qorma",
@@ -13923,7 +14346,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 669.2,
    "protein": 58.5,
@@ -13968,7 +14391,10 @@
   "description": "Minced beef curry simmered with onion, tomato and ginger.",
   "description_bn": "পেঁয়াজ, টমেটো ও আদা দিয়ে রান্না কিমা গরুর মাংসের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "tawa-kabab-afghanistan",
@@ -14014,17 +14440,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Egg, Besan (Chickpea Flour), Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Egg, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Turmeric, Cumin and Coriander Leaves and stir until fragrant.",
-   "Add Beef, Egg, Besan (Chickpea Flour) and Tomato and stir to mix everything together.",
+   "Add Beef, Egg, Chickpea Flour and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum, Lemon and Black Pepper near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, ডিম, বেসন (ছোলার আটা), পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, ডিম, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর হলুদ, জিরা ও ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর মাংস, ডিম, বেসন (ছোলার আটা) ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14036,7 +14462,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1404.7,
    "protein": 105.1,
@@ -14083,7 +14509,10 @@
   "description": "Spiced minced beef patties griddled on a flat tawa pan.",
   "description_bn": "মশলা মাখা কিমা গরুর প্যাটি সমতল তাওয়ায় ভাজা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "jigar-kabab",
@@ -14145,7 +14574,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 363.7,
    "protein": 36.9,
@@ -14189,7 +14618,10 @@
   "description": "Grilled liver kebab with onion, tomato and warm spices.",
   "description_bn": "পেঁয়াজ, টমেটো ও গরম মশলা দিয়ে গ্রিল করা কলিজার কাবাব।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "qorma-e-kadu",
@@ -14251,7 +14683,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 190.2,
    "protein": 7.3,
@@ -14295,7 +14727,10 @@
   "description": "Soft pumpkin curry in a spiced tomato and onion gravy.",
   "description_bn": "মশলাদার টমেটো ও পেঁয়াজের ঝোলে নরম মিষ্টি কুমড়ার তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "kabab-e-torsh",
@@ -14357,7 +14792,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 661.2,
    "protein": 58.3,
@@ -14401,7 +14836,10 @@
   "description": "Sour beef kebab marinated with pomegranate and lemon.",
   "description_bn": "ডালিম ও লেবু দিয়ে মাখানো টক স্বাদের গরুর কাবাব।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "afghan-lamb-yogurt-stew",
@@ -14442,7 +14880,7 @@
   ],
   "steps_en": [
    "Wash and prepare Lamb, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
-   "Heat Yogurt (Doi) in a large pot over medium heat.",
+   "Heat Yogurt in a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Turmeric and Black Pepper and stir until fragrant.",
    "Add Lamb and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and the stew has thickened a little.",
@@ -14463,7 +14901,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 667.4,
    "protein": 45.4,
@@ -14507,7 +14945,10 @@
   "description": "Lamb stewed in yogurt with onion, ginger and turmeric.",
   "description_bn": "পেঁয়াজ, আদা ও হলুদ দিয়ে দইয়ে রান্না করা খাসির মাংসের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "afghan-lamb-biryani",
@@ -14551,17 +14992,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Lamb, Long-Grain White Rice, Onion, Carrot and Kishmish (Raisins) — cut them into even pieces so they cook at the same speed.",
-   "Heat Yogurt (Doi) in a large pot over medium heat.",
+   "Wash and prepare Lamb, Long-Grain White Rice, Onion and Carrot — cut them into even pieces so they cook at the same speed.",
+   "Heat Yogurt in a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Cinnamon, Cardamom and Cumin and stir until fragrant.",
-   "Add Lamb, Long-Grain White Rice, Carrot and Kishmish (Raisins) and stir to mix everything together.",
+   "Add Lamb, Long-Grain White Rice, Carrot and Raisins and stir to mix everything together.",
    "Cover, lower the heat, and cook until the rice is tender.",
-   "Stir in Yogurt (Doi) and Lemon near the end so they stay fresh.",
+   "Stir in Yogurt and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ভেড়ার মাংস, লম্বা দানার সাদা চাল, পেঁয়াজ, গাজর ও কিশমিশ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার মাংস, লম্বা দানার সাদা চাল, পেঁয়াজ ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দই গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর দারুচিনি, এলাচ ও জিরা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভেড়ার মাংস, লম্বা দানার সাদা চাল, গাজর ও কিশমিশ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14573,7 +15014,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1485.1,
    "protein": 60.5,
@@ -14619,7 +15060,10 @@
   "description": "Fragrant long-grain rice layered with spiced lamb, carrot and raisins.",
   "description_bn": "মসলাদার খাসির মাংস, গাজর ও কিশমিশের সঙ্গে সুগন্ধি লম্বা চালের বিরিয়ানি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "qorma-e-lubia",
@@ -14679,7 +15123,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 652.4,
    "protein": 58.4,
@@ -14722,7 +15166,10 @@
   "description": "Green beans stewed with beef and tomato in a mild turmeric sauce.",
   "description_bn": "হলুদের হালকা ঝোলে গরুর মাংস ও টমেটোর সঙ্গে রান্না করা সবুজ শিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "afghan-spinach-egg",
@@ -14782,7 +15229,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 383.5,
    "protein": 19.6,
@@ -14825,7 +15272,10 @@
   "description": "Wilted spinach folded through eggs with onion, garlic and turmeric.",
   "description_bn": "পেঁয়াজ, রসুন ও হলুদ দিয়ে ডিমের সঙ্গে মেশানো নরম পালং শাক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "afghan-pumpkin-halwa",
@@ -14861,17 +15311,17 @@
    "কিশমিশ"
   ],
   "steps_en": [
-   "Wash and prepare Pumpkin, Sugar and Pistachio (Pesta Badam).",
+   "Wash and prepare Pumpkin.",
    "Heat Ghee and Milk in a pan over medium heat.",
    "Add Cardamom and stir until fragrant.",
-   "Add Pumpkin, Sugar, Pistachio (Pesta Badam) and Milk and cook gently, stirring often.",
+   "Add Pumpkin, Sugar, Pistachio and Milk and cook gently, stirring often.",
    "Keep cooking gently until thickened and set.",
-   "Stir in Cinnamon and Kishmish (Raisins) near the end so they stay fresh.",
+   "Stir in Cinnamon and Raisins near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "কুমড়া, চিনি ও পেস্তা বাদাম ধুয়ে প্রস্তুত করুন।",
+   "কুমড়া ধুয়ে প্রস্তুত করুন।",
    "কড়াইয়ে মাঝারি আঁচে ঘি ও দুধ গরম করুন।",
    "এলাচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুমড়া, চিনি, পেস্তা বাদাম ও দুধ দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
@@ -14883,7 +15333,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 544.7,
    "protein": 11.2,
@@ -14925,7 +15375,10 @@
   "description": "Sweet pumpkin halwa cooked in ghee with cardamom and pistachio.",
   "description_bn": "এলাচ ও পেস্তা দিয়ে ঘিয়ে রান্না করা মিষ্টি কুমড়ার হালুয়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "afghan-beef-soup",
@@ -14987,7 +15440,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 765.2,
    "protein": 60.2,
@@ -15031,7 +15484,10 @@
   "description": "Clear beef soup with potato, carrot and tomato, finished with coriander leaves.",
   "description_bn": "আলু, গাজর ও টমেটো দিয়ে রান্না করা পরিষ্কার গরুর মাংসের স্যুপ, ধনেপাতা দিয়ে সাজানো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "afghan-milk-cake",
@@ -15071,10 +15527,10 @@
    "কিশমিশ"
   ],
   "steps_en": [
-   "Measure out Moida (Refined Flour), Sugar, Egg, Baking Powder and Vanilla Bean so everything is ready before you start.",
+   "Measure out Refined Flour, Sugar, Egg, Baking Powder and Vanilla Bean so everything is ready before you start.",
    "Melt Milk and Butter and stir in Cardamom until fragrant, then mix into the bowl.",
-   "Mix Moida (Refined Flour), Sugar, Egg, Baking Powder, Vanilla Bean and Milk together in a large bowl until well combined.",
-   "Fold in Pistachio (Pesta Badam) and Kishmish (Raisins).",
+   "Mix Refined Flour, Sugar, Egg, Baking Powder, Vanilla Bean and Milk together in a large bowl until well combined.",
+   "Fold in Pistachio and Raisins.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
    "Let it cool slightly, then serve."
@@ -15091,7 +15547,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1341.3,
    "protein": 43.8,
@@ -15135,7 +15591,10 @@
   "description": "Soft milk cake scented with cardamom and vanilla.",
   "description_bn": "এলাচ ও ভ্যানিলার সুগন্ধে নরম দুধের কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "afghan-yogurt-cucumber",
@@ -15174,7 +15633,7 @@
   ],
   "steps_en": [
    "Wash and prepare Cucumber and Onion — cut them into even pieces so they cook at the same speed.",
-   "Heat Yogurt (Doi) in a large pot over medium heat.",
+   "Heat Yogurt in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves, Mint and Black Pepper and stir until fragrant.",
    "Add Cucumber and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -15195,7 +15654,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 185.2,
    "protein": 8.5,
@@ -15238,7 +15697,10 @@
   "description": "Cool yogurt with cucumber, mint and coriander leaves.",
   "description_bn": "শসা, পুদিনা ও ধনেপাতা দিয়ে ঠান্ডা দই।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "afghan-lentil-rice",
@@ -15298,7 +15760,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1549.7,
    "protein": 55.3,
@@ -15341,7 +15803,10 @@
   "description": "Whole red lentils cooked with rice, turmeric and cumin in ghee.",
   "description_bn": "ঘিয়ে হলুদ ও জিরা দিয়ে ভাতের সঙ্গে রান্না করা আস্ত লাল মসুর ডাল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "afghan-beet-salad",
@@ -15379,16 +15844,16 @@
    "দই"
   ],
   "steps_en": [
-   "Wash Beetroot, Onion, Lemon and Vinegar and cut into even pieces.",
+   "Wash Beetroot, Onion and Lemon and cut into even pieces.",
    "Put Beetroot, Lemon and Vinegar in a large bowl.",
-   "Drizzle over Olive Oil, Vinegar, Yogurt (Doi) and Lemon and toss gently.",
+   "Drizzle over Olive Oil, Vinegar, Yogurt and Lemon and toss gently.",
    "Sprinkle over Coriander Leaves and Black Pepper and toss once more.",
-   "Add Walnut and Yogurt (Doi) and mix once more.",
+   "Add Walnut and Yogurt and mix once more.",
    "Sprinkle over Coriander Leaves and squeeze over Lemon and Vinegar just before serving.",
    "Serve fresh."
   ],
   "steps_bn": [
-   "বিটরুট, পেঁয়াজ, লেবু ও ভিনেগার ধুয়ে সমান টুকরো করে কাটুন।",
+   "বিটরুট, পেঁয়াজ ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে বিটরুট, লেবু ও ভিনেগার রাখুন।",
    "উপরে জলপাই তেল, ভিনেগার, দই ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে ধনেপাতা ও গোলমরিচ ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -15399,7 +15864,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 562.1,
    "protein": 12.5,
@@ -15442,7 +15907,10 @@
   "description": "Boiled beetroot tossed with onion, lemon and olive oil.",
   "description_bn": "সেদ্ধ বিট, পেঁয়াজ, লেবু ও জলপাই তেল দিয়ে তৈরি সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "qorma-e-alu-afghanistan",
@@ -15504,7 +15972,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 246.2,
    "protein": 7.9,
@@ -15548,7 +16016,10 @@
   "description": "Tender potato stew simmered in spiced tomato and onion sauce.",
   "description_bn": "মশলাদার টমেটো ও পেঁয়াজের ঝোলে সিদ্ধ নরম আলুর কোরমা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "ash-e-reshteh-afghanistan",
@@ -15590,17 +16061,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Egg Noodles, Chhola, Brown Lentil, Spinach, Onion and Reshteh Noodles — cut them into even pieces so they cook at the same speed.",
-   "Heat Yogurt (Doi) in a large pot over medium heat.",
+   "Wash and prepare Chickpeas, Brown Lentil, Spinach and Onion — cut them into even pieces so they cook at the same speed.",
+   "Heat Yogurt in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Egg Noodles, Chhola, Brown Lentil, Spinach and Reshteh Noodles and stir to mix everything together.",
+   "Add Egg Noodles, Chickpeas, Brown Lentil, Spinach and Reshteh Noodles and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Mint and Black Pepper near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ডিমের নুডলস, ছোলা, বাদামি মসুর ডাল, পালং শাক, পেঁয়াজ ও রেশতেহ নুডলস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ছোলা, বাদামি মসুর ডাল, পালং শাক ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দই গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ডিমের নুডলস, ছোলা, বাদামি মসুর ডাল, পালং শাক ও রেশতেহ নুডলস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15612,7 +16083,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 2187.2,
    "protein": 110.3,
@@ -15657,7 +16128,10 @@
   "description": "Hearty noodle soup with beans, lentils, greens and yogurt.",
   "description_bn": "ডাল, ছোলা, শাক ও দই দিয়ে তৈরি সুস্বাদু নুডলস স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "ash-e-anar-afghanistan",
@@ -15697,10 +16171,10 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Pomegranate (Anar), Chhola, Brown Lentil, Onion and Spinach — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pomegranate, Chickpeas, Brown Lentil, Onion and Spinach — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and Turmeric and stir until fragrant.",
-   "Add Pomegranate (Anar), Chhola, Brown Lentil and Spinach and stir to mix everything together.",
+   "Add Pomegranate, Chickpeas, Brown Lentil and Spinach and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Mint and Black Pepper near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -15719,7 +16193,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1266.9,
    "protein": 73.5,
@@ -15763,7 +16237,10 @@
   "description": "Tangy pomegranate soup with chickpeas, lentils and fresh herbs.",
   "description_bn": "ডালিম, ছোলা, ডাল ও তাজা শাক দিয়ে তৈরি টক-মিষ্টি স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "qeema-palaw-afghanistan",
@@ -15803,17 +16280,17 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (Pakistani), Beef Mince (Keema), Onion, Carrot and Kishmish (Raisins) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Beef Mince, Onion and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Cinnamon, Cardamom and Black Pepper and stir until fragrant.",
-   "Add Basmati Rice (Pakistani), Beef Mince (Keema), Carrot and Kishmish (Raisins) and stir to mix everything together.",
+   "Add Basmati Rice, Beef Mince, Carrot and Raisins and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Almond and Garlic near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বাসমতি চাল (পাকিস্তানি), গরুর কিমা, পেঁয়াজ, গাজর ও কিশমিশ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বাসমতি চাল (পাকিস্তানি), গরুর কিমা, পেঁয়াজ ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর দারুচিনি, এলাচ ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বাসমতি চাল (পাকিস্তানি), গরুর কিমা, গাজর ও কিশমিশ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15825,7 +16302,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1398.1,
    "protein": 52.2,
@@ -15869,7 +16346,10 @@
   "description": "Fragrant rice pilaf layered with spiced minced beef, carrots and raisins.",
   "description_bn": "মশলাদার কিমা, গাজর ও কিশমিশ দিয়ে স্তরে স্তরে সাজানো সুগন্ধি পোলাও।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "morgh-shekam-por-afghanistan",
@@ -15909,17 +16389,17 @@
    "ঘি"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Kishmish (Raisins), Almond, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Ghee in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Saffron and Black Pepper and stir until fragrant.",
-   "Add Chicken, Kishmish (Raisins), Almond and Lemon and stir to mix everything together.",
+   "Add Chicken, Raisins, Almond and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Apricot and Ghee near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, কিশমিশ, কাঠবাদাম, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ঘি গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর জাফরান ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, কিশমিশ, কাঠবাদাম ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15931,7 +16411,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 869.0,
    "protein": 73.0,
@@ -15975,7 +16455,10 @@
   "description": "Whole chicken stuffed with sweet raisins and almonds, roasted golden.",
   "description_bn": "মিষ্টি কিশমিশ ও বাদাম ভরে সোনালি করে রোস্ট করা আস্ত মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "gulab-jamun-afghanistan",
@@ -16011,12 +16494,12 @@
    "জাফরান"
   ],
   "steps_en": [
-   "Get Moida (Refined Flour), Sugar and Golap Jol (Rose Water) ready before you start.",
+   "Get Refined Flour, Sugar and Rose Water ready before you start.",
    "Heat Milk and Ghee in a large pot over medium heat.",
    "Add Cardamom and stir until fragrant.",
-   "Add Moida (Refined Flour), Sugar, Golap Jol (Rose Water) and Milk and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Rose Water and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Pesta (Pistachio) and Saffron near the end so they stay fresh.",
+   "Stir in Pistachio and Saffron near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -16033,7 +16516,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1129.0,
    "protein": 28.2,
@@ -16075,7 +16558,10 @@
   "description": "Soft milk dumplings soaked in fragrant rose syrup.",
   "description_bn": "সুগন্ধি গোলাপের সিরায় ভেজানো নরম দুধের মিষ্টি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "kabab-e-mahi-afghanistan",
@@ -16135,7 +16621,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 517.5,
    "protein": 44.8,
@@ -16178,7 +16664,10 @@
   "description": "Grilled trout marinated with garlic, lemon and ginger.",
   "description_bn": "রসুন, লেবু ও আদায় মাখিয়ে গ্রিল করা ট্রাউট মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "kulcha-afghanistan",
@@ -16214,10 +16703,10 @@
    "কাঠবাদাম"
   ],
   "steps_en": [
-   "Get Moida (Refined Flour), Sugar and Dry Yeast ready before you start.",
+   "Get Refined Flour, Sugar and Dry Yeast ready before you start.",
    "Heat Ghee and Milk in a large pot over medium heat.",
    "Add Cardamom and stir until fragrant.",
-   "Add Moida (Refined Flour), Sugar, Dry Yeast and Milk and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Dry Yeast and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Sesame Seeds and Almond near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -16236,7 +16725,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1232.5,
    "protein": 33.3,
@@ -16278,7 +16767,10 @@
   "description": "Crisp sweet Afghan biscuits flavoured with cardamom.",
   "description_bn": "এলাচের সুগন্ধে মচমচে মিষ্টি আফগান বিস্কুট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "qorma-e-maash-afghanistan",
@@ -16340,7 +16832,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 477.7,
    "protein": 28.8,
@@ -16384,7 +16876,10 @@
   "description": "Comforting mung bean stew in a spiced tomato sauce.",
   "description_bn": "মশলাদার টমেটোর ঝোলে সিদ্ধ মুগ ডালের কোরমা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "qorma-e-gandana-afghanistan",
@@ -16446,7 +16941,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 681.4,
    "protein": 57.8,
@@ -16490,7 +16985,10 @@
   "description": "Slow-cooked beef stew with leeks in a spiced tomato sauce.",
   "description_bn": "লিক ও মশলাদার টমেটোর ঝোলে ধীরে রান্না করা গরুর মাংসের কোরমা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "dum-pukht-afghanistan",
@@ -16534,12 +17032,12 @@
    "চিকন লবণ"
   ],
   "steps_en": [
-   "Wash and prepare Lamb, Basmati Rice (General), Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lamb, Basmati Rice, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Ghee in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Cardamom and Cinnamon and stir until fragrant.",
-   "Add Lamb, Basmati Rice (General) and Tomato and stir to mix everything together.",
+   "Add Lamb, Basmati Rice and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Cumin, Black Pepper, Carrot and Lobon Chikon (Fine Salt) near the end so they stay fresh.",
+   "Stir in Cumin, Black Pepper, Carrot and Fine Salt near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -16556,7 +17054,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1534.8,
    "protein": 56.5,
@@ -16602,7 +17100,10 @@
   "description": "Lamb and basmati rice sealed and slow-cooked in a heavy pot until tender and fragrant.",
   "description_bn": "ভারী পাত্রে ঢেকে ধীরে রান্না করা মেষশাবকের মাংস ও বাসমতি চালের পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "kulche-shirini",
@@ -16640,17 +17141,17 @@
    "পেস্তা বাদাম"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Sugar, Egg and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Milk in a large pot over medium heat.",
    "Add Cardamom and stir until fragrant.",
-   "Add Moida (Refined Flour), Sugar, Egg, Baking Powder and Milk and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Egg, Baking Powder and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Vanilla Bean, Milk and Pistachio (Pesta Badam) near the end so they stay fresh.",
+   "Stir in Vanilla Bean, Milk and Pistachio near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চিনি, ডিম ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও দুধ গরম করুন।",
    "এলাচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, চিনি, ডিম, বেকিং পাউডার ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16662,7 +17163,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1281.5,
    "protein": 43.2,
@@ -16705,7 +17206,10 @@
   "description": "Crisp sweet Afghan biscuits flavoured with cardamom, served with tea.",
   "description_bn": "এলাচের স্বাদযুক্ত মচমচে মিষ্টি আফগান বিস্কুট, চায়ের সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "afghan-pumpkin-soup",
@@ -16767,7 +17271,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 489.5,
    "protein": 6.9,
@@ -16811,7 +17315,10 @@
   "description": "Smooth spiced pumpkin soup finished with cream and fresh coriander.",
   "description_bn": "মসলা দিয়ে রান্না করা মসৃণ মিষ্টি কুমড়ার স্যুপ, ক্রিম ও ধনেপাতা দিয়ে সাজানো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "shorba-e-jau",
@@ -16851,7 +17358,7 @@
    "সেলারি"
   ],
   "steps_en": [
-   "Wash and prepare Barley, Chicken, Onion, Carrot and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion, Carrot and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
    "Add Barley, Chicken, Carrot and Tomato and stir to mix everything together.",
@@ -16861,7 +17368,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "যব, মুরগি, পেঁয়াজ, গাজর ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ, গাজর ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "যব, মুরগি, গাজর ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16873,7 +17380,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1187.7,
    "protein": 92.2,
@@ -16917,7 +17424,10 @@
   "description": "Hearty barley soup with chicken, carrots and herbs, a classic Afghan winter soup.",
   "description_bn": "মুরগি, গাজর ও ভেষজ দিয়ে রান্না করা পুষ্টিকর যবের স্যুপ, আফগান শীতের ক্লাসিক পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "qorma-e-mahi-afghanistan",
@@ -16981,7 +17491,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 576.1,
    "protein": 57.2,
@@ -17026,7 +17536,10 @@
   "description": "Fish simmered in a spiced tomato and onion sauce, served with rice or bread.",
   "description_bn": "মসলা, টমেটো ও পেঁয়াজের ঝোলে রান্না করা মাছ, ভাত বা রুটির সঙ্গে খাওয়া হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "gosht-palaw-afghanistan",
@@ -17068,17 +17581,17 @@
    "জিরা"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Basmati Rice (General), Onion, Carrot and Kishmish (Raisins) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Basmati Rice, Onion and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat Ghee in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Cardamom and Cinnamon and stir until fragrant.",
-   "Add Beef, Basmati Rice (General), Carrot and Kishmish (Raisins) and stir to mix everything together.",
+   "Add Beef, Basmati Rice, Carrot and Raisins and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Almond, Cloves and Cumin near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, বাসমতি চাল (সাধারণ), পেঁয়াজ, গাজর ও কিশমিশ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, বাসমতি চাল (সাধারণ), পেঁয়াজ ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ঘি গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর এলাচ ও দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর মাংস, বাসমতি চাল (সাধারণ), গাজর ও কিশমিশ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -17090,7 +17603,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1749.9,
    "protein": 76.3,
@@ -17135,7 +17648,10 @@
   "description": "Beef pulao with carrots, raisins and whole spices cooked in fragrant basmati rice.",
   "description_bn": "গাজর, কিশমিশ ও গোটা মসলাসহ সুগন্ধি বাসমতি চালে রান্না করা গরুর মাংসের পোলাও।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "zafrani-palaw-afghanistan",
@@ -17173,17 +17689,17 @@
    "কিশমিশ"
   ],
   "steps_en": [
-   "Get Basmati Rice (General) and Sugar ready before you start.",
+   "Wash and prepare Basmati Rice — cut them into even pieces so they cook at the same speed.",
    "Heat Ghee in a large pot over medium heat.",
    "Add Saffron, Cardamom and Cinnamon and stir until fragrant.",
-   "Add Basmati Rice (General) and Sugar and stir to mix everything together.",
+   "Add Basmati Rice and Sugar and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Almond, Pistachio (Pesta Badam) and Kishmish (Raisins) near the end so they stay fresh.",
+   "Stir in Almond, Pistachio and Raisins near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বাসমতি চাল (সাধারণ) ও চিনি প্রস্তুত রাখুন।",
+   "বাসমতি চাল (সাধারণ) ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ঘি গরম করুন।",
    "জাফরান, এলাচ ও দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বাসমতি চাল (সাধারণ) ও চিনি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -17195,7 +17711,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1354.5,
    "protein": 27.4,
@@ -17238,7 +17754,10 @@
   "description": "Golden saffron rice with cardamom and cinnamon, garnished with nuts and raisins.",
   "description_bn": "জাফরান, এলাচ ও দারুচিনি দিয়ে সোনালি রঙের ভাত, বাদাম ও কিশমিশ দিয়ে সাজানো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "sherbet-e-sekanjebin",
@@ -17272,29 +17791,25 @@
    "মধু"
   ],
   "steps_en": [
-   "Wash and prepare Vinegar, Sugar and Lemon — cut them into even pieces so they cook at the same speed.",
-   "Heat a large pot over medium heat.",
-   "Add Mint and Lobon Chikon (Fine Salt) and stir until fragrant.",
-   "Add Vinegar, Sugar and Lemon and stir to mix everything together.",
-   "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Cucumber and Honey (Modhu) near the end so they stay fresh.",
-   "Sprinkle over Mint and squeeze over Vinegar and Lemon just before serving.",
-   "Serve hot."
+   "Wash and prepare Lemon.",
+   "Put Mint, Vinegar, Sugar, Lemon and Fine Salt in a blender or jug and blend until smooth.",
+   "Stir in Mint and Fine Salt.",
+   "Add Cucumber and Honey and mix once more.",
+   "Stir in Vinegar and Lemon just before serving.",
+   "Serve chilled."
   ],
   "steps_bn": [
-   "ভিনেগার, চিনি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
-   "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
-   "পুদিনা ও চিকন লবণ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
-   "ভিনেগার, চিনি ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
-   "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
-   "শেষের দিকে শসা ও মধু মিশিয়ে নিন, যাতে তাজা থাকে।",
-   "পরিবেশনের ঠিক আগে উপরে পুদিনা ছড়িয়ে ভিনেগার ও লেবু দিন।",
-   "গরম গরম পরিবেশন করুন।"
+   "লেবু ধুয়ে প্রস্তুত করুন।",
+   "ব্লেন্ডার বা জগে পুদিনা, ভিনেগার, চিনি, লেবু ও চিকন লবণ দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
+   "পুদিনা ও চিকন লবণ মিশিয়ে নিন।",
+   "শসা ও মধু যোগ করে আরও একবার মিশিয়ে নিন।",
+   "পরিবেশনের ঠিক আগে ভিনেগার ও লেবু মিশিয়ে নিন।",
+   "ঠান্ডা করে পরিবেশন করুন।"
   ],
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 130.1,
    "protein": 2.0,
@@ -17335,7 +17850,10 @@
   "description": "Cooling mint and vinegar sherbet sweetened with sugar, a traditional Afghan summer drink.",
   "description_bn": "পুদিনা ও ভিনেগার দিয়ে তৈরি ঠান্ডা শরবত, চিনি দিয়ে মিষ্টি করা আফগান গ্রীষ্মের পানীয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  },
  {
   "id": "qorma-e-karam-afghanistan",
@@ -17397,7 +17915,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 337.9,
    "protein": 6.2,
@@ -17441,6 +17959,9 @@
   "description": "Cabbage stewed with tomato, onion and turmeric until soft and savoury.",
   "description_bn": "টমেটো, পেঁয়াজ ও হলুদ দিয়ে নরম করে রান্না করা বাঁধাকপির তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Afghanistan"
+  ]
  }
 ]
