@@ -98,7 +98,11 @@
    "vanilla-bean"
   ],
   "description": "Vanuatu Coconut Pudding — sago and banana pudding in coconut milk.",
-  "description_bn": "ভানুয়াতুর নারকেলের পুডিং — নারকেলের দুধে সাগো ও কলার পুডিং।"
+  "description_bn": "ভানুয়াতুর নারকেলের পুডিং — নারকেলের দুধে সাগো ও কলার পুডিং।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-baked-fish",
@@ -204,7 +208,11 @@
    "capsicum"
   ],
   "description": "Vanuatu Baked Fish — barramundi baked with lemon, tomato and onion.",
-  "description_bn": "ভানুয়াতুর বেকড মাছ — লেবু, টমেটো ও পেঁয়াজ দিয়ে বেক করা বারামুন্ডি।"
+  "description_bn": "ভানুয়াতুর বেকড মাছ — লেবু, টমেটো ও পেঁয়াজ দিয়ে বেক করা বারামুন্ডি।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-tuna-curry",
@@ -323,7 +331,11 @@
    "dhonepata"
   ],
   "description": "Vanuatu Tuna Curry — fresh tuna simmered in spiced coconut milk.",
-  "description_bn": "ভানুয়াতুর টুনা কারি — মসলাদার নারকেলের দুধে রান্না করা তাজা টুনা।"
+  "description_bn": "ভানুয়াতুর টুনা কারি — মসলাদার নারকেলের দুধে রান্না করা তাজা টুনা।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-coconut-rice",
@@ -432,7 +444,11 @@
    "capsicum"
   ],
   "description": "Vanuatu Coconut Rice — fragrant rice cooked in coconut milk.",
-  "description_bn": "ভানুয়াতুর নারকেলের ভাত — নারকেলের দুধে রান্না করা সুগন্ধি ভাত।"
+  "description_bn": "ভানুয়াতুর নারকেলের ভাত — নারকেলের দুধে রান্না করা সুগন্ধি ভাত।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-vanuatu-breadfruit-chips",
@@ -535,10 +551,12 @@
    "garlic-powder"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Vanuatuan Breadfruit Chips is a Snacks & Street Food dish from Vanuatu.",
+  "description_bn": "ভানুয়াতুর ব্রেডফ্রুট চিপস রেসিপি — Vanuatu এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vanuatu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -658,7 +676,11 @@
    "dhonepata"
   ],
   "description": "Vanuatu Taro Curry — taro simmered in spiced coconut milk.",
-  "description_bn": "ভানুয়াতুর তারোর কারি — মসলাদার নারকেলের দুধে রান্না করা তারো।"
+  "description_bn": "ভানুয়াতুর তারোর কারি — মসলাদার নারকেলের দুধে রান্না করা তারো।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-pumpkin-curry",
@@ -777,7 +799,11 @@
    "dhonepata"
   ],
   "description": "Vanuatu Pumpkin Curry — sweet pumpkin simmered in spiced coconut milk.",
-  "description_bn": "ভানুয়াতুর মিষ্টি কুমড়ার কারি — মসলাদার নারকেলের দুধে রান্না করা মিষ্টি কুমড়া।"
+  "description_bn": "ভানুয়াতুর মিষ্টি কুমড়ার কারি — মসলাদার নারকেলের দুধে রান্না করা মিষ্টি কুমড়া।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-vegetable-soup",
@@ -889,7 +915,11 @@
    "lemon"
   ],
   "description": "Vanuatu Vegetable Soup — island vegetable soup in coconut milk.",
-  "description_bn": "ভানুয়াতুর সবজির স্যুপ — নারকেলের দুধে দ্বীপের সবজির স্যুপ।"
+  "description_bn": "ভানুয়াতুর সবজির স্যুপ — নারকেলের দুধে দ্বীপের সবজির স্যুপ।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-chicken-soup",
@@ -1004,7 +1034,11 @@
    "capsicum"
   ],
   "description": "Vanuatu Chicken Soup — island chicken soup with taro and lemon.",
-  "description_bn": "ভানুয়াতুর মুরগির স্যুপ — তারো ও লেবু দিয়ে দ্বীপের মুরগির স্যুপ।"
+  "description_bn": "ভানুয়াতুর মুরগির স্যুপ — তারো ও লেবু দিয়ে দ্বীপের মুরগির স্যুপ।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-beef-stew",
@@ -1116,7 +1150,11 @@
    "capsicum"
   ],
   "description": "Vanuatu Beef Stew — island beef stew with taro, potato and carrot.",
-  "description_bn": "ভানুয়াতুর গরুর তরকারি — তারো, আলু ও গাজর দিয়ে দ্বীপের গরুর মাংসের তরকারি।"
+  "description_bn": "ভানুয়াতুর গরুর তরকারি — তারো, আলু ও গাজর দিয়ে দ্বীপের গরুর মাংসের তরকারি।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-cassava-cake",
@@ -1227,7 +1265,11 @@
    "nutmeg"
   ],
   "description": "Vanuatu Cassava Cake — Vanuatu baked cake of cassava and coconut milk.",
-  "description_bn": "ভানুয়াতুর কাসাভার কেক — কাসাভা ও নারকেলের দুধ দিয়ে তৈরি ভানুয়াতুর কেক।"
+  "description_bn": "ভানুয়াতুর কাসাভার কেক — কাসাভা ও নারকেলের দুধ দিয়ে তৈরি ভানুয়াতুর কেক।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-banana-bread",
@@ -1339,7 +1381,11 @@
    "walnuts"
   ],
   "description": "Vanuatu Banana Bread — Vanuatu moist baked bread of ripe banana and coconut milk.",
-  "description_bn": "ভানুয়াতুর কলার ব্রেড — পাকা কলা ও নারকেলের দুধ দিয়ে তৈরি ভানুয়াতুর নরম ব্রেড।"
+  "description_bn": "ভানুয়াতুর কলার ব্রেড — পাকা কলা ও নারকেলের দুধ দিয়ে তৈরি ভানুয়াতুর নরম ব্রেড।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-coconut-bread",
@@ -1453,7 +1499,11 @@
    "milk"
   ],
   "description": "Vanuatu Coconut Bread — Vanuatu soft baked bread made with coconut milk and coconut.",
-  "description_bn": "ভানুয়াতুর নারকেলের রুটি — নারকেলের দুধ ও নারকেল দিয়ে তৈরি ভানুয়াতুর নরম রুটি।"
+  "description_bn": "ভানুয়াতুর নারকেলের রুটি — নারকেলের দুধ ও নারকেল দিয়ে তৈরি ভানুয়াতুর নরম রুটি।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-breadfruit-curry",
@@ -1569,7 +1619,11 @@
    "dhonepata"
   ],
   "description": "Vanuatu Breadfruit Curry — Vanuatu breadfruit cooked in a rich coconut milk curry.",
-  "description_bn": "ভানুয়াতুর ব্রেডফ্রুটের কারি — ঘন নারকেলের দুধের কারিতে রান্না করা ভানুয়াতুর ব্রেডফ্রুটের কারি।"
+  "description_bn": "ভানুয়াতুর ব্রেডফ্রুটের কারি — ঘন নারকেলের দুধের কারিতে রান্না করা ভানুয়াতুর ব্রেডফ্রুটের কারি।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-pumpkin-soup",
@@ -1687,7 +1741,11 @@
    "dhonepata"
   ],
   "description": "Vanuatu Pumpkin Soup — Vanuatu creamy pumpkin soup simmered in coconut milk with lime.",
-  "description_bn": "ভানুয়াতুর মিষ্টি কুমড়ার স্যুপ — লেবু দিয়ে নারকেলের দুধে রান্না করা ভানুয়াতুর মিষ্টি কুমড়ার ক্রিমযুক্ত স্যুপ।"
+  "description_bn": "ভানুয়াতুর মিষ্টি কুমড়ার স্যুপ — লেবু দিয়ে নারকেলের দুধে রান্না করা ভানুয়াতুর মিষ্টি কুমড়ার ক্রিমযুক্ত স্যুপ।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-chicken-stew",
@@ -1807,7 +1865,11 @@
    "celery"
   ],
   "description": "Vanuatu Chicken Stew — Vanuatu slow-cooked chicken stew with potato, carrot and tomato.",
-  "description_bn": "ভানুয়াতুর মুরগির তরকারি — আলু, গাজর ও টমেটো দিয়ে ধীরে রান্না করা ভানুয়াতুর মুরগির তরকারি।"
+  "description_bn": "ভানুয়াতুর মুরগির তরকারি — আলু, গাজর ও টমেটো দিয়ে ধীরে রান্না করা ভানুয়াতুর মুরগির তরকারি।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-beef-curry",
@@ -1923,7 +1985,11 @@
    "dhonepata"
   ],
   "description": "Vanuatu Beef Curry — Vanuatu beef cooked in a rich coconut milk curry.",
-  "description_bn": "ভানুয়াতুর গরুর মাংসের কারি — ঘন নারকেলের দুধের কারিতে রান্না করা ভানুয়াতুর গরুর মাংসের কারি।"
+  "description_bn": "ভানুয়াতুর গরুর মাংসের কারি — ঘন নারকেলের দুধের কারিতে রান্না করা ভানুয়াতুর গরুর মাংসের কারি।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-prawn-curry",
@@ -2039,7 +2105,11 @@
    "dhonepata"
   ],
   "description": "Vanuatu Prawn Curry — Vanuatu prawns cooked in a rich coconut milk curry.",
-  "description_bn": "ভানুয়াতুর চিংড়ির কারি — ঘন নারকেলের দুধের কারিতে রান্না করা ভানুয়াতুর চিংড়ির কারি।"
+  "description_bn": "ভানুয়াতুর চিংড়ির কারি — ঘন নারকেলের দুধের কারিতে রান্না করা ভানুয়াতুর চিংড়ির কারি।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-vanuatu-fish-soup",
@@ -2162,10 +2232,12 @@
    "lemon",
    "dhonepata"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vanuatu Fish Soup is a Soup dish from Vanuatu.",
+  "description_bn": "ভানুয়াতুর মাছের স্যুপ রেসিপি — Vanuatu এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vanuatu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -2284,7 +2356,11 @@
    "dhonepata"
   ],
   "description": "Vanuatu Banana Soup — Vanuatu green banana soup simmered in coconut milk with lime.",
-  "description_bn": "ভানুয়াতুর কলার স্যুপ — লেবু দিয়ে নারকেলের দুধে রান্না করা ভানুয়াতুর কাঁচা কলার স্যুপ।"
+  "description_bn": "ভানুয়াতুর কলার স্যুপ — লেবু দিয়ে নারকেলের দুধে রান্না করা ভানুয়াতুর কাঁচা কলার স্যুপ।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-grilled-shrimp",
@@ -2395,7 +2471,11 @@
    "dhonepata"
   ],
   "description": "Vanuatu grilled shrimp — shrimp grilled with lime, garlic and coconut oil.",
-  "description_bn": "ভানুয়াতুর গ্রিল করা চিংড়ি — লেবু, রসুন ও নারকেল তেল দিয়ে গ্রিল করা চিংড়ি।"
+  "description_bn": "ভানুয়াতুর গ্রিল করা চিংড়ি — লেবু, রসুন ও নারকেল তেল দিয়ে গ্রিল করা চিংড়ি।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-crab-soup",
@@ -2510,7 +2590,11 @@
    "lime"
   ],
   "description": "Vanuatu crab soup — crab simmered in coconut milk with tomato, onion and garlic.",
-  "description_bn": "ভানুয়াতুর কাঁকড়ার স্যুপ — নারকেল দুধে টমেটো, পেঁয়াজ ও রসুন দিয়ে রান্না করা কাঁকড়া।"
+  "description_bn": "ভানুয়াতুর কাঁকড়ার স্যুপ — নারকেল দুধে টমেটো, পেঁয়াজ ও রসুন দিয়ে রান্না করা কাঁকড়া।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-coconut-cake",
@@ -2621,7 +2705,11 @@
    "lemon"
   ],
   "description": "Vanuatu coconut cake — soft cake baked with coconut, coconut milk and butter.",
-  "description_bn": "ভানুয়াতুর নারকেলের কেক — নারকেল, নারকেল দুধ ও মাখন দিয়ে বেক করা নরম কেক।"
+  "description_bn": "ভানুয়াতুর নারকেলের কেক — নারকেল, নারকেল দুধ ও মাখন দিয়ে বেক করা নরম কেক।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-banana-cake",
@@ -2732,7 +2820,11 @@
    "lemon"
   ],
   "description": "Vanuatu banana cake — ripe banana cake with cinnamon, baked soft and sweet.",
-  "description_bn": "ভানুয়াতুর কলার কেক — পাকা কলা ও দারুচিনি দিয়ে বেক করা নরম মিষ্টি কেক।"
+  "description_bn": "ভানুয়াতুর কলার কেক — পাকা কলা ও দারুচিনি দিয়ে বেক করা নরম মিষ্টি কেক।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-mango-salad",
@@ -2840,7 +2932,11 @@
    "papaya"
   ],
   "description": "Vanuatu mango salad — ripe mango with cucumber, lime, onion and coriander leaves.",
-  "description_bn": "ভানুয়াতুর আমের সালাদ — পাকা আম, শসা, লেবু, পেঁয়াজ ও ধনেপাতা দিয়ে তৈরি।"
+  "description_bn": "ভানুয়াতুর আমের সালাদ — পাকা আম, শসা, লেবু, পেঁয়াজ ও ধনেপাতা দিয়ে তৈরি।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-sweet-potato-soup",
@@ -2955,7 +3051,11 @@
    "capsicum"
   ],
   "description": "Vanuatu sweet potato soup — sweet potato simmered in coconut milk with ginger, onion and garlic.",
-  "description_bn": "ভানুয়াতুর মিষ্টি আলুর স্যুপ — নারকেল দুধে আদা, পেঁয়াজ ও রসুন দিয়ে রান্না করা মিষ্টি আলু।"
+  "description_bn": "ভানুয়াতুর মিষ্টি আলুর স্যুপ — নারকেল দুধে আদা, পেঁয়াজ ও রসুন দিয়ে রান্না করা মিষ্টি আলু।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-taro-soup",
@@ -3067,7 +3167,11 @@
    "tomato"
   ],
   "description": "Vanuatu taro soup — taro simmered in coconut milk with onion, garlic and pepper.",
-  "description_bn": "ভানুয়াতুর কচুর স্যুপ — নারকেল দুধে পেঁয়াজ, রসুন ও গোলমরিচ দিয়ে রান্না করা কচু।"
+  "description_bn": "ভানুয়াতুর কচুর স্যুপ — নারকেল দুধে পেঁয়াজ, রসুন ও গোলমরিচ দিয়ে রান্না করা কচু।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-chicken-curry",
@@ -3183,7 +3287,11 @@
    "dhonepata"
   ],
   "description": "Vanuatu chicken curry — chicken simmered in coconut milk with ginger, turmeric and onion.",
-  "description_bn": "ভানুয়াতুর মুরগির ঝোল — নারকেল দুধে আদা, হলুদ ও পেঁয়াজ দিয়ে রান্না করা মুরগি।"
+  "description_bn": "ভানুয়াতুর মুরগির ঝোল — নারকেল দুধে আদা, হলুদ ও পেঁয়াজ দিয়ে রান্না করা মুরগি।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-fish-curry",
@@ -3299,7 +3407,11 @@
    "lime"
   ],
   "description": "Vanuatu fish curry — tuna simmered in coconut milk with ginger, turmeric and tomato.",
-  "description_bn": "ভানুয়াতুর মাছের ঝোল — নারকেল দুধে আদা, হলুদ ও টমেটো দিয়ে রান্না করা টুনা।"
+  "description_bn": "ভানুয়াতুর মাছের ঝোল — নারকেল দুধে আদা, হলুদ ও টমেটো দিয়ে রান্না করা টুনা।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-grilled-chicken",
@@ -3410,7 +3522,11 @@
    "dhonepata"
   ],
   "description": "Vanuatu grilled chicken — chicken marinated with lime, garlic and onion, grilled over coals.",
-  "description_bn": "ভানুয়াতুর গ্রিল করা মুরগি — লেবু, রসুন ও পেঁয়াজ দিয়ে ম্যারিনেট করে কয়লায় গ্রিল করা মুরগি।"
+  "description_bn": "ভানুয়াতুর গ্রিল করা মুরগি — লেবু, রসুন ও পেঁয়াজ দিয়ে ম্যারিনেট করে কয়লায় গ্রিল করা মুরগি।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-beef-skewers",
@@ -3438,16 +3554,16 @@
    "Tomatoes, cut into wedges - 200 g (optional)"
   ],
   "ingredients_bn": [
-   "গরুর সারলয়েন, টুকরো করা - 500 g",
-   "পেঁয়াজ - 100 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "হালকা সয়া সস - 3 tablespoons (45 ml)",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "কাগজি লেবুর রস - 2 tablespoons",
-   "আদা - 2 teaspoons (10 g)",
-   "লবণ - 1/2 teaspoon (স্বাদমতো)",
-   "কাঁচা মরিচ, মিহি কুচানো - ১টি আস্ত (10 g) (ঐচ্ছিক)",
-   "টমেটো, ফালি করা - 200 g (ঐচ্ছিক)"
+   "গরুর সারলয়েন, টুকরো করা - 500 গ্রাম",
+   "পেঁয়াজ - 100 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "হালকা সয়া সস - 3 টেবিল চামচ (45 মিলি)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "কাগজি লেবুর রস - 2 টেবিল চামচ",
+   "আদা - 2 চা চামচ (10 গ্রাম)",
+   "লবণ - 1/2 চা চামচ (স্বাদমতো)",
+   "কাঁচা মরিচ, মিহি কুচানো - ১টি আস্ত (10 গ্রাম) (ঐচ্ছিক)",
+   "টমেটো, ফালি করা - 200 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Cut the beef into even cubes about 3 cm across and pat them dry with paper towels.",
@@ -3524,7 +3640,11 @@
    "tomato"
   ],
   "description": "Vanuatu beef skewers — cubes of Santo beef marinated in soy sauce, garlic and lime, grilled over charcoal and sold at Luganville Market.",
-  "description_bn": "ভানুয়াতুর গরুর শিক কাবাব — সয়া সস, রসুন ও লেবুতে ম্যারিনেট করা সান্তোর গরুর মাংসের টুকরো কাঠকয়লায় গ্রিল করে লুগানভিল বাজারে বিক্রি করা হয়।"
+  "description_bn": "ভানুয়াতুর গরুর শিক কাবাব — সয়া সস, রসুন ও লেবুতে ম্যারিনেট করা সান্তোর গরুর মাংসের টুকরো কাঠকয়লায় গ্রিল করে লুগানভিল বাজারে বিক্রি করা হয়।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "quick-bunia-vanuatu",
@@ -3556,20 +3676,20 @@
    "Green chilli, finely chopped - 1 whole (10 g) (optional)"
   ],
   "ingredients_bn": [
-   "মুরগি, হাড়সহ টুকরো - 500 g",
-   "মেটে আলু, খোসা ছাড়িয়ে টুকরো করা - 400 g",
-   "কুমড়া, টুকরো করা - 400 g",
-   "স্লিপারি ক্যাবেজ (বা পালং শাক) - 200 g",
-   "চায়োটে (চোকো), খোসা ছাড়িয়ে টুকরো করা - 300 g",
-   "নারকেলের দুধ - 400 ml",
-   "আদা - 2 teaspoons (10 g)",
-   "হলুদ - 1 teaspoon (5 g)",
+   "মুরগি, হাড়সহ টুকরো - 500 গ্রাম",
+   "মেটে আলু, খোসা ছাড়িয়ে টুকরো করা - 400 গ্রাম",
+   "কুমড়া, টুকরো করা - 400 গ্রাম",
+   "স্লিপারি ক্যাবেজ (বা পালং শাক) - 200 গ্রাম",
+   "চায়োটে (চোকো), খোসা ছাড়িয়ে টুকরো করা - 300 গ্রাম",
+   "নারকেলের দুধ - 400 মিলি",
+   "আদা - 2 চা চামচ (10 গ্রাম)",
+   "হলুদ - 1 চা চামচ (5 গ্রাম)",
    "কারি পাতা - ১০টি পাতা",
-   "ধনেপাতা, কুচানো - 2 teaspoons (10 g)",
+   "ধনেপাতা, কুচানো - 2 চা চামচ (10 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 250 ml",
-   "নারকেলের ক্রিম - 50 ml (ঐচ্ছিক)",
-   "কাঁচা মরিচ, মিহি কুচানো - ১টি আস্ত (10 g) (ঐচ্ছিক)"
+   "পানি - 250 মিলি",
+   "নারকেলের ক্রিম - 50 মিলি (ঐচ্ছিক)",
+   "কাঁচা মরিচ, মিহি কুচানো - ১টি আস্ত (10 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Rinse the chicken pieces briefly and pat them dry. Wash your hands well after touching raw chicken.",
@@ -3632,7 +3752,7 @@
   "core": [
    "murgi",
    "yam",
-   "kumra",
+   "pumpkin",
    "slippery-cabbage",
    "chayote",
    "coconut-milk",
@@ -3646,7 +3766,11 @@
    "kacha-morich"
   ],
   "description": "Quick bunia — chicken, yam, pumpkin, greens and chayote simmered in coconut milk with ginger, turmeric and curry leaves, a saucepan take on the earth-oven feast.",
-  "description_bn": "কুইক বুনিয়া — মুরগি, ইয়াম, কুমড়া, শাক ও চোকো আদা, হলুদ ও কারিপাতা দিয়ে নারকেলের দুধে রান্না করা হয়, মাটির চুলার ভোজের হাঁড়ির সংস্করণ।"
+  "description_bn": "কুইক বুনিয়া — মুরগি, ইয়াম, কুমড়া, শাক ও চোকো আদা, হলুদ ও কারিপাতা দিয়ে নারকেলের দুধে রান্না করা হয়, মাটির চুলার ভোজের হাঁড়ির সংস্করণ।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soul-soup-vanuatu",
@@ -3674,16 +3798,16 @@
    "Green chilli, finely chopped - 1 whole (10 g) (optional)"
   ],
   "ingredients_bn": [
-   "স্লিপারি ক্যাবেজ (বা পালং শাক), ডাঁটাসহ - 400 g",
-   "পেঁয়াজ - 100 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "আদা - 2 teaspoons (10 g)",
-   "কাসাভা, খোসা ছাড়িয়ে কোরানো - 200 g",
-   "কাগজি লেবুর রস - 2 tablespoons",
+   "স্লিপারি ক্যাবেজ (বা পালং শাক), ডাঁটাসহ - 400 গ্রাম",
+   "পেঁয়াজ - 100 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "আদা - 2 চা চামচ (10 গ্রাম)",
+   "কাসাভা, খোসা ছাড়িয়ে কোরানো - 200 গ্রাম",
+   "কাগজি লেবুর রস - 2 টেবিল চামচ",
    "পানি - ১ লিটার",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "গোলমরিচ - 1/2 teaspoon (2 g) (ঐচ্ছিক)",
-   "কাঁচা মরিচ, মিহি কুচানো - ১টি আস্ত (10 g) (ঐচ্ছিক)"
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "কাঁচা মরিচ, মিহি কুচানো - ১টি আস্ত (10 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Wash the slippery cabbage well and chop the leaves and tender stalks into pieces about 3 cm across.",
@@ -3760,7 +3884,11 @@
    "kacha-morich"
   ],
   "description": "Soul soup — island cabbage with its stalks simmered with onion, garlic and ginger, thickened with cassava flour and finished with lime.",
-  "description_bn": "সোল স্যুপ — ডাঁটাসহ দ্বীপের বাঁধাকপি পেঁয়াজ, রসুন ও আদা দিয়ে সেদ্ধ করে কাসাভার গুঁড়া দিয়ে ঘন করা হয়, শেষে লেবু দেওয়া হয়।"
+  "description_bn": "সোল স্যুপ — ডাঁটাসহ দ্বীপের বাঁধাকপি পেঁয়াজ, রসুন ও আদা দিয়ে সেদ্ধ করে কাসাভার গুঁড়া দিয়ে ঘন করা হয়, শেষে লেবু দেওয়া হয়।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "purple-yam-soup-vanuatu",
@@ -3790,18 +3918,18 @@
    "Coriander leaves, chopped - 2 teaspoons (10 g) (optional)"
   ],
   "ingredients_bn": [
-   "বেগুনি ইয়াম, খোসা ছাড়িয়ে টুকরো করা - 500 g",
-   "মুরগি, হাড়সহ টুকরো - 500 g",
-   "নারকেলের ক্রিম - 150 ml",
-   "লেমনগ্রাস, থেঁতলানো - ২টি ডাঁটা (10 g)",
-   "আদা - 2 teaspoons (10 g)",
-   "তারা মশলা - ১টি আস্ত (2 g)",
-   "দারুচিনি - 1/2 teaspoon (2 g)",
-   "রসুন - 2 teaspoons (10 g)",
+   "বেগুনি ইয়াম, খোসা ছাড়িয়ে টুকরো করা - 500 গ্রাম",
+   "মুরগি, হাড়সহ টুকরো - 500 গ্রাম",
+   "নারকেলের ক্রিম - 150 মিলি",
+   "লেমনগ্রাস, থেঁতলানো - ২টি ডাঁটা (10 গ্রাম)",
+   "আদা - 2 চা চামচ (10 গ্রাম)",
+   "তারা মশলা - ১টি আস্ত (2 গ্রাম)",
+   "দারুচিনি - 1/2 চা চামচ (2 গ্রাম)",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - ১.২৫ লিটার",
-   "গোলমরিচ - 1/2 teaspoon (2 g) (ঐচ্ছিক)",
-   "ধনেপাতা, কুচানো - 2 teaspoons (10 g) (ঐচ্ছিক)"
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "ধনেপাতা, কুচানো - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Rinse the chicken pieces briefly and pat them dry. Wash your hands well after touching raw chicken.",
@@ -3876,7 +4004,11 @@
    "dhonepata"
   ],
   "description": "Purple yam soup — yam blended with coconut cream in a lemongrass, ginger, star anise and cinnamon chicken stock, topped with fried yam and chicken.",
-  "description_bn": "বেগুনি ইয়াম স্যুপ — লেমনগ্রাস, আদা, স্টার অ্যানিস ও দারুচিনি দেওয়া মুরগির ঝোলে নারকেলের ক্রিম দিয়ে মেশানো ইয়াম, ভাজা ইয়াম ও মুরগির সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "বেগুনি ইয়াম স্যুপ — লেমনগ্রাস, আদা, স্টার অ্যানিস ও দারুচিনি দেওয়া মুরগির ঝোলে নারকেলের ক্রিম দিয়ে মেশানো ইয়াম, ভাজা ইয়াম ও মুরগির সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-tuna-soup",
@@ -3907,19 +4039,19 @@
    "Green chilli, finely chopped - 1 whole (10 g) (optional)"
   ],
   "ingredients_bn": [
-   "তাজা টুনা, টুকরো করা - 500 g",
-   "টমেটো, কুচানো - 200 g",
-   "আদা - 2 teaspoons (10 g)",
-   "রসুন - 2 teaspoons (10 g)",
-   "ধনেপাতা, কুচানো - 2 teaspoons (10 g)",
-   "পেঁয়াজ - 100 g",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
+   "তাজা টুনা, টুকরো করা - 500 গ্রাম",
+   "টমেটো, কুচানো - 200 গ্রাম",
+   "আদা - 2 চা চামচ (10 গ্রাম)",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "ধনেপাতা, কুচানো - 2 চা চামচ (10 গ্রাম)",
+   "পেঁয়াজ - 100 গ্রাম",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - ১ লিটার",
-   "কুমড়ার ডগা (নরম পাতা ও কচি ডগা) - 150 g",
-   "পেঁয়াজকলি, কুচানো - 50 g",
-   "কাগজি লেবুর রস - 1 tablespoon (ঐচ্ছিক)",
-   "কাঁচা মরিচ, মিহি কুচানো - ১টি আস্ত (10 g) (ঐচ্ছিক)"
+   "কুমড়ার ডগা (নরম পাতা ও কচি ডগা) - 150 গ্রাম",
+   "পেঁয়াজকলি, কুচানো - 50 গ্রাম",
+   "কাগজি লেবুর রস - 1 টেবিল চামচ (ঐচ্ছিক)",
+   "কাঁচা মরিচ, মিহি কুচানো - ১টি আস্ত (10 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Buy the tuna fresh on the same day you cook it and keep it cold until you start. Fresh fish should smell clean like the sea, never sour.",
@@ -3994,7 +4126,11 @@
    "kacha-morich"
   ],
   "description": "Vanuatu tuna soup — tuna cubes and pumpkin tips simmered in a ginger and garlic fish-bone stock with tomato and coriander leaves.",
-  "description_bn": "ভানুয়াতুর টুনা স্যুপ — আদা ও রসুন দেওয়া মাছের হাড়ের ঝোলে টুনার টুকরো ও কুমড়ার ডগা টমেটো ও ধনেপাতা দিয়ে রান্না করা হয়।"
+  "description_bn": "ভানুয়াতুর টুনা স্যুপ — আদা ও রসুন দেওয়া মাছের হাড়ের ঝোলে টুনার টুকরো ও কুমড়ার ডগা টমেটো ও ধনেপাতা দিয়ে রান্না করা হয়।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soursop-fruit-cup-vanuatu",
@@ -4020,13 +4156,13 @@
    "Vanilla bean, seeds scraped - 1 bean (optional)"
   ],
   "ingredients_bn": [
-   "সাওয়ারসপের শাঁস, বীজ ছাড়ানো - 300 g",
-   "পাকা আম, কুচানো - 300 g",
-   "স্টার আপেল, কুচানো - 200 g",
-   "নারকেলের ক্রিম - 100 ml",
-   "পুদিনা পাতা - 10 g",
-   "কোরানো নারকেল - 50 g",
-   "কাগজি লেবুর রস - 1 tablespoon (ঐচ্ছিক)",
+   "সাওয়ারসপের শাঁস, বীজ ছাড়ানো - 300 গ্রাম",
+   "পাকা আম, কুচানো - 300 গ্রাম",
+   "স্টার আপেল, কুচানো - 200 গ্রাম",
+   "নারকেলের ক্রিম - 100 মিলি",
+   "পুদিনা পাতা - 10 গ্রাম",
+   "কোরানো নারকেল - 50 গ্রাম",
+   "কাগজি লেবুর রস - 1 টেবিল চামচ (ঐচ্ছিক)",
    "ভ্যানিলা বিন, বীজ বের করা - ১টি বিন (ঐচ্ছিক)"
   ],
   "steps_en": [
@@ -4099,7 +4235,11 @@
    "vanilla-bean"
   ],
   "description": "Soursop fruit cup — soursop flesh folded with ripe mango and coconut cream, mint and grated coconut.",
-  "description_bn": "সোরসপ ফলের কাপ — সোরসপের শাঁস পাকা আম ও নারকেলের ক্রিম, পুদিনা ও কোরানো নারকেলের সঙ্গে মেশানো হয়।"
+  "description_bn": "সোরসপ ফলের কাপ — সোরসপের শাঁস পাকা আম ও নারকেলের ক্রিম, পুদিনা ও কোরানো নারকেলের সঙ্গে মেশানো হয়।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "salad-blong-natongtong-vanuatu",
@@ -4129,18 +4269,18 @@
    "Tomatoes, diced - 100 g (optional)"
   ],
   "ingredients_bn": [
-   "সামুদ্রিক আঙুর (নামা), ধোয়া - 100 g",
-   "নারকেলের ক্রিম - 100 ml",
-   "ক্যাপসিকাম, কুচানো - 150 g",
-   "লাল পেঁয়াজ - 100 g",
-   "অক্টোপাস, পরিষ্কার করা - 400 g",
-   "সামুদ্রিক শসা, পরিষ্কার করা - 300 g",
-   "ঝিনুক, খোসা ছাড়ানো - 300 g",
-   "কাসাভা চিপস - 100 g",
-   "লবণ - 1/2 teaspoon (স্বাদমতো)",
+   "সামুদ্রিক আঙুর (নামা), ধোয়া - 100 গ্রাম",
+   "নারকেলের ক্রিম - 100 মিলি",
+   "ক্যাপসিকাম, কুচানো - 150 গ্রাম",
+   "লাল পেঁয়াজ - 100 গ্রাম",
+   "অক্টোপাস, পরিষ্কার করা - 400 গ্রাম",
+   "সামুদ্রিক শসা, পরিষ্কার করা - 300 গ্রাম",
+   "ঝিনুক, খোসা ছাড়ানো - 300 গ্রাম",
+   "কাসাভা চিপস - 100 গ্রাম",
+   "লবণ - 1/2 চা চামচ (স্বাদমতো)",
    "পানি - ১ লিটার",
-   "কাগজি লেবুর রস - 2 tablespoons (ঐচ্ছিক)",
-   "টমেটো, কুচানো - 100 g (ঐচ্ছিক)"
+   "কাগজি লেবুর রস - 2 টেবিল চামচ (ঐচ্ছিক)",
+   "টমেটো, কুচানো - 100 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Rinse the sea grapes gently in cold water and drain them. Keep them cold until serving so they stay crisp and pop when you bite them.",
@@ -4215,7 +4355,11 @@
    "tomato"
   ],
   "description": "Salad blong Natongtong — sea grapes with coconut cream, peppers and red onion, served with cooked octopus, sea cucumber, oysters and cassava chips.",
-  "description_bn": "স্যালাড ব্লং নাতোংতোং — নারকেলের ক্রিম, মরিচ ও লাল পেঁয়াজের সঙ্গে সি গ্রেপ, রান্না করা অক্টোপাস, সি কিউকাম্বার, ঝিনুক ও কাসাভা চিপসের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "স্যালাড ব্লং নাতোংতোং — নারকেলের ক্রিম, মরিচ ও লাল পেঁয়াজের সঙ্গে সি গ্রেপ, রান্না করা অক্টোপাস, সি কিউকাম্বার, ঝিনুক ও কাসাভা চিপসের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hot-sweet-choko-pumpkin-tip-salad-vanuatu",
@@ -4247,20 +4391,20 @@
    "Green chilli, finely chopped - 1 whole (10 g) (optional)"
   ],
   "ingredients_bn": [
-   "চায়োটে (চোকো), খোসা ছাড়িয়ে কাটা - 300 g",
-   "কুমড়ার ডগা (নরম পাতা ও কচি ডগা) - 200 g",
-   "ওয়াটারক্রেস - 100 g",
-   "কচু, খোসা ছাড়িয়ে পাতলা কাটা - 150 g",
-   "কুমড়া, টুকরো করা - 150 g",
-   "নারকেল তেল - 2 tablespoons (20 g)",
-   "আদা - 2 teaspoons (10 g)",
-   "হলুদ - 1 teaspoon (5 g)",
-   "লেমনগ্রাস, মিহি কুচানো - 2 teaspoons (10 g)",
-   "লেবুর রস - 2 tablespoons",
-   "কারি পাউডার - 1 teaspoon (5 g)",
-   "মধু - 1 tablespoon",
-   "লবণ - 1/2 teaspoon (স্বাদমতো)",
-   "কাঁচা মরিচ, মিহি কুচানো - ১টি আস্ত (10 g) (ঐচ্ছিক)"
+   "চায়োটে (চোকো), খোসা ছাড়িয়ে কাটা - 300 গ্রাম",
+   "কুমড়ার ডগা (নরম পাতা ও কচি ডগা) - 200 গ্রাম",
+   "ওয়াটারক্রেস - 100 গ্রাম",
+   "কচু, খোসা ছাড়িয়ে পাতলা কাটা - 150 গ্রাম",
+   "কুমড়া, টুকরো করা - 150 গ্রাম",
+   "নারকেল তেল - 2 টেবিল চামচ (20 গ্রাম)",
+   "আদা - 2 চা চামচ (10 গ্রাম)",
+   "হলুদ - 1 চা চামচ (5 গ্রাম)",
+   "লেমনগ্রাস, মিহি কুচানো - 2 চা চামচ (10 গ্রাম)",
+   "লেবুর রস - 2 টেবিল চামচ",
+   "কারি পাউডার - 1 চা চামচ (5 গ্রাম)",
+   "মধু - 1 টেবিল চামচ",
+   "লবণ - 1/2 চা চামচ (স্বাদমতো)",
+   "কাঁচা মরিচ, মিহি কুচানো - ১টি আস্ত (10 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Peel the chayote and taro and cut them into thin slices. Peel and cube the pumpkin. Wash the pumpkin tips and watercress well.",
@@ -4322,7 +4466,7 @@
   "nutrition_full_estimated": true,
   "core": [
    "chayote",
-   "kumra",
+   "pumpkin",
    "watercress",
    "taro-root",
    "coconut-oil",
@@ -4336,7 +4480,11 @@
    "kacha-morich"
   ],
   "description": "Hot and sweet choko and pumpkin tip salad — cooked chayote and tender pumpkin tips in a ginger, turmeric and lemongrass coconut-oil dressing, with watercress and taro crisps.",
-  "description_bn": "ঝাল-মিষ্টি চোকো ও কুমড়ার ডগার সালাদ — আদা, হলুদ ও লেমনগ্রাস দেওয়া নারকেল তেলের ড্রেসিংয়ে রান্না করা চোকো ও নরম কুমড়ার ডগা, ওয়াটারক্রেস ও কচুর মুচমুচে চিপসের সঙ্গে।"
+  "description_bn": "ঝাল-মিষ্টি চোকো ও কুমড়ার ডগার সালাদ — আদা, হলুদ ও লেমনগ্রাস দেওয়া নারকেল তেলের ড্রেসিংয়ে রান্না করা চোকো ও নরম কুমড়ার ডগা, ওয়াটারক্রেস ও কচুর মুচমুচে চিপসের সঙ্গে।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "warm-altuk-salad-vanuatu",
@@ -4364,16 +4512,16 @@
    "Black pepper - 1/2 teaspoon (2 g) (optional)"
   ],
   "ingredients_bn": [
-   "স্লিপারি ক্যাবেজ (বা পালং শাক) - 400 g",
-   "টমেটো, কাটা - 200 g",
-   "ডিম - ২টি আস্ত (100 g)",
-   "নারকেলের ক্রিম - 100 ml",
-   "চিনা বাদাম, কুচানো - 30 g",
-   "পেঁয়াজ - 100 g",
-   "লবণ - 1/2 teaspoon (স্বাদমতো)",
-   "রান্নার তেল - 1 tablespoon",
-   "কাগজি লেবুর রস - 1 tablespoon (ঐচ্ছিক)",
-   "গোলমরিচ - 1/2 teaspoon (2 g) (ঐচ্ছিক)"
+   "স্লিপারি ক্যাবেজ (বা পালং শাক) - 400 গ্রাম",
+   "টমেটো, কাটা - 200 গ্রাম",
+   "ডিম - ২টি আস্ত (100 গ্রাম)",
+   "নারকেলের ক্রিম - 100 মিলি",
+   "চিনা বাদাম, কুচানো - 30 গ্রাম",
+   "পেঁয়াজ - 100 গ্রাম",
+   "লবণ - 1/2 চা চামচ (স্বাদমতো)",
+   "রান্নার তেল - 1 টেবিল চামচ",
+   "কাগজি লেবুর রস - 1 টেবিল চামচ (ঐচ্ছিক)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Wash the slippery cabbage well in several changes of water and shake off the extra water. Pick out any tough stalks.",
@@ -4446,7 +4594,11 @@
    "black-pepper"
   ],
   "description": "Warm altuk salad — blanched island cabbage layered over fried egg and tomato, finished with coconut cream and chopped nuts.",
-  "description_bn": "উষ্ণ আলতুক সালাদ — ভাপানো দ্বীপের বাঁধাকপি ভাজা ডিম ও টমেটোর ওপর সাজিয়ে নারকেলের ক্রিম ও কুচানো বাদাম দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "উষ্ণ আলতুক সালাদ — ভাপানো দ্বীপের বাঁধাকপি ভাজা ডিম ও টমেটোর ওপর সাজিয়ে নারকেলের ক্রিম ও কুচানো বাদাম দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yam-bombs-vanuatu",
@@ -4477,19 +4629,19 @@
    "Green chilli, finely chopped - 1 whole (10 g) (optional)"
   ],
   "ingredients_bn": [
-   "মেটে আলু, খোসা ছাড়ানো - 500 g",
-   "ক্যাপসিকাম, মিহি কুচানো - 150 g",
-   "পেঁয়াজ - 100 g",
-   "আদা - 2 teaspoons (10 g)",
-   "রসুন - 2 teaspoons (10 g)",
-   "ধনেপাতা - 2 teaspoons (10 g)",
-   "ডিম - ২টি আস্ত (100 g)",
-   "ময়দা - 150 g",
-   "চিনা বাদাম, গুঁড়ো - 30 g",
+   "মেটে আলু, খোসা ছাড়ানো - 500 গ্রাম",
+   "ক্যাপসিকাম, মিহি কুচানো - 150 গ্রাম",
+   "পেঁয়াজ - 100 গ্রাম",
+   "আদা - 2 চা চামচ (10 গ্রাম)",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "ধনেপাতা - 2 চা চামচ (10 গ্রাম)",
+   "ডিম - ২টি আস্ত (100 গ্রাম)",
+   "ময়দা - 150 গ্রাম",
+   "চিনা বাদাম, গুঁড়ো - 30 গ্রাম",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "রান্নার তেল, ডুবো ভাজার জন্য - 500 ml",
-   "গোলমরিচ - 1/2 teaspoon (2 g) (ঐচ্ছিক)",
-   "কাঁচা মরিচ, মিহি কুচানো - ১টি আস্ত (10 g) (ঐচ্ছিক)"
+   "রান্নার তেল, ডুবো ভাজার জন্য - 500 মিলি",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "কাঁচা মরিচ, মিহি কুচানো - ১টি আস্ত (10 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Cut the yam into even chunks about 4 cm across and rinse them once.",
@@ -4565,7 +4717,11 @@
    "kacha-morich"
   ],
   "description": "Yam bombs — crisp fried balls of mashed yam around a spiced capsicum, onion and herb filling, a Ni-Vanuatu snack.",
-  "description_bn": "ইয়াম বোম্বস — মশলাদার ক্যাপসিকাম, পেঁয়াজ ও ভেষজের পুর ভরা মাখানো ইয়ামের মুচমুচে ভাজা বল, ভানুয়াতুর একটি স্ন্যাকস।"
+  "description_bn": "ইয়াম বোম্বস — মশলাদার ক্যাপসিকাম, পেঁয়াজ ও ভেষজের পুর ভরা মাখানো ইয়ামের মুচমুচে ভাজা বল, ভানুয়াতুর একটি স্ন্যাকস।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-chicken-taro-soup",
@@ -4594,17 +4750,17 @@
    "Cooking Oil - 3 tablespoons (45 ml)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g, cut into pieces",
-   "কচু - 400 g, peeled and cubed",
-   "পেঁয়াজ - 2 medium, finely chopped",
-   "রসুন - 6 cloves, minced",
-   "আদা - 1 tablespoon, grated",
-   "নারকেলের দুধ - 400 ml",
-   "চিকন লবণ - 1 teaspoon (5 g)",
-   "পানি - 500 ml",
-   "মেটে আলু - 400 g, peeled and cubed (ঐচ্ছিক)",
-   "ক্যাপসিকাম - 2, diced (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons (45 ml)"
+   "মুরগি - 500 গ্রাম, কাটা টুকরো",
+   "কচু - 400 গ্রাম, খোসা ছাড়ানো ও কাটা",
+   "পেঁয়াজ - 2 মাঝারি, মিহি করে কুচি করা",
+   "রসুন - 6 কোয়া, কিমা করা",
+   "আদা - 1 টেবিল চামচ, কোরা",
+   "নারকেলের দুধ - 400 মিলি",
+   "চিকন লবণ - 1 চা চামচ (5 গ্রাম)",
+   "পানি - 500 মিলি",
+   "মেটে আলু - 400 গ্রাম, খোসা ছাড়ানো ও কাটা (ঐচ্ছিক)",
+   "ক্যাপসিকাম - 2, কুচি (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)"
   ],
   "steps_en": [
    "Prepare all the vegetables for the Chicken and Taro Soup: peel, wash and chop them into even pieces about 2 cm across so they cook at the same speed.",
@@ -4679,7 +4835,11 @@
    "capsicum"
   ],
   "description": "Chicken and taro root simmered in coconut milk with ginger and onion — a comforting Vanuatu family soup.",
-  "description_bn": "মুরগি ও কচুর মূল নারকেলের দুধে আদা ও পেঁয়াজ দিয়ে সেদ্ধ করা হয় — ভানুয়াতুর আরামদায়ক পারিবারিক স্যুপ।"
+  "description_bn": "মুরগি ও কচুর মূল নারকেলের দুধে আদা ও পেঁয়াজ দিয়ে সেদ্ধ করা হয় — ভানুয়াতুর আরামদায়ক পারিবারিক স্যুপ।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-banana-coconut-dessert",
@@ -4705,14 +4865,14 @@
    "Lime - 1 lime, juiced (optional)"
   ],
   "ingredients_bn": [
-   "কলা - 4 ripe",
-   "নারকেলের দুধ - 400 ml",
-   "নারকেল চিনি - 2 tablespoons (30 g)",
-   "ভ্যানিলা পাউডার - 1 teaspoon (5 g)",
-   "দারুচিনি - 1/2 teaspoon (2 g)",
-   "নারকেলের ক্রিম - 100 ml",
-   "শুকনো নারকেলের গুঁড়ো - 50 g (ঐচ্ছিক)",
-   "কাগজি লেবু - 1 lime, juiced (ঐচ্ছিক)"
+   "কলা - 4 পাকা",
+   "নারকেলের দুধ - 400 মিলি",
+   "নারকেল চিনি - 2 টেবিল চামচ (30 গ্রাম)",
+   "ভ্যানিলা পাউডার - 1 চা চামচ (5 গ্রাম)",
+   "দারুচিনি - 1/2 চা চামচ (2 গ্রাম)",
+   "নারকেলের ক্রিম - 100 মিলি",
+   "শুকনো নারকেলের গুঁড়ো - 50 গ্রাম (ঐচ্ছিক)",
+   "কাগজি লেবু - 1 লেবু, রস করা (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Peel the banana and slice them into rounds about 1 cm thick, keeping the slices even so they cook at the same speed.",
@@ -4785,7 +4945,11 @@
    "lime"
   ],
   "description": "Ripe bananas simmered in sweet coconut milk with cinnamon and vanilla — a simple Vanuatu dessert.",
-  "description_bn": "পাকা কলা মিষ্টি নারকেলের দুধে দারুচিনি ও ভ্যানিলা দিয়ে সেদ্ধ করা হয় — ভানুয়াতুর সহজ মিষ্টি।"
+  "description_bn": "পাকা কলা মিষ্টি নারকেলের দুধে দারুচিনি ও ভ্যানিলা দিয়ে সেদ্ধ করা হয় — ভানুয়াতুর সহজ মিষ্টি।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-sago-coconut-pudding",
@@ -4811,14 +4975,14 @@
    "Coconut Sugar - 2 tablespoons (30 g) (optional)"
   ],
   "ingredients_bn": [
-   "সাগু (সাবুদানা) - 100 g",
-   "নারকেলের দুধ - 400 ml",
-   "চিনি - 2 tablespoons (30 g)",
-   "নারকেলের ক্রিম - 100 ml",
-   "ভ্যানিলা পাউডার - 1 teaspoon (5 g)",
-   "পানি - 500 ml",
-   "কলা - 4 ripe (ঐচ্ছিক)",
-   "নারকেল চিনি - 2 tablespoons (30 g) (ঐচ্ছিক)"
+   "সাগু (সাবুদানা) - 100 গ্রাম",
+   "নারকেলের দুধ - 400 মিলি",
+   "চিনি - 2 টেবিল চামচ (30 গ্রাম)",
+   "নারকেলের ক্রিম - 100 মিলি",
+   "ভ্যানিলা পাউডার - 1 চা চামচ (5 গ্রাম)",
+   "পানি - 500 মিলি",
+   "কলা - 4 পাকা (ঐচ্ছিক)",
+   "নারকেল চিনি - 2 টেবিল চামচ (30 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Measure out all the ingredients for the Vanuatu Sago and Coconut Pudding and rinse the sago under cold water in a sieve, then soak it in cold water for 20 minutes so it softens evenly.",
@@ -4891,7 +5055,11 @@
    "coconut-sugar"
   ],
   "description": "Soft sago pearls cooked in coconut milk with sugar and vanilla — a sweet Vanuatu island pudding.",
-  "description_bn": "নরম সাগুর দানা নারকেলের দুধে চিনি ও ভ্যানিলা দিয়ে রান্না করা হয় — ভানুয়াতুর মিষ্টি দ্বীপের পুডিং।"
+  "description_bn": "নরম সাগুর দানা নারকেলের দুধে চিনি ও ভ্যানিলা দিয়ে রান্না করা হয় — ভানুয়াতুর মিষ্টি দ্বীপের পুডিং।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-yam-soup",
@@ -4920,17 +5088,17 @@
    "Cooking Oil - 3 tablespoons (45 ml)"
   ],
   "ingredients_bn": [
-   "মেটে আলু - 400 g, peeled and cubed",
-   "নারকেলের দুধ - 400 ml",
-   "পেঁয়াজ - 2 medium, finely chopped",
-   "রসুন - 6 cloves, minced",
-   "আদা - 1 tablespoon, grated",
-   "টমেটো - 2 medium, chopped",
-   "চিকন লবণ - 1 teaspoon (5 g)",
-   "পানি - 500 ml",
-   "ক্যাপসিকাম - 2, diced (ঐচ্ছিক)",
-   "গোলমরিচ - 1/2 teaspoon (2 g) (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons (45 ml)"
+   "মেটে আলু - 400 গ্রাম, খোসা ছাড়ানো ও কাটা",
+   "নারকেলের দুধ - 400 মিলি",
+   "পেঁয়াজ - 2 মাঝারি, মিহি করে কুচি করা",
+   "রসুন - 6 কোয়া, কিমা করা",
+   "আদা - 1 টেবিল চামচ, কোরা",
+   "টমেটো - 2 মাঝারি, কুচি করা",
+   "চিকন লবণ - 1 চা চামচ (5 গ্রাম)",
+   "পানি - 500 মিলি",
+   "ক্যাপসিকাম - 2, কুচি (ঐচ্ছিক)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)"
   ],
   "steps_en": [
    "Prepare all the vegetables for the Yam Soup: peel, wash and chop them into even pieces about 2 cm across so they cook at the same speed.",
@@ -5005,7 +5173,11 @@
    "black-pepper"
   ],
   "description": "Hearty yam soup with coconut milk, ginger and tomato — a warming Vanuatu island soup.",
-  "description_bn": "ইয়াম, নারকেলের দুধ, আদা ও টমেটো দিয়ে হৃদয়গ্রাহী স্যুপ — ভানুয়াতুর উষ্ণ দ্বীপের স্যুপ।"
+  "description_bn": "ইয়াম, নারকেলের দুধ, আদা ও টমেটো দিয়ে হৃদয়গ্রাহী স্যুপ — ভানুয়াতুর উষ্ণ দ্বীপের স্যুপ।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-giant-clam-coconut",
@@ -5034,17 +5206,17 @@
    "Fine Salt - 1 teaspoon (5 g)"
   ],
   "ingredients_bn": [
-   "দৈত্যাকার ঝিনুক - 500 g clam meat",
-   "নারকেলের দুধ - 400 ml",
-   "কাগজি লেবু - 1 lime, juiced",
-   "পেঁয়াজ - 2 medium, finely chopped",
-   "রসুন - 6 cloves, minced",
-   "ক্যাপসিকাম - 2, diced",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "নারকেলের ক্রিম - 100 ml (ঐচ্ছিক)",
-   "পার্সলে - a small bunch, chopped (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons (45 ml)",
-   "লবণ - 1 teaspoon (5 g)"
+   "দৈত্যাকার ঝিনুক - 500 গ্রাম",
+   "নারকেলের দুধ - 400 মিলি",
+   "কাগজি লেবু - 1 লেবু, রস করা",
+   "পেঁয়াজ - 2 মাঝারি, মিহি করে কুচি করা",
+   "রসুন - 6 কোয়া, কিমা করা",
+   "ক্যাপসিকাম - 2, কুচি",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "নারকেলের ক্রিম - 100 মিলি (ঐচ্ছিক)",
+   "পার্সলে - একটি ছোট আঁটি, কুচি করা (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)",
+   "লবণ - 1 চা চামচ (5 গ্রাম)"
   ],
   "steps_en": [
    "Rinse the giant clam under cold water, drain well and cut it into bite-sized pieces, removing any tough or gritty parts.",
@@ -5118,7 +5290,11 @@
    "parsley"
   ],
   "description": "Giant clam simmered in coconut milk with lime, onion and pepper — a rich Vanuatu reef dish.",
-  "description_bn": "জায়ান্ট ক্ল্যাম নারকেলের দুধে লেবু, পেঁয়াজ ও ক্যাপসিকাম দিয়ে সেদ্ধ করা হয় — ভানুয়াতুর সমৃদ্ধ রিফের খাবার।"
+  "description_bn": "জায়ান্ট ক্ল্যাম নারকেলের দুধে লেবু, পেঁয়াজ ও ক্যাপসিকাম দিয়ে সেদ্ধ করা হয় — ভানুয়াতুর সমৃদ্ধ রিফের খাবার।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-sea-grapes-salad",
@@ -5145,15 +5321,15 @@
    "Garlic - 6 cloves, minced (optional)"
   ],
   "ingredients_bn": [
-   "সামুদ্রিক আঙুর (নামা) - 200 g, rinsed",
-   "কাগজি লেবু - 1 lime, juiced",
-   "টমেটো - 2 medium, chopped",
-   "পেঁয়াজ - 2 medium, finely chopped",
-   "নারকেলের দুধ - 400 ml",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "চিকন লবণ - 1 teaspoon (5 g)",
-   "ক্যাপসিকাম - 2, diced (ঐচ্ছিক)",
-   "রসুন - 6 cloves, minced (ঐচ্ছিক)"
+   "সামুদ্রিক আঙুর (নামা) - 200 গ্রাম, ধুয়ে নেওয়া",
+   "কাগজি লেবু - 1 লেবু, রস করা",
+   "টমেটো - 2 মাঝারি, কুচি করা",
+   "পেঁয়াজ - 2 মাঝারি, মিহি করে কুচি করা",
+   "নারকেলের দুধ - 400 মিলি",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "চিকন লবণ - 1 চা চামচ (5 গ্রাম)",
+   "ক্যাপসিকাম - 2, কুচি (ঐচ্ছিক)",
+   "রসুন - 6 কোয়া, কিমা করা (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Wash all the vegetables for the Sea Grape Salad under cold running water and dry them well; wet salad leaves make the dressing slide off.",
@@ -5227,7 +5403,11 @@
    "roshun"
   ],
   "description": "Crisp sea grapes tossed with lime, tomato and onion in a light coconut dressing — a fresh Vanuatu coastal salad.",
-  "description_bn": "মুচমুচে সি গ্রেপ লেবু, টমেটো ও পেঁয়াজের সঙ্গে হালকা নারকেলের ড্রেসিংয়ে মেশানো হয় — ভানুয়াতুর তাজা উপকূলীয় সালাদ।"
+  "description_bn": "মুচমুচে সি গ্রেপ লেবু, টমেটো ও পেঁয়াজের সঙ্গে হালকা নারকেলের ড্রেসিংয়ে মেশানো হয় — ভানুয়াতুর তাজা উপকূলীয় সালাদ।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-pumpkin-coconut",
@@ -5255,16 +5435,16 @@
    "Cooking Oil - 3 tablespoons (45 ml)"
   ],
   "ingredients_bn": [
-   "কুমড়া - 400 g, peeled and cubed",
-   "নারকেলের দুধ - 400 ml",
-   "পেঁয়াজ - 2 medium, finely chopped",
-   "রসুন - 6 cloves, minced",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "চিকন লবণ - 1 teaspoon (5 g)",
-   "নারকেলের ক্রিম - 100 ml",
-   "আদা - 1 tablespoon, grated (ঐচ্ছিক)",
-   "ক্যাপসিকাম - 2, diced (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons (45 ml)"
+   "কুমড়া - 400 গ্রাম, খোসা ছাড়ানো ও কাটা",
+   "নারকেলের দুধ - 400 মিলি",
+   "পেঁয়াজ - 2 মাঝারি, মিহি করে কুচি করা",
+   "রসুন - 6 কোয়া, কিমা করা",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "চিকন লবণ - 1 চা চামচ (5 গ্রাম)",
+   "নারকেলের ক্রিম - 100 মিলি",
+   "আদা - 1 টেবিল চামচ, কোরা (ঐচ্ছিক)",
+   "ক্যাপসিকাম - 2, কুচি (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)"
   ],
   "steps_en": [
    "Prepare the main ingredient: peel the pumpkin if needed, wash it well and cut it into even pieces about 2 to 3 cm across so it cooks at the same speed.",
@@ -5338,7 +5518,11 @@
    "capsicum"
   ],
   "description": "Sweet pumpkin simmered in coconut cream with onion and garlic — a gentle Vanuatu island side dish.",
-  "description_bn": "মিষ্টি কুমড়ো নারকেলের ক্রিমে পেঁয়াজ ও রসুন দিয়ে সেদ্ধ করা হয় — ভানুয়াতুর হালকা দ্বীপের সাইড ডিশ।"
+  "description_bn": "মিষ্টি কুমড়ো নারকেলের ক্রিমে পেঁয়াজ ও রসুন দিয়ে সেদ্ধ করা হয় — ভানুয়াতুর হালকা দ্বীপের সাইড ডিশ।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-green-banana-coconut",
@@ -5367,17 +5551,17 @@
    "Cooking Oil - 3 tablespoons (45 ml)"
   ],
   "ingredients_bn": [
-   "কলা - 4 ripe",
-   "নারকেলের দুধ - 400 ml",
-   "নারকেলের ক্রিম - 100 ml",
-   "পেঁয়াজ - 2 medium, finely chopped",
-   "রসুন - 6 cloves, minced",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "চিকন লবণ - 1 teaspoon (5 g)",
-   "পানি - 500 ml",
-   "কাগজি লেবু - 1 lime, juiced (ঐচ্ছিক)",
-   "ক্যাপসিকাম - 2, diced (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons (45 ml)"
+   "কলা - 4 পাকা",
+   "নারকেলের দুধ - 400 মিলি",
+   "নারকেলের ক্রিম - 100 মিলি",
+   "পেঁয়াজ - 2 মাঝারি, মিহি করে কুচি করা",
+   "রসুন - 6 কোয়া, কিমা করা",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "চিকন লবণ - 1 চা চামচ (5 গ্রাম)",
+   "পানি - 500 মিলি",
+   "কাগজি লেবু - 1 লেবু, রস করা (ঐচ্ছিক)",
+   "ক্যাপসিকাম - 2, কুচি (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)"
   ],
   "steps_en": [
    "Prepare the main ingredient: peel the banana if needed, wash it well and cut it into even pieces about 2 to 3 cm across so it cooks at the same speed.",
@@ -5452,7 +5636,11 @@
    "capsicum"
   ],
   "description": "Unripe bananas simmered gently in coconut cream with onion and garlic — a soft, savoury Vanuatu side dish.",
-  "description_bn": "কাঁচা কলা নারকেলের ক্রিমে পেঁয়াজ ও রসুন দিয়ে ধীরে সেদ্ধ করা হয় — ভানুয়াতুর নরম, সুস্বাদু সাইড ডিশ।"
+  "description_bn": "কাঁচা কলা নারকেলের ক্রিমে পেঁয়াজ ও রসুন দিয়ে ধীরে সেদ্ধ করা হয় — ভানুয়াতুর নরম, সুস্বাদু সাইড ডিশ।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-grilled-octopus",
@@ -5479,15 +5667,15 @@
    "Capsicum - 2, diced (optional)"
   ],
   "ingredients_bn": [
-   "অক্টোপাস - 500 g, cleaned",
-   "লেবু - 1 lemon, juiced",
-   "জলপাই তেল - 4 tablespoons (60 ml)",
-   "রসুন - 6 cloves, minced",
-   "পার্সলে - a small bunch, chopped",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "চিকন লবণ - 1 teaspoon (5 g)",
-   "কাগজি লেবু - 1 lime, juiced (ঐচ্ছিক)",
-   "ক্যাপসিকাম - 2, diced (ঐচ্ছিক)"
+   "অক্টোপাস - 500 গ্রাম, পরিষ্কার করা",
+   "লেবু - 1 লেবু, রস করা",
+   "জলপাই তেল - 4 টেবিল চামচ (60 মিলি)",
+   "রসুন - 6 কোয়া, কিমা করা",
+   "পার্সলে - একটি ছোট আঁটি, কুচি করা",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "চিকন লবণ - 1 চা চামচ (5 গ্রাম)",
+   "কাগজি লেবু - 1 লেবু, রস করা (ঐচ্ছিক)",
+   "ক্যাপসিকাম - 2, কুচি (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Clean the octopus if needed, rinse it under cold water and pat it completely dry with paper towels; wet fish steams instead of grilling and never browns properly.",
@@ -5561,7 +5749,11 @@
    "capsicum"
   ],
   "description": "Tender octopus grilled with lemon, garlic and olive oil — a coastal Vanuatu dish served hot with island vegetables.",
-  "description_bn": "নরম অক্টোপাস লেবু, রসুন ও জলপাই তেল দিয়ে গ্রিল করা হয় — ভানুয়াতুর উপকূলীয় খাবার, দ্বীপের সবজির সঙ্গে গরম পরিবেশন করা হয়।"
+  "description_bn": "নরম অক্টোপাস লেবু, রসুন ও জলপাই তেল দিয়ে গ্রিল করা হয় — ভানুয়াতুর উপকূলীয় খাবার, দ্বীপের সবজির সঙ্গে গরম পরিবেশন করা হয়।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-flying-fish",
@@ -5588,15 +5780,15 @@
    "Parsley - a small bunch, chopped (optional)"
   ],
   "ingredients_bn": [
-   "উড়ন্ত মাছ - 500 g, cleaned",
-   "কাগজি লেবু - 1 lime, juiced",
-   "নারকেল তেল - 4 tablespoons (60 ml)",
-   "রসুন - 6 cloves, minced",
-   "পেঁয়াজ - 2 medium, finely chopped",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "চিকন লবণ - 1 teaspoon (5 g)",
-   "ক্যাপসিকাম - 2, diced (ঐচ্ছিক)",
-   "পার্সলে - a small bunch, chopped (ঐচ্ছিক)"
+   "উড়ন্ত মাছ - 500 গ্রাম, পরিষ্কার করা",
+   "কাগজি লেবু - 1 লেবু, রস করা",
+   "নারকেল তেল - 4 টেবিল চামচ (60 মিলি)",
+   "রসুন - 6 কোয়া, কিমা করা",
+   "পেঁয়াজ - 2 মাঝারি, মিহি করে কুচি করা",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "চিকন লবণ - 1 চা চামচ (5 গ্রাম)",
+   "ক্যাপসিকাম - 2, কুচি (ঐচ্ছিক)",
+   "পার্সলে - একটি ছোট আঁটি, কুচি করা (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Clean the flying fish if needed, rinse it under cold water and pat it completely dry with paper towels; wet fish steams instead of grilling and never browns properly.",
@@ -5670,7 +5862,11 @@
    "parsley"
   ],
   "description": "Fresh flying fish grilled over coals with lime, garlic and onion — a Vanuatu island favourite served with root crops.",
-  "description_bn": "তাজা ফ্লাইং ফিশ কয়লার আগুনে লেবু, রসুন ও পেঁয়াজ দিয়ে গ্রিল করা হয় — ভানুয়াতুর দ্বীপের প্রিয় খাবার, মূলজাতীয় সবজির সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "তাজা ফ্লাইং ফিশ কয়লার আগুনে লেবু, রসুন ও পেঁয়াজ দিয়ে গ্রিল করা হয় — ভানুয়াতুর দ্বীপের প্রিয় খাবার, মূলজাতীয় সবজির সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-cassava-pudding",
@@ -5772,7 +5968,11 @@
    "coconut-flakes"
   ],
   "description": "Sweet steamed pudding of grated cassava and coconut cream with vanilla.",
-  "description_bn": "ভ্যানিলা দিয়ে কোরানো কাসাভা ও নারকেলের ক্রিমের মিষ্টি ভাপে রান্না পুডিং।"
+  "description_bn": "ভ্যানিলা দিয়ে কোরানো কাসাভা ও নারকেলের ক্রিমের মিষ্টি ভাপে রান্না পুডিং।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-island-cabbage-soup",
@@ -5879,7 +6079,11 @@
    "kacha-morich"
   ],
   "description": "Slippery cabbage simmered in coconut milk with tomato, onion and lime.",
-  "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে নারকেলের দুধে সেদ্ধ দ্বীপের বাঁধাকপি।"
+  "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে নারকেলের দুধে সেদ্ধ দ্বীপের বাঁধাকপি।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-coconut-prawns",
@@ -5992,7 +6196,11 @@
    "tomato"
   ],
   "description": "Prawns simmered in coconut cream with ginger, garlic and lime.",
-  "description_bn": "আদা, রসুন ও লেবু দিয়ে নারকেলের ক্রিমে সেদ্ধ চিংড়ি।"
+  "description_bn": "আদা, রসুন ও লেবু দিয়ে নারকেলের ক্রিমে সেদ্ধ চিংড়ি।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-grilled-fish-banana-leaf",
@@ -6102,7 +6310,11 @@
   ],
   "optional": [],
   "description": "Reef fish wrapped in banana leaves with coconut cream and lime, grilled over embers.",
-  "description_bn": "নারকেলের ক্রিম ও লেবু দিয়ে কলাপাতায় মুড়ে কয়লার আগুনে গ্রিল করা রিফ মাছ।"
+  "description_bn": "নারকেলের ক্রিম ও লেবু দিয়ে কলাপাতায় মুড়ে কয়লার আগুনে গ্রিল করা রিফ মাছ।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-fish-stew",
@@ -6216,7 +6428,11 @@
    "dhonepata"
   ],
   "description": "Island fish stewed in a tomato and onion sauce, served with root vegetables.",
-  "description_bn": "টমেটো ও পেঁয়াজের সসে রান্না দ্বীপের মাছ, মূল সবজির সঙ্গে পরিবেশিত।"
+  "description_bn": "টমেটো ও পেঁয়াজের সসে রান্না দ্বীপের মাছ, মূল সবজির সঙ্গে পরিবেশিত।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-chicken-coconut",
@@ -6330,7 +6546,11 @@
    "lime"
   ],
   "description": "Chicken braised in coconut cream with ginger and tomato, a Vanuatu family meal.",
-  "description_bn": "আদা ও টমেটো সহ নারকেলের ক্রিমে রান্না মুরগি, ভানুয়াতুর পারিবারিক খাবার।"
+  "description_bn": "আদা ও টমেটো সহ নারকেলের ক্রিমে রান্না মুরগি, ভানুয়াতুর পারিবারিক খাবার।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-papaya-salad",
@@ -6435,7 +6655,11 @@
    "peanuts"
   ],
   "description": "Crisp green papaya salad with lime, chilli and tomato, a fresh Vanuatu side.",
-  "description_bn": "লেবু, মরিচ ও টমেটো দিয়ে মুচমুচে সবুজ পেঁপের সালাদ, ভানুয়াতুর তাজা সাইড।"
+  "description_bn": "লেবু, মরিচ ও টমেটো দিয়ে মুচমুচে সবুজ পেঁপের সালাদ, ভানুয়াতুর তাজা সাইড।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-banana-fritters",
@@ -6541,7 +6765,11 @@
    "vanilla-bean"
   ],
   "description": "Sweet ripe banana fritters, crisp outside and soft inside, a Vanuatu snack.",
-  "description_bn": "মিষ্টি পাকা কলার ফ্রিটার, বাইরে মুচমুচে ভেতরে নরম, ভানুয়াতুর স্ন্যাকস।"
+  "description_bn": "মিষ্টি পাকা কলার ফ্রিটার, বাইরে মুচমুচে ভেতরে নরম, ভানুয়াতুর স্ন্যাকস।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-yam-coconut",
@@ -6643,7 +6871,11 @@
    "tomato"
   ],
   "description": "Yam simmered in coconut cream, a Vanuatu staple side dish.",
-  "description_bn": "নারকেলের ক্রিমে রান্না ইয়াম, ভানুয়াতুর প্রধান সাইড ডিশ।"
+  "description_bn": "নারকেলের ক্রিমে রান্না ইয়াম, ভানুয়াতুর প্রধান সাইড ডিশ।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-grilled-lobster",
@@ -6749,7 +6981,11 @@
    "lemon"
   ],
   "description": "Fresh island lobster grilled with garlic butter and lime, a Vanuatu feast dish.",
-  "description_bn": "রসুন-মাখন ও লেবু দিয়ে গ্রিল করা তাজা দ্বীপের লবস্টার, ভানুয়াতুর ভোজের পদ।"
+  "description_bn": "রসুন-মাখন ও লেবু দিয়ে গ্রিল করা তাজা দ্বীপের লবস্টার, ভানুয়াতুর ভোজের পদ।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-breadfruit-coconut",
@@ -6776,15 +7012,15 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ব্রেডফ্রুট - ৪০০ g",
-   "নারকেলের ক্রিম - ৪০০ ml",
-   "নারকেলের দুধ - ৪০০ ml",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
+   "ব্রেডফ্রুট - ৪০০ গ্রাম",
+   "নারকেলের ক্রিম - ৪০০ মিলি",
+   "নারকেলের দুধ - ৪০০ মিলি",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
    "কাগজি লেবু - ১টি",
-   "পেঁয়াজ - ২০০ g (২টি মাঝারি পেঁয়াজ) (ঐচ্ছিক)",
-   "পার্সলে - ৩০ g (১ ছোট আঁটি) (ঐচ্ছিক)",
+   "পেঁয়াজ - ২০০ গ্রাম (২টি মাঝারি পেঁয়াজ) (ঐচ্ছিক)",
+   "পার্সলে - ৩০ গ্রাম (১ ছোট আঁটি) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Choose a firm, ripe breadfruit. Peel 400 g breadfruit, cut it in half, remove the core and cut the flesh into chunks about 4 cm across.",
@@ -6856,7 +7092,11 @@
    "parsley"
   ],
   "description": "Breadfruit cooked soft in coconut cream, served beside fish or beef at island meals.",
-  "description_bn": "ব্রেডফ্রুট নারকেলের ক্রিমে নরম করে রান্না করা, মাছ বা গরুর মাংসের সাথে পরিবেশন করা হয়।"
+  "description_bn": "ব্রেডফ্রুট নারকেলের ক্রিমে নরম করে রান্না করা, মাছ বা গরুর মাংসের সাথে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-kumala-coconut",
@@ -6883,15 +7123,15 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মিষ্টি আলু - ৪০০ g",
-   "নারকেলের ক্রিম - ৪০০ ml",
-   "নারকেলের দুধ - ৪০০ ml",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
-   "পেঁয়াজ - ২০০ g (২টি মাঝারি পেঁয়াজ)",
+   "মিষ্টি আলু - ৪০০ গ্রাম",
+   "নারকেলের ক্রিম - ৪০০ মিলি",
+   "নারকেলের দুধ - ৪০০ মিলি",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
+   "পেঁয়াজ - ২০০ গ্রাম (২টি মাঝারি পেঁয়াজ)",
    "কাগজি লেবু - ১টি (ঐচ্ছিক)",
-   "পার্সলে - ৩০ g (১ ছোট আঁটি) (ঐচ্ছিক)",
+   "পার্সলে - ৩০ গ্রাম (১ ছোট আঁটি) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Peel 400 g sweet potato and cut it into chunks about 4 cm across. Rinse in cold water and drain.",
@@ -6963,7 +7203,11 @@
    "parsley"
   ],
   "description": "Sweet potato simmered in coconut cream, a soft and filling garden staple.",
-  "description_bn": "মিষ্টি আলু নারকেলের ক্রিমে রান্না করা নরম ও পেটভরা খাবার।"
+  "description_bn": "মিষ্টি আলু নারকেলের ক্রিমে রান্না করা নরম ও পেটভরা খাবার।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-fish-coconut-cream",
@@ -6991,16 +7235,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "স্ন্যাপার মাছ - ৫০০ g",
-   "নারকেলের ক্রিম - ৪০০ ml",
+   "স্ন্যাপার মাছ - ৫০০ গ্রাম",
+   "নারকেলের ক্রিম - ৪০০ মিলি",
    "কাগজি লেবু - ১টি",
-   "পেঁয়াজ - ২০০ g (২টি মাঝারি পেঁয়াজ)",
-   "টমেটো - ২০০ g (২টি মাঝারি টমেটো)",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
-   "কাঁচা মরিচ - ২টি কাঁচা মরিচ (10 g) (ঐচ্ছিক)",
-   "পার্সলে - ৩০ g (১ ছোট আঁটি) (ঐচ্ছিক)",
+   "পেঁয়াজ - ২০০ গ্রাম (২টি মাঝারি পেঁয়াজ)",
+   "টমেটো - ২০০ গ্রাম (২টি মাঝারি টমেটো)",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
+   "কাঁচা মরিচ - ২টি কাঁচা মরিচ (10 গ্রাম) (ঐচ্ছিক)",
+   "পার্সলে - ৩০ গ্রাম (১ ছোট আঁটি) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut 500 g snapper into even pieces about 4 cm across and pat them dry with paper towels. Dry fish holds together better in the sauce. Wash your hands after touching raw fish.",
@@ -7073,7 +7317,11 @@
    "parsley"
   ],
   "description": "Fresh reef fish gently poached in coconut cream with lime, the islands’ everyday seafood.",
-  "description_bn": "তাজা মাছ নারকেলের ক্রিমে লেবু দিয়ে রান্না করা, দ্বীপের প্রতিদিনের সামুদ্রিক খাবার।"
+  "description_bn": "তাজা মাছ নারকেলের ক্রিমে লেবু দিয়ে রান্না করা, দ্বীপের প্রতিদিনের সামুদ্রিক খাবার।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bunia-vanuatu",
@@ -7100,15 +7348,15 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মেটে আলু - ৪০০ g",
-   "মুরগির বুকের মাংস - ৫০০ g",
-   "নারকেলের ক্রিম - ৪০০ ml",
-   "পালং শাক - ৪০০ g",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
-   "কলা - ৪টি পাকা কলা (400 g) (ঐচ্ছিক)",
+   "মেটে আলু - ৪০০ গ্রাম",
+   "মুরগির বুকের মাংস - ৫০০ গ্রাম",
+   "নারকেলের ক্রিম - ৪০০ মিলি",
+   "পালং শাক - ৪০০ গ্রাম",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
+   "কলা - ৪টি পাকা কলা (400 গ্রাম) (ঐচ্ছিক)",
    "কাগজি লেবু - ১টি (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Peel 400 g yam and cut it into chunks about 4 cm across. Rinse in cold water and drain. Keep the chunks in water until you use them so they do not turn brown.",
@@ -7180,7 +7428,11 @@
    "lime"
   ],
   "description": "Earth-oven feast of roots and meat cooked together under leaves and hot stones.",
-  "description_bn": "মাটির চুলায় পাতা ও গরম পাথরের নিচে রান্না করা কন্দ ও মাংসের ভোজ।"
+  "description_bn": "মাটির চুলায় পাতা ও গরম পাথরের নিচে রান্না করা কন্দ ও মাংসের ভোজ।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bele-salad-vanuatu",
@@ -7287,7 +7539,11 @@
    "cucumber"
   ],
   "description": "Tender edible fern leaves cooked simply, often with coconut milk.",
-  "description_bn": "কচি ভোজ্য ফার্নের পাতা সহজভাবে রান্না করা হয়, প্রায়ই নারকেলের দুধ দিয়ে।"
+  "description_bn": "কচি ভোজ্য ফার্নের পাতা সহজভাবে রান্না করা হয়, প্রায়ই নারকেলের দুধ দিয়ে।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-coconut-crab",
@@ -7394,7 +7650,11 @@
    "ada"
   ],
   "description": "The prized coconut crab, a delicacy of the islands, cooked in coconut milk.",
-  "description_bn": "মূল্যবান নারকেল কাঁকড়া, দ্বীপের সুস্বাদু খাবার, নারকেলের দুধে রান্না করা হয়।"
+  "description_bn": "মূল্যবান নারকেল কাঁকড়া, দ্বীপের সুস্বাদু খাবার, নারকেলের দুধে রান্না করা হয়।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "namasu-vanuatu",
@@ -7499,7 +7759,11 @@
    "kacha-morich"
   ],
   "description": "Raw fish or seafood marinated in lime juice and coconut milk, a refreshing island dish.",
-  "description_bn": "কাঁচা মাছ বা সামুদ্রিক খাবার লেবুর রস ও নারকেলের দুধে মেরিনেট করা হয়, সতেজ দ্বীপের খাবার।"
+  "description_bn": "কাঁচা মাছ বা সামুদ্রিক খাবার লেবুর রস ও নারকেলের দুধে মেরিনেট করা হয়, সতেজ দ্বীপের খাবার।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "santo-beef",
@@ -7607,7 +7871,11 @@
    "tomato"
   ],
   "description": "Grass-fed beef from Espiritu Santo, grilled and celebrated across the islands.",
-  "description_bn": "এসপিরিতু সান্তোর ঘাস খাওয়া গরুর মাংস, গ্রিল করে পুরো দ্বীপপুঞ্জে উদযাপন করা হয়।"
+  "description_bn": "এসপিরিতু সান্তোর ঘাস খাওয়া গরুর মাংস, গ্রিল করে পুরো দ্বীপপুঞ্জে উদযাপন করা হয়।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "aelan-kabis-coconut",
@@ -7717,7 +7985,11 @@
    "tomato"
   ],
   "description": "Island cabbage, a soft dark green leaf, eaten cooked in coconut cream.",
-  "description_bn": "দ্বীপের বাঁধাকপি, নরম গাঢ় সবুজ পাতা, নারকেলের দুধে রান্না করে খাওয়া হয়।"
+  "description_bn": "দ্বীপের বাঁধাকপি, নরম গাঢ় সবুজ পাতা, নারকেলের দুধে রান্না করে খাওয়া হয়।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poulet-fish",
@@ -7828,7 +8100,11 @@
    "kacha-morich"
   ],
   "description": "A beloved local dish of fish cooked in a fragrant sauce of tomatoes, onions, garlic and soy sauce.",
-  "description_bn": "প্রিয় স্থানীয় খাবার, টমেটো, পেঁয়াজ, রসুন ও সয়া সসের সুগন্ধি সসে রান্না করা মাছ।"
+  "description_bn": "প্রিয় স্থানীয় খাবার, টমেটো, পেঁয়াজ, রসুন ও সয়া সসের সুগন্ধি সসে রান্না করা মাছ।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "laplap-sosor",
@@ -7935,7 +8211,11 @@
    "taro-root"
   ],
   "description": "Malekula's laplap, baked with a glowing hot volcanic stone in the centre and chicken, onion and tomato on top.",
-  "description_bn": "মালেকুলার ল্যাপল্যাপ, মাঝখানে জ্বলন্ত আগ্নেয়গিরির পাথর রেখে ওপরে মুরগি, পেঁয়াজ ও টমেটো দিয়ে বেক করা হয়।"
+  "description_bn": "মালেকুলার ল্যাপল্যাপ, মাঝখানে জ্বলন্ত আগ্নেয়গিরির পাথর রেখে ওপরে মুরগি, পেঁয়াজ ও টমেটো দিয়ে বেক করা হয়।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nalot",
@@ -8041,7 +8321,11 @@
    "pandan-pani"
   ],
   "description": "Vanuatu pudding of grated taro and banana in coconut milk.",
-  "description_bn": "ভানুয়াতুর পুডিং, কুচানো কচু ও কলা নারকেল দুধে।"
+  "description_bn": "ভানুয়াতুর পুডিং, কুচানো কচু ও কলা নারকেল দুধে।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "simboro",
@@ -8155,7 +8439,11 @@
    "black-pepper"
   ],
   "description": "Vanuatu parcels of chicken and yam wrapped in island cabbage leaves.",
-  "description_bn": "ভানুয়াতুর মুরগি ও কচুর পার্সেল, দ্বীপের বাঁধাকপি পাতায় মোড়ানো হয়।"
+  "description_bn": "ভানুয়াতুর মুরগি ও কচুর পার্সেল, দ্বীপের বাঁধাকপি পাতায় মোড়ানো হয়।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuluk",
@@ -8257,7 +8545,11 @@
   ],
   "optional": [],
   "description": "Grated cassava parcel stuffed with chicken and coconut milk — Vanuatu's street snack, halal version with chicken.",
-  "description_bn": "কুচানো কাসাভার মোড়কে মুরগি ও নারকেলের দুধ — ভানুয়াতুর পথের খাবার, হালাল সংস্করণে মুরগি দিয়ে।"
+  "description_bn": "কুচানো কাসাভার মোড়কে মুরগি ও নারকেলের দুধ — ভানুয়াতুর পথের খাবার, হালাল সংস্করণে মুরগি দিয়ে।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "laplap",
@@ -8361,7 +8653,11 @@
    "chicken-thigh"
   ],
   "description": "Vanuatu's national dish — grated yam and taro in coconut milk, baked in banana leaves.",
-  "description_bn": "ভানুয়াতুর জাতীয় খাবার — নারকেলের দুধে কুচানো ইয়াম ও কচু, কলাপাতায় সেঁকা।"
+  "description_bn": "ভানুয়াতুর জাতীয় খাবার — নারকেলের দুধে কুচানো ইয়াম ও কচু, কলাপাতায় সেঁকা।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-fish-soup",
@@ -8472,7 +8768,11 @@
    "dhonepata"
   ],
   "description": "Vanuatu Fish Soup — Vanuatu clear fish soup with tomato, carrot and lime.",
-  "description_bn": "ভানুয়াতুর মাছের স্যুপ — টমেটো, গাজর ও লেবু দিয়ে তৈরি ভানুয়াতুর স্বচ্ছ মাছের স্যুপ।"
+  "description_bn": "ভানুয়াতুর মাছের স্যুপ — টমেটো, গাজর ও লেবু দিয়ে তৈরি ভানুয়াতুর স্বচ্ছ মাছের স্যুপ।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-breadfruit-chips",
@@ -8537,30 +8837,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 4468,
-   "protein": 0,
-   "carbs": 12,
-   "fat": 500,
-   "fiber_g": 9.9,
-   "sugar_g": 12.0,
-   "sodium_mg": 2285,
-   "saturated_fat_g": 68.4,
-   "vitamin_a_mcg": 88.3,
-   "vitamin_c_mg": 126.8,
+   "kcal": 4578.6,
+   "protein": 3.4,
+   "carbs": 33.9,
+   "fat": 501.1,
+   "fiber_g": 8.3,
+   "sugar_g": 24.1,
+   "sodium_mg": 2345,
+   "saturated_fat_g": 70.2,
+   "vitamin_a_mcg": 87.2,
+   "vitamin_c_mg": 129.8,
    "vitamin_d_mcg": 0.0,
-   "vitamin_e_mg": 73.9,
-   "vitamin_k_mcg": 111.9,
-   "vitamin_b1_mg": 0.3,
-   "vitamin_b6_mg": 0.3,
+   "vitamin_e_mg": 75.9,
+   "vitamin_k_mcg": 107.7,
+   "vitamin_b1_mg": 0.2,
+   "vitamin_b6_mg": 0.2,
    "vitamin_b12_mcg": 0.0,
-   "folate_mcg": 92.5,
-   "iron_mg": 3.1,
-   "calcium_mg": 157.3,
-   "potassium_mg": 726.0,
-   "magnesium_mg": 66.6,
-   "zinc_mg": 0.6
+   "folate_mcg": 91.5,
+   "iron_mg": 2.0,
+   "calcium_mg": 131.9,
+   "potassium_mg": 657.4,
+   "magnesium_mg": 49.9,
+   "zinc_mg": 0.5
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "breadfruit",
@@ -8573,7 +8873,11 @@
    "capsicum"
   ],
   "description": "Breadfruit Chips — Vanuatu crisp fried breadfruit slices with lemon.",
-  "description_bn": "ভানুয়াতুর ব্রেডফ্রুট চিপস — লেবু দিয়ে ভানুয়াতুর মচমচে ভাজা ব্রেডফ্রুট।"
+  "description_bn": "ভানুয়াতুর ব্রেডফ্রুট চিপস — লেবু দিয়ে ভানুয়াতুর মচমচে ভাজা ব্রেডফ্রুট।",
+  "cuisines": [
+   "Vanuatu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vanuatu-grilled-fish",
@@ -8699,10 +9003,12 @@
    "vegetable-oil",
    "taro-leaves"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vanuatu Grilled Fish is a Fish & Seafood dish from Vanuatu.",
+  "description_bn": "ভানুয়াতু গ্রিলড মাছ রেসিপি — Vanuatu এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vanuatu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8737,12 +9043,10 @@
    "Cut the top off each young coconut with a large knife to make a wide opening.",
    "Look and smell as you go, and take your time rather than rushing this step.",
    "Pour the coconut water from both coconuts into a jug, taking care to leave any bits of shell behind.",
-   "Look and smell as you go, and take your time rather than rushing this step.",
    "Stir in the lime juice and honey, if you are using it, until the honey dissolves. Mix until everything looks even, with no dry patches or lumps left.",
    "Scoop out the soft coconut flesh with a spoon and slice it into thin strips. Look and smell as you go, and take your time rather than rushing this step.",
    "Fill tall glasses with ice cubes and pour the coconut water over the ice. Look and smell as you go, and take your time rather than rushing this step.",
    "Add a few strips of coconut flesh and a lime wedge to each glass and serve cold.",
-   "Look and smell as you go, and take your time rather than rushing this step.",
    "Taste a small sip and check that it is cold, well mixed and sweet enough for you.",
    "Pour into glasses and serve cold at once, and chill any leftovers in a covered jug."
   ],
@@ -8751,12 +9055,10 @@
    "বড় ছুরি দিয়ে প্রতিটি কচি নারকেলের ওপরের অংশ কেটে চওড়া মুখ করুন৤",
    "করতে করতে দেখুন ও গন্ধ নিন, আর তাড়াহুড়া না করে ধীরে ধীরে করুন৤",
    "দুটো নারকেলের পানি জগে ঢেলে দিন, খেয়াল রাখুন যাতে খোসার টুকরা না যায়৤",
-   "করতে করতে দেখুন ও গন্ধ নিন, আর তাড়াহুড়া না করে ধীরে ধীরে করুন৤",
    "লেবুর রস ও মধু (ব্যবহার করলে) মিশিয়ে নাড়ুন, যতক্ষণ না মধু গলে যায়৤ সবকিছু সমানভাবে মেশান, যাতে কোনো শুকনো অংশ বা দলা না থাকে৤",
    "চামচ দিয়ে নারকেলের নরম শাঁস তুলে সরু ফালি করে কেটে নিন৤ করতে করতে দেখুন ও গন্ধ নিন, আর তাড়াহুড়া না করে ধীরে ধীরে করুন৤",
    "লম্বা গ্লাসে বরফের টুকরা ভরে তার ওপর নারকেলের পানি ঢেলে দিন৤ করতে করতে দেখুন ও গন্ধ নিন, আর তাড়াহুড়া না করে ধীরে ধীরে করুন৤",
    "প্রতিটি গ্লাসে নারকেলের শাঁসের কয়েকটি ফালি ও একটি লেবুর টুকরা দিয়ে ঠান্ডা ঠান্ডা পরিবেশন করুন৤",
-   "করতে করতে দেখুন ও গন্ধ নিন, আর তাড়াহুড়া না করে ধীরে ধীরে করুন৤",
    "একটু চেখে দেখুন, ঠান্ডা হয়েছে কি না, ভালো করে মেশানো হয়েছে কি না ও মিষ্টি ঠিক আছে কি না দেখুন৤",
    "গ্লাসে ঢেলে ঠান্ডা ঠান্ডা সঙ্গে সঙ্গে পরিবেশন করুন, আর বাকিটা ঢাকা জগে ফ্রিজে রাখুন৤"
   ],
@@ -8801,10 +9103,12 @@
    "lime-wedges"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Vanuatu Coconut Water is a Drinks dish from Vanuatu.",
+  "description_bn": "ভানুয়াতু নারকেলের পানি রেসিপি — Vanuatu এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vanuatu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8925,10 +9229,12 @@
    "peyaj-pata",
    "taro"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vanuatu Grilled Reef Fish is a BBQ & Grill dish from Vanuatu.",
+  "description_bn": "ভানুয়াতু গ্রিলড রিফ ফিশ রেসিপি — Vanuatu এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vanuatu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9049,10 +9355,12 @@
    "tomato",
    "lime"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vanuatu Vegetarian Lap Lap is a Vegetarian dish from Vanuatu.",
+  "description_bn": "ভানুয়াতু ভেজিটেরিয়ান ল্যাপ ল্যাপ রেসিপি — Vanuatu এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vanuatu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9167,10 +9475,12 @@
    "lobon-chikon",
    "banana-leaves"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vanuatu Chicken Lap Lap is a Meat & Chicken dish from Vanuatu.",
+  "description_bn": "ভানুয়াতু চিকেন ল্যাপ ল্যাপ রেসিপি — Vanuatu এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vanuatu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9285,10 +9595,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vanuatu Chicken Laplap is a Meat & Chicken dish from Vanuatu.",
+  "description_bn": "ভানুয়াতু চিকেন ল্যাপল্যাপ রেসিপি — Vanuatu এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vanuatu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9403,10 +9715,12 @@
    "black-pepper",
    "peyaj-pata"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vanuatu Tulok Fish is a Fish & Seafood dish from Vanuatu.",
+  "description_bn": "ভানুয়াতু তুলোক ফিশ রেসিপি — Vanuatu এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vanuatu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9522,10 +9836,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vanuatu Chop Suey is a Noodles & Pasta dish from Vanuatu.",
+  "description_bn": "ভানুয়াতু চপ সুই রেসিপি — Vanuatu এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vanuatu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9637,10 +9953,12 @@
   "optional": [
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vanuatu Vegetarian Laplap is a Vegetarian dish from Vanuatu.",
+  "description_bn": "ভানুয়াতুর নিরামিষ ল্যাপল্যাপ রেসিপি — Vanuatu এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vanuatu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9758,10 +10076,12 @@
    "peyaj-pata",
    "lime"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vanuatu Island Rice with Coconut is a Rice & Biryani dish from Vanuatu.",
+  "description_bn": "ভানুয়াতু দ্বীপের নারকেল ভাত রেসিপি — Vanuatu এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vanuatu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9876,10 +10196,12 @@
    "vegetable-oil",
    "peyaj-pata"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vanuatu Grilled Coconut Fish is a Fish & Seafood dish from Vanuatu.",
+  "description_bn": "ভানুয়াতু গ্রিলড কোকোনাট ফিশ রেসিপি — Vanuatu এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vanuatu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9994,10 +10316,12 @@
    "dim",
    "coconut"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vanuatu Island Bread is a Bread & Roti dish from Vanuatu.",
+  "description_bn": "ভানুয়াতু দ্বীপের রুটি রেসিপি — Vanuatu এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vanuatu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10111,10 +10435,12 @@
   "optional": [
    "vanilla-powder"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vanuatu Coconut Buns is a Snacks & Street Food dish from Vanuatu.",
+  "description_bn": "ভানুয়াতু কোকোনাট বান রেসিপি — Vanuatu এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vanuatu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10226,10 +10552,12 @@
   "optional": [
    "ice"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vanuatu Tropical Fruit Punch is a Drinks dish from Vanuatu.",
+  "description_bn": "ভানুয়াতু ট্রপিক্যাল ফ্রুট পাঞ্চ রেসিপি — Vanuatu এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vanuatu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10337,10 +10665,12 @@
    "peyaj-pata"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Vanuatu Simboro is a Salad & Sides dish from Vanuatu.",
+  "description_bn": "ভানুয়াতুর সিমবোরো রেসিপি — Vanuatu এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vanuatu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10448,10 +10778,12 @@
    "peyaj-pata"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Vanuatu Lap Lap is a BBQ & Grill dish from Vanuatu.",
+  "description_bn": "ভানুয়াতু ল্যাপ ল্যাপ রেসিপি — Vanuatu এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vanuatu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10566,10 +10898,12 @@
    "peyaj-pata",
    "steamed-taro"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vanuatu Coconut Fish is a Fish & Seafood dish from Vanuatu.",
+  "description_bn": "ভানুয়াতু নারকেল মাছ রেসিপি — Vanuatu এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vanuatu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10677,10 +11011,12 @@
    "pani"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Vanuatu Tuluk is a Snacks & Street Food dish from Vanuatu.",
+  "description_bn": "ভানুয়াতুর টুলুক রেসিপি — Vanuatu এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vanuatu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10795,10 +11131,12 @@
    "banana-leaves",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Vanuatu Laplap is a Meat & Chicken dish from Vanuatu.",
+  "description_bn": "ভানুয়াতুর ল্যাপল্যাপ রেসিপি — Vanuatu এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Vanuatu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10857,7 +11195,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 807.3,
    "protein": 69.3,
@@ -10899,7 +11237,10 @@
   "description": "Vanuatu laplap of taro and chicken baked in coconut cream.",
   "description_bn": "তারো ও মুরগি নারকেলের দুধে বেক করা ভানুয়াতুর ল্যাপল্যাপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "fish-laplap-vanuatu",
@@ -10957,7 +11298,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 765.3,
    "protein": 53.9,
@@ -10999,7 +11340,10 @@
   "description": "Vanuatu laplap of taro and fish baked in coconut cream.",
   "description_bn": "তারো ও মাছ নারকেলের দুধে বেক করা ভানুয়াতুর ল্যাপল্যাপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "beef-laplap-vanuatu",
@@ -11057,7 +11401,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 744.3,
    "protein": 40.8,
@@ -11099,7 +11443,10 @@
   "description": "Vanuatu laplap of taro and beef baked in coconut cream.",
   "description_bn": "তারো ও গরুর মাংস নারকেলের দুধে বেক করা ভানুয়াতুর ল্যাপল্যাপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "chicken-tuluk-vanuatu",
@@ -11157,7 +11504,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 879.3,
    "protein": 69.2,
@@ -11199,7 +11546,10 @@
   "description": "Vanuatu tuluk of grated cassava and chicken in coconut cream.",
   "description_bn": "কাসাভা ও মুরগি নারকেলের দুধে রান্না ভানুয়াতুর টুলুক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "fish-tuluk-vanuatu",
@@ -11257,7 +11607,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 837.3,
    "protein": 53.8,
@@ -11299,7 +11649,10 @@
   "description": "Vanuatu tuluk of grated cassava and fish in coconut cream.",
   "description_bn": "কাসাভা ও মাছ নারকেলের দুধে রান্না ভানুয়াতুর টুলুক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "vanuatu-island-cabbage-coconut",
@@ -11355,7 +11708,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 346.8,
    "protein": 7.0,
@@ -11396,7 +11749,10 @@
   "description": "Vanuatu island cabbage simmered in coconut cream.",
   "description_bn": "নারকেলের দুধে রান্না ভানুয়াতুর দ্বীপের বাঁধাকপি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "vanuatu-crab-rice",
@@ -11454,7 +11810,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1213.2,
    "protein": 55.8,
@@ -11496,7 +11852,10 @@
   "description": "Vanuatu rice cooked with crab in coconut milk.",
   "description_bn": "নারকেলের দুধে কাঁকড়া দিয়ে রান্না ভানুয়াতুর ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "vanuatu-taro-coconut-pudding",
@@ -11528,7 +11887,7 @@
    "কলা"
   ],
   "steps_en": [
-   "Wash and prepare Taro, Sugar and Lime.",
+   "Wash and prepare Taro and Lime.",
    "Heat Coconut Milk in a pan over medium heat.",
    "Add Coriander Leaves and stir until fragrant.",
    "Add Taro, Sugar, Lime and Coconut Milk and cook gently, stirring often.",
@@ -11538,7 +11897,7 @@
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "কচু, চিনি ও কাগজি লেবু ধুয়ে প্রস্তুত করুন।",
+   "কচু ও কাগজি লেবু ধুয়ে প্রস্তুত করুন।",
    "কড়াইয়ে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কচু, চিনি, কাগজি লেবু ও নারকেলের দুধ দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
@@ -11550,7 +11909,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 543.0,
    "protein": 6.2,
@@ -11590,7 +11949,10 @@
   "description": "Vanuatu taro and coconut pudding sweetened with sugar.",
   "description_bn": "চিনি দিয়ে মিষ্টি করা ভানুয়াতুর তারো ও নারকেলের পুডিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "vanuatu-mango-coconut-salad",
@@ -11644,7 +12006,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 523.3,
    "protein": 7.3,
@@ -11685,7 +12047,10 @@
   "description": "Vanuatu mango and coconut salad with lime and chilli.",
   "description_bn": "লেবু ও মরিচ দিয়ে তৈরি ভানুয়াতুর আম ও নারকেলের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "vanuatu-octopus-salad",
@@ -11741,7 +12106,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 495.8,
    "protein": 35.9,
@@ -11783,7 +12148,10 @@
   "description": "Vanuatu octopus salad with lime, onion and coconut cream.",
   "description_bn": "লেবু, পেঁয়াজ ও নারকেলের দুধ দিয়ে তৈরি ভানুয়াতুর অক্টোপাস সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "crab-laplap",
@@ -11843,7 +12211,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 680.0,
    "protein": 44.9,
@@ -11886,7 +12254,10 @@
   "description": "Vanuatu laplap with crab, taro and coconut milk.",
   "description_bn": "কাঁকড়া, তারো ও নারকেলের দুধ দিয়ে ভানুয়াতুর লাপলাপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "beef-tuluk",
@@ -11946,7 +12317,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1006.0,
    "protein": 60.7,
@@ -11989,7 +12360,10 @@
   "description": "Vanuatu beef and taro pudding with coconut milk.",
   "description_bn": "নারকেলের দুধ দিয়ে ভানুয়াতুর গরুর মাংস ও তারোর তুলুক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "giant-clam-soup-vanuatu",
@@ -12049,7 +12423,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 467.0,
    "protein": 26.5,
@@ -12092,7 +12466,10 @@
   "description": "Vanuatu giant clam soup with coconut milk and lemon.",
   "description_bn": "নারকেলের দুধ ও লেবু দিয়ে ভানুয়াতুর দৈত্যাকার শামুকের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "green-banana-soup-vanuatu",
@@ -12152,7 +12529,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 445.0,
    "protein": 8.4,
@@ -12195,7 +12572,10 @@
   "description": "Vanuatu green banana soup with coconut milk and lemon.",
   "description_bn": "নারকেলের দুধ ও লেবু দিয়ে ভানুয়াতুর কাঁচা কলার স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "kumala-soup-vanuatu",
@@ -12255,7 +12635,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 485.0,
    "protein": 9.7,
@@ -12298,7 +12678,10 @@
   "description": "Vanuatu sweet potato soup with coconut milk and lemon.",
   "description_bn": "নারকেলের দুধ ও লেবু দিয়ে ভানুয়াতুর মিষ্টি আলুর স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "taro-coconut-cream-vanuatu",
@@ -12358,7 +12741,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 524.0,
    "protein": 9.6,
@@ -12401,7 +12784,10 @@
   "description": "Vanuatu taro simmered in coconut cream with lemon.",
   "description_bn": "লেবু দিয়ে নারকেলের দুধে রান্না করা ভানুয়াতুর তারো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "banana-coconut-cream-vanuatu",
@@ -12433,7 +12819,7 @@
    "নারকেলের ফ্লেকস"
   ],
   "steps_en": [
-   "Wash and prepare Banana, Sugar, Lemon and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Banana and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Banana, Sugar, Lemon, Vanilla Bean and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -12442,7 +12828,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কলা, চিনি, লেবু ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কলা ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "কলা, চিনি, লেবু, ভ্যানিলা বিন ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -12453,7 +12839,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 682.6,
    "protein": 7.3,
@@ -12493,7 +12879,10 @@
   "description": "Vanuatu banana simmered in sweet coconut cream.",
   "description_bn": "মিষ্টি নারকেলের দুধে রান্না করা ভানুয়াতুর কলা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "lobster-soup-vanuatu",
@@ -12553,7 +12942,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 536.0,
    "protein": 45.1,
@@ -12596,7 +12985,10 @@
   "description": "Vanuatu lobster soup with coconut milk and lemon.",
   "description_bn": "নারকেলের দুধ ও লেবু দিয়ে ভানুয়াতুর লবস্টারের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "coconut-crab-soup-vanuatu",
@@ -12656,7 +13048,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 530.0,
    "protein": 43.5,
@@ -12699,7 +13091,10 @@
   "description": "Vanuatu coconut crab soup with coconut milk and lemon.",
   "description_bn": "নারকেলের দুধ ও লেবু দিয়ে ভানুয়াতুর নারকেল কাঁকড়ার স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "breadfruit-pudding-vanuatu",
@@ -12733,7 +13128,7 @@
    "নারকেলের ফ্লেকস"
   ],
   "steps_en": [
-   "Wash and prepare Breadfruit, Sugar, Banana and Lemon.",
+   "Wash and prepare Breadfruit, Banana and Lemon.",
    "Heat Coconut Milk in a pan over medium heat.",
    "Add Breadfruit, Sugar, Banana, Lemon and Coconut Milk and cook gently, stirring often.",
    "Keep cooking gently until thickened and set.",
@@ -12742,7 +13137,7 @@
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "ব্রেডফ্রুট, চিনি, কলা ও লেবু ধুয়ে প্রস্তুত করুন।",
+   "ব্রেডফ্রুট, কলা ও লেবু ধুয়ে প্রস্তুত করুন।",
    "কড়াইয়ে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "ব্রেডফ্রুট, চিনি, কলা, লেবু ও নারকেলের দুধ দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
    "ঘন ও জমাট বাঁধা পর্যন্ত হালকা আঁচে রান্না করতে থাকুন।",
@@ -12753,7 +13148,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 837.1,
    "protein": 8.9,
@@ -12794,7 +13189,10 @@
   "description": "Vanuatu sweet breadfruit pudding with coconut milk and banana.",
   "description_bn": "নারকেলের দুধ ও কলা দিয়ে ভানুয়াতুর মিষ্টি ব্রেডফ্রুট পুডিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "vanuatu-taro-laplap",
@@ -12854,7 +13252,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 850.9,
    "protein": 71.1,
@@ -12897,7 +13295,10 @@
   "description": "Grated taro and chicken baked in coconut milk, the island laplap.",
   "description_bn": "নারকেলের দুধে মুরগি দিয়ে বেক করা কুচানো কচু, দ্বীপের ল্যাপল্যাপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "vanuatu-banana-laplap",
@@ -12957,7 +13358,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 771.9,
    "protein": 69.9,
@@ -13000,7 +13401,10 @@
   "description": "Mashed banana and chicken baked in coconut milk, the island laplap.",
   "description_bn": "নারকেলের দুধে মুরগি দিয়ে বেক করা চটকানো কলা, দ্বীপের ল্যাপল্যাপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "vanuatu-yam-laplap",
@@ -13060,7 +13464,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 859.9,
    "protein": 71.1,
@@ -13103,7 +13507,10 @@
   "description": "Grated yam and chicken baked in coconut milk, the island laplap.",
   "description_bn": "নারকেলের দুধে মুরগি দিয়ে বেক করা কুচানো ওল, দ্বীপের ল্যাপল্যাপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "vanuatu-crab-curry",
@@ -13165,7 +13572,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 524.9,
    "protein": 42.6,
@@ -13209,7 +13616,10 @@
   "description": "Crab simmered in spiced coconut milk with tomato and turmeric.",
   "description_bn": "টমেটো ও হলুদ দিয়ে মসলাদার নারকেলের দুধে রান্না করা কাঁকড়ার কারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "vanuatu-lobster-curry",
@@ -13271,7 +13681,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 530.9,
    "protein": 44.2,
@@ -13315,7 +13725,10 @@
   "description": "Lobster simmered in spiced coconut milk with tomato and turmeric.",
   "description_bn": "টমেটো ও হলুদ দিয়ে মসলাদার নারকেলের দুধে রান্না করা লবস্টারের কারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "vanuatu-octopus-curry",
@@ -13377,7 +13790,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 514.9,
    "protein": 36.2,
@@ -13421,7 +13834,10 @@
   "description": "Octopus simmered in spiced coconut milk with tomato and turmeric.",
   "description_bn": "টমেটো ও হলুদ দিয়ে মসলাদার নারকেলের দুধে রান্না করা অক্টোপাসের কারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "vanuatu-grilled-crab",
@@ -13479,7 +13895,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 483.3,
    "protein": 40.9,
@@ -13522,7 +13938,10 @@
   "description": "Crab grilled with lime, onion and a brush of coconut oil.",
   "description_bn": "লেবু, পেঁয়াজ ও নারকেল তেল মাখিয়ে গ্রিল করা কাঁকড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "vanuatu-grilled-tuna",
@@ -13580,7 +13999,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 597.3,
    "protein": 51.3,
@@ -13623,7 +14042,10 @@
   "description": "Tuna steaks grilled with lime, onion and coconut oil.",
   "description_bn": "লেবু, পেঁয়াজ ও নারকেল তেল দিয়ে গ্রিল করা টুনার টুকরো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "vanuatu-cassava-chips",
@@ -13679,7 +14101,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 497.4,
    "protein": 5.4,
@@ -13720,7 +14142,10 @@
   "description": "Thin cassava slices fried crisp in coconut oil with paprika.",
   "description_bn": "নারকেল তেলে পাপরিকা দিয়ে মুচমুচে করে ভাজা কাসাভার পাতলা টুকরো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "vanuatu-breadfruit-soup",
@@ -13780,7 +14205,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 515.4,
    "protein": 8.7,
@@ -13823,7 +14248,10 @@
   "description": "Breadfruit soup simmered in coconut milk with tomato and lime.",
   "description_bn": "নারকেলের দুধে টমেটো ও লেবু দিয়ে রান্না করা ব্রেডফ্রুটের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "vanuatu-manioc-laplap",
@@ -13861,7 +14289,7 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Cassava, Coconut Cream, Onion and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cassava, Onion and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Cassava, Coconut Cream, Lime and Coconut Milk and stir to mix everything together.",
@@ -13871,7 +14299,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কাসাভা, নারকেলের ক্রিম, পেঁয়াজ ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাসাভা, পেঁয়াজ ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কাসাভা, নারকেলের ক্রিম, কাগজি লেবু ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13883,7 +14311,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 927.4,
    "protein": 69.9,
@@ -13926,7 +14354,10 @@
   "description": "Grated manioc baked with coconut cream in the earth oven, a manioc version of Vanuatu national dish laplap.",
   "description_bn": "মাটির চুলায় নারকেলের ক্রিম দিয়ে বেক করা কাসাভা, ভানুয়াতুর জাতীয় খাবার লাপলাপের ম্যানিওক সংস্করণ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "vanuatu-breadfruit-laplap",
@@ -13964,29 +14395,29 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Mix Breadfruit, Coconut Cream and Lime and knead into a soft dough.",
-   "Rest the dough for a few minutes.",
-   "Heat Coconut Milk in a pan over medium heat.",
+   "Wash and prepare Breadfruit, Onion and Lime — cut them into even pieces so they cook at the same speed.",
+   "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Roll out portions of the dough and cook each one in the pan until golden spots appear on both sides.",
-   "Serve with Chicken and Tomato on the side.",
+   "Add Breadfruit, Coconut Cream, Lime and Coconut Milk and stir to mix everything together.",
+   "Cover and cook on low heat until everything is tender and cooked through.",
+   "Stir in Chicken and Tomato near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ব্রেডফ্রুট, নারকেলের ক্রিম ও কাগজি লেবু মিশিয়ে নরম খামির তৈরি করুন।",
-   "খামিরটা কিছুক্ষণ রেখে দিন।",
-   "কড়াইয়ে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
+   "ব্রেডফ্রুট, পেঁয়াজ ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
-   "খামিরের ভাগ বেলে নিয়ে কড়াইয়ে দুই দিক সোনালি দাগ পড়া পর্যন্ত সেঁকুন।",
-   "মুরগি ও টমেটো পাশে দিয়ে পরিবেশন করুন।",
+   "ব্রেডফ্রুট, নারকেলের ক্রিম, কাগজি লেবু ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
+   "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
+   "শেষের দিকে মুরগি ও টমেটো মিশিয়ে নিন, যাতে তাজা থাকে।",
    "পরিবেশনের ঠিক আগে কাগজি লেবু দিন।",
    "গরম গরম পরিবেশন করুন।"
   ],
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 841.9,
    "protein": 69.5,
@@ -14029,7 +14460,10 @@
   "description": "Grated breadfruit baked with coconut cream in the earth oven, a breadfruit version of Vanuatu national dish laplap.",
   "description_bn": "মাটির চুলায় নারকেলের ক্রিম দিয়ে বেক করা ব্রেডফ্রুট, ভানুয়াতুর জাতীয় খাবার লাপলাপের ব্রেডফ্রুট সংস্করণ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "naura-coconut-cream-vanuatu",
@@ -14067,7 +14501,7 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Coconut Cream, Onion and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Garlic, Ginger and Onion and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
    "Add Coconut Cream, Lime and Coconut Milk and stir to mix everything together.",
@@ -14077,7 +14511,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "নারকেলের ক্রিম, পেঁয়াজ ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "রসুন, আদা ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "নারকেলের ক্রিম, কাগজি লেবু ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14089,7 +14523,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 366.7,
    "protein": 6.2,
@@ -14132,7 +14566,10 @@
   "description": "Freshwater prawns simmered in coconut cream with garlic, ginger and lime, a prized dish of Vanuatu rivers and markets.",
   "description_bn": "রসুন, আদা ও লেবু দিয়ে নারকেলের ক্রিমে রান্না করা মিঠা পানির চিংড়ি, ভানুয়াতুর নদী ও বাজারের প্রিয় খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "fish-simboro-vanuatu",
@@ -14192,7 +14629,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 600.4,
    "protein": 11.0,
@@ -14235,7 +14672,10 @@
   "description": "Grated manioc and fish fillets rolled in island cabbage leaves and simmered in coconut milk, the fish filled simboro of Vanuatu.",
   "description_bn": "কাসাভা ও মাছের ফিলে আইল্যান্ড ক্যাবেজ পাতায় মুড়িয়ে নারকেলের দুধে রান্না করা, ভানুয়াতুর মাছের সিমবোরো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "sweet-simboro-vanuatu",
@@ -14275,17 +14715,17 @@
    "পুদিনা"
   ],
   "steps_en": [
-   "Wash and prepare Cassava, Banana, Slippery Cabbage, Beef Mince (Keema), Coconut Cream and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cassava, Banana, Slippery Cabbage, Beef Mince and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Cassava, Banana, Slippery Cabbage, Beef Mince (Keema) and Coconut Cream and stir to mix everything together.",
+   "Add Cassava, Banana, Slippery Cabbage, Beef Mince and Coconut Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Papaya, Honey (Modhu) and Mint near the end so they stay fresh.",
+   "Stir in Papaya, Honey and Mint near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কাসাভা, কলা, স্লিপারি ক্যাবেজ, গরুর কিমা, নারকেলের ক্রিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাসাভা, কলা, স্লিপারি ক্যাবেজ, গরুর কিমা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "কাসাভা, কলা, স্লিপারি ক্যাবেজ, গরুর কিমা ও নারকেলের ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14297,7 +14737,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 888.0,
    "protein": 37.4,
@@ -14341,7 +14781,10 @@
   "description": "Sweet simboro of grated manioc and ripe banana with beef mince, rolled in island cabbage leaves and served with pawpaw dipping sauce.",
   "description_bn": "পাকা কলা ও কাসাভার মিষ্টি সিমবোরো, গরুর কিমা ও নাঙ্গাই বাদাম দিয়ে, পেঁপের সসের সঙ্গে পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "ni-van-fruit-salad-vanuatu",
@@ -14397,7 +14840,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 870.3,
    "protein": 10.5,
@@ -14439,7 +14882,10 @@
   "description": "Island fruit salad of grapefruit, mango, pawpaw and green coconut in soursop and grapefruit dressing, garnished with island nuts.",
   "description_bn": "জাম্বুরা, আম, পেঁপে ও কচি নারকেলের ফলের সালাদ, সাউরসপ ও জাম্বুরার ড্রেসিংয়ে, দ্বীপের বাদাম দিয়ে সাজানো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "island-yam-curry-vanuatu",
@@ -14485,17 +14931,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Yam, Coconut Cream, Onion, Cherry Tomato and Green Beans — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Yam, Onion, Cherry Tomato and Green Beans — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli, Curry Powder, Paprika and Coriander Leaves and stir until fragrant.",
    "Add Yam, Coconut Cream, Cherry Tomato and Green Beans and stir to mix everything together.",
    "Cover and cook on low heat until the Yam is tender and the flavours have come together.",
-   "Stir in Cucumber, Peanuts (China Badam) and Black Pepper near the end so they stay fresh.",
+   "Stir in Cucumber, Peanuts and Black Pepper near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মেটে আলু, নারকেলের ক্রিম, পেঁয়াজ, চেরি টমেটো ও সবুজ শিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মেটে আলু, পেঁয়াজ, চেরি টমেটো ও সবুজ শিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ, কারি পাউডার, পাপরিকা ও ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মেটে আলু, নারকেলের ক্রিম, চেরি টমেটো ও সবুজ শিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14507,7 +14953,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 574.2,
    "protein": 19.2,
@@ -14554,7 +15000,10 @@
   "description": "Yam simmered in coconut cream curry with tomato, chilli and coriander, served with cucumber, green beans and crushed peanuts.",
   "description_bn": "নারকেলের ক্রিম, টমেটো, মরিচ ও ধনেপাতা দিয়ে রান্না করা ইয়ামের কারি, শসা, বরবটি ও চিনাবাদামের সালাদের সঙ্গে পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "fish-clam-taro-soup-vanuatu",
@@ -14622,7 +15071,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 826.7,
    "protein": 28.7,
@@ -14669,7 +15118,10 @@
   "description": "Mullet and sea clams simmered with taro, turmeric and lemongrass in fish stock, finished with coconut milk and lemon.",
   "description_bn": "হলুদ ও লেমনগ্রাস দিয়ে মাছ ও ঝিনুকের স্যুপ, কচু ও নারকেলের দুধ দিয়ে রান্না।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "steamed-chicken-kumala-balls-vanuatu",
@@ -14717,25 +15169,29 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Chicken Drumstick, Sweet Potato, Egg, Breadcrumbs, Moida (Refined Flour), Light Soy Sauce, Cabbage, Red Onion and Capsicum.",
-   "Put Chicken Drumstick, Sweet Potato, Egg, Breadcrumbs, Moida (Refined Flour), Light Soy Sauce, Cabbage, Capsicum and Coconut Oil in a blender or jug and blend until smooth.",
-   "Stir in Paprika.",
-   "Add Coconut Oil, Lemon, Coriander Leaves and Black Pepper and mix once more.",
-   "Stir well.",
-   "Serve chilled."
+   "Wash and prepare Chicken Drumstick, Sweet Potato, Egg, Cabbage, Red Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Heat Coconut Oil in a large pot over medium heat.",
+   "Add Red Onion and cook until soft and fragrant, stirring often, then add Paprika and stir until fragrant.",
+   "Add Chicken Drumstick, Sweet Potato, Egg, Breadcrumbs, Refined Flour, Light Soy Sauce, Cabbage and Capsicum and stir to mix everything together.",
+   "Cover and cook on low heat until everything is tender and cooked through.",
+   "Stir in Coconut Oil, Lemon, Coriander Leaves and Black Pepper near the end so they stay fresh.",
+   "Give it one last gentle stir.",
+   "Serve hot."
   ],
   "steps_bn": [
-   "মুরগির ঠ্যাং, মিষ্টি আলু, ডিম, ব্রেডক্রাম্ব, ময়দা, হালকা সয়া সস, বাঁধাকপি, লাল পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন।",
-   "ব্লেন্ডার বা জগে মুরগির ঠ্যাং, মিষ্টি আলু, ডিম, ব্রেডক্রাম্ব, ময়দা, হালকা সয়া সস, বাঁধাকপি, ক্যাপসিকাম ও নারকেল তেল দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
-   "পাপরিকা মিশিয়ে নিন।",
-   "নারকেল তেল, লেবু, ধনেপাতা ও গোলমরিচ যোগ করে আরও একবার মিশিয়ে নিন।",
-   "ভালো করে নেড়ে নিন।",
-   "ঠান্ডা করে পরিবেশন করুন।"
+   "মুরগির ঠ্যাং, মিষ্টি আলু, ডিম, বাঁধাকপি, লাল পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বড় হাঁড়িতে মাঝারি আঁচে নারকেল তেল গরম করুন।",
+   "লাল পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর পাপরিকা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
+   "মুরগির ঠ্যাং, মিষ্টি আলু, ডিম, ব্রেডক্রাম্ব, ময়দা, হালকা সয়া সস, বাঁধাকপি ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
+   "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
+   "শেষের দিকে নারকেল তেল, লেবু, ধনেপাতা ও গোলমরিচ মিশিয়ে নিন, যাতে তাজা থাকে।",
+   "শেষে হালকা করে একবার নেড়ে নিন।",
+   "গরম গরম পরিবেশন করুন।"
   ],
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1717.8,
    "protein": 78.9,
@@ -14783,7 +15239,10 @@
   "description": "Steamed soy marinated chicken with crisp kumala balls and fresh coleslaw in coconut oil dressing.",
   "description_bn": "সয়া সসে মাখানো ভাপানো মুরগির ঠ্যাং, মুচমুচে কুমালা বল ও কোলস্লর সঙ্গে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "vanuatu-banana-chips",
@@ -14839,7 +15298,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 316.4,
    "protein": 3.0,
@@ -14880,7 +15339,10 @@
   "description": "Crisp banana chips fried in coconut oil, a favourite market snack of Vanuatu.",
   "description_bn": "নারকেল তেলে ভাজা মুচমুচে কলার চিপস, ভানুয়াতুর বাজারের প্রিয় স্ন্যাকস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "flying-fish-laplap-vanuatu",
@@ -14938,7 +15400,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 615.7,
    "protein": 35.5,
@@ -14980,7 +15442,10 @@
   "description": "Flying fish baked in grated taro and coconut milk, a Vanuatu laplap.",
   "description_bn": "কচু ও নারকেলের দুধে বেক করা উড়ন্ত মাছ, ভানুয়াতুর লাপলাপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "crab-tuluk-vanuatu",
@@ -15038,7 +15503,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 734.2,
    "protein": 43.8,
@@ -15080,7 +15545,10 @@
   "description": "Crab wrapped in cassava parcels, a Vanuatu tuluk.",
   "description_bn": "কাসাভায় মোড়ানো কাঁকড়া, ভানুয়াতুর তুলুক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "chicken-simboro-vanuatu",
@@ -15140,7 +15608,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 872.2,
    "protein": 75.2,
@@ -15183,7 +15651,10 @@
   "description": "Chicken parcels steamed in taro leaves, a Vanuatu simboro.",
   "description_bn": "কচুপাতায় ভাপানো মুরগির পুঁটলি, ভানুয়াতুর সিমবোরো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "octopus-laplap-vanuatu",
@@ -15241,7 +15712,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 661.2,
    "protein": 37.5,
@@ -15283,7 +15754,10 @@
   "description": "Octopus baked in grated yam and coconut milk, a Vanuatu laplap.",
   "description_bn": "ইয়াম ও নারকেলের দুধে বেক করা অক্টোপাস, ভানুয়াতুর লাপলাপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "beef-simboro-vanuatu",
@@ -15343,7 +15817,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1042.2,
    "protein": 65.2,
@@ -15386,7 +15860,10 @@
   "description": "Beef parcels steamed in taro leaves, a Vanuatu simboro.",
   "description_bn": "কচুপাতায় ভাপানো গরুর মাংসের পুঁটলি, ভানুয়াতুর সিমবোরো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "coconut-crab-laplap-vanuatu",
@@ -15444,7 +15921,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 734.2,
    "protein": 43.8,
@@ -15486,7 +15963,10 @@
   "description": "Coconut crab baked in grated cassava and coconut milk, a Vanuatu laplap.",
   "description_bn": "কাসাভা ও নারকেলের দুধে বেক করা নারকেল কাঁকড়া, ভানুয়াতুর লাপলাপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "prawn-laplap-vanuatu",
@@ -15522,10 +16002,10 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Taro, Onion and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Taro, Onion and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Shrimp (Prawns), Taro, Lime and Coconut Milk and stir to mix everything together.",
+   "Add Shrimp, Taro, Lime and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves and Tomato near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
@@ -15544,7 +16024,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 615.7,
    "protein": 37.9,
@@ -15586,7 +16066,10 @@
   "description": "Prawns baked in grated taro and coconut milk, a Vanuatu laplap.",
   "description_bn": "কচু ও নারকেলের দুধে বেক করা চিংড়ি, ভানুয়াতুর লাপলাপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "lobster-laplap-vanuatu",
@@ -15644,7 +16127,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 677.2,
    "protein": 45.5,
@@ -15686,7 +16169,10 @@
   "description": "Lobster baked in grated yam and coconut milk, a Vanuatu laplap.",
   "description_bn": "ইয়াম ও নারকেলের দুধে বেক করা লবস্টার, ভানুয়াতুর লাপলাপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "chicken-yam-soup-vanuatu",
@@ -15746,7 +16232,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 857.2,
    "protein": 71.1,
@@ -15789,7 +16275,10 @@
   "description": "Chicken soup with yam in coconut milk, a Vanuatu dish.",
   "description_bn": "নারকেলের দুধে মুরগি ও ইয়ামের স্যুপ, ভানুয়াতুর খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  },
  {
   "id": "fish-yam-soup-vanuatu",
@@ -15849,7 +16338,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 677.2,
    "protein": 39.9,
@@ -15892,6 +16381,9 @@
   "description": "Fish soup with yam in coconut milk, a Vanuatu dish.",
   "description_bn": "নারকেলের দুধে মাছ ও ইয়ামের স্যুপ, ভানুয়াতুর খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Vanuatu"
+  ]
  }
 ]
