@@ -103,7 +103,11 @@
    "pistachio"
   ],
   "description": "Creamy stovetop rice pudding with vanilla, served cold with a dusting of cinnamon.",
-  "description_bn": "ভ্যানিলা দেওয়া মসৃণ চালের পুডিং, ঠান্ডা পরিবেশন, ওপরে দারুচিনি ছড়ানো।"
+  "description_bn": "ভ্যানিলা দেওয়া মসৃণ চালের পুডিং, ঠান্ডা পরিবেশন, ওপরে দারুচিনি ছড়ানো।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kataifi",
@@ -217,7 +221,11 @@
    "modhu"
   ],
   "description": "Shredded pastry wrapped around spiced walnuts, baked crisp and soaked in syrup.",
-  "description_bn": "ঝুরো পেস্ট্রিতে মশলাদার আখরোট মুড়িয়ে মচমচে বেক করে সিরায় ভেজানো।"
+  "description_bn": "ঝুরো পেস্ট্রিতে মশলাদার আখরোট মুড়িয়ে মচমচে বেক করে সিরায় ভেজানো।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "loukoumades-greece",
@@ -329,7 +337,11 @@
    "walnut"
   ],
   "description": "Golden fried dough balls soaked in honey syrup and dusted with cinnamon.",
-  "description_bn": "সোনালি ভাজা ময়দার বল মধুর সিরায় ভেজানো, ওপরে দারুচিনি ছড়ানো।"
+  "description_bn": "সোনালি ভাজা ময়দার বল মধুর সিরায় ভেজানো, ওপরে দারুচিনি ছড়ানো।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "keftedes",
@@ -442,7 +454,11 @@
    "black-pepper"
   ],
   "description": "Herby beef meatballs with onion and mint, fried crisp and served with lemon.",
-  "description_bn": "পেঁয়াজ ও পুদিনা দেওয়া মশলাদার গরুর মাংসের বল, মচমচে ভেজে লেবুসহ পরিবেশন।"
+  "description_bn": "পেঁয়াজ ও পুদিনা দেওয়া মশলাদার গরুর মাংসের বল, মচমচে ভেজে লেবুসহ পরিবেশন।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "briam",
@@ -553,7 +569,11 @@
    "lemon"
   ],
   "description": "Summer vegetables roasted in olive oil with tomato and herbs until soft and sweet.",
-  "description_bn": "গ্রীষ্মের সবজি অলিভ অয়েলে টমেটো ও ভেষজসহ ভেজে নরম ও মিষ্টি করা।"
+  "description_bn": "গ্রীষ্মের সবজি অলিভ অয়েলে টমেটো ও ভেষজসহ ভেজে নরম ও মিষ্টি করা।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gigandes-plaki",
@@ -664,7 +684,11 @@
    "bay-leaf"
   ],
   "description": "Giant beans baked slowly in tomato and olive oil until creamy, a classic taverna dish.",
-  "description_bn": "বড় শিম টমেটো ও অলিভ অয়েলে ধীরে বেক করে নরম করা, ক্লাসিক তাভের্নার পদ।"
+  "description_bn": "বড় শিম টমেটো ও অলিভ অয়েলে ধীরে বেক করে নরম করা, ক্লাসিক তাভের্নার পদ।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tiropita",
@@ -772,7 +796,11 @@
    "parsley"
   ],
   "description": "Crisp filo layers wrapped around a salty feta and egg filling, baked golden.",
-  "description_bn": "মচমচে ফিলো পাতার ভেতরে নোনতা ফেটা ও ডিমের পুর, সোনালি করে বেক করা।"
+  "description_bn": "মচমচে ফিলো পাতার ভেতরে নোনতা ফেটা ও ডিমের পুর, সোনালি করে বেক করা।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "garides-saganaki",
@@ -885,7 +913,11 @@
    "parsley"
   ],
   "description": "Prawns simmered in tomato sauce and finished with crumbled feta, scooped up with bread.",
-  "description_bn": "টমেটোর সসে সেদ্ধ চিংড়ি, ওপরে ভাঙা ফেটা পনির, রুটি দিয়ে খাওয়া হয়।"
+  "description_bn": "টমেটোর সসে সেদ্ধ চিংড়ি, ওপরে ভাঙা ফেটা পনির, রুটি দিয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "htapodi-sta-karvouna",
@@ -993,7 +1025,11 @@
    "bay-leaf"
   ],
   "description": "Tender octopus grilled over charcoal, dressed simply with lemon, olive oil and oregano.",
-  "description_bn": "নরম অক্টোপাস কয়লায় গ্রিল করে লেবু, অলিভ অয়েল ও অরেগানো দিয়ে পরিবেশন।"
+  "description_bn": "নরম অক্টোপাস কয়লায় গ্রিল করে লেবু, অলিভ অয়েল ও অরেগানো দিয়ে পরিবেশন।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kotopoulo-lemonato",
@@ -1104,7 +1140,11 @@
    "thyme"
   ],
   "description": "Roast chicken with lemon, garlic and oregano, the potatoes roasting in the same pan juices.",
-  "description_bn": "লেবু, রসুন ও অরেগানো দিয়ে রোস্ট মুরগি, আলু একই প্যানের ঝোলে রোস্ট হয়।"
+  "description_bn": "লেবু, রসুন ও অরেগানো দিয়ে রোস্ট মুরগি, আলু একই প্যানের ঝোলে রোস্ট হয়।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "youvetsi",
@@ -1218,7 +1258,11 @@
    "bay-leaf"
   ],
   "description": "Beef and orzo baked together in a rich tomato sauce until the pasta drinks up the juices.",
-  "description_bn": "গরুর মাংস ও অরজো ঘন টমেটোর সসে একসঙ্গে বেক করা, পাস্তা ঝোল শুষে নেয়।"
+  "description_bn": "গরুর মাংস ও অরজো ঘন টমেটোর সসে একসঙ্গে বেক করা, পাস্তা ঝোল শুষে নেয়।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "stifado",
@@ -1334,7 +1378,11 @@
    "ada"
   ],
   "description": "Slow-cooked beef stew with whole pearl onions, tomato and warm spices, served with bread or rice.",
-  "description_bn": "আস্ত ছোট পেঁয়াজ, টমেটো ও গরম মশলায় ধীরে রান্না গরুর স্ট্যু, রুটি বা ভাতের সঙ্গে খাওয়া হয়।"
+  "description_bn": "আস্ত ছোট পেঁয়াজ, টমেটো ও গরম মশলায় ধীরে রান্না গরুর স্ট্যু, রুটি বা ভাতের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "saganaki",
@@ -1437,7 +1485,11 @@
    "tomato"
   ],
   "description": "Greek pan-fried cheese with lemon, served sizzling.",
-  "description_bn": "গ্রিক ভাজা চিজ, লেবু দিয়ে, গরম পরিবেশিত।"
+  "description_bn": "গ্রিক ভাজা চিজ, লেবু দিয়ে, গরম পরিবেশিত।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kourabiedes",
@@ -1543,7 +1595,11 @@
    "lemon"
   ],
   "description": "Greek butter almond cookies dusted with icing sugar.",
-  "description_bn": "গ্রিক মাখন-বাদামের কুকিজ, আইসিং চিনি ছিটানো।"
+  "description_bn": "গ্রিক মাখন-বাদামের কুকিজ, আইসিং চিনি ছিটানো।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "melomakarona",
@@ -1656,7 +1712,11 @@
    "lobon-mota"
   ],
   "description": "Greek honey cookies with cinnamon and walnuts, a Christmas sweet.",
-  "description_bn": "গ্রিক মধুর কুকিজ, দারুচিনি ও আখরোট দিয়ে, ক্রিসমাসের মিষ্টি।"
+  "description_bn": "গ্রিক মধুর কুকিজ, দারুচিনি ও আখরোট দিয়ে, ক্রিসমাসের মিষ্টি।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "diples",
@@ -1764,7 +1824,11 @@
    "daruchini"
   ],
   "description": "Greek fried dough ribbons with honey and walnuts.",
-  "description_bn": "গ্রিক ভাজা ময়দার ফিতা, মধু ও আখরোট দিয়ে।"
+  "description_bn": "গ্রিক ভাজা ময়দার ফিতা, মধু ও আখরোট দিয়ে।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "galaktoboureko",
@@ -1877,7 +1941,11 @@
    "daruchini"
   ],
   "description": "Greek custard phyllo pie soaked in lemon syrup.",
-  "description_bn": "গ্রিক কাস্টার্ডের ফিলো পাই, লেবুর সিরাপে ভেজানো।"
+  "description_bn": "গ্রিক কাস্টার্ডের ফিলো পাই, লেবুর সিরাপে ভেজানো।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kaimaki",
@@ -1983,7 +2051,11 @@
    "pistachio"
   ],
   "description": "Greek mastic ice cream with a stretchy, chewy texture.",
-  "description_bn": "গ্রিক ম্যাস্টিক আইসক্রিম, টানটান চিবানো যায় এমন।"
+  "description_bn": "গ্রিক ম্যাস্টিক আইসক্রিম, টানটান চিবানো যায় এমন।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kopanisti",
@@ -2088,7 +2160,11 @@
    "parsley"
   ],
   "description": "Cycladic spicy whipped cheese spread from Mykonos and Tinos.",
-  "description_bn": "সাইক্লেডিক ঝাল ফেটানো চিজের স্প্রেড, মিকোনোস ও টিনোস থেকে।"
+  "description_bn": "সাইক্লেডিক ঝাল ফেটানো চিজের স্প্রেড, মিকোনোস ও টিনোস থেকে।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "patsas",
@@ -2199,7 +2275,11 @@
    "parsley"
   ],
   "description": "Greek tripe soup with garlic and vinegar, a late-night classic.",
-  "description_bn": "গ্রিক ট্রাইপের স্যুপ, রসুন ও ভিনেগার দিয়ে, গভীর রাতের ক্লাসিক।"
+  "description_bn": "গ্রিক ট্রাইপের স্যুপ, রসুন ও ভিনেগার দিয়ে, গভীর রাতের ক্লাসিক।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "blatsaria",
@@ -2314,7 +2394,11 @@
    "lemon"
   ],
   "description": "Northern Greek bean soup with wild greens and potato.",
-  "description_bn": "উত্তর গ্রিসের শিমের স্যুপ, বুনো শাক ও আলু দিয়ে।"
+  "description_bn": "উত্তর গ্রিসের শিমের স্যুপ, বুনো শাক ও আলু দিয়ে।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hortopita",
@@ -2424,7 +2508,11 @@
    "lemon"
   ],
   "description": "Greek wild greens pie with feta in crisp pastry.",
-  "description_bn": "গ্রিক বুনো শাকের পাই, ফেটা দিয়ে মচমচে পেস্ট্রিতে।"
+  "description_bn": "গ্রিক বুনো শাকের পাই, ফেটা দিয়ে মচমচে পেস্ট্রিতে।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "anginares-a-la-polita",
@@ -2534,7 +2622,11 @@
    "parsley"
   ],
   "description": "Constantinople artichokes braised with carrot and potato in lemon.",
-  "description_bn": "কনস্টান্টিনোপলের আর্টিচোক, গাজর ও আলুর সাথে লেবুতে সেদ্ধ।"
+  "description_bn": "কনস্টান্টিনোপলের আর্টিচোক, গাজর ও আলুর সাথে লেবুতে সেদ্ধ।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "politiki-salata",
@@ -2642,7 +2734,11 @@
    "parsley"
   ],
   "description": "Constantinople cabbage salad with carrot and peppers.",
-  "description_bn": "কনস্টান্টিনোপলের বাঁধাকপির সালাদ, গাজর ও মরিচ দিয়ে।"
+  "description_bn": "কনস্টান্টিনোপলের বাঁধাকপির সালাদ, গাজর ও মরিচ দিয়ে।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bougatsa",
@@ -2750,7 +2846,11 @@
    "lemon"
   ],
   "description": "Thessaloniki custard pastry dusted with cinnamon.",
-  "description_bn": "থেসালোনিকির কাস্টার্ড পেস্ট্রি, দারুচিনি ছিটানো।"
+  "description_bn": "থেসালোনিকির কাস্টার্ড পেস্ট্রি, দারুচিনি ছিটানো।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "piroski",
@@ -2858,7 +2958,11 @@
    "black-pepper"
   ],
   "description": "Greek fried dough pockets filled with feta cheese.",
-  "description_bn": "গ্রিক ভাজা ময়দার পকেট, ফেটা চিজ ভরা।"
+  "description_bn": "গ্রিক ভাজা ময়দার পকেট, ফেটা চিজ ভরা।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "trahanas",
@@ -2969,7 +3073,11 @@
    "parsley"
   ],
   "description": "Greek sour milk pasta soup, a traditional village dish.",
-  "description_bn": "গ্রিক টক দুধের পাস্তার স্যুপ, ঐতিহ্যবাহী গ্রামীণ খাবার।"
+  "description_bn": "গ্রিক টক দুধের পাস্তার স্যুপ, ঐতিহ্যবাহী গ্রামীণ খাবার।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kleftiko",
@@ -3084,7 +3192,11 @@
    "lemon"
   ],
   "description": "Greek lamb slow-cooked in parchment with potato and tomato.",
-  "description_bn": "গ্রিক ভেড়ার মাংস, পার্চমেন্টে ধীরে রান্না, আলু ও টমেটো দিয়ে।"
+  "description_bn": "গ্রিক ভেড়ার মাংস, পার্চমেন্টে ধীরে রান্না, আলু ও টমেটো দিয়ে।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fava-santorini",
@@ -3192,7 +3304,11 @@
    "capsicum"
   ],
   "description": "Santorini yellow split pea puree with onion and olive oil.",
-  "description_bn": "সান্তোরিনির হলুদ মটর ডালের পিউরি, পেঁয়াজ ও জলপাই তেল দিয়ে।"
+  "description_bn": "সান্তোরিনির হলুদ মটর ডালের পিউরি, পেঁয়াজ ও জলপাই তেল দিয়ে।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "horta",
@@ -3301,7 +3417,11 @@
    "parsley"
   ],
   "description": "Greek boiled wild greens with lemon and olive oil.",
-  "description_bn": "গ্রিক সেদ্ধ বুনো শাক, লেবু ও জলপাই তেল দিয়ে।"
+  "description_bn": "গ্রিক সেদ্ধ বুনো শাক, লেবু ও জলপাই তেল দিয়ে।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dakos",
@@ -3414,7 +3534,11 @@
    "lemon"
   ],
   "description": "Cretan barley rusk topped with tomato, feta and olives.",
-  "description_bn": "ক্রিটের বার্লির রাস্ক, টমেটো, ফেটা ও জলপাই দিয়ে।"
+  "description_bn": "ক্রিটের বার্লির রাস্ক, টমেটো, ফেটা ও জলপাই দিয়ে।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tomatokeftedes",
@@ -3522,7 +3646,11 @@
    "lemon"
   ],
   "description": "Santorini tomato fritters with basil and onion.",
-  "description_bn": "সান্তোরিনির টমেটোর ফ্রিটার, তুলসী ও পেঁয়াজ দিয়ে।"
+  "description_bn": "সান্তোরিনির টমেটোর ফ্রিটার, তুলসী ও পেঁয়াজ দিয়ে।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kolokithokeftedes",
@@ -3634,7 +3762,11 @@
    "lemon"
   ],
   "description": "Greek zucchini fritters with feta and dill.",
-  "description_bn": "গ্রিক জুকিনির ফ্রিটার, ফেটা ও ডিল দিয়ে।"
+  "description_bn": "গ্রিক জুকিনির ফ্রিটার, ফেটা ও ডিল দিয়ে।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "youvarlakia",
@@ -3744,7 +3876,11 @@
    "parsley"
   ],
   "description": "Greek meatball soup in a lemon and egg sauce.",
-  "description_bn": "গ্রিক মিটবলের স্যুপ, লেবু ও ডিমের সসে।"
+  "description_bn": "গ্রিক মিটবলের স্যুপ, লেবু ও ডিমের সসে।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "greece-dolmades",
@@ -3858,10 +3994,12 @@
    "parsley",
    "pudina"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Greek Dolmades is a Vegetarian dish from Greece.",
+  "description_bn": "গ্রিস দোলমাদেস রেসিপি — Greece এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Greece"
+  ],
   "unified_from": "blog"
  },
  {
@@ -3974,7 +4112,11 @@
    "lemon"
   ],
   "description": "Greek chicken gyros in pita with tomato, onion and yogurt sauce.",
-  "description_bn": "গ্রিক মুরগির গাইরোস, পিতায় টমেটো, পেঁয়াজ ও দইয়ের সস দিয়ে।"
+  "description_bn": "গ্রিক মুরগির গাইরোস, পিতায় টমেটো, পেঁয়াজ ও দইয়ের সস দিয়ে।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "revithada",
@@ -4087,7 +4229,11 @@
    "gajor"
   ],
   "description": "Greek baked chickpeas from Sifnos, slow-cooked in a clay pot with lemon and rosemary.",
-  "description_bn": "গ্রিসের সিফনসের বেক করা ছোলা, মাটির পাত্রে লেবু ও রোজমেরি দিয়ে ধীরে রান্না করা।"
+  "description_bn": "গ্রিসের সিফনসের বেক করা ছোলা, মাটির পাত্রে লেবু ও রোজমেরি দিয়ে ধীরে রান্না করা।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gemista",
@@ -4203,7 +4349,11 @@
    "zucchini"
   ],
   "description": "Greek tomatoes and peppers stuffed with herbed rice, baked in olive oil.",
-  "description_bn": "গ্রিসের টমেটো ও মরিচ, ভেতরে ভেষজ চালের পুর, অলিভ অয়েলে বেক করা।"
+  "description_bn": "গ্রিসের টমেটো ও মরিচ, ভেতরে ভেষজ চালের পুর, অলিভ অয়েলে বেক করা।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fish-kebab",
@@ -4319,7 +4469,11 @@
    "capsicum"
   ],
   "description": "Grilled fish skewers with lemon, herbs and fish masala, a Mediterranean favourite.",
-  "description_bn": "লেবু, ভেষজ ও মাছের মশলায় গ্রিল করা মাছের শিক কাবাব, ভূমধ্যসাগরীয় প্রিয় খাবার।"
+  "description_bn": "লেবু, ভেষজ ও মাছের মশলায় গ্রিল করা মাছের শিক কাবাব, ভূমধ্যসাগরীয় প্রিয় খাবার।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "greece-fasolada",
@@ -4432,14 +4586,16 @@
    "parsley"
   ],
   "optional": [
-   "tejpata",
+   "bay-leaf",
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Greek Fasolada is a Soup dish from Greece.",
+  "description_bn": "গ্রিস ফাসোলাদা রেসিপি — Greece এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Greece"
+  ],
   "unified_from": "blog"
  },
  {
@@ -4552,7 +4708,11 @@
    "black-pepper"
   ],
   "description": "Greek chicken soup thickened with egg and lemon.",
-  "description_bn": "ডিম ও লেবু দিয়ে ঘন করা গ্রিক মুরগির স্যুপ।"
+  "description_bn": "ডিম ও লেবু দিয়ে ঘন করা গ্রিক মুরগির স্যুপ।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "greece-tzatziki",
@@ -4666,10 +4826,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Greek Tzatziki is a Salad & Sides dish from Greece.",
+  "description_bn": "গ্রিস জাজিকি রেসিপি — Greece এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Greece"
+  ],
   "unified_from": "blog"
  },
  {
@@ -4769,10 +4931,12 @@
    "cream"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Greek Greek Frappé is a Drinks dish from Greece.",
+  "description_bn": "গ্রিস গ্রিক ফ্র্যাপে রেসিপি — Greece এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Greece"
+  ],
   "unified_from": "blog"
  },
  {
@@ -4830,7 +4994,7 @@
    "শুরু থেকে শেষ পর্যন্ত পুরো রেসিপিটি একবার পড়ুন, তারপর সব উপকরণ মেপে ছোট বাটিতে চুলার পাশে সাজিয়ে রাখুন৤ এতে পরে গরম কড়াইয়ের সামনে তাড়াহুড়ো করতে হবে না৤",
    "সাবান দিয়ে হাত ধুয়ে নিন৤ উপকরণের তালিকা অনুযায়ী সবজি ছুলে, ধুয়ে, কেটে নিন৤ কাঁচা মাংস বা মাছের জন্য আলাদা কাটার বোর্ড ব্যবহার করুন, আর কাঁচা মাংস বা মাছ ধরার পর হাত ও ছুরি আবার ধুয়ে নিন৤",
    "প্রয়োজনীয় কড়াই বা হাঁড়ি, কাঠের চামচ, ধারালো ছুরি, কাটার বোর্ড ও পরিবেশনের প্লেট সাজিয়ে রাখুন৤ পাশে একটি পরিষ্কার তোয়ালে রাখুন, আর ভাজাভাজির কাজ হলে তেল ছিটকালে ঢাকনা দেওয়ার জন্য ঢাকনাটি হাতের কাছে রাখুন৤",
-   "ওভেন 180°C (350°F)-এ অন্তত 10 মিনিট আগে থেকে গরম করুন৤ ওভেন পুরোপুরি গরম না হলে খাবার সমানভাবে রান্না হবে না, তাই এই ধাপে তাড়াহুড়ো করবেন না৤ বেকিং পাত্রে মাখন বা তেল হালকা করে মাখিয়ে নিন৤",
+   "ওভেন 180°সে (350°ফা)-এ অন্তত 10 মিনিট আগে থেকে গরম করুন৤ ওভেন পুরোপুরি গরম না হলে খাবার সমানভাবে রান্না হবে না, তাই এই ধাপে তাড়াহুড়ো করবেন না৤ বেকিং পাত্রে মাখন বা তেল হালকা করে মাখিয়ে নিন৤",
    "কড়াইয়ে একটু তেল বা মাখন মাঝারি আঁচে গরম করে macaroni 5 থেকে 6 মিনিট রান্না করুন, যতক্ষণ না সবদিকের রং বদলে সুগন্ধ ছড়ায়৤ সবজি ব্যবহার করলে এখনই দিয়ে আরও 5 মিনিট রান্না করুন, যতক্ষণ না সামান্য নরম হয়৤",
    "লবণ ও গোলমরিচ দিয়ে মসলা দিন, তারপর মিশ্রণটি তেল মাখানো বেকিং পাত্রে ঢেলে সমান করে ছড়িয়ে দিন৤ উপরে মাখানো আলু, ডিম বা চিজের আস্তরণ থাকলে তা মসৃণ করে বিছিয়ে কাঁটাচামচ দিয়ে হালকা নকশা করুন৤",
    "ধীরে বেক করতে হলে পাত্রটি আলগাভাবে ফয়েল দিয়ে ঢেকে দিন, আর মচমচে উপর চাইলে খোলা রাখুন৤ গরম ওভেনের মাঝের তাকে রেখে 30 থেকে 40 মিনিট বেক করুন৤",
@@ -4887,10 +5051,12 @@
    "lobon-chikon",
    "cooking-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Greek Pastitsio is a Noodles & Pasta dish from Greece.",
+  "description_bn": "গ্রিস পাস্টিৎসিও রেসিপি — Greece এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Greece"
+  ],
   "unified_from": "blog"
  },
  {
@@ -4953,7 +5119,7 @@
    "সবজির উপর ড্রেসিং ঢেলে দুটি চামচ দিয়ে খুব হালকাভাবে নাড়ুন, শুধু যাতে সবকিছু লেপ্টে যায়৤ জোরে নাড়া একটি সাধারণ ভুল — এতে টমেটো চাপা পড়ে সালাদ পানসে হয়ে যায়৤",
    "উপরে ফেটা পনির গুঁড়ো করে দিন, শেষে একটু জলপাই তেল ও এক চিমটি গোলমরিচ ছিটিয়ে দিন৤ 10 মিনিটের মধ্যে পরিবেশন করুন, নইলে লবণ টমেটো থেকে পানি বের করে সালাদ নরম করে ফেলবে৤",
    "এক চামচ নিয়ে চেখে দেখুন, প্রয়োজন হলে এক চিমটি লবণ বা একটু লেবুর রস দিন৤ মনে রাখবেন, লবণ পরে বাড়ানো যায়, কিন্তু বেশি হয়ে গেলে কমানো যায় না, তাই অল্প অল্প করে দিন৤",
-   "Greek Salad রেসিপিতে বলা ভাবে পরিবেশন করুন, সঙ্গের খাবারের সাথে৤ পরিবেশনের মুহূর্ত পর্যন্ত ঠান্ডা রাখুন, এবং ঘরের তাপমাত্রায় বেশিক্ষণ ফেলে রাখবেন না৤",
+   "Greek সালাদ রেসিপিতে বলা ভাবে পরিবেশন করুন, সঙ্গের খাবারের সাথে৤ পরিবেশনের মুহূর্ত পর্যন্ত ঠান্ডা রাখুন, এবং ঘরের তাপমাত্রায় বেশিক্ষণ ফেলে রাখবেন না৤",
    "বেঁচে যাওয়া খাবার 2 ঘণ্টার বেশি বাইরে রাখবেন না; ঢাকনা দেওয়া পাত্রে ফ্রিজে রেখে 2 দিনের মধ্যে খেয়ে ফেলুন৤ বাটি ও বোর্ড তাজা থাকতেই ধুয়ে ফেলুন — তখন ধোয়া অনেক সহজ৤"
   ],
   "photos": [
@@ -5001,10 +5167,12 @@
   "optional": [
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Greek Salad is a Salad & Sides dish from Greece.",
+  "description_bn": "গ্রিস গ্রিক সালাদ (হোরিয়াটিকি) রেসিপি — Greece এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Greece"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5057,10 +5225,10 @@
    "Serve hot with salad, bread or rice and lemon wedges. Safety note: never put cooked meat back on the plate that held raw meat, and wash your hands and tongs well. Leftovers keep 2 days in the fridge."
   ],
   "steps_bn": [
-   "Chicken Souvlaki রান্নার জন্য সব উপকরণ সাজিয়ে নিন, সাথে মেরিনেট করার বাটি, গ্রিল প্যান বা বারবিকিউ, চিমটা ও প্লেট রাখুন৤",
-   "chicken ঠান্ডা পানিতে ধুয়ে পরিষ্কার কাপড়ে পুরো মুছে শুকিয়ে নিন ও সমান টুকরো করুন যাতে একসাথে সেদ্ধ হয়৤",
+   "মুরগি Souvlaki রান্নার জন্য সব উপকরণ সাজিয়ে নিন, সাথে মেরিনেট করার বাটি, গ্রিল প্যান বা বারবিকিউ, চিমটা ও প্লেট রাখুন৤",
+   "মুরগি ঠান্ডা পানিতে ধুয়ে পরিষ্কার কাপড়ে পুরো মুছে শুকিয়ে নিন ও সমান টুকরো করুন যাতে একসাথে সেদ্ধ হয়৤",
    "বাটিতে মেরিনেড বানান: উপকরণের তালিকার মেরিনেড উপকরণ (সয়া সস, মধু, লেবুর রস, দই বা তেল, যেটা রেসিপিতে আছে) আদা, রসুন ও মসলার সাথে মিশিয়ে মসৃণ করুন, স্বাদ দেখুন; টক, লবণাক্ত ও মসলাদার হওয়া চাই৤",
-   "chicken (500 g) এর গায়ে মেরিনেড ভালো করে মাখিয়ে বাটি ঢেকে ফ্রিজে কমপক্ষে ৩০ মিনিট, সময় থাকলে ২ ঘণ্টা রাখুন যাতে স্বাদ ঢুকে যায়৤",
+   "মুরগি (500 গ্রাম) এর গায়ে মেরিনেড ভালো করে মাখিয়ে বাটি ঢেকে ফ্রিজে কমপক্ষে ৩০ মিনিট, সময় থাকলে ২ ঘণ্টা রাখুন যাতে স্বাদ ঢুকে যায়৤",
    "রান্নার ১৫ মিনিট আগে ফ্রিজ থেকে বের করুন যাতে বরফ-ঠান্ডা না থাকে, আর গ্রিল বা প্যানে হালকা তেল মাখিয়ে নিন৤",
    "গ্রিল বা প্যান মাঝারি-বেশি আঁচে ৩ মিনিট গরম করুন, এক ফোঁটা পানি দিলে ছ্যাঁক করে শুকিয়ে গেলেই বুঝবেন তৈরি; ঠান্ডা প্যানে মাংস সেঁকা না হয়ে ভাপে সেদ্ধ হয়ে যাবে৤",
    "টুকরোগুলো ফাঁক রেখে গ্রিলে দিন ও ৫ থেকে ৬ মিনিট না নাড়িয়ে রান্না করুন, যতক্ষণ না গাঢ় দাগ পড়ে ও ধার সেদ্ধ দেখায়৤",
@@ -5116,10 +5284,12 @@
   "optional": [
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Greek Chicken Souvlaki is a BBQ & Grill dish from Greece.",
+  "description_bn": "গ্রিস চিকেন সুভলাকি রেসিপি — Greece এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Greece"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5176,9 +5346,9 @@
   "steps_bn": [
    "Spanakopita বানানোর জন্য সব উপকরণ সাজিয়ে নিন, সাথে বেকিং ডিশ বা ট্রে, ভাজার প্যান, কাটিং বোর্ড ও ওভেন রাখুন৤",
    "ওভেন ২০০ ডিগ্রি সেলসিয়াসে (৪০০ ফারেনহাইট) ১০ মিনিট আগে থেকে গরম করুন, যাতে পদ দেওয়ার আগে পুরো গরম হয়; ঠান্ডা ওভেনে নিচটা ভেজা হয়ে যাবে৤",
-   "spinach প্রস্তুত করুন: মাংস, মাছ বা সবজি হলে ঠান্ডা পানিতে ধুয়ে সমান টুকরো করে মুছে শুকিয়ে নিন, যাতে ভাপে সেদ্ধ না হয়ে বাদামি হয়৤",
+   "পালং শাক প্রস্তুত করুন: মাংস, মাছ বা সবজি হলে ঠান্ডা পানিতে ধুয়ে সমান টুকরো করে মুছে শুকিয়ে নিন, যাতে ভাপে সেদ্ধ না হয়ে বাদামি হয়৤",
    "প্যানে ২ টেবিল চামচ তেল মাঝারি আঁচে গরম করে পেঁয়াজ ৫ মিনিট ভাজুন যতক্ষণ না নরম ও সোনালি হয়, তারপর রসুন দিয়ে ১ মিনিট নাড়ুন৤",
-   "spinach (200 g, washed) ও টমেটো দিয়ে ৮ থেকে ১০ মিনিট নাড়তে নাড়তে রান্না করুন, যতক্ষণ না মিশ্রণ ঘন হয়, spinach পুরো সেদ্ধ হয় ও সস চামচে লেগে থাকে৤",
+   "পালং শাক (200 গ্রাম, ধোয়া) ও টমেটো দিয়ে ৮ থেকে ১০ মিনিট নাড়তে নাড়তে রান্না করুন, যতক্ষণ না মিশ্রণ ঘন হয়, পালং শাক পুরো সেদ্ধ হয় ও সস চামচে লেগে থাকে৤",
    "লবণ ও মসলা দিয়ে স্বাদ দেখে ঠিক করুন, তারপর প্যান আঁচ থেকে নামান৤",
    "বেকিং ডিশে হালকা তেল মাখিয়ে প্রথম স্তর সমান করে বিছান, তারপর পরের স্তর দিন; সব শেষ না হওয়া পর্যন্ত চালিয়ে যান, উপরে পনির বা সসের স্তর দিয়ে শেষ করুন৤",
    "চামচের পেছন দিয়ে স্তরগুলো হালকা চেপে দিন যাতে ভেতরে বড় ফাঁকা জায়গা না থাকে, নইলে কাটার সময় ভেঙে যাবে৤",
@@ -5221,7 +5391,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "palak",
+   "spinach",
    "feta",
    "moida",
    "dim",
@@ -5234,10 +5404,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Greek Spanakopita is a Snacks & Street Food dish from Greece.",
+  "description_bn": "গ্রিস স্পানাকোপিটা রেসিপি — Greece এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Greece"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5298,7 +5470,7 @@
    "ওভেন ২০০ ডিগ্রি সেলসিয়াসে (৪০০ ফারেনহাইট) ১০ মিনিট আগে থেকে গরম করুন, যাতে পদ দেওয়ার আগে পুরো গরম হয়; ঠান্ডা ওভেনে নিচটা ভেজা হয়ে যাবে৤",
    "brinjal প্রস্তুত করুন: মাংস, মাছ বা সবজি হলে ঠান্ডা পানিতে ধুয়ে সমান টুকরো করে মুছে শুকিয়ে নিন, যাতে ভাপে সেদ্ধ না হয়ে বাদামি হয়৤",
    "প্যানে ২ টেবিল চামচ তেল মাঝারি আঁচে গরম করে পেঁয়াজ ৫ মিনিট ভাজুন যতক্ষণ না নরম ও সোনালি হয়, তারপর রসুন দিয়ে ১ মিনিট নাড়ুন৤",
-   "brinjal (300 g, cubed) ও টমেটো দিয়ে ৮ থেকে ১০ মিনিট নাড়তে নাড়তে রান্না করুন, যতক্ষণ না মিশ্রণ ঘন হয়, brinjal পুরো সেদ্ধ হয় ও সস চামচে লেগে থাকে৤",
+   "brinjal (300 গ্রাম, cubed) ও টমেটো দিয়ে ৮ থেকে ১০ মিনিট নাড়তে নাড়তে রান্না করুন, যতক্ষণ না মিশ্রণ ঘন হয়, brinjal পুরো সেদ্ধ হয় ও সস চামচে লেগে থাকে৤",
    "লবণ ও মসলা দিয়ে স্বাদ দেখে ঠিক করুন, তারপর প্যান আঁচ থেকে নামান৤",
    "বেকিং ডিশে হালকা তেল মাখিয়ে প্রথম স্তর সমান করে বিছান, তারপর পরের স্তর দিন; সব শেষ না হওয়া পর্যন্ত চালিয়ে যান, উপরে পনির বা সসের স্তর দিয়ে শেষ করুন৤",
    "চামচের পেছন দিয়ে স্তরগুলো হালকা চেপে দিন যাতে ভেতরে বড় ফাঁকা জায়গা না থাকে, নইলে কাটার সময় ভেঙে যাবে৤",
@@ -5355,10 +5527,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Greek Moussaka is a Meat & Chicken dish from Greece.",
+  "description_bn": "গ্রিস মুসাকা (হালাল গরু) রেসিপি — Greece এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Greece"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5470,10 +5644,12 @@
   "optional": [
    "pitta-breads"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Greek Lamb Souvlaki is a BBQ & Grill dish from Greece.",
+  "description_bn": "গ্রিক ল্যাম্ব সোভলাকি রেসিপি — Greece এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Greece"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5581,10 +5757,12 @@
    "pita"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Greek Chicken Souvlaki is a BBQ & Grill dish from Greece.",
+  "description_bn": "গ্রিক চিকেন সৌভলাকি রেসিপি — Greece এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Greece"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5705,10 +5883,12 @@
    "black-pepper",
    "capers"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Greek Horiatiki Salad is a Salad & Sides dish from Greece.",
+  "description_bn": "গ্রিক হরিয়াটিকি সালাদ রেসিপি — Greece এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Greece"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5829,10 +6009,12 @@
    "parsley",
    "crusty-bread"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Greek Strapatsada is a Breakfast dish from Greece.",
+  "description_bn": "গ্রিক স্ট্রাপাৎসাদা রেসিপি — Greece এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Greece"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5953,10 +6135,12 @@
    "strip-of-lemon-peel",
    "cinnamon-stick"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Greek Baklava is a Desserts & Sweets dish from Greece.",
+  "description_bn": "গ্রিক বাকলাভা রেসিপি — Greece এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Greece"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6064,7 +6248,11 @@
    "cream"
   ],
   "description": "Greece's frothy iced instant coffee, shaken thick with sugar and ice.",
-  "description_bn": "গ্রিসের ফেনাযুক্ত ঠান্ডা ইনস্ট্যান্ট কফি, চিনি ও বরফ দিয়ে ঝাঁকিয়ে বানানো হয়।"
+  "description_bn": "গ্রিসের ফেনাযুক্ত ঠান্ডা ইনস্ট্যান্ট কফি, চিনি ও বরফ দিয়ে ঝাঁকিয়ে বানানো হয়।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "greek-psari-plaki",
@@ -6181,10 +6369,12 @@
    "lobon-chikon",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Greek Psari Plaki is a Fish & Seafood dish from Greece.",
+  "description_bn": "গ্রিক সারি প্লাকি রেসিপি — Greece এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Greece"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6296,10 +6486,12 @@
   "optional": [
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Greek Beetroot Salad is a Salad & Sides dish from Greece.",
+  "description_bn": "গ্রিক বিটরুট সালাদ রেসিপি — Greece এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Greece"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6409,7 +6601,7 @@
   "core": [
    "octopus",
    "piyaj",
-   "tejpata",
+   "bay-leaf",
    "black-pepper",
    "lemon",
    "olive-oil",
@@ -6423,10 +6615,12 @@
    "parsley",
    "lemon-wedges"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Greek Grilled Octopus is a Fish & Seafood dish from Greece.",
+  "description_bn": "গ্রিক গ্রিলড অক্টোপাস রেসিপি — Greece এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Greece"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6500,30 +6694,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 4908,
-   "protein": 396,
-   "carbs": 264,
-   "fat": 240,
-   "fiber_g": 34.7,
-   "sugar_g": 42.9,
-   "sodium_mg": 5588,
-   "saturated_fat_g": 140.9,
-   "vitamin_a_mcg": 772.1,
-   "vitamin_c_mg": 131.5,
-   "vitamin_d_mcg": 10.1,
-   "vitamin_e_mg": 18.0,
-   "vitamin_k_mcg": 477.8,
-   "vitamin_b1_mg": 3.9,
-   "vitamin_b6_mg": 9.3,
-   "vitamin_b12_mcg": 116.9,
-   "folate_mcg": 769.8,
-   "iron_mg": 63.6,
-   "calcium_mg": 1433.1,
-   "potassium_mg": 10500.3,
-   "magnesium_mg": 873.6,
-   "zinc_mg": 125.4
+   "kcal": 3187.8,
+   "protein": 212.6,
+   "carbs": 287.6,
+   "fat": 128.0,
+   "fiber_g": 22.5,
+   "sugar_g": 27.9,
+   "sodium_mg": 3629,
+   "saturated_fat_g": 48.0,
+   "vitamin_a_mcg": 501.5,
+   "vitamin_c_mg": 85.4,
+   "vitamin_d_mcg": 6.6,
+   "vitamin_e_mg": 11.7,
+   "vitamin_k_mcg": 310.3,
+   "vitamin_b1_mg": 2.5,
+   "vitamin_b6_mg": 6.1,
+   "vitamin_b12_mcg": 75.9,
+   "folate_mcg": 500.0,
+   "iron_mg": 41.3,
+   "calcium_mg": 930.8,
+   "potassium_mg": 6820.0,
+   "magnesium_mg": 567.4,
+   "zinc_mg": 81.4
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "orzo-pasta",
@@ -6540,10 +6734,12 @@
    "parmesan-cheese",
    "olive-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Greek Youvetsi is a Noodles & Pasta dish from Greece.",
+  "description_bn": "গ্রিক ইউভেৎসি রেসিপি — Greece এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Greece"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6659,10 +6855,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Greek Avgolemono Soup is a Soup dish from Greece.",
+  "description_bn": "গ্রিক আভগোলেমোনো স্যুপ রেসিপি — Greece এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Greece"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6772,10 +6970,12 @@
   "optional": [
    "lemon-wedges"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Grilled Sea Bass with Lemon is a Fish & Seafood dish from Greece.",
+  "description_bn": "লেবু দিয়ে গ্রিল করা সি বাস রেসিপি — Greece এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Greece"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6898,12 +7098,14 @@
    "tzatziki",
    "lemon-wedges"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Souvlaki is a BBQ & Grill dish from Greece.",
+  "description_bn": "সোভলাকি রেসিপি — Greece এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [
    "Wooden skewers, soaked in water"
   ],
-  "cuisines": [],
+  "cuisines": [
+   "Greece"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7021,10 +7223,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Greek Village Salad is a Salad & Sides dish from Greece.",
+  "description_bn": "গ্রিক ভিলেজ সালাদ রেসিপি — Greece এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Greece"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7139,7 +7343,11 @@
    "bay-leaf"
   ],
   "description": "Greek white bean soup with vegetables and olive oil, often called the national dish.",
-  "description_bn": "সবজি ও জলপাই তেল দিয়ে গ্রিক সাদা শিমের স্যুপ, প্রায়ই জাতীয় খাবার বলা হয়।"
+  "description_bn": "সবজি ও জলপাই তেল দিয়ে গ্রিক সাদা শিমের স্যুপ, প্রায়ই জাতীয় খাবার বলা হয়।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pastitsio",
@@ -7259,7 +7467,11 @@
    "nutmeg"
   ],
   "description": "Baked pasta with spiced beef and a creamy white sauce — Greece's comfort dish.",
-  "description_bn": "মশলাদার গরুর মাংস ও ক্রিমি সাদা সস দিয়ে বেক করা পাস্তা — গ্রিসের আরামের খাবার।"
+  "description_bn": "মশলাদার গরুর মাংস ও ক্রিমি সাদা সস দিয়ে বেক করা পাস্তা — গ্রিসের আরামের খাবার।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dolmades",
@@ -7372,7 +7584,11 @@
    "pudina"
   ],
   "description": "Greek vine leaves stuffed with rice and herbs, served with lemon.",
-  "description_bn": "গ্রিক আঙুর পাতায় ভরা ভাত ও ভেষজ, লেবু দিয়ে।"
+  "description_bn": "গ্রিক আঙুর পাতায় ভরা ভাত ও ভেষজ, লেবু দিয়ে।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "spanakopita",
@@ -7473,7 +7689,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "palak",
+   "spinach",
    "feta",
    "moida",
    "dim",
@@ -7484,7 +7700,11 @@
    "butter"
   ],
   "description": "Crisp pastry filled with spinach and feta cheese.",
-  "description_bn": "মচমচে পেস্ট্রিতে পালং শাক ও ফেটা চিজ ভরা।"
+  "description_bn": "মচমচে পেস্ট্রিতে পালং শাক ও ফেটা চিজ ভরা।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "souvlaki",
@@ -7592,7 +7812,11 @@
    "cucumber"
   ],
   "description": "Lemon-marinated chicken grilled on skewers, served with pita and salad.",
-  "description_bn": "লেবুতে মেরিনেট করা মুরগি শিকে গেঁথে গ্রিল করা, পিটা ও সালাদের সাথে পরিবেশন করা হয়।"
+  "description_bn": "লেবুতে মেরিনেট করা মুরগি শিকে গেঁথে গ্রিল করা, পিটা ও সালাদের সাথে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tzatziki",
@@ -7699,7 +7923,11 @@
    "black-pepper"
   ],
   "description": "Cool yogurt and cucumber dip with garlic, lemon and dill.",
-  "description_bn": "দই ও শসার ঠান্ডা ডিপ, রসুন, লেবু ও ডিল দিয়ে।"
+  "description_bn": "দই ও শসার ঠান্ডা ডিপ, রসুন, লেবু ও ডিল দিয়ে।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "greek-salad",
@@ -7812,7 +8040,11 @@
    "lemon"
   ],
   "description": "Tomato, cucumber and feta with olives and olive oil — Greece's classic salad.",
-  "description_bn": "টমেটো, শসা ও ফেটা জলপাই ও জলপাই তেল দিয়ে — গ্রিসের আসল সালাদ।"
+  "description_bn": "টমেটো, শসা ও ফেটা জলপাই ও জলপাই তেল দিয়ে — গ্রিসের আসল সালাদ।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "moussaka",
@@ -7933,6 +8165,10 @@
    "dim"
   ],
   "description": "Layers of aubergine and spiced beef under a creamy white sauce — halal beef version.",
-  "description_bn": "বেগুন ও মশলাদার গরুর মাংসের স্তর, ক্রিমি সাদা সসের নিচে — হালাল গরুর সংস্করণ।"
+  "description_bn": "বেগুন ও মশলাদার গরুর মাংসের স্তর, ক্রিমি সাদা সসের নিচে — হালাল গরুর সংস্করণ।",
+  "cuisines": [
+   "Greece"
+  ],
+  "unified_from": "both"
  }
 ]

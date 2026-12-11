@@ -10,14 +10,14 @@
  "game": {
   "total": 29240,
   "unique_ids": 29240,
-  "countries": 212
+  "countries": 205
  },
  "ingredients": {
-  "total": 4416,
+  "total": 3801,
   "original": 2238,
-  "added_from_recipes": 2178,
-  "added_nut_missing": 474,
-  "added_nameBn_missing": 2178,
+  "added_from_recipes": 1570,
+  "added_nut_missing": 0,
+  "added_nameBn_missing": 1570,
   "drawers": [
    "beans",
    "chal",
@@ -54,7 +54,7 @@
   "derivation": "game-only nutrition: sum over core+optional ingredients of nut-per-100g x def grams, nutrition_estimated=true. Blog nutrition kept original. Rows without source data are listed in unification.nutrition.without (see why). icelandic-malt-og-appelsin estimated 2026-12-11 from standard drink values (see unification.nutrition.why)."
  },
  "menu": {
-  "items": 235
+  "items": 285
  },
  "unification": {
   "date": "2026-12-10",
@@ -77,11 +77,11 @@
   "game_to_blog": 9067,
   "blog_to_game": 3266,
   "game_to_blog_method": "ingredients_en/bn = real ingredient names from game core+optional ids; steps left empty with steps_status=not_written (no steps invented); category=Mixed (cuisine->category mapping rejected: best agreement 21%; title-keyword guessing rejected: 77% correct on 28% coverage); nutrition already derived (est.) for all 9,067; servings 4 (game default).",
-  "blog_to_game_method": "core = first 8 ingredient ids matched from blog ingredients_en against the EXPANDED ingredient list (2,238 original + 2178 added from recipes = 4416); optional = remaining matched ids; unmatched strings kept verbatim in unmatched_ingredients (69 left: only non-food items like bamboo skewers and stopword fragments, never real food); cuisines=[] (category->cuisine mapping rejected: best agreement <25%); nutrition = original blog values, never re-estimated.",
+  "blog_to_game_method": "core = first 8 ingredient ids matched from blog ingredients_en against the EXPANDED ingredient list (2,238 original + 2178 added from recipes = 4416 at build time; 2026-12-11 data fix dropped 618 unused ingredients and added 3, leaving 3801, of which 1570 added-from-recipes remain); optional = remaining matched ids; unmatched strings kept verbatim in unmatched_ingredients (47 left as of 2026-12-11 — the old '69, only non-food' claim was wrong: some are real food like rice flour, mixed seafood and leafy greens); cuisines=[] (category->cuisine mapping rejected: best agreement <25%); nutrition = original blog values, never re-estimated.",
   "ingredient_match_rate": "99.8%",
   "ingredient_match": {
    "matched_strings": 33286,
-   "unmatched_strings": 69,
+   "unmatched_strings": 47,
    "core_size_distribution": {
     "2": 4,
     "3": 4,
@@ -135,5 +135,11 @@
    "noodle": 61
   },
   "not_written_remaining": 0
+ },
+ "data_fixes_2026_12_11": {
+  "countries": 205,
+  "ingredients": 3801,
+  "ingredient_changes": "618 unused ingredients dropped (never used by any dish), 3 added; added-from-recipes ingredients still present: 1570 (all still missing Bangla names — none invented); every ingredient now has full nutrition (added_nut_missing 0 after the 2026-12-11 nutrition fill). Unmatched ingredient strings: 47 (was 69).",
+  "country_moves": "bosnia (22) -> bosnia-and-herzegovina; korea (33, all South Korean dishes) -> south-korea; 7 composite entries relabelled to first-named / best-fit real country: colombia-venezuela (1) -> colombia, pakistan-india (1) -> pakistan, indonesia-malaysia (1) -> indonesia, malaysia-singapore (1) -> malaysia, mozambique-south-africa (1) -> mozambique, middle-east-north-africa shakshuka (1) -> egypt, latin-america arroz con pollo (1) -> peru, latin-america empanadas (1) -> argentina. Dish count unchanged at 29,240 (merge/relabel, no deletions). Passport denominator is now the live index country count."
  }
 }

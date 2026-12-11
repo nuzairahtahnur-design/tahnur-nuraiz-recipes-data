@@ -23,14 +23,14 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
-   "ঘি - ৪ টেবিল চামচ (60 g)",
-   "তিল - ২ চা চামচ (10 g)",
-   "সরিষার তেল - ৪ টেবিল চামচ (60 g)",
-   "নারকেল - 300 g",
-   "চিনি - ২ টেবিল চামচ (30 g)",
+   "ময়দা - 300 গ্রাম",
+   "ঘি - ৪ টেবিল চামচ (60 গ্রাম)",
+   "তিল - ২ চা চামচ (10 গ্রাম)",
+   "সরিষার তেল - ৪ টেবিল চামচ (60 গ্রাম)",
+   "নারকেল - 300 গ্রাম",
+   "চিনি - ২ টেবিল চামচ (30 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Measure the flour into a large mixing bowl and make a well in the centre. Add the ghee and salt, then pour in warm water a little at a time while mixing with your hand.",
@@ -98,11 +98,13 @@
    "coconut",
    "sugar"
   ],
-  "optional": [
-   "coconut"
-  ],
+  "optional": [],
   "description": "Thin crisp layered roti, a Nepali tea-time bread.",
-  "description_bn": "পাতলা মুচমুচে স্তরযুক্ত রুটি, নেপালি চায়ের রুটি।"
+  "description_bn": "পাতলা মুচমুচে স্তরযুক্ত রুটি, নেপালি চায়ের রুটি।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lakhamari",
@@ -127,13 +129,13 @@
    "Cardamom - 1 teaspoon (5 g)"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
-   "ঘি - ৪ টেবিল চামচ (60 g)",
-   "তিল - ২ চা চামচ (10 g)",
-   "সরিষার তেল - ৪ টেবিল চামচ (60 g)",
-   "নারকেল - 300 g",
-   "চিনি - ২ টেবিল চামচ (30 g)",
-   "এলাচ - ১ চা চামচ (5 g)"
+   "ময়দা - 300 গ্রাম",
+   "ঘি - ৪ টেবিল চামচ (60 গ্রাম)",
+   "তিল - ২ চা চামচ (10 গ্রাম)",
+   "সরিষার তেল - ৪ টেবিল চামচ (60 গ্রাম)",
+   "নারকেল - 300 গ্রাম",
+   "চিনি - ২ টেবিল চামচ (30 গ্রাম)",
+   "এলাচ - ১ চা চামচ (5 গ্রাম)"
   ],
   "steps_en": [
    "Measure the flour and dry ingredients into a large bowl and mix well. Break up any lumps so the batter or dough is completely smooth.",
@@ -202,11 +204,13 @@
    "sugar",
    "elach"
   ],
-  "optional": [
-   "coconut"
-  ],
+  "optional": [],
   "description": "Crisp Newari sweet discs, a festival favourite.",
-  "description_bn": "মুচমুচে নেওয়ারি মিষ্টি চাকতি, উৎসবের প্রিয়।"
+  "description_bn": "মুচমুচে নেওয়ারি মিষ্টি চাকতি, উৎসবের প্রিয়।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pustakari",
@@ -234,16 +238,16 @@
    "Ghee - 3 tablespoons (45 g)"
   ],
   "ingredients_bn": [
-   "দুধ - 200 ml",
-   "খোয়া - 100 g",
-   "কাঠবাদাম - ৪ টেবিল চামচ (60 g)",
-   "পেস্তা বাদাম - ৪ টেবিল চামচ (60 g)",
-   "জাফরান - এক চিমটি (1 g)",
-   "গোলাপ জল - ২ চা চামচ (10 g)",
-   "চিনি - ১.৫ টেবিল চামচ (20 g)",
-   "এলাচ - ১ চা চামচ (5 g)",
-   "কিশমিশ - 40 g (ঐচ্ছিক)",
-   "ঘি - ৩ টেবিল চামচ (45 g)"
+   "দুধ - 200 মিলি",
+   "খোয়া - 100 গ্রাম",
+   "কাঠবাদাম - ৪ টেবিল চামচ (60 গ্রাম)",
+   "পেস্তা বাদাম - ৪ টেবিল চামচ (60 গ্রাম)",
+   "জাফরান - এক চিমটি (1 গ্রাম)",
+   "গোলাপ জল - ২ চা চামচ (10 গ্রাম)",
+   "চিনি - ১.৫ টেবিল চামচ (20 গ্রাম)",
+   "এলাচ - ১ চা চামচ (5 গ্রাম)",
+   "কিশমিশ - 40 গ্রাম (ঐচ্ছিক)",
+   "ঘি - ৩ টেবিল চামচ (45 গ্রাম)"
   ],
   "steps_en": [
    "Measure out all the ingredients before you start, and grease a plate or tray lightly with ghee so the finished sweet does not stick. Sweet-making moves fast once the pan is hot.",
@@ -317,7 +321,11 @@
    "kishmish"
   ],
   "description": "Soft milk sweet, a Nepali festive confection.",
-  "description_bn": "নরম দুধের মিষ্টি, নেপালি উৎসবের মিষ্টান্ন।"
+  "description_bn": "নরম দুধের মিষ্টি, নেপালি উৎসবের মিষ্টান্ন।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khajuri",
@@ -342,13 +350,13 @@
    "Cardamom - 1 teaspoon (5 g)"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
-   "ঘি - ৪ টেবিল চামচ (60 g)",
-   "তিল - ২ চা চামচ (10 g)",
-   "সরিষার তেল - ৪ টেবিল চামচ (60 g)",
-   "নারকেল - 300 g",
-   "চিনি - ২ টেবিল চামচ (30 g)",
-   "এলাচ - ১ চা চামচ (5 g)"
+   "ময়দা - 300 গ্রাম",
+   "ঘি - ৪ টেবিল চামচ (60 গ্রাম)",
+   "তিল - ২ চা চামচ (10 গ্রাম)",
+   "সরিষার তেল - ৪ টেবিল চামচ (60 গ্রাম)",
+   "নারকেল - 300 গ্রাম",
+   "চিনি - ২ টেবিল চামচ (30 গ্রাম)",
+   "এলাচ - ১ চা চামচ (5 গ্রাম)"
   ],
   "steps_en": [
    "Measure the flour and dry ingredients into a large bowl and mix well. Break up any lumps so the batter or dough is completely smooth.",
@@ -417,11 +425,13 @@
    "sugar",
    "elach"
   ],
-  "optional": [
-   "coconut"
-  ],
+  "optional": [],
   "description": "Oil-fried cookies made during Chhath, a Terai festival sweet.",
-  "description_bn": "ছটে বানানো তেলে ভাজা কুকি, তরাই উৎসবের মিষ্টি।"
+  "description_bn": "ছটে বানানো তেলে ভাজা কুকি, তরাই উৎসবের মিষ্টি।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "wachipa",
@@ -449,16 +459,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "লম্বা দানার সাদা চাল - 200 g",
-   "মুরগির রানের মাংস - 400 g",
-   "পেঁয়াজ - 265 g",
-   "আদার পেস্ট - 40 g",
-   "কাঁচা মরিচের পেস্ট - 40 g",
-   "সরিষার তেল - 55 g",
-   "হলুদ - ২ চা চামচ (10 g)",
-   "ধনে বীজ - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "লম্বা দানার সাদা চাল - 200 গ্রাম",
+   "মুরগির রানের মাংস - 400 গ্রাম",
+   "পেঁয়াজ - 265 গ্রাম",
+   "আদার পেস্ট - 40 গ্রাম",
+   "কাঁচা মরিচের পেস্ট - 40 গ্রাম",
+   "সরিষার তেল - 55 গ্রাম",
+   "হলুদ - ২ চা চামচ (10 গ্রাম)",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash the Chicken Thigh well under cold running water and drain it. Cut it into even pieces about 3 cm across so it cooks evenly in the soup.",
@@ -531,7 +541,11 @@
    "coriander-seeds"
   ],
   "description": "Chicken and rice porridge with bitter herbs, a Rai festival dish.",
-  "description_bn": "তেতো ভেষজ দিয়ে মুরগি ও চালের খিচুড়ি, রাই উৎসবের পদ।"
+  "description_bn": "তেতো ভেষজ দিয়ে মুরগি ও চালের খিচুড়ি, রাই উৎসবের পদ।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sapu-mhicha",
@@ -560,17 +574,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ছাগলের ভুঁড়ি - 500 g",
-   "পেঁয়াজ - 200 g",
-   "আদার পেস্ট - ২ টেবিল চামচ (30 g)",
-   "রসুনের পেস্ট - ২ টেবিল চামচ (30 g)",
-   "কাঁচা মরিচের পেস্ট - ২ টেবিল চামচ (30 g)",
-   "সরিষার তেল - 40 g",
+   "ছাগলের ভুঁড়ি - 500 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "আদার পেস্ট - ২ টেবিল চামচ (30 গ্রাম)",
+   "রসুনের পেস্ট - ২ টেবিল চামচ (30 গ্রাম)",
+   "কাঁচা মরিচের পেস্ট - ২ টেবিল চামচ (30 গ্রাম)",
+   "সরিষার তেল - 40 গ্রাম",
    "লেবু - ২টি লেবু",
-   "হলুদ - ২ চা চামচ (10 g)",
-   "ধনে বীজ - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "হলুদ - ২ চা চামচ (10 গ্রাম)",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the Goat Tripe under cold running water and pat it completely dry with a clean cloth. Cut it into thin strips about 3 cm across so it cooks fast and evenly. Wash your hands well after touching raw meat. Sapu Mhicha is stuffed tripe; clean the tripe very well and boil it until tender before stuffing and frying.",
@@ -643,7 +657,11 @@
    "coriander-seeds"
   ],
   "description": "Leaf tripe stuffed with bone marrow, a Newari feast delicacy.",
-  "description_bn": "হাড়ের মজ্জা ভরা পাতার ভুঁড়ি, নেওয়ারি ভোজের সুস্বাদু পদ।"
+  "description_bn": "হাড়ের মজ্জা ভরা পাতার ভুঁড়ি, নেওয়ারি ভোজের সুস্বাদু পদ।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gwaramari",
@@ -669,14 +687,14 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
-   "ঘি - ৪ টেবিল চামচ (60 g)",
-   "ইস্ট - ২ চা চামচ (10 g)",
-   "সরিষার তেল - ৪ টেবিল চামচ (60 g)",
-   "তিল - ২ চা চামচ (10 g)",
-   "চিনি - ২ টেবিল চামচ (30 g)",
+   "ময়দা - 300 গ্রাম",
+   "ঘি - ৪ টেবিল চামচ (60 গ্রাম)",
+   "ইস্ট - ২ চা চামচ (10 গ্রাম)",
+   "সরিষার তেল - ৪ টেবিল চামচ (60 গ্রাম)",
+   "তিল - ২ চা চামচ (10 গ্রাম)",
+   "চিনি - ২ টেবিল চামচ (30 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Measure the flour into a large mixing bowl and make a well in the centre. Add the ghee and salt, then pour in warm water a little at a time while mixing with your hand.",
@@ -744,11 +762,13 @@
    "sesame-seeds",
    "sugar"
   ],
-  "optional": [
-   "sesame-seeds"
-  ],
+  "optional": [],
   "description": "Round fried breads, a Newari breakfast favourite.",
-  "description_bn": "গোল ভাজা রুটি, নেওয়ারি নাশতার প্রিয়।"
+  "description_bn": "গোল ভাজা রুটি, নেওয়ারি নাশতার প্রিয়।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rildhuk",
@@ -776,16 +796,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "পেঁয়াজ - 265 g",
-   "আদার পেস্ট - 40 g",
-   "কাঁচা মরিচের পেস্ট - 40 g",
-   "সরিষার তেল - 55 g",
-   "ধনে বীজ - ২ চা চামচ (10 g)",
-   "আলু - 400 g",
-   "হলুদ - ২ চা চামচ (10 g)",
-   "টমেটো - 265 g (ঐচ্ছিক)",
+   "পেঁয়াজ - 265 গ্রাম",
+   "আদার পেস্ট - 40 গ্রাম",
+   "কাঁচা মরিচের পেস্ট - 40 গ্রাম",
+   "সরিষার তেল - 55 গ্রাম",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম)",
+   "আলু - 400 গ্রাম",
+   "হলুদ - ২ চা চামচ (10 গ্রাম)",
+   "টমেটো - 265 গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash the Potato well under cold running water and drain it. Cut it into even pieces about 3 cm across so it cooks evenly in the soup.",
@@ -858,7 +878,11 @@
    "tomato"
   ],
   "description": "Mashed and pounded potato soup, a Sherpa comfort dish.",
-  "description_bn": "মাখানো ও পিষে বানানো আলুর স্যুপ, শেরপা আরামের পদ।"
+  "description_bn": "মাখানো ও পিষে বানানো আলুর স্যুপ, শেরপা আরামের পদ।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rikikur",
@@ -885,14 +909,14 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "পেঁয়াজ - 265 g",
-   "আদার পেস্ট - 40 g",
-   "কাঁচা মরিচের পেস্ট - 40 g",
-   "সরিষার তেল - 55 g",
-   "ধনে বীজ - ২ চা চামচ (10 g)",
-   "আলু - 400 g",
-   "হলুদ - ২ চা চামচ (10 g)",
-   "টমেটো - 265 g (ঐচ্ছিক)",
+   "পেঁয়াজ - 265 গ্রাম",
+   "আদার পেস্ট - 40 গ্রাম",
+   "কাঁচা মরিচের পেস্ট - 40 গ্রাম",
+   "সরিষার তেল - 55 গ্রাম",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম)",
+   "আলু - 400 গ্রাম",
+   "হলুদ - ২ চা চামচ (10 গ্রাম)",
+   "টমেটো - 265 গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -966,7 +990,11 @@
    "tomato"
   ],
   "description": "Sherpa potato pancakes, crisp and golden, a Himalayan snack.",
-  "description_bn": "শেরপা আলুর প্যানকেক, মুচমুচে ও সোনালি, হিমালয়ের স্ন্যাক।"
+  "description_bn": "শেরপা আলুর প্যানকেক, মুচমুচে ও সোনালি, হিমালয়ের স্ন্যাক।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dhikri",
@@ -992,14 +1020,14 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "লম্বা দানার সাদা চাল - 200 g",
-   "ঘি - 40 g",
-   "সরিষার তেল - 40 g",
-   "নারকেল - 200 g",
-   "দুধ - 200 ml",
-   "চালের গুঁড়া - 300 g",
+   "লম্বা দানার সাদা চাল - 200 গ্রাম",
+   "ঘি - 40 গ্রাম",
+   "সরিষার তেল - 40 গ্রাম",
+   "নারকেল - 200 গ্রাম",
+   "দুধ - 200 মিলি",
+   "চালের গুঁড়া - 300 গ্রাম",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Measure the Rice Flour into a large bowl and add the salt. Pour in warm water a little at a time while mixing, until you have a soft dough that holds together without sticking to your hands.",
@@ -1067,11 +1095,13 @@
    "milk",
    "chaler-gura"
   ],
-  "optional": [
-   "coconut"
-  ],
+  "optional": [],
   "description": "Steamed rice-flour sticks eaten with dal, a Tharu festival food.",
-  "description_bn": "ডালের সঙ্গে খাওয়া ভাপের চালের গুঁড়োর লাঠি, থারু উৎসবের খাবার।"
+  "description_bn": "ডালের সঙ্গে খাওয়া ভাপের চালের গুঁড়োর লাঠি, থারু উৎসবের খাবার।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bhakka",
@@ -1097,14 +1127,14 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "লম্বা দানার সাদা চাল - 200 g",
-   "ঘি - 40 g",
-   "সরিষার তেল - 40 g",
-   "নারকেল - 200 g",
-   "দুধ - 200 ml",
-   "চালের গুঁড়া - 300 g",
+   "লম্বা দানার সাদা চাল - 200 গ্রাম",
+   "ঘি - 40 গ্রাম",
+   "সরিষার তেল - 40 গ্রাম",
+   "নারকেল - 200 গ্রাম",
+   "দুধ - 200 মিলি",
+   "চালের গুঁড়া - 300 গ্রাম",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Measure the Rice Flour into a large bowl and add the salt. Pour in warm water a little at a time while mixing, until you have a soft dough that holds together without sticking to your hands.",
@@ -1172,11 +1202,13 @@
    "milk",
    "chaler-gura"
   ],
-  "optional": [
-   "coconut"
-  ],
+  "optional": [],
   "description": "Steamed rice-flour cakes, a Tharu breakfast staple.",
-  "description_bn": "ভাপের চালের গুঁড়োর কেক, থারু নাশতার প্রধান।"
+  "description_bn": "ভাপের চালের গুঁড়োর কেক, থারু নাশতার প্রধান।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bagiya",
@@ -1203,15 +1235,15 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "লম্বা দানার সাদা চাল - 200 g",
-   "পেঁয়াজ - 200 g",
-   "আদার পেস্ট - ২ টেবিল চামচ (30 g)",
-   "কাঁচা মরিচের পেস্ট - ২ টেবিল চামচ (30 g)",
-   "সরিষার তেল - 40 g",
-   "চালের গুঁড়া - 300 g",
-   "ধনে বীজ - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "লম্বা দানার সাদা চাল - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "আদার পেস্ট - ২ টেবিল চামচ (30 গ্রাম)",
+   "কাঁচা মরিচের পেস্ট - ২ টেবিল চামচ (30 গ্রাম)",
+   "সরিষার তেল - 40 গ্রাম",
+   "চালের গুঁড়া - 300 গ্রাম",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Measure the Rice Flour into a large bowl and add the salt. Pour in warm water a little at a time while mixing, until you have a soft dough that holds together without sticking to your hands.",
@@ -1283,7 +1315,11 @@
    "coriander-seeds"
   ],
   "description": "Rice-flour dumplings with savoury or sweet fillings, a Tharu festival dish.",
-  "description_bn": "নোনতা বা মিষ্টি পুর ভরা চালের গুঁড়োর ডাম্পলিং, থারু উৎসবের পদ।"
+  "description_bn": "নোনতা বা মিষ্টি পুর ভরা চালের গুঁড়োর ডাম্পলিং, থারু উৎসবের পদ।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "taas",
@@ -1314,19 +1350,19 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "খাসির মাংস - 500 g",
-   "পেঁয়াজ - 335 g",
-   "আদার পেস্ট - ৩ টেবিল চামচ (45 g)",
-   "রসুনের পেস্ট - ৩ টেবিল চামচ (45 g)",
-   "কাঁচা মরিচের পেস্ট - ৩ টেবিল চামচ (45 g)",
-   "ঘি - ৪ টেবিল চামচ (60 g)",
-   "টমেটো - 335 g",
-   "গরম মশলা - ২ চা চামচ (10 g)",
-   "হলুদ - ২ চা চামচ (10 g)",
-   "ধনে বীজ - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "খাসির মাংস - 500 গ্রাম",
+   "পেঁয়াজ - 335 গ্রাম",
+   "আদার পেস্ট - ৩ টেবিল চামচ (45 গ্রাম)",
+   "রসুনের পেস্ট - ৩ টেবিল চামচ (45 গ্রাম)",
+   "কাঁচা মরিচের পেস্ট - ৩ টেবিল চামচ (45 গ্রাম)",
+   "ঘি - ৪ টেবিল চামচ (60 গ্রাম)",
+   "টমেটো - 335 গ্রাম",
+   "গরম মশলা - ২ চা চামচ (10 গ্রাম)",
+   "হলুদ - ২ চা চামচ (10 গ্রাম)",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "লেবু - ২টি লেবু (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the Mutton under cold running water and pat it completely dry with a clean cloth. Cut it into thin, even slices or bite-size pieces about 3 cm across so it cooks fast and evenly. Wash your hands well after touching raw meat.",
@@ -1402,7 +1438,11 @@
    "lemon"
   ],
   "description": "Spicy fried meat cubes, a Nepali snack favourite.",
-  "description_bn": "ঝাল ভাজা মাংসের টুকরো, নেপালি স্ন্যাকের প্রিয়।"
+  "description_bn": "ঝাল ভাজা মাংসের টুকরো, নেপালি স্ন্যাকের প্রিয়।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kothey-momo",
@@ -1433,19 +1473,19 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ময়দা - 265 g",
-   "মুরগির রানের মাংস - 400 g",
-   "পেঁয়াজ - 265 g",
-   "আদার পেস্ট - 40 g",
-   "রসুনের পেস্ট - 40 g",
-   "কাঁচা মরিচের পেস্ট - 40 g",
-   "সরিষার তেল - 55 g",
-   "জিরা - ২ চা চামচ (10 g)",
-   "হলুদ - ২ চা চামচ (10 g)",
-   "ধনে বীজ - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "ময়দা - 265 গ্রাম",
+   "মুরগির রানের মাংস - 400 গ্রাম",
+   "পেঁয়াজ - 265 গ্রাম",
+   "আদার পেস্ট - 40 গ্রাম",
+   "রসুনের পেস্ট - 40 গ্রাম",
+   "কাঁচা মরিচের পেস্ট - 40 গ্রাম",
+   "সরিষার তেল - 55 গ্রাম",
+   "জিরা - ২ চা চামচ (10 গ্রাম)",
+   "হলুদ - ২ চা চামচ (10 গ্রাম)",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "লেবু - ২টি লেবু (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Measure the flour into a large bowl, add salt, and pour in warm water a little at a time while mixing. Knead for 8 minutes until the dough is smooth and firm, then cover with a damp cloth and rest for 30 minutes.",
@@ -1521,7 +1561,11 @@
    "lemon"
   ],
   "description": "Pan-fried momos with crisp golden edges, served with spicy achar.",
-  "description_bn": "তাওয়ায় ভাজা মুচমুচে সোনালি মোমো, ঝাল আচারের সঙ্গে।"
+  "description_bn": "তাওয়ায় ভাজা মুচমুচে সোনালি মোমো, ঝাল আচারের সঙ্গে।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "c-momo",
@@ -1552,19 +1596,19 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ময়দা - 265 g",
-   "মুরগির রানের মাংস - 400 g",
-   "পেঁয়াজ - 265 g",
-   "আদার পেস্ট - 40 g",
-   "রসুনের পেস্ট - 40 g",
-   "কাঁচা মরিচের পেস্ট - 40 g",
-   "টমেটো - 265 g",
-   "সরিষার তেল - 55 g",
-   "জিরা - ২ চা চামচ (10 g)",
-   "ধনে বীজ - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "ময়দা - 265 গ্রাম",
+   "মুরগির রানের মাংস - 400 গ্রাম",
+   "পেঁয়াজ - 265 গ্রাম",
+   "আদার পেস্ট - 40 গ্রাম",
+   "রসুনের পেস্ট - 40 গ্রাম",
+   "কাঁচা মরিচের পেস্ট - 40 গ্রাম",
+   "টমেটো - 265 গ্রাম",
+   "সরিষার তেল - 55 গ্রাম",
+   "জিরা - ২ চা চামচ (10 গ্রাম)",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "লেবু - ২টি লেবু (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Measure the flour into a large bowl, add salt, and pour in warm water a little at a time while mixing. Knead for 8 minutes until the dough is smooth and firm, then cover with a damp cloth and rest for 30 minutes.",
@@ -1640,7 +1684,11 @@
    "lemon"
   ],
   "description": "Fried momos tossed in spicy chilli sauce, Kathmandu's youth favourite.",
-  "description_bn": "ঝাল মরিচের সসে মেশানো ভাজা মোমো, কাঠমান্ডুর তরুণদের প্রিয়।"
+  "description_bn": "ঝাল মরিচের সসে মেশানো ভাজা মোমো, কাঠমান্ডুর তরুণদের প্রিয়।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "thakali-khana",
@@ -1671,19 +1719,19 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "বাসমতি চাল - 300 g",
-   "আস্ত মুগ ডাল - 225 g",
-   "ঘি - ২ টেবিল চামচ (30 g)",
-   "পেঁয়াজ - 150 g",
-   "আদার পেস্ট - ১.৫ টেবিল চামচ (20 g)",
-   "কাঁচা মরিচের পেস্ট - ১.৫ টেবিল চামচ (20 g)",
-   "সরিষার তেল - ২ টেবিল চামচ (30 g)",
-   "বাকউইট - 300 g",
-   "হলুদ - ২ চা চামচ (10 g)",
-   "খাসির মাংস - 225 g (ঐচ্ছিক)",
+   "বাসমতি চাল - 300 গ্রাম",
+   "আস্ত মুগ ডাল - 225 গ্রাম",
+   "ঘি - ২ টেবিল চামচ (30 গ্রাম)",
+   "পেঁয়াজ - 150 গ্রাম",
+   "আদার পেস্ট - ১.৫ টেবিল চামচ (20 গ্রাম)",
+   "কাঁচা মরিচের পেস্ট - ১.৫ টেবিল চামচ (20 গ্রাম)",
+   "সরিষার তেল - ২ টেবিল চামচ (30 গ্রাম)",
+   "বাকউইট - 300 গ্রাম",
+   "হলুদ - ২ চা চামচ (10 গ্রাম)",
+   "খাসির মাংস - 225 গ্রাম (ঐচ্ছিক)",
    "লেবু - ২টি লেবু (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the rice in a large bowl under cold running water, swirling with your hand, and drain. Repeat 3 to 4 times until the water runs mostly clear, then soak the rice in fresh cold water for 30 minutes. Thakali Khana is a full Nepali set meal of rice, dal and buckwheat, served with pickles and yogurt on the side.",
@@ -1759,7 +1807,11 @@
    "lemon"
   ],
   "description": "Thakali set meal of rice, dal, meat and achar, Mustang's famous thali.",
-  "description_bn": "ভাত, ডাল, মাংস ও আচারের থাকালি থালি, মুস্তাংয়ের বিখ্যাত খাবার।"
+  "description_bn": "ভাত, ডাল, মাংস ও আচারের থাকালি থালি, মুস্তাংয়ের বিখ্যাত খাবার।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sikarni",
@@ -1788,17 +1840,17 @@
    "Ghee - 3 tablespoons (45 g)"
   ],
   "ingredients_bn": [
-   "দই - 200 g",
-   "দুধ - 200 ml",
-   "কাঠবাদাম - ৪ টেবিল চামচ (60 g)",
-   "পেস্তা বাদাম - ৪ টেবিল চামচ (60 g)",
-   "জাফরান - এক চিমটি (1 g)",
-   "গোলাপ জল - ২ চা চামচ (10 g)",
-   "চিনি - ১.৫ টেবিল চামচ (20 g)",
-   "এলাচ - ১ চা চামচ (5 g)",
-   "কিশমিশ - 40 g (ঐচ্ছিক)",
-   "কলা - 200 g (ঐচ্ছিক)",
-   "ঘি - ৩ টেবিল চামচ (45 g)"
+   "দই - 200 গ্রাম",
+   "দুধ - 200 মিলি",
+   "কাঠবাদাম - ৪ টেবিল চামচ (60 গ্রাম)",
+   "পেস্তা বাদাম - ৪ টেবিল চামচ (60 গ্রাম)",
+   "জাফরান - এক চিমটি (1 গ্রাম)",
+   "গোলাপ জল - ২ চা চামচ (10 গ্রাম)",
+   "চিনি - ১.৫ টেবিল চামচ (20 গ্রাম)",
+   "এলাচ - ১ চা চামচ (5 গ্রাম)",
+   "কিশমিশ - 40 গ্রাম (ঐচ্ছিক)",
+   "কলা - 200 গ্রাম (ঐচ্ছিক)",
+   "ঘি - ৩ টেবিল চামচ (45 গ্রাম)"
   ],
   "steps_en": [
    "Measure out all the ingredients before you start, and grease a plate or tray lightly with ghee so the finished sweet does not stick. Sweet-making moves fast once the pan is hot. Sikarni is a chilled yogurt dessert from the Newari community, served cold with fruit and nuts.",
@@ -1873,7 +1925,11 @@
    "banana"
   ],
   "description": "Strained-yoghurt dessert with fruits and nuts, a Nepali sweet.",
-  "description_bn": "ফল ও বাদাম দিয়ে ছাঁকা দইয়ের মিষ্টি, নেপালি মিষ্টি।"
+  "description_bn": "ফল ও বাদাম দিয়ে ছাঁকা দইয়ের মিষ্টি, নেপালি মিষ্টি।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dahi-chiura",
@@ -1899,13 +1955,13 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "দই - 150 g",
-   "দুধ - 150 ml",
-   "ঘি - ২ টেবিল চামচ (30 g)",
-   "কলা - 150 g",
-   "কিশমিশ - ২ টেবিল চামচ (30 g)",
-   "চিড়া - 300 g",
-   "এলাচ - ১ চা চামচ (5 g)",
+   "দই - 150 গ্রাম",
+   "দুধ - 150 মিলি",
+   "ঘি - ২ টেবিল চামচ (30 গ্রাম)",
+   "কলা - 150 গ্রাম",
+   "কিশমিশ - ২ টেবিল চামচ (30 গ্রাম)",
+   "চিড়া - 300 গ্রাম",
+   "এলাচ - ১ চা চামচ (5 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -1975,11 +2031,13 @@
    "poha",
    "elach"
   ],
-  "optional": [
-   "kishmish"
-  ],
+  "optional": [],
   "description": "Beaten rice soaked in curd, a Nepali Asar 15 dish.",
-  "description_bn": "দইয়ে ভেজানো চিড়া, নেপালি অসার ১৫-এর পদ।"
+  "description_bn": "দইয়ে ভেজানো চিড়া, নেপালি অসার ১৫-এর পদ।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chiura",
@@ -2004,12 +2062,12 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "দই - 150 g",
-   "ঘি - ২ টেবিল চামচ (30 g)",
-   "দুধ - 150 ml",
-   "কলা - 150 g",
-   "নারকেল - 150 g",
-   "চিড়া - 300 g",
+   "দই - 150 গ্রাম",
+   "ঘি - ২ টেবিল চামচ (30 গ্রাম)",
+   "দুধ - 150 মিলি",
+   "কলা - 150 গ্রাম",
+   "নারকেল - 150 গ্রাম",
+   "চিড়া - 300 গ্রাম",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -2080,7 +2138,11 @@
   ],
   "optional": [],
   "description": "Beaten rice eaten with curd and meat, a Nepali festival staple.",
-  "description_bn": "দই ও মাংসের সঙ্গে খাওয়া চিড়া, নেপালি উৎসবের প্রধান।"
+  "description_bn": "দই ও মাংসের সঙ্গে খাওয়া চিড়া, নেপালি উৎসবের প্রধান।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gundruk-sandheko",
@@ -2108,15 +2170,15 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "পেঁয়াজ - 300 g",
-   "কাঁচা মরিচের পেস্ট - ৩ টেবিল চামচ (45 g)",
+   "পেঁয়াজ - 300 গ্রাম",
+   "কাঁচা মরিচের পেস্ট - ৩ টেবিল চামচ (45 গ্রাম)",
    "লেবু - ২টি লেবু",
-   "সরিষার তেল - ৪ টেবিল চামচ (60 g)",
-   "ধনে বীজ - ২ চা চামচ (10 g)",
-   "টমেটো - 300 g",
-   "হলুদ - ২ চা চামচ (10 g)",
-   "গুন্দ্রুক - 300 g",
-   "আদার পেস্ট - ৩ টেবিল চামচ (45 g) (ঐচ্ছিক)",
+   "সরিষার তেল - ৪ টেবিল চামচ (60 গ্রাম)",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম)",
+   "টমেটো - 300 গ্রাম",
+   "হলুদ - ২ চা চামচ (10 গ্রাম)",
+   "গুন্দ্রুক - 300 গ্রাম",
+   "আদার পেস্ট - ৩ টেবিল চামচ (45 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -2191,7 +2253,11 @@
    "ginger-paste"
   ],
   "description": "Fermented greens tossed with onion and chilli, a Nepali tangy salad.",
-  "description_bn": "পেঁয়াজ ও মরিচ দিয়ে গাঁজানো শাকের সালাদ, নেপালি টক সালাদ।"
+  "description_bn": "পেঁয়াজ ও মরিচ দিয়ে গাঁজানো শাকের সালাদ, নেপালি টক সালাদ।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bhatmas-sadheko",
@@ -2219,15 +2285,15 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "সয়াবিন - 300 g",
-   "পেঁয়াজ - 200 g",
-   "কাঁচা মরিচের পেস্ট - ২ টেবিল চামচ (30 g)",
+   "সয়াবিন - 300 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "কাঁচা মরিচের পেস্ট - ২ টেবিল চামচ (30 গ্রাম)",
    "লেবু - ২টি লেবু",
-   "সরিষার তেল - 40 g",
-   "ধনে বীজ - ২ চা চামচ (10 g)",
-   "আদার পেস্ট - ২ টেবিল চামচ (30 g)",
-   "হলুদ - ২ চা চামচ (10 g)",
-   "টমেটো - 200 g (ঐচ্ছিক)",
+   "সরিষার তেল - 40 গ্রাম",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম)",
+   "আদার পেস্ট - ২ টেবিল চামচ (30 গ্রাম)",
+   "হলুদ - ২ চা চামচ (10 গ্রাম)",
+   "টমেটো - 200 গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -2302,7 +2368,11 @@
    "tomato"
   ],
   "description": "Fried soybean snack with onion and chilli, a popular Nepali snack.",
-  "description_bn": "পেঁয়াজ ও মরিচ দিয়ে ভাজা সয়াবিনের স্ন্যাক, নেপালি প্রিয়।"
+  "description_bn": "পেঁয়াজ ও মরিচ দিয়ে ভাজা সয়াবিনের স্ন্যাক, নেপালি প্রিয়।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rayo-ko-saag",
@@ -2331,17 +2401,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "পেঁয়াজ - 400 g",
-   "রসুনের পেস্ট - ৩ টেবিল চামচ (45 g)",
-   "কাঁচা মরিচের পেস্ট - ৩ টেবিল চামচ (45 g)",
-   "সরিষার তেল - ৪ টেবিল চামচ (60 g)",
-   "টমেটো - 400 g",
-   "সরিষা শাক - 400 g",
-   "হলুদ - ২ চা চামচ (10 g)",
-   "ধনে বীজ - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "পেঁয়াজ - 400 গ্রাম",
+   "রসুনের পেস্ট - ৩ টেবিল চামচ (45 গ্রাম)",
+   "কাঁচা মরিচের পেস্ট - ৩ টেবিল চামচ (45 গ্রাম)",
+   "সরিষার তেল - ৪ টেবিল চামচ (60 গ্রাম)",
+   "টমেটো - 400 গ্রাম",
+   "সরিষা শাক - 400 গ্রাম",
+   "হলুদ - ২ চা চামচ (10 গ্রাম)",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "লেবু - ২টি লেবু (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash the Mustard Greens well under cold running water and drain it in a colander. Pick through it and throw away any yellow or damaged leaves. Rinse dal or beans 3 to 4 times if the recipe uses them.",
@@ -2415,7 +2485,11 @@
    "lemon"
   ],
   "description": "Mustard greens with garlic and chilli, the essential dal-bhat side.",
-  "description_bn": "রসুন ও মরিচ দিয়ে সরিষা শাক, ডাল-ভাতের অপরিহার্য সাইড।"
+  "description_bn": "রসুন ও মরিচ দিয়ে সরিষা শাক, ডাল-ভাতের অপরিহার্য সাইড।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kukhura-ko-jhol",
@@ -2446,19 +2520,19 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মুরগির রানের মাংস - 500 g",
-   "পেঁয়াজ - 335 g",
-   "টমেটো - 335 g",
-   "আদার পেস্ট - ৩ টেবিল চামচ (45 g)",
-   "রসুনের পেস্ট - ৩ টেবিল চামচ (45 g)",
-   "কাঁচা মরিচের পেস্ট - ৩ টেবিল চামচ (45 g)",
-   "ঘি - ৪ টেবিল চামচ (60 g)",
-   "গরম মশলা - ২ চা চামচ (10 g)",
-   "হলুদ - ২ চা চামচ (10 g)",
-   "ধনে বীজ - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "মুরগির রানের মাংস - 500 গ্রাম",
+   "পেঁয়াজ - 335 গ্রাম",
+   "টমেটো - 335 গ্রাম",
+   "আদার পেস্ট - ৩ টেবিল চামচ (45 গ্রাম)",
+   "রসুনের পেস্ট - ৩ টেবিল চামচ (45 গ্রাম)",
+   "কাঁচা মরিচের পেস্ট - ৩ টেবিল চামচ (45 গ্রাম)",
+   "ঘি - ৪ টেবিল চামচ (60 গ্রাম)",
+   "গরম মশলা - ২ চা চামচ (10 গ্রাম)",
+   "হলুদ - ২ চা চামচ (10 গ্রাম)",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "লেবু - ২টি লেবু (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the Chicken Thigh under cold running water and pat it dry with a clean cloth. Cut it into even pieces about 4 cm across if it is not already cut, so every piece cooks at the same speed. Wash your hands well after touching raw meat.",
@@ -2534,7 +2608,11 @@
    "lemon"
   ],
   "description": "Homestyle chicken curry with thin gravy, Nepali comfort food.",
-  "description_bn": "পাতলা ঝোলের ঘরোয়া মুরগির তরকারি, নেপালি আরামের খাবার।"
+  "description_bn": "পাতলা ঝোলের ঘরোয়া মুরগির তরকারি, নেপালি আরামের খাবার।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khasi-ko-masu",
@@ -2565,19 +2643,19 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ছাগলের মাংস - 500 g",
-   "পেঁয়াজ - 250 g",
-   "টমেটো - 250 g",
-   "আদার পেস্ট - 40 g",
-   "রসুনের পেস্ট - 40 g",
-   "কাঁচা মরিচের পেস্ট - 40 g",
-   "ঘি - 50 g",
-   "গরম মশলা - ২ চা চামচ (10 g)",
-   "হলুদ - ২ চা চামচ (10 g)",
-   "ধনে বীজ - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "ছাগলের মাংস - 500 গ্রাম",
+   "পেঁয়াজ - 250 গ্রাম",
+   "টমেটো - 250 গ্রাম",
+   "আদার পেস্ট - 40 গ্রাম",
+   "রসুনের পেস্ট - 40 গ্রাম",
+   "কাঁচা মরিচের পেস্ট - 40 গ্রাম",
+   "ঘি - 50 গ্রাম",
+   "গরম মশলা - ২ চা চামচ (10 গ্রাম)",
+   "হলুদ - ২ চা চামচ (10 গ্রাম)",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "লেবু - ২টি লেবু (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the Goat Meat under cold running water and pat it completely dry with a clean cloth. Cut it into thin, even slices or bite-size pieces about 3 cm across so it cooks fast and evenly. Wash your hands well after touching raw meat.",
@@ -2653,7 +2731,11 @@
    "lemon"
   ],
   "description": "Nepali goat curry with warming spices, served with rice or sel roti.",
-  "description_bn": "গরম মশলা দিয়ে নেপালি ছাগলের ঝোল, ভাত বা সেল রোটির সঙ্গে।"
+  "description_bn": "গরম মশলা দিয়ে নেপালি ছাগলের ঝোল, ভাত বা সেল রোটির সঙ্গে।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pakku",
@@ -2684,19 +2766,19 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "খাসির মাংস - 500 g",
-   "পেঁয়াজ - 335 g",
-   "আদার পেস্ট - ৩ টেবিল চামচ (45 g)",
-   "রসুনের পেস্ট - ৩ টেবিল চামচ (45 g)",
-   "কাঁচা মরিচের পেস্ট - ৩ টেবিল চামচ (45 g)",
-   "ঘি - ৪ টেবিল চামচ (60 g)",
-   "টমেটো - 335 g",
-   "গরম মশলা - ২ চা চামচ (10 g)",
-   "হলুদ - ২ চা চামচ (10 g)",
-   "ধনে বীজ - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "খাসির মাংস - 500 গ্রাম",
+   "পেঁয়াজ - 335 গ্রাম",
+   "আদার পেস্ট - ৩ টেবিল চামচ (45 গ্রাম)",
+   "রসুনের পেস্ট - ৩ টেবিল চামচ (45 গ্রাম)",
+   "কাঁচা মরিচের পেস্ট - ৩ টেবিল চামচ (45 গ্রাম)",
+   "ঘি - ৪ টেবিল চামচ (60 গ্রাম)",
+   "টমেটো - 335 গ্রাম",
+   "গরম মশলা - ২ চা চামচ (10 গ্রাম)",
+   "হলুদ - ২ চা চামচ (10 গ্রাম)",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "লেবু - ২টি লেবু (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the Mutton under cold running water and pat it completely dry with a clean cloth. Cut it into thin, even slices or bite-size pieces about 3 cm across so it cooks fast and evenly. Wash your hands well after touching raw meat.",
@@ -2772,7 +2854,11 @@
    "lemon"
   ],
   "description": "Slow-cooked spiced mutton served during Dashain, a Nepali celebration dish.",
-  "description_bn": "দশাইনে পরিবেশিত ধীরে রান্না মশলাদার মাটন, নেপালি উৎসবের পদ।"
+  "description_bn": "দশাইনে পরিবেশিত ধীরে রান্না মশলাদার মাটন, নেপালি উৎসবের পদ।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "haku-choila",
@@ -2802,18 +2888,18 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "খাসির মাংস - 500 g",
-   "পেঁয়াজ - 335 g",
-   "আদার পেস্ট - ৩ টেবিল চামচ (45 g)",
-   "কাঁচা মরিচের পেস্ট - ৩ টেবিল চামচ (45 g)",
-   "সরিষার তেল - ৪ টেবিল চামচ (60 g)",
+   "খাসির মাংস - 500 গ্রাম",
+   "পেঁয়াজ - 335 গ্রাম",
+   "আদার পেস্ট - ৩ টেবিল চামচ (45 গ্রাম)",
+   "কাঁচা মরিচের পেস্ট - ৩ টেবিল চামচ (45 গ্রাম)",
+   "সরিষার তেল - ৪ টেবিল চামচ (60 গ্রাম)",
    "লেবু - ২টি লেবু",
-   "ধনে বীজ - ২ চা চামচ (10 g)",
-   "হলুদ - ২ চা চামচ (10 g)",
-   "মেথি - ২ চা চামচ (10 g)",
-   "টমেটো - 335 g (ঐচ্ছিক)",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম)",
+   "হলুদ - ২ চা চামচ (10 গ্রাম)",
+   "মেথি - ২ চা চামচ (10 গ্রাম)",
+   "টমেটো - 335 গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the Mutton under cold running water and pat it completely dry with a clean cloth. Cut it into thin, even slices or bite-size pieces about 3 cm across so it cooks fast and evenly. Wash your hands well after touching raw meat. Haku Choila is flame-grilled meat tossed in mustard oil and spices; grilling over charcoal gives the best smoky flavour.",
@@ -2888,7 +2974,11 @@
    "tomato"
   ],
   "description": "Blackened roasted meat with mustard oil, a Newari feast dish.",
-  "description_bn": "সরিষার তেল দিয়ে কালো ভাজা মাংস, নেওয়ারি ভোজের পদ।"
+  "description_bn": "সরিষার তেল দিয়ে কালো ভাজা মাংস, নেওয়ারি ভোজের পদ।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chukauni",
@@ -2916,15 +3006,15 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "দই - 265 g",
-   "পেঁয়াজ - 265 g",
-   "কাঁচা মরিচের পেস্ট - 40 g",
+   "দই - 265 গ্রাম",
+   "পেঁয়াজ - 265 গ্রাম",
+   "কাঁচা মরিচের পেস্ট - 40 গ্রাম",
    "লেবু - ২টি লেবু",
-   "সরিষার তেল - 55 g",
-   "ধনে বীজ - ২ চা চামচ (10 g)",
-   "আলু - 400 g",
-   "হলুদ - ২ চা চামচ (10 g)",
-   "টমেটো - 265 g (ঐচ্ছিক)",
+   "সরিষার তেল - 55 গ্রাম",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম)",
+   "আলু - 400 গ্রাম",
+   "হলুদ - ২ চা চামচ (10 গ্রাম)",
+   "টমেটো - 265 গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -2999,7 +3089,11 @@
    "tomato"
   ],
   "description": "Yoghurt and potato salad from Palpa, a Nepali classic.",
-  "description_bn": "পালপার দই ও আলুর সালাদ, নেপালি ক্লাসিক।"
+  "description_bn": "পালপার দই ও আলুর সালাদ, নেপালি ক্লাসিক।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "wai-wai-sadheko",
@@ -3028,17 +3122,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "পেঁয়াজ - 300 g",
-   "টমেটো - 300 g",
-   "কাঁচা মরিচের পেস্ট - ৩ টেবিল চামচ (45 g)",
+   "পেঁয়াজ - 300 গ্রাম",
+   "টমেটো - 300 গ্রাম",
+   "কাঁচা মরিচের পেস্ট - ৩ টেবিল চামচ (45 গ্রাম)",
    "লেবু - ২টি লেবু",
-   "সরিষার তেল - ৪ টেবিল চামচ (60 g)",
-   "ধনে বীজ - ২ চা চামচ (10 g)",
-   "ইনস্ট্যান্ট নুডলস - 300 g",
-   "লাল মরিচ গুঁড়া - ১ চা চামচ (5 g)",
-   "শসা - 450 g (ঐচ্ছিক)",
+   "সরিষার তেল - ৪ টেবিল চামচ (60 গ্রাম)",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম)",
+   "ইনস্ট্যান্ট নুডলস - 300 গ্রাম",
+   "লাল মরিচ গুঁড়া - ১ চা চামচ (5 গ্রাম)",
+   "শসা - 450 গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Bring a large pot of water to a rolling boil over high heat. Add the noodles and cook for 3 to 4 minutes, stirring once so they do not stick, until just soft.",
@@ -3112,7 +3206,11 @@
    "cucumber"
   ],
   "description": "Crunchy instant-noodle salad with onion and chilli, Nepal's beloved snack.",
-  "description_bn": "পেঁয়াজ ও মরিচ দিয়ে মুচমুচে ইনস্ট্যান্ট নুডলসের সালাদ, নেপালের প্রিয় স্ন্যাক।"
+  "description_bn": "পেঁয়াজ ও মরিচ দিয়ে মুচমুচে ইনস্ট্যান্ট নুডলসের সালাদ, নেপালের প্রিয় স্ন্যাক।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "aloo-sadheko",
@@ -3141,16 +3239,16 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "পেঁয়াজ - 265 g",
-   "কাঁচা মরিচের পেস্ট - 40 g",
+   "পেঁয়াজ - 265 গ্রাম",
+   "কাঁচা মরিচের পেস্ট - 40 গ্রাম",
    "লেবু - ২টি লেবু",
-   "তিল - ২ চা চামচ (10 g)",
-   "সরিষার তেল - 55 g",
-   "ধনে বীজ - ২ চা চামচ (10 g)",
-   "মেথি - ২ চা চামচ (10 g)",
-   "আলু - 400 g",
-   "হলুদ - ২ চা চামচ (10 g)",
-   "টমেটো - 265 g (ঐচ্ছিক)",
+   "তিল - ২ চা চামচ (10 গ্রাম)",
+   "সরিষার তেল - 55 গ্রাম",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম)",
+   "মেথি - ২ চা চামচ (10 গ্রাম)",
+   "আলু - 400 গ্রাম",
+   "হলুদ - ২ চা চামচ (10 গ্রাম)",
+   "টমেটো - 265 গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -3226,7 +3324,11 @@
    "tomato"
   ],
   "description": "Boiled potato tossed with mustard oil, sesame and chilli, a Nepali snack.",
-  "description_bn": "সরিষার তেল, তিল ও মরিচ দিয়ে সেদ্ধ আলু, নেপালি স্ন্যাক।"
+  "description_bn": "সরিষার তেল, তিল ও মরিচ দিয়ে সেদ্ধ আলু, নেপালি স্ন্যাক।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "phapar-ko-roti",
@@ -3252,14 +3354,14 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "আটা - 400 g",
-   "ঘি - 40 g",
-   "দই - 200 g",
-   "মাখন - ২ টেবিল চামচ (30 g)",
-   "দুধ - 200 ml",
-   "বাকউইটের আটা - 200 g",
+   "আটা - 400 গ্রাম",
+   "ঘি - 40 গ্রাম",
+   "দই - 200 গ্রাম",
+   "মাখন - ২ টেবিল চামচ (30 গ্রাম)",
+   "দুধ - 200 মিলি",
+   "বাকউইটের আটা - 200 গ্রাম",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Measure the flour into a large mixing bowl and make a well in the centre. Add the yogurt, ghee and salt, then pour in warm water a little at a time while mixing with your hand.",
@@ -3327,11 +3429,13 @@
    "milk",
    "buckwheat-flour"
   ],
-  "optional": [
-   "butter"
-  ],
+  "optional": [],
   "description": "Earthy buckwheat flatbread, a Thakali hill staple.",
-  "description_bn": "মাটির গন্ধের ফাপর রুটি, থাকালি পাহাড়ের প্রধান।"
+  "description_bn": "মাটির গন্ধের ফাপর রুটি, থাকালি পাহাড়ের প্রধান।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kodo-ko-roti",
@@ -3357,14 +3461,14 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "আটা - 400 g",
-   "ঘি - 40 g",
-   "দই - 200 g",
-   "মাখন - ২ টেবিল চামচ (30 g)",
-   "দুধ - 200 ml",
-   "মিলেটের আটা - 200 g",
+   "আটা - 400 গ্রাম",
+   "ঘি - 40 গ্রাম",
+   "দই - 200 গ্রাম",
+   "মাখন - ২ টেবিল চামচ (30 গ্রাম)",
+   "দুধ - 200 মিলি",
+   "মিলেটের আটা - 200 গ্রাম",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Measure the flour into a large mixing bowl and make a well in the centre. Add the yogurt, ghee and salt, then pour in warm water a little at a time while mixing with your hand.",
@@ -3432,11 +3536,13 @@
    "milk",
    "millet-flour"
   ],
-  "optional": [
-   "butter"
-  ],
+  "optional": [],
   "description": "Rustic millet flatbread, a Nepali hill staple.",
-  "description_bn": "গ্রামীণ বাজরার রুটি, নেপালি পাহাড়ের প্রধান।"
+  "description_bn": "গ্রামীণ বাজরার রুটি, নেপালি পাহাড়ের প্রধান।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "laphing-nepal",
@@ -3465,17 +3571,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "পেঁয়াজ - 300 g",
-   "কাঁচা মরিচের পেস্ট - ৩ টেবিল চামচ (45 g)",
+   "পেঁয়াজ - 300 গ্রাম",
+   "কাঁচা মরিচের পেস্ট - ৩ টেবিল চামচ (45 গ্রাম)",
    "লেবু - ২টি লেবু",
-   "তিল - ২ চা চামচ (10 g)",
-   "ধনে বীজ - ২ চা চামচ (10 g)",
-   "রসুনের পেস্ট - ৩ টেবিল চামচ (45 g)",
-   "মুগ ডালের সেমাই - 300 g",
-   "মরিচের তেল - ৩ টেবিল চামচ (45 g)",
-   "টমেটো - 300 g (ঐচ্ছিক)",
+   "তিল - ২ চা চামচ (10 গ্রাম)",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম)",
+   "রসুনের পেস্ট - ৩ টেবিল চামচ (45 গ্রাম)",
+   "মুগ ডালের সেমাই - 300 গ্রাম",
+   "মরিচের তেল - ৩ টেবিল চামচ (45 গ্রাম)",
+   "টমেটো - 300 গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Bring a large pot of water to a rolling boil over high heat. Add the noodles and cook for 3 to 4 minutes, stirring once so they do not stick, until just soft.",
@@ -3549,7 +3655,11 @@
    "tomato"
   ],
   "description": "Cold spicy starch noodles with chilli oil, a Kathmandu street favourite.",
-  "description_bn": "মরিচের তেল দিয়ে ঠান্ডা ঝাল স্টার্চ নুডলস, কাঠমান্ডুর স্ট্রিট প্রিয়।"
+  "description_bn": "মরিচের তেল দিয়ে ঠান্ডা ঝাল স্টার্চ নুডলস, কাঠমান্ডুর স্ট্রিট প্রিয়।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "masyaura",
@@ -3578,17 +3688,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "উড়দ ডাল - 200 g",
-   "পেঁয়াজ - 135 g",
-   "আদার পেস্ট - ১.৫ টেবিল চামচ (20 g)",
-   "কাঁচা মরিচের পেস্ট - ১.৫ টেবিল চামচ (20 g)",
-   "সরিষার তেল - 25 g",
-   "টমেটো - 135 g",
-   "হলুদ - ১ চা চামচ (5 g)",
-   "হিং - এক চিমটি (1 g)",
-   "ধনে বীজ - ১ চা চামচ (5 g) (ঐচ্ছিক)",
+   "উড়দ ডাল - 200 গ্রাম",
+   "পেঁয়াজ - 135 গ্রাম",
+   "আদার পেস্ট - ১.৫ টেবিল চামচ (20 গ্রাম)",
+   "কাঁচা মরিচের পেস্ট - ১.৫ টেবিল চামচ (20 গ্রাম)",
+   "সরিষার তেল - 25 গ্রাম",
+   "টমেটো - 135 গ্রাম",
+   "হলুদ - ১ চা চামচ (5 গ্রাম)",
+   "হিং - এক চিমটি (1 গ্রাম)",
+   "ধনে বীজ - ১ চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash the Urad Dal well under cold running water and drain it in a colander. Pick through it and throw away any yellow or damaged leaves. Rinse dal or beans 3 to 4 times if the recipe uses them.",
@@ -3662,7 +3772,11 @@
    "coriander-seeds"
   ],
   "description": "Sun-dried lentil nuggets cooked into curries, a Nepali pantry staple.",
-  "description_bn": "রোদে শুকানো ডালের বড়া ঝোলে রান্না, নেপালি ভান্ডারের প্রধান।"
+  "description_bn": "রোদে শুকানো ডালের বড়া ঝোলে রান্না, নেপালি ভান্ডারের প্রধান।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kachila",
@@ -3692,18 +3806,18 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "গরুর কিমা - 500 g",
-   "পেঁয়াজ - 335 g",
-   "আদার পেস্ট - ৩ টেবিল চামচ (45 g)",
-   "কাঁচা মরিচের পেস্ট - ৩ টেবিল চামচ (45 g)",
-   "সরিষার তেল - ৪ টেবিল চামচ (60 g)",
+   "গরুর কিমা - 500 গ্রাম",
+   "পেঁয়াজ - 335 গ্রাম",
+   "আদার পেস্ট - ৩ টেবিল চামচ (45 গ্রাম)",
+   "কাঁচা মরিচের পেস্ট - ৩ টেবিল চামচ (45 গ্রাম)",
+   "সরিষার তেল - ৪ টেবিল চামচ (60 গ্রাম)",
    "লেবু - ২টি লেবু",
-   "ধনে বীজ - ২ চা চামচ (10 g)",
-   "হলুদ - ২ চা চামচ (10 g)",
-   "মেথি - ২ চা চামচ (10 g)",
-   "টমেটো - 335 g (ঐচ্ছিক)",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম)",
+   "হলুদ - ২ চা চামচ (10 গ্রাম)",
+   "মেথি - ২ চা চামচ (10 গ্রাম)",
+   "টমেটো - 335 গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Put the Beef Mince in a large bowl and break it apart into small crumbles with a fork. Do not rinse minced meat under running water, as it spreads bacteria around the sink; wash your hands well after touching raw meat. Note: the traditional Newari version of Kachila is served raw, but this recipe lightly cooks the minced beef for food safety, keeping the same spices and flavour.",
@@ -3778,7 +3892,11 @@
    "tomato"
   ],
   "description": "Spiced raw minced meat, a Newari feast delicacy eaten only at trusted kitchens.",
-  "description_bn": "মশলাদার কাঁচা কিমা মাংস, নেওয়ারি ভোজের সুস্বাদু পদ।"
+  "description_bn": "মশলাদার কাঁচা কিমা মাংস, নেওয়ারি ভোজের সুস্বাদু পদ।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sukuti",
@@ -3807,17 +3925,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "শুকনো গরুর মাংস (সুকুটি) - 400 g",
-   "পেঁয়াজ - 265 g",
-   "আদার পেস্ট - 40 g",
-   "কাঁচা মরিচের পেস্ট - 40 g",
+   "শুকনো গরুর মাংস (সুকুটি) - 400 গ্রাম",
+   "পেঁয়াজ - 265 গ্রাম",
+   "আদার পেস্ট - 40 গ্রাম",
+   "কাঁচা মরিচের পেস্ট - 40 গ্রাম",
    "লেবু - ২টি লেবু",
-   "সরিষার তেল - 55 g",
-   "ধনে বীজ - ২ চা চামচ (10 g)",
-   "হলুদ - ২ চা চামচ (10 g)",
-   "টমেটো - 265 g (ঐচ্ছিক)",
+   "সরিষার তেল - 55 গ্রাম",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম)",
+   "হলুদ - ২ চা চামচ (10 গ্রাম)",
+   "টমেটো - 265 গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the Dried Beef Meat (Sukuti) under cold running water and pat it completely dry with a clean cloth. Cut it into thin strips about 3 cm across so it cooks fast and evenly. Wash your hands well after touching raw meat. Sukuti is sun-dried meat; if your dried meat is very hard, soak it in warm water for 20 minutes before cooking.",
@@ -3890,7 +4008,11 @@
    "tomato"
   ],
   "description": "Smoke-dried meat, roasted or curried, a Nepali mountain staple.",
-  "description_bn": "ধোঁয়ায় শুকানো মাংস, ভাজা বা ঝোলে, নেপালি পাহাড়ের প্রধান।"
+  "description_bn": "ধোঁয়ায় শুকানো মাংস, ভাজা বা ঝোলে, নেপালি পাহাড়ের প্রধান।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "aloo-achar",
@@ -3918,15 +4040,15 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "পেঁয়াজ - 265 g",
-   "কাঁচা মরিচের পেস্ট - 40 g",
+   "পেঁয়াজ - 265 গ্রাম",
+   "কাঁচা মরিচের পেস্ট - 40 গ্রাম",
    "লেবু - ২টি লেবু",
-   "তিল - ২ চা চামচ (10 g)",
-   "সরিষার তেল - 55 g",
-   "ধনে বীজ - ২ চা চামচ (10 g)",
-   "আলু - 400 g",
-   "হলুদ - ২ চা চামচ (10 g)",
-   "টমেটো - 265 g (ঐচ্ছিক)",
+   "তিল - ২ চা চামচ (10 গ্রাম)",
+   "সরিষার তেল - 55 গ্রাম",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম)",
+   "আলু - 400 গ্রাম",
+   "হলুদ - ২ চা চামচ (10 গ্রাম)",
+   "টমেটো - 265 গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -4001,7 +4123,11 @@
    "tomato"
   ],
   "description": "Potato salad with sesame, chilli and mustard oil, a Nepali feast staple.",
-  "description_bn": "তিল, মরিচ ও সরিষার তেল দিয়ে আলুর সালাদ, নেপালি ভোজের প্রধান।"
+  "description_bn": "তিল, মরিচ ও সরিষার তেল দিয়ে আলুর সালাদ, নেপালি ভোজের প্রধান।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "choila",
@@ -4109,7 +4235,11 @@
    "piyaj"
   ],
   "description": "Newari grilled meat tossed with fenugreek, chillies and lemon — the halal version uses chicken.",
-  "description_bn": "নেওয়ারি গ্রিলড মাংস, মেথি, মরিচ ও লেবুসহ মেশানো — হালাল সংস্করণে মুরগি।"
+  "description_bn": "নেওয়ারি গ্রিলড মাংস, মেথি, মরিচ ও লেবুসহ মেশানো — হালাল সংস্করণে মুরগি।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kwati",
@@ -4224,7 +4354,11 @@
    "chives"
   ],
   "description": "A hearty Nepali soup of nine sprouted beans with ginger and garlic.",
-  "description_bn": "হৃদয়গ্রাহী নেপালি স্যুপ: নয়টি অঙ্কুরিত শিম, আদা ও রসুনসহ।"
+  "description_bn": "হৃদয়গ্রাহী নেপালি স্যুপ: নয়টি অঙ্কুরিত শিম, আদা ও রসুনসহ।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "juju-dhau",
@@ -4324,7 +4458,11 @@
    "cream"
   ],
   "description": "Bhaktapur's thick, sweet king curd, set in clay pots.",
-  "description_bn": "ভক্তপুরের ঘন, মিষ্টি রাজার দই, মাটির হাঁড়িতে জমানো।"
+  "description_bn": "ভক্তপুরের ঘন, মিষ্টি রাজার দই, মাটির হাঁড়িতে জমানো।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yomari",
@@ -4432,7 +4570,11 @@
    "milk"
   ],
   "description": "Newari steamed dumplings filled with sweet sesame and molasses, made for Yomari Punhi.",
-  "description_bn": "নেওয়ারি ভাপা ডাম্পলিং, মিষ্টি তিল ও গুড় ভরা, ইয়োমারি পুন্হির জন্য তৈরি।"
+  "description_bn": "নেওয়ারি ভাপা ডাম্পলিং, মিষ্টি তিল ও গুড় ভরা, ইয়োমারি পুন্হির জন্য তৈরি।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samay-baji",
@@ -4543,7 +4685,11 @@
    "soybean"
   ],
   "description": "A Newari festival platter of beaten rice, egg, chicken, beans and pickles.",
-  "description_bn": "নেওয়ারি উৎসবের প্লেট: চিড়া, ডিম, মুরগি, শিম ও আচার।"
+  "description_bn": "নেওয়ারি উৎসবের প্লেট: চিড়া, ডিম, মুরগি, শিম ও আচার।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sekuwa",
@@ -4653,7 +4799,11 @@
    "yogurt"
   ],
   "description": "Nepali grilled meat marinated in ginger, garlic and spices, cooked over charcoal.",
-  "description_bn": "নেপালি গ্রিলড মাংস, আদা, রসুন ও মসলায় মাখানো, কয়লায় রান্না।"
+  "description_bn": "নেপালি গ্রিলড মাংস, আদা, রসুন ও মসলায় মাখানো, কয়লায় রান্না।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bara",
@@ -4763,7 +4913,11 @@
    "chives"
   ],
   "description": "Newari lentil patties, crisp outside and soft inside, often topped with egg.",
-  "description_bn": "নেওয়ারি ডালের প্যাটি, বাইরে মচমচে ও ভেতরে নরম, প্রায়ই ডিমসহ।"
+  "description_bn": "নেওয়ারি ডালের প্যাটি, বাইরে মচমচে ও ভেতরে নরম, প্রায়ই ডিমসহ।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nepal-chatamari",
@@ -4877,10 +5031,12 @@
    "cooking-oil",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Nepali Chatamari is a Snacks & Street Food dish from Nepal.",
+  "description_bn": "নেপাল চাতামারি (নেওয়ারি চালের ক্রেপ) রেসিপি — Nepal এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Nepal"
+  ],
   "unified_from": "blog"
  },
  {
@@ -4998,10 +5154,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Nepali Gundruk is a Soup dish from Nepal.",
+  "description_bn": "নেপাল গুন্দ্রুক (ফারমেন্টেড শাকের স্যুপ) রেসিপি — Nepal এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Nepal"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5104,7 +5262,11 @@
    "yogurt"
   ],
   "description": "Nepal's thick porridge of corn and millet flour, eaten with ghee and vegetables.",
-  "description_bn": "নেপালের ঘন পোরিজ: ভুট্টা ও মিলেটের ময়দা, ঘি ও সবজিসহ খাওয়া হয়।"
+  "description_bn": "নেপালের ঘন পোরিজ: ভুট্টা ও মিলেটের ময়দা, ঘি ও সবজিসহ খাওয়া হয়।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jhol-momo",
@@ -5134,18 +5296,18 @@
    "Sesame Oil 40 ml (optional)"
   ],
   "ingredients_bn": [
-   "ময়দা 300 g",
-   "মুরগির বুকের মাংস 450 g",
-   "পেঁয়াজ 200 g",
-   "আদা 10 g",
-   "রসুন 10 g",
-   "চিনাবাদাম মাখন 60 g",
-   "টমেটো 200 g",
-   "চিলি-গার্লিক সস 30 g",
+   "ময়দা 300 গ্রাম",
+   "মুরগির বুকের মাংস 450 গ্রাম",
+   "পেঁয়াজ 200 গ্রাম",
+   "আদা 10 গ্রাম",
+   "রসুন 10 গ্রাম",
+   "চিনাবাদাম মাখন 60 গ্রাম",
+   "টমেটো 200 গ্রাম",
+   "চিলি-গার্লিক সস 30 গ্রাম",
    "লবণ 1 চা চামচ (5 গ্রাম)",
-   "চিনা বাদাম 60 g (ঐচ্ছিক)",
-   "চাইভস 10 g (ঐচ্ছিক)",
-   "তিলের তেল 40 ml (ঐচ্ছিক)"
+   "চিনা বাদাম 60 গ্রাম (ঐচ্ছিক)",
+   "চাইভস 10 গ্রাম (ঐচ্ছিক)",
+   "তিলের তেল 40 মিলি (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Prepare the batter or dough first — mix the Refined Flour with the egg and water until smooth, with no lumps. Let it rest for 10 minutes.",
@@ -5221,7 +5383,11 @@
    "sesame-oil"
   ],
   "description": "Steamed chicken dumplings drowned in a spicy sesame-tomato soup.",
-  "description_bn": "ভাপের মুরগির মোমো, ঝাল তিল-টমেটোর ঝোলে ডোবানো।"
+  "description_bn": "ভাপের মুরগির মোমো, ঝাল তিল-টমেটোর ঝোলে ডোবানো।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "aloo-tama",
@@ -5251,18 +5417,18 @@
    "Coriander Leaves 10 g (optional)"
   ],
   "ingredients_bn": [
-   "আলু 300 g",
-   "বাঁশের কচি 300 g",
-   "টমেটো 200 g",
-   "পেঁয়াজ 200 g",
-   "আদা 10 g",
-   "হলুদ 1 চা চামচ (5 g)",
-   "কাঁচা মরিচ 20 g",
+   "আলু 300 গ্রাম",
+   "বাঁশের কচি 300 গ্রাম",
+   "টমেটো 200 গ্রাম",
+   "পেঁয়াজ 200 গ্রাম",
+   "আদা 10 গ্রাম",
+   "হলুদ 1 চা চামচ (5 গ্রাম)",
+   "কাঁচা মরিচ 20 গ্রাম",
    "রান্নার তেল 3 টেবিল চামচ (45 মিলি)",
    "লবণ 1 চা চামচ (5 গ্রাম)",
    "পানি 500 মিলি",
-   "কাউপি শিম 300 g (ঐচ্ছিক)",
-   "ধনেপাতা 10 g (ঐচ্ছিক)"
+   "কাউপি শিম 300 গ্রাম (ঐচ্ছিক)",
+   "ধনেপাতা 10 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Cut the Potato into even, bite-size pieces. If it is raw meat or fish, wash your hands, the knife and the board well afterwards.",
@@ -5338,7 +5504,11 @@
    "dhonepata"
   ],
   "description": "Nepali curry of potato and fermented bamboo shoots in a tangy tomato gravy.",
-  "description_bn": "আলু ও গাঁজানো বাঁশের কচির নেপালি তরকারি, টক টমেটো ঝোলে।"
+  "description_bn": "আলু ও গাঁজানো বাঁশের কচির নেপালি তরকারি, টক টমেটো ঝোলে।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nepal-sel-roti",
@@ -5365,15 +5535,15 @@
    "Sesame Oil 40 ml (optional)"
   ],
   "ingredients_bn": [
-   "চালের গুঁড়া 225 g",
-   "চিকন চিনি 30 g",
-   "ঘি 40 g",
-   "এলাচ 1/2 চা চামচ (2 g)",
-   "ময়দা 300 g",
-   "ইস্ট 1 চা চামচ (5 g)",
+   "চালের গুঁড়া 225 গ্রাম",
+   "চিকন চিনি 30 গ্রাম",
+   "ঘি 40 গ্রাম",
+   "এলাচ 1/2 চা চামচ (2 গ্রাম)",
+   "ময়দা 300 গ্রাম",
+   "ইস্ট 1 চা চামচ (5 গ্রাম)",
    "লবণ 1 চা চামচ (5 গ্রাম)",
-   "নারকেল 200 g (ঐচ্ছিক)",
-   "তিলের তেল 40 ml (ঐচ্ছিক)"
+   "নারকেল 200 গ্রাম (ঐচ্ছিক)",
+   "তিলের তেল 40 মিলি (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Mix the Rice Flour with the sugar and yeast in a large bowl, then add warm water a little at a time and stir until a soft dough forms.",
@@ -5449,10 +5619,12 @@
   "optional": [
    "sesame-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Nepalese Sel Roti is a Bread & Roti dish from Nepal.",
+  "description_bn": "নেপাল সেল রোটি রেসিপি — Nepal এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Nepal"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5483,18 +5655,18 @@
    "Lemon 100 g (optional)"
   ],
   "ingredients_bn": [
-   "ডিমের নুডলস 300 g",
-   "মুরগির বুকের মাংস 450 g",
-   "গাজর 200 g",
-   "বাঁধাকপি 300 g",
-   "চিলি-গার্লিক সস 30 g",
-   "হালকা সয়া সস 30 g",
+   "ডিমের নুডলস 300 গ্রাম",
+   "মুরগির বুকের মাংস 450 গ্রাম",
+   "গাজর 200 গ্রাম",
+   "বাঁধাকপি 300 গ্রাম",
+   "চিলি-গার্লিক সস 30 গ্রাম",
+   "হালকা সয়া সস 30 গ্রাম",
    "রান্নার তেল 3 টেবিল চামচ (45 মিলি)",
    "লবণ 1 চা চামচ (5 গ্রাম)",
    "পানি 500 মিলি",
-   "চাইভস 10 g (ঐচ্ছিক)",
-   "তিলের তেল 40 ml (ঐচ্ছিক)",
-   "লেবু 100 g (ঐচ্ছিক)"
+   "চাইভস 10 গ্রাম (ঐচ্ছিক)",
+   "তিলের তেল 40 মিলি (ঐচ্ছিক)",
+   "লেবু 100 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Cut the Egg Noodles into bite-size pieces and chop the Carrot. If it is raw meat, wash your hands, the knife and the board well afterwards.",
@@ -5573,10 +5745,12 @@
    "sesame-oil",
    "lemon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Nepalese Thukpa is a Soup dish from Nepal.",
+  "description_bn": "নেপাল থুকপা রেসিপি — Nepal এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Nepal"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5642,7 +5816,7 @@
    "mosur dal ভালো করে ধুয়ে প্রস্তুত করুন; মাংস বা সবজি হলে সমান টুকরো করে কাটুন ও মুছে শুকিয়ে নিন, যাতে সমানভাবে সেদ্ধ হয় ও ভাত ভেজা না হয়৤",
    "হাঁড়িতে ৩ টেবিল চামচ তেল বা ঘি মাঝারি আঁচে ২ মিনিট গরম করে আস্ত মসলা ৩০ সেকেন্ড ভাজুন, ফুটতে শুরু করলে ও সুগন্ধ উঠলেই হবে৤",
    "কুচি করা পেঁয়াজ দিয়ে মাঝারি আঁচে ৫ মিনিট ভাজুন যতক্ষণ না নরম ও সোনালি হয়, তারপর আদা ও রসুন দিয়ে ১ মিনিট নাড়ুন৤",
-   "mosur dal (200 g) ও সবজি দিয়ে ৫ মিনিট হালকা নেড়ে রান্না করুন, যতক্ষণ না সুগন্ধ আসে ও টুকরোগুলো তেলে হালকা মাখা দেখায়৤",
+   "mosur dal (200 গ্রাম) ও সবজি দিয়ে ৫ মিনিট হালকা নেড়ে রান্না করুন, যতক্ষণ না সুগন্ধ আসে ও টুকরোগুলো তেলে হালকা মাখা দেখায়৤",
    "ছেঁকে রাখা চাল দিয়ে ২ মিনিট হালকা নাড়ুন যাতে প্রতিটি দানা তেলে মাখা হয় ও বাদামের মতো গন্ধ আসে; জোরে নাড়বেন না, দানা ভেঙে যাবে৤",
    "গরম পানি দিন, প্রতি ১ কাপ চালের জন্য প্রায় ১.৫ কাপ পানি, লবণ দিয়ে তলা থেকে একবার মাত্র নাড়ুন৤",
    "বেশি আঁচে ২ মিনিট জোরে ফুটতে দিন, তারপর আঁচ একদম কমিয়ে শক্ত করে ঢেকে ২০ মিনিট রান্না করুন, ঢাকনা তুলবেন না৤",
@@ -5691,7 +5865,7 @@
    "roshun",
    "holud",
    "jira",
-   "palak"
+   "spinach"
   ],
   "optional": [
    "ghee",
@@ -5700,10 +5874,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Nepali Dal Bhat is a Rice & Biryani dish from Nepal.",
+  "description_bn": "নেপাল ডাল ভাত রেসিপি — Nepal এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Nepal"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5762,10 +5938,10 @@
    "Serve hot with a dipping sauce of soy sauce, vinegar and chilli. Safety note: the steam is very hot, so lift the lid away from your face, and wash hands well after handling raw meat filling. Best eaten the same day."
   ],
   "steps_bn": [
-   "Chicken Momo বানানোর জন্য সব উপকরণ সাজিয়ে নিন, সাথে বড় বাটি, বেলন, স্টিমার বা ঢাকনাসহ বড় হাঁড়ি ও ভেজা কাপড় রাখুন৤",
+   "মুরগি Momo বানানোর জন্য সব উপকরণ সাজিয়ে নিন, সাথে বড় বাটি, বেলন, স্টিমার বা ঢাকনাসহ বড় হাঁড়ি ও ভেজা কাপড় রাখুন৤",
    "বাটিতে ময়দা নিয়ে এক চিমটি লবণ দিন ও অল্প অল্প করে গরম পানি মেশান, হাত দিয়ে মাখতে থাকুন যতক্ষণ না নরম ময়দার তাল হয় ও আঙুলে লেগে না থাকে৤",
    "পরিষ্কার জায়গায় ৫ মিনিট ময়দা মথুন যতক্ষণ না মসৃণ ও নরম হয়, তারপর ভেজা কাপড়ে ঢেকে ৩০ মিনিট রাখুন৤",
-   "ময়দা রাখার ফাঁকে পুর তৈরি করুন: chicken (500 g) এর সাথে কুচি করা পেঁয়াজ, আদা, রসুন ও মসলা মিশিয়ে একদিকে ২ মিনিট নাড়ুন যতক্ষণ না জমাট বাঁধে৤",
+   "ময়দা রাখার ফাঁকে পুর তৈরি করুন: মুরগি (500 গ্রাম) এর সাথে কুচি করা পেঁয়াজ, আদা, রসুন ও মসলা মিশিয়ে একদিকে ২ মিনিট নাড়ুন যতক্ষণ না জমাট বাঁধে৤",
    "ময়দা ১৬টি সমান বল করুন, প্রতিটি বল প্রায় ৮ সেমি চওড়া পাতলা গোল করে বেলুন, ধার মাঝখানের চেয়ে পাতলা রাখুন৤",
    "প্রতিটি গোলের মাঝখানে ১ টেবিল চামচ পুর দিন; বেশি পুর দেবেন না, নইলে রান্নার সময় ফেটে যাবে৤",
    "গোলটি অর্ধেক ভাঁজ করে ধারগুলো শক্ত করে চেপে বন্ধ করুন, আঙুলে ছোট ভাঁজ দিন যাতে পুর বের হতে না পারে৤",
@@ -5824,10 +6000,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Nepali Chicken Momo is a Snacks & Street Food dish from Nepal.",
+  "description_bn": "নেপাল চিকেন মোমো রেসিপি — Nepal এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Nepal"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5935,10 +6113,12 @@
    "plain-yoghurt"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Nepalese Chicken Curry is a Curry dish from Nepal.",
+  "description_bn": "নেপালি চিকেন কারি রেসিপি — Nepal এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Nepal"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6065,10 +6245,12 @@
    "tomato",
    "kacha-morich"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Nepalese Vegetable Momos is a Vegetarian dish from Nepal.",
+  "description_bn": "নেপালি ভেজিটেবল মোমো রেসিপি — Nepal এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Nepal"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6195,10 +6377,12 @@
    "vegetable-oil",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Nepali Thukpa is a Soup dish from Nepal.",
+  "description_bn": "নেপালি থুকপা রেসিপি — Nepal এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Nepal"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6243,7 +6427,6 @@
    "Put the water, ginger, cardamom, cloves, cinnamon, bay leaf and black pepper in a pan and bring to a boil.",
    "Keep the pot at a gentle bubble and stir now and then so nothing sticks or burns on the base.",
    "Turn the heat to low and simmer for 5 minutes until the water smells of spice.",
-   "Keep the pot at a gentle bubble and stir now and then so nothing sticks or burns on the base.",
    "Add the black tea leaves and simmer for 2 more minutes. Keep the pot at a gentle bubble and stir now and then so nothing sticks or burns on the base.",
    "Pour in the milk and sugar and stir well. Mix until everything looks even, with no dry patches or lumps left.",
    "Bring the chiya to a gentle boil, then lower the heat and simmer for 3 minutes. Keep the heat steady and stand well back, because hot oil can spit and burn your skin.",
@@ -6257,7 +6440,6 @@
    "প্যানে পানি, আদা, এলাচ, লবঙ্গ, দারুচিনি, তেজপাতা ও গোলমরিচ দিয়ে ফুটতে দিন৤",
    "হাঁড়িতে হালকা ফুটন্ত অবস্থা রাখুন ও মাঝে মাঝে নাড়ুন, যাতে তলায় কিছু লেগে না যায় বা পুড়ে না যায়৤",
    "আঁচ কমিয়ে ৫ মিনিট অল্প আঁচে রান্না করুন, যতক্ষণ না পানিতে মসলার গন্ধ ছড়ায়৤",
-   "হাঁড়িতে হালকা ফুটন্ত অবস্থা রাখুন ও মাঝে মাঝে নাড়ুন, যাতে তলায় কিছু লেগে না যায় বা পুড়ে না যায়৤",
    "কালো চা পাতা দিয়ে আরও ২ মিনিট অল্প আঁচে রান্না করুন৤ হাঁড়িতে হালকা ফুটন্ত অবস্থা রাখুন ও মাঝে মাঝে নাড়ুন, যাতে তলায় কিছু লেগে না যায় বা পুড়ে না যায়৤",
    "দুধ ও চিনি ঢেলে ভালোভাবে নাড়ুন৤ সবকিছু সমানভাবে মেশান, যাতে কোনো শুকনো অংশ বা দলা না থাকে৤",
    "চিয়া হালকা করে ফুটিয়ে আঁচ কমিয়ে ৩ মিনিট অল্প আঁচে রান্না করুন৤ আঁচ স্থির রাখুন ও দূরে দাঁড়ান, কারণ গরম তেল ছিটকে ত্বক পুড়িয়ে দিতে পারে৤",
@@ -6307,16 +6489,18 @@
    "green-cardamom-pods",
    "lobongo",
    "cinnamon-stick",
-   "tejpata"
+   "bay-leaf"
   ],
   "optional": [
    "chini-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Nepali Masala Chiya is a Drinks dish from Nepal.",
+  "description_bn": "নেপালি মাসালা চিয়া রেসিপি — Nepal এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Nepal"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6431,10 +6615,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Nepalese Cucumber Tomato Salad is a Salad & Sides dish from Nepal.",
+  "description_bn": "নেপালি শসা-টমেটো সালাদ রেসিপি — Nepal এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Nepal"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6555,10 +6741,12 @@
    "chilli-sauce",
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Nepali Chowmein is a Noodles & Pasta dish from Nepal.",
+  "description_bn": "নেপালি চাউমিন রেসিপি — Nepal এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Nepal"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6679,10 +6867,12 @@
    "chilli-powder",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Nepali Aloo Tama is a Vegetarian dish from Nepal.",
+  "description_bn": "নেপালি আলু তামা রেসিপি — Nepal এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Nepal"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6796,10 +6986,12 @@
   "optional": [
    "pickles"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Nepali Roti is a Bread & Roti dish from Nepal.",
+  "description_bn": "নেপালি রুটি রেসিপি — Nepal এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Nepal"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6913,10 +7105,12 @@
    "lebur-rosh",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Nepali Sekuwa is a BBQ & Grill dish from Nepal.",
+  "description_bn": "নেপালি সেকুয়া রেসিপি — Nepal এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Nepal"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7031,10 +7225,12 @@
    "vegetable-oil",
    "desiccated-coconut"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Nepali Sel Roti is a Breakfast dish from Nepal.",
+  "description_bn": "নেপালি সেল রোটি রেসিপি — Nepal এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Nepal"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7086,9 +7282,7 @@
    "Add the beans and water and bring to a boil. Keep the heat low so the liquid bubbles gently, not hard, and stir now and then so nothing sticks to the bottom of the pot.",
    "Check the pot after 5 minutes: the liquid should bubble gently at the edges, not boil hard, and if it is boiling hard, turn the heat down to low at once.",
    "Lower the heat and simmer for 60 minutes until the beans are tender and the soup is thick. Keep the heat low so the liquid bubbles gently, not hard, and stir now and then so nothing sticks to the bottom of the pot.",
-   "Check the pot after 5 minutes: the liquid should bubble gently at the edges, not boil hard, and if it is boiling hard, turn the heat down to low at once.",
-   "Season with salt and serve hot sprinkled with fresh coriander. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
-   "Look, smell and taste as you go: the food should look golden or soft, smell warm and fresh, and if it smells sharp or burnt, turn the heat down to low at once."
+   "Season with salt and serve hot sprinkled with fresh coriander. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step."
   ],
   "steps_bn": [
    "ভিজানো শিমের দানা পানি ঝরিয়ে ভালোভাবে ধুয়ে নিন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
@@ -7100,9 +7294,7 @@
    "শিমের দানা ও পানি দিয়ে ফুটতে দিন৤ আঁচ কম রাখুন, যাতে তরলটি জোরে নয়, হালকাভাবে ফোটে, এবং মাঝে মাঝে নাড়ুন, যাতে কিছু পাতিলের তলায় লেগে না যায়৤",
    "৫ মিনিট পর পাতিলটি দেখে নিন: তরলটি কিনারায় হালকাভাবে ফুটতে হবে, জোরে নয়, এবং জোরে ফুটলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤",
    "আঁচ কমিয়ে ৬০ মিনিট রান্না করুন, যতক্ষণ না শিম নরম হয় ও স্যুপ ঘন হয়৤ আঁচ কম রাখুন, যাতে তরলটি জোরে নয়, হালকাভাবে ফোটে, এবং মাঝে মাঝে নাড়ুন, যাতে কিছু পাতিলের তলায় লেগে না যায়৤",
-   "৫ মিনিট পর পাতিলটি দেখে নিন: তরলটি কিনারায় হালকাভাবে ফুটতে হবে, জোরে নয়, এবং জোরে ফুটলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤",
-   "লবণ দিয়ে তাজা ধনেপাতা ছিটিয়ে গরম গরম পরিবেশন করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
-   "দেখুন, গন্ধ শুঁকুন ও স্বাদ দেখে এগিয়ে যান: খাবারটি সোনালি বা নরম দেখাতে হবে, গন্ধ উষ্ণ ও তাজা হতে হবে, এবং তীব্র বা পোড়া গন্ধ পেলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤"
+   "লবণ দিয়ে তাজা ধনেপাতা ছিটিয়ে গরম গরম পরিবেশন করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤"
   ],
   "photos": [
    "/img/recipes/nepali-kwati-soup-1.webp",
@@ -7151,10 +7343,12 @@
    "pani",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Nepali Kwati Soup is a Soup dish from Nepal.",
+  "description_bn": "নেপালি ক্বাতি স্যুপ রেসিপি — Nepal এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Nepal"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7264,12 +7458,14 @@
    "lobongo"
   ],
   "optional": [
-   "tejpata"
+   "bay-leaf"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Nepali Masala Milk Tea is a Drinks dish from Nepal.",
+  "description_bn": "নেপালি মসলা দুধ চা রেসিপি — Nepal এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Nepal"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7384,10 +7580,12 @@
    "turmeric-powder",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Nepali Puri Tarkari is a Breakfast dish from Nepal.",
+  "description_bn": "নেপালি পুরি তরকারি রেসিপি — Nepal এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Nepal"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7508,10 +7706,12 @@
    "lobon-chikon",
    "dhonepata"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Nepali Chicken Curry is a Curry dish from Nepal.",
+  "description_bn": "নেপালি মুরগির কারি রেসিপি — Nepal এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Nepal"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7618,7 +7818,7 @@
    "lobon-chikon",
    "ghee",
    "lentil-soup",
-   "palak",
+   "spinach",
    "pickles",
    "tomato"
   ],
@@ -7626,10 +7826,12 @@
    "kacha-morich",
    "mustard-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Dhido is a Breakfast dish from Nepal.",
+  "description_bn": "ঢিঁড়ো রেসিপি — Nepal এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Nepal"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7743,7 +7945,11 @@
    "soybean"
   ],
   "description": "Nepal's tangy soup of fermented mustard greens with tomato and onion.",
-  "description_bn": "নেপালের টক স্যুপ: ফারমেন্টেড সরিষা শাক, টমেটো ও পেঁয়াজসহ।"
+  "description_bn": "নেপালের টক স্যুপ: ফারমেন্টেড সরিষা শাক, টমেটো ও পেঁয়াজসহ।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chatamari",
@@ -7860,7 +8066,11 @@
    "dhonepata"
   ],
   "description": "A Newari rice flour crêpe topped with egg, chicken and tomato, the Nepali pizza.",
-  "description_bn": "নেওয়ারি চালের ময়দার ক্রেপ, ডিম, মুরগি ও টমেটোসহ, নেপালি পিৎজা।"
+  "description_bn": "নেওয়ারি চালের ময়দার ক্রেপ, ডিম, মুরগি ও টমেটোসহ, নেপালি পিৎজা।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sel-roti",
@@ -7969,7 +8179,11 @@
    "sesame-oil"
   ],
   "description": "Ring-shaped sweet rice-flour doughnuts, crisp outside and soft inside.",
-  "description_bn": "আংটির আকারের মিষ্টি চালের ডোনাট, বাইরে মচমচে ভেতরে নরম।"
+  "description_bn": "আংটির আকারের মিষ্টি চালের ডোনাট, বাইরে মচমচে ভেতরে নরম।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "thukpa",
@@ -8089,7 +8303,11 @@
    "lemon"
   ],
   "description": "Himalayan noodle soup with chicken and vegetables in a warming chilli broth.",
-  "description_bn": "হিমালয়ের নুডলস স্যুপ, মুরগি ও সবজি দিয়ে ঝাল ঝোলে।"
+  "description_bn": "হিমালয়ের নুডলস স্যুপ, মুরগি ও সবজি দিয়ে ঝাল ঝোলে।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dal-bhat",
@@ -8207,12 +8425,16 @@
    "jira"
   ],
   "optional": [
-   "palak",
+   "spinach",
    "ghee",
    "kacha-morich"
   ],
   "description": "Lentils and rice with vegetables — Nepal's national meal, eaten twice a day.",
-  "description_bn": "ডাল-ভাত সবজি দিয়ে — নেপালের জাতীয় খাবার, দিনে দুবার খাওয়া হয়।"
+  "description_bn": "ডাল-ভাত সবজি দিয়ে — নেপালের জাতীয় খাবার, দিনে দুবার খাওয়া হয়।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-momo",
@@ -8326,6 +8548,10 @@
    "jira"
   ],
   "description": "Steamed dumplings filled with spiced chicken — Nepal's beloved street snack.",
-  "description_bn": "মশলাদার মুরগি ভরা ভাপের ডাম্পলিং — নেপালের প্রিয় স্ট্রিট স্ন্যাকস।"
+  "description_bn": "মশলাদার মুরগি ভরা ভাপের ডাম্পলিং — নেপালের প্রিয় স্ট্রিট স্ন্যাকস।",
+  "cuisines": [
+   "Nepal"
+  ],
+  "unified_from": "both"
  }
 ]

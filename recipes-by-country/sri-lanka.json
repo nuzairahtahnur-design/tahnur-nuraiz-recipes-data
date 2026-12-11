@@ -102,11 +102,13 @@
    "elach",
    "kithul-treacle"
   ],
-  "optional": [
-   "kishmish"
-  ],
+  "optional": [],
   "description": "Steamed rice-flour crumbs bound with treacle, a Sri Lankan sweet.",
-  "description_bn": "গুড় দিয়ে বাঁধা ভাপের চালের গুঁড়োর টুকরো, শ্রীলঙ্কার মিষ্টি।"
+  "description_bn": "গুড় দিয়ে বাঁধা ভাপের চালের গুঁড়োর টুকরো, শ্রীলঙ্কার মিষ্টি।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "undu-walalu",
@@ -217,7 +219,11 @@
    "coconut"
   ],
   "description": "Fried coils of urad-bean batter soaked in treacle, a Sri Lankan New Year sweet.",
-  "description_bn": "গুড়ে ভেজানো ভাজা বিউলির ডালের কুণ্ডলী, শ্রীলঙ্কার নববর্ষের মিষ্টি।"
+  "description_bn": "গুড়ে ভেজানো ভাজা বিউলির ডালের কুণ্ডলী, শ্রীলঙ্কার নববর্ষের মিষ্টি।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pani-appa",
@@ -326,7 +332,11 @@
   ],
   "optional": [],
   "description": "Sweet hopper pancake with treacle, a Sri Lankan breakfast sweet.",
-  "description_bn": "গুড় দিয়ে মিষ্টি হপার প্যানকেক, শ্রীলঙ্কার নাশতার মিষ্টি।"
+  "description_bn": "গুড় দিয়ে মিষ্টি হপার প্যানকেক, শ্রীলঙ্কার নাশতার মিষ্টি।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "curd-treacle",
@@ -430,7 +440,11 @@
   ],
   "optional": [],
   "description": "Thick buffalo curd drizzled with palm treacle, Sri Lanka's beloved dessert.",
-  "description_bn": "খেজুরের গুড় ঢেলে ঘন মহিষের দই, শ্রীলঙ্কার প্রিয় মিষ্টি।"
+  "description_bn": "খেজুরের গুড় ঢেলে ঘন মহিষের দই, শ্রীলঙ্কার প্রিয় মিষ্টি।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "halapa",
@@ -535,11 +549,13 @@
    "kithul-treacle",
    "finger-millet"
   ],
-  "optional": [
-   "kishmish"
-  ],
+  "optional": [],
   "description": "Millet and rice-flour dough steamed in a leaf, a Sri Lankan sweet.",
-  "description_bn": "পাতায় ভাপে রান্না বাজরা ও চালের গুঁড়োর খামির, শ্রীলঙ্কার মিষ্টি।"
+  "description_bn": "পাতায় ভাপে রান্না বাজরা ও চালের গুঁড়োর খামির, শ্রীলঙ্কার মিষ্টি।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "thala-guli",
@@ -640,11 +656,13 @@
    "kishmish",
    "elach"
   ],
-  "optional": [
-   "peanuts"
-  ],
+  "optional": [],
   "description": "Sesame and jaggery balls, a Sri Lankan New Year sweet.",
-  "description_bn": "তিল ও গুড়ের বল, শ্রীলঙ্কার নববর্ষের মিষ্টি।"
+  "description_bn": "তিল ও গুড়ের বল, শ্রীলঙ্কার নববর্ষের মিষ্টি।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kalu-dodol",
@@ -750,11 +768,13 @@
    "chaler-gura",
    "elach"
   ],
-  "optional": [
-   "almond"
-  ],
+  "optional": [],
   "description": "Dark sticky coconut-jaggery sweet stirred for hours, Hambantota's famous sweet.",
-  "description_bn": "ঘণ্টার পর ঘণ্টা নাড়া গাঢ় আঠালো নারকেল-গুড়ের মিষ্টি, হাম্বানটোটার বিখ্যাত।"
+  "description_bn": "ঘণ্টার পর ঘণ্টা নাড়া গাঢ় আঠালো নারকেল-গুড়ের মিষ্টি, হাম্বানটোটার বিখ্যাত।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mung-kavum",
@@ -861,11 +881,13 @@
    "elach",
    "kithul-treacle"
   ],
-  "optional": [
-   "sesame-seeds"
-  ],
+  "optional": [],
   "description": "Diamond-shaped mung-bean and rice-flour sweet, a Sinhala New Year favourite.",
-  "description_bn": "হীরার আকারের মুগ ও চালের গুঁড়োর মিষ্টি, সিংহলি নববর্ষের প্রিয়।"
+  "description_bn": "হীরার আকারের মুগ ও চালের গুঁড়োর মিষ্টি, সিংহলি নববর্ষের প্রিয়।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "aggala",
@@ -974,7 +996,11 @@
   ],
   "optional": [],
   "description": "Peppery sweet rice balls, a Sri Lankan village tea-time sweet.",
-  "description_bn": "গোলমরিচের মিষ্টি চালের বল, শ্রীলঙ্কার গ্রামের চায়ের মিষ্টি।"
+  "description_bn": "গোলমরিচের মিষ্টি চালের বল, শ্রীলঙ্কার গ্রামের চায়ের মিষ্টি।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "aasmi",
@@ -1000,14 +1026,14 @@
    "Cinnamon Roll - 200 g (optional)"
   ],
   "ingredients_bn": [
-   "লম্বা দানার সাদা চাল - 200 g",
-   "নারকেলের দুধ - 200 ml",
-   "ঘি - 40 g",
-   "দুধ - 200 ml",
-   "জাফরান - এক চিমটি (1 g)",
-   "চালের গুঁড়া - 300 g",
-   "চিনি - ১.৫ টেবিল চামচ (20 g)",
-   "সিনামন রোল - 200 g (ঐচ্ছিক)"
+   "লম্বা দানার সাদা চাল - 200 গ্রাম",
+   "নারকেলের দুধ - 200 মিলি",
+   "ঘি - 40 গ্রাম",
+   "দুধ - 200 মিলি",
+   "জাফরান - এক চিমটি (1 গ্রাম)",
+   "চালের গুঁড়া - 300 গ্রাম",
+   "চিনি - ১.৫ টেবিল চামচ (20 গ্রাম)",
+   "সিনামন রোল - 200 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Measure the flour and dry ingredients into a large bowl and mix well. Break up any lumps so the batter or dough is completely smooth.",
@@ -1080,7 +1106,11 @@
    "cinnamon-roll"
   ],
   "description": "Lacy fried sweet with coloured syrup, a Sinhala New Year treat.",
-  "description_bn": "রঙিন শিরা দিয়ে জালির মতো ভাজা মিষ্টি, সিংহলি নববর্ষের উপহার।"
+  "description_bn": "রঙিন শিরা দিয়ে জালির মতো ভাজা মিষ্টি, সিংহলি নববর্ষের উপহার।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "egg-hopper",
@@ -1108,16 +1138,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "লম্বা দানার সাদা চাল - 200 g",
-   "নারকেলের দুধ - 200 ml",
-   "ইস্ট - ২ চা চামচ (10 g)",
-   "ঘি - 40 g",
-   "দুধ - 200 ml",
+   "লম্বা দানার সাদা চাল - 200 গ্রাম",
+   "নারকেলের দুধ - 200 মিলি",
+   "ইস্ট - ২ চা চামচ (10 গ্রাম)",
+   "ঘি - 40 গ্রাম",
+   "দুধ - 200 মিলি",
    "ডিম - ৪টি ডিম",
-   "চালের গুঁড়া - 300 g",
-   "চিনি - ১.৫ টেবিল চামচ (20 g)",
+   "চালের গুঁড়া - 300 গ্রাম",
+   "চিনি - ১.৫ টেবিল চামচ (20 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Mix the Rice Flour with the coconut milk, milk, sugar and yeast in a large bowl. Stir well until the batter is smooth with no lumps, then cover and leave it to ferment for 4 hours, or overnight in a cool place.",
@@ -1188,7 +1218,11 @@
   ],
   "optional": [],
   "description": "Bowl-shaped rice pancake with an egg cracked in the centre, Sri Lanka's breakfast icon.",
-  "description_bn": "মাঝে ডিম ভাঙা বাটির আকারের চালের প্যানকেক, শ্রীলঙ্কার নাশতার আইকন।"
+  "description_bn": "মাঝে ডিম ভাঙা বাটির আকারের চালের প্যানকেক, শ্রীলঙ্কার নাশতার আইকন।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "milk-toffee",
@@ -1214,14 +1248,14 @@
    "Cardamom - 1 teaspoon (5 g)"
   ],
   "ingredients_bn": [
-   "দুধ - 200 ml",
-   "মাখন - ২ টেবিল চামচ (30 g)",
-   "কাজু বাদাম - 100 g",
-   "কাঠবাদাম - ৪ টেবিল চামচ (60 g)",
-   "কিশমিশ - 40 g",
-   "চিনি - ১.৫ টেবিল চামচ (20 g)",
-   "কনডেন্সড মিল্ক - 40 g",
-   "এলাচ - ১ চা চামচ (5 g)"
+   "দুধ - 200 মিলি",
+   "মাখন - ২ টেবিল চামচ (30 গ্রাম)",
+   "কাজু বাদাম - 100 গ্রাম",
+   "কাঠবাদাম - ৪ টেবিল চামচ (60 গ্রাম)",
+   "কিশমিশ - 40 গ্রাম",
+   "চিনি - ১.৫ টেবিল চামচ (20 গ্রাম)",
+   "কনডেন্সড মিল্ক - 40 গ্রাম",
+   "এলাচ - ১ চা চামচ (5 গ্রাম)"
   ],
   "steps_en": [
    "Measure out all the ingredients before you start, and grease a plate or tray lightly with butter so the finished sweet does not stick. Sweet-making moves fast once the pan is hot.",
@@ -1291,11 +1325,13 @@
    "condensed-milk",
    "elach"
   ],
-  "optional": [
-   "almond"
-  ],
+  "optional": [],
   "description": "Soft crumbly milk toffee with cashews, a Sri Lankan sweet-shop classic.",
-  "description_bn": "কাজু দিয়ে নরম ভুরভুরে দুধের টফি, শ্রীলঙ্কার মিষ্টির দোকানের ক্লাসিক।"
+  "description_bn": "কাজু দিয়ে নরম ভুরভুরে দুধের টফি, শ্রীলঙ্কার মিষ্টির দোকানের ক্লাসিক।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "love-cake",
@@ -1322,15 +1358,15 @@
    "Ghee - 3 tablespoons (45 g)"
   ],
   "ingredients_bn": [
-   "সুজি - 200 g",
-   "কাজু বাদাম - 100 g",
-   "গোলাপ জল - ২ চা চামচ (10 g)",
-   "কাঠবাদাম - ৪ টেবিল চামচ (60 g)",
-   "দুধ - 200 ml",
-   "চিনি - ১.৫ টেবিল চামচ (20 g)",
+   "সুজি - 200 গ্রাম",
+   "কাজু বাদাম - 100 গ্রাম",
+   "গোলাপ জল - ২ চা চামচ (10 গ্রাম)",
+   "কাঠবাদাম - ৪ টেবিল চামচ (60 গ্রাম)",
+   "দুধ - 200 মিলি",
+   "চিনি - ১.৫ টেবিল চামচ (20 গ্রাম)",
    "ডিম - ৪টি ডিম",
-   "পেস্তা বাদাম - ৪ টেবিল চামচ (60 g) (ঐচ্ছিক)",
-   "ঘি - ৩ টেবিল চামচ (45 g)"
+   "পেস্তা বাদাম - ৪ টেবিল চামচ (60 গ্রাম) (ঐচ্ছিক)",
+   "ঘি - ৩ টেবিল চামচ (45 গ্রাম)"
   ],
   "steps_en": [
    "Grease a round cake tin lightly with ghee and line the bottom with baking paper. Preheat the oven to 170°C so it is fully hot before the batter goes in.",
@@ -1403,7 +1439,11 @@
    "pistachio"
   ],
   "description": "Dense moist semolina-cashew cake, Sri Lanka's Christmas classic.",
-  "description_bn": "ঘন নরম সুজি-কাজুর কেক, শ্রীলঙ্কার বড়দিনের ক্লাসিক।"
+  "description_bn": "ঘন নরম সুজি-কাজুর কেক, শ্রীলঙ্কার বড়দিনের ক্লাসিক।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bibikkan",
@@ -1431,16 +1471,16 @@
    "Milk - 200 ml"
   ],
   "ingredients_bn": [
-   "সুজি - 200 g",
-   "নারকেল - 200 g",
-   "কিশমিশ - 40 g",
-   "ঘি - 40 g",
-   "কাঠবাদাম - ৪ টেবিল চামচ (60 g)",
-   "চালের গুঁড়া - 300 g",
-   "জায়ফল - ১ চা চামচ (5 g)",
-   "কিথুল ট্রিকল - 40 g",
+   "সুজি - 200 গ্রাম",
+   "নারকেল - 200 গ্রাম",
+   "কিশমিশ - 40 গ্রাম",
+   "ঘি - 40 গ্রাম",
+   "কাঠবাদাম - ৪ টেবিল চামচ (60 গ্রাম)",
+   "চালের গুঁড়া - 300 গ্রাম",
+   "জায়ফল - ১ চা চামচ (5 গ্রাম)",
+   "কিথুল ট্রিকল - 40 গ্রাম",
    "ডিম - ৪টি ডিম",
-   "দুধ - 200 ml"
+   "দুধ - 200 মিলি"
   ],
   "steps_en": [
    "Grease a round cake tin lightly with ghee and line the bottom with baking paper. Preheat the oven to 170°C so it is fully hot before the batter goes in.",
@@ -1510,11 +1550,13 @@
    "nutmeg",
    "kithul-treacle"
   ],
-  "optional": [
-   "almond"
-  ],
+  "optional": [],
   "description": "Dark moist coconut cake, Sri Lanka's Christmas and New Year cake.",
-  "description_bn": "গাঢ় নরম নারকেলের কেক, শ্রীলঙ্কার বড়দিন ও নববর্ষের কেক।"
+  "description_bn": "গাঢ় নরম নারকেলের কেক, শ্রীলঙ্কার বড়দিন ও নববর্ষের কেক।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "aluwa",
@@ -1540,14 +1582,14 @@
    "Cloves - 1 teaspoon (5 g)"
   ],
   "ingredients_bn": [
-   "লম্বা দানার সাদা চাল - 200 g",
-   "দুধ - 200 ml",
-   "মাখন - ২ টেবিল চামচ (30 g)",
-   "কাজু বাদাম - 100 g",
-   "কাঠবাদাম - ৪ টেবিল চামচ (60 g)",
-   "চিনি - ১.৫ টেবিল চামচ (20 g)",
-   "চালের গুঁড়া - 300 g",
-   "লবঙ্গ - ১ চা চামচ (5 g)"
+   "লম্বা দানার সাদা চাল - 200 গ্রাম",
+   "দুধ - 200 মিলি",
+   "মাখন - ২ টেবিল চামচ (30 গ্রাম)",
+   "কাজু বাদাম - 100 গ্রাম",
+   "কাঠবাদাম - ৪ টেবিল চামচ (60 গ্রাম)",
+   "চিনি - ১.৫ টেবিল চামচ (20 গ্রাম)",
+   "চালের গুঁড়া - 300 গ্রাম",
+   "লবঙ্গ - ১ চা চামচ (5 গ্রাম)"
   ],
   "steps_en": [
    "Measure out all the ingredients before you start, and grease a plate or tray lightly with butter so the finished sweet does not stick. Sweet-making moves fast once the pan is hot.",
@@ -1617,11 +1659,13 @@
    "chaler-gura",
    "lobongo"
   ],
-  "optional": [
-   "almond"
-  ],
+  "optional": [],
   "description": "Firm diamond-shaped rice-flour sweet, a Sri Lankan festival favourite.",
-  "description_bn": "শক্ত হীরার আকারের চালের গুঁড়োর মিষ্টি, শ্রীলঙ্কার উৎসবের প্রিয়।"
+  "description_bn": "শক্ত হীরার আকারের চালের গুঁড়োর মিষ্টি, শ্রীলঙ্কার উৎসবের প্রিয়।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kavum",
@@ -1647,14 +1691,14 @@
    "Kithul Treacle - 40 g"
   ],
   "ingredients_bn": [
-   "লম্বা দানার সাদা চাল - 200 g",
-   "নারকেলের দুধ - 200 ml",
-   "ঘি - 40 g",
-   "তিল - ২ চা চামচ (10 g)",
-   "দুধ - 200 ml",
-   "চালের গুঁড়া - 300 g",
-   "এলাচ - ১ চা চামচ (5 g)",
-   "কিথুল ট্রিকল - 40 g"
+   "লম্বা দানার সাদা চাল - 200 গ্রাম",
+   "নারকেলের দুধ - 200 মিলি",
+   "ঘি - 40 গ্রাম",
+   "তিল - ২ চা চামচ (10 গ্রাম)",
+   "দুধ - 200 মিলি",
+   "চালের গুঁড়া - 300 গ্রাম",
+   "এলাচ - ১ চা চামচ (5 গ্রাম)",
+   "কিথুল ট্রিকল - 40 গ্রাম"
   ],
   "steps_en": [
    "Measure the flour and dry ingredients into a large bowl and mix well. Break up any lumps so the batter or dough is completely smooth.",
@@ -1724,11 +1768,13 @@
    "elach",
    "kithul-treacle"
   ],
-  "optional": [
-   "sesame-seeds"
-  ],
+  "optional": [],
   "description": "Deep-fried oil cakes of rice flour and treacle, a Sinhala New Year sweet.",
-  "description_bn": "চালের গুঁড়ো ও গুড়ের ভাজা তেলের কেক, সিংহলি নববর্ষের মিষ্টি।"
+  "description_bn": "চালের গুঁড়ো ও গুড়ের ভাজা তেলের কেক, সিংহলি নববর্ষের মিষ্টি।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kokis",
@@ -1755,14 +1801,14 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "লম্বা দানার সাদা চাল - 200 g",
-   "নারকেলের দুধ - 200 ml",
-   "ঘি - 40 g",
-   "দুধ - 200 ml",
-   "তিল - ২ চা চামচ (10 g)",
-   "চালের গুঁড়া - 300 g",
+   "লম্বা দানার সাদা চাল - 200 গ্রাম",
+   "নারকেলের দুধ - 200 মিলি",
+   "ঘি - 40 গ্রাম",
+   "দুধ - 200 মিলি",
+   "তিল - ২ চা চামচ (10 গ্রাম)",
+   "চালের গুঁড়া - 300 গ্রাম",
    "ডিম - ৪টি ডিম",
-   "হলুদ পাতা - ৪ টেবিল চামচ (60 g) (ঐচ্ছিক)",
+   "হলুদ পাতা - ৪ টেবিল চামচ (60 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -1836,7 +1882,11 @@
    "turmeric-leaves"
   ],
   "description": "Crisp flower-shaped fried rice-flour snacks, a Sinhala New Year favourite.",
-  "description_bn": "ফুলের আকারের মুচমুচে ভাজা চালের গুঁড়োর স্ন্যাক, সিংহলি নববর্ষের প্রিয়।"
+  "description_bn": "ফুলের আকারের মুচমুচে ভাজা চালের গুঁড়োর স্ন্যাক, সিংহলি নববর্ষের প্রিয়।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lunu-miris",
@@ -1860,11 +1910,11 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "পেঁয়াজ - 200 g",
-   "কাঁচা মরিচের পেস্ট - ২ টেবিল চামচ (30 g)",
+   "পেঁয়াজ - 200 গ্রাম",
+   "কাঁচা মরিচের পেস্ট - ২ টেবিল চামচ (30 গ্রাম)",
    "লেবু - ২টি লেবু",
-   "ধনে বীজ - ২ চা চামচ (10 g)",
-   "টমেটো - 200 g",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম)",
+   "টমেটো - 200 গ্রাম",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -1932,11 +1982,13 @@
    "coriander-seeds",
    "tomato"
   ],
-  "optional": [
-   "tomato"
-  ],
+  "optional": [],
   "description": "Fiery onion-chilli relish, the classic partner of kiribath.",
-  "description_bn": "ঝাল পেঁয়াজ-মরিচের আচার, কিরিবাথের ক্লাসিক সঙ্গী।"
+  "description_bn": "ঝাল পেঁয়াজ-মরিচের আচার, কিরিবাথের ক্লাসিক সঙ্গী।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gotukola-sambol",
@@ -1962,13 +2014,13 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "নারকেল - 200 g",
-   "পেঁয়াজ - 200 g",
-   "কাঁচা মরিচের পেস্ট - ২ টেবিল চামচ (30 g)",
+   "নারকেল - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "কাঁচা মরিচের পেস্ট - ২ টেবিল চামচ (30 গ্রাম)",
    "লেবু - ২টি লেবু",
-   "টমেটো - 200 g",
-   "থানকুনি - 200 g",
-   "ধনে বীজ - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "টমেটো - 200 গ্রাম",
+   "থানকুনি - 200 গ্রাম",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -2041,7 +2093,11 @@
    "coriander-seeds"
   ],
   "description": "Fresh pennywort salad with coconut and lime, a Sri Lankan health food.",
-  "description_bn": "নারকেল ও লেবু দিয়ে তাজা থানকুনি পাতার সালাদ, শ্রীলঙ্কার স্বাস্থ্যকর খাবার।"
+  "description_bn": "নারকেল ও লেবু দিয়ে তাজা থানকুনি পাতার সালাদ, শ্রীলঙ্কার স্বাস্থ্যকর খাবার।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "brinjal-moju",
@@ -2071,17 +2127,17 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "পেঁয়াজ - 265 g",
-   "কাঁচা মরিচের পেস্ট - 40 g",
-   "আদার পেস্ট - 40 g",
-   "রসুনের পেস্ট - 40 g",
-   "সরিষার তেল - 55 g",
+   "পেঁয়াজ - 265 গ্রাম",
+   "কাঁচা মরিচের পেস্ট - 40 গ্রাম",
+   "আদার পেস্ট - 40 গ্রাম",
+   "রসুনের পেস্ট - 40 গ্রাম",
+   "সরিষার তেল - 55 গ্রাম",
    "লেবু - ২টি লেবু",
-   "ধনে বীজ - ২ চা চামচ (10 g)",
-   "বেগুন - 400 g",
-   "ভিনেগার - 25 g",
-   "চিনি - 25 g",
-   "টমেটো - 265 g (ঐচ্ছিক)",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম)",
+   "বেগুন - 400 গ্রাম",
+   "ভিনেগার - 25 গ্রাম",
+   "চিনি - 25 গ্রাম",
+   "টমেটো - 265 গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -2158,7 +2214,11 @@
    "tomato"
   ],
   "description": "Sweet-sour pickled brinjal, a Sri Lankan festive relish.",
-  "description_bn": "টক-মিষ্টি আচার বেগুন, শ্রীলঙ্কার উৎসবের আচার।"
+  "description_bn": "টক-মিষ্টি আচার বেগুন, শ্রীলঙ্কার উৎসবের আচার।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "polos-curry",
@@ -2189,19 +2249,19 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "কাঁঠাল - 400 g",
-   "নারকেলের দুধ - 265 ml",
-   "পেঁয়াজ - 265 g",
-   "টমেটো - 265 g",
-   "আদার পেস্ট - 40 g",
-   "রসুনের পেস্ট - 40 g",
-   "কাঁচা মরিচের পেস্ট - 40 g",
-   "কারি পাতা - 25 g",
-   "হলুদ - ২ চা চামচ (10 g)",
-   "গরম মশলা - ২ চা চামচ (10 g)",
-   "ধনে বীজ - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "কাঁঠাল - 400 গ্রাম",
+   "নারকেলের দুধ - 265 মিলি",
+   "পেঁয়াজ - 265 গ্রাম",
+   "টমেটো - 265 গ্রাম",
+   "আদার পেস্ট - 40 গ্রাম",
+   "রসুনের পেস্ট - 40 গ্রাম",
+   "কাঁচা মরিচের পেস্ট - 40 গ্রাম",
+   "কারি পাতা - 25 গ্রাম",
+   "হলুদ - ২ চা চামচ (10 গ্রাম)",
+   "গরম মশলা - ২ চা চামচ (10 গ্রাম)",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash the Jackfruit well under cold running water and drain it in a colander. Cut it into even pieces about 3 cm across so it cooks evenly and soaks up the masala. Keep the pieces similar in size or the small ones will turn mushy. Polos is young jackfruit, which cooks soft like meat and soaks up the coconut curry.",
@@ -2277,7 +2337,11 @@
    "coriander-seeds"
   ],
   "description": "Young jackfruit curry in coconut milk, Sri Lanka's \"vegetarian meat\".",
-  "description_bn": "নারকেল দুধে কাঁচা কাঁঠালের ঝোল, শ্রীলঙ্কার \"নিরামিষ মাংস\"।"
+  "description_bn": "নারকেল দুধে কাঁচা কাঁঠালের ঝোল, শ্রীলঙ্কার \"নিরামিষ মাংস\"।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pittu",
@@ -2303,14 +2367,14 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "নারকেল - 200 g",
-   "লম্বা দানার সাদা চাল - 200 g",
-   "দুধ - 200 ml",
-   "ঘি - 40 g",
-   "তিল - ২ চা চামচ (10 g)",
-   "চালের গুঁড়া - 300 g",
+   "নারকেল - 200 গ্রাম",
+   "লম্বা দানার সাদা চাল - 200 গ্রাম",
+   "দুধ - 200 মিলি",
+   "ঘি - 40 গ্রাম",
+   "তিল - ২ চা চামচ (10 গ্রাম)",
+   "চালের গুঁড়া - 300 গ্রাম",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Measure the Rice Flour into a large bowl and add the salt. Pour in warm water a little at a time while mixing, until you have a soft dough that holds together without sticking to your hands.",
@@ -2380,7 +2444,11 @@
   ],
   "optional": [],
   "description": "Steamed cylinders of rice flour and coconut, eaten with curry or banana.",
-  "description_bn": "চালের গুঁড়ো ও নারকেলের ভাপের সিলিন্ডার, ঝোল বা কলার সঙ্গে।"
+  "description_bn": "চালের গুঁড়ো ও নারকেলের ভাপের সিলিন্ডার, ঝোল বা কলার সঙ্গে।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pol-roti",
@@ -2407,15 +2475,15 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "নারকেল - 200 g",
-   "লম্বা দানার সাদা চাল - 200 g",
-   "পেঁয়াজ - 200 g",
-   "কাঁচা মরিচের পেস্ট - ২ টেবিল চামচ (30 g)",
-   "সরিষার তেল - 40 g",
-   "চালের গুঁড়া - 300 g",
-   "ধনে বীজ - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "নারকেল - 200 গ্রাম",
+   "লম্বা দানার সাদা চাল - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "কাঁচা মরিচের পেস্ট - ২ টেবিল চামচ (30 গ্রাম)",
+   "সরিষার তেল - 40 গ্রাম",
+   "চালের গুঁড়া - 300 গ্রাম",
+   "ধনে বীজ - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Measure the flour into a large mixing bowl and make a well in the centre. Add the mustard oil and salt, then pour in warm water a little at a time while mixing with your hand.",
@@ -2487,7 +2555,11 @@
    "coriander-seeds"
   ],
   "description": "Thick coconut flatbread cooked on a griddle, Sri Lanka's everyday bread.",
-  "description_bn": "তাওয়ায় সেঁকা মোটা নারকেলের রুটি, শ্রীলঙ্কার প্রতিদিনের রুটি।"
+  "description_bn": "তাওয়ায় সেঁকা মোটা নারকেলের রুটি, শ্রীলঙ্কার প্রতিদিনের রুটি।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "elumas-curry",
@@ -2596,7 +2668,11 @@
    "kacha-morich"
   ],
   "description": "Sri Lankan brinjal curry in coconut milk with tamarind and roasted spices.",
-  "description_bn": "শ্রীলঙ্কার বেগুনের কারি, নারকেলের দুধে তেঁতুল ও ভাজা মসলাসহ।"
+  "description_bn": "শ্রীলঙ্কার বেগুনের কারি, নারকেলের দুধে তেঁতুল ও ভাজা মসলাসহ।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kaju-maluwa",
@@ -2705,7 +2781,11 @@
    "kacha-morich"
   ],
   "description": "A rich Sri Lankan curry of cashews in coconut milk with roasted spices.",
-  "description_bn": "সমৃদ্ধ শ্রীলঙ্কার কারি: নারকেলের দুধে কাজু, ভাজা মসলাসহ।"
+  "description_bn": "সমৃদ্ধ শ্রীলঙ্কার কারি: নারকেলের দুধে কাজু, ভাজা মসলাসহ।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kiri-hodi",
@@ -2814,7 +2894,11 @@
    "lime"
   ],
   "description": "A mild Sri Lankan coconut milk gravy with turmeric, fenugreek and curry leaves.",
-  "description_bn": "মৃদু শ্রীলঙ্কার নারকেলের দুধের ঝোল, হলুদ, মেথি ও কারি পাতাসহ।"
+  "description_bn": "মৃদু শ্রীলঙ্কার নারকেলের দুধের ঝোল, হলুদ, মেথি ও কারি পাতাসহ।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "seeni-sambol",
@@ -2885,7 +2969,7 @@
    "kcal": 148,
    "protein": 2,
    "carbs": 37,
-   "fat": 0,
+   "fat": 3.5,
    "fiber_g": 32.9,
    "sugar_g": 37.0,
    "sodium_mg": 1528,
@@ -2919,7 +3003,11 @@
    "lime"
   ],
   "description": "Sweet-sour caramelised onion relish with tamarind, cinnamon and chillies.",
-  "description_bn": "মিষ্টি-টক ক্যারামেলাইজড পেঁয়াজের আচার, তেঁতুল, দারুচিনি ও মরিচসহ।"
+  "description_bn": "মিষ্টি-টক ক্যারামেলাইজড পেঁয়াজের আচার, তেঁতুল, দারুচিনি ও মরিচসহ।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "malu-paan",
@@ -3024,7 +3112,11 @@
    "chives"
   ],
   "description": "Soft Sri Lankan buns stuffed with spiced tuna and onion.",
-  "description_bn": "নরম শ্রীলঙ্কার বান, মসলাদার টুনা ও পেঁয়াজ ভরা।"
+  "description_bn": "নরম শ্রীলঙ্কার বান, মসলাদার টুনা ও পেঁয়াজ ভরা।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sri-lanka-string-hoppers",
@@ -3135,10 +3227,12 @@
   "optional": [
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Sri Lankan String Hoppers is a Noodles & Pasta dish from Sri Lanka.",
+  "description_bn": "শ্রীলঙ্কা স্ট্রিং হপারস (ইদিয়াপ্পাম) রেসিপি — Sri Lanka এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Sri Lanka"
+  ],
   "unified_from": "blog"
  },
  {
@@ -3256,10 +3350,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Sri Lankan Fish Ambul Thiyal is a Curry dish from Sri Lanka.",
+  "description_bn": "শ্রীলঙ্কা ফিশ আম্বুল থিয়াল (টক মাছের কারি) রেসিপি — Sri Lanka এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Sri Lanka"
+  ],
   "unified_from": "blog"
  },
  {
@@ -3372,7 +3468,11 @@
    "kacha-morich"
   ],
   "description": "Jaffna's fiery crab curry with tamarind, fenugreek and roasted spices.",
-  "description_bn": "জাফনার ঝাল কাঁকড়ার কারি, তেঁতুল, মেথি ও ভাজা মসলাসহ।"
+  "description_bn": "জাফনার ঝাল কাঁকড়ার কারি, তেঁতুল, মেথি ও ভাজা মসলাসহ।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kukul-mas",
@@ -3484,7 +3584,11 @@
    "kacha-morich"
   ],
   "description": "Sri Lankan chicken curry in coconut milk with roasted curry powder and cinnamon.",
-  "description_bn": "শ্রীলঙ্কার মুরগির কারি, নারকেলের দুধে ভাজা কারি পাউডার ও দারুচিনিসহ।"
+  "description_bn": "শ্রীলঙ্কার মুরগির কারি, নারকেলের দুধে ভাজা কারি পাউডার ও দারুচিনিসহ।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "parippu",
@@ -3593,7 +3697,11 @@
    "kacha-morich"
   ],
   "description": "Sri Lanka's everyday red lentil curry in coconut milk with turmeric and curry leaves.",
-  "description_bn": "শ্রীলঙ্কার প্রতিদিনের লাল ডালের কারি, নারকেলের দুধে হলুদ ও কারি পাতাসহ।"
+  "description_bn": "শ্রীলঙ্কার প্রতিদিনের লাল ডালের কারি, নারকেলের দুধে হলুদ ও কারি পাতাসহ।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pol-sambol",
@@ -3696,7 +3804,11 @@
    "tomato"
   ],
   "description": "Sri Lanka's fiery coconut sambol with chillies, onion and lime, eaten with everything.",
-  "description_bn": "শ্রীলঙ্কার ঝাল নারকেলের সাম্বোল, মরিচ, পেঁয়াজ ও লেবুসহ, সবকিছুর সঙ্গে খাওয়া হয়।"
+  "description_bn": "শ্রীলঙ্কার ঝাল নারকেলের সাম্বোল, মরিচ, পেঁয়াজ ও লেবুসহ, সবকিছুর সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sri-lanka-watalappan",
@@ -3723,15 +3835,15 @@
    "Raisins 40 g (optional)"
   ],
   "ingredients_bn": [
-   "নারকেলের দুধ 400 ml",
+   "নারকেলের দুধ 400 মিলি",
    "ডিম 4 টি",
-   "চিকন চিনি 30 g",
-   "এলাচ 1/2 চা চামচ (2 g)",
-   "কাজু 40 g",
-   "জায়ফল 1/2 চা চামচ (2 g)",
+   "চিকন চিনি 30 গ্রাম",
+   "এলাচ 1/2 চা চামচ (2 গ্রাম)",
+   "কাজু 40 গ্রাম",
+   "জায়ফল 1/2 চা চামচ (2 গ্রাম)",
    "লবণ 1 চা চামচ (5 গ্রাম)",
-   "নারকেল চিনি 30 g (ঐচ্ছিক)",
-   "কিশমিশ 40 g (ঐচ্ছিক)"
+   "নারকেল চিনি 30 গ্রাম (ঐচ্ছিক)",
+   "কিশমিশ 40 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Prepare the base first — soak the main ingredient if the recipe needs it, and measure out the sugar, milk and flavourings before you start cooking.",
@@ -3807,10 +3919,12 @@
   "optional": [
    "kishmish"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Sri Lankan Watalappan is a Desserts & Sweets dish from Sri Lanka.",
+  "description_bn": "শ্রীলঙ্কা ওয়াটালাপ্পান রেসিপি — Sri Lanka এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Sri Lanka"
+  ],
   "unified_from": "blog"
  },
  {
@@ -3842,19 +3956,19 @@
    "Tamarind 100 g (optional)"
   ],
   "ingredients_bn": [
-   "টুনা মাছ 500 g",
-   "নারকেলের দুধ 400 ml",
-   "শ্রীলঙ্কান কারি গুঁড়া 1 চা চামচ (5 g)",
-   "লাল মরিচ গুঁড়া 4 g",
-   "হলুদ 1 চা চামচ (5 g)",
-   "কারি পাতা 10 g",
-   "গোরাকা 10 g",
+   "টুনা মাছ 500 গ্রাম",
+   "নারকেলের দুধ 400 মিলি",
+   "শ্রীলঙ্কান কারি গুঁড়া 1 চা চামচ (5 গ্রাম)",
+   "লাল মরিচ গুঁড়া 4 গ্রাম",
+   "হলুদ 1 চা চামচ (5 গ্রাম)",
+   "কারি পাতা 10 গ্রাম",
+   "গোরাকা 10 গ্রাম",
    "রান্নার তেল 3 টেবিল চামচ (45 মিলি)",
    "লবণ 1 চা চামচ (5 গ্রাম)",
    "পানি 500 মিলি",
-   "টমেটো 200 g (ঐচ্ছিক)",
-   "পেঁয়াজ 200 g (ঐচ্ছিক)",
-   "তেঁতুল 100 g (ঐচ্ছিক)"
+   "টমেটো 200 গ্রাম (ঐচ্ছিক)",
+   "পেঁয়াজ 200 গ্রাম (ঐচ্ছিক)",
+   "তেঁতুল 100 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Cut the Tuna into even, bite-size pieces. If it is raw meat or fish, wash your hands, the knife and the board well afterwards.",
@@ -3934,10 +4048,12 @@
    "piyaj",
    "tetul"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Sri Lankan Sri Lankan Fish Curry is a Curry dish from Sri Lanka.",
+  "description_bn": "শ্রীলঙ্কা শ্রীলঙ্কান ফিশ কারি রেসিপি — Sri Lanka এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Sri Lanka"
+  ],
   "unified_from": "blog"
  },
  {
@@ -3964,14 +4080,14 @@
    "Raisins 40 g (optional)"
   ],
   "ingredients_bn": [
-   "জেসমিন চাল 300 g",
-   "নারকেলের দুধ 400 ml",
-   "চিকন লবণ 1 চা চামচ (5 g)",
-   "নারকেল 200 g",
-   "পানদান পাতা 10 g",
+   "জেসমিন চাল 300 গ্রাম",
+   "নারকেলের দুধ 400 মিলি",
+   "চিকন লবণ 1 চা চামচ (5 গ্রাম)",
+   "নারকেল 200 গ্রাম",
+   "পানদান পাতা 10 গ্রাম",
    "রান্নার তেল 3 টেবিল চামচ (45 মিলি)",
-   "চিলি-গার্লিক সস 30 g (ঐচ্ছিক)",
-   "কিশমিশ 40 g (ঐচ্ছিক)"
+   "চিলি-গার্লিক সস 30 গ্রাম (ঐচ্ছিক)",
+   "কিশমিশ 40 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Prepare all the ingredients first — measure the Jasmine Rice, chop the Jasmine Rice and keep the flavourings within reach.",
@@ -4045,10 +4161,12 @@
    "kishmish"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Sri Lankan Kiribath is a Breakfast dish from Sri Lanka.",
+  "description_bn": "শ্রীলঙ্কা কিরিবাথ রেসিপি — Sri Lanka এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Sri Lanka"
+  ],
   "unified_from": "blog"
  },
  {
@@ -4079,18 +4197,18 @@
    "Lime 100 g (optional)"
   ],
   "ingredients_bn": [
-   "বাসমতি চাল 300 g",
-   "মুরগির বুকের মাংস 450 g",
-   "গরুর কিমা 450 g",
-   "বেগুন 300 g",
-   "কলা 200 g",
-   "লাল মরিচ গুঁড়া 4 g",
+   "বাসমতি চাল 300 গ্রাম",
+   "মুরগির বুকের মাংস 450 গ্রাম",
+   "গরুর কিমা 450 গ্রাম",
+   "বেগুন 300 গ্রাম",
+   "কলা 200 গ্রাম",
+   "লাল মরিচ গুঁড়া 4 গ্রাম",
    "রান্নার তেল 3 টেবিল চামচ (45 মিলি)",
    "লবণ 1 চা চামচ (5 গ্রাম)",
    "পানি 500 মিলি",
-   "সাম্বাল 30 g (ঐচ্ছিক)",
-   "নারকেল 200 g (ঐচ্ছিক)",
-   "কাগজি লেবু 100 g (ঐচ্ছিক)"
+   "সাম্বাল 30 গ্রাম (ঐচ্ছিক)",
+   "নারকেল 200 গ্রাম (ঐচ্ছিক)",
+   "কাগজি লেবু 100 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Rinse the Basmati Rice in cold water 3 or 4 times, until the water runs almost clear, then soak it for 20 minutes and drain well.",
@@ -4169,10 +4287,12 @@
    "coconut",
    "lime"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Sri Lankan Lamprais is a Rice & Biryani dish from Sri Lanka.",
+  "description_bn": "শ্রীলঙ্কা ল্যাম্প্রাইস রেসিপি — Sri Lanka এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Sri Lanka"
+  ],
   "unified_from": "blog"
  },
  {
@@ -4284,10 +4404,12 @@
   "optional": [
    "ghee"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Sri Lankan Hoppers is a Breakfast dish from Sri Lanka.",
+  "description_bn": "শ্রীলঙ্কা হপার্স রেসিপি — Sri Lanka এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Sri Lanka"
+  ],
   "unified_from": "blog"
  },
  {
@@ -4405,7 +4527,11 @@
    "soy-sauce-light"
   ],
   "description": "Chopped flatbread stir-fried with chicken and egg on a hot griddle — Sri Lanka's noisy street classic.",
-  "description_bn": "গরম তাওয়ায় কুচানো রুটি মুরগি ও ডিম দিয়ে ভাজা — শ্রীলঙ্কার বিখ্যাত স্ট্রিট খাবার।"
+  "description_bn": "গরম তাওয়ায় কুচানো রুটি মুরগি ও ডিম দিয়ে ভাজা — শ্রীলঙ্কার বিখ্যাত স্ট্রিট খাবার।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sri-lankan-dhal-soup",
@@ -4510,10 +4636,12 @@
    "pani"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Sri Lankan Dhal Soup is a Soup dish from Sri Lanka.",
+  "description_bn": "শ্রীলঙ্কান ডাল স্যুপ রেসিপি — Sri Lanka এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Sri Lanka"
+  ],
   "unified_from": "blog"
  },
  {
@@ -4640,10 +4768,12 @@
    "lobon-chikon",
    "lime-juice"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Sri Lankan Devilled Chicken is a Meat & Chicken dish from Sri Lanka.",
+  "description_bn": "শ্রীলঙ্কান ডেভিলড চিকেন রেসিপি — Sri Lanka এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Sri Lanka"
+  ],
   "unified_from": "blog"
  },
  {
@@ -4723,30 +4853,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 5692,
-   "protein": 88,
-   "carbs": 216,
-   "fat": 508,
-   "fiber_g": 82.7,
-   "sugar_g": 37.6,
-   "sodium_mg": 5260,
-   "saturated_fat_g": 142.2,
-   "vitamin_a_mcg": 3306.9,
-   "vitamin_c_mg": 353.6,
+   "kcal": 1462.7,
+   "protein": 93.7,
+   "carbs": 248.9,
+   "fat": 14.5,
+   "fiber_g": 41.4,
+   "sugar_g": 18.8,
+   "sodium_mg": 2630,
+   "saturated_fat_g": 6.6,
+   "vitamin_a_mcg": 1653.5,
+   "vitamin_c_mg": 176.8,
    "vitamin_d_mcg": 0.0,
-   "vitamin_e_mg": 167.3,
-   "vitamin_k_mcg": 3504.8,
-   "vitamin_b1_mg": 5.4,
-   "vitamin_b6_mg": 4.3,
+   "vitamin_e_mg": 16.2,
+   "vitamin_k_mcg": 1707.4,
+   "vitamin_b1_mg": 2.7,
+   "vitamin_b6_mg": 2.2,
    "vitamin_b12_mcg": 0.0,
-   "folate_mcg": 3805.0,
-   "iron_mg": 55.1,
-   "calcium_mg": 1181.5,
-   "potassium_mg": 9258.8,
-   "magnesium_mg": 1227.6,
-   "zinc_mg": 19.7
+   "folate_mcg": 1902.5,
+   "iron_mg": 27.1,
+   "calcium_mg": 590.7,
+   "potassium_mg": 4629.4,
+   "magnesium_mg": 613.8,
+   "zinc_mg": 9.8
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "urad-dal",
@@ -4764,10 +4894,12 @@
    "vegetable-oil",
    "lime"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Sri Lankan Ulundu Vadai is a Snacks & Street Food dish from Sri Lanka.",
+  "description_bn": "শ্রীলঙ্কান উলুন্দু ভাদাই রেসিপি — Sri Lanka এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Sri Lanka"
+  ],
   "unified_from": "blog"
  },
  {
@@ -4891,10 +5023,12 @@
    "lobon-chikon",
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Sri Lankan Malu Curry is a Fish & Seafood dish from Sri Lanka.",
+  "description_bn": "শ্রীলঙ্কান মালু কারি রেসিপি — Sri Lanka এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Sri Lanka"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5021,10 +5155,12 @@
    "vegetable-oil",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Sri Lankan Egg Noodles is a Noodles & Pasta dish from Sri Lanka.",
+  "description_bn": "শ্রীলঙ্কান এগ নুডলস রেসিপি — Sri Lanka এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Sri Lanka"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5142,10 +5278,12 @@
    "shukna-morich",
    "lime-juice"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Sri Lankan Hoppers is a Breakfast dish from Sri Lanka.",
+  "description_bn": "শ্রীলঙ্কান হপার্স রেসিপি — Sri Lanka এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Sri Lanka"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5266,10 +5404,12 @@
    "lobon-chikon",
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Sri Lankan Lentil Soup is a Soup dish from Sri Lanka.",
+  "description_bn": "শ্রীলঙ্কান মসুর ডালের স্যুপ রেসিপি — Sri Lanka এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Sri Lanka"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5371,10 +5511,12 @@
    "mint-leaves"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Sri Lankan King Coconut is a Drinks dish from Sri Lanka.",
+  "description_bn": "শ্রীলঙ্কান কিং কোকোনাট রেসিপি — Sri Lanka এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Sri Lanka"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5491,10 +5633,12 @@
    "lobon-chikon",
    "curry-leaves"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Sri Lankan Ambul Thiyal is a Fish & Seafood dish from Sri Lanka.",
+  "description_bn": "শ্রীলঙ্কান আম্বুল থিয়াল রেসিপি — Sri Lanka এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Sri Lanka"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5606,10 +5750,12 @@
   "optional": [
    "kacha-morich"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Sri Lankan Pol Sambol is a Salad & Sides dish from Sri Lanka.",
+  "description_bn": "শ্রীলঙ্কান পোল সাম্বল রেসিপি — Sri Lanka এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Sri Lanka"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5721,10 +5867,12 @@
   "optional": [
    "cashew"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Sri Lankan Watalappan is a Desserts & Sweets dish from Sri Lanka.",
+  "description_bn": "শ্রীলঙ্কান ওয়াতালাপ্পান রেসিপি — Sri Lanka এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Sri Lanka"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5783,8 +5931,7 @@
    "Let the fish rest for 2 minutes after cooking, so the juices settle and the pieces hold together when you serve them.",
    "Slide the fish chunks into the sauce, spoon some sauce over them. If the pan looks dry, lower the heat for 2 minutes and let the fish finish gently, instead of turning the heat up.",
    "Simmer on low heat for 12 minutes, turning the pieces once, until the fish is cooked through. Taste a small piece before serving to check that it is cooked right through and seasoned the way you like it.",
-   "Rest the curry for 10 minutes so the flavours settle, then serve hot. Keep the fish cold until you cook it, wash your hands after touching raw fish, and never use the same board for the cooked fish without washing it.",
-   "Use medium heat at first so the fish cooks gently, then raise the heat only if the recipe says so."
+   "Rest the curry for 10 minutes so the flavours settle, then serve hot. Keep the fish cold until you cook it, wash your hands after touching raw fish, and never use the same board for the cooked fish without washing it."
   ],
   "steps_bn": [
    "মাছের টুকরোগুলোতে লবণ, হলুদ, ভাজা কারি পাউডার ও মরিচ গুঁড়া মাখিয়ে ২০ মিনিট ম্যারিনেট হতে দিন৤ মাছ রান্না না করা পর্যন্ত ঠান্ডায় রাখুন, কাঁচা মাছ ধরার পর হাত ধুয়ে নিন, আর রান্না করা মাছের জন্য ধোয়া ছাড়া একই বোর্ড ব্যবহার করবেন না৤",
@@ -5797,8 +5944,7 @@
    "রান্নার পর মাছ ২ মিনিট রেখে দিন, যাতে রস জমে যায় আর পরিবেশনের সময় টুকরোগুলো একসঙ্গে থাকে৤",
    "মাছের টুকরোগুলো সসে বসিয়ে ওপরে কিছু সস ঢেলে অল্প আঁচে ১২ মিনিট রান্না করুন৤ প্যান শুকনো মনে হলে আঁচ কমিয়ে ২ মিনিট রেখে মাছ ধীরে ধীরে শেষ করতে দিন, আঁচ বাড়াবেন না৤",
    "একবার উল্টে দিন, যতক্ষণ না মাছ পুরোপুরি সেদ্ধ হয়৤ পরিবেশনের আগে একটি ছোট টুকরো খেয়ে দেখুন, যাতে ভেতর পর্যন্ত রান্না হয়েছে আর স্বাদ আপনার পছন্দমতো হয়েছে কি না বোঝা যায়৤",
-   "কারি ১০ মিনিট রেখে দিন, যাতে স্বাদ বসে যায়, তারপর ভাতসহ গরম গরম পরিবেশন করুন৤ মাছ রান্না না করা পর্যন্ত ঠান্ডায় রাখুন, কাঁচা মাছ ধরার পর হাত ধুয়ে নিন, আর রান্না করা মাছের জন্য ধোয়া ছাড়া একই বোর্ড ব্যবহার করবেন না৤",
-   "প্রথমে মাঝারি আঁচে রান্না করুন, যাতে মাছ ধীরে ধীরে রান্না হয়, আর রেসিপিতে বলা থাকলেই আঁচ বাড়ান৤"
+   "কারি ১০ মিনিট রেখে দিন, যাতে স্বাদ বসে যায়, তারপর ভাতসহ গরম গরম পরিবেশন করুন৤ মাছ রান্না না করা পর্যন্ত ঠান্ডায় রাখুন, কাঁচা মাছ ধরার পর হাত ধুয়ে নিন, আর রান্না করা মাছের জন্য ধোয়া ছাড়া একই বোর্ড ব্যবহার করবেন না৤"
   ],
   "photos": [
    "/img/recipes/sri-lankan-fish-curry-1.webp",
@@ -5848,7 +5994,11 @@
    "tetul"
   ],
   "description": "Tuna simmered in a fiery coconut curry with curry leaves and sour goraka.",
-  "description_bn": "কারিপাতা ও টক গোরাকা দিয়ে ঝাল নারকেল কারিতে টুনা মাছ।"
+  "description_bn": "কারিপাতা ও টক গোরাকা দিয়ে ঝাল নারকেল কারিতে টুনা মাছ।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sri-lankan-chicken-curry",
@@ -5968,10 +6118,12 @@
    "vegetable-oil",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Sri Lankan Chicken Curry is a Curry dish from Sri Lanka.",
+  "description_bn": "শ্রীলঙ্কান মুরগির কারি রেসিপি — Sri Lanka এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Sri Lanka"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6083,10 +6235,12 @@
   "optional": [
    "shorisha"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Sri Lankan Parippu (Red Lentil Curry) is a Curry dish from Sri Lanka.",
+  "description_bn": "শ্রীলঙ্কান পারিপ্পু রেসিপি — Sri Lanka এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Sri Lanka"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6199,7 +6353,11 @@
    "kishmish"
   ],
   "description": "Milk rice cooked in coconut milk and cut into diamonds, eaten at New Year.",
-  "description_bn": "নারকেলের দুধে রান্না দুধ-ভাত, হীরার আকারে কেটে নববর্ষে খাওয়া হয়।"
+  "description_bn": "নারকেলের দুধে রান্না দুধ-ভাত, হীরার আকারে কেটে নববর্ষে খাওয়া হয়।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lamprais",
@@ -6309,7 +6467,11 @@
    "lime"
   ],
   "description": "Rice, meats and sambal wrapped in a banana leaf and baked, a Burgher speciality.",
-  "description_bn": "ভাত, মাংস ও সাম্বল কলাপাতায় মুড়ে বেক করা, বার্গারদের বিশেষ খাবার।"
+  "description_bn": "ভাত, মাংস ও সাম্বল কলাপাতায় মুড়ে বেক করা, বার্গারদের বিশেষ খাবার।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "watalappan",
@@ -6416,7 +6578,11 @@
    "kishmish"
   ],
   "description": "Steamed coconut custard with cardamom, nutmeg and cashews, a festive dessert.",
-  "description_bn": "এলাচ, জায়ফল ও কাজু দিয়ে ভাপে তৈরি নারকেলের পুডিং, উৎসবের মিষ্টি।"
+  "description_bn": "এলাচ, জায়ফল ও কাজু দিয়ে ভাপে তৈরি নারকেলের পুডিং, উৎসবের মিষ্টি।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "string-hoppers",
@@ -6518,7 +6684,11 @@
    "curry-leaves"
   ],
   "description": "Delicate nests of steamed rice flour noodles, eaten with coconut milk and sambol.",
-  "description_bn": "সূক্ষ্ম ভাপা চালের ময়দার নুডলসের বাসা, নারকেলের দুধ ও সাম্বোলসহ খাওয়া হয়।"
+  "description_bn": "সূক্ষ্ম ভাপা চালের ময়দার নুডলসের বাসা, নারকেলের দুধ ও সাম্বোলসহ খাওয়া হয়।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hoppers",
@@ -6628,7 +6798,11 @@
    "ghee"
   ],
   "description": "Bowl-shaped rice-flour pancakes with a soft centre and crisp edge, often with an egg inside.",
-  "description_bn": "বাটির মতো চালের গুঁড়ার প্যানকেক, মাঝখানে নরম ও কিনারায় মচমচে, প্রায়ই ভিতরে ডিম থাকে।"
+  "description_bn": "বাটির মতো চালের গুঁড়ার প্যানকেক, মাঝখানে নরম ও কিনারায় মচমচে, প্রায়ই ভিতরে ডিম থাকে।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fish-ambul-thiyal",
@@ -6745,7 +6919,11 @@
    "coconut-milk"
   ],
   "description": "Sri Lanka's sour fish curry, dark and tangy with goraka and black pepper.",
-  "description_bn": "শ্রীলঙ্কার টক মাছের কারি, গোঁড়া ও কালো মরিচে গাঢ় ও টক।"
+  "description_bn": "শ্রীলঙ্কার টক মাছের কারি, গোঁড়া ও কালো মরিচে গাঢ় ও টক।",
+  "cuisines": [
+   "Sri Lanka"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-kottu-roti",
@@ -6862,10 +7040,12 @@
    "soybean-oil",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Chicken Kottu Roti is a Bread & Roti dish from Sri Lanka.",
+  "description_bn": "চিকেন কট্টু রুটি রেসিপি — Sri Lanka এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Sri Lanka"
+  ],
   "unified_from": "blog"
  }
 ]

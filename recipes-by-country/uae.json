@@ -108,10 +108,12 @@
   "optional": [
    "date-syrup"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Emirati Chebab Pancakes is a Bread & Roti dish from UAE.",
+  "description_bn": "এমিরাতি ছেবাব প্যানকেক রেসিপি — UAE এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "UAE"
+  ],
   "unified_from": "blog"
  },
  {
@@ -217,16 +219,18 @@
    "tomato",
    "alu",
    "gajor",
-   "kumra",
+   "pumpkin",
    "baharat-spice-mix"
   ],
   "optional": [
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Emirati Vegetable Saloona is a Vegetarian dish from UAE.",
+  "description_bn": "এমিরাতি ভেজিটেবল সালুনা রেসিপি — UAE এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "UAE"
+  ],
   "unified_from": "blog"
  },
  {
@@ -334,10 +338,12 @@
    "saffron-threads"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Emirati Karak Tea is a Drinks dish from UAE.",
+  "description_bn": "এমিরাতি কারাক চা রেসিপি — UAE এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "UAE"
+  ],
   "unified_from": "blog"
  },
  {
@@ -445,10 +451,12 @@
    "modhu"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Emirati Regag Bread is a Bread & Roti dish from UAE.",
+  "description_bn": "এমিরাতি রেগাগ রুটি রেসিপি — UAE এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "UAE"
+  ],
   "unified_from": "blog"
  },
  {
@@ -530,30 +538,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 5328,
-   "protein": 284,
-   "carbs": 400,
-   "fat": 288,
-   "fiber_g": 82.5,
-   "sugar_g": 56.8,
-   "sodium_mg": 1239,
-   "saturated_fat_g": 80.1,
-   "vitamin_a_mcg": 516.6,
-   "vitamin_c_mg": 247.2,
-   "vitamin_d_mcg": 6.0,
-   "vitamin_e_mg": 12.3,
-   "vitamin_k_mcg": 569.9,
-   "vitamin_b1_mg": 2.7,
-   "vitamin_b6_mg": 7.3,
-   "vitamin_b12_mcg": 71.4,
-   "folate_mcg": 444.5,
-   "iron_mg": 72.9,
-   "calcium_mg": 1569.3,
-   "potassium_mg": 9446.7,
-   "magnesium_mg": 1066.4,
-   "zinc_mg": 81.8
+   "kcal": 5820.0,
+   "protein": 309.0,
+   "carbs": 597.4,
+   "fat": 263.0,
+   "fiber_g": 90.1,
+   "sugar_g": 62.1,
+   "sodium_mg": 1353,
+   "saturated_fat_g": 85.8,
+   "vitamin_a_mcg": 564.3,
+   "vitamin_c_mg": 270.1,
+   "vitamin_d_mcg": 6.5,
+   "vitamin_e_mg": 13.4,
+   "vitamin_k_mcg": 622.5,
+   "vitamin_b1_mg": 3.0,
+   "vitamin_b6_mg": 8.0,
+   "vitamin_b12_mcg": 78.0,
+   "folate_mcg": 485.6,
+   "iron_mg": 79.7,
+   "calcium_mg": 1714.2,
+   "potassium_mg": 10319.0,
+   "magnesium_mg": 1164.9,
+   "zinc_mg": 89.3
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "atap",
@@ -569,7 +577,11 @@
    "lemon"
   ],
   "description": "Emirati Lamb Machboos — spiced rice with tender lamb and raisins.",
-  "description_bn": "এমিরাতি ভেড়ার মাচবুস — কিশমিশ ও নরম ভেড়ার মাংস দিয়ে মসলাদার ভাত।"
+  "description_bn": "এমিরাতি ভেড়ার মাচবুস — কিশমিশ ও নরম ভেড়ার মাংস দিয়ে মসলাদার ভাত।",
+  "cuisines": [
+   "UAE"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "emirati-grilled-hammour",
@@ -688,10 +700,12 @@
    "piyaj",
    "tomato"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Emirati Grilled Hammour is a Fish & Seafood dish from UAE.",
+  "description_bn": "এমিরাতি গ্রিলড হামুর রেসিপি — UAE এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "UAE"
+  ],
   "unified_from": "blog"
  },
  {
@@ -775,7 +789,7 @@
    "fat": 44,
    "fiber_g": 12.9,
    "sugar_g": 31.1,
-   "sodium_mg": 9366,
+   "sodium_mg": 792,
    "saturated_fat_g": 15.1,
    "vitamin_a_mcg": 390.0,
    "vitamin_c_mg": 6.4,
@@ -792,7 +806,7 @@
    "magnesium_mg": 185.2,
    "zinc_mg": 4.5
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "fine-vermicelli-noodles",
@@ -809,10 +823,12 @@
    "black-pepper",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Emirati Baleelat is a Vegetarian dish from UAE.",
+  "description_bn": "এমিরাতি বালিলাত রেসিপি — UAE এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "UAE"
+  ],
   "unified_from": "blog"
  },
  {
@@ -932,7 +948,11 @@
    "lemon"
   ],
   "description": "Emirati chicken machboos — spiced rice cooked with chicken, tomato, cinnamon and cardamom.",
-  "description_bn": "আমিরাতি মুরগির মাচবুস — মুরগি, টমেটো, দারুচিনি ও এলাচ দিয়ে মসলাদার ভাত।"
+  "description_bn": "আমিরাতি মুরগির মাচবুস — মুরগি, টমেটো, দারুচিনি ও এলাচ দিয়ে মসলাদার ভাত।",
+  "cuisines": [
+   "UAE"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "emirati-lamb-saloona",
@@ -1015,30 +1035,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 4348,
-   "protein": 296,
-   "carbs": 104,
-   "fat": 308,
-   "fiber_g": 98.8,
-   "sugar_g": 55.6,
-   "sodium_mg": 4946,
-   "saturated_fat_g": 80.3,
-   "vitamin_a_mcg": 718.6,
-   "vitamin_c_mg": 377.9,
-   "vitamin_d_mcg": 5.5,
-   "vitamin_e_mg": 19.5,
-   "vitamin_k_mcg": 798.2,
-   "vitamin_b1_mg": 3.0,
-   "vitamin_b6_mg": 8.4,
-   "vitamin_b12_mcg": 66.5,
-   "folate_mcg": 556.6,
-   "iron_mg": 76.2,
-   "calcium_mg": 1648.6,
-   "potassium_mg": 12027.1,
-   "magnesium_mg": 1167.4,
-   "zinc_mg": 75.4
+   "kcal": 2745.9,
+   "protein": 164.5,
+   "carbs": 228.2,
+   "fat": 145.2,
+   "fiber_g": 62.4,
+   "sugar_g": 35.1,
+   "sodium_mg": 3124,
+   "saturated_fat_g": 49.9,
+   "vitamin_a_mcg": 453.8,
+   "vitamin_c_mg": 238.7,
+   "vitamin_d_mcg": 3.5,
+   "vitamin_e_mg": 12.3,
+   "vitamin_k_mcg": 504.1,
+   "vitamin_b1_mg": 1.9,
+   "vitamin_b6_mg": 5.3,
+   "vitamin_b12_mcg": 42.0,
+   "folate_mcg": 351.5,
+   "iron_mg": 48.1,
+   "calcium_mg": 1041.1,
+   "potassium_mg": 7595.4,
+   "magnesium_mg": 737.2,
+   "zinc_mg": 47.6
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "halal-lamb",
@@ -1058,10 +1078,12 @@
    "vegetable-oil",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Emirati Lamb Saloona is a Curry dish from UAE.",
+  "description_bn": "এমিরাতি ল্যাম্ব সালুনা রেসিপি — UAE এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "UAE"
+  ],
   "unified_from": "blog"
  },
  {
@@ -1175,7 +1197,11 @@
    "pistachio"
   ],
   "description": "Warm wheat pudding with dates, ghee and saffron, served at Emirati gatherings.",
-  "description_bn": "খেজুর, ঘি ও জাফরান দিয়ে গরম গমের হালুয়া, এমিরাতের আড্ডায় পরিবেশন করা হয়।"
+  "description_bn": "খেজুর, ঘি ও জাফরান দিয়ে গরম গমের হালুয়া, এমিরাতের আড্ডায় পরিবেশন করা হয়।",
+  "cuisines": [
+   "UAE"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "emirati-luqaimat",
@@ -1220,29 +1246,23 @@
    "Mix the flour, cornflour, yeast, sugar, cardamom and saffron in a bowl. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
    "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Add the warm water and stir into a smooth, thick batter, then cover and leave to rise for 1 hour. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
-   "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Make the syrup by simmering the sugar, water and lemon juice for 5 minutes, then set aside to cool. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
    "Sugar tip: stir until every grain has dissolved and the liquid looks clear, because undissolved sugar settles at the bottom and makes the last glass too sweet.",
    "Heat vegetable oil in a deep pan and drop in small spoonfuls of batter. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
    "Hot oil safety: stand back when you lower food into the oil, lower it away from you, and never pour water on hot oil, because it spatters and can burn you badly.",
    "Fry for 3 to 4 minutes, turning often, until the balls are deep golden and crisp. Cook on medium heat and wait until the underside turns golden before you turn it, because moving the food too early tears the surface and it will not brown evenly.",
-   "Hot oil safety: stand back when you lower food into the oil, lower it away from you, and never pour water on hot oil, because it spatters and can burn you badly.",
-   "Drain briefly, dip the hot luqaimat in the cool syrup and serve at once. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
-   "Sugar tip: stir until every grain has dissolved and the liquid looks clear, because undissolved sugar settles at the bottom and makes the last glass too sweet."
+   "Drain briefly, dip the hot luqaimat in the cool syrup and serve at once. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step."
   ],
   "steps_bn": [
    "একটি বাটিতে ময়দা, কর্নফ্লাওয়ার, ইস্ট, চিনি, এলাচ ও জাফরান মিশিয়ে নিন৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
    "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "গরম পানি দিয়ে মসৃণ ঘন ব্যাটার তৈরি করে ঢেকে ১ ঘণ্টা রেখে দিন৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
-   "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "চিনি, পানি ও লেবুর রস ৫ মিনিট ফুটিয়ে সিরাপ তৈরি করে ঠান্ডা হতে রাখুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
    "চিনির পরামর্শ: প্রতিটি দানা গলে তরলটি পরিষ্কার না হওয়া পর্যন্ত নাড়ুন, কারণ না গলা চিনি তলায় জমে শেষ গ্লাসটি বেশি মিষ্টি করে দেয়৤",
    "গভীর প্যানে উদ্ভিজ্জ তেল গরম করে ব্যাটারের ছোট ছোট ঢেলা দিন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
    "গরম তেলের নিরাপত্তা: তেলে খাবার নামানোর সময় দূরে দাঁড়ান, নিজের থেকে দূরে সরিয়ে নামান, এবং গরম তেলে কখনো পানি ঢালবেন না, কারণ এটি ছিটকে পড়ে মারাত্মকভাবে পুড়িয়ে দিতে পারে৤",
    "ঘন ঘন উল্টে ৩ থেকে ৪ মিনিট গাঢ় সোনালি ও মুচমুচে হওয়া পর্যন্ত ভাজুন৤ মাঝারি আঁচে রান্না করুন এবং নিচের দিক সোনালি না হওয়া পর্যন্ত উল্টাবেন না, কারণ আগেভাগে নাড়লে ওপরের অংশ ছিঁড়ে যায় এবং সমানভাবে বাদামি হয় না৤",
-   "গরম তেলের নিরাপত্তা: তেলে খাবার নামানোর সময় দূরে দাঁড়ান, নিজের থেকে দূরে সরিয়ে নামান, এবং গরম তেলে কখনো পানি ঢালবেন না, কারণ এটি ছিটকে পড়ে মারাত্মকভাবে পুড়িয়ে দিতে পারে৤",
-   "সামান্য তেল ঝরিয়ে গরম লুকাইমাত ঠান্ডা সিরাপে ডুবিয়ে সঙ্গে সঙ্গে পরিবেশন করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
-   "চিনির পরামর্শ: প্রতিটি দানা গলে তরলটি পরিষ্কার না হওয়া পর্যন্ত নাড়ুন, কারণ না গলা চিনি তলায় জমে শেষ গ্লাসটি বেশি মিষ্টি করে দেয়৤"
+   "সামান্য তেল ঝরিয়ে গরম লুকাইমাত ঠান্ডা সিরাপে ডুবিয়ে সঙ্গে সঙ্গে পরিবেশন করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤"
   ],
   "photos": [
    "/img/recipes/emirati-luqaimat-1.webp",
@@ -1291,10 +1311,12 @@
    "pani",
    "lebur-rosh"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Emirati Luqaimat is a Snacks & Street Food dish from UAE.",
+  "description_bn": "এমিরাতি লুকাইমাত রেসিপি — UAE এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "UAE"
+  ],
   "unified_from": "blog"
  },
  {
@@ -1409,10 +1431,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Emirati Cucumber and Tomato Salad is a Salad & Sides dish from UAE.",
+  "description_bn": "এমিরাতি শসা ও টমেটো সালাদ রেসিপি — UAE এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "UAE"
+  ],
   "unified_from": "blog"
  },
  {
@@ -1530,10 +1554,12 @@
    "date-syrup",
    "butter"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Emirati Khameer Bread is a Bread & Roti dish from UAE.",
+  "description_bn": "এমিরাতি খামির রুটি রেসিপি — UAE এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "UAE"
+  ],
   "unified_from": "blog"
  },
  {
@@ -1651,10 +1677,12 @@
    "lobon-chikon",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Emirati Machboos Samak is a Fish & Seafood dish from UAE.",
+  "description_bn": "আমিরাতি মাচবুস সামাক রেসিপি — UAE এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "UAE"
+  ],
   "unified_from": "blog"
  },
  {
@@ -1770,10 +1798,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Emirati Lentil Soup is a Soup dish from UAE.",
+  "description_bn": "আমিরাতি ডাল স্যুপ রেসিপি — UAE এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "UAE"
+  ],
   "unified_from": "blog"
  },
  {
@@ -1881,10 +1911,12 @@
    "sesame-seeds-to-sprinkle"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Emirati Khameer is a Bread & Roti dish from UAE.",
+  "description_bn": "এমিরাতি খামির রেসিপি — UAE এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "UAE"
+  ],
   "unified_from": "blog"
  },
  {
@@ -1992,10 +2024,12 @@
    "pickles"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Emirati Shawarma is a Snacks & Street Food dish from UAE.",
+  "description_bn": "এমিরাতি শাওয়ারমা রেসিপি — UAE এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "UAE"
+  ],
   "unified_from": "blog"
  },
  {
@@ -2103,10 +2137,12 @@
    "saffron"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Emirati Karak Chai is a Drinks dish from UAE.",
+  "description_bn": "এমিরাতি কারাক চা রেসিপি — UAE এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "UAE"
+  ],
   "unified_from": "blog"
  },
  {
@@ -2214,10 +2250,12 @@
    "lobon-chikon"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Emirati Harees is a Soup dish from UAE.",
+  "description_bn": "এমিরাতি হারিস রেসিপি — UAE এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "UAE"
+  ],
   "unified_from": "blog"
  },
  {
@@ -2332,10 +2370,12 @@
    "condensed-milk",
    "pistachio"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "UAE Karak Chai is a Drinks dish from UAE.",
+  "description_bn": "ইউএই কারাক চা রেসিপি — UAE এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "UAE"
+  ],
   "unified_from": "blog"
  },
  {
@@ -2452,7 +2492,11 @@
    "caster-sugar"
   ],
   "description": "Wheat and meat slow-cooked for hours into a smooth, creamy porridge.",
-  "description_bn": "গম ও মাংস ঘণ্টার পর ঘণ্টা ধীরে রেঁধে মসৃণ ক্রিমি পোরিজ বানানো হয়।"
+  "description_bn": "গম ও মাংস ঘণ্টার পর ঘণ্টা ধীরে রেঁধে মসৃণ ক্রিমি পোরিজ বানানো হয়।",
+  "cuisines": [
+   "UAE"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-machboos",
@@ -2574,10 +2618,12 @@
    "soybean-oil",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Chicken Machboos is a Rice & Biryani dish from UAE.",
+  "description_bn": "চিকেন মাচবুস রেসিপি — UAE এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "UAE"
+  ],
   "unified_from": "blog"
  }
 ]

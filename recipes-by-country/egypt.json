@@ -104,10 +104,12 @@
    "walnut"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Egyptian Sahlab is a Drinks dish from Egypt.",
+  "description_bn": "মিশর সাহলাব রেসিপি — Egypt এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Egypt"
+  ],
   "unified_from": "blog"
  },
  {
@@ -219,7 +221,11 @@
    "pistachio"
   ],
   "description": "Crumbly butter cookies dusted with sugar, baked in decorated moulds for Eid.",
-  "description_bn": "ঝুরঝুরে মাখনের কুকি চিনি ছড়িয়ে, ঈদের জন্য নকশা করা ছাঁচে বেক করা।"
+  "description_bn": "ঝুরঝুরে মাখনের কুকি চিনি ছড়িয়ে, ঈদের জন্য নকশা করা ছাঁচে বেক করা।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mahalabia",
@@ -322,7 +328,11 @@
    "vanilla-bean"
   ],
   "description": "Silky milk pudding set with starch and scented with rosewater, topped with pistachios.",
-  "description_bn": "মসৃণ দুধের পুডিং গোলাপজলের সুগন্ধে, ওপরে পেস্তা বাদাম।"
+  "description_bn": "মসৃণ দুধের পুডিং গোলাপজলের সুগন্ধে, ওপরে পেস্তা বাদাম।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "roz-meammar",
@@ -425,7 +435,11 @@
    "vanilla-bean"
   ],
   "description": "Rice baked in milk and cream with butter until golden on top, served with roast meats.",
-  "description_bn": "দুধ ও ক্রিমে মাখন দিয়ে ভাত বেক করে ওপরে সোনালি করা, রোস্ট মাংসের সঙ্গে পরিবেশন।"
+  "description_bn": "দুধ ও ক্রিমে মাখন দিয়ে ভাত বেক করে ওপরে সোনালি করা, রোস্ট মাংসের সঙ্গে পরিবেশন।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "baba-ghanoush-misri",
@@ -533,7 +547,11 @@
    "paprika"
   ],
   "description": "Charred aubergine mashed with tahini, lemon and garlic into a smoky, creamy dip.",
-  "description_bn": "পোড়া বেগুন তাহিনি, লেবু ও রসুনে মেখে ধোঁয়াটে মসৃণ ডিপ।"
+  "description_bn": "পোড়া বেগুন তাহিনি, লেবু ও রসুনে মেখে ধোঁয়াটে মসৃণ ডিপ।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "salata-baladi",
@@ -641,7 +659,11 @@
    "pudina"
   ],
   "description": "Finely chopped tomato, cucumber and onion with lemon and olive oil, served with every Egyptian meal.",
-  "description_bn": "কুচি করা টমেটো, শসা ও পেঁয়াজ লেবু ও অলিভ অয়েলে, প্রতিটি মিশরীয় খাবারের সঙ্গে পরিবেশন।"
+  "description_bn": "কুচি করা টমেটো, শসা ও পেঁয়াজ লেবু ও অলিভ অয়েলে, প্রতিটি মিশরীয় খাবারের সঙ্গে পরিবেশন।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "torly",
@@ -752,7 +774,11 @@
    "gajor"
   ],
   "description": "Mixed vegetables baked in tomato sauce with garlic and olive oil, a homely Egyptian tray bake.",
-  "description_bn": "মিশ্র সবজি টমেটোর সসে রসুন ও অলিভ অয়েলে বেক করা, মিশরের ঘরোয়া ট্রে বেক।"
+  "description_bn": "মিশ্র সবজি টমেটোর সসে রসুন ও অলিভ অয়েলে বেক করা, মিশরের ঘরোয়া ট্রে বেক।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mombar",
@@ -869,7 +895,11 @@
    "jira"
   ],
   "description": "Beef intestines stuffed with herbed rice and tomato, boiled then fried crisp — a halal offal dish.",
-  "description_bn": "ভেষজ ভাত ও টমেটো ভরা গরুর নাড়ি সেদ্ধ করে মচমচে ভাজা — হালাল অফালের পদ।"
+  "description_bn": "ভেষজ ভাত ও টমেটো ভরা গরুর নাড়ি সেদ্ধ করে মচমচে ভাজা — হালাল অফালের পদ।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shish-tawook-misri",
@@ -983,7 +1013,11 @@
    "piyaj"
   ],
   "description": "Chicken marinated in yogurt, garlic and lemon, grilled on skewers until charred at the edges.",
-  "description_bn": "দই, রসুন ও লেবুতে মাখানো মুরগি শিকে গ্রিল করে কিনারা পোড়া করা।"
+  "description_bn": "দই, রসুন ও লেবুতে মাখানো মুরগি শিকে গ্রিল করে কিনারা পোড়া করা।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kofta-misri",
@@ -1098,7 +1132,11 @@
    "jira"
   ],
   "description": "Minced beef and rice kneaded with herbs, shaped into fingers and simmered in tomato sauce.",
-  "description_bn": "কিমা ও চাল ভেষজসহ মেখে আঙুলের আকারে টমেটোর ঝোলে সেদ্ধ করা।"
+  "description_bn": "কিমা ও চাল ভেষজসহ মেখে আঙুলের আকারে টমেটোর ঝোলে সেদ্ধ করা।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "feseekh",
@@ -1203,7 +1241,11 @@
    "parsley"
   ],
   "description": "Salt-fermented fish eaten with lemon, onion and bread — fish is halal, and this is the famous festival dish.",
-  "description_bn": "লবণে ভেজানো মাছ লেবু, পেঁয়াজ ও রুটির সঙ্গে খাওয়া হয় — মাছ হালাল, এটি বিখ্যাত উৎসবের পদ।"
+  "description_bn": "লবণে ভেজানো মাছ লেবু, পেঁয়াজ ও রুটির সঙ্গে খাওয়া হয় — মাছ হালাল, এটি বিখ্যাত উৎসবের পদ।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samak-singari",
@@ -1314,7 +1356,11 @@
    "parsley"
   ],
   "description": "Whole fish butterflied and grilled with tomato, onion and cumin, the Alexandria fish-market classic.",
-  "description_bn": "আস্ত মাছ চিরে টমেটো, পেঁয়াজ ও জিরায় গ্রিল করা, আলেকজান্দ্রিয়ার মাছবাজারের ক্লাসিক।"
+  "description_bn": "আস্ত মাছ চিরে টমেটো, পেঁয়াজ ও জিরায় গ্রিল করা, আলেকজান্দ্রিয়ার মাছবাজারের ক্লাসিক।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zalabia",
@@ -1416,7 +1462,11 @@
    "kashmiri-saffron"
   ],
   "description": "Egyptian fried dough balls soaked in syrup, a Ramadan sweet.",
-  "description_bn": "মিশরের ভাজা ময়দার বল, সিরাপে ভেজানো, রমজানের মিষ্টি।"
+  "description_bn": "মিশরের ভাজা ময়দার বল, সিরাপে ভেজানো, রমজানের মিষ্টি।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bamia-bil-lahma",
@@ -1522,7 +1572,11 @@
    "parsley"
   ],
   "description": "Egyptian okra stew with meat in tomato sauce, served with rice.",
-  "description_bn": "মিশরের ঢেঁড়সের স্ট্যু, মাংস ও টমেটো সস দিয়ে, ভাতের সাথে।"
+  "description_bn": "মিশরের ঢেঁড়সের স্ট্যু, মাংস ও টমেটো সস দিয়ে, ভাতের সাথে।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "eish-saraya",
@@ -1624,7 +1678,11 @@
    "almond"
   ],
   "description": "Egyptian semolina cake soaked in syrup and topped with cream.",
-  "description_bn": "মিশরের সুজির কেক, সিরাপে ভেজানো ও ক্রিম দিয়ে।"
+  "description_bn": "মিশরের সুজির কেক, সিরাপে ভেজানো ও ক্রিম দিয়ে।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "egypt-aish-baladi",
@@ -1727,10 +1785,12 @@
    "pani"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Egyptian Aish Baladi is a Bread & Roti dish from Egypt.",
+  "description_bn": "মিশর আইশ বালাদি রেসিপি — Egypt এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Egypt"
+  ],
   "unified_from": "blog"
  },
  {
@@ -1833,7 +1893,11 @@
    "walnut"
   ],
   "description": "Egyptian stuffed pancakes filled with nuts or cream, soaked in syrup.",
-  "description_bn": "মিশরের ভরা প্যানকেক, বাদাম বা ক্রিম ভরা, সিরাপে ভেজানো।"
+  "description_bn": "মিশরের ভরা প্যানকেক, বাদাম বা ক্রিম ভরা, সিরাপে ভেজানো।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "roz-bel-laban",
@@ -1935,7 +1999,11 @@
    "almond"
   ],
   "description": "Egyptian rice pudding baked until golden on top.",
-  "description_bn": "মিশরের চালের পুডিং, উপরে সোনালি হওয়া পর্যন্ত বেক করা।"
+  "description_bn": "মিশরের চালের পুডিং, উপরে সোনালি হওয়া পর্যন্ত বেক করা।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "konafa",
@@ -2037,7 +2105,11 @@
    "lemon"
   ],
   "description": "Egyptian shredded pastry with cream filling, soaked in syrup.",
-  "description_bn": "মিশরের ছেঁড়া পেস্ট্রি, ক্রিম ভরা, সিরাপে ভেজানো।"
+  "description_bn": "মিশরের ছেঁড়া পেস্ট্রি, ক্রিম ভরা, সিরাপে ভেজানো।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "macarona-bechamel",
@@ -2141,7 +2213,11 @@
    "dim"
   ],
   "description": "Egyptian baked pasta layered with minced beef and creamy bechamel sauce.",
-  "description_bn": "মিশরের বেক করা পাস্তা, কিমা গরুর মাংস ও ক্রিমি বেচামেল সস দিয়ে।"
+  "description_bn": "মিশরের বেক করা পাস্তা, কিমা গরুর মাংস ও ক্রিমি বেচামেল সস দিয়ে।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mesakaa",
@@ -2247,7 +2323,11 @@
    "parsley"
   ],
   "description": "Egyptian baked aubergine with minced beef and tomato, a home-style casserole.",
-  "description_bn": "মিশরের বেক করা বেগুন, কিমা গরুর মাংস ও টমেটো দিয়ে, ঘরোয়া ক্যাসেরোল।"
+  "description_bn": "মিশরের বেক করা বেগুন, কিমা গরুর মাংস ও টমেটো দিয়ে, ঘরোয়া ক্যাসেরোল।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sayadeya",
@@ -2353,7 +2433,11 @@
    "lemon"
   ],
   "description": "Alexandrian fisherman rice with spiced fish, caramelised onion and cumin.",
-  "description_bn": "আলেকজান্দ্রিয়ার জেলেদের ভাত, মসলাদার মাছ, ক্যারামেল পেঁয়াজ ও জিরা দিয়ে।"
+  "description_bn": "আলেকজান্দ্রিয়ার জেলেদের ভাত, মসলাদার মাছ, ক্যারামেল পেঁয়াজ ও জিরা দিয়ে।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kebda-iskandarani",
@@ -2457,7 +2541,11 @@
    "jira"
   ],
   "description": "Alexandrian fried beef liver with garlic and peppers, a street stall favourite.",
-  "description_bn": "আলেকজান্দ্রিয়ার ভাজা গরুর কলিজা, রসুন ও মরিচ দিয়ে, রাস্তার প্রিয় খাবার।"
+  "description_bn": "আলেকজান্দ্রিয়ার ভাজা গরুর কলিজা, রসুন ও মরিচ দিয়ে, রাস্তার প্রিয় খাবার।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "eish-shamsi",
@@ -2558,7 +2646,11 @@
    "sesame-seeds"
   ],
   "description": "Upper Egyptian sun bread, a thick sourdough risen in the sun.",
-  "description_bn": "উচ্চ মিশরের সূর্যের রুটি, মোটা টক রুটি রোদে ফুলিয়ে তৈরি।"
+  "description_bn": "উচ্চ মিশরের সূর্যের রুটি, মোটা টক রুটি রোদে ফুলিয়ে তৈরি।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "besara",
@@ -2578,7 +2670,7 @@
    "Onions, 200 g (2 medium)",
    "Garlic, 4 cloves (12 g)",
    "Fresh dill, 1 small bunch (20 g)",
-   "Fresh coriander leaves, ১ ছোট আঁটি (২০ গ্রাম)",
+   "Fresh coriander leaves, 1 small bunch (20 g)",
    "Black pepper, 1 teaspoon (2 g)",
    "Lemon, juiced, 1 lemon (optional)",
    "Olive oil, 3 tablespoons (45 ml) (optional)",
@@ -2662,7 +2754,11 @@
    "olive-oil"
   ],
   "description": "Egyptian fava bean and herb puree, a traditional home-style dip.",
-  "description_bn": "মিশরের ফাভা শিম ও ভেষজের পিউরি, ঐতিহ্যবাহী ঘরোয়া ডিপ।"
+  "description_bn": "মিশরের ফাভা শিম ও ভেষজের পিউরি, ঐতিহ্যবাহী ঘরোয়া ডিপ।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hamam-mahshi",
@@ -2769,7 +2865,11 @@
    "kishmish"
   ],
   "description": "Pigeon stuffed with spiced rice, roasted until golden — an Egyptian delicacy.",
-  "description_bn": "মসলাযুক্ত ভাত ভরা কবুতর, সোনালি করে ভাজা — মিশরের বিশেষ খাবার।"
+  "description_bn": "মসলাযুক্ত ভাত ভরা কবুতর, সোনালি করে ভাজা — মিশরের বিশেষ খাবার।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shorbet-ads",
@@ -2874,7 +2974,11 @@
    "roshun"
   ],
   "description": "Smooth red lentil soup with cumin and lemon, a warming Egyptian starter.",
-  "description_bn": "জিরা ও লেবু দিয়ে মসৃণ লাল মসুরের স্যুপ, মিশরের গরম স্টার্টার।"
+  "description_bn": "জিরা ও লেবু দিয়ে মসৃণ লাল মসুরের স্যুপ, মিশরের গরম স্টার্টার।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "feteer-meshallet",
@@ -2978,7 +3082,11 @@
    "cream"
   ],
   "description": "Layered flaky pastry, crisp outside and soft inside, eaten with honey or cheese.",
-  "description_bn": "স্তরে স্তরে মচমচে পেস্ট্রি, বাইরে খাস্তা ভিতরে নরম, মধু বা পনিরের সঙ্গে খাওয়া হয়।"
+  "description_bn": "স্তরে স্তরে মচমচে পেস্ট্রি, বাইরে খাস্তা ভিতরে নরম, মধু বা পনিরের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "umm-ali",
@@ -3090,7 +3198,11 @@
    "rose-water"
   ],
   "description": "Egypt's bread pudding of pastry, milk, cream and nuts, baked until golden.",
-  "description_bn": "পেস্ট্রি, দুধ, ক্রিম ও বাদামের মিশরের ব্রেড পুডিং, সোনালি হওয়া পর্যন্ত বেক করা।"
+  "description_bn": "পেস্ট্রি, দুধ, ক্রিম ও বাদামের মিশরের ব্রেড পুডিং, সোনালি হওয়া পর্যন্ত বেক করা।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chamomile-tea",
@@ -3114,12 +3226,12 @@
    "Dried Mint 1 teaspoon (optional)"
   ],
   "ingredients_bn": [
-   "ক্যামোমাইল চা 1 teaspoon",
-   "পানি 500 ml",
-   "মধু 2 tablespoons",
-   "লেবু 1 whole",
-   "মোটা চিনি 2 tablespoons",
-   "শুকনো পুদিনা 1 teaspoon (optional)"
+   "ক্যামোমাইল চা 1 চা চামচ",
+   "পানি 500 মিলি",
+   "মধু 2 টেবিল চামচ",
+   "লেবু 1 গোটা",
+   "মোটা চিনি 2 টেবিল চামচ",
+   "শুকনো পুদিনা 1 চা চামচ (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Read the whole recipe for Chamomile Tea once, rinse the cups or glasses, and measure the tea, coffee, milk and sweetener so everything is ready.",
@@ -3153,7 +3265,7 @@
    "kcal": 118,
    "protein": 1,
    "carbs": 32,
-   "fat": 0,
+   "fat": 0.1,
    "fiber_g": 2.1,
    "sugar_g": 29.7,
    "sodium_mg": 3,
@@ -3186,7 +3298,11 @@
    "dried-mint"
   ],
   "description": "Gentle golden herbal tea from chamomile flowers, sweetened with honey.",
-  "description_bn": "ক্যামোমাইল ফুলের হালকা সোনালি ভেষজ চা, মধু দিয়ে মিষ্টি করা হয়।"
+  "description_bn": "ক্যামোমাইল ফুলের হালকা সোনালি ভেষজ চা, মধু দিয়ে মিষ্টি করা হয়।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "basbousa",
@@ -3297,7 +3413,11 @@
    "orange-zest"
   ],
   "description": "Soft semolina cake soaked in lemon syrup, topped with almonds.",
-  "description_bn": "লেবুর শিরায় ভেজানো নরম সুজির কেক, উপরে বাদাম দেওয়া হয়।"
+  "description_bn": "লেবুর শিরায় ভেজানো নরম সুজির কেক, উপরে বাদাম দেওয়া হয়।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "om-ali",
@@ -3402,7 +3522,11 @@
    "rose-water"
   ],
   "description": "Egyptian bread pudding — crisp pastry baked in sweet milk with nuts and raisins.",
-  "description_bn": "মিশরীয় ব্রেড পুডিং — মচমচে পেস্ট্রি মিষ্টি দুধে বাদাম ও কিশমিশসহ বেক করা হয়।"
+  "description_bn": "মিশরীয় ব্রেড পুডিং — মচমচে পেস্ট্রি মিষ্টি দুধে বাদাম ও কিশমিশসহ বেক করা হয়।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mahshi",
@@ -3514,7 +3638,11 @@
    "lemon"
   ],
   "description": "Vegetables and cabbage leaves stuffed with herbed tomato rice and simmered in sauce.",
-  "description_bn": "ভেষজ-টমেটো ভাত ভরা সবজি ও বাঁধাকপির পাতা, সসে ধীরে রান্না করা হয়।"
+  "description_bn": "ভেষজ-টমেটো ভাত ভরা সবজি ও বাঁধাকপির পাতা, সসে ধীরে রান্না করা হয়।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "egyptian-fattah",
@@ -3624,7 +3752,11 @@
    "lemon"
   ],
   "description": "Layers of rice, bread and meat with a sharp garlic-vinegar tomato sauce, served at feasts.",
-  "description_bn": "ভাত, রুটি ও মাংসের স্তরে রসুন-ভিনেগার টমেটো সস, উৎসবে পরিবেশন করা হয়।"
+  "description_bn": "ভাত, রুটি ও মাংসের স্তরে রসুন-ভিনেগার টমেটো সস, উৎসবে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "egypt-hawawshi",
@@ -3739,10 +3871,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Egyptian Hawawshi is a Bread & Roti dish from Egypt.",
+  "description_bn": "মিশর হাওয়াওশি রেসিপি — Egypt এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Egypt"
+  ],
   "unified_from": "blog"
  },
  {
@@ -3859,10 +3993,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Egyptian Ta'ameya is a Snacks & Street Food dish from Egypt.",
+  "description_bn": "মিশর তাআমেয়া রেসিপি — Egypt এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Egypt"
+  ],
   "unified_from": "blog"
  },
  {
@@ -3959,7 +4095,11 @@
   ],
   "optional": [],
   "description": "Egypt's ruby-red hibiscus drink — tart, floral and served ice-cold.",
-  "description_bn": "মিশরের লাল জবা ফুলের পানীয় — টক, ফুলের সুগন্ধি, বরফ-ঠান্ডা পরিবেশন করা হয়।"
+  "description_bn": "মিশরের লাল জবা ফুলের পানীয় — টক, ফুলের সুগন্ধি, বরফ-ঠান্ডা পরিবেশন করা হয়।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "egypt-molokhia",
@@ -4071,10 +4211,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Egyptian Molokhia is a Soup dish from Egypt.",
+  "description_bn": "মিশর মোলোখিয়া রেসিপি — Egypt এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Egypt"
+  ],
   "unified_from": "blog"
  },
  {
@@ -4194,10 +4336,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Egyptian Koshari is a Noodles & Pasta dish from Egypt.",
+  "description_bn": "মিশর কোশারি রেসিপি — Egypt এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Egypt"
+  ],
   "unified_from": "blog"
  },
  {
@@ -4225,15 +4369,15 @@
    "Water - 1 litre (as needed)"
   ],
   "ingredients_bn": [
-   "ব্রড বিনস - 210 g",
-   "লেবু - 100 g",
-   "জলপাই তেল - 40 g",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g",
-   "জিরা - 1 teaspoon (5 g) (ঐচ্ছিক)",
-   "ধনেপাতা - 2 teaspoons (10 g) (ঐচ্ছিক)",
+   "ব্রড বিনস - 210 গ্রাম",
+   "লেবু - 100 গ্রাম",
+   "জলপাই তেল - 40 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "জিরা - 1 চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
+   "ধনেপাতা - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 1 litre (প্রয়োজনমতো)"
+   "পানি - 1 লিটার (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the lentils or beans in a colander under cold water, picking out any small stones or broken pieces you can see. Rinse until the water runs clear, then drain well.",
@@ -4309,10 +4453,12 @@
   "optional": [
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Egyptian Ful Medames is a Breakfast dish from Egypt.",
+  "description_bn": "মিশর ফুল মেদামেস রেসিপি — Egypt এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Egypt"
+  ],
   "unified_from": "blog"
  },
  {
@@ -4340,13 +4486,13 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "ছোলা - 300 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "ধনেপাতা - 2 teaspoons (10 g)",
-   "জিরা - 1 teaspoon (5 g)",
-   "ধনে বীজ - 1 teaspoon (5 g)",
-   "পেঁয়াজ - 200 g (ঐচ্ছিক)",
-   "তিল - 1 teaspoon (5 g) (ঐচ্ছিক)",
+   "ছোলা - 300 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "ধনেপাতা - 2 চা চামচ (10 গ্রাম)",
+   "জিরা - 1 চা চামচ (5 গ্রাম)",
+   "ধনে বীজ - 1 চা চামচ (5 গ্রাম)",
+   "পেঁয়াজ - 200 গ্রাম (ঐচ্ছিক)",
+   "তিল - 1 চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
@@ -4424,10 +4570,12 @@
   "optional": [
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Egyptian Falafel is a Vegetarian dish from Egypt.",
+  "description_bn": "মিসর ফালাফেল রেসিপি — Egypt এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Egypt"
+  ],
   "unified_from": "blog"
  },
  {
@@ -4542,10 +4690,12 @@
    "vinegar",
    "chilli-powder"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Egyptian Koshari Rice is a Rice & Biryani dish from Egypt.",
+  "description_bn": "ইজিপশিয়ান কোশারি রাইস রেসিপি — Egypt এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Egypt"
+  ],
   "unified_from": "blog"
  },
  {
@@ -4672,10 +4822,12 @@
    "lemon",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Egyptian Sayadiya is a Rice & Biryani dish from Egypt.",
+  "description_bn": "মিশরীয় সায়াদিয়া রেসিপি — Egypt এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Egypt"
+  ],
   "unified_from": "blog"
  },
  {
@@ -4805,10 +4957,12 @@
    "milk",
    "halal-vegetarian-rennet-cheese"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Egyptian Baked Macaroni is a Noodles & Pasta dish from Egypt.",
+  "description_bn": "মিশরীয় বেকড ম্যাকারনি রেসিপি — Egypt এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Egypt"
+  ],
   "unified_from": "blog"
  },
  {
@@ -4938,10 +5092,12 @@
    "vegetable-oil",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Egyptian Chicken Curry is a Curry dish from Egypt.",
+  "description_bn": "মিশরীয় চিকেন কারি রেসিপি — Egypt এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Egypt"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5059,10 +5215,12 @@
    "lobon-chikon",
    "chilli-flakes"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Egyptian Koshari is a Vegetarian dish from Egypt.",
+  "description_bn": "মিশরীয় কোশারি রেসিপি — Egypt এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Egypt"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5183,10 +5341,12 @@
    "parsley",
    "lemon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Egyptian Hamam Mahshi is a Meat & Chicken dish from Egypt.",
+  "description_bn": "মিশরীয় হামাম মাহশি রেসিপি — Egypt এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Egypt"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5295,7 +5455,11 @@
    "sesame-seeds"
   ],
   "description": "Egyptian wholemeal flatbread, the daily bread of Egypt.",
-  "description_bn": "মিশরের গমের ফ্ল্যাটব্রেড, মিশরের দৈনন্দিন রুটি।"
+  "description_bn": "মিশরের গমের ফ্ল্যাটব্রেড, মিশরের দৈনন্দিন রুটি।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "egyptian-salad",
@@ -5412,10 +5576,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Egyptian Salad is a Salad & Sides dish from Egypt.",
+  "description_bn": "মিশরীয় সালাদ রেসিপি — Egypt এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Egypt"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5523,10 +5689,12 @@
    "olive-oil"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Egyptian Aish Baladi is a Bread & Roti dish from Egypt.",
+  "description_bn": "মিশরীয় আইশ বালাদি রেসিপি — Egypt এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Egypt"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5600,30 +5768,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 4184,
-   "protein": 236,
-   "carbs": 400,
-   "fat": 176,
-   "fiber_g": 25.8,
-   "sugar_g": 57.8,
-   "sodium_mg": 1369,
-   "saturated_fat_g": 87.5,
-   "vitamin_a_mcg": 1165.6,
-   "vitamin_c_mg": 78.0,
+   "kcal": 4176.5,
+   "protein": 235.6,
+   "carbs": 399.9,
+   "fat": 176.8,
+   "fiber_g": 25.7,
+   "sugar_g": 55.9,
+   "sodium_mg": 1367,
+   "saturated_fat_g": 87.3,
+   "vitamin_a_mcg": 1163.5,
+   "vitamin_c_mg": 77.9,
    "vitamin_d_mcg": 4.4,
-   "vitamin_e_mg": 6.2,
-   "vitamin_k_mcg": 281.4,
+   "vitamin_e_mg": 6.1,
+   "vitamin_k_mcg": 280.9,
    "vitamin_b1_mg": 2.4,
    "vitamin_b6_mg": 3.3,
-   "vitamin_b12_mcg": 34.1,
-   "folate_mcg": 569.2,
-   "iron_mg": 23.1,
-   "calcium_mg": 1765.5,
-   "potassium_mg": 5054.6,
-   "magnesium_mg": 502.8,
-   "zinc_mg": 41.0
+   "vitamin_b12_mcg": 34.0,
+   "folate_mcg": 568.2,
+   "iron_mg": 23.0,
+   "calcium_mg": 1762.3,
+   "potassium_mg": 5045.5,
+   "magnesium_mg": 501.9,
+   "zinc_mg": 40.9
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "penne-pasta",
@@ -5640,10 +5808,12 @@
    "milk",
    "cheddar"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Egyptian Macaroni Bechamel is a Noodles & Pasta dish from Egypt.",
+  "description_bn": "মিশরীয় ম্যাকারনি বেচামেল রেসিপি — Egypt এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Egypt"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5761,10 +5931,12 @@
    "vanilla-powder",
    "butter"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Egyptian Umm Ali Bread Pudding is a Desserts & Sweets dish from Egypt.",
+  "description_bn": "মিশরীয় উম্মে আলি ব্রেড পুডিং রেসিপি — Egypt এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Egypt"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5810,13 +5982,10 @@
    "Melt the ghee in a pan and soften the onion for 3 minutes, then stir in the rice, tomato paste, cumin, cinnamon, allspice, salt and pepper. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
    "Rice tip: do not lift the lid while the rice cooks, and let it rest for 5 minutes after the heat is off, so the grains finish steaming and stay separate.",
    "Add 1 cup of water and cook the rice for 8 minutes until it is only half cooked, then leave it to cool. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
-   "Rice tip: do not lift the lid while the rice cooks, and let it rest for 5 minutes after the heat is off, so the grains finish steaming and stay separate.",
    "Rub the chicken inside and out with salt and pepper, then spoon the cooled rice into the cavity and close the opening with toothpicks. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
-   "Rice tip: do not lift the lid while the rice cooks, and let it rest for 5 minutes after the heat is off, so the grains finish steaming and stay separate.",
    "Rub the skin with the lemon halves and a little ghee, then place the chicken in a roasting tin. Use oven gloves when you handle the hot tray, and place it on a heatproof surface so it does not burn the worktop.",
    "Oven safety: always use oven gloves, keep the oven door closed while it bakes, and check the colour through the oven window before opening the door.",
    "Roast at 190°C for about 1 hour 15 minutes, basting now and then, until the skin is golden and the juices run clear. Use oven gloves when you handle the hot tray, and place it on a heatproof surface so it does not burn the worktop.",
-   "Oven safety: always use oven gloves, keep the oven door closed while it bakes, and check the colour through the oven window before opening the door.",
    "Rest the chicken for 10 minutes, then carve and serve with the stuffing. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
    "Look, smell and taste as you go: the food should look golden or soft, smell warm and fresh, and if it smells sharp or burnt, turn the heat down to low at once."
   ],
@@ -5824,13 +5993,10 @@
    "একটি কড়াইয়ে ঘি গলিয়ে পেঁয়াজ ৩ মিনিট নরম করে ভাজুন, তারপর চাল, টমেটো পেস্ট, জিরা, দারচিনি, অলস্পাইস, লবণ ও গোলমরিচ মেশান৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
    "ভাতের পরামর্শ: ভাত রান্নার সময় ঢাকনা তুলবেন না, এবং আঁচ বন্ধ করার পর ৫ মিনিট রেখে দিন, যাতে দানাগুলো ভাপে শেষ হয়ে আলাদা থাকে৤",
    "১ কাপ পানি দিয়ে চাল ৮ মিনিট রান্না করুন, যতক্ষণ না অর্ধেক সেদ্ধ হয়, তারপর ঠান্ডা হতে দিন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
-   "ভাতের পরামর্শ: ভাত রান্নার সময় ঢাকনা তুলবেন না, এবং আঁচ বন্ধ করার পর ৫ মিনিট রেখে দিন, যাতে দানাগুলো ভাপে শেষ হয়ে আলাদা থাকে৤",
    "মুরগির ভেতরে ও বাইরে লবণ ও গোলমরিচ মাখিয়ে ঠান্ডা ভাত পেটের ভেতরে ভরে টুথপিক দিয়ে মুখ বন্ধ করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
-   "ভাতের পরামর্শ: ভাত রান্নার সময় ঢাকনা তুলবেন না, এবং আঁচ বন্ধ করার পর ৫ মিনিট রেখে দিন, যাতে দানাগুলো ভাপে শেষ হয়ে আলাদা থাকে৤",
    "লেবুর অর্ধেক ও সামান্য ঘি দিয়ে মুরগির চামড়া ঘষে রোস্টিং ট্রেতে রাখুন৤ গরম ট্রে ধরার সময় ওভেনের গ্লাভস ব্যবহার করুন এবং তাপ সহ্য করতে পারে এমন জায়গায় রাখুন, যাতে টেবিল পুড়ে না যায়৤",
    "ওভেনের নিরাপত্তা: সবসময় ওভেনের গ্লাভস ব্যবহার করুন, বেক করার সময় ওভেনের দরজা বন্ধ রাখুন, এবং দরজা খোলার আগে জানালা দিয়ে রং দেখে নিন৤",
    "১৯০° সেলসিয়াসে প্রায় ১ ঘণ্টা ১৫ মিনিট রোস্ট করুন, মাঝে মাঝে ঝোল ঢেলে দিন, যতক্ষণ না চামড়া সোনালি হয় ও রস পরিষ্কার বের হয়৤ গরম ট্রে ধরার সময় ওভেনের গ্লাভস ব্যবহার করুন এবং তাপ সহ্য করতে পারে এমন জায়গায় রাখুন, যাতে টেবিল পুড়ে না যায়৤",
-   "ওভেনের নিরাপত্তা: সবসময় ওভেনের গ্লাভস ব্যবহার করুন, বেক করার সময় ওভেনের দরজা বন্ধ রাখুন, এবং দরজা খোলার আগে জানালা দিয়ে রং দেখে নিন৤",
    "মুরগি ১০ মিনিট রেখে কেটে ভরাট ভাত পরিবেশন করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
    "দেখুন, গন্ধ শুঁকুন ও স্বাদ দেখে এগিয়ে যান: খাবারটি সোনালি বা নরম দেখাতে হবে, গন্ধ উষ্ণ ও তাজা হতে হবে, এবং তীব্র বা পোড়া গন্ধ পেলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤"
   ],
@@ -5882,10 +6048,12 @@
    "ghee",
    "lemon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Egyptian Farrouj Mahshi (Stuffed Roast Chicken) is a Meat & Chicken dish from Egypt.",
+  "description_bn": "মিশরীয় ফাররুজ মাহশি (ভরাট রোস্ট মুরগি) রেসিপি — Egypt এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Egypt"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6004,7 +6172,11 @@
    "leek"
   ],
   "description": "Egypt's fava-bean falafel — crisp green fritters eaten in bread with salad.",
-  "description_bn": "মিশরের ফাভা-বিনের ফালাফেল — মচমচে সবুজ বড়া, সালাদসহ রুটিতে খাওয়া হয়।"
+  "description_bn": "মিশরের ফাভা-বিনের ফালাফেল — মচমচে সবুজ বড়া, সালাদসহ রুটিতে খাওয়া হয়।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "baladi-bread",
@@ -6118,10 +6290,12 @@
    "moida",
    "ful-medames"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Baladi Bread is a Bread & Roti dish from Egypt.",
+  "description_bn": "বালাদি রুটি রেসিপি — Egypt এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Egypt"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6239,7 +6413,11 @@
    "walnut"
   ],
   "description": "Thick, warming milk drink made with salep and rosewater, sipped on cold winter nights.",
-  "description_bn": "সালেপ ও গোলাপজলে ঘন গরম দুধের পানীয়, শীতের রাতে খাওয়া হয়।"
+  "description_bn": "সালেপ ও গোলাপজলে ঘন গরম দুধের পানীয়, শীতের রাতে খাওয়া হয়।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fattah",
@@ -6351,10 +6529,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Fattah is a Meat & Chicken dish from Egypt.",
+  "description_bn": "ফাত্তাহ রেসিপি — Egypt এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Egypt"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6472,7 +6652,11 @@
    "capsicum"
   ],
   "description": "Bamia — tender okra simmered with lamb in a tangy tomato and lemon sauce, served over rice in Jordan.",
-  "description_bn": "বামিয়া — টক টমেটো ও লেবুর সসে ভেড়ার মাংসের সঙ্গে নরম ঢেঁড়স সেদ্ধ করা হয়, জর্ডানে ভাতের ওপর পরিবেশন করা হয়।"
+  "description_bn": "বামিয়া — টক টমেটো ও লেবুর সসে ভেড়ার মাংসের সঙ্গে নরম ঢেঁড়স সেদ্ধ করা হয়, জর্ডানে ভাতের ওপর পরিবেশন করা হয়।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hawawshi",
@@ -6587,7 +6771,11 @@
    "paprika"
   ],
   "description": "Egyptian flatbread stuffed with spiced minced beef and baked until crisp.",
-  "description_bn": "মসলাদার কিমা গরুর মাংস ভরা মিশরীয় রুটি, মচমচে করে সেঁকা হয়।"
+  "description_bn": "মসলাদার কিমা গরুর মাংস ভরা মিশরীয় রুটি, মচমচে করে সেঁকা হয়।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "molokhia",
@@ -6697,7 +6885,11 @@
    "piyaj"
   ],
   "description": "Silky jute-leaf soup with chicken and garlic — Egypt's most loved soup.",
-  "description_bn": "পাটশাকের মসৃণ স্যুপ মুরগি ও রসুন দিয়ে — মিশরের সবচেয়ে প্রিয় স্যুপ।"
+  "description_bn": "পাটশাকের মসৃণ স্যুপ মুরগি ও রসুন দিয়ে — মিশরের সবচেয়ে প্রিয় স্যুপ।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "falafel",
@@ -6811,7 +7003,11 @@
    "sesame-seeds"
   ],
   "description": "Crisp fried chickpea patties, eaten in pita with salad and tahini.",
-  "description_bn": "মচমচে ভাজা ছোলার টিকিয়া, পিটায় সালাদ ও তাহিনি দিয়ে খাওয়া হয়।"
+  "description_bn": "মচমচে ভাজা ছোলার টিকিয়া, পিটায় সালাদ ও তাহিনি দিয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ful-medames",
@@ -6927,7 +7123,11 @@
    "dhonepata"
   ],
   "description": "Slow-cooked fava beans with lemon and olive oil — Egypt's classic breakfast.",
-  "description_bn": "ধীরে রান্না করা শিম লেবু ও জলপাই তেল দিয়ে — মিশরের আসল সকালের খাবার।"
+  "description_bn": "ধীরে রান্না করা শিম লেবু ও জলপাই তেল দিয়ে — মিশরের আসল সকালের খাবার।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "koshari",
@@ -7044,6 +7244,130 @@
    "roshun"
   ],
   "description": "Rice, lentils, pasta and chickpeas under tomato sauce — Egypt's national dish.",
-  "description_bn": "ভাত, ডাল, পাস্তা ও ছোলা টমেটো সসের নিচে — মিশরের জাতীয় খাবার।"
+  "description_bn": "ভাত, ডাল, পাস্তা ও ছোলা টমেটো সসের নিচে — মিশরের জাতীয় খাবার।",
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "both"
+ },
+ {
+  "id": "middle-east-north-africa-shakshuka",
+  "slug": "middle-east-north-africa-shakshuka",
+  "game_id": "middle-east-north-africa-shakshuka",
+  "title_en": "Middle Eastern and North African Shakshuka Recipe",
+  "title_bn": "মধ্যপ্রাচ্য ও উত্তর আফ্রিকা শাকশুকা রেসিপি",
+  "country": "Egypt",
+  "country_slug": "egypt",
+  "category": "Breakfast",
+  "servings": 4,
+  "source": "both",
+  "has_blog": true,
+  "has_game": true,
+  "ingredients_en": [
+   "Egg - 250 g",
+   "Tomato - 200 g",
+   "Capsicum - 300 g",
+   "Onion - 200 g",
+   "Cumin - 1 teaspoon (5 g)",
+   "Coriander Leaves - 2 teaspoons (10 g) (optional)",
+   "Feta Cheese - 200 g (optional)",
+   "Cooking oil - 3 tablespoons",
+   "Salt - 1 teaspoon (or to taste)",
+   "Water - 500 ml (as needed)"
+  ],
+  "ingredients_bn": [
+   "ডিম - 250 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "ক্যাপসিকাম - 300 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "জিরা - 1 চা চামচ (5 গ্রাম)",
+   "ধনেপাতা - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "ফেটা পনির - 200 গ্রাম (ঐচ্ছিক)",
+   "রান্নার তেল - ৩ টেবিল চামচ",
+   "লবণ - ১ চা চামচ (স্বাদমতো)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
+  ],
+  "steps_en": [
+   "Prepare the Egg: cut it into even pieces about 3 to 4 cm across, rinse briefly, and pat dry. Wash your hands and the cutting board well after handling raw meat, and keep raw meat away from foods you will eat without cooking.",
+   "Finely chop the onion and tomato, and grate or crush the ginger and garlic. Having everything chopped before you light the stove makes the cooking calm and stops the spices from burning while you rush to chop.",
+   "Heat 3 tablespoons of oil in a heavy pan or pot over medium heat. Add the onion and cook for 8 to 10 minutes, stirring often, until soft, sweet-smelling and light golden. Do not rush this step: well-browned onion is the base of a good curry.",
+   "Add the ginger and garlic and fry for 1 minute until the raw smell disappears and the mixture smells warm and savoury. If it starts sticking, add a spoonful of water rather than more oil.",
+   "Add the ground spices and fry for 30 seconds on medium heat, stirring constantly. They should smell toasted and fragrant. If the pan is too hot the spices will burn and turn bitter, so lower the heat the moment they darken.",
+   "Add the chopped tomato and cook for 5 to 6 minutes, mashing it with the back of a spoon, until the oil begins to separate at the edges and the mixture looks thick and glossy. This is the sign the masala base is ready.",
+   "Add the Egg and stir for 4 to 5 minutes on medium-high heat until the pieces are coated in masala and their outside changes colour. Take care with splashing oil: stand back slightly and use a long spoon.",
+   "Pour in about 400 ml of warm water, stir once, and bring to a gentle boil. Warm water keeps the meat tender; cold water can make it tough. Scrape any brown bits from the bottom of the pot, because they add flavour.",
+   "Cover with a lid, lower the heat, and simmer for 25 to 35 minutes, stirring every 10 minutes. The sauce should bubble gently, not boil hard. The Egg is done when it is tender when pressed with a spoon and the sauce has thickened.",
+   "Taste the sauce and adjust the salt, adding a pinch at a time. If it is too spicy, stir in a spoonful of yogurt or cream; if it is too thin, simmer uncovered for 5 more minutes.",
+   "Turn off the heat and rest the curry, covered, for 10 minutes. Resting lets the flavours settle and the oil rise to the surface, which is a sign of a well-made curry.",
+   "Serve hot with rice or bread, garnished with fresh coriander leaves if you have them. Leftovers taste even better the next day and keep in the fridge for up to 3 days."
+  ],
+  "steps_bn": [
+   "ডিম তৈরি করুন: ৩-৪ সেমি সমান টুকরো করে কেটে হালকা ধুয়ে শুকিয়ে নিন৤ কাঁচা মাংস ধরার পর হাত ও কাটার বোর্ড ভালো করে ধুয়ে নিন, আর কাঁচা মাংস রান্না ছাড়া খাওয়ার জিনিস থেকে দূরে রাখুন৤",
+   "পেঁয়াজ ও টমেটো মিহি করে কাটুন, আদা-রসুন থেঁতো করুন৤ চুলা জ্বালানোর আগেই সব কাটা থাকলে রান্না শান্ত হয়, মসলা পুড়ে যাওয়ার ভয় থাকে না৤",
+   "ভারী প্যানে মাঝারি আঁচে ৩ টেবিল চামচ তেল গরম করুন৤ পেঁয়াজ দিয়ে ৮-১০ মিনিট নেড়ে নরম, মিষ্টি গন্ধযুক্ত ও হালকা সোনালি করুন৤ এই ধাপে তাড়াহুড়ো করবেন না: ভালো ভাজা পেঁয়াজই ভালো কারির ভিত্তি৤",
+   "আদা-রসুন দিয়ে ১ মিনিট ভাজুন, যতক্ষণ না কাঁচা গন্ধ যায় ও গরম সুগন্ধ আসে৤ লেগে গেলে এক চামচ পানি দিন, আর তেল দেবেন না৤",
+   "গুঁড়া মসলা দিয়ে মাঝারি আঁচে ৩০ সেকেন্ড নেড়ে ভাজুন৤ ভাজা গন্ধ আসবে; প্যান বেশি গরম থাকলে মসলা পুড়ে তেতো হবে, তাই রং গাঢ় হতেই আঁচ কমান৤",
+   "টমেটো দিয়ে ৫-৬ মিনিট রান্না করুন, চামচের পেছন দিয়ে থেঁতো করুন, যতক্ষণ না কিনারায় তেল ছাড়ে ও মিশ্রণ ঘন ও চকচকে হয়৤ এটাই মসলা ভাজার লক্ষণ৤",
+   "ডিম দিয়ে মাঝারি-বেশি আঁচে ৪-৫ মিনিট নাড়ুন, যতক্ষণ না টুকরোগুলো মসলায় মাখে ও রং বদলায়৤ তেল ছিটতে পারে, তাই একটু দূরে থেকে লম্বা চামচ ব্যবহার করুন৤",
+   "প্রায় ৪০০ মিলি গরম পানি ঢেলে একবার নেড়ে হালকা ফুটতে দিন৤ গরম পানি মাংস নরম রাখে; ঠান্ডা পানি মাংস শক্ত করে৤ পাত্রের তলার বাদামি অংশ চেঁছে নিন, এতে স্বাদ বাড়ে৤",
+   "ঢাকনা দিয়ে কম আঁচে ২৫-৩৫ মিনিট রান্না করুন, প্রতি ১০ মিনিটে নাড়ুন৤ ঝোল হালকা ফুটবে, জোরে নয়৤ চামচে চাপ দিলে ডিম নরম লাগলে ও ঝোল ঘন হলে রান্না শেষ৤",
+   "ঝোল চেখে লবণ সামান্য করে দিন৤ বেশি ঝাল হলে এক চামচ দই বা ক্রিম মেশান; পাতলা হলে ঢাকনা খুলে আরও ৫ মিনিট রান্না করুন৤",
+   "আঁচ বন্ধ করে ঢাকা দিয়ে ১০ মিনিট রাখুন৤ এতে স্বাদ বসে ও উপরে তেল ভাসে, যা ভালো কারির লক্ষণ৤",
+   "ভাত বা রুটির সঙ্গে গরম গরম পরিবেশন করুন, উপরে ধনেপাতা ছিটিয়ে৤ পরদিন বেঁচে যাওয়া কারি আরও মজা হয়; ফ্রিজে ৩ দিন রাখা যায়৤"
+  ],
+  "photos": [
+   "/img/recipes/shakshuka-1.webp",
+   "/img/recipes/shakshuka-2.webp"
+  ],
+  "video_url": "",
+  "credit": "",
+  "author_name": "Tahnur Nuraiz",
+  "nutrition": {
+   "kcal": 262,
+   "protein": 17,
+   "carbs": 21,
+   "fat": 13,
+   "fiber_g": 7.7,
+   "sugar_g": 15.8,
+   "sodium_mg": 2494,
+   "saturated_fat_g": 13.0,
+   "vitamin_a_mcg": 524.7,
+   "vitamin_c_mg": 54.2,
+   "vitamin_d_mcg": 3.1,
+   "vitamin_e_mg": 5.9,
+   "vitamin_k_mcg": 206.1,
+   "vitamin_b1_mg": 0.3,
+   "vitamin_b6_mg": 0.7,
+   "vitamin_b12_mcg": 2.6,
+   "folate_mcg": 155.7,
+   "iron_mg": 4.6,
+   "calcium_mg": 680.7,
+   "potassium_mg": 1165.6,
+   "magnesium_mg": 97.7,
+   "zinc_mg": 4.9
+  },
+  "nutrition_estimated": false,
+  "nutrition_full_estimated": true,
+  "core": [
+   "dim",
+   "tomato",
+   "capsicum",
+   "piyaj",
+   "jira",
+   "dhonepata",
+   "feta",
+   "cooking-oil"
+  ],
+  "optional": [
+   "lobon-chikon",
+   "pani"
+  ],
+  "description": "Middle Eastern and North African Shakshuka is a Breakfast dish from Egypt.",
+  "description_bn": "মধ্যপ্রাচ্য ও উত্তর আফ্রিকা শাকশুকা রেসিপি — Egypt এর একটি Breakfast খাবার।",
+  "unmatched_ingredients": [],
+  "cuisines": [
+   "Egypt"
+  ],
+  "unified_from": "blog"
  }
 ]
