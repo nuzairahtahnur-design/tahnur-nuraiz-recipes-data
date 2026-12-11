@@ -96,7 +96,11 @@
    "pistachio"
   ],
   "description": "Libyan Date Milk — Libyan warm milk blended with dates and cinnamon.",
-  "description_bn": "লিবিয়ান খেজুরের দুধ — খেজুর ও দারুচিনি দিয়ে তৈরি লিবিয়ান গরম দুধ।"
+  "description_bn": "লিবিয়ান খেজুরের দুধ — খেজুর ও দারুচিনি দিয়ে তৈরি লিবিয়ান গরম দুধ।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "libyan-mint-tea",
@@ -188,11 +192,13 @@
    "lemon",
    "daruchini"
   ],
-  "optional": [
-   "daruchini"
-  ],
+  "optional": [],
   "description": "Libyan Mint Tea — Libyan tea brewed with fresh mint and lemon.",
-  "description_bn": "লিবিয়ান পুদিনা চা — তাজা পুদিনা ও লেবু দিয়ে তৈরি লিবিয়ান চা।"
+  "description_bn": "লিবিয়ান পুদিনা চা — তাজা পুদিনা ও লেবু দিয়ে তৈরি লিবিয়ান চা।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "libyan-carrot-salad",
@@ -296,7 +302,11 @@
    "lemon"
   ],
   "description": "Libyan Carrot Salad — Libyan shredded carrot salad with onion and garlic.",
-  "description_bn": "লিবিয়ান গাজরের সালাদ — পেঁয়াজ ও রসুন দিয়ে তৈরি লিবিয়ান কুচানো গাজরের সালাদ।"
+  "description_bn": "লিবিয়ান গাজরের সালাদ — পেঁয়াজ ও রসুন দিয়ে তৈরি লিবিয়ান কুচানো গাজরের সালাদ।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "libyan-okra-lamb",
@@ -411,7 +421,11 @@
    "lemon"
   ],
   "description": "Libyan Okra with Lamb — Libyan okra stewed with lamb in tomato sauce.",
-  "description_bn": "ভেড়া দিয়ে লিবিয়ান ঢেঁড়স — টমেটো সসে ভেড়ার মাংস দিয়ে রান্না করা লিবিয়ান ঢেঁড়স।"
+  "description_bn": "ভেড়া দিয়ে লিবিয়ান ঢেঁড়স — টমেটো সসে ভেড়ার মাংস দিয়ে রান্না করা লিবিয়ান ঢেঁড়স।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "libyan-stuffed-peppers",
@@ -526,7 +540,11 @@
    "tomato-paste"
   ],
   "description": "Libyan Stuffed Peppers — Libyan peppers stuffed with spiced beef and rice.",
-  "description_bn": "লিবিয়ান ভরা ক্যাপসিকাম — মসলাদার গরুর কিমা ও ভাত ভরা লিবিয়ান ক্যাপসিকাম।"
+  "description_bn": "লিবিয়ান ভরা ক্যাপসিকাম — মসলাদার গরুর কিমা ও ভাত ভরা লিবিয়ান ক্যাপসিকাম।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "libyan-grilled-chicken",
@@ -635,7 +653,11 @@
    "capsicum"
   ],
   "description": "Libyan Grilled Chicken — Libyan chicken grilled with lemon, garlic and turmeric.",
-  "description_bn": "লিবিয়ান গ্রিল মুরগি — লেবু, রসুন ও হলুদ দিয়ে গ্রিল করা লিবিয়ান মুরগি।"
+  "description_bn": "লিবিয়ান গ্রিল মুরগি — লেবু, রসুন ও হলুদ দিয়ে গ্রিল করা লিবিয়ান মুরগি।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "libyan-beef-tagine",
@@ -753,7 +775,11 @@
    "almonds"
   ],
   "description": "Libyan Beef Tagine — Libyan beef tagine with tomato, turmeric and pepper.",
-  "description_bn": "লিবিয়ান গরুর তাজিন — টমেটো, হলুদ ও মরিচ দিয়ে তৈরি লিবিয়ান গরুর তাজিন।"
+  "description_bn": "লিবিয়ান গরুর তাজিন — টমেটো, হলুদ ও মরিচ দিয়ে তৈরি লিবিয়ান গরুর তাজিন।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "libyan-chicken-tagine",
@@ -871,7 +897,11 @@
    "almonds"
   ],
   "description": "Libyan Chicken Tagine — Libyan chicken tagine with tomato, turmeric and pepper.",
-  "description_bn": "লিবিয়ান মুরগির তাজিন — টমেটো, হলুদ ও মরিচ দিয়ে তৈরি লিবিয়ান মুরগির তাজিন।"
+  "description_bn": "লিবিয়ান মুরগির তাজিন — টমেটো, হলুদ ও মরিচ দিয়ে তৈরি লিবিয়ান মুরগির তাজিন।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "libyan-vegetable-soup",
@@ -986,7 +1016,11 @@
    "celery"
   ],
   "description": "Libyan Vegetable Soup — Libyan soup of carrot, potato, zucchini and tomato.",
-  "description_bn": "লিবিয়ান সবজির স্যুপ — গাজর, আলু, জুকিনি ও টমেটো দিয়ে তৈরি লিবিয়ান স্যুপ।"
+  "description_bn": "লিবিয়ান সবজির স্যুপ — গাজর, আলু, জুকিনি ও টমেটো দিয়ে তৈরি লিবিয়ান স্যুপ।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "libyan-chicken-soup",
@@ -1101,7 +1135,11 @@
    "celery"
   ],
   "description": "Libyan Chicken Soup — Libyan chicken soup with vermicelli, carrot and lemon.",
-  "description_bn": "লিবিয়ান মুরগির স্যুপ — সেমাই, গাজর ও লেবু দিয়ে তৈরি লিবিয়ান মুরগির স্যুপ।"
+  "description_bn": "লিবিয়ান মুরগির স্যুপ — সেমাই, গাজর ও লেবু দিয়ে তৈরি লিবিয়ান মুরগির স্যুপ।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "libyan-spinach-stew",
@@ -1217,7 +1255,11 @@
    "parsley"
   ],
   "description": "Libyan Spinach Stew — spinach stewed with lamb, tomato and onion.",
-  "description_bn": "লিবিয়ান পালং শাকের ঝোল — খাসির মাংস, টমেটো ও পেঁয়াজ দিয়ে রান্না করা পালং শাক।"
+  "description_bn": "লিবিয়ান পালং শাকের ঝোল — খাসির মাংস, টমেটো ও পেঁয়াজ দিয়ে রান্না করা পালং শাক।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "libyan-meatballs",
@@ -1335,7 +1377,11 @@
    "capsicum"
   ],
   "description": "Libyan Meatballs — spiced beef meatballs simmered in tomato sauce.",
-  "description_bn": "লিবিয়ান মিটবল — টমেটোর সসে রান্না করা মসলাযুক্ত গরুর মাংসের বল।"
+  "description_bn": "লিবিয়ান মিটবল — টমেটোর সসে রান্না করা মসলাযুক্ত গরুর মাংসের বল।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "libyan-eggplant-salad",
@@ -1451,7 +1497,11 @@
    "jira"
   ],
   "description": "Libyan Eggplant Salad — roasted eggplant salad with tomato and lemon.",
-  "description_bn": "লিবিয়ান বেগুনের সালাদ — টমেটো ও লেবু দিয়ে তৈরি ভাজা বেগুনের সালাদ।"
+  "description_bn": "লিবিয়ান বেগুনের সালাদ — টমেটো ও লেবু দিয়ে তৈরি ভাজা বেগুনের সালাদ।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "libyan-chickpea-soup",
@@ -1569,7 +1619,11 @@
    "jira"
   ],
   "description": "Libyan Chickpea Soup — chickpea soup with tomato, onion and lemon.",
-  "description_bn": "লিবিয়ান ছোলার স্যুপ — টমেটো, পেঁয়াজ ও লেবু দিয়ে রান্না করা ছোলার স্যুপ।"
+  "description_bn": "লিবিয়ান ছোলার স্যুপ — টমেটো, পেঁয়াজ ও লেবু দিয়ে রান্না করা ছোলার স্যুপ।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "libyan-lentil-soup",
@@ -1687,7 +1741,11 @@
    "jira"
   ],
   "description": "Libyan Lentil Soup — lentil soup with tomato, onion and lemon.",
-  "description_bn": "লিবিয়ান মসুরের স্যুপ — টমেটো, পেঁয়াজ ও লেবু দিয়ে রান্না করা মসুরের স্যুপ।"
+  "description_bn": "লিবিয়ান মসুরের স্যুপ — টমেটো, পেঁয়াজ ও লেবু দিয়ে রান্না করা মসুরের স্যুপ।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "libyan-shrimp-tagine",
@@ -1803,7 +1861,11 @@
    "jira"
   ],
   "description": "Libyan Shrimp Tagine — shrimp cooked with tomato, garlic and lemon.",
-  "description_bn": "লিবিয়ান চিংড়ির তাজিন — টমেটো, রসুন ও লেবু দিয়ে রান্না করা চিংড়ি।"
+  "description_bn": "লিবিয়ান চিংড়ির তাজিন — টমেটো, রসুন ও লেবু দিয়ে রান্না করা চিংড়ি।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "libyan-fish-soup",
@@ -1921,7 +1983,11 @@
    "jira"
   ],
   "description": "Libyan Fish Soup — sea bass soup with tomato, onion and lemon.",
-  "description_bn": "লিবিয়ান মাছের স্যুপ — টমেটো, পেঁয়াজ ও লেবু দিয়ে রান্না করা সি বাসের স্যুপ।"
+  "description_bn": "লিবিয়ান মাছের স্যুপ — টমেটো, পেঁয়াজ ও লেবু দিয়ে রান্না করা সি বাসের স্যুপ।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "libyan-almond-cake",
@@ -2037,7 +2103,11 @@
    "milk"
   ],
   "description": "Libyan Almond Cake — almond cake with lemon, vanilla and rose water.",
-  "description_bn": "লিবিয়ান বাদামের কেক — লেবু, ভ্যানিলা ও গোলাপজল দিয়ে তৈরি বাদামের কেক।"
+  "description_bn": "লিবিয়ান বাদামের কেক — লেবু, ভ্যানিলা ও গোলাপজল দিয়ে তৈরি বাদামের কেক।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "libyan-date-bread",
@@ -2153,7 +2223,11 @@
    "kishmish"
   ],
   "description": "Libyan Date Bread — soft bread baked with dates and cinnamon.",
-  "description_bn": "লিবিয়ান খেজুরের রুটি — খেজুর ও দারুচিনি দিয়ে সেঁকা নরম রুটি।"
+  "description_bn": "লিবিয়ান খেজুরের রুটি — খেজুর ও দারুচিনি দিয়ে সেঁকা নরম রুটি।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bamia-libya",
@@ -2272,7 +2346,11 @@
    "parsley"
   ],
   "description": "Bamia — Libyan okra stewed with lamb, tomato and onion.",
-  "description_bn": "বামিয়া — খাসির মাংস, টমেটো ও পেঁয়াজ দিয়ে রান্না করা লিবিয়ান ঢেঁড়স।"
+  "description_bn": "বামিয়া — খাসির মাংস, টমেটো ও পেঁয়াজ দিয়ে রান্না করা লিবিয়ান ঢেঁড়স।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mbakbaka-bil-djej",
@@ -2390,7 +2468,11 @@
    "dhonepata"
   ],
   "description": "Mbakbaka bil djej — pasta cooked in one pot with chicken in a rich tomato sauce, the Libyan chicken take on the national pasta.",
-  "description_bn": "এমবাকবাকা বিল দেজেজ — এক পাত্রে মুরগির সঙ্গে ঘন টমেটোর ঝোলে পাস্তা রান্না করা হয়, লিবিয়ার জাতীয় পাস্তার মুরগির সংস্করণ।"
+  "description_bn": "এমবাকবাকা বিল দেজেজ — এক পাত্রে মুরগির সঙ্গে ঘন টমেটোর ঝোলে পাস্তা রান্না করা হয়, লিবিয়ার জাতীয় পাস্তার মুরগির সংস্করণ।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "salata-libiya",
@@ -2504,7 +2586,11 @@
    "dhonepata"
   ],
   "description": "Salata libiya — a fresh Libyan salad of tomato, cucumber and onion dressed with lemon and olive oil.",
-  "description_bn": "সালাতা লিবিয়া — টমেটো, শসা ও পেঁয়াজ লেবু ও জলপাই তেলে মেশানো লিবিয়ার একটি তাজা সালাদ।"
+  "description_bn": "সালাতা লিবিয়া — টমেটো, শসা ও পেঁয়াজ লেবু ও জলপাই তেলে মেশানো লিবিয়ার একটি তাজা সালাদ।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ruz-bil-djej",
@@ -2622,7 +2708,11 @@
    "dhonepata"
   ],
   "description": "Ruz bil djej — rice cooked with chicken, tomato and carrot in a savoury sauce, a Libyan family favourite.",
-  "description_bn": "রুজ বিল দেজেজ — টমেটো ও গাজরের ঝোলে মুরগি দিয়ে ভাত রান্না করা হয়, লিবিয়ার পরিবারের একটি প্রিয় খাবার।"
+  "description_bn": "রুজ বিল দেজেজ — টমেটো ও গাজরের ঝোলে মুরগি দিয়ে ভাত রান্না করা হয়, লিবিয়ার পরিবারের একটি প্রিয় খাবার।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ruz-bil-hout",
@@ -2742,7 +2832,11 @@
    "dhonepata"
   ],
   "description": "Ruz bil hout — rice cooked with fish in a spiced tomato sauce, a coastal Libyan one-pot meal.",
-  "description_bn": "রুজ বিল হুত — মসলাদার টমেটোর ঝোলে মাছ দিয়ে ভাত রান্না করা হয়, উপকূলীয় লিবিয়ার একটি এক পাত্রের খাবার।"
+  "description_bn": "রুজ বিল হুত — মসলাদার টমেটোর ঝোলে মাছ দিয়ে ভাত রান্না করা হয়, উপকূলীয় লিবিয়ার একটি এক পাত্রের খাবার।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hasa-bil-khodra",
@@ -2860,7 +2954,11 @@
    "lemon"
   ],
   "description": "Hasa bil khodra — a rustic Libyan vegetable soup with carrot, potato, tomato and capsicum, served hot with bread.",
-  "description_bn": "হাসা বিল খোদরা — গাজর, আলু, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা লিবিয়ার একটি গ্রাম্য সবজির স্যুপ, রুটির সঙ্গে গরম গরম পরিবেশন করা হয়।"
+  "description_bn": "হাসা বিল খোদরা — গাজর, আলু, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা লিবিয়ার একটি গ্রাম্য সবজির স্যুপ, রুটির সঙ্গে গরম গরম পরিবেশন করা হয়।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bureek-bil-jibn",
@@ -2975,7 +3073,11 @@
    "lemon"
   ],
   "description": "Bureek bil jibn — crisp pastry triangles filled with salty cheese and herbs, fried golden for Libyan gatherings.",
-  "description_bn": "বুরিক বিল জিবন — নোনতা পনির ও ভেষজ ভরা মুচমুচে পেস্ট্রির ত্রিভুজ সোনালি করে ভাজা হয়, লিবিয়ার আড্ডার খাবার।"
+  "description_bn": "বুরিক বিল জিবন — নোনতা পনির ও ভেষজ ভরা মুচমুচে পেস্ট্রির ত্রিভুজ সোনালি করে ভাজা হয়, লিবিয়ার আড্ডার খাবার।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tajeen-bil-batata",
@@ -3091,7 +3193,11 @@
    "olive-oil"
   ],
   "description": "Tajeen bil batata — potatoes baked in a clay tagine in a rich tomato and paprika sauce, a Libyan home-cooked staple.",
-  "description_bn": "তাজিন বিল বাতাতা — মাটির তাজিনে ঘন টমেটো ও পাপরিকার ঝোলে আলু সেঁকা হয়, লিবিয়ার ঘরোয়া একটি প্রধান খাবার।"
+  "description_bn": "তাজিন বিল বাতাতা — মাটির তাজিনে ঘন টমেটো ও পাপরিকার ঝোলে আলু সেঁকা হয়, লিবিয়ার ঘরোয়া একটি প্রধান খাবার।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tajeen-bil-djej",
@@ -3212,7 +3318,11 @@
    "dhonepata"
   ],
   "description": "Tajeen bil djej — chicken slow-cooked in a clay tagine with tomato, carrot and harissa, served with bread or couscous.",
-  "description_bn": "তাজিন বিল দেজেজ — মাটির তাজিনে টমেটো, গাজর ও হারিসা দিয়ে মুরগি ধীরে রান্না করা হয়, রুটি বা কুসকুসের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "তাজিন বিল দেজেজ — মাটির তাজিনে টমেটো, গাজর ও হারিসা দিয়ে মুরগি ধীরে রান্না করা হয়, রুটি বা কুসকুসের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tajeen-bil-hout",
@@ -3334,7 +3444,11 @@
    "olive-oil"
   ],
   "description": "Tajeen bil hout — fish baked in a clay tagine with tomato, garlic and harissa, a coastal Libyan speciality.",
-  "description_bn": "তাজিন বিল হুত — মাটির তাজিনে টমেটো, রসুন ও হারিসা দিয়ে মাছ সেঁকা হয়, উপকূলীয় লিবিয়ার একটি বিশেষ খাবার।"
+  "description_bn": "তাজিন বিল হুত — মাটির তাজিনে টমেটো, রসুন ও হারিসা দিয়ে মাছ সেঁকা হয়, উপকূলীয় লিবিয়ার একটি বিশেষ খাবার।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "couscous-bil-djej",
@@ -3454,7 +3568,11 @@
    "black-pepper"
   ],
   "description": "Couscous bil djej — steamed couscous with chicken and vegetables in a spiced tomato sauce, a Libyan Friday favourite.",
-  "description_bn": "কুসকুস বিল দেজেজ — মসলাদার টমেটোর ঝোলে মুরগি ও সবজি দিয়ে ভাপে রান্না করা কুসকুস, লিবিয়ার শুক্রবারের একটি প্রিয় খাবার।"
+  "description_bn": "কুসকুস বিল দেজেজ — মসলাদার টমেটোর ঝোলে মুরগি ও সবজি দিয়ে ভাপে রান্না করা কুসকুস, লিবিয়ার শুক্রবারের একটি প্রিয় খাবার।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kaak-libya",
@@ -3565,7 +3683,11 @@
    "sesame-seeds"
   ],
   "description": "Kaak — crisp Libyan ring biscuits scented with fennel and cardamom, baked for Eid and family gatherings.",
-  "description_bn": "কাক — মৌরি ও এলাচের সুগন্ধি মুচমুচে লিবিয়ান আংটির বিস্কুট, ঈদ ও পারিবারিক সমাবেশের জন্য বেক করা হয়।"
+  "description_bn": "কাক — মৌরি ও এলাচের সুগন্ধি মুচমুচে লিবিয়ান আংটির বিস্কুট, ঈদ ও পারিবারিক সমাবেশের জন্য বেক করা হয়।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "libyan-grilled-fish",
@@ -3676,7 +3798,11 @@
    "piyaj"
   ],
   "description": "Libyan grilled fish — whole sea bass rubbed with garlic, cumin and lemon, grilled until the skin is crisp.",
-  "description_bn": "লিবিয়ান গ্রিলড মাছ — রসুন, জিরা ও লেবু মাখিয়ে আস্ত সি বাস গ্রিল করা হয়, চামড়া মুচমুচে হওয়া পর্যন্ত।"
+  "description_bn": "লিবিয়ান গ্রিলড মাছ — রসুন, জিরা ও লেবু মাখিয়ে আস্ত সি বাস গ্রিল করা হয়, চামড়া মুচমুচে হওয়া পর্যন্ত।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "salata-mashwiya-libya",
@@ -3790,7 +3916,11 @@
    "kacha-morich"
   ],
   "description": "Salata mashwiya — smoky grilled peppers and tomatoes mashed with garlic, lemon and olive oil, served as a salad or dip.",
-  "description_bn": "সালাতা মাশউইয়া — ধোঁয়াটে গ্রিল করা মরিচ ও টমেটো রসুন, লেবু ও অলিভ অয়েল দিয়ে মেখে সালাদ বা ডিপ হিসেবে পরিবেশন করা হয়।"
+  "description_bn": "সালাতা মাশউইয়া — ধোঁয়াটে গ্রিল করা মরিচ ও টমেটো রসুন, লেবু ও অলিভ অয়েল দিয়ে মেখে সালাদ বা ডিপ হিসেবে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "basbousa-libya",
@@ -3906,7 +4036,11 @@
    "lemon"
   ],
   "description": "Basbousa — golden semolina cake soaked in sweet syrup and topped with almonds, a beloved Libyan sweet.",
-  "description_bn": "বাসবুসা — মিষ্টি সিরায় ভেজানো সোনালি সুজির কেক, ওপরে বাদাম দেওয়া হয়, লিবিয়ার প্রিয় মিষ্টি।"
+  "description_bn": "বাসবুসা — মিষ্টি সিরায় ভেজানো সোনালি সুজির কেক, ওপরে বাদাম দেওয়া হয়, লিবিয়ার প্রিয় মিষ্টি।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "qatayef-libya",
@@ -4017,7 +4151,11 @@
    "modhu"
   ],
   "description": "Qatayef — small yeasted pancakes folded around spiced walnuts, fried or baked and soaked in sweet syrup.",
-  "description_bn": "কাতায়েফ — ছোট ইস্টের প্যানকেক মসলাদার আখরোট ভরে ভাঁজ করা হয়, ভেজে বা বেক করে মিষ্টি সিরায় ডুবানো হয়।"
+  "description_bn": "কাতায়েফ — ছোট ইস্টের প্যানকেক মসলাদার আখরোট ভরে ভাঁজ করা হয়, ভেজে বা বেক করে মিষ্টি সিরায় ডুবানো হয়।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "libyan-date-cake",
@@ -4130,7 +4268,11 @@
    "vanilla-bean"
   ],
   "description": "Libyan date cake — dark, moist cake packed with chopped dates and walnuts, served with tea.",
-  "description_bn": "লিবিয়ান খেজুরের কেক — কুচি করা খেজুর ও আখরোট ভরা গাঢ় নরম কেক, চায়ের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "লিবিয়ান খেজুরের কেক — কুচি করা খেজুর ও আখরোট ভরা গাঢ় নরম কেক, চায়ের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "libyan-lamb-tagine",
@@ -4246,7 +4388,11 @@
    "elach"
   ],
   "description": "Libyan lamb tagine — lamb slow-cooked with onion, ginger and warm spices, sweetened with dried apricots.",
-  "description_bn": "লিবিয়ান ভেড়ার তাজিন — পেঁয়াজ, আদা ও গরম মশলা দিয়ে ভেড়ার মাংস ধীরে রান্না করা হয়, শুকনো এপ্রিকট দিয়ে মিষ্টি করা হয়।"
+  "description_bn": "লিবিয়ান ভেড়ার তাজিন — পেঁয়াজ, আদা ও গরম মশলা দিয়ে ভেড়ার মাংস ধীরে রান্না করা হয়, শুকনো এপ্রিকট দিয়ে মিষ্টি করা হয়।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "libyan-harissa-chicken",
@@ -4365,7 +4511,11 @@
    "chilli-powder"
   ],
   "description": "Libyan harissa chicken — chicken marinated and braised with fiery harissa chilli paste, tomato and onion.",
-  "description_bn": "লিবিয়ান হারিসা মুরগি — ঝাল হারিসা মরিচের পেস্ট, টমেটো ও পেঁয়াজ দিয়ে মেরিনেট করে মুরগি রান্না করা হয়।"
+  "description_bn": "লিবিয়ান হারিসা মুরগি — ঝাল হারিসা মরিচের পেস্ট, টমেটো ও পেঁয়াজ দিয়ে মেরিনেট করে মুরগি রান্না করা হয়।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "asida-libya",
@@ -4470,7 +4620,11 @@
    "dates"
   ],
   "description": "Asida — smooth cooked flour dough shaped into a dome and served with melted butter and honey, a Libyan celebration dish.",
-  "description_bn": "আসিদা — মসৃণ রান্না করা আটার ডো গম্বুজের মতো করে গলানো মাখন ও মধুর সঙ্গে পরিবেশন করা হয়, লিবিয়ার উৎসবের খাবার।"
+  "description_bn": "আসিদা — মসৃণ রান্না করা আটার ডো গম্বুজের মতো করে গলানো মাখন ও মধুর সঙ্গে পরিবেশন করা হয়, লিবিয়ার উৎসবের খাবার।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shakshuka-libya",
@@ -4587,7 +4741,11 @@
    "parsley"
   ],
   "description": "Shakshuka — eggs gently poached in a simmering tomato, onion and pepper sauce, scooped up with bread.",
-  "description_bn": "শাকশুকা — টমেটো, পেঁয়াজ ও মরিচের ফুটন্ত ঝোলে ডিম আস্তে পোচ করা হয়, রুটি দিয়ে তুলে খাওয়া হয়।"
+  "description_bn": "শাকশুকা — টমেটো, পেঁয়াজ ও মরিচের ফুটন্ত ঝোলে ডিম আস্তে পোচ করা হয়, রুটি দিয়ে তুলে খাওয়া হয়।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ruz-bil-khodra",
@@ -4700,7 +4858,11 @@
    "lemon"
   ],
   "description": "Fragrant rice cooked with mixed vegetables, onion and tomato, served with stew or salad.",
-  "description_bn": "মিশ্র সবজি, পেঁয়াজ ও টমেটো দিয়ে রান্না করা সুগন্ধি ভাত, ঝোল বা সালাদের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "মিশ্র সবজি, পেঁয়াজ ও টমেটো দিয়ে রান্না করা সুগন্ধি ভাত, ঝোল বা সালাদের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tabeekha-libya",
@@ -4816,7 +4978,11 @@
    "capsicum"
   ],
   "description": "A hearty Libyan stew of lamb, potato, zucchini and chickpeas in tomato sauce.",
-  "description_bn": "ভেড়ার মাংস, আলু, জুকিনি ও ছোলা দিয়ে তৈরি টমেটো সসের ঘন লিবিয়ান ঝোল।"
+  "description_bn": "ভেড়ার মাংস, আলু, জুকিনি ও ছোলা দিয়ে তৈরি টমেটো সসের ঘন লিবিয়ান ঝোল।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lahm-bil-barquq",
@@ -4932,7 +5098,11 @@
    "sugar"
   ],
   "description": "Tender lamb slow-cooked with dried plums, onion and ginger, finished with almonds.",
-  "description_bn": "শুকনো আলুবোখারা, পেঁয়াজ ও আদা দিয়ে ধীরে রান্না করা নরম ভেড়ার মাংস, বাদাম দিয়ে সাজানো হয়।"
+  "description_bn": "শুকনো আলুবোখারা, পেঁয়াজ ও আদা দিয়ে ধীরে রান্না করা নরম ভেড়ার মাংস, বাদাম দিয়ে সাজানো হয়।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "foul-libya",
@@ -5043,7 +5213,11 @@
    "capsicum"
   ],
   "description": "Slow-cooked fava beans mashed with lemon, olive oil and garlic, eaten with bread.",
-  "description_bn": "ধীরে সেদ্ধ করা শিম লেবু, জলপাই তেল ও রসুন দিয়ে মেখে রুটির সঙ্গে খাওয়া হয়।"
+  "description_bn": "ধীরে সেদ্ধ করা শিম লেবু, জলপাই তেল ও রসুন দিয়ে মেখে রুটির সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "couscous-bil-lahm",
@@ -5159,7 +5333,11 @@
    "lemon"
   ],
   "description": "Steamed couscous topped with tender lamb, chickpeas and vegetables in a spiced tomato sauce.",
-  "description_bn": "ভাপানো কুসকুসের ওপর নরম ভেড়ার মাংস, ছোলা ও সবজি, মশলাদার টমেটো সসের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "ভাপানো কুসকুসের ওপর নরম ভেড়ার মাংস, ছোলা ও সবজি, মশলাদার টমেটো সসের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rozata-libya",
@@ -5261,7 +5439,11 @@
    "lemon-zest"
   ],
   "description": "A sweet chilled almond milk drink flavoured with rose water, served at Libyan celebrations.",
-  "description_bn": "গোলাপজলে সুবাসিত মিষ্টি ঠান্ডা বাদামের দুধের পানীয়, লিবিয়ার উৎসবে পরিবেশন করা হয়।"
+  "description_bn": "গোলাপজলে সুবাসিত মিষ্টি ঠান্ডা বাদামের দুধের পানীয়, লিবিয়ার উৎসবে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zalabiya-libya",
@@ -5365,7 +5547,11 @@
    "rose-water"
   ],
   "description": "Crisp golden fritters soaked in sweet lemon syrup, a favourite Libyan sweet.",
-  "description_bn": "মিষ্টি লেবুর সিরায় ভেজানো মচমচে সোনালি মিষ্টি, লিবিয়ার একটি প্রিয় মিষ্টান্ন।"
+  "description_bn": "মিষ্টি লেবুর সিরায় ভেজানো মচমচে সোনালি মিষ্টি, লিবিয়ার একটি প্রিয় মিষ্টান্ন।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tabouna-libya",
@@ -5470,7 +5656,11 @@
    "black-sesame-seeds"
   ],
   "description": "A soft round flatbread baked in a clay tabouna oven, with a crisp crust and fluffy centre.",
-  "description_bn": "মাটির তাবুনা চুলায় বেক করা নরম গোল রুটি, যার বাইরে মচমচে ও ভেতরে নরম।"
+  "description_bn": "মাটির তাবুনা চুলায় বেক করা নরম গোল রুটি, যার বাইরে মচমচে ও ভেতরে নরম।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kusa-mahshi",
@@ -5586,7 +5776,11 @@
    "lemon"
   ],
   "description": "Small zucchini stuffed with spiced rice and minced beef, cooked in a rich tomato sauce.",
-  "description_bn": "মশলাদার ভাত ও গরুর কিমা ভরা ছোট জুকিনি, ঘন টমেটো সসে রান্না করা হয়।"
+  "description_bn": "মশলাদার ভাত ও গরুর কিমা ভরা ছোট জুকিনি, ঘন টমেটো সসে রান্না করা হয়।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mafrum-libya",
@@ -5705,7 +5899,11 @@
    "chilli-powder"
   ],
   "description": "Potato slices stuffed with spiced minced beef and egg, fried and simmered in tomato sauce.",
-  "description_bn": "মশলাদার গরুর কিমা ও ডিম ভরা আলুর টুকরো, ভেজে টমেটো সসে সেদ্ধ করা হয়।"
+  "description_bn": "মশলাদার গরুর কিমা ও ডিম ভরা আলুর টুকরো, ভেজে টমেটো সসে সেদ্ধ করা হয়।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kefta-libiya",
@@ -5823,7 +6021,11 @@
    "lemon"
   ],
   "description": "Libyan beef meatballs simmered in a spiced tomato sauce — served with bread or couscous.",
-  "description_bn": "মসলাদার টমেটো সসে সেদ্ধ লিবিয়ার গরুর মাংসের কেফতা — রুটি বা কুসকুসের সঙ্গে পরিবেশন।"
+  "description_bn": "মসলাদার টমেটো সসে সেদ্ধ লিবিয়ার গরুর মাংসের কেফতা — রুটি বা কুসকুসের সঙ্গে পরিবেশন।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dabla-libya",
@@ -5938,7 +6140,11 @@
    "orange-zest"
   ],
   "description": "Thin ribbons of fried dough dipped in honey syrup and spiced with clove — a sweet Libyan celebration pastry.",
-  "description_bn": "মধুর সিরাপে ডুবানো ও লবঙ্গ দিয়ে মসলা দেওয়া ভাজা ময়দার সরু ফিতা — লিবিয়ার মিষ্টি উৎসবের পেস্ট্রি।"
+  "description_bn": "মধুর সিরাপে ডুবানো ও লবঙ্গ দিয়ে মসলা দেওয়া ভাজা ময়দার সরু ফিতা — লিবিয়ার মিষ্টি উৎসবের পেস্ট্রি।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "couscous-bil-khodra",
@@ -6053,7 +6259,11 @@
    "lemon"
   ],
   "description": "Steamed couscous served with a vegetable stew of carrot, potato and cabbage — a Libyan Friday meal.",
-  "description_bn": "গাজর, আলু ও বাঁধাকপির সবজির ঝোলের সঙ্গে ভাপে সেদ্ধ কুসকুস — লিবিয়ার শুক্রবারের খাবার।"
+  "description_bn": "গাজর, আলু ও বাঁধাকপির সবজির ঝোলের সঙ্গে ভাপে সেদ্ধ কুসকুস — লিবিয়ার শুক্রবারের খাবার।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bureek-libya",
@@ -6165,7 +6375,11 @@
    "kacha-morich"
   ],
   "description": "Crisp Libyan pastry parcels filled with egg and tuna, seasoned with onion and coriander — a Ramadan favourite.",
-  "description_bn": "ডিম ও টুনা মাছ ভরা মুচমুচে লিবিয়ার পেস্ট্রি, পেঁয়াজ ও ধনেপাতা দিয়ে মসলা দেওয়া — রমজানের প্রিয় পদ।"
+  "description_bn": "ডিম ও টুনা মাছ ভরা মুচমুচে লিবিয়ার পেস্ট্রি, পেঁয়াজ ও ধনেপাতা দিয়ে মসলা দেওয়া — রমজানের প্রিয় পদ।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zmeeta",
@@ -6190,13 +6404,13 @@
    "Almonds - 50 g (optional)"
   ],
   "ingredients_bn": [
-   "যব - 300 g",
+   "যব - 300 গ্রাম",
    "জলপাই তেল - ৩ টেবিল চামচ",
-   "চিনি - 2 tablespoons (25 g)",
-   "পানি - 500 ml (প্রয়োজনমতো)",
+   "চিনি - 2 টেবিল চামচ (25 গ্রাম)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "খেজুর - 200 g (ঐচ্ছিক)",
-   "কাঠবাদাম - 50 g (ঐচ্ছিক)"
+   "খেজুর - 200 গ্রাম (ঐচ্ছিক)",
+   "কাঠবাদাম - 50 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Put the barley flour in a wide, dry bowl and make a well in the middle. Have the olive oil, sugar, salt and warm water ready beside you, because the kneading goes quickly once you start.",
@@ -6271,7 +6485,11 @@
    "almond"
   ],
   "description": "Roasted barley flour kneaded with olive oil into a sweet breakfast porridge.",
-  "description_bn": "ভাজা যবের আটা জলপাই তেল দিয়ে মেখে তৈরি মিষ্টি নাশতার পোরিজ।"
+  "description_bn": "ভাজা যবের আটা জলপাই তেল দিয়ে মেখে তৈরি মিষ্টি নাশতার পোরিজ।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ghorayeba",
@@ -6296,13 +6514,13 @@
    "Almonds - 50 g (optional)"
   ],
   "ingredients_bn": [
-   "ময়দা - 400 g",
-   "মাখন - 50 g",
-   "চিনি - 2 tablespoons (25 g)",
-   "ভ্যানিলা এসেন্স - ১ চা চামচ (5 ml)",
-   "পানি - 500 ml (প্রয়োজনমতো)",
+   "ময়দা - 400 গ্রাম",
+   "মাখন - 50 গ্রাম",
+   "চিনি - 2 টেবিল চামচ (25 গ্রাম)",
+   "ভ্যানিলা এসেন্স - ১ চা চামচ (5 মিলি)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "কাঠবাদাম - 50 g (ঐচ্ছিক)"
+   "কাঠবাদাম - 50 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Take the butter out of the fridge 30 minutes before you start so it softens to room temperature. Soft butter creams smoothly; cold butter leaves lumps and melted butter makes the dough greasy.",
@@ -6373,7 +6591,11 @@
    "almond"
   ],
   "description": "Melt-in-the-mouth Libyan shortbread, a festive favourite.",
-  "description_bn": "মুখে গলে যাওয়া লিবিয়ার শর্টব্রেড, উৎসবের প্রিয় মিষ্টি।"
+  "description_bn": "মুখে গলে যাওয়া লিবিয়ার শর্টব্রেড, উৎসবের প্রিয় মিষ্টি।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mloukhia",
@@ -6402,17 +6624,17 @@
    "Capsicum - 300 g (optional)"
   ],
   "ingredients_bn": [
-   "ভেড়ার মাংস - 500 g",
-   "পালং শাক - 300 g",
-   "টমেটো - 250 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - 2 teaspoons (10 g)",
+   "ভেড়ার মাংস - 500 গ্রাম",
+   "পালং শাক - 300 গ্রাম",
+   "টমেটো - 250 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "লেবু - 50 g",
-   "মলোখিয়া পাতা - 200 g",
+   "লেবু - 50 গ্রাম",
+   "মলোখিয়া পাতা - 200 গ্রাম",
    "সূর্যমুখী তেল - ৩ টেবিল চামচ",
-   "পানি - 500 ml (প্রয়োজনমতো)",
-   "ক্যাপসিকাম - 300 g (ঐচ্ছিক)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)",
+   "ক্যাপসিকাম - 300 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Rinse the lamb under cold running water and cut it into even, bite-size pieces about 3 to 4 cm across, then pat the pieces dry with a clean cloth. Even pieces cook at the same speed, and dry meat browns much better. Wash your hands well after touching raw meat.",
@@ -6434,7 +6656,7 @@
    "ভারী হাঁড়িতে মাঝারি আঁচে সূর্যমুখী তেল প্রায় ২ মিনিট গরম করুন, যতক্ষণ না তেল চকচক করে৤ কুচানো পেঁয়াজ দিয়ে ৮ থেকে ১০ মিনিট ঘন ঘন নেড়ে ভাজুন, যতক্ষণ না নরম হয়ে কিনারা সোনালি হয়৤",
    "হাঁড়িতে রসুন ও গুঁড়া মসলা দিয়ে ১ মিনিট একটানা নেড়ে ভাজুন, যতক্ষণ না সুগন্ধ ছড়ায়৤ রসুন কালচে বাদামি হতে দেবেন না, তাহলে তিতা লাগবে৤",
    "ভেড়ার মাংস হাঁড়িতে দিয়ে আঁচ মাঝারি থেকে বাড়িয়ে দিন৤ ৬ থেকে ৮ মিনিট উল্টেপাল্টে রান্না করুন, যতক্ষণ না সবদিকের রং বদলে যায় ও মাংসের সুগন্ধ ছড়ায়৤",
-   "কাটা টমেটো ও অন্যান্য সবজি মেশান, তারপর লবণ দিয়ে প্রায় ৫০০ ml গরম পানি ঢালুন৤ কাঠের চামচ দিয়ে হাঁড়ির তলা ঘষে বাদামি অংশ তুলে নিন, এতে অনেক স্বাদ থাকে৤",
+   "কাটা টমেটো ও অন্যান্য সবজি মেশান, তারপর লবণ দিয়ে প্রায় ৫০০ মিলি গরম পানি ঢালুন৤ কাঠের চামচ দিয়ে হাঁড়ির তলা ঘষে বাদামি অংশ তুলে নিন, এতে অনেক স্বাদ থাকে৤",
    "হাঁড়ি হালকা ফুটতে দিন, তারপর আঁচ কমিয়ে ঢাকনা হালকা ফাঁক রেখে ঢেকে দিন৤ ৪৫ থেকে ৬০ মিনিট অল্প আঁচে রান্না করুন, প্রতি ১৫ মিনিটে নাড়ুন যাতে তলায় না লাগে৤",
    "৪৫ মিনিট পর ভেড়ার মাংস দেখুন: ছুরি দিয়ে খোঁচালে নরম হওয়া উচিত, আর ঝোল চামচে লেগে থাকার মতো ঘন হওয়া উচিত৤ মাংস শক্ত থাকলে একটু গরম পানি দিয়ে আরও ১৫ মিনিট রান্না করুন৤",
    "ঝোলের স্বাদ নিয়ে অল্প অল্প করে লবণ মেলান৤ শুরুতেই সব লবণ দেওয়া সাধারণ ভুল; মাংস রান্নার সময় পানি ছাড়ে, তাই স্বাদ ঘন হয় এবং শেষে লবণ মেলানো নিরাপদ৤",
@@ -6486,7 +6708,11 @@
    "capsicum"
   ],
   "description": "A Libyan leaf stew of jute mallow with lamb and lemon, served over rice or bread.",
-  "description_bn": "পাটশাক, ভেড়ার মাংস ও লেবু দিয়ে লিবিয়ার শাকের ঝোল, ভাত বা রুটির সঙ্গে খাওয়া হয়।"
+  "description_bn": "পাটশাক, ভেড়ার মাংস ও লেবু দিয়ে লিবিয়ার শাকের ঝোল, ভাত বা রুটির সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kammounia",
@@ -6514,16 +6740,16 @@
    "Coriander Leaves - 2 teaspoons (10 g) (optional)"
   ],
   "ingredients_bn": [
-   "ভেড়ার মাংস - 500 g",
-   "জিরা - 1 teaspoon (5 g)",
-   "টমেটো - 250 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - 2 teaspoons (10 g)",
+   "ভেড়ার মাংস - 500 গ্রাম",
+   "জিরা - 1 চা চামচ (5 গ্রাম)",
+   "টমেটো - 250 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "জলপাই তেল - ৩ টেবিল চামচ",
-   "পানি - 500 ml (প্রয়োজনমতো)",
-   "ক্যাপসিকাম - 300 g (ঐচ্ছিক)",
-   "ধনেপাতা - 2 teaspoons (10 g) (ঐচ্ছিক)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)",
+   "ক্যাপসিকাম - 300 গ্রাম (ঐচ্ছিক)",
+   "ধনেপাতা - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Rinse the lamb under cold running water and cut it into even, bite-size pieces about 3 to 4 cm across, then pat the pieces dry with a clean cloth. Even pieces cook at the same speed, and dry meat browns much better. Wash your hands well after touching raw meat.",
@@ -6545,7 +6771,7 @@
    "ভারী হাঁড়িতে মাঝারি আঁচে জলপাই তেল প্রায় ২ মিনিট গরম করুন, যতক্ষণ না তেল চকচক করে৤ কুচানো পেঁয়াজ দিয়ে ৮ থেকে ১০ মিনিট ঘন ঘন নেড়ে ভাজুন, যতক্ষণ না নরম হয়ে কিনারা সোনালি হয়৤",
    "হাঁড়িতে রসুন ও গুঁড়া মসলা দিয়ে ১ মিনিট একটানা নেড়ে ভাজুন, যতক্ষণ না সুগন্ধ ছড়ায়৤ রসুন কালচে বাদামি হতে দেবেন না, তাহলে তিতা লাগবে৤",
    "ভেড়ার মাংস হাঁড়িতে দিয়ে আঁচ মাঝারি থেকে বাড়িয়ে দিন৤ ৬ থেকে ৮ মিনিট উল্টেপাল্টে রান্না করুন, যতক্ষণ না সবদিকের রং বদলে যায় ও মাংসের সুগন্ধ ছড়ায়৤",
-   "কাটা টমেটো ও অন্যান্য সবজি মেশান, তারপর লবণ দিয়ে প্রায় ৫০০ ml গরম পানি ঢালুন৤ কাঠের চামচ দিয়ে হাঁড়ির তলা ঘষে বাদামি অংশ তুলে নিন, এতে অনেক স্বাদ থাকে৤",
+   "কাটা টমেটো ও অন্যান্য সবজি মেশান, তারপর লবণ দিয়ে প্রায় ৫০০ মিলি গরম পানি ঢালুন৤ কাঠের চামচ দিয়ে হাঁড়ির তলা ঘষে বাদামি অংশ তুলে নিন, এতে অনেক স্বাদ থাকে৤",
    "হাঁড়ি হালকা ফুটতে দিন, তারপর আঁচ কমিয়ে ঢাকনা হালকা ফাঁক রেখে ঢেকে দিন৤ ৪৫ থেকে ৬০ মিনিট অল্প আঁচে রান্না করুন, প্রতি ১৫ মিনিটে নাড়ুন যাতে তলায় না লাগে৤",
    "৪৫ মিনিট পর ভেড়ার মাংস দেখুন: ছুরি দিয়ে খোঁচালে নরম হওয়া উচিত, আর ঝোল চামচে লেগে থাকার মতো ঘন হওয়া উচিত৤ মাংস শক্ত থাকলে একটু গরম পানি দিয়ে আরও ১৫ মিনিট রান্না করুন৤",
    "ঝোলের স্বাদ নিয়ে অল্প অল্প করে লবণ মেলান৤ শুরুতেই সব লবণ দেওয়া সাধারণ ভুল; মাংস রান্নার সময় পানি ছাড়ে, তাই স্বাদ ঘন হয় এবং শেষে লবণ মেলানো নিরাপদ৤",
@@ -6597,7 +6823,11 @@
    "dhonepata"
   ],
   "description": "A lamb stew rich with cumin, a warming Libyan classic.",
-  "description_bn": "জিরার সুবাসে ভরা ভেড়ার মাংসের ঝোল, লিবিয়ার উষ্ণ ক্লাসিক খাবার।"
+  "description_bn": "জিরার সুবাসে ভরা ভেড়ার মাংসের ঝোল, লিবিয়ার উষ্ণ ক্লাসিক খাবার।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sfinz",
@@ -6623,14 +6853,14 @@
    "Milk - 250 ml (optional)"
   ],
   "ingredients_bn": [
-   "ময়দা - 400 g",
-   "ইস্ট - 2 teaspoons (7 g)",
-   "চিনি - 2 tablespoons (25 g)",
-   "পানি - 500 ml (প্রয়োজনমতো)",
+   "ময়দা - 400 গ্রাম",
+   "ইস্ট - 2 চা চামচ (7 গ্রাম)",
+   "চিনি - 2 টেবিল চামচ (25 গ্রাম)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "সূর্যমুখী তেল - ৩ টেবিল চামচ",
-   "ডিম - 200 g (ঐচ্ছিক)",
-   "দুধ - 250 ml (ঐচ্ছিক)"
+   "ডিম - 200 গ্রাম (ঐচ্ছিক)",
+   "দুধ - 250 মিলি (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Warm the milk until it is just lukewarm, about 37 degrees, and stir in the sugar and yeast. Leave it for 10 minutes until it turns foamy; foam proves the yeast is alive. If nothing happens, the yeast is dead and you need fresh yeast.",
@@ -6706,7 +6936,11 @@
    "milk"
   ],
   "description": "Libyan fried dough rings, crisp outside and soft inside, dusted with sugar.",
-  "description_bn": "লিবিয়ার ভাজা ময়দার রিং, বাইরে মুচমুচে ভেতরে নরম, চিনি ছিটিয়ে পরিবেশিত।"
+  "description_bn": "লিবিয়ার ভাজা ময়দার রিং, বাইরে মুচমুচে ভেতরে নরম, চিনি ছিটিয়ে পরিবেশিত।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "makroud",
@@ -6733,15 +6967,15 @@
    "Lemon Zest - 1 teaspoon (5 g) (optional)"
   ],
   "ingredients_bn": [
-   "সুজি - 250 g",
-   "খেজুর - 200 g",
-   "চিনি - 2 tablespoons (25 g)",
+   "সুজি - 250 গ্রাম",
+   "খেজুর - 200 গ্রাম",
+   "চিনি - 2 টেবিল চামচ (25 গ্রাম)",
    "জলপাই তেল - ৩ টেবিল চামচ",
-   "দারুচিনি - 1/2 teaspoon (2 g)",
-   "গোলাপ জল - ১ চা চামচ (5 ml)",
+   "দারুচিনি - 1/2 চা চামচ (2 গ্রাম)",
+   "গোলাপ জল - ১ চা চামচ (5 মিলি)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "কাঠবাদাম - 50 g (ঐচ্ছিক)",
-   "লেবুর খোসা - 1 teaspoon (5 g) (ঐচ্ছিক)"
+   "কাঠবাদাম - 50 গ্রাম (ঐচ্ছিক)",
+   "লেবুর খোসা - 1 চা চামচ (5 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Put the dates in a small bowl and remove any stones. Mash them with a fork, or chop them finely, until they form a thick, sticky paste. If the dates are dry, soak them in warm water for 10 minutes first, then drain.",
@@ -6814,7 +7048,11 @@
    "lemon-zest"
   ],
   "description": "Semolina cakes filled with dates, a Libyan sweet for feasts and Ramadan.",
-  "description_bn": "খেজুর ভরা সুজির পিঠা, লিবিয়ায় উৎসব ও রমজানের মিষ্টি।"
+  "description_bn": "খেজুর ভরা সুজির পিঠা, লিবিয়ায় উৎসব ও রমজানের মিষ্টি।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mhalbiya",
@@ -6840,14 +7078,14 @@
    "Almonds - 50 g (optional)"
   ],
   "ingredients_bn": [
-   "দুধ - 250 ml",
-   "চিনি - 2 tablespoons (25 g)",
-   "গোলাপ জল - ১ চা চামচ (5 ml)",
-   "কর্ন ফ্লাওয়ার - 250 g",
-   "ভ্যানিলা এসেন্স - ১ চা চামচ (5 ml)",
-   "মাখন - 50 g",
+   "দুধ - 250 মিলি",
+   "চিনি - 2 টেবিল চামচ (25 গ্রাম)",
+   "গোলাপ জল - ১ চা চামচ (5 মিলি)",
+   "কর্ন ফ্লাওয়ার - 250 গ্রাম",
+   "ভ্যানিলা এসেন্স - ১ চা চামচ (5 মিলি)",
+   "মাখন - 50 গ্রাম",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "কাঠবাদাম - 50 g (ঐচ্ছিক)"
+   "কাঠবাদাম - 50 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Pour the milk into a heavy pot and warm it over medium heat for 3 to 4 minutes, stirring now and then, until it is hot but not boiling. Hot milk scorches easily, so keep the heat medium and do not walk away.",
@@ -6919,7 +7157,11 @@
    "almond"
   ],
   "description": "A silky Libyan milk pudding scented with rose water.",
-  "description_bn": "গোলাপজলে সুবাসিত লিবিয়ার মসৃণ দুধের পুডিং।"
+  "description_bn": "গোলাপজলে সুবাসিত লিবিয়ার মসৃণ দুধের পুডিং।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "couscous-bil-hout",
@@ -6949,18 +7191,18 @@
    "Coriander Leaves - 2 teaspoons (10 g) (optional)"
   ],
   "ingredients_bn": [
-   "কুসকুস - 300 g",
-   "সি বাস মাছ - 500 g",
-   "টমেটো - 250 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "হলুদ - 1 teaspoon (5 g)",
-   "ক্যাপসিকাম - 300 g",
+   "কুসকুস - 300 গ্রাম",
+   "সি বাস মাছ - 500 গ্রাম",
+   "টমেটো - 250 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "হলুদ - 1 চা চামচ (5 গ্রাম)",
+   "ক্যাপসিকাম - 300 গ্রাম",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "জলপাই তেল - ৩ টেবিল চামচ",
-   "পানি - 500 ml (প্রয়োজনমতো)",
-   "গাজর - 200 g (ঐচ্ছিক)",
-   "ধনেপাতা - 2 teaspoons (10 g) (ঐচ্ছিক)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)",
+   "গাজর - 200 গ্রাম (ঐচ্ছিক)",
+   "ধনেপাতা - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Rinse the sea bass under cold running water, pat it dry, and cut it into even pieces about 4 cm across. Season lightly with salt and set it aside. Wash your hands after handling raw fish.",
@@ -6981,9 +7223,9 @@
    "পেঁয়াজ খোসা ছাড়িয়ে মিহি করে কুচি করুন, রসুন কুচি করুন, আর টমেটো ও ক্যাপসিকাম ছোট টুকরো করে কাটুন৤ সব ছোট বাটিতে চুলার পাশে রাখুন৤",
    "চওড়া হাঁড়িতে মাঝারি আঁচে জলপাই তেল প্রায় ২ মিনিট গরম করুন৤ পেঁয়াজ দিয়ে ৫ থেকে ৬ মিনিট ঘন ঘন নেড়ে ভাজুন, যতক্ষণ না নরম হয়ে হালকা সোনালি হয়৤",
    "রসুন ও হলুদ দিয়ে ১ মিনিট সুগন্ধ ছড়ানো পর্যন্ত ভাজুন, তারপর টমেটো ও ক্যাপসিকাম মেশান৤ ৫ মিনিট রান্না করুন, যতক্ষণ না সবজি নরম হয় ও সস সোনালি রং ধারণ করে৤",
-   "প্রায় ২৫০ ml গরম পানি ঢেলে লবণ দিয়ে হালকা ফুটতে দিন৤ এখনই স্বাদ নিন: সস ভালোভাবে মসলা দেওয়া থাকা উচিত, কারণ মাছ এতেই রান্না হবে৤",
+   "প্রায় ২৫০ মিলি গরম পানি ঢেলে লবণ দিয়ে হালকা ফুটতে দিন৤ এখনই স্বাদ নিন: সস ভালোভাবে মসলা দেওয়া থাকা উচিত, কারণ মাছ এতেই রান্না হবে৤",
    "সি বাস মাছ এক স্তরে সাবধানে সসে ছেড়ে উপরে সস তুলে দিন৤ ঢেকে অল্প আঁচে ১০ থেকে ১২ মিনিট রান্না করুন, যতক্ষণ না মাছ কাঁটাচামচে সহজে খুলে আসে৤",
-   "মাছ রান্না হওয়ার সময় কুসকুস চওড়া বাটিতে নিয়ে প্রায় ৩০০ ml ফুটন্ত পানি ঢালুন৤ একবার নেড়ে বাটি শক্ত করে ঢেকে ৫ মিনিট ভাপে রাখুন৤",
+   "মাছ রান্না হওয়ার সময় কুসকুস চওড়া বাটিতে নিয়ে প্রায় ৩০০ মিলি ফুটন্ত পানি ঢালুন৤ একবার নেড়ে বাটি শক্ত করে ঢেকে ৫ মিনিট ভাপে রাখুন৤",
    "ঢাকনা খুলে কাঁটাচামচ দিয়ে কুসকুস ঝুরঝুরে করুন, দলা ভেঙে দিন৤ হালকা ও আলাদা হওয়া উচিত, ভেজা বা দলাপাকানো নয়; শুকনো লাগলে এক চামচ গরম পানি ছিটিয়ে আবার ঝুরঝুরে করুন৤",
    "মাছ দেখুন: ভেতর পর্যন্ত সাদা হয়ে কাঁটাচামচে খুলে আসা উচিত৤ কোনো টুকরো মাঝখানে স্বচ্ছ থাকলে আরও ৩ মিনিট রান্না করুন৤",
    "আঁচ বন্ধ করে মাছ ও কুসকুস দুটোই ৫ মিনিট রেখে দিন৤ এতে সস জমে যায় ও কুসকুসের ভাপ শেষ হয়৤",
@@ -7036,7 +7278,11 @@
    "dhonepata"
   ],
   "description": "Steamed couscous with fish in a spiced tomato sauce, a Libyan coastal dish.",
-  "description_bn": "মসলাদার টমেটো সসে মাছ দিয়ে ভাপে রান্না কুসকুস, লিবিয়ার উপকূলীয় খাবার।"
+  "description_bn": "মসলাদার টমেটো সসে মাছ দিয়ে ভাপে রান্না কুসকুস, লিবিয়ার উপকূলীয় খাবার।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tajeen-libi",
@@ -7063,15 +7309,15 @@
    "Tomato - 250 g (optional)"
   ],
   "ingredients_bn": [
-   "ডিম - 200 g",
-   "আলু - 400 g",
-   "পেঁয়াজ - 200 g",
-   "পার্সলে - 2 teaspoons (10 g)",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
+   "ডিম - 200 গ্রাম",
+   "আলু - 400 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "পার্সলে - 2 চা চামচ (10 গ্রাম)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "জলপাই তেল - ৩ টেবিল চামচ",
-   "ক্যাপসিকাম - 300 g (ঐচ্ছিক)",
-   "টমেটো - 250 g (ঐচ্ছিক)"
+   "ক্যাপসিকাম - 300 গ্রাম (ঐচ্ছিক)",
+   "টমেটো - 250 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Peel the potatoes and cut them into small cubes about 2 cm across. Put them in a pot of cold salted water, bring to a boil, and cook for 8 to 10 minutes until just tender when pierced with a knife, then drain well.",
@@ -7095,7 +7341,7 @@
    "ক্যাপসিকাম বা টমেটো ব্যবহার করলে এখন মেশান ও আরও ৩ মিনিট রান্না করুন, যতক্ষণ না নরম হয়৤ প্যান থেকে গরম সুগন্ধ আসা উচিত, আর আলুর কোণা সোনালি হওয়া উচিত৤",
    "বড় বাটিতে ডিম ভেঙে কাঁটাচামচে প্রায় ১ মিনিট ফেটান, যতক্ষণ না কুসুম ও সাদা অংশ পুরোপুরি মিশে হালকা ফেনা হয়৤ বেশিরভাগ কাটা পার্সলে মেশান৤",
    "ফেটানো ডিম প্যানে আলুর উপর সমানভাবে ঢালুন, প্যান কাত করে যাতে ডিম সব ফাঁকে ঢুকে যায়৤ আঁচ কমিয়ে ৩ থেকে ৪ মিনিট রান্না করুন, যতক্ষণ না কিনারা জমতে শুরু করে কিন্তু উপরটা এখনো তরল থাকে৤",
-   "ওভেন ১৮০°C-এ গরম করুন৤ প্যান ওভেনের মাঝখানে রেখে ১২ থেকে ১৫ মিনিট বেক করুন, যতক্ষণ না উপরটা পুরোপুরি জমে, হালকা সোনালি হয় ও মাঝখানটা একটু ফুলে ওঠে৤",
+   "ওভেন ১৮০°সে-এ গরম করুন৤ প্যান ওভেনের মাঝখানে রেখে ১২ থেকে ১৫ মিনিট বেক করুন, যতক্ষণ না উপরটা পুরোপুরি জমে, হালকা সোনালি হয় ও মাঝখানটা একটু ফুলে ওঠে৤",
    "প্যান হালকা ঝাঁকিয়ে দেখুন মাঝখানটা জমেছে কিনা: সামান্য দুলতে পারে, কিন্তু ঢেউ খাওয়া চলবে না৤ উপরে এখনো ভেজা থাকলে আরও ৩ মিনিট বেক করে আবার দেখুন৤",
    "ওভেনের গ্লাভস পরে প্যান বের করুন, কারণ হাতল খুব গরম থাকবে, এবং ৫ মিনিট রেখে দিন৤ এতে ডিম পুরোপুরি জমে যায় ও কাটা পরিষ্কার হয়৤",
    "কিনারা বরাবর ছুরি চালিয়ে কেকের মতো ত্রিভুজ করে তাজিন লিবি কাটুন৤ উপরে বাকি পার্সলে ছিটিয়ে দিন রঙের জন্য৤",
@@ -7145,7 +7391,11 @@
    "tomato"
   ],
   "description": "A Libyan baked dish of egg and potato, sliced and served warm.",
-  "description_bn": "ডিম ও আলু দিয়ে বেক করা লিবিয়ান খাবার, গরম কেটে পরিবেশিত।"
+  "description_bn": "ডিম ও আলু দিয়ে বেক করা লিবিয়ান খাবার, গরম কেটে পরিবেশিত।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hasa-adas",
@@ -7174,17 +7424,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "বাদামি মসুর - 200 g",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 300 g",
-   "গাজর - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "জিরা - ১ চা চামচ (5 g)",
-   "লেবুর রস - ২ টেবিল চামচ (30 ml) (ঐচ্ছিক)",
+   "বাদামি মসুর - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 300 গ্রাম",
+   "গাজর - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "জিরা - ১ চা চামচ (5 গ্রাম)",
+   "লেবুর রস - ২ টেবিল চামচ (30 মিলি) (ঐচ্ছিক)",
    "জলপাই তেল - ৩ টেবিল চামচ (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse and prepare everything for Hasa Adas: wash the vegetables, peel and chop the onion, mince the garlic, and cut the Masoor Brown into small even pieces. Soak any dried beans or lentils in cold water for 20 minutes if the recipe uses them, then drain.",
@@ -7206,7 +7456,7 @@
    "রসুন ও গুঁড়া মসলা দিয়ে ১ মিনিট সুগন্ধ না আসা পর্যন্ত ভাজুন৤ ক্রমাগত নাড়ুন, যাতে মসলা পাত্রের তলায় লেগে পুড়ে না যায়৤",
    "কাটা টমেটো ও শক্ত সবজি দিয়ে ৪ থেকে ৫ মিনিট রান্না করুন, যতক্ষণ না টমেটো নরম হয়৤ পানি দেওয়ার আগে এটাই স্যুপের স্বাদের ভিত্তি তৈরি করে৤",
    "বাদামি মসুর দিয়ে ২ মিনিট নাড়ুন, যাতে মসলায় ভালোভাবে মাখে৤ কাঁচা মাংস ব্যবহার করলে এই ধাপের পর হাত ভালোভাবে ধুয়ে পরিষ্কার চামচ ব্যবহার করুন৤",
-   "৫০০ ml গরম পানি ঢেলে পাত্রের তলা ঘষে নিন, মাঝারি-বেশি আঁচে ফুটতে দিন৤ ওপরে ওঠা ধূসর ফেনা চামচে তুলে ফেলে দিন৤",
+   "৫০০ মিলি গরম পানি ঢেলে পাত্রের তলা ঘষে নিন, মাঝারি-বেশি আঁচে ফুটতে দিন৤ ওপরে ওঠা ধূসর ফেনা চামচে তুলে ফেলে দিন৤",
    "ফুটে উঠলে আঁচ কমিয়ে ঢাকনা আধা ঢেকে ২৫ থেকে ৩০ মিনিট মৃদু আঁচে রান্না করুন৤ সবজি ও বাদামি মসুর চামচে চেপে পুরোপুরি নরম হওয়া উচিত৤ মাঝখানে একবার নেড়ে দিন, যাতে তলায় না লাগে৤",
    "স্যুপ বেশি ঘন হলে অল্প অল্প করে গরম পানি দিন; বেশি পাতলা হলে ঢাকনা ছাড়া ৫ মিনিট রান্না করুন৤ এখন লবণ চেখে ঠিক করুন, আর লেবুর রস থাকলে দিলে স্বাদ উজ্জ্বল হয়৤",
    "ঐচ্ছিক ভেষজ বা টক ক্রিম শেষ ২ মিনিটে দিয়ে আলতো করে নাড়ুন৤ তাজা ভেষজ আগেভাগে দিলে রং ও তাজা স্বাদ নষ্ট হয়, তাই সময়টা গুরুত্বপূর্ণ৤",
@@ -7257,7 +7507,11 @@
    "olive-oil"
   ],
   "description": "Healthy Libyan lentil soup with onion, tomato and carrot, flavoured with garlic and cumin.",
-  "description_bn": "পেঁয়াজ, টমেটো ও গাজর দিয়ে রান্না লিবিয়ার স্বাস্থ্যকর ডালের স্যুপ, রসুন ও জিরার সুগন্ধে।"
+  "description_bn": "পেঁয়াজ, টমেটো ও গাজর দিয়ে রান্না লিবিয়ার স্বাস্থ্যকর ডালের স্যুপ, রসুন ও জিরার সুগন্ধে।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "osban-libya",
@@ -7287,18 +7541,18 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ভেড়ার কিমা - 300 g",
-   "ভেড়ার কলিজা - 300 g",
-   "চিনিগুঁড়া চাল - 300 g",
-   "টমেটো - 300 g",
-   "পেঁয়াজ - 200 g",
-   "ধনেপাতা - এক আঁটি, কুচানো (20 g)",
-   "হলুদ - ১ চা চামচ (5 g)",
-   "পুদিনা - এক আঁটি, কুচানো (20 g) (ঐচ্ছিক)",
-   "কাঁচা মরিচ - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "ভেড়ার কিমা - 300 গ্রাম",
+   "ভেড়ার কলিজা - 300 গ্রাম",
+   "চিনিগুঁড়া চাল - 300 গ্রাম",
+   "টমেটো - 300 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "ধনেপাতা - এক আঁটি, কুচানো (20 গ্রাম)",
+   "হলুদ - ১ চা চামচ (5 গ্রাম)",
+   "পুদিনা - এক আঁটি, কুচানো (20 গ্রাম) (ঐচ্ছিক)",
+   "কাঁচা মরিচ - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash the vegetables for Osban and cut off the tops, keeping them aside as lids. Scoop out the soft insides carefully with a small spoon, leaving a sturdy wall about 1 cm thick so the shells hold their shape.",
@@ -7321,7 +7575,7 @@
    "প্রতিটি সবজির খোসা মাত্র তিন-চতুর্থাংশ ভরুন, পুর হালকা চেপে দিন৤ চাল রান্নায় ফুলে ওঠে, তাই পুরো ভরলে ফেটে যায়; এটাই ভরা খাবারের সবচেয়ে সাধারণ ভুল৤",
    "রাখা ওপরের অংশ ঢাকনা হিসেবে বসিয়ে ভরা সবজিগুলো চওড়া, ভারী পাত্রে খাড়া করে ঘন ঘন সাজান৤ ঘন করে সাজালে রান্নার সময় উল্টে যায় না৤",
    "আলাদা তাওয়ায় মাঝারি আঁচে ৩ টেবিল চামচ তেল গরম করে পেঁয়াজ ও রসুন ৩ মিনিট ভাজুন, তারপর টমেটো দিয়ে ৪ মিনিট সস করুন৤ এই সস ভরা সবজির চারপাশে ঢালুন, ওপরে নয়৤",
-   "সবজির চারপাশে প্রায় ২৫০ ml গরম পানি ঢালুন, যাতে পানি তাদের অর্ধেক পর্যন্ত ওঠে৤ মাঝারি আঁচে মৃদু ফুটতে দিন, তারপর আঁচ কমিয়ে দিন৤",
+   "সবজির চারপাশে প্রায় ২৫০ মিলি গরম পানি ঢালুন, যাতে পানি তাদের অর্ধেক পর্যন্ত ওঠে৤ মাঝারি আঁচে মৃদু ফুটতে দিন, তারপর আঁচ কমিয়ে দিন৤",
    "টাইট ঢাকনা দিয়ে কম আঁচে ৩৫ থেকে ৪০ মিনিট মৃদু আঁচে রান্না করুন৤ ঢাকনা বারবার তুলবেন না: ভেতরের ভাপেই পুরের চাল রান্না হয়, প্রতিবার দেখলে ভাপ বেরিয়ে যায়৤",
    "শেষের দিকে একবার দেখুন: খোসা খোঁচালে নরম হওয়া উচিত, আর ভেতরের চাল নরম হওয়া উচিত৤ সস বেশি পাতলা হলে ঢাকনা ছাড়া ৫ মিনিট রান্না করুন; বেশি শুকনো হলে সামান্য গরম পানি দিন৤",
    "চুলা বন্ধ করে ঢাকনা দিয়ে ১০ মিনিট রাখুন৤ পুর সামান্য শক্ত হয় ও স্বাদ বসে, ফলে তোলার সময় সবজি আস্ত থাকে৤",
@@ -7372,7 +7626,11 @@
    "kacha-morich"
   ],
   "description": "Traditional Libyan sausages of minced lamb, liver, rice and herbs, usually made for Eid al-Adha and served with couscous.",
-  "description_bn": "কিমা, কলিজা, ভাত ও ভেষজের পুর ভরা লিবিয়ার ঐতিহ্যবাহী সসেজ, সাধারণত ঈদুল আজহায় বানিয়ে কুসকুসের সঙ্গে খাওয়া হয়।"
+  "description_bn": "কিমা, কলিজা, ভাত ও ভেষজের পুর ভরা লিবিয়ার ঐতিহ্যবাহী সসেজ, সাধারণত ঈদুল আজহায় বানিয়ে কুসকুসের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tajin-mahshi",
@@ -7402,18 +7660,18 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "বেগুন - 400 g",
-   "টমেটো - 300 g",
-   "পেঁয়াজ - 200 g",
-   "ভেড়ার কিমা - 500 g",
-   "চিনিগুঁড়া চাল - 300 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "হলুদ - ১ চা চামচ (5 g)",
-   "দারুচিনি - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
-   "জিরা - ১ চা চামচ (5 g) (ঐচ্ছিক)",
+   "বেগুন - 400 গ্রাম",
+   "টমেটো - 300 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "ভেড়ার কিমা - 500 গ্রাম",
+   "চিনিগুঁড়া চাল - 300 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "হলুদ - ১ চা চামচ (5 গ্রাম)",
+   "দারুচিনি - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "জিরা - ১ চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash the vegetables for Tajin Mahshi and cut off the tops, keeping them aside as lids. Scoop out the soft insides carefully with a small spoon, leaving a sturdy wall about 1 cm thick so the shells hold their shape.",
@@ -7436,7 +7694,7 @@
    "প্রতিটি সবজির খোসা মাত্র তিন-চতুর্থাংশ ভরুন, পুর হালকা চেপে দিন৤ চাল রান্নায় ফুলে ওঠে, তাই পুরো ভরলে ফেটে যায়; এটাই ভরা খাবারের সবচেয়ে সাধারণ ভুল৤",
    "রাখা ওপরের অংশ ঢাকনা হিসেবে বসিয়ে ভরা সবজিগুলো চওড়া, ভারী পাত্রে খাড়া করে ঘন ঘন সাজান৤ ঘন করে সাজালে রান্নার সময় উল্টে যায় না৤",
    "আলাদা তাওয়ায় মাঝারি আঁচে ৩ টেবিল চামচ তেল গরম করে পেঁয়াজ ও রসুন ৩ মিনিট ভাজুন, তারপর টমেটো দিয়ে ৪ মিনিট সস করুন৤ এই সস ভরা সবজির চারপাশে ঢালুন, ওপরে নয়৤",
-   "সবজির চারপাশে প্রায় ২৫০ ml গরম পানি ঢালুন, যাতে পানি তাদের অর্ধেক পর্যন্ত ওঠে৤ মাঝারি আঁচে মৃদু ফুটতে দিন, তারপর আঁচ কমিয়ে দিন৤",
+   "সবজির চারপাশে প্রায় ২৫০ মিলি গরম পানি ঢালুন, যাতে পানি তাদের অর্ধেক পর্যন্ত ওঠে৤ মাঝারি আঁচে মৃদু ফুটতে দিন, তারপর আঁচ কমিয়ে দিন৤",
    "টাইট ঢাকনা দিয়ে কম আঁচে ৩৫ থেকে ৪০ মিনিট মৃদু আঁচে রান্না করুন৤ ঢাকনা বারবার তুলবেন না: ভেতরের ভাপেই পুরের চাল রান্না হয়, প্রতিবার দেখলে ভাপ বেরিয়ে যায়৤",
    "শেষের দিকে একবার দেখুন: খোসা খোঁচালে নরম হওয়া উচিত, আর ভেতরের চাল নরম হওয়া উচিত৤ সস বেশি পাতলা হলে ঢাকনা ছাড়া ৫ মিনিট রান্না করুন; বেশি শুকনো হলে সামান্য গরম পানি দিন৤",
    "চুলা বন্ধ করে ঢাকনা দিয়ে ১০ মিনিট রাখুন৤ পুর সামান্য শক্ত হয় ও স্বাদ বসে, ফলে তোলার সময় সবজি আস্ত থাকে৤",
@@ -7487,7 +7745,11 @@
    "jira"
   ],
   "description": "Aubergines, peppers and tomatoes stuffed with spiced minced lamb and rice, baked in a rich sauce.",
-  "description_bn": "মশলাদার কিমা ও ভাতের পুর ভরা বেগুন, মরিচ ও টমেটো, ঘন ঝোলে বেক করা।"
+  "description_bn": "মশলাদার কিমা ও ভাতের পুর ভরা বেগুন, মরিচ ও টমেটো, ঘন ঝোলে বেক করা।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "couscous-bil-bosla",
@@ -7518,19 +7780,19 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "কুসকুস - 300 g",
-   "ভেড়ার মাংস - 500 g",
-   "ছোলা - 200 g",
-   "আলু - 300 g",
-   "টমেটো - 300 g",
-   "পেঁয়াজ - 200 g",
-   "হারিসা পেস্ট - ১ টেবিল চামচ (15 g)",
-   "মাখন - 50 g",
-   "গাজর - 200 g (ঐচ্ছিক)",
-   "জিরা - ১ চা চামচ (5 g) (ঐচ্ছিক)",
-   "দারুচিনি - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
+   "কুসকুস - 300 গ্রাম",
+   "ভেড়ার মাংস - 500 গ্রাম",
+   "ছোলা - 200 গ্রাম",
+   "আলু - 300 গ্রাম",
+   "টমেটো - 300 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "হারিসা পেস্ট - ১ টেবিল চামচ (15 গ্রাম)",
+   "মাখন - 50 গ্রাম",
+   "গাজর - 200 গ্রাম (ঐচ্ছিক)",
+   "জিরা - ১ চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
+   "দারুচিনি - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the rice for Couscous Bil Bosla in a large bowl under cold running water, swirling with your hand, and drain. Repeat 3 to 4 times until the water runs mostly clear, then soak in fresh cold water for 20 minutes. This removes extra starch so the grains stay separate.",
@@ -7553,7 +7815,7 @@
    "রসুন ও গোটা বা গুঁড়া মসলা দিয়ে ১ মিনিট সুগন্ধ না আসা পর্যন্ত ভাজুন৤ উষ্ণ গন্ধ আসা উচিত; রসুন গাঢ় বাদামি হতে দেবেন না, নইলে তেতো হবে৤",
    "ভেড়ার মাংস ও লবণ দিয়ে ভালোভাবে নাড়ুন, যাতে প্রতিটি টুকরোয় মসলা লাগে৤ মাঝারি-বেশি আঁচে ৫ মিনিট রান্না করুন, টুকরোগুলো উল্টে, যতক্ষণ না বাইরের রং বদলায়৤ টমেটো দিয়ে আরও ৩ মিনিট রান্না করুন যতক্ষণ না নরম হয়৤",
    "ভেজানো চাল ছেঁকে পাত্রে দিয়ে আলতো করে ১ মিনিট নাড়ুন, যাতে প্রতিটি দানা তেল ও মসলায় মাখে৤ এখানে জোরে নাড়লে দানা ভেঙে যায়, তাই হালকা হাতে নাড়ুন৤",
-   "৫০০ ml গরম পানি ঢেলে একবার নেড়ে মাঝারি-বেশি আঁচে ফুটতে দিন৤ ফুটে উঠলেই আঁচ সবচেয়ে কমিয়ে টাইট ঢাকনা দিন৤ ভাপে রান্না হওয়ার সময় ঢাকনা তুলবেন না৤",
+   "৫০০ মিলি গরম পানি ঢেলে একবার নেড়ে মাঝারি-বেশি আঁচে ফুটতে দিন৤ ফুটে উঠলেই আঁচ সবচেয়ে কমিয়ে টাইট ঢাকনা দিন৤ ভাপে রান্না হওয়ার সময় ঢাকনা তুলবেন না৤",
    "কম আঁচে ১৮ থেকে ২০ মিনিট না দেখে রান্না করুন৤ হালকা শব্দ ও ভাতের গন্ধ আসা উচিত; জোরে চটচট শব্দ হলে তলা লাগছে, তাই আঁচ আরও কমিয়ে দিন৤",
    "চুলা বন্ধ করে ঢাকনা দিয়ে আরও ১০ মিনিট রেখে দিন৤ এই বিরতিই ভাত ঝরঝরে করে, ভেজা হতে দেয় না, তাই ক্ষুধা লাগলেও এড়িয়ে যাবেন না৤",
    "ঢাকনা তুলে কাঁটাচামচে আলতো করে তলা থেকে তুলে ভাত ঝুরঝুরে করুন, যাতে ভেড়ার মাংস-এর টুকরো আস্ত থাকে৤ লবণ চেখে ঠিক করুন৤ ওপরে রাখা ভাজা পেঁয়াজ ও তাজা ভেষজ ছিটিয়ে দিন৤",
@@ -7606,7 +7868,11 @@
    "daruchini"
   ],
   "description": "Steamed semolina couscous with lamb, chickpeas and potatoes in a spiced sauce — the classic Libyan Friday lunch.",
-  "description_bn": "মশলাদার ঝোলে রান্না ভেড়ার মাংস, ছোলা ও আলু দিয়ে পরিবেশিত ভাপা কুসকুস — লিবিয়ার ক্লাসিক শুক্রবারের দুপুরের খাবার।"
+  "description_bn": "মশলাদার ঝোলে রান্না ভেড়ার মাংস, ছোলা ও আলু দিয়ে পরিবেশিত ভাপা কুসকুস — লিবিয়ার ক্লাসিক শুক্রবারের দুপুরের খাবার।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bourdeem",
@@ -7713,7 +7979,11 @@
    "bay-leaf"
   ],
   "description": "Lamb slow-cooked in an underground pit oven until meltingly tender, a Libyan desert feast.",
-  "description_bn": "ভূগর্ভের চুলায় ধীরে রান্না ভেড়ার মাংস, গলে যাওয়া পর্যন্ত নরম, লিবিয়ার মরুভোজ।"
+  "description_bn": "ভূগর্ভের চুলায় ধীরে রান্না ভেড়ার মাংস, গলে যাওয়া পর্যন্ত নরম, লিবিয়ার মরুভোজ।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rishta",
@@ -7816,7 +8086,11 @@
    "kacha-morich"
   ],
   "description": "Steamed noodles with lamb and chickpeas, a Tripoli classic.",
-  "description_bn": "ভেড়ার মাংস ও ছোলা দিয়ে ভাপানো নুডলস, ত্রিপোলির ক্লাসিক।"
+  "description_bn": "ভেড়ার মাংস ও ছোলা দিয়ে ভাপানো নুডলস, ত্রিপোলির ক্লাসিক।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "batata-mubattana",
@@ -7930,7 +8204,11 @@
    "paprika"
   ],
   "description": "Libyan fried potato slices filled with spiced minced meat, coated in egg and breadcrumbs.",
-  "description_bn": "লিবিয়ার ভাজা আলুর টুকরো, ভেতরে মশলাদার কিমা মাংস, ডিম ও ব্রেডক্রাম্বে মোড়ানো।"
+  "description_bn": "লিবিয়ার ভাজা আলুর টুকরো, ভেতরে মশলাদার কিমা মাংস, ডিম ও ব্রেডক্রাম্বে মোড়ানো।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rishta-libya",
@@ -8046,7 +8324,11 @@
    "parsley"
   ],
   "description": "Libyan handmade noodles cooked in a spiced tomato and lamb sauce.",
-  "description_bn": "লিবিয়ার হাতে তৈরি নুডলস, মশলাদার টমেটো ও ভেড়ার মাংসের সসে রান্না করা।"
+  "description_bn": "লিবিয়ার হাতে তৈরি নুডলস, মশলাদার টমেটো ও ভেড়ার মাংসের সসে রান্না করা।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fatat",
@@ -8158,7 +8440,11 @@
    "lemon"
   ],
   "description": "Libyan bread stew — torn flatbread soaked in lamb and chickpea broth.",
-  "description_bn": "লিবীয় রুটির ঝোল — মাংস ও ছোলার ঝোলে ভেজানো ছেঁড়া রুটি।"
+  "description_bn": "লিবীয় রুটির ঝোল — মাংস ও ছোলার ঝোলে ভেজানো ছেঁড়া রুটি।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shorba-libiya",
@@ -8270,7 +8556,11 @@
    "parsley"
   ],
   "description": "Libyan soup of small pasta and lamb in a tomato broth with fresh herbs.",
-  "description_bn": "টমেটো ঝোলে ছোট পাস্তা ও মাংসের লিবীয় স্যুপ, তাজা ভেষজসহ।"
+  "description_bn": "টমেটো ঝোলে ছোট পাস্তা ও মাংসের লিবীয় স্যুপ, তাজা ভেষজসহ।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mbakbaka",
@@ -8381,7 +8671,11 @@
    "dhonepata"
   ],
   "description": "One-pot pasta cooked in spicy lamb and tomato sauce.",
-  "description_bn": "এক হাঁড়িতে ঝাল ভেড়ার মাংস ও টমেটো সসে রান্না করা পাস্তা।"
+  "description_bn": "এক হাঁড়িতে ঝাল ভেড়ার মাংস ও টমেটো সসে রান্না করা পাস্তা।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bazin",
@@ -8492,7 +8786,11 @@
    "capsicum"
   ],
   "description": "Barley dough dome with lamb stew — Libya's national dish.",
-  "description_bn": "বার্লির আটার গম্বুজ ভেড়ার মাংসের স্টু দিয়ে — লিবিয়ার জাতীয় খাবার।"
+  "description_bn": "বার্লির আটার গম্বুজ ভেড়ার মাংসের স্টু দিয়ে — লিবিয়ার জাতীয় খাবার।",
+  "cuisines": [
+   "Libya"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shorba-freekeh-ly",
@@ -8530,7 +8828,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Freekeh, Tomato, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
    "Add Freekeh, Tomato and Lemon and stir to mix everything together.",
@@ -8540,7 +8838,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ফ্রিকে, টমেটো, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ফ্রিকে, টমেটো ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -8552,7 +8850,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 991.5,
    "protein": 30.4,
@@ -8595,7 +8893,10 @@
   "description": "Shorba Freekeh — smoky freekeh soup with tomato, lemon and herbs.",
   "description_bn": "শোরবা ফ্রিকেহ — টমেটো, লেবু ও ভেষজ দিয়ে রান্না করা ধোঁয়াটে ফ্রিকেহর স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "mbakbaka-bil-hout",
@@ -8633,7 +8934,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Macaroni, Tilapia Fish, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tilapia Fish, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Macaroni, Tilapia Fish, Tomato and Capsicum and stir to mix everything together.",
@@ -8643,7 +8944,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ম্যাকারনি, তেলাপিয়া মাছ, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "তেলাপিয়া মাছ, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ম্যাকারনি, তেলাপিয়া মাছ, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -8655,7 +8956,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 753.7,
    "protein": 70.0,
@@ -8698,7 +8999,10 @@
   "description": "Mbakbaka bil Hout — pasta simmered in a spicy tomato sauce with fish.",
   "description_bn": "এমবাকবাকা বিল হুত — মসলাদার টমেটোর সসে মাছ দিয়ে রান্না করা পাস্তা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "couscous-bil-zbib",
@@ -8734,10 +9038,10 @@
    "দুধ"
   ],
   "steps_en": [
-   "Get Couscous, Kishmish (Raisins) and Sugar ready before you start.",
+   "Get Couscous, Raisins and Sugar ready before you start.",
    "Heat Butter and Milk in a large pot over medium heat.",
    "Add Cinnamon and Saffron and stir until fragrant.",
-   "Add Couscous, Kishmish (Raisins), Sugar and Milk and stir to mix everything together.",
+   "Add Couscous, Raisins, Sugar and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Almond and Milk near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -8756,7 +9060,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1012.8,
    "protein": 29.7,
@@ -8798,7 +9102,10 @@
   "description": "Couscous bil Zbib — sweet couscous with raisins, cinnamon and saffron.",
   "description_bn": "কুসকুস বিল জবিব — কিশমিশ, দারুচিনি ও জাফরান দিয়ে তৈরি মিষ্টি কুসকুস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "tajeen-bil-khodra",
@@ -8858,7 +9165,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 428.0,
    "protein": 9.2,
@@ -8901,7 +9208,10 @@
   "description": "Tajeen bil Khodra — mixed vegetables slow-cooked in a clay tagine.",
   "description_bn": "তাজিন বিল খোদরা — মাটির তাজিনে ধীরে রান্না করা মিশ্র সবজি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "kefta-bil-tamatem",
@@ -8939,10 +9249,10 @@
    "জলপাই তেল"
   ],
   "steps_en": [
-   "Wash and prepare Beef Mince (Keema), Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and Black Pepper and stir until fragrant.",
-   "Add Beef Mince (Keema), Tomato and Capsicum and stir to mix everything together.",
+   "Add Beef Mince, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Olive Oil near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -8961,7 +9271,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 624.0,
    "protein": 32.9,
@@ -9004,7 +9314,10 @@
   "description": "Kefta bil Tamatem — meatballs simmered in a rich tomato sauce.",
   "description_bn": "কেফতা বিল তামাতেম — ঘন টমেটোর সসে রান্না করা মাংসের বল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "salata-khiyar",
@@ -9040,7 +9353,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash Cucumber, Tomato, Onion, Parsley and Lemon and cut into even pieces.",
+   "Wash Cucumber, Tomato, Onion and Lemon and cut into even pieces.",
    "Put Cucumber, Tomato and Lemon in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Add Black Pepper and Capsicum and mix once more.",
@@ -9048,7 +9361,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "শসা, টমেটো, পেঁয়াজ, পার্সলে ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
+   "শসা, টমেটো, পেঁয়াজ ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে শসা, টমেটো ও লেবু রাখুন।",
    "উপরে জলপাই তেল ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "গোলমরিচ ও ক্যাপসিকাম যোগ করে আরও একবার মিশিয়ে নিন।",
@@ -9058,7 +9371,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 310.4,
    "protein": 5.5,
@@ -9100,7 +9413,10 @@
   "description": "Salata Khiyar — fresh cucumber and tomato salad with lemon dressing.",
   "description_bn": "সালাতা খিয়ার — লেবুর ড্রেসিং দিয়ে তৈরি তাজা শসা ও টমেটোর সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "bureek-bil-lahm",
@@ -9136,17 +9452,17 @@
    "সুমাক"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Beef Mince (Keema) and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and Coriander Leaves and stir until fragrant.",
-   "Add Moida (Refined Flour) and Beef Mince (Keema) and stir to mix everything together.",
+   "Add Refined Flour and Beef Mince and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Sumac near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, গরুর কিমা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা ও গরুর কিমা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9158,7 +9474,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1301.1,
    "protein": 50.8,
@@ -9200,7 +9516,10 @@
   "description": "Bureek bil Lahm — crisp pastry filled with spiced minced beef.",
   "description_bn": "বুরিক বিল লাহম — মসলাদার কিমা করা গরুর মাংসের পুর ভরা মচমচে পেস্ট্রি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-lemon-cake",
@@ -9236,9 +9555,9 @@
    "কাঠবাদাম"
   ],
   "steps_en": [
-   "Measure out Moida (Refined Flour), Lemon, Sugar and Egg so everything is ready before you start.",
+   "Measure out Refined Flour, Lemon, Sugar and Egg so everything is ready before you start.",
    "Melt Butter and Milk and mix into the bowl.",
-   "Mix Moida (Refined Flour), Lemon, Sugar, Egg and Milk together in a large bowl until well combined.",
+   "Mix Refined Flour, Lemon, Sugar, Egg and Milk together in a large bowl until well combined.",
    "Fold in Vanilla Bean and Almond.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -9256,7 +9575,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1292.9,
    "protein": 43.8,
@@ -9298,7 +9617,10 @@
   "description": "Libyan Lemon Cake — soft lemon cake with butter and milk.",
   "description_bn": "লিবিয়ান লেবু কেক — মাখন ও দুধ দিয়ে তৈরি নরম লেবুর কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-grilled-shrimp",
@@ -9334,10 +9656,10 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns) and Lemon — cut them into even pieces so they cook at the same speed.",
-   "Rub Shrimp (Prawns) and Lemon all over with Garlic, Black Pepper and Coriander Leaves.",
+   "Wash and prepare Shrimp and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Rub Shrimp and Lemon all over with Garlic, Black Pepper and Coriander Leaves.",
    "Brush the grill pan with Olive Oil and heat it over medium-high heat.",
-   "Grill Shrimp (Prawns) and Lemon until cooked through and lightly charred at the edges, turning once.",
+   "Grill Shrimp and Lemon until cooked through and lightly charred at the edges, turning once.",
    "Serve with Capsicum and Tomato on the side.",
    "Sprinkle over Coriander Leaves and squeeze over Lemon just before serving.",
    "Serve hot."
@@ -9354,7 +9676,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 389.0,
    "protein": 34.0,
@@ -9396,7 +9718,10 @@
   "description": "Libyan Grilled Shrimp — shrimp grilled with lemon, garlic and herbs.",
   "description_bn": "লিবিয়ান গ্রিলড চিংড়ি — লেবু, রসুন ও ভেষজ দিয়ে গ্রিল করা চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-bean-soup",
@@ -9432,10 +9757,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Rajma, Tomato, Onion, Capsicum and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Kidney Beans, Tomato, Onion, Capsicum and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Rajma, Tomato, Capsicum and Lemon and stir to mix everything together.",
+   "Add Kidney Beans, Tomato, Capsicum and Lemon and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Black Pepper and Coriander Leaves near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
@@ -9454,7 +9779,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 624.2,
    "protein": 40.4,
@@ -9496,7 +9821,10 @@
   "description": "Libyan Bean Soup — hearty bean soup with tomato, pepper and lemon.",
   "description_bn": "লিবিয়ান শিমের স্যুপ — টমেটো, ক্যাপসিকাম ও লেবু দিয়ে রান্না করা শিমের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-fish-tagine",
@@ -9556,7 +9884,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 425.8,
    "protein": 31.9,
@@ -9599,7 +9927,10 @@
   "description": "White fish baked in a tomato tagine with lemon and pepper.",
   "description_bn": "টমেটোর তাজিনে লেবু ও মরিচ দিয়ে বেক করা সাদা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-vegetable-tagine",
@@ -9659,7 +9990,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 293.5,
    "protein": 10.2,
@@ -9702,7 +10033,10 @@
   "description": "Slow-baked vegetable tagine with potato, carrot and zucchini.",
   "description_bn": "আলু, গাজর ও জুকিনি দিয়ে ধীরে বেক করা সবজির তাজিন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "mbakbaka-bil-lahm-libya",
@@ -9740,17 +10074,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Shell Pasta (Conchiglie), Beef, Tomato, Onion and Tomato Paste — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Shell Pasta (Conchiglie), Beef, Tomato and Tomato Paste and stir to mix everything together.",
+   "Add Shell Pasta, Beef, Tomato and Tomato Paste and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper, Capsicum and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "শেল পাস্তা, গরুর মাংস, টমেটো, পেঁয়াজ ও টমেটো পেস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "শেল পাস্তা, গরুর মাংস, টমেটো ও টমেটো পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9762,7 +10096,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 994.8,
    "protein": 70.1,
@@ -9805,7 +10139,10 @@
   "description": "One-pot pasta stew with beef in a rich tomato sauce.",
   "description_bn": "ঘন টমেটোর সসে গরুর মাংস দিয়ে এক পাত্রে রান্না করা পাস্তার স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "rishta-bil-djej-libya",
@@ -9843,7 +10180,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Egg Noodles, Chicken, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Egg Noodles, Chicken, Tomato and Capsicum and stir to mix everything together.",
@@ -9853,7 +10190,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ডিমের নুডলস, মুরগি, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ডিমের নুডলস, মুরগি, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9865,7 +10202,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 840.0,
    "protein": 81.2,
@@ -9908,7 +10245,10 @@
   "description": "Flat noodles with chicken in tomato sauce, a Libyan family dish.",
   "description_bn": "টমেটোর সসে মুরগি দিয়ে চ্যাপ্টা নুডল, লিবিয়ার পারিবারিক পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "ruz-bil-lahm-libya",
@@ -9968,7 +10308,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1336.3,
    "protein": 57.0,
@@ -10011,7 +10351,10 @@
   "description": "Spiced rice cooked with lamb, tomato and onion.",
   "description_bn": "মসলাদার ভাত ভেড়ার মাংস, টমেটো ও পেঁয়াজ দিয়ে রান্না।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "shorba-bil-hout-libya",
@@ -10071,7 +10414,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 267.8,
    "protein": 32.8,
@@ -10114,7 +10457,10 @@
   "description": "Light fish soup with tomato, lemon and cumin.",
   "description_bn": "টমেটো, লেবু ও জিরা দিয়ে হালকা মাছের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "hasa-bil-djej-libya",
@@ -10174,7 +10520,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 474.8,
    "protein": 67.9,
@@ -10217,7 +10563,10 @@
   "description": "Hearty chicken soup with tomato, pepper and lemon.",
   "description_bn": "টমেটো, মরিচ ও লেবু দিয়ে ঘন মুরগির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-carrot-soup",
@@ -10277,7 +10626,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 516.3,
    "protein": 8.6,
@@ -10320,7 +10669,10 @@
   "description": "Smooth carrot soup with potato, finished with cream.",
   "description_bn": "আলুর সঙ্গে মসৃণ গাজরের স্যুপ, ক্রিম দিয়ে শেষ করা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-beet-salad",
@@ -10358,7 +10710,7 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash Beetroot, Onion, Lemon, Capsicum and Parsley and cut into even pieces.",
+   "Wash Beetroot, Onion, Lemon and Capsicum and cut into even pieces.",
    "Put Beetroot, Lemon and Capsicum in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Add Black Pepper, Cumin and Tomato and mix once more.",
@@ -10366,7 +10718,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "বিটরুট, পেঁয়াজ, লেবু, ক্যাপসিকাম ও পার্সলে ধুয়ে সমান টুকরো করে কাটুন।",
+   "বিটরুট, পেঁয়াজ, লেবু ও ক্যাপসিকাম ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে বিটরুট, লেবু ও ক্যাপসিকাম রাখুন।",
    "উপরে জলপাই তেল ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "গোলমরিচ, জিরা ও টমেটো যোগ করে আরও একবার মিশিয়ে নিন।",
@@ -10376,7 +10728,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 371.2,
    "protein": 7.7,
@@ -10419,7 +10771,10 @@
   "description": "Earthy beet salad with onion, lemon and olive oil.",
   "description_bn": "পেঁয়াজ, লেবু ও জলপাই তেলে মাটির স্বাদের বিটের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "bureek-bil-sabanekh-libya",
@@ -10457,17 +10812,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Spinach and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Spinach and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Feta Cheese and Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Moida (Refined Flour) and Spinach and stir to mix everything together.",
+   "Add Refined Flour and Spinach and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper, Lemon and Capsicum near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, পালং শাক ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পালং শাক ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ফেটা পনির ও জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ময়দা ও পালং শাক দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10479,7 +10834,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1296.2,
    "protein": 41.5,
@@ -10522,7 +10877,10 @@
   "description": "Crisp pastry triangles filled with spinach and feta cheese.",
   "description_bn": "পালং শাক ও ফেটা পনির ভরা মচমচে পেস্ট্রির ত্রিভুজ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-chicken-chickpeas",
@@ -10562,10 +10920,10 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Chhola, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Chickpeas, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Turmeric and Black Pepper and stir until fragrant.",
-   "Add Chicken, Chhola and Tomato and stir to mix everything together.",
+   "Add Chicken, Chickpeas and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -10584,7 +10942,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 997.7,
    "protein": 95.3,
@@ -10628,7 +10986,10 @@
   "description": "Chicken simmered with chickpeas, tomato, ginger and turmeric.",
   "description_bn": "ছোলা, টমেটো, আদা ও হলুদ দিয়ে সিদ্ধ করা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-lamb-chickpeas",
@@ -10668,10 +11029,10 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Lamb, Chhola, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lamb, Chickpeas, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Cinnamon, Black Pepper and Cumin and stir until fragrant.",
-   "Add Lamb, Chhola and Tomato and stir to mix everything together.",
+   "Add Lamb, Chickpeas and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -10690,7 +11051,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1151.7,
    "protein": 71.2,
@@ -10734,7 +11095,10 @@
   "description": "Lamb stewed with chickpeas, tomato, cinnamon and cumin.",
   "description_bn": "ছোলা, টমেটো, দারুচিনি ও জিরা দিয়ে সিদ্ধ করা ভেড়ার মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-couscous-pumpkin",
@@ -10774,17 +11138,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Couscous, Pumpkin, Chhola, Carrot, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin, Chickpeas, Carrot, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Couscous, Pumpkin, Chhola, Carrot and Tomato and stir to mix everything together.",
+   "Add Couscous, Pumpkin, Chickpeas, Carrot and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কুসকুস, কুমড়া, ছোলা, গাজর, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া, ছোলা, গাজর, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুসকুস, কুমড়া, ছোলা, গাজর ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10796,7 +11160,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1273.0,
    "protein": 53.7,
@@ -10840,7 +11204,10 @@
   "description": "Steamed couscous with pumpkin, chickpeas and vegetables in tomato broth.",
   "description_bn": "কুমড়া, ছোলা ও সবজি দিয়ে টমেটোর ঝোলে ভাপানো কুসকুস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-couscous-chickpeas",
@@ -10880,17 +11247,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Couscous, Chhola, Carrot, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chickpeas, Carrot, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Cumin and stir until fragrant.",
-   "Add Couscous, Chhola, Carrot and Tomato and stir to mix everything together.",
+   "Add Couscous, Chickpeas, Carrot and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কুসকুস, ছোলা, গাজর, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ছোলা, গাজর, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও জিরা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুসকুস, ছোলা, গাজর ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10902,7 +11269,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1265.8,
    "protein": 53.6,
@@ -10946,7 +11313,10 @@
   "description": "Couscous steamed over chickpea and vegetable stew with cumin.",
   "description_bn": "জিরা দিয়ে ছোলা ও সবজির তরকারির উপর ভাপানো কুসকুস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-eggplant-tagine",
@@ -10986,10 +11356,10 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Cumin and stir until fragrant.",
-   "Add Eggplant (Brinjal), Tomato and Capsicum and stir to mix everything together.",
+   "Add Eggplant, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -11008,7 +11378,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 359.1,
    "protein": 7.4,
@@ -11052,7 +11422,10 @@
   "description": "Eggplant slow cooked with tomato, pepper and cumin in olive oil.",
   "description_bn": "টমেটো, মরিচ ও জিরা দিয়ে জলপাই তেলে ধীরে রান্না করা বেগুন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-zucchini-tagine",
@@ -11114,7 +11487,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 333.3,
    "protein": 6.9,
@@ -11158,7 +11531,10 @@
   "description": "Zucchini stewed with tomato, onion and cinnamon in olive oil.",
   "description_bn": "টমেটো, পেঁয়াজ ও দারুচিনি দিয়ে জলপাই তেলে সিদ্ধ করা জুকিনি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-tomato-salad",
@@ -11196,7 +11572,7 @@
    "পুদিনা"
   ],
   "steps_en": [
-   "Wash Tomato, Cucumber, Onion, Parsley and Lemon and cut into even pieces.",
+   "Wash Tomato, Cucumber, Onion and Lemon and cut into even pieces.",
    "Put Tomato, Cucumber and Lemon in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Sprinkle over Black Pepper and toss once more.",
@@ -11205,7 +11581,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "টমেটো, শসা, পেঁয়াজ, পার্সলে ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
+   "টমেটো, শসা, পেঁয়াজ ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে টমেটো, শসা ও লেবু রাখুন।",
    "উপরে জলপাই তেল ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে গোলমরিচ ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -11216,7 +11592,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 317.4,
    "protein": 5.8,
@@ -11259,7 +11635,10 @@
   "description": "Fresh tomato and cucumber salad with onion, parsley and lemon.",
   "description_bn": "পেঁয়াজ, পার্সলে ও লেবু দিয়ে তাজা টমেটো ও শসার সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-potato-salad",
@@ -11297,7 +11676,7 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash Potato, Onion, Parsley, Lemon and Egg and cut into even pieces.",
+   "Wash Potato, Onion, Lemon and Egg and cut into even pieces.",
    "Put Potato, Lemon and Egg in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Sprinkle over Black Pepper and toss once more.",
@@ -11306,7 +11685,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "আলু, পেঁয়াজ, পার্সলে, লেবু ও ডিম ধুয়ে সমান টুকরো করে কাটুন।",
+   "আলু, পেঁয়াজ, লেবু ও ডিম ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে আলু, লেবু ও ডিম রাখুন।",
    "উপরে জলপাই তেল ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে গোলমরিচ ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -11317,7 +11696,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 544.7,
    "protein": 19.9,
@@ -11360,7 +11739,10 @@
   "description": "Boiled potato salad with onion, egg, parsley, lemon and olive oil.",
   "description_bn": "পেঁয়াজ, ডিম, পার্সলে, লেবু ও জলপাই তেল দিয়ে সিদ্ধ আলুর সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-fried-fish",
@@ -11398,17 +11780,17 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Tilapia Fish, Moida (Refined Flour) and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tilapia Fish and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Sunflower Oil in a pan over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Paprika and stir until fragrant.",
-   "Add Tilapia Fish, Moida (Refined Flour) and Lemon in a single layer and fry until golden on one side.",
+   "Add Tilapia Fish, Refined Flour and Lemon in a single layer and fry until golden on one side.",
    "Turn them over and fry the other side until golden and cooked through.",
    "Stir in Parsley and Tomato near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "তেলাপিয়া মাছ, ময়দা ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "তেলাপিয়া মাছ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "কড়াইয়ে মাঝারি আঁচে সূর্যমুখী তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও পাপরিকা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "তেলাপিয়া মাছ, ময়দা ও লেবু এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
@@ -11420,7 +11802,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1232.9,
    "protein": 75.9,
@@ -11463,7 +11845,10 @@
   "description": "Tilapia coated in seasoned flour and fried crisp, served with lemon.",
   "description_bn": "মসলা মাখানো ময়দায় মুড়িয়ে মুচমুচে করে ভাজা তেলাপিয়া, লেবু দিয়ে পরিবেশন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-rice-pudding",
@@ -11501,17 +11886,17 @@
    "পেস্তা বাদাম"
   ],
   "steps_en": [
-   "Get Long-Grain White Rice, Sugar, Vanilla Bean and Rose Water ready before you start.",
+   "Wash and prepare Long-Grain White Rice — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Butter in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
    "Add Long-Grain White Rice, Sugar, Vanilla Bean, Rose Water and Milk and stir to mix everything together.",
    "Cover, lower the heat, and cook until the rice is tender.",
-   "Stir in Almond and Pistachio (Pesta Badam) near the end so they stay fresh.",
+   "Stir in Almond and Pistachio near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "লম্বা দানার সাদা চাল, চিনি, ভ্যানিলা বিন ও গোলাপ জল প্রস্তুত রাখুন।",
+   "লম্বা দানার সাদা চাল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "লম্বা দানার সাদা চাল, চিনি, ভ্যানিলা বিন, গোলাপ জল ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11523,7 +11908,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1298.3,
    "protein": 30.0,
@@ -11566,7 +11951,10 @@
   "description": "Creamy rice pudding with vanilla, rose water and cinnamon, served cool.",
   "description_bn": "ভ্যানিলা, গোলাপ জল ও দারুচিনি দিয়ে তৈরি ক্রিমি চালের পুডিং, ঠান্ডা পরিবেশন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-harissa",
@@ -11626,7 +12014,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 280.1,
    "protein": 4.8,
@@ -11669,7 +12057,10 @@
   "description": "Hot chilli paste of red chilli, garlic, cumin and coriander seed in olive oil.",
   "description_bn": "লাল মরিচ, রসুন, জিরা ও ধনে দিয়ে জলপাই তেলে তৈরি ঝাল হারিসা পেস্ট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-malfouf",
@@ -11709,17 +12100,17 @@
    "বাহারাত"
   ],
   "steps_en": [
-   "Wash and prepare Cabbage, Long-Grain White Rice, Beef Mince (Keema), Tomato, Tomato Paste, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cabbage, Long-Grain White Rice, Beef Mince, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Dried Mint and stir until fragrant.",
-   "Add Cabbage, Long-Grain White Rice, Beef Mince (Keema), Tomato and Tomato Paste and stir to mix everything together.",
+   "Add Cabbage, Long-Grain White Rice, Beef Mince, Tomato and Tomato Paste and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Baharat near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বাঁধাকপি, লম্বা দানার সাদা চাল, গরুর কিমা, টমেটো, টমেটো পেস্ট, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বাঁধাকপি, লম্বা দানার সাদা চাল, গরুর কিমা, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর শুকনো পুদিনা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বাঁধাকপি, লম্বা দানার সাদা চাল, গরুর কিমা, টমেটো ও টমেটো পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11731,7 +12122,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1208.9,
    "protein": 49.3,
@@ -11775,7 +12166,10 @@
   "description": "Cabbage leaves rolled around rice and spiced beef mince, simmered in tomato sauce.",
   "description_bn": "টমেটো সসে রান্না করা ভাত ও মশলা দেওয়া গরুর কিমা ভরা বাঁধাকপির রোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-dolma",
@@ -11815,17 +12209,17 @@
    "টমেটো পেস্ট"
   ],
   "steps_en": [
-   "Wash and prepare Grape Leaves, Long-Grain White Rice, Beef Mince (Keema), Tomato, Onion, Parsley and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Grape Leaves, Long-Grain White Rice, Beef Mince, Tomato, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Grape Leaves, Long-Grain White Rice, Beef Mince (Keema), Tomato and Lemon and stir to mix everything together.",
+   "Add Grape Leaves, Long-Grain White Rice, Beef Mince, Tomato and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Dried Mint and Tomato Paste near the end so they stay fresh.",
    "Sprinkle over Parsley and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "আঙুর পাতা, লম্বা দানার সাদা চাল, গরুর কিমা, টমেটো, পেঁয়াজ, পার্সলে ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আঙুর পাতা, লম্বা দানার সাদা চাল, গরুর কিমা, টমেটো, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "আঙুর পাতা, লম্বা দানার সাদা চাল, গরুর কিমা, টমেটো ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11837,7 +12231,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1424.9,
    "protein": 52.2,
@@ -11881,7 +12275,10 @@
   "description": "Grape leaves stuffed with rice, beef mince and herbs, served with lemon.",
   "description_bn": "লেবুর সঙ্গে পরিবেশন করা ভাত, গরুর কিমা ও ভেষজ ভরা আঙুর পাতার রোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-kibbeh",
@@ -11919,17 +12316,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Bulgur, Beef Mince (Keema), Onion, Parsley and Pine Nuts (Chilgoza) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Baharat and stir until fragrant.",
-   "Add Bulgur, Beef Mince (Keema) and Pine Nuts (Chilgoza) and stir to mix everything together.",
+   "Add Bulgur, Beef Mince and Pine Nuts and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Walnut and Black Pepper near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বুলগুর, গরুর কিমা, পেঁয়াজ, পার্সলে ও চিলগোজা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বাহারাত দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বুলগুর, গরুর কিমা ও চিলগোজা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11941,7 +12338,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1475.3,
    "protein": 57.3,
@@ -11984,7 +12381,10 @@
   "description": "Bulgur shell stuffed with spiced beef mince and pine nuts, baked or fried.",
   "description_bn": "মশলা দেওয়া গরুর কিমা ও পাইন বাদাম ভরা বুলগুরের খোল, বেক বা ভাজা করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-sambusa",
@@ -12022,21 +12422,21 @@
    "লাল মরিচ গুঁড়া"
   ],
   "steps_en": [
-   "Wash and prepare Whole Wheat Flour (Atta), Beef Mince (Keema), Onion and Parsley — cut them into even pieces so they cook at the same speed.",
-   "Heat Sunflower Oil in a large pot over medium heat.",
+   "Wash and prepare Beef Mince and Onion — cut them into even pieces so they cook at the same speed.",
+   "Heat Sunflower Oil in a pan over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Cumin and Black Pepper and stir until fragrant.",
-   "Add Whole Wheat Flour (Atta) and Beef Mince (Keema) and stir to mix everything together.",
-   "Cover and cook on low heat until everything is tender and cooked through.",
+   "Add Whole Wheat Flour and Beef Mince in a single layer and fry until golden on one side.",
+   "Turn them over and fry the other side until golden and cooked through.",
    "Stir in Capsicum and Red Chilli Powder near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "আটা, গরুর কিমা, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
-   "বড় হাঁড়িতে মাঝারি আঁচে সূর্যমুখী তেল গরম করুন।",
+   "গরুর কিমা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কড়াইয়ে মাঝারি আঁচে সূর্যমুখী তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর জিরা ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
-   "আটা ও গরুর কিমা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
-   "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
+   "আটা ও গরুর কিমা এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
+   "উল্টে অন্য দিকটাও সোনালি ও ভালোভাবে ভাজা হওয়া পর্যন্ত ভাজুন।",
    "শেষের দিকে ক্যাপসিকাম ও লাল মরিচ গুঁড়া মিশিয়ে নিন, যাতে তাজা থাকে।",
    "পরিবেশনের ঠিক আগে উপরে পার্সলে ছড়িয়ে দিন।",
    "গরম গরম পরিবেশন করুন।"
@@ -12044,7 +12444,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 942.3,
    "protein": 45.2,
@@ -12087,7 +12487,10 @@
   "description": "Crisp fried pastry triangles filled with spiced beef mince and onion.",
   "description_bn": "মশলা দেওয়া গরুর কিমা ও পেঁয়াজ ভরা মুচমুচে ভাজা ত্রিভুজ পিঠা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-batinjan-mahshi",
@@ -12125,17 +12528,17 @@
    "জলপাই তেল"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Beef Mince (Keema), Long-Grain White Rice, Tomato, Onion, Tomato Paste and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant, Beef Mince, Long-Grain White Rice, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Eggplant (Brinjal), Beef Mince (Keema), Long-Grain White Rice, Tomato and Tomato Paste and stir to mix everything together.",
+   "Add Eggplant, Beef Mince, Long-Grain White Rice, Tomato and Tomato Paste and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Baharat and Olive Oil near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেগুন, গরুর কিমা, লম্বা দানার সাদা চাল, টমেটো, পেঁয়াজ, টমেটো পেস্ট ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বেগুন, গরুর কিমা, লম্বা দানার সাদা চাল, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "বেগুন, গরুর কিমা, লম্বা দানার সাদা চাল, টমেটো ও টমেটো পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12147,7 +12550,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1356.9,
    "protein": 47.3,
@@ -12190,7 +12593,10 @@
   "description": "Eggplants stuffed with rice and beef mince, baked in tomato sauce.",
   "description_bn": "টমেটো সসে বেক করা ভাত ও গরুর কিমা ভরা বেগুন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-basal-mahshi",
@@ -12228,17 +12634,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare White Onion, Beef Mince (Keema), Long-Grain White Rice, Tomato Paste and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare White Onion, Beef Mince and Long-Grain White Rice — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add White Onion and cook until soft and fragrant, stirring often, then add Baharat and Cinnamon and stir until fragrant.",
-   "Add Beef Mince (Keema), Long-Grain White Rice and Tomato Paste and stir to mix everything together.",
+   "Add Beef Mince, Long-Grain White Rice and Tomato Paste and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tomato and Lemon near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "সাদা পেঁয়াজ, গরুর কিমা, লম্বা দানার সাদা চাল, টমেটো পেস্ট ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সাদা পেঁয়াজ, গরুর কিমা ও লম্বা দানার সাদা চাল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "সাদা পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বাহারাত ও দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর কিমা, লম্বা দানার সাদা চাল ও টমেটো পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12250,7 +12656,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1162.1,
    "protein": 46.4,
@@ -12293,7 +12699,10 @@
   "description": "Onions stuffed with rice and spiced beef mince, simmered in tomato sauce.",
   "description_bn": "টমেটো সসে রান্না করা ভাত ও মশলা দেওয়া গরুর কিমা ভরা পেঁয়াজ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-tamatem-mahshi",
@@ -12331,17 +12740,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Tomato, Beef Mince (Keema), Long-Grain White Rice, Onion, Parsley and Tomato Paste — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato, Beef Mince, Long-Grain White Rice and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Tomato, Beef Mince (Keema), Long-Grain White Rice and Tomato Paste and stir to mix everything together.",
+   "Add Tomato, Beef Mince, Long-Grain White Rice and Tomato Paste and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Baharat and Lemon near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "টমেটো, গরুর কিমা, লম্বা দানার সাদা চাল, পেঁয়াজ, পার্সলে ও টমেটো পেস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো, গরুর কিমা, লম্বা দানার সাদা চাল ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "টমেটো, গরুর কিমা, লম্বা দানার সাদা চাল ও টমেটো পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12353,7 +12762,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1333.9,
    "protein": 46.3,
@@ -12396,7 +12805,10 @@
   "description": "Tomatoes stuffed with rice and beef mince, baked until tender.",
   "description_bn": "নরম হওয়া পর্যন্ত বেক করা ভাত ও গরুর কিমা ভরা টমেটো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-fasoulia",
@@ -12434,7 +12846,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Cannellini Beans, Tomato, Tomato Paste and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cannellini Beans, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Cumin and stir until fragrant.",
    "Add Cannellini Beans, Tomato and Tomato Paste and stir to mix everything together.",
@@ -12444,7 +12856,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ক্যানেলিনি শিম, টমেটো, টমেটো পেস্ট ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ক্যানেলিনি শিম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর জিরা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ক্যানেলিনি শিম, টমেটো ও টমেটো পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12456,7 +12868,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 522.9,
    "protein": 20.4,
@@ -12499,7 +12911,10 @@
   "description": "White beans simmered in tomato sauce with onion, garlic and cumin.",
   "description_bn": "পেঁয়াজ, রসুন ও জিরা দিয়ে টমেটো সসে রান্না করা সাদা শিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-zeitoun-salad",
@@ -12537,7 +12952,7 @@
    "লাল মরিচ গুঁড়া"
   ],
   "steps_en": [
-   "Wash Black Olives, Tomato, Onion, Lemon, Parsley and Capsicum and cut into even pieces.",
+   "Wash Black Olives, Tomato, Onion, Lemon and Capsicum and cut into even pieces.",
    "Put Black Olives, Tomato, Lemon and Capsicum in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Add Dried Mint and Red Chilli Powder and mix once more.",
@@ -12545,7 +12960,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "কালো জলপাই, টমেটো, পেঁয়াজ, লেবু, পার্সলে ও ক্যাপসিকাম ধুয়ে সমান টুকরো করে কাটুন।",
+   "কালো জলপাই, টমেটো, পেঁয়াজ, লেবু ও ক্যাপসিকাম ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে কালো জলপাই, টমেটো, লেবু ও ক্যাপসিকাম রাখুন।",
    "উপরে জলপাই তেল ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "শুকনো পুদিনা ও লাল মরিচ গুঁড়া যোগ করে আরও একবার মিশিয়ে নিন।",
@@ -12555,7 +12970,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 417.8,
    "protein": 6.3,
@@ -12598,7 +13013,10 @@
   "description": "Chopped olive salad with tomato, onion, lemon and parsley in olive oil.",
   "description_bn": "টমেটো, পেঁয়াজ, লেবু ও পার্সলে দিয়ে জলপাই তেলে মাখানো কাটা জলপাইয়ের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "shorba-adas-libya",
@@ -12658,7 +13076,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 832.3,
    "protein": 41.8,
@@ -12701,7 +13119,10 @@
   "description": "Smooth red lentil soup with tomato, cumin and turmeric.",
   "description_bn": "টমেটো, জিরা ও হলুদ দিয়ে তৈরি মসৃণ লাল মসুর ডালের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "shorba-bil-shair-libya",
@@ -12739,7 +13160,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Barley, Tomato, Onion, Carrot and Celery — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato, Onion, Carrot and Celery — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Barley, Tomato, Carrot and Celery and stir to mix everything together.",
@@ -12749,7 +13170,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "যব, টমেটো, পেঁয়াজ, গাজর ও সেলারি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো, পেঁয়াজ, গাজর ও সেলারি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "যব, টমেটো, গাজর ও সেলারি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12761,7 +13182,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1021.3,
    "protein": 29.7,
@@ -12804,7 +13225,10 @@
   "description": "Hearty barley soup simmered with tomato, carrot and celery.",
   "description_bn": "টমেটো, গাজর ও সেলারি দিয়ে রান্না ভরপুর বার্লির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "makarona-bil-salsa-libya",
@@ -12842,7 +13266,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Macaroni, Tomato, Tomato Paste and Onion.",
+   "Wash and prepare Tomato and Onion.",
    "Put Macaroni, Tomato, Tomato Paste and Olive Oil in a bowl and mix well.",
    "Stir in Garlic and Paprika and mix well.",
    "Leave it to sit for a few minutes so the flavours come together.",
@@ -12851,7 +13275,7 @@
    "Serve with the main dish."
   ],
   "steps_bn": [
-   "ম্যাকারনি, টমেটো, টমেটো পেস্ট ও পেঁয়াজ ধুয়ে প্রস্তুত করুন।",
+   "টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন।",
    "বাটিতে ম্যাকারনি, টমেটো, টমেটো পেস্ট ও জলপাই তেল ভালো করে মিশিয়ে নিন।",
    "রসুন ও পাপরিকা মিশিয়ে ভালো করে নাড়ুন।",
    "কিছুক্ষণ রেখে দিন, যাতে স্বাদগুলো মিশে যায়।",
@@ -12862,7 +13286,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 655.7,
    "protein": 17.5,
@@ -12905,7 +13329,10 @@
   "description": "Macaroni tossed in a rich tomato sauce with onion and garlic.",
   "description_bn": "পেঁয়াজ ও রসুন দিয়ে তৈরি ঘন টমেটো সসে মাখানো ম্যাকারনি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "tajeen-bil-sabanekh-libya",
@@ -12943,7 +13370,7 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Egg, Spinach, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg, Spinach and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Feta Cheese and Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Egg and Spinach and stir to mix everything together.",
@@ -12953,7 +13380,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ডিম, পালং শাক, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম, পালং শাক ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ফেটা পনির ও জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ডিম ও পালং শাক দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12965,7 +13392,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 700.3,
    "protein": 33.2,
@@ -13008,7 +13435,10 @@
   "description": "Baked egg and spinach tajine with feta, onion and parsley.",
   "description_bn": "ফেটা পনির, পেঁয়াজ ও পার্সলে দিয়ে বেক করা ডিম ও পালং শাকের তাজিন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "libyan-green-bean-stew-libya",
@@ -13046,7 +13476,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Green Beans, Tomato, Onion and Tomato Paste — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Green Beans, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Cumin and stir until fragrant.",
    "Add Green Beans, Tomato and Tomato Paste and stir to mix everything together.",
@@ -13056,7 +13486,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "সবুজ শিম, টমেটো, পেঁয়াজ ও টমেটো পেস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সবুজ শিম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর জিরা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "সবুজ শিম, টমেটো ও টমেটো পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13068,7 +13498,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 335.9,
    "protein": 7.4,
@@ -13111,7 +13541,10 @@
   "description": "Green beans simmered in spiced tomato sauce with onion and garlic.",
   "description_bn": "পেঁয়াজ ও রসুন দিয়ে মশলাদার টমেটো সসে রান্না সবুজ শিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "sabanekh-bil-hummus-libya",
@@ -13171,7 +13604,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 448.6,
    "protein": 14.3,
@@ -13214,7 +13647,10 @@
   "description": "Spinach stewed with chickpeas, tomato and cumin.",
   "description_bn": "ছোলা, টমেটো ও জিরা দিয়ে রান্না পালং শাকের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "djej-bil-zeitoun-libya",
@@ -13252,17 +13688,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Olives (Zaytun), Tomato, Onion, Lemon and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Olives, Tomato, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Chicken, Olives (Zaytun), Tomato and Lemon and stir to mix everything together.",
+   "Add Chicken, Olives, Tomato and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Saffron and Black Pepper near the end so they stay fresh.",
    "Sprinkle over Parsley and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, অলিভ / জয়তুন, টমেটো, পেঁয়াজ, লেবু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, অলিভ / জয়তুন, টমেটো, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মুরগি, অলিভ / জয়তুন, টমেটো ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13274,7 +13710,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 486.6,
    "protein": 66.2,
@@ -13317,7 +13753,10 @@
   "description": "Chicken braised with green olives, tomato and lemon.",
   "description_bn": "সবুজ জলপাই, টমেটো ও লেবু দিয়ে রান্না মুরগির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "lahm-bil-lawz-libya",
@@ -13355,7 +13794,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Lamb, Almond, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lamb, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Cinnamon and stir until fragrant.",
    "Add Lamb, Almond and Tomato and stir to mix everything together.",
@@ -13365,7 +13804,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভেড়ার মাংস, কাঠবাদাম, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার মাংস, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভেড়ার মাংস, কাঠবাদাম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13377,7 +13816,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 922.5,
    "protein": 47.0,
@@ -13420,7 +13859,10 @@
   "description": "Slow-cooked lamb with almonds, cinnamon and tomato.",
   "description_bn": "বাদাম, দারুচিনি ও টমেটো দিয়ে ধীরে রান্না ভেড়ার মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "hout-bil-harissa-libya",
@@ -13460,7 +13902,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Cod, Tomato, Onion, Lemon and Harissa Paste — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cod, Tomato, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Paprika and stir until fragrant.",
    "Add Cod, Tomato, Lemon and Harissa Paste and stir to mix everything together.",
@@ -13470,7 +13912,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কড মাছ, টমেটো, পেঁয়াজ, লেবু ও হারিসা পেস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কড মাছ, টমেটো, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর পাপরিকা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কড মাছ, টমেটো, লেবু ও হারিসা পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13482,7 +13924,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 421.2,
    "protein": 31.4,
@@ -13526,7 +13968,10 @@
   "description": "Cod simmered in tomato and harissa paste with lemon and garlic.",
   "description_bn": "লেবু ও রসুন দিয়ে টমেটো ও হারিসা পেস্টে রান্না কড মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  },
  {
   "id": "shorba-bil-qaraa-libya",
@@ -13586,7 +14031,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 344.1,
    "protein": 5.9,
@@ -13629,6 +14074,9 @@
   "description": "Smooth pumpkin soup with carrot, cumin and tomato.",
   "description_bn": "গাজর, জিরা ও টমেটো দিয়ে তৈরি মসৃণ কুমড়োর স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Libya"
+  ]
  }
 ]
