@@ -112,7 +112,11 @@
    "nutmeg"
   ],
   "description": "Beignets de Mil — Guinean millet fritters with cinnamon.",
-  "description_bn": "বেনিয়ে দে মিল — দারুচিনি দিয়ে তৈরি গিনির বাজরার বড়া।"
+  "description_bn": "বেনিয়ে দে মিল — দারুচিনি দিয়ে তৈরি গিনির বাজরার বড়া।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jus-de-papaye-guinea",
@@ -183,7 +187,7 @@
    "kcal": 118,
    "protein": 1,
    "carbs": 31,
-   "fat": 0,
+   "fat": 0.5,
    "fiber_g": 15.7,
    "sugar_g": 31.0,
    "sodium_mg": 142,
@@ -218,7 +222,11 @@
    "lime"
   ],
   "description": "Jus de Papaye — Guinean fresh papaya juice with lemon and ice.",
-  "description_bn": "জুস দে পাপায় — লেবু ও বরফ দিয়ে তৈরি গিনির তাজা পেঁপের জুস।"
+  "description_bn": "জুস দে পাপায় — লেবু ও বরফ দিয়ে তৈরি গিনির তাজা পেঁপের জুস।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poulet-arachide-guinea",
@@ -338,7 +346,11 @@
    "dhonepata"
   ],
   "description": "Poulet Arachide — Guinean chicken stew in peanut butter sauce.",
-  "description_bn": "পুলে আরাশিদ — চিনাবাদামের সসে রান্না করা গিনির মুরগির স্ট্যু।"
+  "description_bn": "পুলে আরাশিদ — চিনাবাদামের সসে রান্না করা গিনির মুরগির স্ট্যু।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lafidi-ika-guinea",
@@ -456,7 +468,11 @@
    "capsicum"
   ],
   "description": "Lafidi Ika — Guinean rice with fish, tomato and okra.",
-  "description_bn": "লাফিদি ইকা — মাছ, টমেটো ও ঢেঁড়স দিয়ে তৈরি গিনির ভাত।"
+  "description_bn": "লাফিদি ইকা — মাছ, টমেটো ও ঢেঁড়স দিয়ে তৈরি গিনির ভাত।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fonio-yapp-guinea",
@@ -574,7 +590,11 @@
    "capsicum"
   ],
   "description": "Fonio Yapp — Guinean fonio grain served with beef and okra stew.",
-  "description_bn": "ফোনিও ইয়াপ — গরুর মাংস ও ঢেঁড়সের তরকারির সঙ্গে খাওয়া গিনির ফোনিও শস্য।"
+  "description_bn": "ফোনিও ইয়াপ — গরুর মাংস ও ঢেঁড়সের তরকারির সঙ্গে খাওয়া গিনির ফোনিও শস্য।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "riz-au-yapp-guinea",
@@ -690,7 +710,11 @@
    "dhonepata"
   ],
   "description": "Riz au Yapp — Guinean rice cooked with meat, tomato and onion.",
-  "description_bn": "রি ও ইয়াপ — মাংস, টমেটো ও পেঁয়াজ দিয়ে রান্না করা গিনির ভাত।"
+  "description_bn": "রি ও ইয়াপ — মাংস, টমেটো ও পেঁয়াজ দিয়ে রান্না করা গিনির ভাত।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yassa-digaag-guinea",
@@ -808,7 +832,11 @@
    "gajor"
   ],
   "description": "Yassa Digaag — Guinean chicken yassa with onion, lime and black pepper.",
-  "description_bn": "ইয়াসা দিগাগ — পেঁয়াজ, লেবু ও গোলমরিচ দিয়ে তৈরি গিনির মুরগির ইয়াসা।"
+  "description_bn": "ইয়াসা দিগাগ — পেঁয়াজ, লেবু ও গোলমরিচ দিয়ে তৈরি গিনির মুরগির ইয়াসা।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-gombo-yapp-guinea",
@@ -926,7 +954,11 @@
    "cassava-leaves"
   ],
   "description": "Sauce Gombo Yapp — Guinean okra stew with beef and palm oil.",
-  "description_bn": "সস গম্বো ইয়াপ — গরুর মাংস ও পাম তেল দিয়ে তৈরি গিনির ঢেঁড়সের তরকারি।"
+  "description_bn": "সস গম্বো ইয়াপ — গরুর মাংস ও পাম তেল দিয়ে তৈরি গিনির ঢেঁড়সের তরকারি।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-feuille-yapp-guinea",
@@ -1044,7 +1076,11 @@
    "dhonepata"
   ],
   "description": "Sauce Feuille Yapp — Guinean cassava leaf stew with beef and palm oil.",
-  "description_bn": "সস ফেই ইয়াপ — গরুর মাংস ও পাম তেল দিয়ে তৈরি গিনির কাসাভা পাতার তরকারি।"
+  "description_bn": "সস ফেই ইয়াপ — গরুর মাংস ও পাম তেল দিয়ে তৈরি গিনির কাসাভা পাতার তরকারি।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mafe-yapp-guinea",
@@ -1164,7 +1200,11 @@
    "dhonepata"
   ],
   "description": "Mafe Yapp — Guinean beef stew in peanut butter sauce with tomato.",
-  "description_bn": "মাফে ইয়াপ — টমেটো দিয়ে চিনাবাদামের সসে রান্না করা গিনির গরুর মাংসের স্ট্যু।"
+  "description_bn": "মাফে ইয়াপ — টমেটো দিয়ে চিনাবাদামের সসে রান্না করা গিনির গরুর মাংসের স্ট্যু।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lafidi-digaag",
@@ -1281,7 +1321,11 @@
    "capsicum"
   ],
   "description": "Lafidi Digaag — Guinean rice in peanut sauce served with chicken.",
-  "description_bn": "লাফিদি দিগাগ — মুরগির সঙ্গে পরিবেশিত গিনির চিনাবাদামের সসে রান্না করা ভাত।"
+  "description_bn": "লাফিদি দিগাগ — মুরগির সঙ্গে পরিবেশিত গিনির চিনাবাদামের সসে রান্না করা ভাত।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "riz-au-poulet-guinea",
@@ -1399,7 +1443,11 @@
    "lemon"
   ],
   "description": "Riz au Poulet — Guinean rice cooked with chicken, tomato and palm oil.",
-  "description_bn": "রি ও পুলে — মুরগি, টমেটো ও পাম তেল দিয়ে রান্না করা গিনির ভাত।"
+  "description_bn": "রি ও পুলে — মুরগি, টমেটো ও পাম তেল দিয়ে রান্না করা গিনির ভাত।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fonio-digaag",
@@ -1517,7 +1565,11 @@
    "lemon"
   ],
   "description": "Fonio Digaag — Guinean fonio served with chicken in tomato sauce.",
-  "description_bn": "ফোনিও দিগাগ — টমেটোর সসে মুরগির সঙ্গে পরিবেশিত গিনির ফোনিও।"
+  "description_bn": "ফোনিও দিগাগ — টমেটোর সসে মুরগির সঙ্গে পরিবেশিত গিনির ফোনিও।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-gombo-ika",
@@ -1633,7 +1685,11 @@
    "lemon"
   ],
   "description": "Sauce Gombo Ika — Guinean okra sauce with fish, tomato and pepper.",
-  "description_bn": "সোস গোম্বো ইকা — মাছ, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা গিনির ঢেঁড়সের সস।"
+  "description_bn": "সোস গোম্বো ইকা — মাছ, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা গিনির ঢেঁড়সের সস।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-gombo-digaag",
@@ -1749,7 +1805,11 @@
    "lemon"
   ],
   "description": "Sauce Gombo Digaag — Guinean okra sauce with chicken, tomato and pepper.",
-  "description_bn": "সোস গোম্বো দিগাগ — মুরগি, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা গিনির ঢেঁড়সের সস।"
+  "description_bn": "সোস গোম্বো দিগাগ — মুরগি, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা গিনির ঢেঁড়সের সস।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-feuille-ika",
@@ -1862,7 +1922,11 @@
    "dhonepata"
   ],
   "description": "Sauce Feuille Ika — Guinean cassava leaf sauce with fish and palm oil.",
-  "description_bn": "সোস ফোই ইকা — মাছ ও পাম তেল দিয়ে রান্না করা গিনির কাসাভা পাতার সস।"
+  "description_bn": "সোস ফোই ইকা — মাছ ও পাম তেল দিয়ে রান্না করা গিনির কাসাভা পাতার সস।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-feuille-digaag",
@@ -1975,7 +2039,11 @@
    "dhonepata"
   ],
   "description": "Sauce Feuille Digaag — Guinean cassava leaf sauce with chicken and palm oil.",
-  "description_bn": "সোস ফোই দিগাগ — মুরগি ও পাম তেল দিয়ে রান্না করা গিনির কাসাভা পাতার সস।"
+  "description_bn": "সোস ফোই দিগাগ — মুরগি ও পাম তেল দিয়ে রান্না করা গিনির কাসাভা পাতার সস।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yassa-yapp-guinea",
@@ -2091,7 +2159,11 @@
    "tomato"
   ],
   "description": "Yassa Yapp — Guinean beef marinated in onion, lemon and mustard, then grilled.",
-  "description_bn": "ইয়াসা ইয়াপ — পেঁয়াজ, লেবু ও সরিষায় মাখিয়ে গ্রিল করা গিনির গরুর মাংস।"
+  "description_bn": "ইয়াসা ইয়াপ — পেঁয়াজ, লেবু ও সরিষায় মাখিয়ে গ্রিল করা গিনির গরুর মাংস।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mafe-ika",
@@ -2207,7 +2279,11 @@
    "sweet-potato"
   ],
   "description": "Mafé Ika — Guinean fish in peanut stew with tomato and pepper.",
-  "description_bn": "মাফে ইকা — টমেটো ও ক্যাপসিকাম দিয়ে চিনাবাদামের ঝোলে রান্না করা গিনির মাছ।"
+  "description_bn": "মাফে ইকা — টমেটো ও ক্যাপসিকাম দিয়ে চিনাবাদামের ঝোলে রান্না করা গিনির মাছ।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mafe-digaag",
@@ -2323,7 +2399,11 @@
    "sweet-potato"
   ],
   "description": "Mafé Digaag — Guinean chicken in peanut stew with tomato and pepper.",
-  "description_bn": "মাফে দিগাগ — টমেটো ও ক্যাপসিকাম দিয়ে চিনাবাদামের ঝোলে রান্না করা গিনির মুরগি।"
+  "description_bn": "মাফে দিগাগ — টমেটো ও ক্যাপসিকাম দিয়ে চিনাবাদামের ঝোলে রান্না করা গিনির মুরগি।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poulet-soumbala-guinea",
@@ -2352,17 +2432,17 @@
    "Water - 250 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "আদা - ২ চা চামচ (10 g)",
-   "লাল মরিচ গুঁড়া - ১/২ চা চামচ (2 g)",
-   "মোটা লবণ - ১ চা চামচ (5 g)",
-   "সুমবালা - ৪ চা চামচ (20 g)",
-   "ঢেঁড়স - 200 g (ঐচ্ছিক)",
-   "রান্নার তেল - ৩ টেবিল চামচ (45 ml)",
-   "পানি - 250 ml (প্রয়োজনমতো)"
+   "মুরগি - 500 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "আদা - ২ চা চামচ (10 গ্রাম)",
+   "লাল মরিচ গুঁড়া - ১/২ চা চামচ (2 গ্রাম)",
+   "মোটা লবণ - ১ চা চামচ (5 গ্রাম)",
+   "সুমবালা - ৪ চা চামচ (20 গ্রাম)",
+   "ঢেঁড়স - 200 গ্রাম (ঐচ্ছিক)",
+   "রান্নার তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "পানি - 250 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the Chicken briefly under cold running water and pat it dry with a clean cloth or paper towel. Cut it into even pieces about 4 cm across if it is not already cut. Wash your hands well with soap after touching raw meat, and keep the raw meat away from ready-to-eat food.",
@@ -2436,7 +2516,11 @@
    "okra"
   ],
   "description": "Poulet au soumbala — chicken stewed in a tomato-onion sauce deepened with soumbala, the pungent fermented locust-bean condiment of the Sahel.",
-  "description_bn": "পুলে ও সুম্বালা — টমেটো-পেঁয়াজের ঝোলে সুম্বালার গভীর স্বাদে রান্না মুরগি, সাহেলের ঝাঁঝালো গাঁজানো লোকাস্ট-বিনের মশলা।"
+  "description_bn": "পুলে ও সুম্বালা — টমেটো-পেঁয়াজের ঝোলে সুম্বালার গভীর স্বাদে রান্না মুরগি, সাহেলের ঝাঁঝালো গাঁজানো লোকাস্ট-বিনের মশলা।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-feuille-patate-guinea",
@@ -2464,16 +2548,16 @@
    "Water - 250 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মিষ্টি আলুর পাতা - 300 g",
-   "চিনা বাদাম - 50 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "কাঁচা মরিচ - ২ চা চামচ (10 g)",
-   "পাম তেল - ৩ টেবিল চামচ (45 ml) (ঐচ্ছিক)",
-   "শুকনো মাছ - 300 g (ঐচ্ছিক)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)",
-   "পানি - 250 ml (প্রয়োজনমতো)"
+   "মিষ্টি আলুর পাতা - 300 গ্রাম",
+   "চিনা বাদাম - 50 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "কাঁচা মরিচ - ২ চা চামচ (10 গ্রাম)",
+   "পাম তেল - ৩ টেবিল চামচ (45 মিলি) (ঐচ্ছিক)",
+   "শুকনো মাছ - 300 গ্রাম (ঐচ্ছিক)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)",
+   "পানি - 250 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash the Sweet Potato Leaves well under cold running water and drain it in a colander. Cut or break it into even pieces about 3 cm across if needed. Even pieces cook at the same speed, so nothing is left hard while the rest turns soft.",
@@ -2546,7 +2630,11 @@
    "dried-fish"
   ],
   "description": "Sauce de feuille de patate douce — sweet potato leaf sauce cooked with groundnuts, tomato and onion, eaten with tô.",
-  "description_bn": "সস দে ফই দে পাতাত দুস — বাদাম, টমেটো ও পেঁয়াজ দিয়ে রান্না করা মিষ্টি আলুর পাতার সস, তোর সঙ্গে খাওয়া হয়।"
+  "description_bn": "সস দে ফই দে পাতাত দুস — বাদাম, টমেটো ও পেঁয়াজ দিয়ে রান্না করা মিষ্টি আলুর পাতার সস, তোর সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soupe-patate-douce-guinea",
@@ -2574,16 +2662,16 @@
    "Salt - 1 teaspoon (5 g) (or to taste)"
   ],
   "ingredients_bn": [
-   "মিষ্টি আলু - 400 g",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g",
-   "আদা - ২ চা চামচ (10 g)",
-   "পাম তেল - ৩ টেবিল চামচ (45 ml)",
-   "পানি - 400 ml (প্রয়োজনমতো)",
-   "স্কচ বনেট - ১ চা চামচ (5 g)",
-   "চিনা বাদাম - 50 g (ঐচ্ছিক)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)"
+   "মিষ্টি আলু - 400 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "আদা - ২ চা চামচ (10 গ্রাম)",
+   "পাম তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "পানি - 400 মিলি (প্রয়োজনমতো)",
+   "স্কচ বনেট - ১ চা চামচ (5 গ্রাম)",
+   "চিনা বাদাম - 50 গ্রাম (ঐচ্ছিক)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)"
   ],
   "steps_en": [
    "Wash the Sweet Potato well under cold running water and drain it in a colander. Cut or break it into even pieces about 3 cm across if needed. Even pieces cook at the same speed, so nothing is left hard while the rest turns soft.",
@@ -2657,7 +2745,11 @@
    "dhonepata"
   ],
   "description": "Soupe de patate douce — a warming soup of sweet potato, tomato and ginger, bright with chilli.",
-  "description_bn": "সুপ দে পাতাত দুস — মিষ্টি আলু, টমেটো ও আদার উষ্ণ স্যুপ, মরিচের ঝালে জমজমাট।"
+  "description_bn": "সুপ দে পাতাত দুস — মিষ্টি আলু, টমেটো ও আদার উষ্ণ স্যুপ, মরিচের ঝালে জমজমাট।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jus-corossol-guinea",
@@ -2682,13 +2774,13 @@
    "Salt - 1 teaspoon (5 g) (or to taste)"
   ],
   "ingredients_bn": [
-   "সাওয়ারসপ - 100 g",
-   "ক্যাস্টার সুগার - 100 g",
-   "পানি - 250 ml (প্রয়োজনমতো)",
-   "কাগজি লেবু - 1টি কাগজি লেবু (50 g)",
-   "ভ্যানিলা বিন - ১ চা চামচ (5 g)",
-   "দুধ - 250 ml (ঐচ্ছিক)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)"
+   "সাওয়ারসপ - 100 গ্রাম",
+   "ক্যাস্টার সুগার - 100 গ্রাম",
+   "পানি - 250 মিলি (প্রয়োজনমতো)",
+   "কাগজি লেবু - 1টি কাগজি লেবু (50 গ্রাম)",
+   "ভ্যানিলা বিন - ১ চা চামচ (5 গ্রাম)",
+   "দুধ - 250 মিলি (ঐচ্ছিক)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)"
   ],
   "steps_en": [
    "Rinse the Soursop well under cold running water and drain it in a colander. If it is dried, soak it in clean cold water for 20 to 30 minutes until it softens, then drain again. Starting with clean, softened soursop gives a smooth drink with no gritty bits.",
@@ -2726,7 +2818,7 @@
    "kcal": 289,
    "protein": 1,
    "carbs": 73,
-   "fat": 0,
+   "fat": 2.4,
    "fiber_g": 2.1,
    "sugar_g": 64.6,
    "sodium_mg": 1023,
@@ -2759,7 +2851,11 @@
    "milk"
   ],
   "description": "Jus de corossol — creamy soursop juice sweetened with sugar and brightened with lime.",
-  "description_bn": "জু দে কোরোসল — চিনি দিয়ে মিষ্টি করা ও লেবু দিয়ে সতেজ করা কোরোসলের ক্রিমি শরবত।"
+  "description_bn": "জু দে কোরোসল — চিনি দিয়ে মিষ্টি করা ও লেবু দিয়ে সতেজ করা কোরোসলের ক্রিমি শরবত।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jus-baobab-guinea",
@@ -2786,15 +2882,15 @@
    "Salt - 1 teaspoon (5 g) (or to taste)"
   ],
   "ingredients_bn": [
-   "পানি - 250 ml (প্রয়োজনমতো)",
-   "চিনি - 60 g",
-   "দুধ - 250 ml",
-   "লেবু - 1টি লেবু (50 g)",
-   "ভ্যানিলা পাউডার - ১ চা চামচ (5 g)",
-   "বাওবাব ফল - 100 g",
-   "জায়ফল - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
-   "আনারস - 100 g (ঐচ্ছিক)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)"
+   "পানি - 250 মিলি (প্রয়োজনমতো)",
+   "চিনি - 60 গ্রাম",
+   "দুধ - 250 মিলি",
+   "লেবু - 1টি লেবু (50 গ্রাম)",
+   "ভ্যানিলা পাউডার - ১ চা চামচ (5 গ্রাম)",
+   "বাওবাব ফল - 100 গ্রাম",
+   "জায়ফল - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "আনারস - 100 গ্রাম (ঐচ্ছিক)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)"
   ],
   "steps_en": [
    "Rinse the Baobab Fruit well under cold running water and drain it in a colander. If it is dried, soak it in clean cold water for 20 to 30 minutes until it softens, then drain again. Starting with clean, softened baobab fruit gives a smooth drink with no gritty bits.",
@@ -2867,7 +2963,11 @@
    "pineapple"
   ],
   "description": "Jus de baobab — creamy, tangy juice made from baobab fruit pulp, sweetened and served chilled.",
-  "description_bn": "জু দে বাওবাব — বাওবাব ফলের শাঁস দিয়ে তৈরি ক্রিমি ও টক-মিষ্টি রস, চিনি মিশিয়ে ঠান্ডা করে পরিবেশন করা হয়।"
+  "description_bn": "জু দে বাওবাব — বাওবাব ফলের শাঁস দিয়ে তৈরি ক্রিমি ও টক-মিষ্টি রস, চিনি মিশিয়ে ঠান্ডা করে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beignets-mil-guinea",
@@ -2894,15 +2994,15 @@
    "Salt - 1 teaspoon (5 g) (or to taste)"
   ],
   "ingredients_bn": [
-   "মিলেটের আটা - 200 g",
-   "মিলেট - 300 g",
-   "চিনি - 60 g",
-   "ইস্ট - ১ চা চামচ (5 g)",
-   "চিনাবাদামের তেল - ৩ টেবিল চামচ (45 ml)",
-   "দুধ - 400 ml",
-   "বেকিং পাউডার - ১ চা চামচ (5 g)",
-   "কলা - 200 g (ঐচ্ছিক)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)"
+   "মিলেটের আটা - 200 গ্রাম",
+   "মিলেট - 300 গ্রাম",
+   "চিনি - 60 গ্রাম",
+   "ইস্ট - ১ চা চামচ (5 গ্রাম)",
+   "চিনাবাদামের তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "দুধ - 400 মিলি",
+   "বেকিং পাউডার - ১ চা চামচ (5 গ্রাম)",
+   "কলা - 200 গ্রাম (ঐচ্ছিক)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)"
   ],
   "steps_en": [
    "Wash the Millet well under cold running water and drain it in a colander. Cut or break it into even pieces about 3 cm across if needed. Even pieces cook at the same speed, so nothing is left hard while the rest turns soft.",
@@ -2925,7 +3025,7 @@
    "গভীর ভারী কড়াইয়ে প্রায় ৩ সেমি গভীর করে রান্নার তেল ঢেলে মাঝারি-বেশি আঁচে গরম করুন৤ ছোট এক টুকরো ব্যাটার দিয়ে পরীক্ষা করুন: সঙ্গে সঙ্গে শব্দ করে ভেসে উঠলে তেল তৈরি৤ গরম তেল ছিটায়, তাই মুখ ও হাত দূরে রাখুন এবং কড়াই একা ফেলে যাবেন না৤",
    "কাটা সবজি প্যানে দিয়ে মাঝারি আঁচে ২ থেকে ৩ মিনিট নাড়ুন, যতক্ষণ না একটু নরম ও মিষ্টি গন্ধ আসে৤ তলায় লেগে না যায়, তাই বারবার নাড়ুন৤ এই ছোট ভাজাতেই পুরো পদের ভিত্তির স্বাদ তৈরি হয়৤",
    "গরম তেলে দুটি চামচে ব্যাটারের চামচ ভরে একে একে ছাড়ুন, মোটামুটি গোল আকারে৤ একসঙ্গে বেশি দেবেন না — বেশি দিলে তেল ঠান্ডা হয়ে ফ্রিটার নরম হয়৤ একবার উল্টে ৩ থেকে ৪ মিনিট ভাজুন, যতক্ষণ না গাঢ় সোনালি হয়৤",
-   "Lift the fritters out with a slotted spoon and drain on kitchen paper for 2 minutes. They should be deep golden and crisp, and sound hollow when tapped. If any look pale, return them to the oil for 1 more minute.",
+   "Lift the fritters out সাথে a slotted spoon ও drain on kitchen paper for 2 মিনিট. They should be deep সোনালি ও crisp, ও sound hollow when tapped. If any look pale, return them to the তেল for 1 more মিনিট.",
    "মাঝখানের একটি টুকরো দেখুন: ভেতর পর্যন্ত রান্না হওয়া উচিত, কাঁচা অংশ থাকা যাবে না, এবং বাইরে সমান সোনালি হওয়া উচিত৤ ভেতর রান্না হওয়ার আগেই বাইরে বাদামি হয়ে গেলে আঁচ কমিয়ে আরও ২ মিনিট রান্না করুন৤",
    "আবার চেখে লবণ নিজের পছন্দমতো ঠিক করুন, একটু একটু করে৤ নতুনদের সাধারণ ভুল হলো সব লবণ একবারে দেওয়া — পরে আরও দেওয়া যায়, কিন্তু বেশি হলে কমানো যায় না৤ স্বাদ ফ্যাকাশে মনে হলে এক চিমটি লবণ বা একটু টক ফলের রস দিলে সাধারণত স্বাদ উঠে আসে৤",
    "গরম তেলের নিরাপত্তা: গরম তেলে কখনো পানি ঢালবেন না, শিশুদের চুলা থেকে দূরে রাখুন এবং খাবার চিমটা বা ছাঁকনি চামচে আলতো করে তেলে ছাড়ুন, যাতে ছিটকে না ওঠে৤ তেল ধোঁয়া ছাড়তে শুরু করলে সঙ্গে সঙ্গে আঁচ কমিয়ে এক মিনিট ঠান্ডা হতে দিন৤",
@@ -2975,7 +3075,11 @@
    "banana"
   ],
   "description": "Beignets de mil — sweet yeasted millet dough fried golden in peanut oil, a Guinean street snack.",
-  "description_bn": "বেনিয়ে দে মিল — চিনাবাদামের তেলে সোনালি করে ভাজা মিষ্টি ইস্টের বাজরার ময়দার বড়া, গিনির রাস্তার নাশতা।"
+  "description_bn": "বেনিয়ে দে মিল — চিনাবাদামের তেলে সোনালি করে ভাজা মিষ্টি ইস্টের বাজরার ময়দার বড়া, গিনির রাস্তার নাশতা।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bouillie-mil-guinea",
@@ -3000,13 +3104,13 @@
    "Salt - 1 teaspoon (5 g) (or to taste)"
   ],
   "ingredients_bn": [
-   "মিলেটের আটা - 200 g",
-   "দুধ - 400 ml",
-   "চিনি - 60 g",
-   "পানি - 400 ml (প্রয়োজনমতো)",
-   "মাখন - ২ টেবিল চামচ (30 g)",
-   "মধু - ১ টেবিল চামচ (15 g) (ঐচ্ছিক)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)"
+   "মিলেটের আটা - 200 গ্রাম",
+   "দুধ - 400 মিলি",
+   "চিনি - 60 গ্রাম",
+   "পানি - 400 মিলি (প্রয়োজনমতো)",
+   "মাখন - ২ টেবিল চামচ (30 গ্রাম)",
+   "মধু - ১ টেবিল চামচ (15 গ্রাম) (ঐচ্ছিক)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)"
   ],
   "steps_en": [
    "Measure the Millet Flour exactly as listed and put it in a large bowl. Sift it once if it looks lumpy — lumps in dry flour stay as lumps in the finished dish. Keep the bowl beside the stove so it is ready when you need it.",
@@ -3077,7 +3181,11 @@
    "modhu"
   ],
   "description": "Bouillie de mil — warm millet porridge with milk and sugar, a comforting Guinean breakfast bowl.",
-  "description_bn": "বুই দে মিল — দুধ ও চিনি দিয়ে গরম বাজরার জাউ, গিনির আরামদায়ক সকালের নাশতার বাটি।"
+  "description_bn": "বুই দে মিল — দুধ ও চিনি দিয়ে গরম বাজরার জাউ, গিনির আরামদায়ক সকালের নাশতার বাটি।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-claire-guinea",
@@ -3107,18 +3215,18 @@
    "Water - 1000 ml (as needed)"
   ],
   "ingredients_bn": [
-   "গরুর মাংস - 500 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "ঢেঁড়স - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "কাগজি লেবু - 1টি কাগজি লেবু (50 g) (ঐচ্ছিক)",
-   "লাল মরিচ গুঁড়া - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
-   "কাঁচা মরিচ - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "রান্নার তেল - ৩ টেবিল চামচ (45 ml)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)",
-   "পানি - 1000 ml (প্রয়োজনমতো)"
+   "গরুর মাংস - 500 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "ঢেঁড়স - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "কাগজি লেবু - 1টি কাগজি লেবু (50 গ্রাম) (ঐচ্ছিক)",
+   "লাল মরিচ গুঁড়া - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "কাঁচা মরিচ - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)",
+   "পানি - 1000 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the Beef briefly under cold running water and pat it dry with a clean cloth or paper towel. Cut it into even pieces about 4 cm across if it is not already cut. Wash your hands well with soap after touching raw meat, and keep the raw meat away from ready-to-eat food.",
@@ -3192,7 +3300,11 @@
    "kacha-morich"
   ],
   "description": "Sauce claire — a light, clear beef broth simmered with tomato, onion, okra and garlic, served over rice or tô.",
-  "description_bn": "সস ক্লেয়ার — টমেটো, পেঁয়াজ, ঢেঁড়স ও রসুন দিয়ে রান্না করা গরুর মাংসের হালকা স্বচ্ছ ঝোল, ভাত বা তোর সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "সস ক্লেয়ার — টমেটো, পেঁয়াজ, ঢেঁড়স ও রসুন দিয়ে রান্না করা গরুর মাংসের হালকা স্বচ্ছ ঝোল, ভাত বা তোর সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pintade-rotie-guinea",
@@ -3222,18 +3334,18 @@
    "Salt - 1 teaspoon (5 g) (or to taste)"
   ],
   "ingredients_bn": [
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "আদা - ২ চা চামচ (10 g)",
-   "সরষে সস - ২ চা চামচ (10 g)",
-   "লেবু - 1টি লেবু (50 g)",
-   "কাঁচা মরিচ - ২ চা চামচ (10 g)",
-   "হলুদ - ১ চা চামচ (5 g)",
-   "গিনি ফাউল - 500 g",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "ঘি - ৪ চা চামচ (20 g) (ঐচ্ছিক)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)"
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "আদা - ২ চা চামচ (10 গ্রাম)",
+   "সরষে সস - ২ চা চামচ (10 গ্রাম)",
+   "লেবু - 1টি লেবু (50 গ্রাম)",
+   "কাঁচা মরিচ - ২ চা চামচ (10 গ্রাম)",
+   "হলুদ - ১ চা চামচ (5 গ্রাম)",
+   "গিনি ফাউল - 500 গ্রাম",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "ঘি - ৪ চা চামচ (20 গ্রাম) (ঐচ্ছিক)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)"
   ],
   "steps_en": [
    "Rinse the Guinea Fowl briefly under cold running water and pat it dry with a clean cloth or paper towel. Cut it into even pieces about 4 cm across if it is not already cut. Wash your hands well with soap after touching raw meat, and keep the raw meat away from ready-to-eat food.",
@@ -3309,7 +3421,11 @@
    "ghee"
   ],
   "description": "Pintade rôtie — guinea fowl roasted with onion, tomato, garlic, ginger and mustard until the skin turns crisp, a festive Guinean roast.",
-  "description_bn": "পাঁতাদ রোতি — গিনি ফাউল পেঁয়াজ, টমেটো, রসুন, আদা ও সরিষা দিয়ে ঝলসানো হয়, যতক্ষণ না চামড়া মুচমুচে হয়; গিনির একটি উৎসবের রোস্ট।"
+  "description_bn": "পাঁতাদ রোতি — গিনি ফাউল পেঁয়াজ, টমেটো, রসুন, আদা ও সরিষা দিয়ে ঝলসানো হয়, যতক্ষণ না চামড়া মুচমুচে হয়; গিনির একটি উৎসবের রোস্ট।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dibi-guinea",
@@ -3338,17 +3454,17 @@
    "Salt - 1 teaspoon (5 g) (or to taste)"
   ],
   "ingredients_bn": [
-   "ভেড়ার মাংস - 500 g",
-   "পেঁয়াজ - 200 g",
-   "সরষে সস - ২ চা চামচ (10 g)",
-   "লেবু - 1টি লেবু (50 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "রসুন - ২ চা চামচ (10 g)",
-   "গরুর মাংস - 500 g (ঐচ্ছিক)",
-   "টমেটো - 200 g (ঐচ্ছিক)",
-   "কাঁচা মরিচ - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "রান্নার তেল - ৩ টেবিল চামচ (45 ml)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)"
+   "ভেড়ার মাংস - 500 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "সরষে সস - ২ চা চামচ (10 গ্রাম)",
+   "লেবু - 1টি লেবু (50 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "গরুর মাংস - 500 গ্রাম (ঐচ্ছিক)",
+   "টমেটো - 200 গ্রাম (ঐচ্ছিক)",
+   "কাঁচা মরিচ - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)"
   ],
   "steps_en": [
    "Rinse the Lamb briefly under cold running water and pat it dry with a clean cloth or paper towel. Cut it into even pieces about 4 cm across if it is not already cut. Wash your hands well with soap after touching raw meat, and keep the raw meat away from ready-to-eat food.",
@@ -3424,7 +3540,11 @@
    "kacha-morich"
   ],
   "description": "Dibi — grilled meat rubbed with mustard, lemon and black pepper, served hot off the coals with sweet onions, Conakry street food at its best.",
-  "description_bn": "দিবি — সরিষা, লেবু ও গোলমরিচ মাখিয়ে কয়লার আগুনে ঝলসানো মাংস, মিষ্টি পেঁয়াজের সঙ্গে গরম গরম পরিবেশন করা হয়, কোনাক্রির সেরা রাস্তার খাবার।"
+  "description_bn": "দিবি — সরিষা, লেবু ও গোলমরিচ মাখিয়ে কয়লার আগুনে ঝলসানো মাংস, মিষ্টি পেঁয়াজের সঙ্গে গরম গরম পরিবেশন করা হয়, কোনাক্রির সেরা রাস্তার খাবার।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "thiakry-guinea",
@@ -3529,7 +3649,11 @@
    "nutmeg"
   ],
   "description": "Thiakry — creamy millet couscous folded into sweetened yogurt and milk with coconut, a beloved Guinean dessert.",
-  "description_bn": "থিয়াক্রি — নারকেল দিয়ে মিষ্টি দই ও দুধে মেশানো ক্রিমি বাজরার কুসকুস, গিনির প্রিয় মিষ্টি।"
+  "description_bn": "থিয়াক্রি — নারকেল দিয়ে মিষ্টি দই ও দুধে মেশানো ক্রিমি বাজরার কুসকুস, গিনির প্রিয় মিষ্টি।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fonio-legumes-guinea",
@@ -3642,7 +3766,11 @@
    "okra"
   ],
   "description": "Fonio aux Légumes — steamed fonio grain tossed with carrot, cabbage, eggplant and tomato in palm oil, a wholesome Guinean dish.",
-  "description_bn": "ফোনিও ও লেগুম — গাজর, বাঁধাকপি, বেগুন ও টমেটো পাম তেলে মিশিয়ে ভাপানো ফোনিও দানা, গিনির পুষ্টিকর খাবার।"
+  "description_bn": "ফোনিও ও লেগুম — গাজর, বাঁধাকপি, বেগুন ও টমেটো পাম তেলে মিশিয়ে ভাপানো ফোনিও দানা, গিনির পুষ্টিকর খাবার।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beignets-banane-guinea",
@@ -3747,7 +3875,11 @@
    "daruchini"
   ],
   "description": "Beignets de Banane — golden fried banana fritters, crisp outside and soft inside, a popular Guinean street snack.",
-  "description_bn": "বেনিয়ে দে বানান — বাইরে মুচমুচে ও ভেতরে নরম সোনালি ভাজা কলার পিঠা, গিনির জনপ্রিয় রাস্তার নাশতা।"
+  "description_bn": "বেনিয়ে দে বানান — বাইরে মুচমুচে ও ভেতরে নরম সোনালি ভাজা কলার পিঠা, গিনির জনপ্রিয় রাস্তার নাশতা।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jus-de-tamarin-guinea",
@@ -3849,7 +3981,11 @@
    "pudina"
   ],
   "description": "Jus de Tamarin — a tangy-sweet tamarind drink with ginger and lemon, a refreshing favourite in Guinea.",
-  "description_bn": "জু দে তামারাঁ — আদা ও লেবু দিয়ে তৈরি টক-মিষ্টি তেঁতুলের পানীয়, গিনির সতেজ প্রিয় পানীয়।"
+  "description_bn": "জু দে তামারাঁ — আদা ও লেবু দিয়ে তৈরি টক-মিষ্টি তেঁতুলের পানীয়, গিনির সতেজ প্রিয় পানীয়।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jus-de-bissap-guinea",
@@ -3918,7 +4054,7 @@
    "kcal": 211,
    "protein": 1,
    "carbs": 54,
-   "fat": 0,
+   "fat": 0.1,
    "fiber_g": 3.1,
    "sugar_g": 54.0,
    "sodium_mg": 44,
@@ -3951,7 +4087,11 @@
    "lemon"
   ],
   "description": "Jus de Bissap — a deep ruby-red hibiscus drink sweetened with sugar and spiced with ginger, served chilled across Guinea.",
-  "description_bn": "জু দে বিসাপ — চিনি দিয়ে মিষ্টি করা ও আদা দিয়ে মশলাদার গাঢ় লাল হিবিস্কাসের পানীয়, গিনি জুড়ে ঠান্ডা করে পরিবেশন করা হয়।"
+  "description_bn": "জু দে বিসাপ — চিনি দিয়ে মিষ্টি করা ও আদা দিয়ে মশলাদার গাঢ় লাল হিবিস্কাসের পানীয়, গিনি জুড়ে ঠান্ডা করে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yassa-poisson-guinea",
@@ -4061,7 +4201,11 @@
    "kacha-morich"
   ],
   "description": "Yassa Poisson — fish marinated in lemon, mustard and masses of onion, then braised and served with rice, the Guinean fish yassa.",
-  "description_bn": "ইয়াসা পোয়াসোঁ — লেবু, সরিষা ও প্রচুর পেঁয়াজে ম্যারিনেট করা মাছ ধীরে রান্না করে ভাতের সঙ্গে পরিবেশন করা হয়, গিনির মাছের ইয়াসা।"
+  "description_bn": "ইয়াসা পোয়াসোঁ — লেবু, সরিষা ও প্রচুর পেঁয়াজে ম্যারিনেট করা মাছ ধীরে রান্না করে ভাতের সঙ্গে পরিবেশন করা হয়, গিনির মাছের ইয়াসা।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soupou-kandja-guinea",
@@ -4171,7 +4315,11 @@
    "scotch-bonnet"
   ],
   "description": "Soupou Kandja — a thick, silky okra soup with beef, tomato and palm oil, eaten with rice or fonio in Guinea.",
-  "description_bn": "সুপু কানজা — গরুর মাংস, টমেটো ও পাম তেল দিয়ে তৈরি ঘন মসৃণ ঢেঁড়সের স্যুপ, গিনিতে ভাত বা ফোনিওর সঙ্গে খাওয়া হয়।"
+  "description_bn": "সুপু কানজা — গরুর মাংস, টমেটো ও পাম তেল দিয়ে তৈরি ঘন মসৃণ ঢেঁড়সের স্যুপ, গিনিতে ভাত বা ফোনিওর সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fonio-poisson-guinea",
@@ -4283,7 +4431,11 @@
    "okra"
   ],
   "description": "Fonio au Poisson — fluffy fonio grain served with fish in a light tomato and onion sauce with lemon and chilli.",
-  "description_bn": "ফোনিও ও পোয়াসোঁ — ঝরঝরে ফোনিও দানা টমেটো-পেঁয়াজের হালকা সসে লেবু ও মরিচ দিয়ে রান্না করা মাছের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "ফোনিও ও পোয়াসোঁ — ঝরঝরে ফোনিও দানা টমেটো-পেঁয়াজের হালকা সসে লেবু ও মরিচ দিয়ে রান্না করা মাছের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "riz-soumbala-guinea",
@@ -4395,7 +4547,11 @@
    "okra"
   ],
   "description": "Riz au Soumbala — rice cooked with beef and the deep savoury flavour of soumbala, the fermented locust-bean seasoning of Guinea.",
-  "description_bn": "রি ও সুমবালা — গরুর মাংস ও সুমবালার গভীর সুস্বাদু স্বাদে রান্না করা ভাত, গিনির গাঁজানো লোকাস্ট-বিনের মশলা।"
+  "description_bn": "রি ও সুমবালা — গরুর মাংস ও সুমবালার গভীর সুস্বাদু স্বাদে রান্না করা ভাত, গিনির গাঁজানো লোকাস্ট-বিনের মশলা।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-graine-guinea",
@@ -4508,7 +4664,11 @@
    "bouillon"
   ],
   "description": "Sauce Graine — rich palm-nut sauce with beef, tomato and chilli, served over rice, a classic of Guinean cooking.",
-  "description_bn": "সস গ্রেন — গরুর মাংস, টমেটো ও মরিচ দিয়ে তৈরি সমৃদ্ধ পাম বাদামের সস, ভাতের সঙ্গে পরিবেশন করা হয়, গিনির রান্নার ক্লাসিক।"
+  "description_bn": "সস গ্রেন — গরুর মাংস, টমেটো ও মরিচ দিয়ে তৈরি সমৃদ্ধ পাম বাদামের সস, ভাতের সঙ্গে পরিবেশন করা হয়, গিনির রান্নার ক্লাসিক।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poisson-arachide-guinea",
@@ -4624,7 +4784,11 @@
    "lemon"
   ],
   "description": "Fish in a thick peanut sauce with tomato and ginger.",
-  "description_bn": "টমেটো ও আদা দিয়ে তৈরি ঘন বাদামের সসে মাছ।"
+  "description_bn": "টমেটো ও আদা দিয়ে তৈরি ঘন বাদামের সসে মাছ।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "riz-poisson-guinea",
@@ -4740,7 +4904,11 @@
    "okra"
   ],
   "description": "Rice cooked with fish, tomato and onion, a Guinean coastal dish.",
-  "description_bn": "মাছ, টমেটো ও পেঁয়াজ দিয়ে রান্না করা ভাত, গিনির উপকূলের পদ।"
+  "description_bn": "মাছ, টমেটো ও পেঁয়াজ দিয়ে রান্না করা ভাত, গিনির উপকূলের পদ।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bouillie-riz-guinea",
@@ -4844,7 +5012,11 @@
    "nutmeg"
   ],
   "description": "A soft rice porridge with milk, sugar and butter.",
-  "description_bn": "দুধ, চিনি ও মাখন দিয়ে তৈরি নরম ভাতের পরিজ।"
+  "description_bn": "দুধ, চিনি ও মাখন দিয়ে তৈরি নরম ভাতের পরিজ।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "manioc-bouilli-guinea",
@@ -4952,7 +5124,11 @@
    "lemon"
   ],
   "description": "Boiled cassava served with palm oil, onion and chilli.",
-  "description_bn": "পাম তেল, পেঁয়াজ ও মরিচ দিয়ে পরিবেশন করা সেদ্ধ কাসাভা।"
+  "description_bn": "পাম তেল, পেঁয়াজ ও মরিচ দিয়ে পরিবেশন করা সেদ্ধ কাসাভা।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-crabe-guinea",
@@ -5063,7 +5239,11 @@
    "dhonepata"
   ],
   "description": "Crab in a tomato and palm-oil sauce with okra.",
-  "description_bn": "টমেটো ও পাম তেলের সসে ঢেঁড়স দিয়ে কাঁকড়া।"
+  "description_bn": "টমেটো ও পাম তেলের সসে ঢেঁড়স দিয়ে কাঁকড়া।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jus-ananas-guinea",
@@ -5128,7 +5308,7 @@
    "kcal": 112,
    "protein": 1,
    "carbs": 30,
-   "fat": 0,
+   "fat": 0.2,
    "fiber_g": 7.7,
    "sugar_g": 30.0,
    "sodium_mg": 3,
@@ -5161,7 +5341,11 @@
    "lemon"
   ],
   "description": "Fresh pineapple juice with lime and ginger.",
-  "description_bn": "লেবু ও আদা দিয়ে তৈরি তাজা আনারসের রস।"
+  "description_bn": "লেবু ও আদা দিয়ে তৈরি তাজা আনারসের রস।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jus-mangue-guinea",
@@ -5259,7 +5443,11 @@
    "ada"
   ],
   "description": "Fresh mango juice with lime and a little sugar.",
-  "description_bn": "লেবু ও অল্প চিনি দিয়ে তৈরি তাজা আমের রস।"
+  "description_bn": "লেবু ও অল্প চিনি দিয়ে তৈরি তাজা আমের রস।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-oseille-guinea",
@@ -5370,7 +5558,11 @@
    "dhonepata"
   ],
   "description": "A tangy sorrel-leaf sauce with chicken, tomato and palm oil.",
-  "description_bn": "মুরগি, টমেটো ও পাম তেল দিয়ে তৈরি টক পাতার (সরেল) সস।"
+  "description_bn": "মুরগি, টমেটো ও পাম তেল দিয়ে তৈরি টক পাতার (সরেল) সস।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poulet-gingembre-guinea",
@@ -5486,7 +5678,11 @@
    "palm-oil"
   ],
   "description": "Chicken simmered with fresh ginger, tomato and lemon.",
-  "description_bn": "তাজা আদা, টমেটো ও লেবু দিয়ে সেদ্ধ মুরগি।"
+  "description_bn": "তাজা আদা, টমেটো ও লেবু দিয়ে সেদ্ধ মুরগি।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fonio-lait-guinea",
@@ -5590,7 +5786,11 @@
    "nutmeg"
   ],
   "description": "Fonio grain cooked in milk with sugar and butter, a Guinean breakfast.",
-  "description_bn": "দুধ, চিনি ও মাখন দিয়ে রান্না করা ফোনিও, গিনির নাশতা।"
+  "description_bn": "দুধ, চিনি ও মাখন দিয়ে রান্না করা ফোনিও, গিনির নাশতা।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jus-de-gingembre-guinea",
@@ -5657,7 +5857,7 @@
    "kcal": 76,
    "protein": 1,
    "carbs": 22,
-   "fat": 0,
+   "fat": 0.1,
    "fiber_g": 6.1,
    "sugar_g": 22.0,
    "sodium_mg": 30,
@@ -5691,7 +5891,11 @@
    "kacha-morich"
   ],
   "description": "Fiery fresh ginger juice sweetened with sugar and lime — Guinea’s favourite street drink.",
-  "description_bn": "চিনি ও লেবু দিয়ে মিষ্টি করা ঝাল তাজা আদার রস — গিনির প্রিয় রাস্তার পানীয়।"
+  "description_bn": "চিনি ও লেবু দিয়ে মিষ্টি করা ঝাল তাজা আদার রস — গিনির প্রিয় রাস্তার পানীয়।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-pistache-guinea",
@@ -5801,7 +6005,11 @@
    "okra"
   ],
   "description": "Chicken in a thick melon-seed sauce with tomato and chilli, eaten with rice.",
-  "description_bn": "টমেটো ও মরিচ দিয়ে ঘন তরমুজের বীজের সসে মুরগি, ভাতের সঙ্গে খাওয়া হয়।"
+  "description_bn": "টমেটো ও মরিচ দিয়ে ঘন তরমুজের বীজের সসে মুরগি, ভাতের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kelenkelen-guinea",
@@ -5910,7 +6118,11 @@
    "smoked-fish"
   ],
   "description": "Okra and sorrel leaves simmered with tomato and palm oil into a slippery, tangy stew.",
-  "description_bn": "ঢ্যাঁড়স ও টক পাতা টমেটো ও তালের তেলে সেদ্ধ করে তৈরি পিচ্ছিল টক ঝোল।"
+  "description_bn": "ঢ্যাঁড়স ও টক পাতা টমেটো ও তালের তেলে সেদ্ধ করে তৈরি পিচ্ছিল টক ঝোল।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dakere-guinea",
@@ -6011,7 +6223,11 @@
    "desiccated-coconut"
   ],
   "description": "Steamed millet couscous served with sweetened curdled milk — a Guinean breakfast favourite.",
-  "description_bn": "মিষ্টি করা দই-দুধের সঙ্গে পরিবেশিত ভাপে সেদ্ধ বাজরার কুসকুস — গিনির সকালের প্রিয় খাবার।"
+  "description_bn": "মিষ্টি করা দই-দুধের সঙ্গে পরিবেশিত ভাপে সেদ্ধ বাজরার কুসকুস — গিনির সকালের প্রিয় খাবার।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shrimp-stew-guinea",
@@ -6130,7 +6346,11 @@
    "dhonepata"
   ],
   "description": "Shrimp stewed with tomato, onion and okra.",
-  "description_bn": "টমেটো, পেঁয়াজ ও ঢেঁড়স দিয়ে চিংড়ির ঝোল।"
+  "description_bn": "টমেটো, পেঁয়াজ ও ঢেঁড়স দিয়ে চিংড়ির ঝোল।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poulet-bicyclette-guinea",
@@ -6244,7 +6464,11 @@
    "dhonepata"
   ],
   "description": "Free-range chicken grilled over charcoal with lemon and chilli.",
-  "description_bn": "দেশি মুরগি কয়লায় গ্রিল করা, লেবু ও মরিচ দিয়ে।"
+  "description_bn": "দেশি মুরগি কয়লায় গ্রিল করা, লেবু ও মরিচ দিয়ে।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-aubergine-guinea",
@@ -6360,7 +6584,11 @@
    "dhonepata"
   ],
   "description": "Aubergine stewed with beef and tomato.",
-  "description_bn": "গরুর মাংস ও টমেটো দিয়ে বেগুনের ঝোল।"
+  "description_bn": "গরুর মাংস ও টমেটো দিয়ে বেগুনের ঝোল।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "aloco-guinea",
@@ -6466,7 +6694,11 @@
    "black-pepper"
   ],
   "description": "Fried ripe plantain with a spicy onion and tomato sauce.",
-  "description_bn": "ঝাল পেঁয়াজ-টমেটো সস দিয়ে ভাজা পাকা কলা।"
+  "description_bn": "ঝাল পেঁয়াজ-টমেটো সস দিয়ে ভাজা পাকা কলা।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-haricot-guinea",
@@ -6577,7 +6809,11 @@
    "capsicum"
   ],
   "description": "Beans stewed in tomato and palm oil.",
-  "description_bn": "টমেটো ও পাম তেলে বিনের ঝোল।"
+  "description_bn": "টমেটো ও পাম তেলে বিনের ঝোল।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-gombo-guinea",
@@ -6693,7 +6929,11 @@
    "dhonepata"
   ],
   "description": "A slippery okra stew with beef and tomato.",
-  "description_bn": "গরুর মাংস ও টমেটো দিয়ে ঢেঁড়সের ঝোল।"
+  "description_bn": "গরুর মাংস ও টমেটো দিয়ে ঢেঁড়সের ঝোল।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poulet-yassa-guinea",
@@ -6807,7 +7047,11 @@
    "gajor"
   ],
   "description": "Chicken marinated in lemon and onion with mustard — Guinea's version of yassa.",
-  "description_bn": "লেবু, পেঁয়াজ ও সরিষায় মাখানো মুরগি — গিনির নিজস্ব ইয়াসা।"
+  "description_bn": "লেবু, পেঁয়াজ ও সরিষায় মাখানো মুরগি — গিনির নিজস্ব ইয়াসা।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poisson-braise-guinea",
@@ -6834,13 +7078,13 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "তেলাপিয়া মাছ - 500 g",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
-   "লেবু - 1 lemon (50 g)",
+   "তেলাপিয়া মাছ - 500 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
+   "লেবু - 1 লেবু (50 গ্রাম)",
    "পাম তেল - ৩ টেবিল চামচ",
-   "রসুন - 2 teaspoons (10 g)",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
@@ -6909,7 +7153,11 @@
   ],
   "optional": [],
   "description": "Whole fish grilled over charcoal with onion and chilli, Conakry street food.",
-  "description_bn": "গোটা মাছ কয়লায় গ্রিল করা, পেঁয়াজ ও মরিচ দিয়ে — কোনাক্রির রাস্তার খাবার।"
+  "description_bn": "গোটা মাছ কয়লায় গ্রিল করা, পেঁয়াজ ও মরিচ দিয়ে — কোনাক্রির রাস্তার খাবার।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "attieke-guinea",
@@ -6937,16 +7185,16 @@
    "Water - 300 ml (as needed)"
   ],
   "ingredients_bn": [
-   "আত্তিয়েকে - 400 g",
-   "টুনা মাছ - 500 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
-   "লেবু - 1 lemon (50 g)",
+   "আত্তিয়েকে - 400 গ্রাম",
+   "টুনা মাছ - 500 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
+   "লেবু - 1 লেবু (50 গ্রাম)",
    "পাম তেল - ৩ টেবিল চামচ",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 300 ml (প্রয়োজনমতো)"
+   "পানি - 300 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Put the attiéké in a large bowl, sprinkle with 150 ml of cold water, and rub it between your hands so the grains are damp and loose. Cover and leave for 10 minutes.",
@@ -7013,7 +7261,11 @@
   ],
   "optional": [],
   "description": "Fermented cassava couscous served with grilled fish and spicy tomato sauce.",
-  "description_bn": "গাঁজনো কাসাভার কুসকুস, গ্রিল করা মাছ ও ঝাল টমেটোর সসের সঙ্গে।"
+  "description_bn": "গাঁজনো কাসাভার কুসকুস, গ্রিল করা মাছ ও ঝাল টমেটোর সসের সঙ্গে।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "to-gbanbouda-guinea",
@@ -7040,13 +7292,13 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "জোয়ারের আটা - 300 g",
-   "পানি - 600 ml (প্রয়োজনমতো)",
-   "ঢেঁড়স - 200 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "ধোঁয়ায় শুকানো মাছ - 250 g",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
+   "জোয়ারের আটা - 300 গ্রাম",
+   "পানি - 600 মিলি (প্রয়োজনমতো)",
+   "ঢেঁড়স - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "ধোঁয়ায় শুকানো মাছ - 250 গ্রাম",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
@@ -7115,7 +7367,11 @@
   ],
   "optional": [],
   "description": "Stiff millet dough with a thick okra sauce, a highland meal of Guinea.",
-  "description_bn": "শক্ত জোয়ারের মণ্ড, ঘন ঢেঁড়সের ঝোলের সঙ্গে — গিনির পার্বত্য অঞ্চলের খাবার।"
+  "description_bn": "শক্ত জোয়ারের মণ্ড, ঘন ঢেঁড়সের ঝোলের সঙ্গে — গিনির পার্বত্য অঞ্চলের খাবার।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mafe-guinea",
@@ -7143,16 +7399,16 @@
    "Water - 600 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g",
-   "চিনা বাদাম - 150 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "মিষ্টি আলু - 300 g",
-   "কাসাভা - 300 g",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
+   "মুরগি - 500 গ্রাম",
+   "চিনা বাদাম - 150 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "মিষ্টি আলু - 300 গ্রাম",
+   "কাসাভা - 300 গ্রাম",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 600 ml (প্রয়োজনমতো)"
+   "পানি - 600 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the chicken into even pieces, rinse and pat dry, and rub with salt. Wash your hands well after touching raw chicken.",
@@ -7219,7 +7475,11 @@
   ],
   "optional": [],
   "description": "Peanut stew with chicken and root vegetables, served over rice.",
-  "description_bn": "বাদামের ঝোলে মুরগি ও মূল সবজি, ভাতের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "বাদামের ঝোলে মুরগি ও মূল সবজি, ভাতের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fouti-guinea",
@@ -7247,16 +7507,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ফোনিও - 400 g",
-   "ঢেঁড়স - 200 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
+   "ফোনিও - 400 গ্রাম",
+   "ঢেঁড়স - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
    "পাম তেল - ৩ টেবিল চামচ",
-   "ধোঁয়ায় শুকানো মাছ - 250 g",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
+   "ধোঁয়ায় শুকানো মাছ - 250 গ্রাম",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the fonio 3 times in cold water until the water runs clear, then drain. Fonio grains are very tiny, so use a fine strainer while washing or the grains will float away.",
@@ -7323,7 +7583,11 @@
   ],
   "optional": [],
   "description": "Fonio grain served with a slippery okra sauce, a Fouta Djallon staple.",
-  "description_bn": "ফোনিও শস্য পিচ্ছিল ঢেঁড়সের ঝোলের সঙ্গে, ফুতা জালনের প্রধান খাবার।"
+  "description_bn": "ফোনিও শস্য পিচ্ছিল ঢেঁড়সের ঝোলের সঙ্গে, ফুতা জালনের প্রধান খাবার।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "latchiri-guinea",
@@ -7348,12 +7612,12 @@
    "Salt - a pinch (or to taste)"
   ],
   "ingredients_bn": [
-   "ভুট্টার গুঁড়া - 300 g",
-   "পানি - 500 ml (প্রয়োজনমতো)",
-   "দুধ - 200 ml",
-   "দই - 200 g",
-   "ব্রাউন সুগার - 30 g",
-   "লেবু - 1 lemon (50 g)",
+   "ভুট্টার গুঁড়া - 300 গ্রাম",
+   "পানি - 500 মিলি (প্রয়োজনমতো)",
+   "দুধ - 200 মিলি",
+   "দই - 200 গ্রাম",
+   "ব্রাউন সুগার - 30 গ্রাম",
+   "লেবু - 1 লেবু (50 গ্রাম)",
    "লবণ - এক চিমটি (স্বাদমতো)"
   ],
   "steps_en": [
@@ -7420,7 +7684,11 @@
   ],
   "optional": [],
   "description": "Steamed corn couscous eaten with curdled milk, served at Fulani weddings and baptisms.",
-  "description_bn": "ভাপে রান্না করা ভুট্টার কুসকুস, জমাট দুধের সঙ্গে খাওয়া হয় — ফুলানি বিয়ে ও নামকরণ অনুষ্ঠানে।"
+  "description_bn": "ভাপে রান্না করা ভুট্টার কুসকুস, জমাট দুধের সঙ্গে খাওয়া হয় — ফুলানি বিয়ে ও নামকরণ অনুষ্ঠানে।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kansiye-guinea",
@@ -7448,16 +7716,16 @@
    "Water - 600 ml (as needed)"
   ],
   "ingredients_bn": [
-   "গরুর মাংস - 500 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "থাইম - 1/2 teaspoon (2 g)",
-   "চিনা বাদাম - 150 g",
-   "টমেটো - 200 g",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
+   "গরুর মাংস - 500 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "থাইম - 1/2 চা চামচ (2 গ্রাম)",
+   "চিনা বাদাম - 150 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 600 ml (প্রয়োজনমতো)"
+   "পানি - 600 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the beef into even cubes about 4 cm across, trimming away tough sinew. Rinse briefly in cold water, pat dry, and rub with salt.",
@@ -7524,7 +7792,11 @@
   ],
   "optional": [],
   "description": "Beef stew with peanut butter, onion and tomato sauce, a Guinean classic.",
-  "description_bn": "বাদামের মাখন, পেঁয়াজ ও টমেটোর সসে গরুর মাংসের ঝোল, গিনির ক্লাসিক খাবার।"
+  "description_bn": "বাদামের মাখন, পেঁয়াজ ও টমেটোর সসে গরুর মাংসের ঝোল, গিনির ক্লাসিক খাবার।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yetisse-guinea",
@@ -7552,16 +7824,16 @@
    "Water - 300 ml (as needed)"
   ],
   "ingredients_bn": [
-   "টুনা মাছ - 500 g",
-   "বেগুন - 300 g",
-   "গাজর - 200 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "টমেটো - 200 g",
-   "ঢেঁড়স - 200 g",
+   "টুনা মাছ - 500 গ্রাম",
+   "বেগুন - 300 গ্রাম",
+   "গাজর - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "টমেটো - 200 গ্রাম",
+   "ঢেঁড়স - 200 গ্রাম",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 300 ml (প্রয়োজনমতো)"
+   "পানি - 300 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash the tuna and pat dry, cut it into large chunks, and rub with salt. Wash your hands well after touching raw fish.",
@@ -7628,7 +7900,11 @@
   ],
   "optional": [],
   "description": "Fish stew with tuna or tilapia, eggplant, carrots and okra in a tomato sauce.",
-  "description_bn": "টুনা বা তেলাপিয়া মাছের ঝোল, বেগুন, গাজর ও ঢেঁড়স টমেটোর সসে।"
+  "description_bn": "টুনা বা তেলাপিয়া মাছের ঝোল, বেগুন, গাজর ও ঢেঁড়স টমেটোর সসে।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ketoun-guinea",
@@ -7656,16 +7932,16 @@
    "Water - 400 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মিষ্টি আলু - 300 g",
-   "কোকোইয়াম - 300 g",
-   "প্লান্টেন - 300 g",
-   "কাসাভা - 300 g",
+   "মিষ্টি আলু - 300 গ্রাম",
+   "কোকোইয়াম - 300 গ্রাম",
+   "প্লান্টেন - 300 গ্রাম",
+   "কাসাভা - 300 গ্রাম",
    "পাম তেল - ৩ টেবিল চামচ",
-   "ধোঁয়ায় শুকানো মাছ - 250 g",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
+   "ধোঁয়ায় শুকানো মাছ - 250 গ্রাম",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 400 ml (প্রয়োজনমতো)"
+   "পানি - 400 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Peel the sweet potato, cocoyam and cassava and cut them into large chunks. Peel the plantain and cut it into thick rounds. Rinse all the pieces in cold water and drain.",
@@ -7732,7 +8008,11 @@
   ],
   "optional": [],
   "description": "Tuber stew of sweet potato, taro, plantain and cassava with smoked fish and chilli.",
-  "description_bn": "মিষ্টি আলু, কচু, কলা ও কাসাভার ঝোল, ধোঁয়াটে মাছ ও মরিচ দিয়ে।"
+  "description_bn": "মিষ্টি আলু, কচু, কলা ও কাসাভার ঝোল, ধোঁয়াটে মাছ ও মরিচ দিয়ে।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lafidi-guinea",
@@ -7760,16 +8040,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "লম্বা দানার সাদা চাল - 300 g",
-   "ঢেঁড়স - 200 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "ধোঁয়ায় শুকানো মাছ - 250 g",
+   "লম্বা দানার সাদা চাল - 300 গ্রাম",
+   "ঢেঁড়স - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "ধোঁয়ায় শুকানো মাছ - 250 গ্রাম",
    "পাম তেল - ৩ টেবিল চামচ",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the rice 3 to 4 times in cold water and drain. Wash the okra and slice it into rounds, chop the onions and tomatoes, slit the chillies, and flake the smoked fish, picking out any bones.",
@@ -7836,7 +8116,11 @@
   ],
   "optional": [],
   "description": "Rice cooked with okra and smoked fish from the Fouta Djallon highlands.",
-  "description_bn": "ফুতা জালন পার্বত্য অঞ্চলের ঢেঁড়স ও ধোঁয়াটে মাছ দিয়ে রান্না করা ভাত।"
+  "description_bn": "ফুতা জালন পার্বত্য অঞ্চলের ঢেঁড়স ও ধোঁয়াটে মাছ দিয়ে রান্না করা ভাত।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "riz-gras-guinea",
@@ -7864,16 +8148,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "লম্বা দানার সাদা চাল - 300 g",
-   "টমেটো - 300 g",
-   "পেঁয়াজ - 200 g",
-   "গরুর মাংস - 400 g",
-   "গাজর - 200 g",
-   "বাঁধাকপি - 300 g",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
+   "লম্বা দানার সাদা চাল - 300 গ্রাম",
+   "টমেটো - 300 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "গরুর মাংস - 400 গ্রাম",
+   "গাজর - 200 গ্রাম",
+   "বাঁধাকপি - 300 গ্রাম",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the beef into even cubes, rinse and pat dry, and rub with salt. Wash your hands well after touching raw meat.",
@@ -7940,7 +8224,11 @@
   ],
   "optional": [],
   "description": "One-pot rice cooked in a seasoned tomato and meat broth, the Guinean jollof.",
-  "description_bn": "মসলাদার টমেটো ও মাংসের ঝোলে রান্না করা এক পাত্রের ভাত, গিনির জোলফ।"
+  "description_bn": "মসলাদার টমেটো ও মাংসের ঝোলে রান্না করা এক পাত্রের ভাত, গিনির জোলফ।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "konkoe",
@@ -8047,7 +8335,11 @@
    "dhonepata"
   ],
   "description": "Smoked fish stewed with tomato, okra and palm oil, served with rice.",
-  "description_bn": "টমেটো, ঢেঁড়স ও পাম তেলে রান্না করা ধোঁয়া দেওয়া মাছ, ভাতের সাথে খাওয়া হয়।"
+  "description_bn": "টমেটো, ঢেঁড়স ও পাম তেলে রান্না করা ধোঁয়া দেওয়া মাছ, ভাতের সাথে খাওয়া হয়।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fonio-guinea",
@@ -8161,7 +8453,11 @@
    "scotch-bonnet"
   ],
   "description": "Guinea's ancient fonio grain with a rich okra and beef sauce.",
-  "description_bn": "গিনির প্রাচীন ফোনিও শস্য সমৃদ্ধ ঢেঁড়স ও গরুর মাংসের সস দিয়ে।"
+  "description_bn": "গিনির প্রাচীন ফোনিও শস্য সমৃদ্ধ ঢেঁড়স ও গরুর মাংসের সস দিয়ে।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-feuille",
@@ -8274,7 +8570,11 @@
    "okra"
   ],
   "description": "Guinea's cassava-leaf sauce with groundnuts and chicken, eaten with rice.",
-  "description_bn": "গিনির কাসাভা পাতার সস চিনাবাদাম ও মুরগি দিয়ে, ভাতের সাথে খাওয়া হয়।"
+  "description_bn": "গিনির কাসাভা পাতার সস চিনাবাদাম ও মুরগি দিয়ে, ভাতের সাথে খাওয়া হয়।",
+  "cuisines": [
+   "Guinea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mafe-legumes-guinea",
@@ -8312,17 +8612,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Peanuts (China Badam), Tomato, Onion, Cabbage and Carrot — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato, Onion, Cabbage and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Peanuts (China Badam), Tomato, Cabbage and Carrot and stir to mix everything together.",
+   "Add Peanuts, Tomato, Cabbage and Carrot and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিনা বাদাম, টমেটো, পেঁয়াজ, বাঁধাকপি ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো, পেঁয়াজ, বাঁধাকপি ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "চিনা বাদাম, টমেটো, বাঁধাকপি ও গাজর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -8334,7 +8634,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 342.3,
    "protein": 14.2,
@@ -8377,7 +8677,10 @@
   "description": "Mafé de Légumes — Guinean groundnut stew with cabbage, carrot and tomato.",
   "description_bn": "মাফে দে লেগুম — বাঁধাকপি, গাজর ও টমেটো দিয়ে রান্না গিনির বাদামের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "mafe-crevettes-guinea",
@@ -8415,17 +8718,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Prawn, Peanuts (China Badam), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Prawn, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Prawn, Peanuts (China Badam) and Tomato and stir to mix everything together.",
+   "Add Prawn, Peanuts and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিংড়ি, চিনা বাদাম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "চিংড়ি, চিনা বাদাম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -8437,7 +8740,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 544.9,
    "protein": 47.3,
@@ -8480,7 +8783,10 @@
   "description": "Mafé de Crevettes — Guinean prawns in a groundnut sauce with tomato.",
   "description_bn": "মাফে দে ক্রেভেত — টমেটো দিয়ে বাদামের ঝোলে রান্না গিনির চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "yassa-crevettes-guinea",
@@ -8518,17 +8824,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Prawn, Onion, Lemon and Mustard (Prepared) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Prawn, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Canola Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and Green Chilli and stir until fragrant.",
-   "Add Prawn, Lemon and Mustard (Prepared) and stir to mix everything together.",
+   "Add Prawn, Lemon and Mustard and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves and Capsicum near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিংড়ি, পেঁয়াজ, লেবু ও সরষে সস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্যানোলা তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "চিংড়ি, লেবু ও সরষে সস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -8540,7 +8846,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 383.5,
    "protein": 40.0,
@@ -8583,7 +8889,10 @@
   "description": "Yassa Crevettes — Guinean prawns in a lemon, onion and mustard sauce.",
   "description_bn": "ইয়াসা ক্রেভেত — লেবু, পেঁয়াজ ও সরিষার ঝোলে রান্না গিনির চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "riz-au-canard-guinea",
@@ -8643,7 +8952,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1226.3,
    "protein": 54.4,
@@ -8686,7 +8995,10 @@
   "description": "Riz au Canard — Guinean rice cooked with duck in a tomato sauce.",
   "description_bn": "রি ও কানার — টমেটোর ঝোলে হাঁসের মাংস দিয়ে রান্না গিনির ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "riz-aux-crevettes-guinea",
@@ -8746,7 +9058,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1104.8,
    "protein": 53.8,
@@ -8789,7 +9101,10 @@
   "description": "Riz aux Crevettes — Guinean rice cooked with prawns in a tomato sauce.",
   "description_bn": "রি ও ক্রেভেত — টমেটোর ঝোলে চিংড়ি দিয়ে রান্না গিনির ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "sauce-feuille-crevettes-guinea",
@@ -8849,7 +9164,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 411.8,
    "protein": 45.6,
@@ -8892,7 +9207,10 @@
   "description": "Sauce Feuille de Crevettes — Guinean cassava-leaf stew with prawns.",
   "description_bn": "সস ফইয় দে ক্রেভেত — চিংড়ি দিয়ে রান্না গিনির কাসাভা পাতার ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "sauce-gombo-crevettes-guinea",
@@ -8952,7 +9270,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 424.3,
    "protein": 42.5,
@@ -8980,7 +9298,7 @@
   "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
-   "dherosh",
+   "okra",
    "chingri",
    "tomato",
    "piyaj",
@@ -8995,7 +9313,10 @@
   "description": "Sauce Gombo de Crevettes — Guinean okra stew with prawns and palm oil.",
   "description_bn": "সস গোম্বো দে ক্রেভেত — চিংড়ি ও পাম তেল দিয়ে রান্না গিনির ঢেঁড়সের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "fonio-crevettes-guinea",
@@ -9033,7 +9354,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Fonio, Prawn, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Prawn, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
    "Add Fonio, Prawn and Tomato and stir to mix everything together.",
@@ -9043,7 +9364,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ফোনিও, চিংড়ি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ফোনিও, চিংড়ি ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9055,7 +9376,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1094.8,
    "protein": 53.6,
@@ -9098,7 +9419,10 @@
   "description": "Fonio aux Crevettes — Guinean fonio grain cooked with prawns and tomato.",
   "description_bn": "ফোনিও ও ক্রেভেত — চিংড়ি ও টমেটো দিয়ে রান্না গিনির ফোনিও শস্য।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "lafidi-crevettes-guinea",
@@ -9136,7 +9460,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Prawn, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Prawn, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
    "Add Cornmeal, Prawn and Tomato and stir to mix everything together.",
@@ -9146,7 +9470,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, চিংড়ি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভুট্টার গুঁড়া, চিংড়ি ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9158,7 +9482,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 736.8,
    "protein": 47.7,
@@ -9201,7 +9525,10 @@
   "description": "Lafidi de Crevettes — Guinean cornmeal dish with prawns and tomato.",
   "description_bn": "লাফিদি দে ক্রেভেত — চিংড়ি ও টমেটো দিয়ে রান্না গিনির ভুট্টার আটার পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "to-poulet-guinea",
@@ -9239,7 +9566,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Chicken, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
    "Add Cornmeal, Chicken and Tomato and stir to mix everything together.",
@@ -9249,7 +9576,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, মুরগি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভুট্টার গুঁড়া, মুরগি ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9261,7 +9588,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 918.3,
    "protein": 73.7,
@@ -9304,7 +9631,10 @@
   "description": "Tô au Poulet — Guinean cornmeal porridge with chicken stew.",
   "description_bn": "তো ও পুলে — মুরগির ঝোল দিয়ে পরিবেশিত গিনির ভুট্টার আটার পায়েস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "mafe-crabe-guinea",
@@ -9342,17 +9672,17 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Peanuts (China Badam), Crab, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Crab, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Peanuts (China Badam), Crab, Tomato and Capsicum and stir to mix everything together.",
+   "Add Peanuts, Crab, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lime, Coriander Leaves and Green Chilli near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিনা বাদাম, কাঁকড়া, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাঁকড়া, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "চিনা বাদাম, কাঁকড়া, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9364,7 +9694,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 468.3,
    "protein": 48.7,
@@ -9407,7 +9737,10 @@
   "description": "Crab in a rich groundnut stew with tomato and pepper.",
   "description_bn": "টমেটো ও মরিচের সঙ্গে ঘন বাদামের ঝোলে কাঁকড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "sauce-feuille-crabe-guinea",
@@ -9465,7 +9798,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 422.8,
    "protein": 45.3,
@@ -9507,7 +9840,10 @@
   "description": "Cassava leaf sauce with crab, tomato and palm oil.",
   "description_bn": "কাঁকড়া, টমেটো ও পাম তেলে কাসাভা পাতার সস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "sauce-gombo-crabe-guinea",
@@ -9565,7 +9901,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 431.0,
    "protein": 41.5,
@@ -9607,7 +9943,10 @@
   "description": "Okra sauce with crab, tomato and palm oil.",
   "description_bn": "কাঁকড়া, টমেটো ও পাম তেলে ঢেঁড়সের সস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "yassa-crabe-guinea",
@@ -9650,7 +9989,7 @@
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Crab, Lime, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Coriander Leaves, Mustard (Prepared) and Green Chilli near the end so they stay fresh.",
+   "Stir in Coriander Leaves, Mustard and Green Chilli near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
@@ -9667,7 +10006,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 304.8,
    "protein": 41.3,
@@ -9710,7 +10049,10 @@
   "description": "Crab braised with onion, lime and tomato, yassa style.",
   "description_bn": "পেঁয়াজ, লেবু ও টমেটোর সঙ্গে ইয়াসা ধাঁচে রান্না করা কাঁকড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "fonio-crabe-guinea",
@@ -9748,7 +10090,7 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Fonio, Crab, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Crab, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Fonio, Crab, Tomato and Capsicum and stir to mix everything together.",
@@ -9758,7 +10100,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ফোনিও, কাঁকড়া, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাঁকড়া, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ফোনিও, কাঁকড়া, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9770,7 +10112,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1018.2,
    "protein": 55.0,
@@ -9813,7 +10155,10 @@
   "description": "Fonio grain with crab, tomato and pepper.",
   "description_bn": "কাঁকড়া, টমেটো ও মরিচের সঙ্গে ফোনিও শস্য।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "lafidi-crabe-guinea",
@@ -9873,7 +10218,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1065.2,
    "protein": 55.9,
@@ -9916,7 +10261,10 @@
   "description": "Rice with crab stew, tomato and peppers, a Guinean lafidi.",
   "description_bn": "কাঁকড়ার ঝোল, টমেটো ও মরিচের সঙ্গে ভাত, গিনির লাফিদি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "riz-au-crabe-guinea",
@@ -9976,7 +10324,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1065.2,
    "protein": 55.9,
@@ -10019,7 +10367,10 @@
   "description": "Rice cooked with crab, tomato and peppers.",
   "description_bn": "কাঁকড়া, টমেটো ও মরিচের সঙ্গে রান্না করা ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "to-poisson-guinea",
@@ -10057,17 +10408,17 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Millet (Proso Millet), Tilapia Fish, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tilapia Fish, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Millet (Proso Millet), Tilapia Fish, Tomato and Capsicum and stir to mix everything together.",
+   "Add Millet, Tilapia Fish, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves, Lime and Green Chilli near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মিলেট (চিনা), তেলাপিয়া মাছ, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "তেলাপিয়া মাছ, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মিলেট (চিনা), তেলাপিয়া মাছ, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10079,7 +10430,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 949.2,
    "protein": 73.2,
@@ -10122,7 +10473,10 @@
   "description": "Millet porridge with fish, tomato and pepper.",
   "description_bn": "মাছ, টমেটো ও মরিচের সঙ্গে মিলেটের জাউ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "sauce-pistache-crabe-guinea",
@@ -10158,7 +10512,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Egusi Seeds, Crab, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Crab, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Egusi Seeds, Crab and Tomato and stir to mix everything together.",
@@ -10168,7 +10522,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "এগুসি বীজ, কাঁকড়া, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাঁকড়া, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "এগুসি বীজ, কাঁকড়া ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10180,7 +10534,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 552.9,
    "protein": 47.7,
@@ -10222,7 +10576,10 @@
   "description": "Crab in a thick pistache seed sauce with tomato.",
   "description_bn": "টমেটোর সঙ্গে ঘন পিস্তাচ বীজের সসে কাঁকড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "sauce-graine-crabe-guinea",
@@ -10280,7 +10637,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 626.2,
    "protein": 43.2,
@@ -10322,7 +10679,10 @@
   "description": "Crab in a palm nut sauce with tomato and okra.",
   "description_bn": "টমেটো ও ঢেঁড়সের সঙ্গে পাম বাদামের সসে কাঁকড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "mafe-thon-guinea",
@@ -10356,17 +10716,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Peanuts (China Badam), Tuna, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tuna, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Peanuts (China Badam), Tuna, Tomato and Capsicum and stir to mix everything together.",
+   "Add Peanuts, Tuna, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিনা বাদাম, টুনা মাছ, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টুনা মাছ, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "চিনা বাদাম, টুনা মাছ, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10378,7 +10738,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 563.3,
    "protein": 58.5,
@@ -10419,7 +10779,10 @@
   "description": "Tuna in groundnut stew with tomato and peppers.",
   "description_bn": "টমেটো ও মরিচ দিয়ে বাদামের তরকারিতে টুনা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "yassa-thon-guinea",
@@ -10475,7 +10838,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 397.8,
    "protein": 50.9,
@@ -10516,7 +10879,10 @@
   "description": "Tuna yassa with onion, lemon and peppers.",
   "description_bn": "পেঁয়াজ, লেবু ও মরিচ দিয়ে টুনা মাছের ইয়াসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "sauce-feuille-thon-guinea",
@@ -10572,7 +10938,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 560.5,
    "protein": 56.6,
@@ -10613,7 +10979,10 @@
   "description": "Cassava leaves cooked with tuna in palm oil.",
   "description_bn": "তালের তেলে টুনা মাছ দিয়ে রান্না করা কাসাভা পাতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "sauce-gombo-thon-guinea",
@@ -10669,7 +11038,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 556.5,
    "protein": 52.5,
@@ -10710,7 +11079,10 @@
   "description": "Okra stewed with tuna, tomato and onion.",
   "description_bn": "টমেটো ও পেঁয়াজ দিয়ে টুনা মাছের সঙ্গে রান্না করা ঢেঁড়স।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "fonio-thon-guinea",
@@ -10744,17 +11116,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Millet (Proso Millet), Tuna, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tuna, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Millet (Proso Millet), Tuna, Tomato and Capsicum and stir to mix everything together.",
+   "Add Millet, Tuna, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মিলেট (চিনা), টুনা মাছ, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টুনা মাছ, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মিলেট (চিনা), টুনা মাছ, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10766,7 +11138,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 960.2,
    "protein": 67.3,
@@ -10807,7 +11179,10 @@
   "description": "Fonio grain with tuna, tomato and peppers.",
   "description_bn": "টমেটো ও মরিচ দিয়ে টুনা মাছের ফোনিও।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "lafidi-thon-guinea",
@@ -10841,10 +11216,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Tuna, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Tuna, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Basmati Rice (General), Tuna, Tomato and Capsicum and stir to mix everything together.",
+   "Add Basmati Rice, Tuna, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves near the end so it stays fresh.",
    "Give it one last gentle stir.",
@@ -10863,7 +11238,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1113.2,
    "protein": 64.8,
@@ -10904,7 +11279,10 @@
   "description": "Rice with tuna, tomato and peppers.",
   "description_bn": "টমেটো ও মরিচ দিয়ে টুনা মাছের ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "riz-au-thon-guinea",
@@ -10938,10 +11316,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Tuna, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Tuna, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Basmati Rice (General), Tuna, Tomato and Capsicum and stir to mix everything together.",
+   "Add Basmati Rice, Tuna, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves near the end so it stays fresh.",
    "Give it one last gentle stir.",
@@ -10960,7 +11338,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1113.2,
    "protein": 64.8,
@@ -11001,7 +11379,10 @@
   "description": "Rice cooked with tuna and tomato.",
   "description_bn": "টমেটো দিয়ে টুনা মাছের ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "to-thon-guinea",
@@ -11035,7 +11416,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Corn Flour, Tuna, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tuna, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Corn Flour, Tuna, Tomato and Capsicum and stir to mix everything together.",
@@ -11045,7 +11426,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কর্ন ফ্লাওয়ার, টুনা মাছ, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টুনা মাছ, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "কর্ন ফ্লাওয়ার, টুনা মাছ, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11057,7 +11438,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 754.2,
    "protein": 57.7,
@@ -11098,7 +11479,10 @@
   "description": "Millet tô with tuna and tomato.",
   "description_bn": "টমেটো দিয়ে টুনা মাছের তো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "sauce-pistache-thon-guinea",
@@ -11132,17 +11516,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Peanuts (China Badam), Tuna, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tuna, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Peanuts (China Badam), Tuna, Tomato and Capsicum and stir to mix everything together.",
+   "Add Peanuts, Tuna, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিনা বাদাম, টুনা মাছ, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টুনা মাছ, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "চিনা বাদাম, টুনা মাছ, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11154,7 +11538,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 563.3,
    "protein": 58.5,
@@ -11195,7 +11579,10 @@
   "description": "Tuna in groundnut pistache sauce.",
   "description_bn": "বাদামের পিস্তাশ সসে টুনা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "poulet-braise-guinea",
@@ -11251,7 +11638,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 614.3,
    "protein": 66.1,
@@ -11292,7 +11679,10 @@
   "description": "Grilled chicken with onion, peppers and lemon.",
   "description_bn": "পেঁয়াজ, মরিচ ও লেবু দিয়ে ভাজা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "brochettes-de-boeuf-guinea",
@@ -11332,17 +11722,17 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Beef Sirloin, Onion, Tomato, Lime and Mustard (Prepared) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Sirloin, Onion, Tomato and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic Powder and Dried Ginger Powder and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Beef Sirloin, Tomato, Lime and Mustard (Prepared) and stir to mix everything together.",
+   "Add Beef Sirloin, Tomato, Lime and Mustard and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Peanut Sauce (Satay Sauce) and Green Chilli near the end so they stay fresh.",
+   "Stir in Peanut Sauce and Green Chilli near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর সারলয়েন, পেঁয়াজ, টমেটো, কাগজি লেবু ও সরষে সস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর সারলয়েন, পেঁয়াজ, টমেটো ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ, রসুন গুঁড়া ও শুকনো আদা গুঁড়া দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর সারলয়েন, টমেটো, কাগজি লেবু ও সরষে সস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11354,7 +11744,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 406.4,
    "protein": 38.1,
@@ -11398,7 +11788,10 @@
   "description": "Chargrilled beef skewers marinated with onion, ginger and mustard, served with peanut sauce.",
   "description_bn": "পেঁয়াজ, আদা ও সরিষায় মেরিনেট করা গ্রিলড গরুর মাংসের শিক কাবাব, বাদামের সসের সঙ্গে পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "beignets-patate-douce-guinea",
@@ -11436,17 +11829,17 @@
    "শুকনো আদা গুঁড়া"
   ],
   "steps_en": [
-   "Wash and prepare Sweet Potato, Moida (Refined Flour), Sugar, Egg and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sweet Potato and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Oil in a large pot over medium heat.",
    "Add Nutmeg and stir until fragrant.",
-   "Add Sweet Potato, Moida (Refined Flour), Sugar, Egg and Baking Powder and stir to mix everything together.",
+   "Add Sweet Potato, Refined Flour, Sugar, Egg and Baking Powder and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean and Dried Ginger Powder near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মিষ্টি আলু, ময়দা, চিনি, ডিম ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মিষ্টি আলু ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেল তেল গরম করুন।",
    "জায়ফল দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মিষ্টি আলু, ময়দা, চিনি, ডিম ও বেকিং পাউডার দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11458,7 +11851,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1263.4,
    "protein": 36.3,
@@ -11501,7 +11894,10 @@
   "description": "Soft golden fritters of sweet potato, lightly sweetened and spiced with nutmeg.",
   "description_bn": "জায়ফলের মসলা দেওয়া হালকা মিষ্টি মিষ্টি আলুর নরম সোনালি বড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "akara-guinea",
@@ -11561,7 +11957,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 263.0,
    "protein": 3.2,
@@ -11604,7 +12000,10 @@
   "description": "Crisp bean fritters of black-eyed peas with onion, tomato and hot pepper.",
   "description_bn": "পেঁয়াজ, টমেটো ও ঝাল মরিচ দিয়ে তৈরি কালো চোখের মটরশুঁটির মচমচে বড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "riz-au-lait-guinea",
@@ -11640,7 +12039,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Get Jasmine Rice, Sugar and Vanilla Bean ready before you start.",
+   "Wash and prepare Jasmine Rice — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Coconut Milk in a large pot over medium heat.",
    "Add Nutmeg and stir until fragrant.",
    "Add Jasmine Rice, Sugar, Vanilla Bean, Milk and Coconut Milk and stir to mix everything together.",
@@ -11650,7 +12049,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "জেসমিন চাল, চিনি ও ভ্যানিলা বিন প্রস্তুত রাখুন।",
+   "জেসমিন চাল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও নারকেলের দুধ গরম করুন।",
    "জায়ফল দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "জেসমিন চাল, চিনি, ভ্যানিলা বিন, দুধ ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11662,7 +12061,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1395.1,
    "protein": 23.7,
@@ -11704,7 +12103,10 @@
   "description": "Creamy rice pudding slowly cooked in sweetened milk with vanilla and nutmeg.",
   "description_bn": "ভ্যানিলা ও জায়ফল দিয়ে মিষ্টি দুধে ধীরে রান্না করা ক্রিমি চালের পায়েস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "riz-aux-legumes-guinea",
@@ -11744,10 +12146,10 @@
    "রসুন গুঁড়া"
   ],
   "steps_en": [
-   "Wash and prepare Jasmine Rice, Cabbage, Eggplant (Brinjal), Tomato, Onion and Okra — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Jasmine Rice, Cabbage, Eggplant, Tomato, Onion and Okra — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Jasmine Rice, Cabbage, Eggplant (Brinjal), Tomato and Okra and stir to mix everything together.",
+   "Add Jasmine Rice, Cabbage, Eggplant, Tomato and Okra and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Garlic Powder near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -11766,7 +12168,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1106.5,
    "protein": 23.2,
@@ -11799,7 +12201,7 @@
    "eggplant",
    "tomato",
    "piyaj",
-   "dherosh",
+   "okra",
    "black-pepper",
    "coconut-oil"
   ],
@@ -11810,7 +12212,10 @@
   "description": "Steamed rice served with a colourful medley of cabbage, eggplant, okra and tomato.",
   "description_bn": "বাঁধাকপি, বেগুন, ঢেঁড়স ও টমেটোর রঙিন সবজির সঙ্গে পরিবেশিত ভাপা ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "jus-de-citron-guinea",
@@ -11842,17 +12247,17 @@
    "জবা (রোজেল)"
   ],
   "steps_en": [
-   "Wash and prepare Lemon, Sugar and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lemon and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Dried Ginger Powder and cook until soft and fragrant, stirring often, then add Mint and stir until fragrant.",
    "Add Lemon, Sugar and Lime and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Hibiscus (Roselle Calyces) near the end so it stays fresh.",
+   "Stir in Hibiscus near the end so it stays fresh.",
    "Sprinkle over Mint and squeeze over Lemon and Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "লেবু, চিনি ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লেবু ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "শুকনো আদা গুঁড়া দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর পুদিনা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "লেবু, চিনি ও কাগজি লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11864,7 +12269,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 86.8,
    "protein": 1.6,
@@ -11904,7 +12309,10 @@
   "description": "Bright refreshing lemon juice sweetened with sugar and scented with mint.",
   "description_bn": "চিনি দিয়ে মিষ্টি করা ও পুদিনার সুবাস দেওয়া সতেজ লেবুর শরবত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "beignets-de-manioc-guinea",
@@ -11942,17 +12350,17 @@
    "শুকনো আদা গুঁড়া"
   ],
   "steps_en": [
-   "Wash and prepare Cassava, Sugar, Egg, Moida (Refined Flour) and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cassava and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Oil in a large pot over medium heat.",
    "Add Nutmeg and stir until fragrant.",
-   "Add Cassava, Sugar, Egg, Moida (Refined Flour) and Baking Powder and stir to mix everything together.",
+   "Add Cassava, Sugar, Egg, Refined Flour and Baking Powder and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean and Dried Ginger Powder near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কাসাভা, চিনি, ডিম, ময়দা ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাসাভা ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেল তেল গরম করুন।",
    "জায়ফল দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কাসাভা, চিনি, ডিম, ময়দা ও বেকিং পাউডার দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11964,7 +12372,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1374.4,
    "protein": 36.0,
@@ -12007,7 +12415,10 @@
   "description": "Golden fried cassava fritters, crisp outside and soft inside, lightly sweetened.",
   "description_bn": "হালকা মিষ্টি সোনালি ভাজা কাসাভার বড়া, বাইরে মচমচে ও ভেতরে নরম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "chips-de-plantain-guinea",
@@ -12063,7 +12474,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 406.1,
    "protein": 3.7,
@@ -12104,7 +12515,10 @@
   "description": "Thin crisp fried plantain chips seasoned with garlic, pepper and lime.",
   "description_bn": "রসুন, গোলমরিচ ও লেবু দিয়ে স্বাদ দেওয়া পাতলা মচমচে ভাজা কলার চিপস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "igname-grillee-guinea",
@@ -12160,7 +12574,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 444.0,
    "protein": 5.3,
@@ -12202,7 +12616,10 @@
   "description": "Smoky grilled yam slices served with fresh tomato, onion and hot pepper.",
   "description_bn": "তাজা টমেটো, পেঁয়াজ ও ঝাল মরিচের সঙ্গে পরিবেশিত ধোঁয়াটে গ্রিল করা ইয়াম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "beignets-de-riz-guinea",
@@ -12240,17 +12657,17 @@
    "নারকেলের ফ্লেকস"
   ],
   "steps_en": [
-   "Wash and prepare Jasmine Rice, Moida (Refined Flour), Sugar, Egg and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Jasmine Rice and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Oil in a large pot over medium heat.",
    "Add Nutmeg and stir until fragrant.",
-   "Add Jasmine Rice, Moida (Refined Flour), Sugar, Egg and Baking Powder and stir to mix everything together.",
+   "Add Jasmine Rice, Refined Flour, Sugar, Egg and Baking Powder and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean and Coconut Flakes near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "জেসমিন চাল, ময়দা, চিনি, ডিম ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "জেসমিন চাল ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেল তেল গরম করুন।",
    "জায়ফল দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "জেসমিন চাল, ময়দা, চিনি, ডিম ও বেকিং পাউডার দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12262,7 +12679,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 2153.7,
    "protein": 51.2,
@@ -12305,7 +12722,10 @@
   "description": "Sweet golden rice fritters, crisp outside and fluffy inside, scented with nutmeg.",
   "description_bn": "জায়ফলের সুবাস দেওয়া মিষ্টি সোনালি চালের বড়া, বাইরে মচমচে ও ভেতরে ফুলকো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "mafe-mouton-guinea",
@@ -12341,17 +12761,17 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Mutton (Adult Sheep), Peanuts (China Badam), Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mutton, Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Mutton (Adult Sheep), Peanuts (China Badam), Tomato and Capsicum and stir to mix everything together.",
+   "Add Mutton, Peanuts, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বয়স্ক ভেড়ার মাংস, চিনা বাদাম, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বয়স্ক ভেড়ার মাংস, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "বয়স্ক ভেড়ার মাংস, চিনা বাদাম, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12363,7 +12783,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 658.0,
    "protein": 37.8,
@@ -12405,7 +12825,10 @@
   "description": "Mutton in rich groundnut mafé sauce with tomato and pepper.",
   "description_bn": "টমেটো ও মরিচ দিয়ে সমৃদ্ধ বাদামের মাফে সসে রান্না ভেড়ার মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "yassa-mouton-guinea",
@@ -12441,17 +12864,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Mutton (Adult Sheep), Spanish Yellow Onion, Lime and Mustard (Prepared) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mutton, Spanish Yellow Onion and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and cook until soft and fragrant, stirring often, then add Green Chilli and Black Pepper and stir until fragrant.",
-   "Add Mutton (Adult Sheep), Lime and Mustard (Prepared) and stir to mix everything together.",
+   "Add Mutton, Lime and Mustard and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Carrot and Parsley near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বয়স্ক ভেড়ার মাংস, স্প্যানিশ হলুদ পেঁয়াজ, কাগজি লেবু ও সরষে সস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বয়স্ক ভেড়ার মাংস, স্প্যানিশ হলুদ পেঁয়াজ ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বয়স্ক ভেড়ার মাংস, কাগজি লেবু ও সরষে সস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12463,7 +12886,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 481.2,
    "protein": 28.9,
@@ -12505,7 +12928,10 @@
   "description": "Mutton yassa marinated in onion, lime and mustard.",
   "description_bn": "পেঁয়াজ, লেবু ও সরষেতে মাখানো ভেড়ার মাংসের ইয়াসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "sauce-feuille-mouton-guinea",
@@ -12541,10 +12967,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Cassava Leaves, Mutton (Adult Sheep), Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cassava Leaves, Mutton, Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Cassava Leaves, Mutton (Adult Sheep) and Tomato and stir to mix everything together.",
+   "Add Cassava Leaves, Mutton and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12563,7 +12989,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 627.5,
    "protein": 34.7,
@@ -12605,7 +13031,10 @@
   "description": "Cassava leaves pounded with mutton in palm oil.",
   "description_bn": "পাম তেলে ভেড়ার মাংসের সঙ্গে বাটা কাসাভা পাতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "sauce-gombo-mouton-guinea",
@@ -12641,10 +13070,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Okra, Mutton (Adult Sheep), Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Okra, Mutton, Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Okra, Mutton (Adult Sheep) and Tomato and stir to mix everything together.",
+   "Add Okra, Mutton and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12663,7 +13092,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 623.5,
    "protein": 30.6,
@@ -12705,7 +13134,10 @@
   "description": "Okra stew with mutton, tomato and palm oil.",
   "description_bn": "ভেড়ার মাংস, টমেটো ও পাম তেল দিয়ে তৈরি ঢেঁড়সের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "sauce-pistache-digaag-guinea",
@@ -12741,17 +13173,17 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Peanuts (China Badam), Chicken, Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Peanuts (China Badam), Chicken, Tomato and Capsicum and stir to mix everything together.",
+   "Add Peanuts, Chicken, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিনা বাদাম, মুরগি, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "চিনা বাদাম, মুরগি, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12763,7 +13195,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 622.0,
    "protein": 74.3,
@@ -12805,7 +13237,10 @@
   "description": "Chicken in rich groundnut pistache sauce with tomato and pepper.",
   "description_bn": "টমেটো ও মরিচ দিয়ে সমৃদ্ধ বাদামের পিস্তাশ সসে রান্না মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "sauce-graine-digaag-guinea",
@@ -12863,7 +13298,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 947.5,
    "protein": 68.6,
@@ -12905,7 +13340,10 @@
   "description": "Chicken in palm nut graine sauce with tomato and chilli.",
   "description_bn": "টমেটো ও মরিচ দিয়ে পাম বাদামের গ্রেন সসে রান্না মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "fonio-mouton-guinea",
@@ -12941,17 +13379,17 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Fonio, Mutton (Adult Sheep), Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mutton, Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Fonio, Mutton (Adult Sheep), Tomato and Capsicum and stir to mix everything together.",
+   "Add Fonio, Mutton, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ফোনিও, বয়স্ক ভেড়ার মাংস, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বয়স্ক ভেড়ার মাংস, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ফোনিও, বয়স্ক ভেড়ার মাংস, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12963,7 +13401,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1207.9,
    "protein": 44.0,
@@ -13005,7 +13443,10 @@
   "description": "Fonio grain with mutton, tomato and sweet pepper.",
   "description_bn": "ভেড়ার মাংস, টমেটো ও মিষ্টি মরিচ দিয়ে তৈরি ফোনিও শস্য।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "lafidi-yapp-guinea",
@@ -13063,7 +13504,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1351.9,
    "protein": 70.7,
@@ -13105,7 +13546,10 @@
   "description": "Rice with beef, tomato and sweet pepper.",
   "description_bn": "গরুর মাংস, টমেটো ও মিষ্টি মরিচ দিয়ে রান্না ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "riz-au-mouton-guinea",
@@ -13141,10 +13585,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Long-Grain White Rice, Mutton (Adult Sheep), Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Long-Grain White Rice, Mutton, Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Long-Grain White Rice, Mutton (Adult Sheep), Tomato and Capsicum and stir to mix everything together.",
+   "Add Long-Grain White Rice, Mutton, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -13163,7 +13607,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1217.9,
    "protein": 44.2,
@@ -13205,7 +13649,10 @@
   "description": "Rice with mutton, tomato and sweet pepper.",
   "description_bn": "ভেড়ার মাংস, টমেটো ও মিষ্টি মরিচ দিয়ে রান্না ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "to-boeuf-guinea",
@@ -13241,7 +13688,7 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Beef, Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Cornmeal, Beef, Tomato and Capsicum and stir to mix everything together.",
@@ -13251,7 +13698,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, গরুর মাংস, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ভুট্টার গুঁড়া, গরুর মাংস, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13263,7 +13710,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 983.9,
    "protein": 64.6,
@@ -13305,7 +13752,10 @@
   "description": "Cornmeal tô with beef, tomato and sweet pepper.",
   "description_bn": "গরুর মাংস, টমেটো ও মিষ্টি মরিচ দিয়ে তৈরি ভুট্টার তো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "to-mouton-guinea",
@@ -13341,17 +13791,17 @@
    "স্কচ বনেট"
   ],
   "steps_en": [
-   "Wash and prepare Millet (Proso Millet), Mutton (Adult Sheep), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mutton, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Lobon Mota (Coarse Salt) and stir until fragrant.",
-   "Add Millet (Proso Millet), Mutton (Adult Sheep) and Tomato and stir to mix everything together.",
+   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coarse Salt and stir until fragrant.",
+   "Add Millet, Mutton and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Okra and Scotch Bonnet near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মিলেট (চিনা), বয়স্ক ভেড়ার মাংস, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বয়স্ক ভেড়ার মাংস, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর মোটা লবণ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মিলেট (চিনা), বয়স্ক ভেড়ার মাংস ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13363,7 +13813,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1057.4,
    "protein": 47.6,
@@ -13399,13 +13849,16 @@
    "lobon-mota"
   ],
   "optional": [
-   "dherosh",
+   "okra",
    "scotch-bonnet"
   ],
   "description": "Steamed millet paste served with a rich mutton and tomato sauce, a Guinean staple meal.",
   "description_bn": "বাজরার আটা দিয়ে তৈরি তো মাটন ও টমেটোর ঝোলের সঙ্গে খাওয়া হয়, গিনির প্রধান খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "fonio-poulet-guinea",
@@ -13443,7 +13896,7 @@
    "স্কচ বনেট"
   ],
   "steps_en": [
-   "Wash and prepare Fonio, Chicken, Tomato, Onion, Capsicum and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Fonio, Chicken, Tomato, Capsicum and Water and stir to mix everything together.",
@@ -13453,7 +13906,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ফোনিও, মুরগি, টমেটো, পেঁয়াজ, ক্যাপসিকাম ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ফোনিও, মুরগি, টমেটো, ক্যাপসিকাম ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13465,7 +13918,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1204.4,
    "protein": 82.9,
@@ -13502,13 +13955,16 @@
    "pani"
   ],
   "optional": [
-   "dherosh",
+   "okra",
    "scotch-bonnet"
   ],
   "description": "Steamed fonio grain served with chicken in tomato sauce, a Guinean grain dish.",
   "description_bn": "ভাপে রান্না করা ফোনিও দানা টমেটোর সসে রান্না মুরগির সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "brochettes-de-poulet-guinea",
@@ -13566,7 +14022,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 585.5,
    "protein": 66.5,
@@ -13608,7 +14064,10 @@
   "description": "Grilled chicken skewers marinated with onion, garlic and lime, a Guinean street food.",
   "description_bn": "পেঁয়াজ, রসুন ও লেবু দিয়ে মাখানো মুরগির শিক কাবাব কয়লায় ঝলসানো হয়, গিনির রাস্তার খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "sauce-gombo-poulet-guinea",
@@ -13646,7 +14105,7 @@
    "ধোঁয়ায় শুকানো মাছ"
   ],
   "steps_en": [
-   "Wash and prepare Okra, Chicken, Tomato, Onion and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Okra, Chicken, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Okra, Chicken, Tomato and Water and stir to mix everything together.",
@@ -13656,7 +14115,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ঢেঁড়স, মুরগি, টমেটো, পেঁয়াজ ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ঢেঁড়স, মুরগি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ঢেঁড়স, মুরগি, টমেটো ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13668,7 +14127,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 704.0,
    "protein": 85.9,
@@ -13696,7 +14155,7 @@
   "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
-   "dherosh",
+   "okra",
    "murgi",
    "tomato",
    "piyaj",
@@ -13711,7 +14170,10 @@
   "description": "Okra sauce with chicken in tomato and palm oil, served over rice in Guinea.",
   "description_bn": "ঢেঁড়সের সসে মুরগি টমেটো ও পাম তেল দিয়ে রান্না করা হয়, ভাতের সঙ্গে খাওয়া হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "to-crabe-guinea",
@@ -13747,17 +14209,17 @@
    "স্কচ বনেট"
   ],
   "steps_en": [
-   "Wash and prepare Millet (Proso Millet), Crab, Tomato, Onion and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Crab, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Millet (Proso Millet), Crab, Tomato and Water and stir to mix everything together.",
+   "Add Millet, Crab, Tomato and Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Okra and Scotch Bonnet near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মিলেট (চিনা), কাঁকড়া, টমেটো, পেঁয়াজ ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাঁকড়া, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মিলেট (চিনা), কাঁকড়া, টমেটো ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13769,7 +14231,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 865.4,
    "protein": 58.3,
@@ -13805,13 +14267,16 @@
    "pani"
   ],
   "optional": [
-   "dherosh",
+   "okra",
    "scotch-bonnet"
   ],
   "description": "Steamed millet paste with a crab and tomato sauce, a Guinean coastal meal.",
   "description_bn": "বাজরার আটা দিয়ে তৈরি তো কাঁকড়া ও টমেটোর ঝোলের সঙ্গে খাওয়া হয়, গিনির উপকূলের খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "sauce-feuille-poulet-guinea",
@@ -13849,7 +14314,7 @@
    "ধোঁয়ায় শুকানো মাছ"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Tomato, Onion, Water and Cassava Leaves — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Tomato, Onion and Cassava Leaves — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Scotch Bonnet and stir until fragrant.",
    "Add Chicken, Tomato, Water and Cassava Leaves and stir to mix everything together.",
@@ -13859,7 +14324,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, টমেটো, পেঁয়াজ, পানি ও কাসাভার পাতা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, টমেটো, পেঁয়াজ ও কাসাভার পাতা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর স্কচ বনেট দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, টমেটো, পানি ও কাসাভার পাতা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13871,7 +14336,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 691.5,
    "protein": 89.0,
@@ -13914,7 +14379,10 @@
   "description": "Chicken stewed in a dark cassava leaf sauce with palm oil, a Guinean sauce served with rice.",
   "description_bn": "কাসাভা পাতার গাঢ় সসে মুরগি পাম তেল দিয়ে রান্না করা হয়, ভাতের সঙ্গে খাওয়া হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "crevettes-arachide-guinea",
@@ -13952,17 +14420,17 @@
    "ঢেঁড়স"
   ],
   "steps_en": [
-   "Wash and prepare Prawn, Peanuts (China Badam), Tomato, Onion and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Prawn, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Prawn, Peanuts (China Badam), Tomato and Water and stir to mix everything together.",
+   "Add Prawn, Peanuts, Tomato and Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Scotch Bonnet and Okra near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিংড়ি, চিনা বাদাম, টমেটো, পেঁয়াজ ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "চিংড়ি, চিনা বাদাম, টমেটো ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13974,7 +14442,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 575.6,
    "protein": 49.3,
@@ -14012,12 +14480,15 @@
   ],
   "optional": [
    "scotch-bonnet",
-   "dherosh"
+   "okra"
   ],
   "description": "Shrimp simmered in a groundnut and tomato sauce, a Guinean peanut stew.",
   "description_bn": "চিংড়ি বাদাম ও টমেটোর সসে রান্না করা হয়, গিনির বাদামের তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "poisson-frit-guinea",
@@ -14055,7 +14526,7 @@
   "steps_en": [
    "Wash and prepare Tilapia Fish and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Canola Oil in a large pot over medium heat.",
-   "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Lobon Mota (Coarse Salt) and stir until fragrant.",
+   "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Coarse Salt and stir until fragrant.",
    "Add Tilapia Fish and Lime and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tomato and Onion near the end so they stay fresh.",
@@ -14075,7 +14546,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 483.5,
    "protein": 55.2,
@@ -14117,7 +14588,10 @@
   "description": "Whole fish fried crisp with garlic and lime, a Guinean market favourite.",
   "description_bn": "আস্ত মাছ রসুন ও লেবু দিয়ে মচমচে করে ভাজা হয়, গিনির বাজারের প্রিয় খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "the-menthe-guinea",
@@ -14147,16 +14621,16 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Peppermint Cha (Peppermint Tea), Sugar, Water and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Dried Mint and stir until fragrant.",
-   "Add Peppermint Cha (Peppermint Tea), Sugar, Water and Lemon and stir to mix everything together.",
+   "Add Peppermint Tea, Sugar, Water and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "পেপারমিন্ট চা, চিনি, পানি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "শুকনো পুদিনা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "পেপারমিন্ট চা, চিনি, পানি ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14167,7 +14641,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 67.6,
    "protein": 1.5,
@@ -14205,7 +14679,10 @@
   "description": "Sweet mint tea poured from a height, the Guinean welcome drink.",
   "description_bn": "মিষ্টি পুদিনা চা উঁচু থেকে ঢেলে পরিবেশন করা হয়, গিনির আতিথেয়তার পানীয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  },
  {
   "id": "mouton-arachide-guinea",
@@ -14243,17 +14720,17 @@
    "ঢেঁড়স"
   ],
   "steps_en": [
-   "Wash and prepare Mutton (Adult Sheep), Peanuts (China Badam), Tomato, Onion and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mutton, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Mutton (Adult Sheep), Peanuts (China Badam), Tomato and Water and stir to mix everything together.",
+   "Add Mutton, Peanuts, Tomato and Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Scotch Bonnet and Okra near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বয়স্ক ভেড়ার মাংস, চিনা বাদাম, টমেটো, পেঁয়াজ ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বয়স্ক ভেড়ার মাংস, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "বয়স্ক ভেড়ার মাংস, চিনা বাদাম, টমেটো ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14265,7 +14742,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 793.1,
    "protein": 38.8,
@@ -14303,11 +14780,14 @@
   ],
   "optional": [
    "scotch-bonnet",
-   "dherosh"
+   "okra"
   ],
   "description": "Mutton slow-cooked in a groundnut and tomato sauce, a Guinean peanut stew.",
   "description_bn": "মাটন বাদাম ও টমেটোর সসে ধীরে রান্না করা হয়, গিনির বাদামের তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea"
+  ]
  }
 ]

@@ -113,7 +113,11 @@
    "lime"
   ],
   "description": "Arroz de Atum — Bissau-Guinean rice with tuna, tomato and onion.",
-  "description_bn": "আরোজ দে আতুম — টুনা, টমেটো ও পেঁয়াজ দিয়ে তৈরি গিনি-বিসাউর ভাত।"
+  "description_bn": "আরোজ দে আতুম — টুনা, টমেটো ও পেঁয়াজ দিয়ে তৈরি গিনি-বিসাউর ভাত।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "caldo-de-peixe-gb",
@@ -231,7 +235,11 @@
    "cassava"
   ],
   "description": "Caldo de Peixe — Bissau-Guinean fish broth with tomato, lime and herbs.",
-  "description_bn": "কালদো দে পেইশে — টমেটো, লেবু ও ভেষজ দিয়ে তৈরি গিনি-বিসাউর মাছের ঝোল।"
+  "description_bn": "কালদো দে পেইশে — টমেটো, লেবু ও ভেষজ দিয়ে তৈরি গিনি-বিসাউর মাছের ঝোল।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pasteis-de-camarao-gb",
@@ -347,7 +355,11 @@
    "lime"
   ],
   "description": "Pastéis de Camarão — Bissau-Guinean fried pastries filled with shrimp.",
-  "description_bn": "পাস্তেইস দে কামারাও — চিংড়ি ভরা গিনি-বিসাউর ভাজা পেস্ট্রি।"
+  "description_bn": "পাস্তেইস দে কামারাও — চিংড়ি ভরা গিনি-বিসাউর ভাজা পেস্ট্রি।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolo-de-batata-doce-gb",
@@ -464,7 +476,11 @@
    "nutmeg"
   ],
   "description": "Bolo de Batata Doce — Bissau-Guinean sweet potato cake with cinnamon.",
-  "description_bn": "বোলো দে বাতাতা দোসে — দারুচিনি দিয়ে তৈরি গিনি-বিসাউর মিষ্টি আলুর কেক।"
+  "description_bn": "বোলো দে বাতাতা দোসে — দারুচিনি দিয়ে তৈরি গিনি-বিসাউর মিষ্টি আলুর কেক।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sumo-de-limao-gb",
@@ -535,7 +551,7 @@
    "kcal": 61,
    "protein": 1,
    "carbs": 17,
-   "fat": 0,
+   "fat": 0.4,
    "fiber_g": 12.4,
    "sugar_g": 17.0,
    "sodium_mg": 141,
@@ -570,7 +586,11 @@
    "pineapple"
   ],
   "description": "Sumo de Limão — Bissau-Guinean fresh lime juice with mint and ice.",
-  "description_bn": "সুমো দে লিমাও — পুদিনা ও বরফ দিয়ে তৈরি গিনি-বিসাউর তাজা লেবুর জুস।"
+  "description_bn": "সুমো দে লিমাও — পুদিনা ও বরফ দিয়ে তৈরি গিনি-বিসাউর তাজা লেবুর জুস।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "salada-de-abacate-gb",
@@ -681,7 +701,11 @@
    "capsicum"
   ],
   "description": "Salada de Abacate — Bissau-Guinean avocado salad with tomato and lime.",
-  "description_bn": "সালাদা দে আবাকাতে — টমেটো ও লেবু দিয়ে তৈরি গিনি-বিসাউর অ্যাভোকাডোর সালাদ।"
+  "description_bn": "সালাদা দে আবাকাতে — টমেটো ও লেবু দিয়ে তৈরি গিনি-বিসাউর অ্যাভোকাডোর সালাদ।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-mandioca-gb",
@@ -799,7 +823,11 @@
    "okra"
   ],
   "description": "Sopa de Mandioca — Bissau-Guinean cassava soup with coconut milk and lime.",
-  "description_bn": "সোপা দে মান্দিওকা — নারকেলের দুধ ও লেবু দিয়ে তৈরি গিনি-বিসাউর কাসাভার স্যুপ।"
+  "description_bn": "সোপা দে মান্দিওকা — নারকেলের দুধ ও লেবু দিয়ে তৈরি গিনি-বিসাউর কাসাভার স্যুপ।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "calulu-ika-gb",
@@ -917,7 +945,11 @@
    "dhonepata"
   ],
   "description": "Calulu Ika — Bissau-Guinean cassava leaf stew with fish and palm oil.",
-  "description_bn": "কালুলু ইকা — মাছ ও পাম তেল দিয়ে তৈরি গিনি-বিসাউর কাসাভা পাতার তরকারি।"
+  "description_bn": "কালুলু ইকা — মাছ ও পাম তেল দিয়ে তৈরি গিনি-বিসাউর কাসাভা পাতার তরকারি।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "caril-de-cabra-gb",
@@ -1040,7 +1072,11 @@
    "capsicum"
   ],
   "description": "Caril de Cabra — Bissau-Guinean goat curry with coconut milk and turmeric.",
-  "description_bn": "কারিল দে কাবরা — নারকেলের দুধ ও হলুদ দিয়ে তৈরি গিনি-বিসাউর ছাগলের মাংসের কারি।"
+  "description_bn": "কারিল দে কাবরা — নারকেলের দুধ ও হলুদ দিয়ে তৈরি গিনি-বিসাউর ছাগলের মাংসের কারি।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-de-pato-gb",
@@ -1156,7 +1192,11 @@
    "dhonepata"
   ],
   "description": "Arroz de Pato — Bissau-Guinean rice with duck, tomato and onion.",
-  "description_bn": "আরোজ দে পাতো — হাঁস, টমেটো ও পেঁয়াজ দিয়ে তৈরি গিনি-বিসাউর ভাত।"
+  "description_bn": "আরোজ দে পাতো — হাঁস, টমেটো ও পেঁয়াজ দিয়ে তৈরি গিনি-বিসাউর ভাত।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "salada-de-manga-guinea-bissau",
@@ -1267,7 +1307,11 @@
    "roshun"
   ],
   "description": "Salada de Manga — Bissau-Guinean mango salad with onion, pepper and lemon.",
-  "description_bn": "সালাদা দে মাঙ্গা — পেঁয়াজ, ক্যাপসিকাম ও লেবু দিয়ে তৈরি গিনি-বিসাউয়ের আমের সালাদ।"
+  "description_bn": "সালাদা দে মাঙ্গা — পেঁয়াজ, ক্যাপসিকাম ও লেবু দিয়ে তৈরি গিনি-বিসাউয়ের আমের সালাদ।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-batata-doce-guinea-bissau",
@@ -1382,7 +1426,11 @@
    "tomato"
   ],
   "description": "Sopa de Batata Doce — Bissau-Guinean sweet potato soup with coconut milk and onion.",
-  "description_bn": "সোপা দে বাতাতা দোসে — নারকেলের দুধ ও পেঁয়াজ দিয়ে রান্না করা গিনি-বিসাউয়ের মিষ্টি আলুর স্যুপ।"
+  "description_bn": "সোপা দে বাতাতা দোসে — নারকেলের দুধ ও পেঁয়াজ দিয়ে রান্না করা গিনি-বিসাউয়ের মিষ্টি আলুর স্যুপ।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-abobora-guinea-bissau",
@@ -1497,7 +1545,11 @@
    "tomato"
   ],
   "description": "Sopa de Abóbora — Bissau-Guinean pumpkin soup with coconut milk and onion.",
-  "description_bn": "সোপা দে আবোবোরা — নারকেলের দুধ ও পেঁয়াজ দিয়ে রান্না করা গিনি-বিসাউয়ের কুমড়ার স্যুপ।"
+  "description_bn": "সোপা দে আবোবোরা — নারকেলের দুধ ও পেঁয়াজ দিয়ে রান্না করা গিনি-বিসাউয়ের কুমড়ার স্যুপ।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-legumes-guinea-bissau",
@@ -1615,7 +1667,11 @@
    "capsicum"
   ],
   "description": "Sopa de Legumes — Bissau-Guinean vegetable soup with potato, carrot and cabbage.",
-  "description_bn": "সোপা দে লেগুমেস — আলু, গাজর ও বাঁধাকপি দিয়ে রান্না করা গিনি-বিসাউয়ের সবজির স্যুপ।"
+  "description_bn": "সোপা দে লেগুমেস — আলু, গাজর ও বাঁধাকপি দিয়ে রান্না করা গিনি-বিসাউয়ের সবজির স্যুপ।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "caril-de-legumes-guinea-bissau",
@@ -1731,7 +1787,11 @@
    "capsicum"
   ],
   "description": "Caril de Legumes — Bissau-Guinean vegetable curry with coconut milk and tomato.",
-  "description_bn": "কারিল দে লেগুমেস — নারকেলের দুধ ও টমেটো দিয়ে রান্না করা গিনি-বিসাউয়ের সবজির কারি।"
+  "description_bn": "কারিল দে লেগুমেস — নারকেলের দুধ ও টমেটো দিয়ে রান্না করা গিনি-বিসাউয়ের সবজির কারি।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "caril-de-polvo",
@@ -1847,7 +1907,11 @@
    "gajor"
   ],
   "description": "Caril de Polvo — Bissau-Guinean octopus curry with coconut milk, tomato and onion.",
-  "description_bn": "কারিল দে পোলভো — নারকেলের দুধ, টমেটো ও পেঁয়াজ দিয়ে রান্না করা গিনি-বিসাউয়ের অক্টোপাসের কারি।"
+  "description_bn": "কারিল দে পোলভো — নারকেলের দুধ, টমেটো ও পেঁয়াজ দিয়ে রান্না করা গিনি-বিসাউয়ের অক্টোপাসের কারি।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-de-polvo",
@@ -1965,7 +2029,11 @@
    "lemon"
   ],
   "description": "Arroz de Polvo — Bissau-Guinean rice cooked with octopus, tomato and palm oil.",
-  "description_bn": "আরোস দে পোলভো — অক্টোপাস, টমেটো ও পাম তেল দিয়ে রান্না করা গিনি-বিসাউয়ের ভাত।"
+  "description_bn": "আরোস দে পোলভো — অক্টোপাস, টমেটো ও পাম তেল দিয়ে রান্না করা গিনি-বিসাউয়ের ভাত।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-de-carne-guinea-bissau",
@@ -2083,7 +2151,11 @@
    "lemon"
   ],
   "description": "Arroz de Carne — Bissau-Guinean rice cooked with beef, tomato and palm oil.",
-  "description_bn": "আরোস দে কার্নে — গরুর মাংস, টমেটো ও পাম তেল দিয়ে রান্না করা গিনি-বিসাউয়ের ভাত।"
+  "description_bn": "আরোস দে কার্নে — গরুর মাংস, টমেটো ও পাম তেল দিয়ে রান্না করা গিনি-বিসাউয়ের ভাত।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "calulu-yapp",
@@ -2199,7 +2271,11 @@
    "lemon"
   ],
   "description": "Calulu Yapp — Bissau-Guinean calulu stew with beef, okra and tomato.",
-  "description_bn": "কালুলু ইয়াপ — গরুর মাংস, ঢেঁড়স ও টমেটো দিয়ে রান্না করা গিনি-বিসাউয়ের কালুলু ঝোল।"
+  "description_bn": "কালুলু ইয়াপ — গরুর মাংস, ঢেঁড়স ও টমেটো দিয়ে রান্না করা গিনি-বিসাউয়ের কালুলু ঝোল।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "calulu-digaag",
@@ -2315,7 +2391,11 @@
    "lemon"
   ],
   "description": "Calulu Digaag — Bissau-Guinean calulu stew with chicken, okra and tomato.",
-  "description_bn": "কালুলু দিগাগ — মুরগি, ঢেঁড়স ও টমেটো দিয়ে রান্না করা গিনি-বিসাউয়ের কালুলু ঝোল।"
+  "description_bn": "কালুলু দিগাগ — মুরগি, ঢেঁড়স ও টমেটো দিয়ে রান্না করা গিনি-বিসাউয়ের কালুলু ঝোল।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "salada-feijao-frade-gb",
@@ -2345,17 +2425,17 @@
    "Water - 1 litre (as needed)"
   ],
   "ingredients_bn": [
-   "কাউপি শিম - 250 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "ক্যাপসিকাম - 150 g",
-   "লেবু - ১টি (প্রায় 50 g)",
+   "কাউপি শিম - 250 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "ক্যাপসিকাম - 150 গ্রাম",
+   "লেবু - ১টি (প্রায় 50 গ্রাম)",
    "জলপাই তেল - ৩ টেবিল চামচ",
-   "পার্সলে - ২ চা চামচ (10 g)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "কাঁচা মরিচ - ১টি (প্রায় 10 g) (ঐচ্ছিক)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "টুনা মাছ - 200 g (ঐচ্ছিক)",
+   "কাঁচা মরিচ - ১টি (প্রায় 10 গ্রাম) (ঐচ্ছিক)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "টুনা মাছ - 200 গ্রাম (ঐচ্ছিক)",
    "পানি - ১ লিটার (প্রয়োজনমতো)"
   ],
   "steps_en": [
@@ -2431,7 +2511,11 @@
    "tuna"
   ],
   "description": "Salada de feijão frade — black-eyed peas tossed with tomato, onion, pepper and lemon in olive oil, a fresh, protein-rich salad of Guinea-Bissau.",
-  "description_bn": "সালাদা দে ফেইজাও ফ্রাদে — বরবটির বীজ টমেটো, পেঁয়াজ, মরিচ ও লেবুর সঙ্গে অলিভ অয়েলে মেশানো হয়, গিনি-বিসাউর একটি তাজা, প্রোটিনসমৃদ্ধ সালাদ।"
+  "description_bn": "সালাদা দে ফেইজাও ফ্রাদে — বরবটির বীজ টমেটো, পেঁয়াজ, মরিচ ও লেবুর সঙ্গে অলিভ অয়েলে মেশানো হয়, গিনি-বিসাউর একটি তাজা, প্রোটিনসমৃদ্ধ সালাদ।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cabrito-assado-gb",
@@ -2461,18 +2545,18 @@
    "Coriander Leaves - 2 teaspoons (10 g) (optional)"
   ],
   "ingredients_bn": [
-   "ছাগলের মাংস - 500 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "লেবু - ১টি (প্রায় 50 g)",
-   "পেঁয়াজ - 200 g",
-   "তেজপাতা - ২টি পাতা (প্রায় 5 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
+   "ছাগলের মাংস - 500 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "লেবু - ১টি (প্রায় 50 গ্রাম)",
+   "পেঁয়াজ - 200 গ্রাম",
+   "তেজপাতা - ২টি পাতা (প্রায় 5 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
    "জলপাই তেল - ৩ টেবিল চামচ",
-   "পাপরিকা - ১ চা চামচ (5 g)",
+   "পাপরিকা - ১ চা চামচ (5 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "স্কচ বনেট - ১টি (প্রায় 5 g) (ঐচ্ছিক)",
-   "টমেটো - 200 g (ঐচ্ছিক)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)"
+   "স্কচ বনেট - ১টি (প্রায় 5 গ্রাম) (ঐচ্ছিক)",
+   "টমেটো - 200 গ্রাম (ঐচ্ছিক)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Cut the 500 g of goat meat into even pieces about 5 cm across if it is not already cut, and rinse it briefly under cold water. Pat the pieces completely dry with a clean cloth or paper towel, because a dry surface browns far better in the oven. Wash your hands well after touching raw meat.",
@@ -2548,7 +2632,11 @@
    "dhonepata"
   ],
   "description": "Cabrito assado — goat meat marinated in garlic, lemon and bay leaf, then roasted until tender, a festive roast of Guinea-Bissau.",
-  "description_bn": "কাব্রিতো আসাদো — রসুন, লেবু ও তেজপাতায় মাখানো ছাগলের মাংস নরম হওয়া পর্যন্ত ভাজা হয়, গিনি-বিসাউর উৎসবের একটি ভাজা মাংসের খাবার।"
+  "description_bn": "কাব্রিতো আসাদো — রসুন, লেবু ও তেজপাতায় মাখানো ছাগলের মাংস নরম হওয়া পর্যন্ত ভাজা হয়, গিনি-বিসাউর উৎসবের একটি ভাজা মাংসের খাবার।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sumo-de-papaia-gb",
@@ -2574,14 +2662,14 @@
    "Mango - 150 g (optional)"
   ],
   "ingredients_bn": [
-   "পেঁপে - 300 g",
-   "পানি - 500 ml",
-   "চিনি - ৩ টেবিল চামচ (45 g)",
-   "কাগজি লেবু - ১টি (প্রায় 50 g)",
-   "লেবু - ১টি (প্রায় 50 g)",
-   "বরফ - ১ কাপ (প্রায় 100 g)",
-   "দুধ - 200 ml (ঐচ্ছিক)",
-   "আম - 150 g (ঐচ্ছিক)"
+   "পেঁপে - 300 গ্রাম",
+   "পানি - 500 মিলি",
+   "চিনি - ৩ টেবিল চামচ (45 গ্রাম)",
+   "কাগজি লেবু - ১টি (প্রায় 50 গ্রাম)",
+   "লেবু - ১টি (প্রায় 50 গ্রাম)",
+   "বরফ - ১ কাপ (প্রায় 100 গ্রাম)",
+   "দুধ - 200 মিলি (ঐচ্ছিক)",
+   "আম - 150 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Choose a ripe papaya that gives slightly when you press it gently and smells sweet at the stem end. Cut it in half lengthways, scoop out the black seeds with a spoon, and peel off the skin with a vegetable peeler or a small knife.",
@@ -2619,7 +2707,7 @@
    "kcal": 133,
    "protein": 2,
    "carbs": 36,
-   "fat": 0,
+   "fat": 2.1,
    "fiber_g": 6.2,
    "sugar_g": 36.0,
    "sodium_mg": 45,
@@ -2653,7 +2741,11 @@
    "mango"
   ],
   "description": "Sumo de papaia — fresh papaya blended with water, sugar and lime into a cool, sweet juice, a refreshing drink sold across Bissau.",
-  "description_bn": "সুমো দে পাপাইয়া — তাজা পেঁপে পানি, চিনি ও লেবু দিয়ে মিশিয়ে বানানো ঠান্ডা মিষ্টি শরবত, বিসাউ জুড়ে বিক্রি হয় এমন একটি সতেজ পানীয়।"
+  "description_bn": "সুমো দে পাপাইয়া — তাজা পেঁপে পানি, চিনি ও লেবু দিয়ে মিশিয়ে বানানো ঠান্ডা মিষ্টি শরবত, বিসাউ জুড়ে বিক্রি হয় এমন একটি সতেজ পানীয়।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-doce-gb",
@@ -2681,16 +2773,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "আতপ চাল - 200 g",
+   "আতপ চাল - 200 গ্রাম",
    "দুধ - ১ লিটার",
-   "চিনি - 100 g",
-   "দারুচিনি - ১/২ চা চামচ (2 g)",
-   "এলাচ - ১/২ চা চামচ (2 g)",
-   "লেবু - ১টি (প্রায় 50 g)",
+   "চিনি - 100 গ্রাম",
+   "দারুচিনি - ১/২ চা চামচ (2 গ্রাম)",
+   "এলাচ - ১/২ চা চামচ (2 গ্রাম)",
+   "লেবু - ১টি (প্রায় 50 গ্রাম)",
    "লবণ - ১ চিমটি",
-   "কাজু বাদাম - 50 g (ঐচ্ছিক)",
-   "মাখন - ১ টেবিল চামচ (15 g) (ঐচ্ছিক)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "কাজু বাদাম - 50 গ্রাম (ঐচ্ছিক)",
+   "মাখন - ১ টেবিল চামচ (15 গ্রাম) (ঐচ্ছিক)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the 200 g of atap rice in a bowl under cold running water, swirling with your hand, and drain. Repeat 3 times until the water runs mostly clear, then soak the rice in 500 ml of fresh cold water for 20 minutes so it cooks evenly.",
@@ -2763,7 +2855,11 @@
    "butter"
   ],
   "description": "Arroz doce — sweet rice pudding slowly cooked in milk with sugar, cinnamon and lemon, served warm or chilled, a Portuguese dessert loved in Guinea-Bissau.",
-  "description_bn": "আরোস দোসে — দুধে চিনি, দারুচিনি ও লেবু দিয়ে ধীরে রান্না করা মিষ্টি ভাতের পুডিং, গরম বা ঠান্ডা পরিবেশন করা হয়, গিনি-বিসাউতে প্রিয় একটি পর্তুগিজ মিষ্টি।"
+  "description_bn": "আরোস দোসে — দুধে চিনি, দারুচিনি ও লেবু দিয়ে ধীরে রান্না করা মিষ্টি ভাতের পুডিং, গরম বা ঠান্ডা পরিবেশন করা হয়, গিনি-বিসাউতে প্রিয় একটি পর্তুগিজ মিষ্টি।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolo-de-banana-gb",
@@ -2792,17 +2888,17 @@
    "Salt - 1 teaspoon (5 g) (or to taste)"
   ],
   "ingredients_bn": [
-   "কলা - 400 g",
-   "ময়দা - 300 g",
-   "চিনি - 60 g",
+   "কলা - 400 গ্রাম",
+   "ময়দা - 300 গ্রাম",
+   "চিনি - 60 গ্রাম",
    "ডিম - 2টি ডিম",
-   "মাখন - ২ টেবিল চামচ (30 g)",
-   "দুধ - 400 ml",
-   "বেকিং পাউডার - ১ চা চামচ (5 g)",
-   "দারুচিনি - ১/২ চা চামচ (2 g)",
-   "কাজু বাদাম - 50 g (ঐচ্ছিক)",
-   "এলাচ - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)"
+   "মাখন - ২ টেবিল চামচ (30 গ্রাম)",
+   "দুধ - 400 মিলি",
+   "বেকিং পাউডার - ১ চা চামচ (5 গ্রাম)",
+   "দারুচিনি - ১/২ চা চামচ (2 গ্রাম)",
+   "কাজু বাদাম - 50 গ্রাম (ঐচ্ছিক)",
+   "এলাচ - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)"
   ],
   "steps_en": [
    "Wash the Banana well under cold running water and drain it in a colander. Cut or break it into even pieces about 3 cm across if needed. Even pieces cook at the same speed, so nothing is left hard while the rest turns soft.",
@@ -2877,7 +2973,11 @@
    "elach"
   ],
   "description": "Bolo de banana — a moist banana cake scented with cinnamon, baked from ripe bananas and served with tea, a favourite home bake in Guinea-Bissau.",
-  "description_bn": "বোলো দে বানানা — দারুচিনির সুগন্ধযুক্ত নরম কলার কেক, পাকা কলা দিয়ে বানানো হয় এবং চায়ের সঙ্গে পরিবেশন করা হয়, গিনি-বিসাউতে ঘরে বানানো একটি প্রিয় কেক।"
+  "description_bn": "বোলো দে বানানা — দারুচিনির সুগন্ধযুক্ত নরম কলার কেক, পাকা কলা দিয়ে বানানো হয় এবং চায়ের সঙ্গে পরিবেশন করা হয়, গিনি-বিসাউতে ঘরে বানানো একটি প্রিয় কেক।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sardinha-grelhada-gb",
@@ -2905,16 +3005,16 @@
    "Salt - 1 teaspoon (5 g) (or to taste)"
   ],
   "ingredients_bn": [
-   "সার্ডিন মাছ - 400 g",
-   "লেবু - 1টি লেবু (50 g)",
-   "রসুন - ২ চা চামচ (10 g)",
-   "পেঁয়াজ - 200 g",
-   "জলপাই তেল - ৩ টেবিল চামচ (45 ml)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "পার্সলে - ২ চা চামচ (10 g)",
-   "স্কচ বনেট - ১ চা চামচ (5 g) (ঐচ্ছিক)",
-   "টমেটো - 200 g (ঐচ্ছিক)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)"
+   "সার্ডিন মাছ - 400 গ্রাম",
+   "লেবু - 1টি লেবু (50 গ্রাম)",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "পেঁয়াজ - 200 গ্রাম",
+   "জলপাই তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম)",
+   "স্কচ বনেট - ১ চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
+   "টমেটো - 200 গ্রাম (ঐচ্ছিক)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)"
   ],
   "steps_en": [
    "Rinse the Sardine briefly under cold running water and pat it dry with a clean cloth or paper towel. Cut it into even pieces about 4 cm across if it is not already cut. Wash your hands well with soap after touching raw meat, and keep the raw meat away from ready-to-eat food.",
@@ -2988,7 +3088,11 @@
    "tomato"
   ],
   "description": "Sardinha grelhada — fresh sardines grilled over charcoal with garlic, lemon and olive oil, a simple seaside dish of the Bissau coast.",
-  "description_bn": "সার্দিনিয়া গ্রেলিয়াদা — কয়লার আগুনে রসুন, লেবু ও অলিভ অয়েল দিয়ে ঝলসানো তাজা সার্ডিন, বিসাউ উপকূলের একটি সহজ সামুদ্রিক খাবার।"
+  "description_bn": "সার্দিনিয়া গ্রেলিয়াদা — কয়লার আগুনে রসুন, লেবু ও অলিভ অয়েল দিয়ে ঝলসানো তাজা সার্ডিন, বিসাউ উপকূলের একটি সহজ সামুদ্রিক খাবার।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "caril-de-camarao-gb",
@@ -3019,19 +3123,19 @@
    "Water - 250 ml (as needed)"
   ],
   "ingredients_bn": [
-   "চিংড়ি - 400 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "আদা - ২ চা চামচ (10 g)",
-   "টমেটো - 200 g",
-   "কারি পাউডার - ১ চা চামচ (5 g)",
-   "নারকেলের দুধ - 400 ml",
-   "লেবু - 1টি লেবু (50 g)",
-   "কাঁচা মরিচ - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "ক্যাপসিকাম - 300 g (ঐচ্ছিক)",
-   "রান্নার তেল - ৩ টেবিল চামচ (45 ml)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)",
-   "পানি - 250 ml (প্রয়োজনমতো)"
+   "চিংড়ি - 400 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "আদা - ২ চা চামচ (10 গ্রাম)",
+   "টমেটো - 200 গ্রাম",
+   "কারি পাউডার - ১ চা চামচ (5 গ্রাম)",
+   "নারকেলের দুধ - 400 মিলি",
+   "লেবু - 1টি লেবু (50 গ্রাম)",
+   "কাঁচা মরিচ - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "ক্যাপসিকাম - 300 গ্রাম (ঐচ্ছিক)",
+   "রান্নার তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)",
+   "পানি - 250 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the Shrimp briefly under cold running water and pat it dry with a clean cloth or paper towel. Cut it into even pieces about 4 cm across if it is not already cut. Wash your hands well with soap after touching raw meat, and keep the raw meat away from ready-to-eat food.",
@@ -3106,7 +3210,11 @@
    "capsicum"
   ],
   "description": "Caril de camarão — prawns simmered in coconut milk with curry spices and tomato, a coastal curry of Guinea-Bissau served with rice.",
-  "description_bn": "কারিল দে কামারাও — নারকেলের দুধে কারি মশলা ও টমেটো দিয়ে ধীরে রান্না করা চিংড়ি, ভাতের সঙ্গে পরিবেশন করা গিনি-বিসাউর উপকূলীয় কারি।"
+  "description_bn": "কারিল দে কামারাও — নারকেলের দুধে কারি মশলা ও টমেটো দিয়ে ধীরে রান্না করা চিংড়ি, ভাতের সঙ্গে পরিবেশন করা গিনি-বিসাউর উপকূলীয় কারি।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "caril-de-peixe-gb",
@@ -3137,19 +3245,19 @@
    "Water - 250 ml (as needed)"
   ],
   "ingredients_bn": [
-   "তেলাপিয়া মাছ - 500 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "আদা - ২ চা চামচ (10 g)",
-   "টমেটো - 200 g",
-   "কারি পাউডার - ১ চা চামচ (5 g)",
-   "নারকেলের দুধ - 400 ml",
-   "কাগজি লেবু - 1টি কাগজি লেবু (50 g)",
-   "কাঁচা মরিচ - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "রান্নার তেল - ৩ টেবিল চামচ (45 ml)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)",
-   "পানি - 250 ml (প্রয়োজনমতো)"
+   "তেলাপিয়া মাছ - 500 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "আদা - ২ চা চামচ (10 গ্রাম)",
+   "টমেটো - 200 গ্রাম",
+   "কারি পাউডার - ১ চা চামচ (5 গ্রাম)",
+   "নারকেলের দুধ - 400 মিলি",
+   "কাগজি লেবু - 1টি কাগজি লেবু (50 গ্রাম)",
+   "কাঁচা মরিচ - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)",
+   "পানি - 250 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the Tilapia Fish briefly under cold running water and pat it dry with a clean cloth or paper towel. Cut it into even pieces about 4 cm across if it is not already cut. Wash your hands well with soap after touching raw meat, and keep the raw meat away from ready-to-eat food.",
@@ -3224,7 +3332,11 @@
    "dhonepata"
   ],
   "description": "Caril de peixe — fish simmered in coconut milk with curry spices, onion, ginger and tomato, served with rice, a Portuguese-influenced curry of Guinea-Bissau.",
-  "description_bn": "কারিল দে পেইশে — নারকেলের দুধে কারি মশলা, পেঁয়াজ, আদা ও টমেটো দিয়ে ধীরে রান্না করা মাছ, ভাতের সঙ্গে পরিবেশন করা হয়, গিনি-বিসাউর পর্তুগিজ-প্রভাবিত কারি।"
+  "description_bn": "কারিল দে পেইশে — নারকেলের দুধে কারি মশলা, পেঁয়াজ, আদা ও টমেটো দিয়ে ধীরে রান্না করা মাছ, ভাতের সঙ্গে পরিবেশন করা হয়, গিনি-বিসাউর পর্তুগিজ-প্রভাবিত কারি।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "funge-mandioca-gb",
@@ -3251,15 +3363,15 @@
    "Salt - 1 teaspoon (5 g) (or to taste)"
   ],
   "ingredients_bn": [
-   "কাসাভা - 400 g",
-   "পানি - 400 ml (প্রয়োজনমতো)",
-   "পাম তেল - ৩ টেবিল চামচ (45 ml)",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g",
-   "কাঁচা মরিচ - ২ চা চামচ (10 g)",
-   "ঢেঁড়স - 300 g (ঐচ্ছিক)",
-   "রসুন - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)"
+   "কাসাভা - 400 গ্রাম",
+   "পানি - 400 মিলি (প্রয়োজনমতো)",
+   "পাম তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "কাঁচা মরিচ - ২ চা চামচ (10 গ্রাম)",
+   "ঢেঁড়স - 300 গ্রাম (ঐচ্ছিক)",
+   "রসুন - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)"
   ],
   "steps_en": [
    "Wash the Cassava well under cold running water and drain it in a colander. Cut or break it into even pieces about 3 cm across if needed. Even pieces cook at the same speed, so nothing is left hard while the rest turns soft.",
@@ -3328,11 +3440,15 @@
    "kacha-morich"
   ],
   "optional": [
-   "dherosh",
+   "okra",
    "roshun"
   ],
   "description": "Funge de mandioca — a thick, smooth cassava porridge stirred until it pulls away from the pot, the everyday staple served with stews and sauces in Guinea-Bissau.",
-  "description_bn": "ফুনজে দে মান্দিওকা — কাসাভার ঘন নরম ভাতের মতো খাবার, হাঁড়ি থেকে ছাড়িয়ে আসা পর্যন্ত নাড়া হয়; গিনি-বিসাউতে তরকারি ও ঝোলের সঙ্গে খাওয়া প্রতিদিনের প্রধান খাবার।"
+  "description_bn": "ফুনজে দে মান্দিওকা — কাসাভার ঘন নরম ভাতের মতো খাবার, হাঁড়ি থেকে ছাড়িয়ে আসা পর্যন্ত নাড়া হয়; গিনি-বিসাউতে তরকারি ও ঝোলের সঙ্গে খাওয়া প্রতিদিনের প্রধান খাবার।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-de-marisco-gb",
@@ -3365,21 +3481,21 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "আতপ চাল - 300 g",
-   "চিংড়ি - 400 g",
-   "ঝিনুক - 400 g",
-   "স্কুইড - 500 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "ক্যাপসিকাম - 300 g",
-   "লেবু - 1টি লেবু (50 g)",
-   "পাপরিকা - ১ চা চামচ (5 g)",
-   "স্কচ বনেট - ১ চা চামচ (5 g) (ঐচ্ছিক)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "জলপাই তেল - ৩ টেবিল চামচ (45 ml) (ঐচ্ছিক)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "আতপ চাল - 300 গ্রাম",
+   "চিংড়ি - 400 গ্রাম",
+   "ঝিনুক - 400 গ্রাম",
+   "স্কুইড - 500 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "ক্যাপসিকাম - 300 গ্রাম",
+   "লেবু - 1টি লেবু (50 গ্রাম)",
+   "পাপরিকা - ১ চা চামচ (5 গ্রাম)",
+   "স্কচ বনেট - ১ চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "জলপাই তেল - ৩ টেবিল চামচ (45 মিলি) (ঐচ্ছিক)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash the Atap Rice well under cold running water and drain it in a colander. Cut or break it into even pieces about 3 cm across if needed. Even pieces cook at the same speed, so nothing is left hard while the rest turns soft.",
@@ -3459,7 +3575,11 @@
    "olive-oil"
   ],
   "description": "Arroz de marisco — rice cooked in a rich tomato broth with prawns, mussels and squid, a Portuguese-influenced seafood rice from the Bissau coast.",
-  "description_bn": "আরোস দে মারিসকো — টমেটোর ঝোলে চিংড়ি, ঝিনুক ও স্কুইড দিয়ে রান্না করা ভাত, বিসাউ উপকূলের একটি পর্তুগিজ-প্রভাবিত সামুদ্রিক খাবার।"
+  "description_bn": "আরোস দে মারিসকো — টমেটোর ঝোলে চিংড়ি, ঝিনুক ও স্কুইড দিয়ে রান্না করা ভাত, বিসাউ উপকূলের একটি পর্তুগিজ-প্রভাবিত সামুদ্রিক খাবার।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolo-de-coco-gb",
@@ -3567,7 +3687,11 @@
    "condensed-milk"
   ],
   "description": "Bolo de Coco — a soft coconut cake, moist and fragrant, baked for celebrations in Guinea-Bissau.",
-  "description_bn": "বোলো দে কোকো — নরম নারকেলের কেক, রসালো ও সুগন্ধি, গিনি-বিসাউতে উৎসবে বেক করা হয়।"
+  "description_bn": "বোলো দে কোকো — নরম নারকেলের কেক, রসালো ও সুগন্ধি, গিনি-বিসাউতে উৎসবে বেক করা হয়।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pasteis-de-carne-gb",
@@ -3677,7 +3801,11 @@
    "dim"
   ],
   "description": "Pastéis de Carne — crisp fried pastry pockets filled with seasoned beef, onion and tomato, a popular Bissau-Guinean street snack.",
-  "description_bn": "পাস্তেইস দে কার্নে — মশলাদার গরুর মাংস, পেঁয়াজ ও টমেটো ভরা মুচমুচে ভাজা পেস্ট্রি, গিনি-বিসাউর জনপ্রিয় রাস্তার নাশতা।"
+  "description_bn": "পাস্তেইস দে কার্নে — মশলাদার গরুর মাংস, পেঁয়াজ ও টমেটো ভরা মুচমুচে ভাজা পেস্ট্রি, গিনি-বিসাউর জনপ্রিয় রাস্তার নাশতা।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "atum-grelhado-gb",
@@ -3782,7 +3910,11 @@
    "tomato"
   ],
   "description": "Atum Grelhado — thick tuna steaks grilled with garlic, lemon and olive oil, a simple coastal dish of Guinea-Bissau.",
-  "description_bn": "আতুম গ্রেলিয়াদো — রসুন, লেবু ও জলপাই তেল দিয়ে ঝলসানো মোটা টুনা মাছের স্টেক, গিনি-বিসাউর সহজ উপকূলীয় খাবার।"
+  "description_bn": "আতুম গ্রেলিয়াদো — রসুন, লেবু ও জলপাই তেল দিয়ে ঝলসানো মোটা টুনা মাছের স্টেক, গিনি-বিসাউর সহজ উপকূলীয় খাবার।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "caril-de-galinha-gb",
@@ -3895,7 +4027,11 @@
    "kacha-morich"
   ],
   "description": "Caril de Galinha — chicken curry simmered in coconut milk with curry spices, served with rice, a Portuguese-influenced dish of Guinea-Bissau.",
-  "description_bn": "কারিল দে গালিনিয়া — কারি মশলা দিয়ে নারকেলের দুধে ধীরে রান্না করা মুরগি, ভাতের সঙ্গে পরিবেশন করা হয়, গিনি-বিসাউর পর্তুগিজ-প্রভাবিত খাবার।"
+  "description_bn": "কারিল দে গালিনিয়া — কারি মশলা দিয়ে নারকেলের দুধে ধীরে রান্না করা মুরগি, ভাতের সঙ্গে পরিবেশন করা হয়, গিনি-বিসাউর পর্তুগিজ-প্রভাবিত খাবার।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sumo-de-ananas-gb",
@@ -3962,7 +4098,7 @@
    "kcal": 265,
    "protein": 1,
    "carbs": 69,
-   "fat": 0,
+   "fat": 0.2,
    "fiber_g": 7.4,
    "sugar_g": 63.7,
    "sodium_mg": 15,
@@ -3993,7 +4129,11 @@
   ],
   "optional": [],
   "description": "Sumo de Ananás — bright fresh pineapple juice with sugar, lemon and mint, a refreshing drink of Guinea-Bissau.",
-  "description_bn": "সুমো দে আনানাস — চিনি, লেবু ও পুদিনা দিয়ে তৈরি উজ্জ্বল তাজা আনারসের রস, গিনি-বিসাউর সতেজ পানীয়।"
+  "description_bn": "সুমো দে আনানাস — চিনি, লেবু ও পুদিনা দিয়ে তৈরি উজ্জ্বল তাজা আনারসের রস, গিনি-বিসাউর সতেজ পানীয়।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sumo-de-manga-gb",
@@ -4095,7 +4235,11 @@
    "pudina"
   ],
   "description": "Sumo de Manga — fresh mango juice blended with water, sugar and citrus, a sweet cooling drink of Guinea-Bissau.",
-  "description_bn": "সুমো দে মাঙ্গা — পানি, চিনি ও লেবু দিয়ে ব্লেন্ড করা তাজা আমের রস, গিনি-বিসাউর মিষ্টি ঠান্ডা পানীয়।"
+  "description_bn": "সুমো দে মাঙ্গা — পানি, চিনি ও লেবু দিয়ে ব্লেন্ড করা তাজা আমের রস, গিনি-বিসাউর মিষ্টি ঠান্ডা পানীয়।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolo-de-milho-gb",
@@ -4203,7 +4347,11 @@
    "coconut"
   ],
   "description": "Bolo de Milho — a golden cornmeal cake, tender and lightly sweet, baked for family gatherings in Guinea-Bissau.",
-  "description_bn": "বোলো দে মিলিও — সোনালি ভুট্টার আটার কেক, নরম ও হালকা মিষ্টি, গিনি-বিসাউতে পারিবারিক আয়োজনে বেক করা হয়।"
+  "description_bn": "বোলো দে মিলিও — সোনালি ভুট্টার আটার কেক, নরম ও হালকা মিষ্টি, গিনি-বিসাউতে পারিবারিক আয়োজনে বেক করা হয়।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "camarao-grelhado-gb",
@@ -4308,7 +4456,11 @@
    "kacha-morich"
   ],
   "description": "Camarão Grelhado — plump shrimp grilled over charcoal with garlic, lemon and olive oil, a coastal favourite of Guinea-Bissau.",
-  "description_bn": "কামারাও গ্রেলিয়াদো — রসুন, লেবু ও জলপাই তেল দিয়ে কয়লার আগুনে ঝলসানো চিংড়ি, গিনি-বিসাউর উপকূলের প্রিয় খাবার।"
+  "description_bn": "কামারাও গ্রেলিয়াদো — রসুন, লেবু ও জলপাই তেল দিয়ে কয়লার আগুনে ঝলসানো চিংড়ি, গিনি-বিসাউর উপকূলের প্রিয় খাবার।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-de-legumes-gb",
@@ -4421,7 +4573,11 @@
    "dhonepata"
   ],
   "description": "Arroz de Legumes — rice cooked with carrot, green beans, cabbage and tomato in olive oil, a colourful Bissau-Guinean side dish.",
-  "description_bn": "আরোজ দে লেগুমেস — জলপাই তেলে গাজর, সবুজ শিম, বাঁধাকপি ও টমেটো দিয়ে রান্না করা ভাত, গিনি-বিসাউর রঙিন সাইড ডিশ।"
+  "description_bn": "আরোজ দে লেগুমেস — জলপাই তেলে গাজর, সবুজ শিম, বাঁধাকপি ও টমেটো দিয়ে রান্না করা ভাত, গিনি-বিসাউর রঙিন সাইড ডিশ।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-feijao-gb",
@@ -4534,7 +4690,11 @@
    "bay-leaf"
   ],
   "description": "Sopa de Feijão — a thick, comforting black-bean soup with potato, carrot and cabbage, a home staple of Guinea-Bissau.",
-  "description_bn": "সোপা দে ফেইজাও — আলু, গাজর ও বাঁধাকপি দিয়ে তৈরি ঘন আরামদায়ক কালো শিমের স্যুপ, গিনি-বিসাউর ঘরোয়া প্রধান খাবার।"
+  "description_bn": "সোপা দে ফেইজাও — আলু, গাজর ও বাঁধাকপি দিয়ে তৈরি ঘন আরামদায়ক কালো শিমের স্যুপ, গিনি-বিসাউর ঘরোয়া প্রধান খাবার।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "papas-de-milho",
@@ -4640,7 +4800,11 @@
    "coconut-milk"
   ],
   "description": "Papas de milho — creamy cornmeal porridge with milk, sugar and cinnamon, a gentle breakfast.",
-  "description_bn": "পাপাস দে মিলিয়ো — দুধ, চিনি ও দারুচিনি দিয়ে নরম ভুট্টার হালুয়া, মৃদু সকালের নাশতা।"
+  "description_bn": "পাপাস দে মিলিয়ো — দুধ, চিনি ও দারুচিনি দিয়ে নরম ভুট্টার হালুয়া, মৃদু সকালের নাশতা।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "caldo-de-mandioca",
@@ -4753,7 +4917,11 @@
    "lemon"
   ],
   "description": "Caldo de mandioca — cassava stewed with chicken, tomato and okra in palm oil.",
-  "description_bn": "কালদো দে মানদিওকা — কাসাভা মুরগি, টমেটো ও ঢেঁড়স দিয়ে পাম তেলে রান্না করা ঝোল।"
+  "description_bn": "কালদো দে মানদিওকা — কাসাভা মুরগি, টমেটো ও ঢেঁড়স দিয়ে পাম তেলে রান্না করা ঝোল।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolinhos-de-feijao",
@@ -4859,7 +5027,11 @@
    "capsicum"
   ],
   "description": "Bolinhos de feijão — crisp cowpea fritters with onion and chilli, a popular street snack.",
-  "description_bn": "বোলিনিয়োস দে ফেইজাওঁ — পেঁয়াজ ও মরিচ দিয়ে মুচমুচে কাউপি ডালের বড়া, জনপ্রিয় রাস্তার নাশতা।"
+  "description_bn": "বোলিনিয়োস দে ফেইজাওঁ — পেঁয়াজ ও মরিচ দিয়ে মুচমুচে কাউপি ডালের বড়া, জনপ্রিয় রাস্তার নাশতা।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pao-de-mandioca",
@@ -4965,7 +5137,11 @@
    "coconut-milk"
   ],
   "description": "Pão de mandioca — soft cassava bread with a mild, earthy flavour, baked for breakfast.",
-  "description_bn": "পাওঁ দে মানদিওকা — নরম কাসাভার রুটি, হালকা মাটির স্বাদ, সকালের নাশতার জন্য বেক করা হয়।"
+  "description_bn": "পাওঁ দে মানদিওকা — নরম কাসাভার রুটি, হালকা মাটির স্বাদ, সকালের নাশতার জন্য বেক করা হয়।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolo-de-amendoim",
@@ -5071,7 +5247,11 @@
    "vanilla-powder"
   ],
   "description": "Bolo de amendoim — moist peanut cake, nutty and sweet, served with tea or coffee.",
-  "description_bn": "বোলো দে আমেনদোইম — নরম চিনাবাদামের কেক, বাদামের স্বাদ ও মিষ্টি, চা বা কফির সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "বোলো দে আমেনদোইম — নরম চিনাবাদামের কেক, বাদামের স্বাদ ও মিষ্টি, চা বা কফির সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sumo-de-maracuja",
@@ -5170,7 +5350,11 @@
   ],
   "optional": [],
   "description": "Sumo de maracujá — passion fruit juice, fragrant and tangy, served chilled.",
-  "description_bn": "সুমো দে মারাকুজা — প্যাশন ফলের জুস, সুগন্ধি ও টক-মিষ্টি, ঠান্ডা করে পরিবেশন করা হয়।"
+  "description_bn": "সুমো দে মারাকুজা — প্যাশন ফলের জুস, সুগন্ধি ও টক-মিষ্টি, ঠান্ডা করে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sumo-de-caju",
@@ -5271,7 +5455,11 @@
   ],
   "optional": [],
   "description": "Sumo de caju — fresh juice pressed from cashew apples, sweet-tart and served ice-cold.",
-  "description_bn": "সুমো দে কাজু — কাজু ফল চেপে বানানো টাটকা জুস, মিষ্টি-টক ও বরফ-ঠান্ডা পরিবেশন করা হয়।"
+  "description_bn": "সুমো দে কাজু — কাজু ফল চেপে বানানো টাটকা জুস, মিষ্টি-টক ও বরফ-ঠান্ডা পরিবেশন করা হয়।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "peixe-frito",
@@ -5382,7 +5570,11 @@
    "capsicum"
   ],
   "description": "Peixe frito — crisp fried fish with onion, tomato and lemon, a quick coastal favourite.",
-  "description_bn": "পেইশে ফ্রিতো — পেঁয়াজ, টমেটো ও লেবু দিয়ে মুচমুচে ভাজা মাছ, উপকূলের দ্রুত প্রিয় খাবার।"
+  "description_bn": "পেইশে ফ্রিতো — পেঁয়াজ, টমেটো ও লেবু দিয়ে মুচমুচে ভাজা মাছ, উপকূলের দ্রুত প্রিয় খাবার।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "polvo-grelhado",
@@ -5491,7 +5683,11 @@
    "tomato"
   ],
   "description": "Polvo grelhado — tender octopus grilled with garlic and olive oil, finished with lemon.",
-  "description_bn": "পোলভো গ্রেলিয়াদো — রসুন ও জলপাই তেল দিয়ে ঝলসানো নরম অক্টোপাস, শেষে লেবু ছিটানো হয়।"
+  "description_bn": "পোলভো গ্রেলিয়াদো — রসুন ও জলপাই তেল দিয়ে ঝলসানো নরম অক্টোপাস, শেষে লেবু ছিটানো হয়।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "peixe-grelhado",
@@ -5602,7 +5798,11 @@
    "capsicum"
   ],
   "description": "Peixe grelhado — whole fish grilled over charcoal with garlic, lemon and chilli, served with rice.",
-  "description_bn": "পেইশে গ্রেলিয়াদো — কয়লার আগুনে রসুন, লেবু ও মরিচ দিয়ে ঝলসানো আস্ত মাছ, ভাতের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "পেইশে গ্রেলিয়াদো — কয়লার আগুনে রসুন, লেবু ও মরিচ দিয়ে ঝলসানো আস্ত মাছ, ভাতের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-mancarra",
@@ -5717,7 +5917,11 @@
    "lemon"
   ],
   "description": "Sopa de mancarra — creamy peanut soup with sweet potato, tomato and chilli, warming and hearty.",
-  "description_bn": "সোপা দে মানকারা — মিষ্টি আলু, টমেটো ও মরিচ দিয়ে চিনাবাদামের ঘন স্যুপ, উষ্ণ ও ভরপুর।"
+  "description_bn": "সোপা দে মানকারা — মিষ্টি আলু, টমেটো ও মরিচ দিয়ে চিনাবাদামের ঘন স্যুপ, উষ্ণ ও ভরপুর।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "caldo-de-galinha-gb",
@@ -5832,7 +6036,11 @@
    "lime"
   ],
   "description": "Caldo de galinha — comforting chicken stew with potato, carrot and tomato, served with rice or bread.",
-  "description_bn": "কালদো দে গালিনিয়া — আলু, গাজর ও টমেটো দিয়ে মুরগির ঝোল, ভাত বা রুটির সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "কালদো দে গালিনিয়া — আলু, গাজর ও টমেটো দিয়ে মুরগির ঝোল, ভাত বা রুটির সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-de-mancarra",
@@ -5945,7 +6153,11 @@
    "capsicum"
   ],
   "description": "Arroz de mancarra — rice cooked in a rich peanut sauce with tomato and onion, a beloved Bissau staple.",
-  "description_bn": "আরোজ দে মানকারা — চিনাবাদামের ঘন সসে টমেটো ও পেঁয়াজ দিয়ে রান্না করা ভাত, বিসাউয়ের প্রিয় প্রধান খাবার।"
+  "description_bn": "আরোজ দে মানকারা — চিনাবাদামের ঘন সসে টমেটো ও পেঁয়াজ দিয়ে রান্না করা ভাত, বিসাউয়ের প্রিয় প্রধান খাবার।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-com-feijao-gb",
@@ -6055,7 +6267,11 @@
    "bay-leaf"
   ],
   "description": "Rice and beans cooked together, the everyday plate of Guinea-Bissau.",
-  "description_bn": "ভাত ও শিম একসঙ্গে রান্না, গিনি-বিসাউয়ের প্রতিদিনের থালা।"
+  "description_bn": "ভাত ও শিম একসঙ্গে রান্না, গিনি-বিসাউয়ের প্রতিদিনের থালা।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-de-camarao-gb",
@@ -6168,7 +6384,11 @@
    "parsley"
   ],
   "description": "Prawns simmered into tomato rice, a coastal one-pot from Bissau.",
-  "description_bn": "টমেটো ভাতে সেদ্ধ চিংড়ি, বিসাউয়ের উপকূলীয় এক পাত্রের খাবার।"
+  "description_bn": "টমেটো ভাতে সেদ্ধ চিংড়ি, বিসাউয়ের উপকূলীয় এক পাত্রের খাবার।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dibi-gb",
@@ -6276,7 +6496,11 @@
    "scotch-bonnet"
   ],
   "description": "Grilled lamb skewers with caramelised onion and mustard sauce, Bissau street food.",
-  "description_bn": "ক্যারামেল করা পেঁয়াজ ও সরিষার সসসহ গ্রিল করা ভেড়ার শিক, বিসাউয়ের রাস্তার খাবার।"
+  "description_bn": "ক্যারামেল করা পেঁয়াজ ও সরিষার সসসহ গ্রিল করা ভেড়ার শিক, বিসাউয়ের রাস্তার খাবার।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bissap-gb",
@@ -6347,7 +6571,7 @@
    "kcal": 235,
    "protein": 1,
    "carbs": 63,
-   "fat": 0,
+   "fat": 0.4,
    "fiber_g": 12.6,
    "sugar_g": 63.0,
    "sodium_mg": 142,
@@ -6381,7 +6605,11 @@
    "pineapple"
   ],
   "description": "Deep-red hibiscus juice sweetened with sugar, the West African drink of celebrations.",
-  "description_bn": "চিনি মেশানো গাঢ় লাল জবা ফুলের রস, পশ্চিম আফ্রিকার উৎসবের পানীয়।"
+  "description_bn": "চিনি মেশানো গাঢ় লাল জবা ফুলের রস, পশ্চিম আফ্রিকার উৎসবের পানীয়।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sumo-de-tamarindo-gb",
@@ -6450,7 +6678,7 @@
    "kcal": 253,
    "protein": 1,
    "carbs": 68,
-   "fat": 0,
+   "fat": 0.3,
    "fiber_g": 10.2,
    "sugar_g": 35.1,
    "sodium_mg": 141,
@@ -6483,7 +6711,11 @@
    "pudina"
   ],
   "description": "A tart-sweet tamarind juice, chilled and sold in bottles at roadside stalls.",
-  "description_bn": "টক-মিষ্টি তেঁতুলের রস, ঠান্ডা করে রাস্তার দোকানে বোতলে বিক্রি হয়।"
+  "description_bn": "টক-মিষ্টি তেঁতুলের রস, ঠান্ডা করে রাস্তার দোকানে বোতলে বিক্রি হয়।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolo-de-mandioca-gb",
@@ -6591,7 +6823,11 @@
    "coconut"
   ],
   "description": "A moist cassava and coconut cake, baked golden for family gatherings.",
-  "description_bn": "নরম কাসাভা ও নারকেলের কেক, পরিবারের সমাবেশে সোনালি করে বেক করা হয়।"
+  "description_bn": "নরম কাসাভা ও নারকেলের কেক, পরিবারের সমাবেশে সোনালি করে বেক করা হয়।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pasteis-de-peixe-gb",
@@ -6707,7 +6943,11 @@
    "lemon"
   ],
   "description": "Crisp fried pastries filled with seasoned fish, sold hot at Bissau markets.",
-  "description_bn": "মশলাদার মাছ ভরা মচমচে ভাজা পেস্ট্রি, বিসাউয়ের বাজারে গরম বিক্রি হয়।"
+  "description_bn": "মশলাদার মাছ ভরা মচমচে ভাজা পেস্ট্রি, বিসাউয়ের বাজারে গরম বিক্রি হয়।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mafe-gb",
@@ -6820,7 +7060,11 @@
    "cabbage"
   ],
   "description": "Chicken stewed in a thick peanut sauce with tomato, served over white rice.",
-  "description_bn": "ঘন চিনাবাদামের সসে টমেটোসহ সেদ্ধ মুরগি, সাদা ভাতের ওপর পরিবেশিত হয়।"
+  "description_bn": "ঘন চিনাবাদামের সসে টমেটোসহ সেদ্ধ মুরগি, সাদা ভাতের ওপর পরিবেশিত হয়।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "thiakry-gb",
@@ -6848,16 +7092,16 @@
    "Water - 1 litre"
   ],
   "ingredients_bn": [
-   "মিলেট (চিনা) - 200 g",
-   "দই - 300 g",
-   "কনডেন্সড মিল্ক - 40 g",
-   "ক্যাস্টার সুগার - 80 g",
-   "কিশমিশ - 20 g",
-   "জায়ফল - 1/2 teaspoon, কোরানো (2 g)",
-   "ক্রিম - 150 ml (ঐচ্ছিক)",
-   "নারকেল - 200 g (ঐচ্ছিক)",
-   "লবণ - 1 teaspoon (5 g)",
-   "পানি - 1 litre"
+   "মিলেট (চিনা) - 200 গ্রাম",
+   "দই - 300 গ্রাম",
+   "কনডেন্সড মিল্ক - 40 গ্রাম",
+   "ক্যাস্টার সুগার - 80 গ্রাম",
+   "কিশমিশ - 20 গ্রাম",
+   "জায়ফল - 1/2 চা চামচ, কোরানো (2 গ্রাম)",
+   "ক্রিম - 150 মিলি (ঐচ্ছিক)",
+   "নারকেল - 200 গ্রাম (ঐচ্ছিক)",
+   "লবণ - 1 চা চামচ (5 গ্রাম)",
+   "পানি - 1 লিটার"
   ],
   "steps_en": [
    "Measure out all the ingredients and set out small bowls or cups for serving. Lightly grease the cups if the recipe needs to turn out, or leave them plain if you will serve the Thiakry in the cup itself.",
@@ -6930,7 +7174,11 @@
    "coconut"
   ],
   "description": "Steamed millet couscous folded into sweetened yogurt with raisins, a festive dessert.",
-  "description_bn": "ভাপানো বাজরার কুসকুস মিষ্টি দইয়ে কিশমিশসহ মেশানো, উৎসবের মিষ্টি।"
+  "description_bn": "ভাপানো বাজরার কুসকুস মিষ্টি দইয়ে কিশমিশসহ মেশানো, উৎসবের মিষ্টি।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "canja-gb",
@@ -6959,17 +7207,17 @@
    "Cooking Oil - 3 tablespoons (45 ml)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g",
-   "লম্বা দানার সাদা চাল - 300 g",
-   "পেঁয়াজ - 250 g",
-   "রসুন - 4 কোয়া (10 g)",
+   "মুরগি - 500 গ্রাম",
+   "লম্বা দানার সাদা চাল - 300 গ্রাম",
+   "পেঁয়াজ - 250 গ্রাম",
+   "রসুন - 4 কোয়া (10 গ্রাম)",
    "লেবু - 2টি",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "গাজর - 250 g (ঐচ্ছিক)",
-   "পার্সলে - 2 teaspoons (10 g) (ঐচ্ছিক)",
-   "লবণ - 1 teaspoon (5 g)",
-   "পানি - 1 litre",
-   "রান্নার তেল - 3 tablespoons (45 ml)"
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "গাজর - 250 গ্রাম (ঐচ্ছিক)",
+   "পার্সলে - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "লবণ - 1 চা চামচ (5 গ্রাম)",
+   "পানি - 1 লিটার",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)"
   ],
   "steps_en": [
    "Wash and prepare all the vegetables and the Long-Grain White Rice: peel and chop the onion, crush the garlic and ginger, and cut the Long-Grain White Rice into even bite-size pieces. Wash your hands well after touching raw meat or fish, and keep the raw pieces away from cooked food.",
@@ -7045,7 +7293,11 @@
    "parsley"
   ],
   "description": "A comforting chicken and rice soup with garlic and lime, served at celebrations.",
-  "description_bn": "রসুন ও লেবুর আরামদায়ক মুরগি-ভাতের স্যুপ, উৎসবে পরিবেশিত হয়।"
+  "description_bn": "রসুন ও লেবুর আরামদায়ক মুরগি-ভাতের স্যুপ, উৎসবে পরিবেশিত হয়।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "calulu-gb",
@@ -7149,7 +7401,7 @@
    "tomato",
    "piyaj",
    "roshun",
-   "dherosh",
+   "okra",
    "kacha-morich"
   ],
   "optional": [
@@ -7157,7 +7409,11 @@
    "lebur-rosh"
   ],
   "description": "Bissau-Guinean stew of fish or meat with vegetables and spices — named as a national dish of Guinea-Bissau.",
-  "description_bn": "মাছ বা মাংস, সবজি ও মশলার বিসাউ-গিনির তরকারি — গিনি-বিসাউয়ের জাতীয় খাবার হিসেবে পরিচিত।"
+  "description_bn": "মাছ বা মাংস, সবজি ও মশলার বিসাউ-গিনির তরকারি — গিনি-বিসাউয়ের জাতীয় খাবার হিসেবে পরিচিত।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jollof-rice-gb",
@@ -7185,16 +7441,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "লম্বা দানার সাদা চাল - 300 g",
-   "টমেটো - 300 g",
-   "পেঁয়াজ - 200 g",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
-   "রসুন - 2 teaspoons (10 g)",
-   "ধোঁয়ায় শুকানো মাছ - 250 g",
+   "লম্বা দানার সাদা চাল - 300 গ্রাম",
+   "টমেটো - 300 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "ধোঁয়ায় শুকানো মাছ - 250 গ্রাম",
    "পাম তেল - ৩ টেবিল চামচ",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the rice 3 to 4 times in cold water, drain, and soak for 20 minutes. Flake the smoked fish, picking out any bones.",
@@ -7261,7 +7517,11 @@
   ],
   "optional": [],
   "description": "Bissau take on jollof-style rice, cooked in tomato sauce with smoked fish.",
-  "description_bn": "বিসাউ ধাঁচের জোলফ ভাত, টমেটোর সসে ধোঁয়াটে মাছ দিয়ে রান্না।"
+  "description_bn": "বিসাউ ধাঁচের জোলফ ভাত, টমেটোর সসে ধোঁয়াটে মাছ দিয়ে রান্না।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-peixe-gb",
@@ -7289,16 +7549,16 @@
    "Water - 1.2 litres (as needed)"
   ],
   "ingredients_bn": [
-   "ম্যাকেরেল মাছ - 500 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "গাজর - 200 g",
-   "বাঁধাকপি - 300 g",
-   "লেবু - 1 lemon (50 g)",
+   "ম্যাকেরেল মাছ - 500 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "গাজর - 200 গ্রাম",
+   "বাঁধাকপি - 300 গ্রাম",
+   "লেবু - 1 লেবু (50 গ্রাম)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 1.2 litre (প্রয়োজনমতো)"
+   "পানি - 1.2 লিটার (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash the mackerel and pat dry, cut it into large pieces, and rub with lemon juice and salt. Leave for 15 minutes. Wash your hands well after touching raw fish.",
@@ -7365,7 +7625,11 @@
   ],
   "optional": [],
   "description": "Clear fish soup with vegetables, a light coastal starter.",
-  "description_bn": "সবজি দিয়ে পরিষ্কার মাছের স্যুপ, উপকূলের হালকা শুরুর খাবার।"
+  "description_bn": "সবজি দিয়ে পরিষ্কার মাছের স্যুপ, উপকূলের হালকা শুরুর খাবার।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "caldeirada-gb",
@@ -7393,16 +7657,16 @@
    "Water - 400 ml (as needed)"
   ],
   "ingredients_bn": [
-   "গ্রুপার মাছ - 400 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "আলু - 300 g",
-   "লেবু - 1 lemon (50 g)",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
+   "গ্রুপার মাছ - 400 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "আলু - 300 গ্রাম",
+   "লেবু - 1 লেবু (50 গ্রাম)",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 400 ml (প্রয়োজনমতো)"
+   "পানি - 400 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash the grouper and pat dry, cut it into large chunks, and rub with lemon juice and salt. Leave for 15 minutes. Wash your hands well after touching raw fish.",
@@ -7469,7 +7733,11 @@
   ],
   "optional": [],
   "description": "Fish stew with potato and tomato, simmered gently in the Bissau style.",
-  "description_bn": "আলু ও টমেটো দিয়ে মাছের ঝোল, বিসাউ ধাঁচে ধীরে রান্না।"
+  "description_bn": "আলু ও টমেটো দিয়ে মাছের ঝোল, বিসাউ ধাঁচে ধীরে রান্না।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-de-galinha-gb",
@@ -7497,16 +7765,16 @@
    "Water - 600 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g",
-   "লম্বা দানার সাদা চাল - 300 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "গাজর - 200 g",
-   "তেজপাতা - 2-3 leaves (5 g)",
+   "মুরগি - 500 গ্রাম",
+   "লম্বা দানার সাদা চাল - 300 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "গাজর - 200 গ্রাম",
+   "তেজপাতা - 2-3 পাতা (5 গ্রাম)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 600 ml (প্রয়োজনমতো)"
+   "পানি - 600 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the chicken into even pieces, rinse and pat dry, and rub with salt. Wash your hands well after touching raw chicken.",
@@ -7573,7 +7841,11 @@
   ],
   "optional": [],
   "description": "Chicken rice cooked in a seasoned broth, a Portuguese-rooted home dish.",
-  "description_bn": "মসলাদার ঝোলে রান্না করা মুরগির ভাত, পর্তুগিজ ধাঁচের ঘরোয়া খাবার।"
+  "description_bn": "মসলাদার ঝোলে রান্না করা মুরগির ভাত, পর্তুগিজ ধাঁচের ঘরোয়া খাবার।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yassa-gb",
@@ -7601,16 +7873,16 @@
    "Water - 300 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g",
-   "পেঁয়াজ - 400 g",
-   "লেবু - 2 lemons (100 g)",
-   "সরষে সস - 2 teaspoons (10 g)",
-   "রসুন - 2 teaspoons (10 g)",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
-   "লম্বা দানার সাদা চাল - 300 g",
+   "মুরগি - 500 গ্রাম",
+   "পেঁয়াজ - 400 গ্রাম",
+   "লেবু - 2 লেবু (100 গ্রাম)",
+   "সরষে সস - 2 চা চামচ (10 গ্রাম)",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
+   "লম্বা দানার সাদা চাল - 300 গ্রাম",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 300 ml (প্রয়োজনমতো)"
+   "পানি - 300 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the chicken into even pieces, rinse and pat dry. Wash your hands well after touching raw chicken.",
@@ -7677,7 +7949,11 @@
   ],
   "optional": [],
   "description": "Chicken in the tangy onion and lemon sauce of the Bissau-Guinean kitchen.",
-  "description_bn": "বিসাউ-গিনির রান্নাঘরের টক পেঁয়াজ ও লেবুর সসে মুরগি।"
+  "description_bn": "বিসাউ-গিনির রান্নাঘরের টক পেঁয়াজ ও লেবুর সসে মুরগি।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "caldo-de-chabeu-gb",
@@ -7707,16 +7983,16 @@
   ],
   "ingredients_bn": [
    "পাম তেল - ৩ টেবিল চামচ",
-   "মুরগি - 500 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "ঢেঁড়স - 200 g",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
-   "পাম ফলের শাঁস - 300 g",
+   "মুরগি - 500 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "ঢেঁড়স - 200 গ্রাম",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
+   "পাম ফলের শাঁস - 300 গ্রাম",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Soak the palm nut pulp in 500 ml of warm water for 15 minutes, then squeeze it well with your hands and strain it. A thick orange juice will come out; throw away the skins and fibres.",
@@ -7784,7 +8060,11 @@
   ],
   "optional": [],
   "description": "Rich palm-oil stew with chicken and okra, a Bissau everyday pot.",
-  "description_bn": "পাম তেলের ঘন ঝোলে মুরগি ও ঢেঁড়স, বিসাউয়ের প্রতিদিনের রান্না।"
+  "description_bn": "পাম তেলের ঘন ঝোলে মুরগি ও ঢেঁড়স, বিসাউয়ের প্রতিদিনের রান্না।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "badadji-gb",
@@ -7811,15 +8091,15 @@
    "Water - 600 ml (as needed)"
   ],
   "ingredients_bn": [
-   "লম্বা দানার সাদা চাল - 300 g",
-   "দই - 300 g",
+   "লম্বা দানার সাদা চাল - 300 গ্রাম",
+   "দই - 300 গ্রাম",
    "পাম তেল - ৩ টেবিল চামচ",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 600 ml (প্রয়োজনমতো)"
+   "পানি - 600 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the rice 3 to 4 times in cold water and drain. Bring 600 ml of water and a pinch of salt to a boil in a large pot on high heat.",
@@ -7885,7 +8165,11 @@
   ],
   "optional": [],
   "description": "Rice with plain yogurt, often served with a drizzle of palm oil.",
-  "description_bn": "সাদা দইয়ের সঙ্গে ভাত, প্রায়ই একটু পাম তেল ছিটিয়ে পরিবেশন করা হয়।"
+  "description_bn": "সাদা দইয়ের সঙ্গে ভাত, প্রায়ই একটু পাম তেল ছিটিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-de-cabra-gb",
@@ -7913,16 +8197,16 @@
    "Water - 600 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ছাগলের মাংস - 500 g",
-   "লম্বা দানার সাদা চাল - 300 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
-   "তেজপাতা - 2-3 leaves (5 g)",
+   "ছাগলের মাংস - 500 গ্রাম",
+   "লম্বা দানার সাদা চাল - 300 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
+   "তেজপাতা - 2-3 পাতা (5 গ্রাম)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 600 ml (প্রয়োজনমতো)"
+   "পানি - 600 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the goat meat into even pieces, rinse and pat dry, and rub with salt. Wash your hands well after touching raw meat. Goat meat is tougher than beef, so it needs a longer cooking time.",
@@ -7989,7 +8273,11 @@
   ],
   "optional": [],
   "description": "Rice cooked with goat meat, a festive Bissau-Guinean one-pot.",
-  "description_bn": "ছাগলের মাংস দিয়ে রান্না করা ভাত, বিসাউ-গিনির উৎসবের এক পাত্রের খাবার।"
+  "description_bn": "ছাগলের মাংস দিয়ে রান্না করা ভাত, বিসাউ-গিনির উৎসবের এক পাত্রের খাবার।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cafrial",
@@ -8095,7 +8383,11 @@
    "dhonepata"
   ],
   "description": "Grilled chicken marinated in lemon, garlic and piri piri chilli.",
-  "description_bn": "লেবু, রসুন ও পিরি পিরি মরিচে ম্যারিনেট করা গ্রিল মুরগি।"
+  "description_bn": "লেবু, রসুন ও পিরি পিরি মরিচে ম্যারিনেট করা গ্রিল মুরগি।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-de-peixe-gb",
@@ -8211,7 +8503,11 @@
    "scotch-bonnet"
   ],
   "description": "Guinea-Bissau's fish rice with tomato and peppers — a coastal classic.",
-  "description_bn": "গিনি-বিসাউয়ের মাছের ভাত টমেটো ও মরিচ দিয়ে — উপকূলের আসল খাবার।"
+  "description_bn": "গিনি-বিসাউয়ের মাছের ভাত টমেটো ও মরিচ দিয়ে — উপকূলের আসল খাবার।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "caldo-de-mancarra",
@@ -8323,7 +8619,11 @@
    "lemon"
   ],
   "description": "Guinea-Bissau's peanut chicken stew — the country's beloved one-pot meal.",
-  "description_bn": "গিনি-বিসাউয়ের চিনাবাদামের মুরগির স্টু — দেশের প্রিয় এক হাঁড়ির খাবার।"
+  "description_bn": "গিনি-বিসাউয়ের চিনাবাদামের মুরগির স্টু — দেশের প্রিয় এক হাঁড়ির খাবার।",
+  "cuisines": [
+   "Guinea-Bissau"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "caril-de-carne-gb",
@@ -8383,7 +8683,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1359.0,
    "protein": 71.5,
@@ -8426,7 +8726,10 @@
   "description": "Caril de Carne — Bissau-Guinean beef curry with tomato, peppers and cumin.",
   "description_bn": "কারিল দে কার্নে — টমেটো, মরিচ ও জিরা দিয়ে রান্না গিনি-বিসাউয়ের গরুর তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "caril-de-atum-gb",
@@ -8486,7 +8789,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1147.0,
    "protein": 66.1,
@@ -8529,7 +8832,10 @@
   "description": "Caril de Atum — Bissau-Guinean tuna curry with tomato, peppers and cumin.",
   "description_bn": "কারিল দে আতুম — টমেটো, মরিচ ও জিরা দিয়ে রান্না গিনি-বিসাউয়ের টুনা মাছের তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "calulu-camarao-gb",
@@ -8589,7 +8895,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 411.8,
    "protein": 45.6,
@@ -8632,7 +8938,10 @@
   "description": "Calulu de Camarão — Bissau-Guinean cassava-leaf stew with prawns.",
   "description_bn": "কালুলু দে কামারাও — চিংড়ি দিয়ে রান্না গিনি-বিসাউয়ের কাসাভা পাতার ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "caldo-de-camarao-gb",
@@ -8692,7 +9001,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1013.2,
    "protein": 55.3,
@@ -8735,7 +9044,10 @@
   "description": "Caldo de Camarão — Bissau-Guinean prawn broth with tomato and peppers.",
   "description_bn": "কালদো দে কামারাও — টমেটো ও মরিচ দিয়ে রান্না গিনি-বিসাউয়ের চিংড়ির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "canja-de-peixe-gb",
@@ -8795,7 +9107,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1246.7,
    "protein": 73.7,
@@ -8838,7 +9150,10 @@
   "description": "Canja de Peixe — Bissau-Guinean fish and rice soup with potato and carrot.",
   "description_bn": "কাঞ্জা দে পেইশে — আলু ও গাজর দিয়ে রান্না গিনি-বিসাউয়ের মাছ ও চালের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "cafrial-de-galinha-gb",
@@ -8898,7 +9213,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 587.3,
    "protein": 67.0,
@@ -8941,7 +9256,10 @@
   "description": "Cafrial de Galinha — Bissau-Guinean grilled chicken marinated in lemon and chilli.",
   "description_bn": "কাফ্রিয়াল দে গালিনিয়া — লেবু ও মরিচে মাখিয়ে গ্রিল করা গিনি-বিসাউয়ের মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "caldeirada-de-peixe-gb",
@@ -9001,7 +9319,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1122.7,
    "protein": 71.3,
@@ -9044,7 +9362,10 @@
   "description": "Caldeirada de Peixe — Bissau-Guinean fish stew with tomato, peppers and lemon.",
   "description_bn": "কালদেইরাদা দে পেইশে — টমেটো, মরিচ ও লেবু দিয়ে রান্না গিনি-বিসাউয়ের মাছের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "dibi-de-galinha-gb",
@@ -9104,7 +9425,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 587.3,
    "protein": 67.0,
@@ -9147,7 +9468,10 @@
   "description": "Dibi de Galinha — Bissau-Guinean grilled chicken with onion, lemon and chilli.",
   "description_bn": "দিবি দে গালিনিয়া — পেঁয়াজ, লেবু ও মরিচ দিয়ে গ্রিল করা গিনি-বিসাউয়ের মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "sopa-de-camarao-gb",
@@ -9207,7 +9531,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1013.2,
    "protein": 55.3,
@@ -9250,7 +9574,10 @@
   "description": "Sopa de Camarão — Bissau-Guinean prawn soup with tomato and peppers.",
   "description_bn": "সোপা দে কামারাও — টমেটো ও মরিচ দিয়ে রান্না গিনি-বিসাউয়ের চিংড়ির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "sumo-de-goyaba-gb",
@@ -9282,17 +9609,17 @@
    "আম"
   ],
   "steps_en": [
-   "Wash and prepare Guava, Chini Chikon (Fine Sugar), Water and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Guava and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Mint and stir until fragrant.",
-   "Add Guava, Chini Chikon (Fine Sugar), Water and Lemon and stir to mix everything together.",
+   "Add Guava, Fine Sugar, Water and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Mango near the end so it stays fresh.",
    "Sprinkle over Mint and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "পেয়ারা, চিকন চিনি, পানি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেয়ারা ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পুদিনা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "পেয়ারা, চিকন চিনি, পানি ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9304,7 +9631,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 237.6,
    "protein": 4.7,
@@ -9344,7 +9671,10 @@
   "description": "Sumo de Goiaba — fresh Bissau-Guinean guava juice with lemon and mint.",
   "description_bn": "সুমো দে গোইয়াবা — লেবু ও পুদিনা দিয়ে তৈরি তাজা গিনি-বিসাউয়ের পেয়ারার জুস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "arroz-de-lagosta-gb",
@@ -9404,7 +9734,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1034.2,
    "protein": 56.8,
@@ -9447,7 +9777,10 @@
   "description": "Rice cooked with lobster, tomato and peppers.",
   "description_bn": "লবস্টার, টমেটো ও মরিচের সঙ্গে রান্না করা ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "arroz-de-caranguejo-gb",
@@ -9507,7 +9840,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1028.2,
    "protein": 55.2,
@@ -9550,7 +9883,10 @@
   "description": "Rice cooked with crab, tomato and peppers.",
   "description_bn": "কাঁকড়া, টমেটো ও মরিচের সঙ্গে রান্না করা ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "caldeirada-de-camarao-gb",
@@ -9588,10 +9924,10 @@
    "জলপাই তেল"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Shrimp (Prawns), Tomato and Capsicum and stir to mix everything together.",
+   "Add Shrimp, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lime, Green Chilli and Olive Oil near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -9610,7 +9946,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 428.5,
    "protein": 34.9,
@@ -9653,7 +9989,10 @@
   "description": "Shrimp stewed with tomato, onion and peppers.",
   "description_bn": "টমেটো, পেঁয়াজ ও মরিচের সঙ্গে রান্না করা চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "caldeirada-de-lagosta-gb",
@@ -9713,7 +10052,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 481.0,
    "protein": 42.6,
@@ -9756,7 +10095,10 @@
   "description": "Lobster stewed with tomato, onion and peppers.",
   "description_bn": "টমেটো, পেঁয়াজ ও মরিচের সঙ্গে রান্না করা লবস্টার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "calulu-lagosta-gb",
@@ -9814,7 +10156,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 428.8,
    "protein": 46.9,
@@ -9856,7 +10198,10 @@
   "description": "Cassava leaf calulu with lobster, tomato and palm oil.",
   "description_bn": "লবস্টার, টমেটো ও পাম তেলে কাসাভা পাতার কালুলু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "caril-de-lagosta-gb",
@@ -9916,7 +10261,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 520.5,
    "protein": 44.2,
@@ -9959,7 +10304,10 @@
   "description": "Lobster curry with coconut milk, tomato and onion.",
   "description_bn": "নারকেলের দুধ, টমেটো ও পেঁয়াজের সঙ্গে লবস্টারের কারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "caril-de-caranguejo-gb",
@@ -10019,7 +10367,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 514.5,
    "protein": 42.6,
@@ -10062,7 +10410,10 @@
   "description": "Crab curry with coconut milk, tomato and onion.",
   "description_bn": "নারকেলের দুধ, টমেটো ও পেঁয়াজের সঙ্গে কাঁকড়ার কারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "sopa-de-lagosta-gb",
@@ -10122,7 +10473,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 534.2,
    "protein": 44.9,
@@ -10165,7 +10516,10 @@
   "description": "Lobster soup with tomato, onion and peppers.",
   "description_bn": "টমেটো, পেঁয়াজ ও মরিচের সঙ্গে লবস্টারের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "sopa-de-caranguejo-gb",
@@ -10225,7 +10579,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 528.2,
    "protein": 43.3,
@@ -10268,7 +10622,10 @@
   "description": "Crab soup with tomato, onion and peppers.",
   "description_bn": "টমেটো, পেঁয়াজ ও মরিচের সঙ্গে কাঁকড়ার স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "bolo-de-limao-gb",
@@ -10306,16 +10663,16 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Sugar, Egg, Lemon and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Sugar, Egg, Lemon and Vanilla Bean and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Egg, Lemon and Vanilla Bean and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Icing Sugar, Coconut and Lime near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চিনি, ডিম, লেবু ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "ময়দা, চিনি, ডিম, লেবু ও ভ্যানিলা বিন দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -10326,7 +10683,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1485.5,
    "protein": 37.9,
@@ -10369,7 +10726,10 @@
   "description": "Baked lemon cake with vanilla on a buttery base.",
   "description_bn": "মাখনের ভিত্তির ওপর ভ্যানিলার সঙ্গে বেক করা লেবুর কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "calulu-atum-gb",
@@ -10425,7 +10785,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 560.5,
    "protein": 56.6,
@@ -10466,7 +10826,10 @@
   "description": "Tuna with cassava leaves in palm oil.",
   "description_bn": "তালের তেলে কাসাভা পাতা দিয়ে টুনা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "caril-de-atum-com-coco-gb",
@@ -10524,7 +10887,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 640.9,
    "protein": 53.6,
@@ -10566,7 +10929,10 @@
   "description": "Tuna curry with coconut milk and spices.",
   "description_bn": "নারকেলের দুধ ও মশলা দিয়ে টুনা মাছের তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "arroz-de-atum-com-coco-gb",
@@ -10600,10 +10966,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Tuna, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Tuna, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Basmati Rice (General), Tuna, Tomato and Coconut Milk and stir to mix everything together.",
+   "Add Basmati Rice, Tuna, Tomato and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves near the end so it stays fresh.",
    "Give it one last gentle stir.",
@@ -10622,7 +10988,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1313.2,
    "protein": 65.8,
@@ -10663,7 +11029,10 @@
   "description": "Rice with tuna in coconut milk.",
   "description_bn": "নারকেলের দুধে টুনা মাছের ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "sopa-de-atum-gb",
@@ -10719,7 +11088,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 508.7,
    "protein": 53.8,
@@ -10760,7 +11129,10 @@
   "description": "Tuna soup with tomato, onion and peppers.",
   "description_bn": "টমেটো, পেঁয়াজ ও মরিচ দিয়ে টুনা মাছের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "caldeirada-de-atum-gb",
@@ -10816,7 +11188,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 508.7,
    "protein": 53.8,
@@ -10857,7 +11229,10 @@
   "description": "Tuna and potato stew with tomato.",
   "description_bn": "টমেটো দিয়ে টুনা মাছ ও আলুর তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "pasteis-de-atum-gb",
@@ -10891,17 +11266,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Tuna, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tuna, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Moida (Refined Flour), Tuna and Tomato and stir to mix everything together.",
+   "Add Refined Flour, Tuna and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, টুনা মাছ, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টুনা মাছ, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ময়দা, টুনা মাছ ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10913,7 +11288,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1295.7,
    "protein": 71.2,
@@ -10954,7 +11329,10 @@
   "description": "Crisp pastries filled with tuna and tomato.",
   "description_bn": "টুনা মাছ ও টমেটো ভরা মচমচে পিঠা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "caldo-de-atum-gb",
@@ -11010,7 +11388,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 508.7,
    "protein": 53.8,
@@ -11051,7 +11429,10 @@
   "description": "Light tuna broth with tomato and herbs.",
   "description_bn": "টমেটো ও ভেষজ দিয়ে হালকা টুনা মাছের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "arroz-de-polvo-com-coco-gb",
@@ -11085,10 +11466,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Octopus, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Octopus, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Basmati Rice (General), Octopus, Tomato and Coconut Milk and stir to mix everything together.",
+   "Add Basmati Rice, Octopus, Tomato and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves near the end so it stays fresh.",
    "Give it one last gentle stir.",
@@ -11107,7 +11488,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1189.2,
    "protein": 48.9,
@@ -11148,7 +11529,10 @@
   "description": "Rice with octopus in coconut milk.",
   "description_bn": "নারকেলের দুধে অক্টোপাসের ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "caril-de-polvo-com-coco-gb",
@@ -11206,7 +11590,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 516.9,
    "protein": 36.8,
@@ -11248,7 +11632,10 @@
   "description": "Octopus curry with coconut milk and spices.",
   "description_bn": "নারকেলের দুধ ও মশলা দিয়ে অক্টোপাসের তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "sopa-de-polvo-gb",
@@ -11304,7 +11691,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 384.7,
    "protein": 37.0,
@@ -11345,7 +11732,10 @@
   "description": "Octopus soup with tomato, onion and peppers.",
   "description_bn": "টমেটো, পেঁয়াজ ও মরিচ দিয়ে অক্টোপাসের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "bolo-de-laranja-gb",
@@ -11383,16 +11773,16 @@
    "জায়ফল"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Sugar, Egg, Baking Powder and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Milk in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Sugar, Egg, Baking Powder, Vanilla Bean and Milk and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Egg, Baking Powder, Vanilla Bean and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Nutmeg near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চিনি, ডিম, বেকিং পাউডার ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও দুধ গরম করুন।",
    "ময়দা, চিনি, ডিম, বেকিং পাউডার, ভ্যানিলা বিন ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -11403,7 +11793,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1132.3,
    "protein": 37.6,
@@ -11446,7 +11836,10 @@
   "description": "Soft moist orange cake with a bright citrus flavour.",
   "description_bn": "উজ্জ্বল কমলার স্বাদযুক্ত নরম আর্দ্র কমলার কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "arroz-de-coco-gb",
@@ -11506,7 +11899,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1512.1,
    "protein": 21.9,
@@ -11549,7 +11942,10 @@
   "description": "Fragrant rice cooked in coconut milk with onion and bay leaf.",
   "description_bn": "পেঁয়াজ ও তেজপাতা দিয়ে নারকেলের দুধে রান্না করা সুগন্ধি ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "lagosta-grelhada-gb",
@@ -11587,7 +11983,7 @@
    "স্কচ বনেট"
   ],
   "steps_en": [
-   "Wash and prepare Lobster, Lime and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lobster and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Olive Oil in a large pot over medium heat.",
    "Add Garlic Powder and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Lobster and Lime and stir to mix everything together.",
@@ -11597,7 +11993,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "লবস্টার, কাগজি লেবু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লবস্টার ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও জলপাই তেল গরম করুন।",
    "রসুন গুঁড়া দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "লবস্টার ও কাগজি লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11609,7 +12005,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 511.1,
    "protein": 39.8,
@@ -11652,7 +12048,10 @@
   "description": "Grilled lobster brushed with garlic butter, lime and parsley.",
   "description_bn": "রসুনের মাখন, লেবু ও পার্সলে দিয়ে গ্রিল করা লবস্টার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "caranguejo-grelhado-gb",
@@ -11690,7 +12089,7 @@
    "জলপাই তেল"
   ],
   "steps_en": [
-   "Wash and prepare Crab, Lime and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Crab and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Olive Oil in a large pot over medium heat.",
    "Add Garlic Powder and cook until soft and fragrant, stirring often, then add Black Pepper and Scotch Bonnet and stir until fragrant.",
    "Add Crab and Lime and stir to mix everything together.",
@@ -11700,7 +12099,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কাঁকড়া, কাগজি লেবু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাঁকড়া ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও জলপাই তেল গরম করুন।",
    "রসুন গুঁড়া দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও স্কচ বনেট দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কাঁকড়া ও কাগজি লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11712,7 +12111,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 505.1,
    "protein": 38.2,
@@ -11755,7 +12154,10 @@
   "description": "Grilled crab in the shell with garlic butter, lime and hot pepper.",
   "description_bn": "রসুনের মাখন, লেবু ও ঝাল মরিচ দিয়ে খোসাসহ গ্রিল করা কাঁকড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "polvo-a-lagareiro-gb",
@@ -11793,7 +12195,7 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Octopus, Potato, Parsley and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Octopus, Potato and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic Powder and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Octopus, Potato and Lemon and stir to mix everything together.",
@@ -11803,7 +12205,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "অক্টোপাস, আলু, পার্সলে ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "অক্টোপাস, আলু ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন গুঁড়া দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "অক্টোপাস, আলু ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11815,7 +12217,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 516.7,
    "protein": 34.9,
@@ -11858,7 +12260,10 @@
   "description": "Tender roasted octopus with golden potatoes, olive oil and garlic.",
   "description_bn": "সোনালি আলু, অলিভ অয়েল ও রসুন দিয়ে ভাজা নরম অক্টোপাস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "bacalhau-com-natas-gb",
@@ -11920,7 +12325,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 832.5,
    "protein": 69.8,
@@ -11964,7 +12369,10 @@
   "description": "Salt cod baked in cream with potatoes, onion and nutmeg until golden.",
   "description_bn": "আলু, পেঁয়াজ ও জায়ফল দিয়ে ক্রিমে সোনালি করে বেক করা নোনতা কড মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "feijoada-guineense",
@@ -12004,10 +12412,10 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Black Beans (Cooked), Red Kidney Beans, Beef Shank, Goat Meat and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Black Beans, Red Kidney Beans, Beef Shank, Goat Meat and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic Powder and cook until soft and fragrant, stirring often, then add Bay Leaf and Black Pepper and stir until fragrant.",
-   "Add Black Beans (Cooked), Red Kidney Beans, Beef Shank and Goat Meat and stir to mix everything together.",
+   "Add Black Beans, Red Kidney Beans, Beef Shank and Goat Meat and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tomato and Green Chilli near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12026,7 +12434,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1039.8,
    "protein": 123.4,
@@ -12070,7 +12478,10 @@
   "description": "Hearty bean stew with beef and goat, slow-cooked with onion, garlic and bay leaf.",
   "description_bn": "পেঁয়াজ, রসুন ও তেজপাতা দিয়ে ধীরে রান্না করা গরু ও ছাগলের মাংসের ডালের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "cuscuz-de-milho-gb",
@@ -12106,7 +12517,7 @@
    "জায়ফল"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Sugar and Coconut Flakes — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Coconut Flakes — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk, Milk and Butter in a large pot over medium heat.",
    "Add Cornmeal, Sugar, Coconut Flakes, Coconut Milk and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -12115,7 +12526,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, চিনি ও নারকেলের ফ্লেকস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "নারকেলের ফ্লেকস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ, দুধ ও মাখন গরম করুন।",
    "ভুট্টার গুঁড়া, চিনি, নারকেলের ফ্লেকস, নারকেলের দুধ ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -12126,7 +12537,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1120.2,
    "protein": 17.2,
@@ -12168,7 +12579,10 @@
   "description": "Steamed sweet corn couscous with coconut milk, served warm with butter.",
   "description_bn": "নারকেলের দুধ দিয়ে তৈরি ভাপা মিষ্টি ভুট্টার কুসকুস, মাখন দিয়ে গরম পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "doce-de-papaia-gb",
@@ -12204,7 +12618,7 @@
    "শুকনো আদা গুঁড়া"
   ],
   "steps_en": [
-   "Wash and prepare Papaya, Sugar, Lime, Lemon, Vanilla Bean and Coconut Flakes — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Papaya, Lime, Lemon and Coconut Flakes — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Papaya, Sugar, Lime, Lemon, Vanilla Bean and Coconut Flakes and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -12213,7 +12627,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "পেঁপে, চিনি, কাগজি লেবু, লেবু, ভ্যানিলা বিন ও নারকেলের ফ্লেকস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁপে, কাগজি লেবু, লেবু ও নারকেলের ফ্লেকস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁপে, চিনি, কাগজি লেবু, লেবু, ভ্যানিলা বিন ও নারকেলের ফ্লেকস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -12224,7 +12638,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 460.3,
    "protein": 5.2,
@@ -12266,7 +12680,10 @@
   "description": "Sweet papaya preserve simmered with sugar, lime and vanilla.",
   "description_bn": "চিনি, লেবু ও ভ্যানিলা দিয়ে ধীরে রান্না করা মিষ্টি পেঁপের মোরব্বা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "cha-de-cidreira-gb",
@@ -12300,17 +12717,17 @@
    "জবা (রোজেল)"
   ],
   "steps_en": [
-   "Wash and prepare Sugar, Lime and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lime and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Dried Ginger Powder and cook until soft and fragrant, stirring often, then add Lemongrass and Mint and stir until fragrant.",
    "Add Sugar, Lime and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Hibiscus (Roselle Calyces) near the end so it stays fresh.",
+   "Stir in Hibiscus near the end so it stays fresh.",
    "Sprinkle over Mint and squeeze over Lemongrass, Lime and Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিনি, কাগজি লেবু ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাগজি লেবু ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "শুকনো আদা গুঁড়া দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর লেমনগ্রাস ও পুদিনা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "চিনি, কাগজি লেবু ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12322,7 +12739,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 96.7,
    "protein": 1.7,
@@ -12363,7 +12780,10 @@
   "description": "Soothing lemongrass tea sweetened with sugar and brightened with lime.",
   "description_bn": "চিনি দিয়ে মিষ্টি করা ও লেবু দিয়ে সতেজ করা প্রশান্তিদায়ক লেমনগ্রাস চা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "arroz-de-vaca-gb",
@@ -12421,7 +12841,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1351.9,
    "protein": 70.7,
@@ -12463,7 +12883,10 @@
   "description": "Rice cooked with beef, tomato and sweet pepper.",
   "description_bn": "গরুর মাংস, টমেটো ও মিষ্টি মরিচ দিয়ে রান্না ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "arroz-de-camarao-com-coco-gb",
@@ -12499,10 +12922,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Long-Grain White Rice, Shrimp (Prawns), Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Long-Grain White Rice, Shrimp, Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Long-Grain White Rice, Shrimp (Prawns), Tomato and Coconut Milk and stir to mix everything together.",
+   "Add Long-Grain White Rice, Shrimp, Tomato and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12521,7 +12944,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1179.4,
    "protein": 49.8,
@@ -12563,7 +12986,10 @@
   "description": "Rice cooked with shrimp in coconut milk and tomato.",
   "description_bn": "নারকেলের দুধ ও টমেটোতে চিংড়ি দিয়ে রান্না ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "caril-de-camarao-com-coco-gb",
@@ -12599,10 +13025,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Spanish Yellow Onion, Garlic and Ginger and cook until soft and fragrant, stirring often.",
-   "Add Shrimp (Prawns), Tomato and Coconut Milk and stir to mix everything together.",
+   "Add Shrimp, Tomato and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12621,7 +13047,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 444.7,
    "protein": 35.7,
@@ -12663,7 +13089,10 @@
   "description": "Shrimp curry in coconut milk with ginger and tomato.",
   "description_bn": "আদা ও টমেটো দিয়ে নারকেলের দুধে রান্না চিংড়ির কারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "calulu-polvo-gb",
@@ -12721,7 +13150,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 425.5,
    "protein": 39.0,
@@ -12763,7 +13192,10 @@
   "description": "Octopus calulu with cassava leaves in palm oil.",
   "description_bn": "পাম তেলে কাসাভা পাতার সঙ্গে রান্না অক্টোপাসের কালুলু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "caldo-de-carne-gb",
@@ -12821,7 +13253,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 640.5,
    "protein": 57.5,
@@ -12863,7 +13295,10 @@
   "description": "Beef caldo soup with tomato, okra and onion.",
   "description_bn": "টমেটো, ঢেঁড়স ও পেঁয়াজ দিয়ে তৈরি গরুর মাংসের কালদো স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "sopa-de-galinha-gb",
@@ -12921,7 +13356,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 478.5,
    "protein": 66.5,
@@ -12963,7 +13398,10 @@
   "description": "Chicken soup with tomato, carrot and onion.",
   "description_bn": "টমেটো, গাজর ও পেঁয়াজ দিয়ে তৈরি মুরগির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "caldeirada-de-polvo-gb",
@@ -13021,7 +13459,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 301.5,
    "protein": 34.7,
@@ -13063,7 +13501,10 @@
   "description": "Octopus caldeirada stewed with tomato, pepper and onion.",
   "description_bn": "টমেটো, মরিচ ও পেঁয়াজ দিয়ে রান্না অক্টোপাসের কালদেইরাদা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "pasteis-de-galinha-gb",
@@ -13099,17 +13540,17 @@
    "পাপরিকা"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Chicken, Egg, Spanish Yellow Onion, Tomato and Green Olives — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Egg, Spanish Yellow Onion, Tomato and Green Olives — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and cook until soft and fragrant, stirring often.",
-   "Add Moida (Refined Flour), Chicken, Egg, Tomato and Green Olives and stir to mix everything together.",
+   "Add Refined Flour, Chicken, Egg, Tomato and Green Olives and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cumin and Paprika near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, মুরগি, ডিম, স্প্যানিশ হলুদ পেঁয়াজ, টমেটো ও সবুজ জলপাই ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, ডিম, স্প্যানিশ হলুদ পেঁয়াজ, টমেটো ও সবুজ জলপাই ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ময়দা, মুরগি, ডিম, টমেটো ও সবুজ জলপাই দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13121,7 +13562,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1449.8,
    "protein": 100.2,
@@ -13163,7 +13604,10 @@
   "description": "Crisp pastry pastéis filled with seasoned chicken and egg.",
   "description_bn": "মশলাদার মুরগি ও ডিম ভরা মুচমুচে পাস্তেইস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "bolo-de-manga-gb",
@@ -13199,16 +13643,16 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Mango, Moida (Refined Flour), Sugar, Egg and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mango and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
-   "Add Mango, Moida (Refined Flour), Sugar, Egg and Baking Powder and stir to mix everything together.",
+   "Add Mango, Refined Flour, Sugar, Egg and Baking Powder and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "আম, ময়দা, চিনি, ডিম ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আম ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "আম, ময়দা, চিনি, ডিম ও বেকিং পাউডার দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13219,7 +13663,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1151.3,
    "protein": 35.3,
@@ -13261,7 +13705,10 @@
   "description": "Moist mango cake with a buttery crumb.",
   "description_bn": "মাখনের খাস্তা স্তরে তৈরি আর্দ্র আমের কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "sumo-de-laranja-gb",
@@ -13293,16 +13740,16 @@
    "মধু"
   ],
   "steps_en": [
-   "Wash and prepare Mandarin Orange, Sugar, Water, Ice Cubes and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mandarin Orange and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Mandarin Orange, Sugar, Water, Ice Cubes and Lime and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Honey (Modhu) near the end so it stays fresh.",
+   "Stir in Honey near the end so it stays fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কমলা, চিনি, পানি, বরফ ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কমলা ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "কমলা, চিনি, পানি, বরফ ও কাগজি লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13313,7 +13760,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 152.3,
    "protein": 1.2,
@@ -13353,7 +13800,10 @@
   "description": "Chilled mandarin orange juice with lime and sugar.",
   "description_bn": "লেবু ও চিনি দিয়ে তৈরি ঠান্ডা ম্যান্ডারিন কমলার জুস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "caldo-de-lagosta-gb",
@@ -13391,7 +13841,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Lobster, Tomato, Onion, Long-Grain White Rice, Capsicum and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lobster, Tomato, Onion, Long-Grain White Rice and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Lobster, Tomato, Long-Grain White Rice, Capsicum and Water and stir to mix everything together.",
@@ -13401,7 +13851,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "লবস্টার, টমেটো, পেঁয়াজ, লম্বা দানার সাদা চাল, ক্যাপসিকাম ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লবস্টার, টমেটো, পেঁয়াজ, লম্বা দানার সাদা চাল ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "লবস্টার, টমেটো, লম্বা দানার সাদা চাল, ক্যাপসিকাম ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13413,7 +13863,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1031.5,
    "protein": 56.6,
@@ -13456,7 +13906,10 @@
   "description": "Lobster simmered in a tomato and onion broth with rice, a Bissau-Guinean seafood soup.",
   "description_bn": "লবস্টার টমেটো ও পেঁয়াজের ঝোলে ভাতের সঙ্গে রান্না করা হয়, গিনি-বিসাউয়ের সামুদ্রিক স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "caldo-de-polvo-gb",
@@ -13494,7 +13947,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Octopus, Tomato, Onion, Long-Grain White Rice, Capsicum and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Octopus, Tomato, Onion, Long-Grain White Rice and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Octopus, Tomato, Long-Grain White Rice, Capsicum and Water and stir to mix everything together.",
@@ -13504,7 +13957,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "অক্টোপাস, টমেটো, পেঁয়াজ, লম্বা দানার সাদা চাল, ক্যাপসিকাম ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "অক্টোপাস, টমেটো, পেঁয়াজ, লম্বা দানার সাদা চাল ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "অক্টোপাস, টমেটো, লম্বা দানার সাদা চাল, ক্যাপসিকাম ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13516,7 +13969,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1015.5,
    "protein": 48.6,
@@ -13559,7 +14012,10 @@
   "description": "Octopus simmered in a tomato broth with rice, a Bissau-Guinean seafood soup.",
   "description_bn": "অক্টোপাস টমেটোর ঝোলে ভাতের সঙ্গে রান্না করা হয়, গিনি-বিসাউয়ের সামুদ্রিক স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "caldo-de-caranguejo-gb",
@@ -13597,7 +14053,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Crab, Tomato, Onion, Long-Grain White Rice, Capsicum and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Crab, Tomato, Onion, Long-Grain White Rice and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Crab, Tomato, Long-Grain White Rice, Capsicum and Water and stir to mix everything together.",
@@ -13607,7 +14063,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কাঁকড়া, টমেটো, পেঁয়াজ, লম্বা দানার সাদা চাল, ক্যাপসিকাম ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাঁকড়া, টমেটো, পেঁয়াজ, লম্বা দানার সাদা চাল ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "কাঁকড়া, টমেটো, লম্বা দানার সাদা চাল, ক্যাপসিকাম ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13619,7 +14075,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1025.5,
    "protein": 55.0,
@@ -13662,7 +14118,10 @@
   "description": "Crab simmered in a tomato broth with rice, a Bissau-Guinean seafood soup.",
   "description_bn": "কাঁকড়া টমেটোর ঝোলে ভাতের সঙ্গে রান্না করা হয়, গিনি-বিসাউয়ের সামুদ্রিক স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "caldeirada-de-caranguejo-gb",
@@ -13700,7 +14159,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Crab, Tomato, Onion, Potato, Capsicum and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Crab, Tomato, Onion, Potato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Crab, Tomato, Potato, Capsicum and Water and stir to mix everything together.",
@@ -13710,7 +14169,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কাঁকড়া, টমেটো, পেঁয়াজ, আলু, ক্যাপসিকাম ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাঁকড়া, টমেটো, পেঁয়াজ, আলু ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "কাঁকড়া, টমেটো, আলু, ক্যাপসিকাম ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13722,7 +14181,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 411.0,
    "protein": 43.8,
@@ -13765,7 +14224,10 @@
   "description": "Crab stewed with potato, tomato and onion, a Bissau-Guinean caldeirada.",
   "description_bn": "কাঁকড়া আলু, টমেটো ও পেঁয়াজ দিয়ে রান্না করা হয়, গিনি-বিসাউয়ের কালদেইরাদা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "arroz-de-caranguejo-com-coco-gb",
@@ -13825,7 +14287,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1255.5,
    "protein": 57.3,
@@ -13868,7 +14330,10 @@
   "description": "Rice cooked with crab in coconut milk, a Bissau-Guinean coconut rice.",
   "description_bn": "কাঁকড়া নারকেল দুধে ভাতের সঙ্গে রান্না করা হয়, গিনি-বিসাউয়ের নারকেল ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "caril-de-peixe-com-coco-gb",
@@ -13928,7 +14393,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 655.1,
    "protein": 61.3,
@@ -13971,7 +14436,10 @@
   "description": "Fish curry simmered in coconut milk with tomato and onion, a Bissau-Guinean curry.",
   "description_bn": "মাছ নারকেল দুধে টমেটো ও পেঁয়াজ দিয়ে কারি রান্না করা হয়, গিনি-বিসাউয়ের কারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "caril-de-lagosta-com-coco-gb",
@@ -14031,7 +14499,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 547.8,
    "protein": 45.5,
@@ -14074,7 +14542,10 @@
   "description": "Lobster curry simmered in coconut milk, a Bissau-Guinean festive curry.",
   "description_bn": "লবস্টার নারকেল দুধে কারি রান্না করা হয়, গিনি-বিসাউয়ের উৎসবের কারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "canja-de-galinha-gb",
@@ -14112,9 +14583,9 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Long-Grain White Rice, Onion, Carrot and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Long-Grain White Rice, Onion and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Lobon Mota (Coarse Salt) and stir until fragrant.",
+   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coarse Salt and stir until fragrant.",
    "Add Chicken, Long-Grain White Rice, Carrot and Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Parsley near the end so they stay fresh.",
@@ -14122,7 +14593,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, লম্বা দানার সাদা চাল, পেঁয়াজ, গাজর ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, লম্বা দানার সাদা চাল, পেঁয়াজ ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর মোটা লবণ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, লম্বা দানার সাদা চাল, গাজর ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14134,7 +14605,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1174.0,
    "protein": 79.7,
@@ -14177,7 +14648,10 @@
   "description": "Chicken and rice soup with carrot and onion, the Bissau-Guinean canja.",
   "description_bn": "মুরগি ও ভাতের স্যুপ গাজর ও পেঁয়াজ দিয়ে রান্না করা হয়, গিনি-বিসাউয়ের কানজা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "sopa-de-carne-gb",
@@ -14215,7 +14689,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Potato, Carrot, Onion, Tomato and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Potato, Carrot, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Beef, Potato, Carrot, Tomato and Water and stir to mix everything together.",
@@ -14225,7 +14699,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, আলু, গাজর, পেঁয়াজ, টমেটো ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, আলু, গাজর, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "গরুর মাংস, আলু, গাজর, টমেটো ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14237,7 +14711,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 763.0,
    "protein": 60.2,
@@ -14280,7 +14754,10 @@
   "description": "Beef soup with potato, carrot and tomato, a Bissau-Guinean home soup.",
   "description_bn": "গরুর মাংসের স্যুপ আলু, গাজর ও টমেটো দিয়ে রান্না করা হয়, গিনি-বিসাউয়ের ঘরোয়া স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  },
  {
   "id": "arroz-de-peixe-com-coco-gb",
@@ -14340,7 +14817,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1339.5,
    "protein": 73.1,
@@ -14383,6 +14860,9 @@
   "description": "Rice cooked with fish in coconut milk, a Bissau-Guinean coconut rice.",
   "description_bn": "মাছ নারকেল দুধে ভাতের সঙ্গে রান্না করা হয়, গিনি-বিসাউয়ের নারকেল ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Guinea-Bissau"
+  ]
  }
 ]
