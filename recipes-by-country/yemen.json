@@ -64,7 +64,7 @@
    "kcal": 192,
    "protein": 2,
    "carbs": 51,
-   "fat": 0,
+   "fat": 0.1,
    "fiber_g": 2.6,
    "sugar_g": 40.9,
    "sodium_mg": 1,
@@ -97,7 +97,11 @@
    "saffron"
   ],
   "description": "Yemeni Tamarind Juice — tangy tamarind drink with lemon and rose water.",
-  "description_bn": "ইয়েমেনি তেঁতুলের শরবত — লেবু ও গোলাপজল দিয়ে ইয়েমেনি টক তেঁতুলের শরবত।"
+  "description_bn": "ইয়েমেনি তেঁতুলের শরবত — লেবু ও গোলাপজল দিয়ে ইয়েমেনি টক তেঁতুলের শরবত।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemeni-qahwa",
@@ -166,7 +170,7 @@
    "kcal": 48,
    "protein": 0,
    "carbs": 12,
-   "fat": 0,
+   "fat": 0.1,
    "fiber_g": 0.6,
    "sugar_g": 12.0,
    "sodium_mg": 2,
@@ -200,7 +204,11 @@
    "daruchini"
   ],
   "description": "Yemeni Qahwa — Yemeni spiced coffee with saffron and cardamom.",
-  "description_bn": "ইয়েমেনি কাহওয়া — জাফরান ও এলাচ দিয়ে ইয়েমেনি মসলাদার কফি।"
+  "description_bn": "ইয়েমেনি কাহওয়া — জাফরান ও এলাচ দিয়ে ইয়েমেনি মসলাদার কফি।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemeni-rice-pudding",
@@ -303,7 +311,11 @@
    "saffron"
   ],
   "description": "Yemeni Rice Pudding — creamy rice pudding with cardamom and rose water.",
-  "description_bn": "ইয়েমেনি ভাতের পুডিং — এলাচ ও গোলাপজল দিয়ে ক্রিমি ভাতের পুডিং।"
+  "description_bn": "ইয়েমেনি ভাতের পুডিং — এলাচ ও গোলাপজল দিয়ে ক্রিমি ভাতের পুডিং।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shorbat-shair",
@@ -415,7 +427,11 @@
    "lemon"
   ],
   "description": "Shorbat Shair — Yemeni barley soup with chicken and vegetables.",
-  "description_bn": "শোরবাত শাইর — মুরগি ও সবজি দিয়ে ইয়েমেনি যবের স্যুপ।"
+  "description_bn": "শোরবাত শাইর — মুরগি ও সবজি দিয়ে ইয়েমেনি যবের স্যুপ।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemeni-cauliflower-stew",
@@ -527,7 +543,11 @@
    "capsicum"
   ],
   "description": "Yemeni Cauliflower Stew — cauliflower simmered with tomato, onion and ginger.",
-  "description_bn": "ইয়েমেনি ফুলকপির তরকারি — টমেটো, পেঁয়াজ ও আদা দিয়ে রান্না করা ফুলকপি।"
+  "description_bn": "ইয়েমেনি ফুলকপির তরকারি — টমেটো, পেঁয়াজ ও আদা দিয়ে রান্না করা ফুলকপি।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemeni-zucchini-stew",
@@ -639,7 +659,11 @@
    "capsicum"
   ],
   "description": "Yemeni Zucchini Stew — zucchini simmered with tomato, onion and ginger.",
-  "description_bn": "ইয়েমেনি জুকিনির তরকারি — টমেটো, পেঁয়াজ ও আদা দিয়ে রান্না করা জুকিনি।"
+  "description_bn": "ইয়েমেনি জুকিনির তরকারি — টমেটো, পেঁয়াজ ও আদা দিয়ে রান্না করা জুকিনি।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samak-kabsa",
@@ -751,7 +775,11 @@
    "lemon"
   ],
   "description": "Samak Kabsa — Yemeni spiced rice with kingfish and tomato.",
-  "description_bn": "সামাক কাবসা — কিংফিশ ও টমেটো দিয়ে ইয়েমেনি মসলাদার ভাত।"
+  "description_bn": "সামাক কাবসা — কিংফিশ ও টমেটো দিয়ে ইয়েমেনি মসলাদার ভাত।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samak-mandi",
@@ -865,7 +893,11 @@
    "lemon"
   ],
   "description": "Samak Mandi — Yemeni smoked-style rice with spiced kingfish.",
-  "description_bn": "সামাক মান্দি — মসলাদার কিংফিশ দিয়ে ইয়েমেনি ধোঁয়া ওঠা ভাত।"
+  "description_bn": "সামাক মান্দি — মসলাদার কিংফিশ দিয়ে ইয়েমেনি ধোঁয়া ওঠা ভাত।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemeni-chicken-fahsa",
@@ -979,7 +1011,11 @@
    "dhonepata"
   ],
   "description": "Yemeni Chicken Fahsa — shredded chicken stew with tomato and fenugreek.",
-  "description_bn": "ইয়েমেনি মুরগির ফাহসা — টমেটো ও মেথি দিয়ে ইয়েমেনি ছেঁড়া মুরগির তরকারি।"
+  "description_bn": "ইয়েমেনি মুরগির ফাহসা — টমেটো ও মেথি দিয়ে ইয়েমেনি ছেঁড়া মুরগির তরকারি।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemeni-chicken-saltah",
@@ -1091,7 +1127,11 @@
    "lemon"
   ],
   "description": "Yemeni Chicken Saltah — chicken stew with tomato and fenugreek.",
-  "description_bn": "ইয়েমেনি মুরগির সালতাহ — টমেটো ও মেথি দিয়ে ইয়েমেনি মুরগির তরকারি।"
+  "description_bn": "ইয়েমেনি মুরগির সালতাহ — টমেটো ও মেথি দিয়ে ইয়েমেনি মুরগির তরকারি।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemen-liver-stew",
@@ -1209,7 +1249,11 @@
    "ada"
   ],
   "description": "Yemeni Liver Stew — Yemeni spiced liver stew with tomato, onion and cumin.",
-  "description_bn": "ইয়েমেনের কলিজার তরকারি — টমেটো, পেঁয়াজ ও জিরা দিয়ে তৈরি ইয়েমেনের মসলাদার কলিজার তরকারি।"
+  "description_bn": "ইয়েমেনের কলিজার তরকারি — টমেটো, পেঁয়াজ ও জিরা দিয়ে তৈরি ইয়েমেনের মসলাদার কলিজার তরকারি।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemen-date-cake",
@@ -1321,7 +1365,11 @@
    "cream"
   ],
   "description": "Yemeni Date Cake — Yemeni soft baked cake of sweet dates.",
-  "description_bn": "ইয়েমেনের খেজুরের কেক — মিষ্টি খেজুর দিয়ে তৈরি ইয়েমেনের নরম কেক।"
+  "description_bn": "ইয়েমেনের খেজুরের কেক — মিষ্টি খেজুর দিয়ে তৈরি ইয়েমেনের নরম কেক।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemen-beef-kabsa",
@@ -1441,7 +1489,11 @@
    "lemon"
   ],
   "description": "Yemeni Beef Kabsa — Yemeni spiced rice cooked with beef, tomato and ginger.",
-  "description_bn": "ইয়েমেনের বিফ কাবসা — গরুর মাংস, টমেটো ও আদা দিয়ে রান্না করা ইয়েমেনের মসলাদার ভাত।"
+  "description_bn": "ইয়েমেনের বিফ কাবসা — গরুর মাংস, টমেটো ও আদা দিয়ে রান্না করা ইয়েমেনের মসলাদার ভাত।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemen-grilled-chicken",
@@ -1558,7 +1610,11 @@
    "tomato"
   ],
   "description": "Yemeni Grilled Chicken — Yemeni chicken grilled with garlic, lemon and ginger.",
-  "description_bn": "ইয়েমেনের গ্রিলড চিকেন — রসুন, লেবু ও আদা দিয়ে ঝলসানো ইয়েমেনের মুরগি।"
+  "description_bn": "ইয়েমেনের গ্রিলড চিকেন — রসুন, লেবু ও আদা দিয়ে ঝলসানো ইয়েমেনের মুরগি।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemen-fish-soup",
@@ -1676,7 +1732,11 @@
    "capsicum"
   ],
   "description": "Yemeni Fish Soup — Yemeni clear fish soup with tomato, ginger and lime.",
-  "description_bn": "ইয়েমেনের মাছের স্যুপ — টমেটো, আদা ও লেবু দিয়ে তৈরি ইয়েমেনের স্বচ্ছ মাছের স্যুপ।"
+  "description_bn": "ইয়েমেনের মাছের স্যুপ — টমেটো, আদা ও লেবু দিয়ে তৈরি ইয়েমেনের স্বচ্ছ মাছের স্যুপ।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemen-spinach-stew",
@@ -1792,7 +1852,11 @@
    "capsicum"
   ],
   "description": "Yemeni Spinach Stew — Yemeni spinach simmered with tomato, onion and ginger.",
-  "description_bn": "ইয়েমেনের পালং শাকের তরকারি — টমেটো, পেঁয়াজ ও আদা দিয়ে রান্না করা ইয়েমেনের পালং শাকের তরকারি।"
+  "description_bn": "ইয়েমেনের পালং শাকের তরকারি — টমেটো, পেঁয়াজ ও আদা দিয়ে রান্না করা ইয়েমেনের পালং শাকের তরকারি।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemen-potato-stew",
@@ -1910,7 +1974,11 @@
    "spinach"
   ],
   "description": "Yemeni Potato Stew — Yemeni spiced potato stew with tomato, onion and cumin.",
-  "description_bn": "ইয়েমেনের আলুর তরকারি — টমেটো, পেঁয়াজ ও জিরা দিয়ে তৈরি ইয়েমেনের মসলাদার আলুর তরকারি।"
+  "description_bn": "ইয়েমেনের আলুর তরকারি — টমেটো, পেঁয়াজ ও জিরা দিয়ে তৈরি ইয়েমেনের মসলাদার আলুর তরকারি।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemen-tomato-soup",
@@ -2028,7 +2096,11 @@
    "cream"
   ],
   "description": "Yemeni Tomato Soup — Yemeni spiced soup of ripe tomatoes with ginger and capsicum.",
-  "description_bn": "ইয়েমেনের টমেটোর স্যুপ — আদা ও ক্যাপসিকাম দিয়ে তৈরি ইয়েমেনের পাকা টমেটোর মসলাদার স্যুপ।"
+  "description_bn": "ইয়েমেনের টমেটোর স্যুপ — আদা ও ক্যাপসিকাম দিয়ে তৈরি ইয়েমেনের পাকা টমেটোর মসলাদার স্যুপ।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemen-chickpea-soup",
@@ -2146,7 +2218,11 @@
    "capsicum"
   ],
   "description": "Yemeni Chickpea Soup — Yemeni warming soup of chickpeas with tomato, carrot and cumin.",
-  "description_bn": "ইয়েমেনের ছোলার স্যুপ — টমেটো, গাজর ও জিরা দিয়ে তৈরি ইয়েমেনের ছোলার স্যুপ।"
+  "description_bn": "ইয়েমেনের ছোলার স্যুপ — টমেটো, গাজর ও জিরা দিয়ে তৈরি ইয়েমেনের ছোলার স্যুপ।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemen-bean-soup",
@@ -2264,7 +2340,11 @@
    "capsicum"
   ],
   "description": "Yemeni Bean Soup — Yemeni warming soup of red kidney beans with tomato, carrot and cumin.",
-  "description_bn": "ইয়েমেনের শিমের স্যুপ — টমেটো, গাজর ও জিরা দিয়ে তৈরি ইয়েমেনের লাল শিমের স্যুপ।"
+  "description_bn": "ইয়েমেনের শিমের স্যুপ — টমেটো, গাজর ও জিরা দিয়ে তৈরি ইয়েমেনের লাল শিমের স্যুপ।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemen-lentil-soup",
@@ -2379,7 +2459,11 @@
    "lemon"
   ],
   "description": "Yemeni lentil soup — lentils simmered with carrot, tomato, onion and garlic.",
-  "description_bn": "ইয়েমেনি ডালের স্যুপ — গাজর, টমেটো, পেঁয়াজ ও রসুন দিয়ে রান্না করা ডালের স্যুপ।"
+  "description_bn": "ইয়েমেনি ডালের স্যুপ — গাজর, টমেটো, পেঁয়াজ ও রসুন দিয়ে রান্না করা ডালের স্যুপ।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemen-chicken-shawarma",
@@ -2490,7 +2574,11 @@
    "dhonepata"
   ],
   "description": "Yemeni chicken shawarma — spiced chicken roasted with onion, lemon and garlic.",
-  "description_bn": "ইয়েমেনি মুরগির শাওয়ারমা — পেঁয়াজ, লেবু ও রসুন দিয়ে মসলা মাখিয়ে রোস্ট করা মুরগি।"
+  "description_bn": "ইয়েমেনি মুরগির শাওয়ারমা — পেঁয়াজ, লেবু ও রসুন দিয়ে মসলা মাখিয়ে রোস্ট করা মুরগি।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemen-grilled-prawns",
@@ -2601,7 +2689,11 @@
    "dhonepata"
   ],
   "description": "Yemeni grilled prawns — prawns grilled with lemon, garlic and olive oil.",
-  "description_bn": "ইয়েমেনি গ্রিল করা চিংড়ি — লেবু, রসুন ও জলপাই তেল দিয়ে গ্রিল করা চিংড়ি।"
+  "description_bn": "ইয়েমেনি গ্রিল করা চিংড়ি — লেবু, রসুন ও জলপাই তেল দিয়ে গ্রিল করা চিংড়ি।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemen-date-maamoul",
@@ -2712,7 +2804,11 @@
    "almonds"
   ],
   "description": "Yemeni date maamoul — butter cookies filled with dates and cinnamon.",
-  "description_bn": "ইয়েমেনি খেজুরের মামুল — খেজুর ও দারুচিনি ভরা মাখনের কুকি।"
+  "description_bn": "ইয়েমেনি খেজুরের মামুল — খেজুর ও দারুচিনি ভরা মাখনের কুকি।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemen-vermicelli-soup",
@@ -2827,7 +2923,11 @@
    "lemon"
   ],
   "description": "Yemeni vermicelli soup — vermicelli simmered with tomato, carrot, onion and garlic.",
-  "description_bn": "ইয়েমেনি সেমাইয়ের স্যুপ — টমেটো, গাজর, পেঁয়াজ ও রসুন দিয়ে রান্না করা সেমাইয়ের স্যুপ।"
+  "description_bn": "ইয়েমেনি সেমাইয়ের স্যুপ — টমেটো, গাজর, পেঁয়াজ ও রসুন দিয়ে রান্না করা সেমাইয়ের স্যুপ।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemen-eggplant-fatteh",
@@ -2943,7 +3043,11 @@
    "tomato"
   ],
   "description": "Yemeni eggplant fatteh — fried eggplant layered with yogurt, tahini and lemon.",
-  "description_bn": "ইয়েমেনি বেগুনের ফাত্তেহ — ভাজা বেগুন, দই, তাহিনি ও লেবুর স্তর।"
+  "description_bn": "ইয়েমেনি বেগুনের ফাত্তেহ — ভাজা বেগুন, দই, তাহিনি ও লেবুর স্তর।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemen-shrimp-kabsa",
@@ -3061,7 +3165,11 @@
    "lemon"
   ],
   "description": "Yemeni shrimp kabsa — spiced rice cooked with shrimp, tomato and turmeric.",
-  "description_bn": "ইয়েমেনি চিংড়ির কাবসা — চিংড়ি, টমেটো ও হলুদ দিয়ে মসলাদার ভাত।"
+  "description_bn": "ইয়েমেনি চিংড়ির কাবসা — চিংড়ি, টমেটো ও হলুদ দিয়ে মসলাদার ভাত।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemen-chicken-kabsa",
@@ -3179,7 +3287,11 @@
    "lemon"
   ],
   "description": "Yemeni chicken kabsa — spiced rice cooked with chicken, tomato and turmeric.",
-  "description_bn": "ইয়েমেনি মুরগির কাবসা — মুরগি, টমেটো ও হলুদ দিয়ে মসলাদার ভাত।"
+  "description_bn": "ইয়েমেনি মুরগির কাবসা — মুরগি, টমেটো ও হলুদ দিয়ে মসলাদার ভাত।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemen-lamb-mandi",
@@ -3297,7 +3409,11 @@
    "lemon"
   ],
   "description": "Yemeni lamb mandi — smoky rice cooked with lamb, tomato, cinnamon and cardamom.",
-  "description_bn": "ইয়েমেনি ভেড়ার মান্দি — ভেড়া, টমেটো, দারুচিনি ও এলাচ দিয়ে ধোঁয়া-স্বাদের ভাত।"
+  "description_bn": "ইয়েমেনি ভেড়ার মান্দি — ভেড়া, টমেটো, দারুচিনি ও এলাচ দিয়ে ধোঁয়া-স্বাদের ভাত।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemen-chicken-mandi",
@@ -3418,7 +3534,11 @@
    "lemon"
   ],
   "description": "Yemeni chicken mandi — smoky rice cooked with chicken, tomato, cinnamon and cardamom.",
-  "description_bn": "ইয়েমেনি মুরগির মান্দি — মুরগি, টমেটো, দারুচিনি ও এলাচ দিয়ে ধোঁয়া-স্বাদের ভাত।"
+  "description_bn": "ইয়েমেনি মুরগির মান্দি — মুরগি, টমেটো, দারুচিনি ও এলাচ দিয়ে ধোঁয়া-স্বাদের ভাত।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fasoulia-yemen",
@@ -3533,7 +3653,11 @@
    "paprika"
   ],
   "description": "Fasoulia — Yemeni kidney bean stew with beef, beans slow-cooked with onion, tomato and cumin into a thick savoury stew.",
-  "description_bn": "ফাসুলিয়া — গরুর মাংস দিয়ে ইয়েমেনি রাজমার তরকারি, পেঁয়াজ, টমেটো ও জিরা দিয়ে ধীরে রান্না করে ঘন ঝোল তৈরি করা হয়।"
+  "description_bn": "ফাসুলিয়া — গরুর মাংস দিয়ে ইয়েমেনি রাজমার তরকারি, পেঁয়াজ, টমেটো ও জিরা দিয়ে ধীরে রান্না করে ঘন ঝোল তৈরি করা হয়।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bamia-yemen",
@@ -3651,7 +3775,11 @@
    "chilli-powder"
   ],
   "description": "Bamia — Yemeni okra stew with beef, okra simmered in a spiced tomato sauce until tender, eaten with bread or rice.",
-  "description_bn": "বামিয়া — গরুর মাংস দিয়ে ইয়েমেনি ঢ্যাঁড়সের তরকারি, মশলাদার টমেটোর ঝোলে নরম না হওয়া পর্যন্ত রান্না করা, রুটি বা ভাতের সঙ্গে খাওয়া হয়।"
+  "description_bn": "বামিয়া — গরুর মাংস দিয়ে ইয়েমেনি ঢ্যাঁড়সের তরকারি, মশলাদার টমেটোর ঝোলে নরম না হওয়া পর্যন্ত রান্না করা, রুটি বা ভাতের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sayadia-yemen",
@@ -3774,7 +3902,11 @@
    "bay-leaf"
   ],
   "description": "Sayadia — Yemeni spiced fish and rice, tuna fried with onion, tomato and cumin and served over fragrant seasoned rice.",
-  "description_bn": "সায়াদিয়া — ইয়েমেনি মশলাদার মাছ-ভাত, পেঁয়াজ, টমেটো ও জিরা দিয়ে ভাজা টুনা মাছ সুগন্ধি মশলাদার ভাতের ওপর পরিবেশন করা হয়।"
+  "description_bn": "সায়াদিয়া — ইয়েমেনি মশলাদার মাছ-ভাত, পেঁয়াজ, টমেটো ও জিরা দিয়ে ভাজা টুনা মাছ সুগন্ধি মশলাদার ভাতের ওপর পরিবেশন করা হয়।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "biryani-adeni",
@@ -3905,7 +4037,11 @@
    "black-pepper"
   ],
   "description": "Adeni biryani — fragrant chicken biryani from the port city of Aden, layered rice with spiced chicken, yogurt and fried onion.",
-  "description_bn": "আদেনি বিরিয়ানি — বন্দর শহর আদেনের সুগন্ধি মুরগির বিরিয়ানি, মশলাদার মুরগি, দই ও ভাজা পেঁয়াজ দিয়ে স্তরে স্তরে সাজানো ভাত।"
+  "description_bn": "আদেনি বিরিয়ানি — বন্দর শহর আদেনের সুগন্ধি মুরগির বিরিয়ানি, মশলাদার মুরগি, দই ও ভাজা পেঁয়াজ দিয়ে স্তরে স্তরে সাজানো ভাত।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mutabbaq-yemen",
@@ -3935,18 +4071,18 @@
    "Red chilli powder - 1/2 teaspoon (2 g) (optional)"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
-   "গরুর কিমা - 500 g",
-   "পেঁয়াজ - 100 g",
-   "ডিম - ২টি আস্ত (100 g)",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "জিরা - 1 teaspoon (5 g)",
+   "ময়দা - 300 গ্রাম",
+   "গরুর কিমা - 500 গ্রাম",
+   "পেঁয়াজ - 100 গ্রাম",
+   "ডিম - ২টি আস্ত (100 গ্রাম)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "জিরা - 1 চা চামচ (5 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 150 ml",
-   "রান্নার তেল, ভাজার জন্য - 3 tablespoons",
-   "টমেটো, কুচানো - 100 g (ঐচ্ছিক)",
-   "রসুন - 2 teaspoons (10 g) (ঐচ্ছিক)",
-   "লাল মরিচ গুঁড়া - 1/2 teaspoon (2 g) (ঐচ্ছিক)"
+   "পানি - 150 মিলি",
+   "রান্নার তেল, ভাজার জন্য - 3 টেবিল চামচ",
+   "টমেটো, কুচানো - 100 গ্রাম (ঐচ্ছিক)",
+   "রসুন - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "লাল মরিচ গুঁড়া - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Put the flour and half the salt in a large bowl. Pour in the water a little at a time and mix until a soft dough forms.",
@@ -4020,7 +4156,11 @@
    "chilli-powder"
   ],
   "description": "Mutabbaq — thin Yemeni stuffed pancake folded around spiced minced beef, onion and egg, pan-fried until crisp and golden.",
-  "description_bn": "মুতাব্বাক — মশলাদার কিমা করা গরুর মাংস, পেঁয়াজ ও ডিম ভরে ভাঁজ করা পাতলা ইয়েমেনি পরোটা, মুচমুচে সোনালি না হওয়া পর্যন্ত তাওয়ায় ভাজা হয়।"
+  "description_bn": "মুতাব্বাক — মশলাদার কিমা করা গরুর মাংস, পেঁয়াজ ও ডিম ভরে ভাঁজ করা পাতলা ইয়েমেনি পরোটা, মুচমুচে সোনালি না হওয়া পর্যন্ত তাওয়ায় ভাজা হয়।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "basbousa-yemen",
@@ -4047,15 +4187,15 @@
    "Rose water - 1 teaspoon (5 g) (optional)"
   ],
   "ingredients_bn": [
-   "সুজি - 300 g",
-   "চিনি - 150 g",
-   "দই - 200 g",
-   "মাখন, গলানো - 60 g",
-   "বেকিং পাউডার - 1 teaspoon (5 g)",
-   "শুকনো নারকেলের গুঁড়ো - 100 g",
-   "পানি - 150 ml",
-   "কাঠবাদাম, আস্ত - 30 g (ঐচ্ছিক)",
-   "গোলাপ জল - 1 teaspoon (5 g) (ঐচ্ছিক)"
+   "সুজি - 300 গ্রাম",
+   "চিনি - 150 গ্রাম",
+   "দই - 200 গ্রাম",
+   "মাখন, গলানো - 60 গ্রাম",
+   "বেকিং পাউডার - 1 চা চামচ (5 গ্রাম)",
+   "শুকনো নারকেলের গুঁড়ো - 100 গ্রাম",
+   "পানি - 150 মিলি",
+   "কাঠবাদাম, আস্ত - 30 গ্রাম (ঐচ্ছিক)",
+   "গোলাপ জল - 1 চা চামচ (5 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Put the sugar and water in a small pan and heat over medium heat, stirring until the sugar dissolves, about 3 minutes.",
@@ -4131,7 +4271,11 @@
    "rose-water"
   ],
   "description": "Basbousa — moist Yemeni semolina cake with yogurt and coconut, baked golden and soaked in sugar syrup, cut into diamond pieces.",
-  "description_bn": "বাসবুসা — দই ও নারকেল দিয়ে তৈরি নরম ইয়েমেনি সুজির কেক, সোনালি করে সেঁকে চিনির সিরায় ভিজিয়ে হীরার আকারে কেটে পরিবেশন করা হয়।"
+  "description_bn": "বাসবুসা — দই ও নারকেল দিয়ে তৈরি নরম ইয়েমেনি সুজির কেক, সোনালি করে সেঁকে চিনির সিরায় ভিজিয়ে হীরার আকারে কেটে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "luqaimat-yemen",
@@ -4159,16 +4303,16 @@
    "Cardamom - 1/2 teaspoon (2 g) (optional)"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
-   "ইস্ট - 1 teaspoon (5 g)",
-   "চিনি - 150 g",
-   "দুধ, হালকা গরম - 200 ml",
-   "জাফরান - এক চিমটি (1 g)",
-   "পানি - 200 ml",
-   "রান্নার তেল, ডুবো ভাজার জন্য - 500 ml",
+   "ময়দা - 300 গ্রাম",
+   "ইস্ট - 1 চা চামচ (5 গ্রাম)",
+   "চিনি - 150 গ্রাম",
+   "দুধ, হালকা গরম - 200 মিলি",
+   "জাফরান - এক চিমটি (1 গ্রাম)",
+   "পানি - 200 মিলি",
+   "রান্নার তেল, ডুবো ভাজার জন্য - 500 মিলি",
    "লবণ - এক চিমটি",
-   "গোলাপ জল - 1 teaspoon (5 g) (ঐচ্ছিক)",
-   "এলাচ - 1/2 teaspoon (2 g) (ঐচ্ছিক)"
+   "গোলাপ জল - 1 চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
+   "এলাচ - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Put the sugar and water in a small pan and heat over medium heat, stirring until the sugar dissolves, about 3 minutes.",
@@ -4243,7 +4387,11 @@
    "elach"
   ],
   "description": "Luqaimat — small crisp Yemeni dough balls, deep-fried golden and soaked in sweet saffron syrup, a favourite sweet at gatherings.",
-  "description_bn": "লুকাইমাত — ছোট মুচমুচে ইয়েমেনি ময়দার বল, সোনালি করে ভেজে মিষ্টি জাফরানের সিরায় ভিজিয়ে তৈরি, আড্ডা-অনুষ্ঠানের প্রিয় মিষ্টি।"
+  "description_bn": "লুকাইমাত — ছোট মুচমুচে ইয়েমেনি ময়দার বল, সোনালি করে ভেজে মিষ্টি জাফরানের সিরায় ভিজিয়ে তৈরি, আড্ডা-অনুষ্ঠানের প্রিয় মিষ্টি।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "malawah-yemen",
@@ -4269,14 +4417,14 @@
    "Butter - 30 g (optional)"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
-   "চিনি - 60 g",
-   "দুধ - 200 ml",
-   "ঘি - 3 tablespoons (60 g)",
-   "এলাচ - 1/2 teaspoon (2 g)",
+   "ময়দা - 300 গ্রাম",
+   "চিনি - 60 গ্রাম",
+   "দুধ - 200 মিলি",
+   "ঘি - 3 টেবিল চামচ (60 গ্রাম)",
+   "এলাচ - 1/2 চা চামচ (2 গ্রাম)",
    "লবণ - এক চিমটি",
-   "পানি - 100 ml",
-   "মাখন - 30 g (ঐচ্ছিক)"
+   "পানি - 100 মিলি",
+   "মাখন - 30 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Put the flour, sugar, cardamom and salt in a large bowl and mix.",
@@ -4350,7 +4498,11 @@
    "butter"
   ],
   "description": "Malawah — sweet Yemeni pancake of flour, milk and sugar, pan-fried in ghee until golden and eaten warm with tea.",
-  "description_bn": "মালাওয়া — ময়দা, দুধ ও চিনি দিয়ে তৈরি মিষ্টি ইয়েমেনি প্যানকেক, ঘিয়ে ভেজে সোনালি করে গরম গরম চায়ের সঙ্গে খাওয়া হয়।"
+  "description_bn": "মালাওয়া — ময়দা, দুধ ও চিনি দিয়ে তৈরি মিষ্টি ইয়েমেনি প্যানকেক, ঘিয়ে ভেজে সোনালি করে গরম গরম চায়ের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "maraq-yemen",
@@ -4381,19 +4533,19 @@
    "Mint leaves - 10 g (optional)"
   ],
   "ingredients_bn": [
-   "ভেড়ার মাংস, হাড়সহ টুকরো - 500 g",
-   "পেঁয়াজ - 100 g",
-   "টমেটো, কুচানো - 200 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "গাজর - 200 g",
-   "আলু - 400 g",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "এলাচ - 1/2 teaspoon (2 g)",
+   "ভেড়ার মাংস, হাড়সহ টুকরো - 500 গ্রাম",
+   "পেঁয়াজ - 100 গ্রাম",
+   "টমেটো, কুচানো - 200 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "গাজর - 200 গ্রাম",
+   "আলু - 400 গ্রাম",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "এলাচ - 1/2 চা চামচ (2 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - ১.৫ লিটার",
    "তেজপাতা - ১টি পাতা (ঐচ্ছিক)",
    "লেবুর টুকরো, পরিবেশনের জন্য (ঐচ্ছিক)",
-   "পুদিনা পাতা - 10 g (ঐচ্ছিক)"
+   "পুদিনা পাতা - 10 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Rinse the lamb pieces briefly and pat them dry. Wash your hands well after touching raw meat.",
@@ -4469,7 +4621,11 @@
    "pudina"
   ],
   "description": "Maraq — clear Yemeni lamb broth simmered with onion, tomato, carrot and potato, served hot as a soup or poured over rice.",
-  "description_bn": "মারাক — পেঁয়াজ, টমেটো, গাজর ও আলু দিয়ে রান্না করা পরিষ্কার ইয়েমেনি ভেড়ার মাংসের ঝোল, গরম স্যুপ হিসেবে বা ভাতের ওপর ঢেলে পরিবেশন করা হয়।"
+  "description_bn": "মারাক — পেঁয়াজ, টমেটো, গাজর ও আলু দিয়ে রান্না করা পরিষ্কার ইয়েমেনি ভেড়ার মাংসের ঝোল, গরম স্যুপ হিসেবে বা ভাতের ওপর ঢেলে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "haneeth-yemen",
@@ -4500,19 +4656,19 @@
    "Ghee - 2 tablespoons (20 g) (optional)"
   ],
   "ingredients_bn": [
-   "ভেড়ার মাংস, হাড়সহ টুকরো - 1 kg",
-   "পেঁয়াজ - 100 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "আদা - 2 teaspoons (10 g)",
-   "জিরা - 1 teaspoon (5 g)",
-   "হলুদ - 1 teaspoon (5 g)",
-   "এলাচ - 1/2 teaspoon (2 g)",
-   "দারুচিনি - 1/2 teaspoon (2 g)",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "লবণ - 2 teaspoons (10 g)",
-   "লবঙ্গ - 1/2 teaspoon (2 g) (ঐচ্ছিক)",
-   "লেবুর রস - 2 tablespoons (ঐচ্ছিক)",
-   "ঘি - 2 tablespoons (20 g) (ঐচ্ছিক)"
+   "ভেড়ার মাংস, হাড়সহ টুকরো - 1 কেজি",
+   "পেঁয়াজ - 100 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "আদা - 2 চা চামচ (10 গ্রাম)",
+   "জিরা - 1 চা চামচ (5 গ্রাম)",
+   "হলুদ - 1 চা চামচ (5 গ্রাম)",
+   "এলাচ - 1/2 চা চামচ (2 গ্রাম)",
+   "দারুচিনি - 1/2 চা চামচ (2 গ্রাম)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "লবণ - 2 চা চামচ (10 গ্রাম)",
+   "লবঙ্গ - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "লেবুর রস - 2 টেবিল চামচ (ঐচ্ছিক)",
+   "ঘি - 2 টেবিল চামচ (20 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Pat the lamb pieces dry with paper towels. Wash your hands well after touching raw meat.",
@@ -4591,7 +4747,11 @@
    "ghee"
   ],
   "description": "Haneeth — lamb rubbed with garlic, ginger and warm spices and slow-roasted in a sealed underground pit oven until it falls off the bone.",
-  "description_bn": "হানিথ — রসুন, আদা ও গরম মশলা মাখিয়ে ভূগর্ভস্থ গর্তের চুলায় ধীরে সেঁকা ভেড়ার মাংস, হাড় থেকে খসে পড়ার মতো নরম না হওয়া পর্যন্ত রান্না করা হয়।"
+  "description_bn": "হানিথ — রসুন, আদা ও গরম মশলা মাখিয়ে ভূগর্ভস্থ গর্তের চুলায় ধীরে সেঁকা ভেড়ার মাংস, হাড় থেকে খসে পড়ার মতো নরম না হওয়া পর্যন্ত রান্না করা হয়।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shorbat-khudar",
@@ -4622,16 +4782,16 @@
    "Water - 1.5 litres"
   ],
   "ingredients_bn": [
-   "গাজর - 200 g, কাটা",
-   "আলু - 300 g, কিউব করে কাটা",
-   "টমেটো - 200 g, কিউব করে কাটা",
-   "পেঁয়াজ - 150 g, কুচানো",
-   "ফুলকপি - 300 g, ছোট ফুলে ভাঙা",
-   "সেলারি - 150 g, কুচানো",
+   "গাজর - 200 গ্রাম, কাটা",
+   "আলু - 300 গ্রাম, কিউব করে কাটা",
+   "টমেটো - 200 গ্রাম, কিউব করে কাটা",
+   "পেঁয়াজ - 150 গ্রাম, কুচানো",
+   "ফুলকপি - 300 গ্রাম, ছোট ফুলে ভাঙা",
+   "সেলারি - 150 গ্রাম, কুচানো",
    "জিরা - ১ চা চামচ",
    "ধনেপাতা - ২ টেবিল চামচ, কুচানো",
-   "কুমড়া - 200 g, কিউব করে কাটা (ঐচ্ছিক)",
-   "পালং শাক - 100 g, কুচানো (ঐচ্ছিক)",
+   "কুমড়া - 200 গ্রাম, কিউব করে কাটা (ঐচ্ছিক)",
+   "পালং শাক - 100 গ্রাম, কুচানো (ঐচ্ছিক)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - ১.৫ লিটার"
@@ -4699,7 +4859,7 @@
    "alu",
    "tomato",
    "piyaj",
-   "fulkopi",
+   "cauliflower",
    "celery",
    "jira",
    "dhonepata"
@@ -4709,7 +4869,11 @@
    "spinach"
   ],
   "description": "Shorbat khudar — Yemeni vegetable soup of carrot, potato, cauliflower and tomato simmered with cumin, light and nourishing.",
-  "description_bn": "শোরবাত খুদার — গাজর, আলু, ফুলকপি ও টমেটো জিরা দিয়ে সেদ্ধ করা ইয়েমেনের সবজির স্যুপ, হালকা ও পুষ্টিকর।"
+  "description_bn": "শোরবাত খুদার — গাজর, আলু, ফুলকপি ও টমেটো জিরা দিয়ে সেদ্ধ করা ইয়েমেনের সবজির স্যুপ, হালকা ও পুষ্টিকর।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khamir",
@@ -4736,15 +4900,15 @@
    "Water - 100 ml, warm"
   ],
   "ingredients_bn": [
-   "আটা - 300 g",
-   "ইস্ট - 7 g, শুকনো",
+   "আটা - 300 গ্রাম",
+   "ইস্ট - 7 গ্রাম, শুকনো",
    "চিনি - ১ টেবিল চামচ",
    "এলাচ - ১/২ চা চামচ, গুঁড়া",
-   "দুধ - 200 ml, হালকা গরম",
+   "দুধ - 200 মিলি, হালকা গরম",
    "ঘি - ২ টেবিল চামচ, গলানো (ঐচ্ছিক)",
    "জাফরান - ১ চিমটি, হালকা গরম দুধে ভেজানো (ঐচ্ছিক)",
    "লবণ - ১/২ চা চামচ",
-   "পানি - 100 ml, হালকা গরম"
+   "পানি - 100 মিলি, হালকা গরম"
   ],
   "steps_en": [
    "Stir the yeast and sugar into the warm water and leave for 10 minutes until foamy.",
@@ -4816,7 +4980,11 @@
    "saffron"
   ],
   "description": "Khamir — Yemeni soft leavened flatbread scented with cardamom, baked golden and served warm with tea, honey or stew.",
-  "description_bn": "খামির — এলাচের সুগন্ধসহ ইয়েমেনের নরম ফোলা ফ্ল্যাটব্রেড, সোনালি করে সেঁকা হয়, গরম অবস্থায় চা, মধু বা ঝোলের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "খামির — এলাচের সুগন্ধসহ ইয়েমেনের নরম ফোলা ফ্ল্যাটব্রেড, সোনালি করে সেঁকা হয়, গরম অবস্থায় চা, মধু বা ঝোলের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arika",
@@ -4841,11 +5009,11 @@
    "Sugar - 1 tablespoon (optional, for extra sweetness)"
   ],
   "ingredients_bn": [
-   "আটা - 300 g",
-   "ঘি - 50 g, গলানো",
-   "মধু - 50 g",
-   "খেজুর - 200 g, বিচি ছাড়ানো",
-   "দুধ - 200 ml",
+   "আটা - 300 গ্রাম",
+   "ঘি - 50 গ্রাম, গলানো",
+   "মধু - 50 গ্রাম",
+   "খেজুর - 200 গ্রাম, বিচি ছাড়ানো",
+   "দুধ - 200 মিলি",
    "কলা - ১টি, কাটা (ঐচ্ছিক)",
    "চিনি - ১ টেবিল চামচ (ঐচ্ছিক, মিষ্টি বাড়াতে)"
   ],
@@ -4919,7 +5087,11 @@
    "sugar"
   ],
   "description": "Arika — Yemeni sweet mashed wheat bread kneaded with ghee, honey and dates into a soft dessert, eaten warm with a spoon.",
-  "description_bn": "আরিকা — ঘি, মধু ও খেজুর দিয়ে মেখে নরম মিষ্টি করা ইয়েমেনের গমের রুটি, গরম অবস্থায় চামচ দিয়ে খাওয়া হয়।"
+  "description_bn": "আরিকা — ঘি, মধু ও খেজুর দিয়ে মেখে নরম মিষ্টি করা ইয়েমেনের গমের রুটি, গরম অবস্থায় চামচ দিয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "madhbi-yemen",
@@ -4950,7 +5122,7 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g, আস্ত বা হাড়সহ টুকরো",
+   "মুরগি - 500 গ্রাম, আস্ত বা হাড়সহ টুকরো",
    "লেবু - ১টি, রস করা",
    "জিরা - ১ চা চামচ",
    "ধনেপাতা - ২ টেবিল চামচ, কুচানো",
@@ -4958,9 +5130,9 @@
    "আদা - ২ চা চামচ, কুচানো",
    "কাঁচা মরিচ - ২টি, মিহি কুচানো",
    "গোলমরিচ - ১ চা চামচ",
-   "টমেটো - 200 g, কাটা (ঐচ্ছিক)",
-   "পেঁয়াজ - 150 g, কাটা (ঐচ্ছিক)",
-   "জেসমিন চাল - 300 g, পরিবেশনের জন্য (ঐচ্ছিক)",
+   "টমেটো - 200 গ্রাম, কাটা (ঐচ্ছিক)",
+   "পেঁয়াজ - 150 গ্রাম, কাটা (ঐচ্ছিক)",
+   "জেসমিন চাল - 300 গ্রাম, পরিবেশনের জন্য (ঐচ্ছিক)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
@@ -5038,7 +5210,11 @@
    "jasmine-rice"
   ],
   "description": "Madhbi — Yemeni chicken marinated in lemon and spices, grilled over heated stones until smoky and tender, served with rice.",
-  "description_bn": "মাধবি — লেবু ও মশলায় মাখানো ইয়েমেনের মুরগি, গরম পাথরের উপর গ্রিল করে ধোঁয়াটে ও নরম করা হয়, ভাতের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "মাধবি — লেবু ও মশলায় মাখানো ইয়েমেনের মুরগি, গরম পাথরের উপর গ্রিল করে ধোঁয়াটে ও নরম করা হয়, ভাতের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shurbah",
@@ -5069,12 +5245,12 @@
    "Water - 2 litres"
   ],
   "ingredients_bn": [
-   "ভেড়ার মাংস - 400 g, টুকরো করা",
-   "পেঁয়াজ - 150 g, কুচানো",
-   "টমেটো - 200 g, কিউব করে কাটা",
-   "গাজর - 200 g, গোল করে কাটা",
-   "সেলারি - 150 g, কুচানো",
-   "যব - 300 g, ধোয়া",
+   "ভেড়ার মাংস - 400 গ্রাম, টুকরো করা",
+   "পেঁয়াজ - 150 গ্রাম, কুচানো",
+   "টমেটো - 200 গ্রাম, কিউব করে কাটা",
+   "গাজর - 200 গ্রাম, গোল করে কাটা",
+   "সেলারি - 150 গ্রাম, কুচানো",
+   "যব - 300 গ্রাম, ধোয়া",
    "জিরা - ১ চা চামচ",
    "ধনেপাতা - ২ টেবিল চামচ, কুচানো",
    "গোলমরিচ - ১ চা চামচ (ঐচ্ছিক)",
@@ -5156,7 +5332,11 @@
    "lemon"
   ],
   "description": "Shurbah — Yemeni hearty meat soup with barley, carrot, tomato and cumin, slow-cooked until rich and warming.",
-  "description_bn": "শুরবাহ — যব, গাজর, টমেটো ও জিরা দিয়ে ইয়েমেনের ভারী মাংসের স্যুপ, ধীরে রান্না করে ঘন ও উষ্ণ করা হয়।"
+  "description_bn": "শুরবাহ — যব, গাজর, টমেটো ও জিরা দিয়ে ইয়েমেনের ভারী মাংসের স্যুপ, ধীরে রান্না করে ঘন ও উষ্ণ করা হয়।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mulukhiya",
@@ -5187,19 +5367,19 @@
    "Basmati Rice - 300 g, for serving"
   ],
   "ingredients_bn": [
-   "মলোখিয়া পাতা - 400 g, টাটকা, কুচানো (স্লাইসে 10 g দেওয়া ছিল; টাটকা পাতার জন্য 400 g ব্যবহার করা হয়েছে)",
-   "ভেড়ার মাংস - 400 g, টুকরো করা",
+   "মলোখিয়া পাতা - 400 গ্রাম, টাটকা, কুচানো (স্লাইসে 10 গ্রাম দেওয়া ছিল; টাটকা পাতার জন্য 400 গ্রাম ব্যবহার করা হয়েছে)",
+   "ভেড়ার মাংস - 400 গ্রাম, টুকরো করা",
    "রসুন - ৬ কোয়া, কুচানো",
    "ধনেপাতা - ৩ টেবিল চামচ, কুচানো",
    "লেবু - ১টি, টুকরো করা",
-   "টমেটো - 200 g, কিউব করে কাটা",
-   "পেঁয়াজ - 150 g, কুচানো",
+   "টমেটো - 200 গ্রাম, কিউব করে কাটা",
+   "পেঁয়াজ - 150 গ্রাম, কুচানো",
    "কাঁচা মরিচ - ২টি, কাটা (ঐচ্ছিক)",
    "জিরা - ১ চা চামচ (ঐচ্ছিক)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - ১ লিটার",
-   "বাসমতি চাল - 300 g, পরিবেশনের জন্য"
+   "বাসমতি চাল - 300 গ্রাম, পরিবেশনের জন্য"
   ],
   "steps_en": [
    "Wash the molokhia leaves well, strip off the stems, and chop the tender leaves finely. When cooked, the leaves turn soft and slightly slippery, which is exactly how this stew should be.",
@@ -5273,7 +5453,11 @@
    "jira"
   ],
   "description": "Mulukhiya — Yemeni jute-leaf stew with mutton, garlic and coriander, silky and lemony, served over rice or with bread.",
-  "description_bn": "মুলুখিয়া — খাসির মাংস, রসুন ও ধনেপাতা দিয়ে ইয়েমেনের পাটপাতার ঝোল, মসৃণ ও লেবুর টকভাবসহ, ভাত বা রুটির সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "মুলুখিয়া — খাসির মাংস, রসুন ও ধনেপাতা দিয়ে ইয়েমেনের পাটপাতার ঝোল, মসৃণ ও লেবুর টকভাবসহ, ভাত বা রুটির সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samak-mashwi-yemen",
@@ -5302,15 +5486,15 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "ম্যাকেরেল মাছ - 500 g, আস্ত বা ফিলে, পরিষ্কার করা",
+   "ম্যাকেরেল মাছ - 500 গ্রাম, আস্ত বা ফিলে, পরিষ্কার করা",
    "লেবু - ১টি, রস করা, পরিবেশনের জন্য টুকরোসহ",
    "জিরা - ১ চা চামচ",
    "ধনেপাতা - ২ টেবিল চামচ, কুচানো",
    "রসুন - ৪ কোয়া, কুচানো",
    "আদা - ২ চা চামচ, কুচানো",
    "কাঁচা মরিচ - ২টি, মিহি কুচানো",
-   "টমেটো - 200 g, কাটা (ঐচ্ছিক)",
-   "পেঁয়াজ - 150 g, কাটা (ঐচ্ছিক)",
+   "টমেটো - 200 গ্রাম, কাটা (ঐচ্ছিক)",
+   "পেঁয়াজ - 150 গ্রাম, কাটা (ঐচ্ছিক)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
@@ -5386,7 +5570,11 @@
    "piyaj"
   ],
   "description": "Samak mashwi — Yemeni grilled fish rubbed with lemon, cumin, garlic and green chilli, cooked over charcoal and served with rice or bread.",
-  "description_bn": "সামাক মাশউই — লেবু, জিরা, রসুন ও কাঁচা মরিচ মাখিয়ে কাঠকয়লায় গ্রিল করা ইয়েমেনের মাছ, ভাত বা রুটির সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "সামাক মাশউই — লেবু, জিরা, রসুন ও কাঁচা মরিচ মাখিয়ে কাঠকয়লায় গ্রিল করা ইয়েমেনের মাছ, ভাত বা রুটির সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samboosa",
@@ -5416,9 +5604,9 @@
    "Water - 150 ml, for the dough"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
-   "গরুর কিমা - 400 g",
-   "পেঁয়াজ - 150 g, মিহি কুচানো",
+   "ময়দা - 300 গ্রাম",
+   "গরুর কিমা - 400 গ্রাম",
+   "পেঁয়াজ - 150 গ্রাম, মিহি কুচানো",
    "জিরা - ১ চা চামচ",
    "ধনেপাতা - ২ টেবিল চামচ, কুচানো",
    "কাঁচা মরিচ - ২টি, মিহি কুচানো",
@@ -5427,7 +5615,7 @@
    "হলুদ - ১ চা চামচ (ঐচ্ছিক)",
    "রান্নার তেল - ভাজার জন্য, আরও ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 150 ml, ময়দার জন্য"
+   "পানি - 150 মিলি, ময়দার জন্য"
   ],
   "steps_en": [
    "Mix the flour and half a teaspoon of salt in a bowl. Add water a little at a time and knead for 6 to 8 minutes into a firm, smooth dough. Cover and rest for 30 minutes.",
@@ -5452,7 +5640,7 @@
    "একটি আয়তাকার টুকরোর এক কোণা ভাঁজ করে ত্রিভুজ পকেট করুন৤ সামান্য পানি দিয়ে কিনারা আটকান, তারপর ঠান্ডা ভরাট ১ টেবিল চামচ ভরুন৤",
    "পকেট আবার ত্রিভুজ আকারে ভাঁজ করে কিনারা শক্ত করে চেপে বন্ধ করুন৤ ফাঁক থাকবে না, নইলে ভরাট তেলে বেরিয়ে যাবে৤",
    "বাকি ময়দা ও ভরাট একইভাবে করুন৤ তৈরি সাম্বুসা কাপড়ে ঢেকে রাখুন, যাতে শুকিয়ে না যায়৤",
-   "গভীর প্যানে তেল মাঝারি আঁচে ১৭০°C গরম করুন৤ ছোট ময়দার টুকরো ফেললে সঙ্গে সঙ্গে শিস দিয়ে ভেসে উঠবে৤",
+   "গভীর প্যানে তেল মাঝারি আঁচে ১৭০°সে গরম করুন৤ ছোট ময়দার টুকরো ফেললে সঙ্গে সঙ্গে শিস দিয়ে ভেসে উঠবে৤",
    "একবারে ৪-৫টি করে ৩-৪ মিনিট ভাজুন, একবার উল্টে, সর্বত্র সোনালি বাদামি ও মচমচে হওয়া পর্যন্ত৤ প্যান ভরবেন না৤",
    "কাগজের তোয়ালেতে ১ মিনিট রাখুন৤ পেস্ট্রি মচমচে হবে, ভেতরে ভরাট ধোঁয়া ওঠা গরম হবে৤",
    "গরম গরম পরিবেশন করুন, একা বা সাধারণ টমেটো সসে ডুবিয়ে৤ সতর্কতা: প্রথমটি কামড়ানোর আগে এক মিনিট ঠান্ডা করুন, ভরাট খুব গরম থাকে, ভাজার প্যান থেকে শিশুদের দূরে রাখুন৤"
@@ -5501,7 +5689,11 @@
    "holud"
   ],
   "description": "Samboosa — Yemeni crisp fried pastry triangles stuffed with spiced beef mince, onion and green chilli, a Ramadan and tea-time favourite.",
-  "description_bn": "সাম্বুসা — মশলাদার গরুর কিমা, পেঁয়াজ ও কাঁচা মরিচ ভরা ইয়েমেনের মুচমুচে ভাজা পেস্ট্রি, রমজান ও চায়ের সময়ের প্রিয় খাবার।"
+  "description_bn": "সাম্বুসা — মশলাদার গরুর কিমা, পেঁয়াজ ও কাঁচা মরিচ ভরা ইয়েমেনের মুচমুচে ভাজা পেস্ট্রি, রমজান ও চায়ের সময়ের প্রিয় খাবার।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lahooh",
@@ -5527,11 +5719,11 @@
    "Salt - 1/2 teaspoon"
   ],
   "ingredients_bn": [
-   "আটা - 300 g",
+   "আটা - 300 গ্রাম",
    "ইস্ট - ১ চা চামচ, শুকনো",
    "চিনি - ১ টেবিল চামচ",
-   "দুধ - 100 ml",
-   "পানি - 300 ml, হালকা গরম",
+   "দুধ - 100 মিলি",
+   "পানি - 300 মিলি, হালকা গরম",
    "ঘি - ২ টেবিল চামচ, গলানো (ঐচ্ছিক)",
    "মধু - ২ টেবিল চামচ (ঐচ্ছিক, পরিবেশনের জন্য)",
    "লবণ - ১/২ চা চামচ"
@@ -5606,7 +5798,11 @@
    "modhu"
   ],
   "description": "Lahooh — Yemeni spongy pancake with a bubbly top, cooked on one side and served with honey, ghee or savoury stews.",
-  "description_bn": "লাহুহ — বুদবুদে উপরিভাগসহ ইয়েমেনের স্পঞ্জি প্যানকেক, একদিকে রান্না করা হয়, মধু, ঘি বা ঝোলের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "লাহুহ — বুদবুদে উপরিভাগসহ ইয়েমেনের স্পঞ্জি প্যানকেক, একদিকে রান্না করা হয়, মধু, ঘি বা ঝোলের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tamees",
@@ -5712,7 +5908,11 @@
    "black-sesame-seeds"
   ],
   "description": "A soft, sesame-topped Yemeni flatbread from the tandoor, eaten with foul and tea.",
-  "description_bn": "তিল ছিটানো নরম ইয়েমেনের ফ্ল্যাটব্রেড, তান্দুর থেকে, ফুল ও চায়ের সঙ্গে খাওয়া হয়।"
+  "description_bn": "তিল ছিটানো নরম ইয়েমেনের ফ্ল্যাটব্রেড, তান্দুর থেকে, ফুল ও চায়ের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "qishr",
@@ -5820,7 +6020,11 @@
    "lemon"
   ],
   "description": "Yemen’s spiced coffee-husk brew with cinnamon, cardamom and ginger, served after meals.",
-  "description_bn": "দারুচিনি, এলাচ ও আদা দিয়ে ইয়েমেনের মশলাদার কফির খোসার পানীয়, খাবারের পর পরিবেশন।"
+  "description_bn": "দারুচিনি, এলাচ ও আদা দিয়ে ইয়েমেনের মশলাদার কফির খোসার পানীয়, খাবারের পর পরিবেশন।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "foul-yemen",
@@ -5928,7 +6132,11 @@
    "chilli-powder"
   ],
   "description": "Mashed fava beans with tomato, onion and cumin, scooped up with bread at breakfast.",
-  "description_bn": "টমেটো, পেঁয়াজ ও জিরা দিয়ে মাখানো ফাভা শিম, প্রাতঃরাশে রুটি দিয়ে খাওয়া হয়।"
+  "description_bn": "টমেটো, পেঁয়াজ ও জিরা দিয়ে মাখানো ফাভা শিম, প্রাতঃরাশে রুটি দিয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fatoot",
@@ -6033,7 +6241,11 @@
    "dhonepata"
   ],
   "description": "Torn bread fried with egg, tomato and onion, a quick Yemeni breakfast.",
-  "description_bn": "ছেঁড়া রুটি ডিম, টমেটো ও পেঁয়াজ দিয়ে ভাজা, ইয়েমেনের দ্রুত প্রাতঃরাশ।"
+  "description_bn": "ছেঁড়া রুটি ডিম, টমেটো ও পেঁয়াজ দিয়ে ভাজা, ইয়েমেনের দ্রুত প্রাতঃরাশ।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khaliat-nahal",
@@ -6139,7 +6351,11 @@
    "sesame-seeds"
   ],
   "description": "Soft yeasted buns filled with cream cheese, baked side by side into a honeycomb and glazed with honey.",
-  "description_bn": "ক্রিম চিজ ভরা নরম ইস্টের বান, পাশাপাশি বেক করে মৌচাকের আকারে, মধুর গ্লেজ সহ।"
+  "description_bn": "ক্রিম চিজ ভরা নরম ইস্টের বান, পাশাপাশি বেক করে মৌচাকের আকারে, মধুর গ্লেজ সহ।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kubaneh",
@@ -6242,7 +6458,11 @@
    "tomato"
   ],
   "description": "A tall, pull-apart Yemeni loaf baked low and slow overnight until caramelised at the edges.",
-  "description_bn": "উঁচু, হাতে ছেঁড়া যায় এমন ইয়েমেনের রুটি, সারারাত কম আঁচে বেক করে কিনারা ক্যারামেলাইজড।"
+  "description_bn": "উঁচু, হাতে ছেঁড়া যায় এমন ইয়েমেনের রুটি, সারারাত কম আঁচে বেক করে কিনারা ক্যারামেলাইজড।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tharid-yemen",
@@ -6354,7 +6574,11 @@
    "dhonepata"
   ],
   "description": "A lamb stew ladled over torn bread that soaks up the broth, an old Yemeni favourite.",
-  "description_bn": "ছেঁড়া রুটির উপর ঢালা মেষের মাংসের স্টু, রুটি ঝোল শুষে নেয়, ইয়েমেনের পুরনো প্রিয়।"
+  "description_bn": "ছেঁড়া রুটির উপর ঢালা মেষের মাংসের স্টু, রুটি ঝোল শুষে নেয়, ইয়েমেনের পুরনো প্রিয়।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "harissa-yemen",
@@ -6461,7 +6685,11 @@
    "dhonepata"
   ],
   "description": "Wheat and lamb cooked down to a soft, savoury porridge with ghee, a Yemeni comfort dish.",
-  "description_bn": "গম ও মেষের মাংস ঘি দিয়ে নরম সুস্বাদু পায়েস, ইয়েমেনের আরামের খাবার।"
+  "description_bn": "গম ও মেষের মাংস ঘি দিয়ে নরম সুস্বাদু পায়েস, ইয়েমেনের আরামের খাবার।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sahawiq",
@@ -6567,7 +6795,11 @@
    "parsley"
   ],
   "description": "Yemen’s fiery green chilli sauce, pounded with garlic, coriander and cumin.",
-  "description_bn": "ইয়েমেনের ঝাল সবুজ লঙ্কার সস, রসুন, ধনেপাতা ও জিরা দিয়ে বাটা।"
+  "description_bn": "ইয়েমেনের ঝাল সবুজ লঙ্কার সস, রসুন, ধনেপাতা ও জিরা দিয়ে বাটা।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hulba",
@@ -6670,7 +6902,11 @@
    "tomato"
   ],
   "description": "A whipped fenugreek dip, pale green and garlicky, spooned over saltah and grilled meats.",
-  "description_bn": "ফেনুগ্রিকের ফেটানো ডিপ, হালকা সবুজ ও রসুনযুক্ত, সালতাহ ও গ্রিল মাংসের উপর দেওয়া হয়।"
+  "description_bn": "ফেনুগ্রিকের ফেটানো ডিপ, হালকা সবুজ ও রসুনযুক্ত, সালতাহ ও গ্রিল মাংসের উপর দেওয়া হয়।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sabaya",
@@ -6775,7 +7011,11 @@
   ],
   "optional": [],
   "description": "A layered Yemeni pastry, thin sheets brushed with ghee and stacked, served with honey.",
-  "description_bn": "স্তরে স্তরে ঘি মাখানো পাতলা পেস্ট্রি, ইয়েমেনের সাবায়া, মধুর সঙ্গে পরিবেশন।"
+  "description_bn": "স্তরে স্তরে ঘি মাখানো পাতলা পেস্ট্রি, ইয়েমেনের সাবায়া, মধুর সঙ্গে পরিবেশন।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khubz-al-tannour",
@@ -6878,7 +7118,11 @@
    "black-sesame-seeds"
   ],
   "description": "Yemeni tandoor bread, slapped onto the clay oven wall until blistered and soft.",
-  "description_bn": "ইয়েমেনের তান্দুর রুটি, মাটির চুলার দেয়ালে লাগিয়ে ফোসকা পড়া পর্যন্ত বেক করা।"
+  "description_bn": "ইয়েমেনের তান্দুর রুটি, মাটির চুলার দেয়ালে লাগিয়ে ফোসকা পড়া পর্যন্ত বেক করা।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kabsa-yemen",
@@ -6907,17 +7151,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "বাসমতি চাল - ৩০০ g",
-   "মুরগির বুকের মাংস - ৫০০ g",
-   "পেঁয়াজ - ২০০ g (২টি মাঝারি পেঁয়াজ)",
-   "টমেটো - ২০০ g (২টি মাঝারি টমেটো)",
-   "গরম মশলা - ১ চা চামচ (5 g)",
-   "পার্সলে - ৩০ g (১ ছোট আঁটি)",
+   "বাসমতি চাল - ৩০০ গ্রাম",
+   "মুরগির বুকের মাংস - ৫০০ গ্রাম",
+   "পেঁয়াজ - ২০০ গ্রাম (২টি মাঝারি পেঁয়াজ)",
+   "টমেটো - ২০০ গ্রাম (২টি মাঝারি টমেটো)",
+   "গরম মশলা - ১ চা চামচ (5 গ্রাম)",
+   "পার্সলে - ৩০ গ্রাম (১ ছোট আঁটি)",
    "লেবু - ১টি (ঐচ্ছিক)",
-   "কিশমিশ - ৪০ g (ঐচ্ছিক)",
+   "কিশমিশ - ৪০ গ্রাম (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse 300 g basmati rice in a large bowl under cold water, swirling with your hand, and drain. Repeat 3 to 4 times until the water runs mostly clear, then soak the rice in fresh cold water for 30 minutes so the grains cook up long and separate.",
@@ -6990,7 +7234,11 @@
    "kishmish"
   ],
   "description": "Yemeni kabsa — spiced rice with chicken, tomato and raisins.",
-  "description_bn": "ইয়েমেনের কাবসা — মুরগি, টমেটো ও কিশমিশ দিয়ে মশলাদার ভাত।"
+  "description_bn": "ইয়েমেনের কাবসা — মুরগি, টমেটো ও কিশমিশ দিয়ে মশলাদার ভাত।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shakshuka-yemen",
@@ -7019,14 +7267,14 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ডিম - 4 eggs",
-   "টমেটো - 2 medium (200 g)",
-   "পেঁয়াজ - 2 medium (200 g)",
-   "ক্যাপসিকাম - 2 (200 g)",
-   "পার্সলে - 1 small bunch (20 g)",
-   "গোলমরিচ - 1/2 teaspoon",
-   "লেবু - 1 lemon (ঐচ্ছিক)",
-   "ডিল - 1 small bunch (20 g) (ঐচ্ছিক)",
+   "ডিম - 4 ডিম",
+   "টমেটো - 2 মাঝারি (200 গ্রাম)",
+   "পেঁয়াজ - 2 মাঝারি (200 গ্রাম)",
+   "ক্যাপসিকাম - 2 (200 গ্রাম)",
+   "পার্সলে - 1 ছোট আঁটি (20 গ্রাম)",
+   "গোলমরিচ - 1/2 চা চামচ",
+   "লেবু - 1 লেবু (ঐচ্ছিক)",
+   "ডিল - 1 ছোট আঁটি (20 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - ৫০০ মিলি (প্রয়োজনমতো)"
@@ -7102,7 +7350,11 @@
    "dill"
   ],
   "description": "Yemeni shakshuka — eggs poached in spiced tomato sauce.",
-  "description_bn": "ইয়েমেনের শাকশুকা — মশলাদার টমেটো সসে ডিম।"
+  "description_bn": "ইয়েমেনের শাকশুকা — মশলাদার টমেটো সসে ডিম।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "madfoon",
@@ -7131,17 +7383,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ভেড়ার মাংস - 500 g",
-   "পেঁয়াজ - 2 medium onions (about 200 g)",
-   "টমেটো - 2 medium tomatoes (about 300 g)",
-   "জাফরান - 1 pinch (about 0.5 g)",
-   "এলাচ - 4 pods (about 2 g)",
-   "গোলমরিচ - 1 teaspoon (2 g)",
-   "বাসমতি চাল (সাধারণ) - 300 g (ঐচ্ছিক)",
-   "লেবু - 2 lemons (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons",
+   "ভেড়ার মাংস - 500 গ্রাম",
+   "পেঁয়াজ - 2 মাঝারি পেঁয়াজ (প্রায় 200 গ্রাম)",
+   "টমেটো - 2 মাঝারি টমেটো (প্রায় 300 গ্রাম)",
+   "জাফরান - 1 চিমটি (প্রায় 0.5 গ্রাম)",
+   "এলাচ - 4 শুঁটি (প্রায় 2 গ্রাম)",
+   "গোলমরিচ - 1 চা চামচ (2 গ্রাম)",
+   "বাসমতি চাল (সাধারণ) - 300 গ্রাম (ঐচ্ছিক)",
+   "লেবু - 2 লেবু (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ",
    "লবণ - 1 চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the Lamb into even pieces about 4 cm across, trimming away any hard fat, then rinse briefly and pat dry. Even pieces cook at the same speed, and dry meat browns instead of steaming. Wash your hands well after touching raw meat.",
@@ -7214,7 +7466,11 @@
    "lemon"
   ],
   "description": "Yemeni meat buried in an underground pit and slow-roasted, the madfoon.",
-  "description_bn": "মাটির গর্তে পুঁতে ধীরে ভাজা ইয়েমেনের মাংস, মাদফুন।"
+  "description_bn": "মাটির গর্তে পুঁতে ধীরে ভাজা ইয়েমেনের মাংস, মাদফুন।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samak-mofa",
@@ -7242,16 +7498,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "কিংফিশ - 500 g",
-   "লেবু - 2 lemons",
-   "পেঁয়াজ - 2 medium onions (about 200 g)",
-   "রসুন - 6 cloves (about 20 g)",
-   "পার্সলে - 1 small bunch (about 20 g)",
-   "জলপাই তেল - 3 tablespoons",
-   "টমেটো - 2 medium tomatoes (about 300 g) (ঐচ্ছিক)",
-   "গোলমরিচ - 1 teaspoon (2 g) (ঐচ্ছিক)",
+   "কিংফিশ - 500 গ্রাম",
+   "লেবু - 2 লেবু",
+   "পেঁয়াজ - 2 মাঝারি পেঁয়াজ (প্রায় 200 গ্রাম)",
+   "রসুন - 6 কোয়া (প্রায় 20 গ্রাম)",
+   "পার্সলে - 1 ছোট আঁটি (প্রায় 20 গ্রাম)",
+   "জলপাই তেল - 3 টেবিল চামচ",
+   "টমেটো - 2 মাঝারি টমেটো (প্রায় 300 গ্রাম) (ঐচ্ছিক)",
+   "গোলমরিচ - 1 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
    "লবণ - 1 চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the Kingfish under cold running water and pat it completely dry with paper towels or a clean cloth. Dry fish fries and browns far better than wet fish, and it stops hot oil from splashing.",
@@ -7324,7 +7580,11 @@
    "black-pepper"
   ],
   "description": "Yemeni grilled fish with lemon and herbs, the samak mofa.",
-  "description_bn": "লেবু ও ভেষজ দিয়ে ইয়েমেনের গ্রিল করা মাছ, সামাক মোফা।"
+  "description_bn": "লেবু ও ভেষজ দিয়ে ইয়েমেনের গ্রিল করা মাছ, সামাক মোফা।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fattah-yemen",
@@ -7351,14 +7611,14 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "পিটা রুটি - 4 pita breads (about 400 g)",
-   "দই - 400 g",
-   "দুধ - 250 ml",
-   "মাখন - 50 g",
-   "মধু - 2 tablespoons",
-   "ক্যাস্টার সুগার - 50 g",
-   "কাঠবাদাম - 60 g (ঐচ্ছিক)",
-   "কলা - 4 ripe bananas (about 400 g) (ঐচ্ছিক)",
+   "পিটা রুটি - 4 (প্রায় 400 গ্রাম)",
+   "দই - 400 গ্রাম",
+   "দুধ - 250 মিলি",
+   "মাখন - 50 গ্রাম",
+   "মধু - 2 টেবিল চামচ",
+   "ক্যাস্টার সুগার - 50 গ্রাম",
+   "কাঠবাদাম - 60 গ্রাম (ঐচ্ছিক)",
+   "কলা - 4 পাকা (প্রায় 400 গ্রাম) (ঐচ্ছিক)",
    "লবণ - 1 চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -7432,7 +7692,11 @@
    "banana"
   ],
   "description": "Yemeni bread soaked in milk and yoghurt with butter, the fattah.",
-  "description_bn": "দুধ ও দইয়ে ভেজানো ইয়েমেনের রুটি মাখন দিয়ে, ফাত্তাহ।"
+  "description_bn": "দুধ ও দইয়ে ভেজানো ইয়েমেনের রুটি মাখন দিয়ে, ফাত্তাহ।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "masoub",
@@ -7459,14 +7723,14 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "কলা - 4 ripe bananas (about 400 g)",
-   "কিশমিশ - 40 g",
-   "বাদাম - 60 g",
-   "ক্যাস্টার সুগার - 50 g",
-   "মাখন - 50 g",
-   "পিটা রুটি - 4 pita breads (about 400 g)",
-   "ক্রিম - 100 ml (ঐচ্ছিক)",
-   "মধু - 2 tablespoons (ঐচ্ছিক)",
+   "কলা - 4 পাকা (প্রায় 400 গ্রাম)",
+   "কিশমিশ - 40 গ্রাম",
+   "বাদাম - 60 গ্রাম",
+   "ক্যাস্টার সুগার - 50 গ্রাম",
+   "মাখন - 50 গ্রাম",
+   "পিটা রুটি - 4 (প্রায় 400 গ্রাম)",
+   "ক্রিম - 100 মিলি (ঐচ্ছিক)",
+   "মধু - 2 টেবিল চামচ (ঐচ্ছিক)",
    "লবণ - 1 চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -7540,7 +7804,11 @@
    "modhu"
   ],
   "description": "Yemeni mashed banana and bread with raisins and almonds, the masoub.",
-  "description_bn": "কলা, কিশমিশ ও বাদাম দিয়ে ইয়েমেনের ম্যাশ করা কলা ও রুটি, মাসুব।"
+  "description_bn": "কলা, কিশমিশ ও বাদাম দিয়ে ইয়েমেনের ম্যাশ করা কলা ও রুটি, মাসুব।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "aseed",
@@ -7567,14 +7835,14 @@
    "Water - 1 litre (as needed)"
   ],
   "ingredients_bn": [
-   "ময়দা - 400 g",
-   "মাখন - 50 g",
-   "মধু - ৩ টেবিল চামচ (45 g)",
-   "ক্যাস্টার সুগার - 100 g",
-   "পানি - 250 ml",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
-   "ভেড়ার মাংস - 500 g (ঐচ্ছিক)",
-   "পার্সলে - ২ টেবিল চামচ, কুচি করা (10 g) (ঐচ্ছিক)",
+   "ময়দা - 400 গ্রাম",
+   "মাখন - 50 গ্রাম",
+   "মধু - ৩ টেবিল চামচ (45 গ্রাম)",
+   "ক্যাস্টার সুগার - 100 গ্রাম",
+   "পানি - 250 মিলি",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
+   "ভেড়ার মাংস - 500 গ্রাম (ঐচ্ছিক)",
+   "পার্সলে - ২ টেবিল চামচ, কুচি করা (10 গ্রাম) (ঐচ্ছিক)",
    "পানি - ১ লিটার (প্রয়োজনমতো)"
   ],
   "steps_en": [
@@ -7648,7 +7916,11 @@
    "parsley"
   ],
   "description": "Yemeni smooth wheat dough served with broth or honey, the aseed.",
-  "description_bn": "ঝোল বা মধু দিয়ে পরিবেশন করা ইয়েমেনের মসৃণ গমের ময়দা, আসিদ।"
+  "description_bn": "ঝোল বা মধু দিয়ে পরিবেশন করা ইয়েমেনের মসৃণ গমের ময়দা, আসিদ।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zurbian",
@@ -7766,7 +8038,11 @@
    "black-pepper"
   ],
   "description": "Yemeni spiced rice with chicken, potato and yogurt, golden with saffron.",
-  "description_bn": "ইয়েমেনের মশলাদার চাল, মুরগি, আলু ও দই দিয়ে, জাফরানে সোনালি।"
+  "description_bn": "ইয়েমেনের মশলাদার চাল, মুরগি, আলু ও দই দিয়ে, জাফরানে সোনালি।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mandi-yemen",
@@ -7884,7 +8160,11 @@
    "almond"
   ],
   "description": "Yemeni pit-roasted meat over smoky spiced rice, the festive dish of Hadhramaut.",
-  "description_bn": "ইয়েমেনের গর্তের চুলায় ভাজা মাংস, ধোঁয়াটে মশলাদার চালের ওপর, হাদরামাউতের উৎসবের খাবার।"
+  "description_bn": "ইয়েমেনের গর্তের চুলায় ভাজা মাংস, ধোঁয়াটে মশলাদার চালের ওপর, হাদরামাউতের উৎসবের খাবার।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shai-adeni",
@@ -7909,13 +8189,13 @@
    "Saffron a pinch (optional)"
   ],
   "ingredients_bn": [
-   "কালো চা 1 teaspoon",
-   "কনডেন্সড মিল্ক 500 ml",
-   "এলাচ 1/2 teaspoon",
-   "দারুচিনি 1/2 teaspoon",
-   "লবঙ্গ 1/2 teaspoon",
-   "আদা 2 teaspoons (optional)",
-   "জাফরান a pinch (optional)"
+   "কালো চা 1 চা চামচ",
+   "কনডেন্সড মিল্ক 500 মিলি",
+   "এলাচ 1/2 চা চামচ",
+   "দারুচিনি 1/2 চা চামচ",
+   "লবঙ্গ 1/2 চা চামচ",
+   "আদা 2 চা চামচ (ঐচ্ছিক)",
+   "জাফরান এক চিমটি (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Read the whole recipe for Shai Adeni once, rinse the cups or glasses, and measure the tea, coffee, milk and sweetener so everything is ready.",
@@ -7983,7 +8263,11 @@
    "saffron"
   ],
   "description": "Yemeni spiced milk tea from Aden, sweet and fragrant with cardamom.",
-  "description_bn": "এডেনের ইয়েমেনি মশলাদার দুধ চা, এলাচের সুগন্ধে মিষ্টি।"
+  "description_bn": "এডেনের ইয়েমেনি মশলাদার দুধ চা, এলাচের সুগন্ধে মিষ্টি।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bint-al-sahn",
@@ -8091,7 +8375,11 @@
    "rose-water"
   ],
   "description": "Layered Yemeni honey cake of thin pastry brushed with butter and honey.",
-  "description_bn": "ইয়েমেনি স্তরযুক্ত মধুর কেক — মাখন ও মধু মাখানো পাতলা পেস্ট্রি।"
+  "description_bn": "ইয়েমেনি স্তরযুক্ত মধুর কেক — মাখন ও মধু মাখানো পাতলা পেস্ট্রি।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fahsa",
@@ -8203,7 +8491,11 @@
    "lemon"
   ],
   "description": "Yemeni lamb stew cooked in a stone pot, shredded and eaten with bread.",
-  "description_bn": "ইয়েমেনি মাংসের ঝোল পাথরের হাঁড়িতে রান্না করে ছিঁড়ে রুটিসহ খাওয়া হয়।"
+  "description_bn": "ইয়েমেনি মাংসের ঝোল পাথরের হাঁড়িতে রান্না করে ছিঁড়ে রুটিসহ খাওয়া হয়।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shafut",
@@ -8307,7 +8599,11 @@
    "kacha-morich"
   ],
   "description": "Torn flatbread in cool yogurt with tomato and herbs — a Yemeni summer dish.",
-  "description_bn": "ঠান্ডা দইয়ে ভেজানো ছেঁড়া রুটি, টমেটো ও ভেষজ দিয়ে — ইয়েমেনের গ্রীষ্মের খাবার।"
+  "description_bn": "ঠান্ডা দইয়ে ভেজানো ছেঁড়া রুটি, টমেটো ও ভেষজ দিয়ে — ইয়েমেনের গ্রীষ্মের খাবার।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "saltah",
@@ -8418,7 +8714,11 @@
    "dhonepata"
   ],
   "description": "Yemen's national dish — lamb stew topped with whipped fenugreek foam.",
-  "description_bn": "ইয়েমেনের জাতীয় খাবার — ভেড়ার মাংসের স্টু, উপরে ফেটানো মেথির ফেনা।"
+  "description_bn": "ইয়েমেনের জাতীয় খাবার — ভেড়ার মাংসের স্টু, উপরে ফেটানো মেথির ফেনা।",
+  "cuisines": [
+   "Yemen"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yemeni-lahoh-bread",
@@ -8522,10 +8822,12 @@
    "vegetable-oil"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Yemeni Lahoh Bread is a Bread & Roti dish from Yemen.",
+  "description_bn": "ইয়েমেনি লাহোহ ব্রেড রেসিপি — Yemen এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Yemen"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8633,10 +8935,12 @@
    "dim"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Yemeni Shakshouka is a Vegetarian dish from Yemen.",
+  "description_bn": "ইয়েমেনি শাকশুকা রেসিপি — Yemen এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Yemen"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8751,10 +9055,12 @@
    "black-pepper",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Yemeni Mutabbaq is a Snacks & Street Food dish from Yemen.",
+  "description_bn": "ইয়েমেনি মুতাব্বাক রেসিপি — Yemen এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Yemen"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8883,10 +9189,12 @@
    "tomato",
    "lemon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Yemeni Sayadiyah Fish Rice is a Fish & Seafood dish from Yemen.",
+  "description_bn": "ইয়েমেনি সায়াদিয়া মাছের ভাত রেসিপি — Yemen এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Yemen"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8939,7 +9247,6 @@
    "Heat the oil in a large pot over medium heat and brown the chicken for 4 minutes on each side, then lift out and set aside. Keep the heat steady and stand well back, because hot oil can spit and burn your skin.",
    "Cook the onions in the same pot for 5 minutes until soft and golden, then stir in the garlic and cook for 1 minute. Mix until everything looks even, with no dry patches or lumps left.",
    "Add the dried limes, cardamom pods and cinnamon stick, pour in the chicken stock and bring to a gentle simmer.",
-   "Make sure the meat is cooked right through with no pink left inside, and wash your hands after touching raw meat.",
    "Stir in the rinsed rice, place the browned chicken on top and cover the pot tightly. Make sure the meat is cooked right through with no pink left inside, and wash your hands after touching raw meat.",
    "Cook on very low heat for 40 minutes until the rice is fluffy and the chicken is tender and cooked through. Make sure the meat is cooked right through with no pink left inside, and wash your hands after touching raw meat.",
    "Remove the cinnamon stick, cardamom pods and dried limes, scatter over the coriander and serve hot. Look and smell as you go, and take your time rather than rushing this step.",
@@ -8953,7 +9260,6 @@
    "বড় পাত্রে মাঝারি আঁচে তেল গরম করে মুরগি প্রতি পাশে ৪ মিনিট করে বাদামি করে ভেজে তুলে আলাদা রাখুন৤ আঁচ স্থির রাখুন ও দূরে দাঁড়ান, কারণ গরম তেল ছিটকে ত্বক পুড়িয়ে দিতে পারে৤",
    "একই পাত্রে পেঁয়াজ ৫ মিনিট রান্না করুন, যতক্ষণ না নরম হয় ও সোনালি হয়, তারপর রসুন মিশিয়ে ১ মিনিট রান্না করুন৤ সবকিছু সমানভাবে মেশান, যাতে কোনো শুকনো অংশ বা দলা না থাকে৤",
    "শুকনো লেবু, এলাচ ও দারুচিনি দিয়ে মুরগির স্টক ঢেলে হালকা আঁচে ফুটতে দিন৤",
-   "মাংস ভেতর পর্যন্ত ভালো করে সেদ্ধ হয়েছে কি না দেখুন, ভেতরে গোলাপি ভাব থাকা চলবে না, আর কাঁচা মাংস ধরার পর হাত ধুয়ে নিন৤",
    "ধোয়া চাল মিশিয়ে ওপরে ভাজা মুরগি সাজিয়ে পাত্র শক্ত করে ঢেকে দিন৤ মাংস ভেতর পর্যন্ত ভালো করে সেদ্ধ হয়েছে কি না দেখুন, ভেতরে গোলাপি ভাব থাকা চলবে না, আর কাঁচা মাংস ধরার পর হাত ধুয়ে নিন৤",
    "খুব কম আঁচে ৪০ মিনিট রান্না করুন, যতক্ষণ না চাল ঝরঝরে হয় ও মুরগি নরম হয় ও পুরোপুরি সেদ্ধ হয়৤ মাংস ভেতর পর্যন্ত ভালো করে সেদ্ধ হয়েছে কি না দেখুন, ভেতরে গোলাপি ভাব থাকা চলবে না, আর কাঁচা মাংস ধরার পর হাত ধুয়ে নিন৤",
    "দারুচিনি, এলাচ ও শুকনো লেবু তুলে ফেলে ধনেপাতা ছড়িয়ে গরম গরম পরিবেশন করুন৤ করতে করতে দেখুন ও গন্ধ নিন, আর তাড়াহুড়া না করে ধীরে ধীরে করুন৤",
@@ -9010,10 +9316,12 @@
    "murgi-stock",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Yemeni Chicken Mandi is a Meat & Chicken dish from Yemen.",
+  "description_bn": "ইয়েমেনি চিকেন মান্দি রেসিপি — Yemen এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Yemen"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9133,10 +9441,12 @@
    "kacha-morich",
    "tomato"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Yemeni Grilled Fish is a Fish & Seafood dish from Yemen.",
+  "description_bn": "ইয়েমেনি গ্রিলড ফিশ রেসিপি — Yemen এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Yemen"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9251,10 +9561,12 @@
    "banana",
    "sesame-seeds"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Yemeni Masoub is a Desserts & Sweets dish from Yemen.",
+  "description_bn": "ইয়েমেনি মাসুব রেসিপি — Yemen এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Yemen"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9369,10 +9681,12 @@
    "nutmeg",
    "mint-leaves"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Yemeni Spiced Milk Tea is a Drinks dish from Yemen.",
+  "description_bn": "ইয়েমেনি মসলাদার দুধ চা রেসিপি — Yemen এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Yemen"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9494,10 +9808,12 @@
    "black-pepper",
    "flatbreads"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Yemeni Ful Madammes is a Breakfast dish from Yemen.",
+  "description_bn": "ইয়েমেনি ফুল মাদামেস রেসিপি — Yemen এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Yemen"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9615,10 +9931,12 @@
    "kalojira",
    "egg-yolk"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Yemeni Bint al-Sahn Honey Cake is a Desserts & Sweets dish from Yemen.",
+  "description_bn": "ইয়েমেনি বিনতে আল-সাহন মধুর কেক রেসিপি — Yemen এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Yemen"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9670,13 +9988,10 @@
    "Take off the heat, mix in the fresh coriander and leave the filling to cool. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
    "Look, smell and taste as you go: the food should look golden or soft, smell warm and fresh, and if it smells sharp or burnt, turn the heat down to low at once.",
    "Roll the dough out thinly and cut it into long strips. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
-   "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Fold each strip into a triangle pocket, fill with the beef mixture and seal the edge with a little water. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
    "Raw meat safety: wash your hands and the board well after handling raw meat, keep it away from ready-to-eat food, and cook it right through until the juices run clear and there is no pink left in the middle.",
    "Fry the sambusa in hot oil for 3 to 4 minutes, turning once, until crisp and golden. Cook on medium heat and wait until the underside turns golden before you turn it, because moving the food too early tears the surface and it will not brown evenly.",
-   "Hot oil safety: stand back when you lower food into the oil, lower it away from you, and never pour water on hot oil, because it spatters and can burn you badly.",
-   "Drain on paper towels and serve hot. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
-   "Look, smell and taste as you go: the food should look golden or soft, smell warm and fresh, and if it smells sharp or burnt, turn the heat down to low at once."
+   "Drain on paper towels and serve hot. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step."
   ],
   "steps_bn": [
    "ময়দা, লবণ, তেল ও গরম পানি মিশিয়ে শক্ত ডো তৈরি করে ৩০ মিনিট রেখে দিন৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
@@ -9686,13 +10001,10 @@
    "আঁচ থেকে নামিয়ে তাজা ধনেপাতা মিশিয়ে পুর ঠান্ডা হতে দিন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
    "দেখুন, গন্ধ শুঁকুন ও স্বাদ দেখে এগিয়ে যান: খাবারটি সোনালি বা নরম দেখাতে হবে, গন্ধ উষ্ণ ও তাজা হতে হবে, এবং তীব্র বা পোড়া গন্ধ পেলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤",
    "ডো পাতলা করে বেলে লম্বা ফিতায় কেটে নিন৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
-   "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "প্রতিটি ফিতা ত্রিভুজ পকেট আকারে ভাঁজ করে গরুর মিশ্রণ ভরে সামান্য পানি দিয়ে ধার বন্ধ করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
    "কাঁচা মাংসের নিরাপত্তা: কাঁচা মাংস ধরার পর হাত ও কাটার বোর্ড ভালোভাবে ধুয়ে নিন, খাওয়ার জন্য প্রস্তুত খাবার থেকে দূরে রাখুন, এবং ভেতরে গোলাপি ভাব না থাকা পর্যন্ত ও রস পরিষ্কার না হওয়া পর্যন্ত ভালোভাবে রান্না করুন৤",
    "গরম তেলে সাম্বুসা একবার উল্টে ৩ থেকে ৪ মিনিট মুচমুচে ও সোনালি হওয়া পর্যন্ত ভাজুন৤ মাঝারি আঁচে রান্না করুন এবং নিচের দিক সোনালি না হওয়া পর্যন্ত উল্টাবেন না, কারণ আগেভাগে নাড়লে ওপরের অংশ ছিঁড়ে যায় এবং সমানভাবে বাদামি হয় না৤",
-   "গরম তেলের নিরাপত্তা: তেলে খাবার নামানোর সময় দূরে দাঁড়ান, নিজের থেকে দূরে সরিয়ে নামান, এবং গরম তেলে কখনো পানি ঢালবেন না, কারণ এটি ছিটকে পড়ে মারাত্মকভাবে পুড়িয়ে দিতে পারে৤",
-   "কাগজের তোয়ালেতে তেল ঝরিয়ে গরম গরম পরিবেশন করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
-   "দেখুন, গন্ধ শুঁকুন ও স্বাদ দেখে এগিয়ে যান: খাবারটি সোনালি বা নরম দেখাতে হবে, গন্ধ উষ্ণ ও তাজা হতে হবে, এবং তীব্র বা পোড়া গন্ধ পেলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤"
+   "কাগজের তোয়ালেতে তেল ঝরিয়ে গরম গরম পরিবেশন করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤"
   ],
   "photos": [
    "/img/recipes/yemeni-sambusa-1.webp",
@@ -9741,10 +10053,12 @@
    "dhone-gura",
    "chilli-powder"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Yemeni Sambusa is a Snacks & Street Food dish from Yemen.",
+  "description_bn": "ইয়েমেনি সাম্বুসা রেসিপি — Yemen এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Yemen"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9856,10 +10170,12 @@
   "optional": [
    "olive-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Yemeni Tomato Salad is a Salad & Sides dish from Yemen.",
+  "description_bn": "ইয়েমেনি টমেটো সালাদ রেসিপি — Yemen এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Yemen"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9910,8 +10226,7 @@
    "A common mistake is rolling the pieces too thin or too thick, so keep them even and about the same size for even cooking.",
    "Heat a dry griddle over medium heat and cook the malawah for 2 minutes on each side until golden and crisp at the edges, brushing it with a little butter as it cooks. Traditional malawah is made with clarified butter; here butter is used instead of ghee, which gives the same flaky layers. Stand back when you open a hot oven, and use oven gloves, because the steam and heat can burn your hands and face.",
    "Taste a small piece first to check the texture: it should be soft inside with a lightly crisp outside, not doughy in the middle.",
-   "Serve the malawah hot, sprinkled with sesame seeds, with honey and black tea on the side. Work with clean hands on a clean surface, and keep the dough covered whenever you are not shaping it, so it does not dry out.",
-   "Use medium heat so the outside turns golden without burning while the inside cooks right through."
+   "Serve the malawah hot, sprinkled with sesame seeds, with honey and black tea on the side. Work with clean hands on a clean surface, and keep the dough covered whenever you are not shaping it, so it does not dry out."
   ],
   "steps_bn": [
    "একটি বাটিতে ময়দা, লবণ, চিনি ও এলাচ মিশিয়ে অল্প অল্প করে হালকা গরম পানি দিয়ে ৮ মিনিট মাখুন, যতক্ষণ না মসৃণ নরম ময়দা হয়৤ পরিষ্কার হাতে পরিষ্কার জায়গায় কাজ করুন, আর ময়দা আকার দেওয়ার সময় ছাড়া ঢেকে রাখুন, যাতে শুকিয়ে না যায়৤",
@@ -9924,8 +10239,7 @@
    "একটি সাধারণ ভুল হলো টুকরোগুলো খুব পাতলা বা খুব মোটা করে বেলা, তাই সবগুলো সমান আকারে রাখুন, যাতে সমানভাবে রান্না হয়৤",
    "শুকনো তাওয়া মাঝারি আঁচে গরম করে মালাওয়া প্রতিদিক ২ মিনিট করে ভাজুন, যতক্ষণ না সোনালি হয় ও কিনারা মুচমুচে হয়, ভাজার সময় অল্প মাখন মাখান৤ ঐতিহ্যবাহী মালাওয়া ঘি দিয়ে তৈরি হয়, তবে এখানে ঘিয়ের বদলে মাখন ব্যবহার করা হয়েছে, এতে একই রকম স্তরযুক্ত হয়৤ গরম ওভেন খোলার সময় পিছনে দাঁড়ান আর ওভেনের গ্লাভস ব্যবহার করুন, কারণ বাষ্প ও গরমে হাত ও মুখ পুড়ে যেতে পারে৤",
    "প্রথমে একটি ছোট টুকরো খেয়ে দেখুন: ভেতরটা নরম আর বাইরেটা হালকা মুচমুচে হবে, মাঝখানটা কাঁচা ময়দার মতো হবে না৤",
-   "মালাওয়া গরম গরম তিল ছিটিয়ে মধু ও কালো চাসহ পরিবেশন করুন৤ পরিষ্কার হাতে পরিষ্কার জায়গায় কাজ করুন, আর ময়দা আকার দেওয়ার সময় ছাড়া ঢেকে রাখুন, যাতে শুকিয়ে না যায়৤",
-   "মাঝারি আঁচে রান্না করুন, যাতে বাইরে সোনালি হয় কিন্তু পুড়ে না যায় আর ভেতরটা ভালোভাবে রান্না হয়৤"
+   "মালাওয়া গরম গরম তিল ছিটিয়ে মধু ও কালো চাসহ পরিবেশন করুন৤ পরিষ্কার হাতে পরিষ্কার জায়গায় কাজ করুন, আর ময়দা আকার দেওয়ার সময় ছাড়া ঢেকে রাখুন, যাতে শুকিয়ে না যায়৤"
   ],
   "photos": [
    "/img/recipes/yemeni-malawah-1.webp",
@@ -9974,10 +10288,12 @@
    "modhu",
    "kalo-cha"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Yemeni Malawah is a Bread & Roti dish from Yemen.",
+  "description_bn": "ইয়েমেনি মালাওয়া রেসিপি — Yemen এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Yemen"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10095,10 +10411,12 @@
    "alu",
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Yemeni Saltah is a Curry dish from Yemen.",
+  "description_bn": "ইয়েমেনি সালতাহ রেসিপি — Yemen এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Yemen"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10213,10 +10531,12 @@
    "jira",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Yemeni Chopped Salad is a Salad & Sides dish from Yemen.",
+  "description_bn": "ইয়েমেনি কুচি সালাদ রেসিপি — Yemen এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Yemen"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10329,10 +10649,12 @@
    "lemon",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Yemeni Grilled Chicken is a BBQ & Grill dish from Yemen.",
+  "description_bn": "ইয়েমেনি গ্রিলড চিকেন রেসিপি — Yemen এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Yemen"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10408,30 +10730,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 4608,
-   "protein": 196,
-   "carbs": 516,
-   "fat": 196,
-   "fiber_g": 23.3,
-   "sugar_g": 61.9,
-   "sodium_mg": 865,
-   "saturated_fat_g": 62.0,
-   "vitamin_a_mcg": 378.6,
-   "vitamin_c_mg": 93.8,
-   "vitamin_d_mcg": 4.4,
-   "vitamin_e_mg": 13.1,
-   "vitamin_k_mcg": 344.8,
-   "vitamin_b1_mg": 1.6,
-   "vitamin_b6_mg": 5.0,
-   "vitamin_b12_mcg": 51.2,
-   "folate_mcg": 256.2,
-   "iron_mg": 32.2,
-   "calcium_mg": 619.9,
-   "potassium_mg": 5407.5,
-   "magnesium_mg": 458.5,
-   "zinc_mg": 58.9
+   "kcal": 4326.4,
+   "protein": 197.6,
+   "carbs": 521.6,
+   "fat": 157.2,
+   "fiber_g": 21.9,
+   "sugar_g": 58.1,
+   "sodium_mg": 812,
+   "saturated_fat_g": 54.5,
+   "vitamin_a_mcg": 355.5,
+   "vitamin_c_mg": 88.1,
+   "vitamin_d_mcg": 4.1,
+   "vitamin_e_mg": 12.3,
+   "vitamin_k_mcg": 323.7,
+   "vitamin_b1_mg": 1.5,
+   "vitamin_b6_mg": 4.7,
+   "vitamin_b12_mcg": 48.1,
+   "folate_mcg": 240.5,
+   "iron_mg": 30.2,
+   "calcium_mg": 582.0,
+   "potassium_mg": 5077.0,
+   "magnesium_mg": 430.5,
+   "zinc_mg": 55.3
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "halal-lamb-shoulder",
@@ -10447,10 +10769,12 @@
    "pani",
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Yemeni Haneeth Rice is a Rice & Biryani dish from Yemen.",
+  "description_bn": "ইয়েমেনি হানিথ রাইস রেসিপি — Yemen এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Yemen"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10525,7 +10849,7 @@
    "kcal": 228,
    "protein": 0,
    "carbs": 60,
-   "fat": 0,
+   "fat": 1.6,
    "fiber_g": 16.4,
    "sugar_g": 22.5,
    "sodium_mg": 58,
@@ -10558,10 +10882,12 @@
    "lemon-slices"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Yemeni Qishr Tea is a Drinks dish from Yemen.",
+  "description_bn": "ইয়েমেনি কিশর চা রেসিপি — Yemen এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Yemen"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10669,10 +10995,12 @@
    "pani"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Yemeni Maraq Soup is a Soup dish from Yemen.",
+  "description_bn": "ইয়েমেনি মারাক স্যুপ রেসিপি — Yemen এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Yemen"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10793,12 +11121,14 @@
    "fried-onions",
    "kishmish"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Yemeni Mandi is a Rice & Biryani dish from Yemen.",
+  "description_bn": "ইয়েমেনি মান্দি রেসিপি — Yemen এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [
    "1 small piece of hot charcoal and 1 teaspoon oil, for smoking"
   ],
-  "cuisines": [],
+  "cuisines": [
+   "Yemen"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10873,7 +11203,7 @@
    "kcal": 112,
    "protein": 0,
    "carbs": 28,
-   "fat": 0,
+   "fat": 0.1,
    "fiber_g": 2.3,
    "sugar_g": 15.9,
    "sodium_mg": 8,
@@ -10906,10 +11236,12 @@
    "mint-leaves"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Yemeni Qishr is a Drinks dish from Yemen.",
+  "description_bn": "ইয়েমেনি কিশর রেসিপি — Yemen এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Yemen"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11030,10 +11362,12 @@
    "saffron-threads",
    "pudina"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Aden Tea is a Drinks dish from Yemen.",
+  "description_bn": "এডেন চা রেসিপি — Yemen এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Yemen"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11096,7 +11430,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1273.8,
    "protein": 82.7,
@@ -11140,7 +11474,10 @@
   "description": "Yemeni chicken zurbian rice with potato and saffron.",
   "description_bn": "আলু ও জাফরান দিয়ে তৈরি ইয়েমেনি মুরগির জুরবিয়ান ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "lamb-zurbian-yemen",
@@ -11202,7 +11539,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1429.8,
    "protein": 58.3,
@@ -11246,7 +11583,10 @@
   "description": "Yemeni lamb zurbian rice with potato and saffron.",
   "description_bn": "আলু ও জাফরান দিয়ে তৈরি ইয়েমেনি ভেড়ার জুরবিয়ান ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "chicken-madfoon-yemen",
@@ -11306,7 +11646,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1159.5,
    "protein": 79.7,
@@ -11349,7 +11689,10 @@
   "description": "Yemeni chicken madfoon rice cooked in the underground oven.",
   "description_bn": "মাটির চুলায় রান্না ইয়েমেনি মুরগির মাদফুন ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "chicken-haneeth-yemen",
@@ -11409,7 +11752,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1159.5,
    "protein": 79.7,
@@ -11452,7 +11795,10 @@
   "description": "Yemeni chicken haneeth slow-roasted with rice and cardamom.",
   "description_bn": "এলাচ দিয়ে ধীরে রান্না ইয়েমেনি মুরগির হানিথ ও ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "lamb-fahsa-yemen",
@@ -11512,7 +11858,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 790.2,
    "protein": 42.4,
@@ -11555,7 +11901,10 @@
   "description": "Yemeni lamb fahsa simmered with tomato and peppers.",
   "description_bn": "টমেটো ও ক্যাপসিকাম দিয়ে রান্না ইয়েমেনি ভেড়ার ফাহসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "beef-mandi-yemen",
@@ -11615,7 +11964,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1096.5,
    "protein": 51.2,
@@ -11658,7 +12007,10 @@
   "description": "Yemeni beef mandi of slow-cooked beef over fragrant rice.",
   "description_bn": "সুগন্ধি ভাতের ওপর ধীরে রান্না ইয়েমেনি গরুর মান্দি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "lamb-kabsa-yemen",
@@ -11718,7 +12070,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1315.5,
    "protein": 55.3,
@@ -11761,7 +12113,10 @@
   "description": "Yemeni lamb kabsa with cardamom-spiced rice.",
   "description_bn": "এলাচের মসলাদার ভাত দিয়ে তৈরি ইয়েমেনি ভেড়ার কাবসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "beef-shawarma-yemen",
@@ -11821,7 +12176,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 411.0,
    "protein": 39.1,
@@ -11864,7 +12219,10 @@
   "description": "Yemeni beef shawarma marinated with cumin and lime.",
   "description_bn": "জিরা ও লেবু মাখিয়ে তৈরি ইয়েমেনি গরুর শাওয়ারমা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "yemen-okra-stew",
@@ -11922,7 +12280,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 307.2,
    "protein": 5.3,
@@ -11964,7 +12322,10 @@
   "description": "Yemeni okra stewed with tomato, onion and lime.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে রান্না ইয়েমেনি ঢেঁড়সের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "yemen-green-bean-stew",
@@ -12022,7 +12383,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 320.7,
    "protein": 6.1,
@@ -12064,7 +12425,10 @@
   "description": "Yemeni green beans stewed with tomato and onion.",
   "description_bn": "টমেটো ও পেঁয়াজ দিয়ে রান্না ইয়েমেনি সবুজ ডালের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "lamb-saltah",
@@ -12126,7 +12490,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 667.9,
    "protein": 44.6,
@@ -12170,7 +12534,10 @@
   "description": "Yemeni lamb stew with fenugreek, tomato and peppers.",
   "description_bn": "মেথি, টমেটো ও ক্যাপসিকাম দিয়ে ইয়েমেনের ভেড়ার সালতাহ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "beef-fahsa",
@@ -12232,7 +12599,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 681.9,
    "protein": 59.0,
@@ -12276,7 +12643,10 @@
   "description": "Yemeni beef stew with fenugreek, tomato and peppers.",
   "description_bn": "মেথি, টমেটো ও ক্যাপসিকাম দিয়ে ইয়েমেনের গরুর ফাহসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "mandi-vegetables",
@@ -12338,7 +12708,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1015.1,
    "protein": 22.9,
@@ -12382,7 +12752,10 @@
   "description": "Yemeni spiced rice with mixed vegetables and cardamom.",
   "description_bn": "মিশ্র সবজি ও এলাচ দিয়ে ইয়েমেনের মসলাদার ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "zurbian-fish",
@@ -12423,7 +12796,7 @@
   ],
   "steps_en": [
    "Wash and prepare Grouper, Long-Grain White Rice, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
-   "Heat Yogurt (Doi) in a large pot over medium heat.",
+   "Heat Yogurt in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Saffron and stir until fragrant.",
    "Add Grouper, Long-Grain White Rice and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -12444,7 +12817,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1054.5,
    "protein": 51.7,
@@ -12488,7 +12861,10 @@
   "description": "Yemeni spiced rice with fish, yogurt and saffron.",
   "description_bn": "মাছ, দই ও জাফরান দিয়ে ইয়েমেনের মসলাদার ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "fattah-chicken",
@@ -12528,8 +12904,8 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Bread Loaf, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
-   "Heat Yogurt (Doi) in a large pot over medium heat.",
+   "Wash and prepare Chicken, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Heat Yogurt in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Chicken, Bread Loaf, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -12538,7 +12914,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, পাউরুটি, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দই গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মুরগি, পাউরুটি, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12550,7 +12926,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 913.2,
    "protein": 84.0,
@@ -12594,7 +12970,10 @@
   "description": "Yemeni chicken layered with bread, yogurt and tomato.",
   "description_bn": "রুটি, দই ও টমেটোর স্তরে ইয়েমেনের মুরগির ফাত্তাহ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "madfoon-lamb",
@@ -12656,7 +13035,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1349.6,
    "protein": 56.8,
@@ -12700,7 +13079,10 @@
   "description": "Yemeni pit-roasted lamb with spiced rice and cardamom.",
   "description_bn": "এলাচ ও দারুচিনি দিয়ে ইয়েমেনের মাটির চুলায় রান্না করা ভেড়ার মাংস ও ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "haneeth-lamb",
@@ -12740,17 +13122,17 @@
    "দারুচিনি"
   ],
   "steps_en": [
-   "Wash and prepare Lamb, Long-Grain White Rice, Onion, Tomato and Kishmish (Raisins) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lamb, Long-Grain White Rice, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Saffron and stir until fragrant.",
-   "Add Lamb, Long-Grain White Rice, Tomato and Kishmish (Raisins) and stir to mix everything together.",
+   "Add Lamb, Long-Grain White Rice, Tomato and Raisins and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon, Cardamom and Cinnamon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ভেড়ার মাংস, লম্বা দানার সাদা চাল, পেঁয়াজ, টমেটো ও কিশমিশ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার মাংস, লম্বা দানার সাদা চাল, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর জাফরান দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভেড়ার মাংস, লম্বা দানার সাদা চাল, টমেটো ও কিশমিশ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12762,7 +13144,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1377.5,
    "protein": 56.0,
@@ -12806,7 +13188,10 @@
   "description": "Yemeni slow-roasted lamb with spiced rice and saffron.",
   "description_bn": "জাফরান ও কিশমিশ দিয়ে ইয়েমেনের ধীরে রান্না করা ভেড়ার মাংস ও ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "foul-eggs-yemen",
@@ -12868,7 +13253,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 589.8,
    "protein": 30.0,
@@ -12912,7 +13297,10 @@
   "description": "Yemeni fava beans with eggs, tomato and lemon.",
   "description_bn": "ডিম, টমেটো ও লেবু দিয়ে ইয়েমেনের ফুল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "samboosa-cheese",
@@ -12950,21 +13338,21 @@
    "মাখন"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Onion, Parsley and Egg — cut them into even pieces so they cook at the same speed.",
-   "Heat Feta Cheese and Butter in a large pot over medium heat.",
+   "Wash and prepare Onion and Egg — cut them into even pieces so they cook at the same speed.",
+   "Heat Feta Cheese and Butter in a pan over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Moida (Refined Flour) and Egg and stir to mix everything together.",
-   "Cover and cook on low heat until everything is tender and cooked through.",
+   "Add Refined Flour and Egg in a single layer and fry until golden on one side.",
+   "Turn them over and fry the other side until golden and cooked through.",
    "Stir in Capsicum, Cumin and Butter near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, পেঁয়াজ, পার্সলে ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
-   "বড় হাঁড়িতে মাঝারি আঁচে ফেটা পনির ও মাখন গরম করুন।",
+   "পেঁয়াজ ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কড়াইয়ে মাঝারি আঁচে ফেটা পনির ও মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
-   "ময়দা ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
-   "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
+   "ময়দা ও ডিম এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
+   "উল্টে অন্য দিকটাও সোনালি ও ভালোভাবে ভাজা হওয়া পর্যন্ত ভাজুন।",
    "শেষের দিকে ক্যাপসিকাম, জিরা ও মাখন মিশিয়ে নিন, যাতে তাজা থাকে।",
    "পরিবেশনের ঠিক আগে উপরে পার্সলে ছড়িয়ে দিন।",
    "গরম গরম পরিবেশন করুন।"
@@ -12972,7 +13360,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1351.9,
    "protein": 51.8,
@@ -13015,7 +13403,10 @@
   "description": "Yemeni fried pastry filled with cheese and herbs.",
   "description_bn": "পনির ও ভেষজ ভরা ইয়েমেনের ভাজা সাম্বুসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "lamb-shawarma-yemen",
@@ -13055,8 +13446,8 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Lamb, Pita Bread, Tomato, Onion, Capsicum and Lemon — cut them into even pieces so they cook at the same speed.",
-   "Heat Yogurt (Doi) in a large pot over medium heat.",
+   "Wash and prepare Lamb, Tomato, Onion, Capsicum and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Heat Yogurt in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
    "Add Lamb, Pita Bread, Tomato, Capsicum and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -13065,7 +13456,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভেড়ার মাংস, পিটা রুটি, টমেটো, পেঁয়াজ, ক্যাপসিকাম ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার মাংস, টমেটো, পেঁয়াজ, ক্যাপসিকাম ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দই গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ভেড়ার মাংস, পিটা রুটি, টমেটো, ক্যাপসিকাম ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13077,7 +13468,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 948.0,
    "protein": 55.2,
@@ -13121,7 +13512,10 @@
   "description": "Yemeni lamb shawarma with pita, tomato and yogurt.",
   "description_bn": "পিটা, টমেটো ও দই দিয়ে ইয়েমেনের ভেড়ার শাওয়ারমা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "yemen-beef-zurbian",
@@ -13164,7 +13558,7 @@
   ],
   "steps_en": [
    "Wash and prepare Long-Grain White Rice, Beef, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
-   "Heat Yogurt (Doi) in a large pot over medium heat.",
+   "Heat Yogurt in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper, Cardamom and Cinnamon and stir until fragrant.",
    "Add Long-Grain White Rice, Beef and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -13185,7 +13579,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1424.6,
    "protein": 74.7,
@@ -13230,7 +13624,10 @@
   "description": "Fragrant spiced rice layered with beef in yogurt sauce.",
   "description_bn": "দইয়ের সসে মাখানো গরুর মাংসের সঙ্গে মসলাদার সুগন্ধি ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "yemen-beef-haneeth",
@@ -13292,7 +13689,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 674.6,
    "protein": 57.9,
@@ -13336,7 +13733,10 @@
   "description": "Beef slow-cooked in a clay oven with onion, tomato and spices.",
   "description_bn": "পেঁয়াজ, টমেটো ও মসলা দিয়ে মাটির চুলায় ধীরে রান্না করা গরুর মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "yemen-beef-madfoon",
@@ -13398,7 +13798,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1363.6,
    "protein": 71.2,
@@ -13442,7 +13842,10 @@
   "description": "Beef cooked underground with spiced rice, the Yemeni madfoon.",
   "description_bn": "মসলাদার ভাতের সঙ্গে মাটির নিচে রান্না করা গরুর মাংস, ইয়েমেনি মাদফুন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "yemen-beef-saltah",
@@ -13504,7 +13907,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 681.9,
    "protein": 59.0,
@@ -13548,7 +13951,10 @@
   "description": "Beef stew bubbling under a frothy fenugreek topping, the Yemeni saltah.",
   "description_bn": "মেথির ফেনাযুক্ত আস্তরণের নিচে ফুটন্ত গরুর মাংসের ঝোল, ইয়েমেনি সালতাহ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "yemen-chicken-madhbi",
@@ -13610,7 +14016,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 504.6,
    "protein": 67.9,
@@ -13654,7 +14060,10 @@
   "description": "Chicken grilled over hot stones with onion, tomato and spices.",
   "description_bn": "পেঁয়াজ, টমেটো ও মসলা দিয়ে গরম পাথরের ওপর গ্রিল করা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "yemen-shrimp-mandi",
@@ -13694,10 +14103,10 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Long-Grain White Rice, Shrimp (Prawns), Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Long-Grain White Rice, Shrimp, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper, Cardamom and Cinnamon and stir until fragrant.",
-   "Add Long-Grain White Rice, Shrimp (Prawns) and Tomato and stir to mix everything together.",
+   "Add Long-Grain White Rice, Shrimp and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Capsicum near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -13716,7 +14125,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 991.1,
    "protein": 49.4,
@@ -13760,7 +14169,10 @@
   "description": "Shrimp served over smoky spiced rice, the Yemeni mandi.",
   "description_bn": "ধোঁয়ার গন্ধযুক্ত মসলাদার ভাতের ওপর চিংড়ি, ইয়েমেনি মান্দি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "yemen-fish-stew",
@@ -13822,7 +14234,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 373.7,
    "protein": 47.0,
@@ -13866,7 +14278,10 @@
   "description": "Fish stewed with tomato, onion, peppers and ginger.",
   "description_bn": "টমেটো, পেঁয়াজ, মরিচ ও আদা দিয়ে রান্না করা মাছের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "yemen-tomato-stew",
@@ -13928,7 +14343,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 350.5,
    "protein": 6.0,
@@ -13972,7 +14387,10 @@
   "description": "Slow-cooked tomato stew with onion, peppers and ginger.",
   "description_bn": "পেঁয়াজ, মরিচ ও আদা দিয়ে ধীরে রান্না করা টমেটোর ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "yemen-lentil-curry",
@@ -14034,7 +14452,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 667.2,
    "protein": 42.1,
@@ -14078,7 +14496,10 @@
   "description": "Lentils simmered with tomato, ginger, turmeric and cumin.",
   "description_bn": "টমেটো, আদা, হলুদ ও জিরা দিয়ে রান্না করা মসুর ডালের কারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "yemen-almond-cake",
@@ -14116,9 +14537,9 @@
    "খেজুর"
   ],
   "steps_en": [
-   "Measure out Almonds (Badam), Sugar, Egg, Moida (Refined Flour), Baking Powder and Lemon so everything is ready before you start.",
+   "Measure out Almonds, Sugar, Egg, Refined Flour, Baking Powder and Lemon so everything is ready before you start.",
    "Melt Butter and mix into the bowl.",
-   "Mix Almonds (Badam), Sugar, Egg, Moida (Refined Flour), Baking Powder and Lemon together in a large bowl until well combined.",
+   "Mix Almonds, Sugar, Egg, Refined Flour, Baking Powder and Lemon together in a large bowl until well combined.",
    "Fold in Vanilla Bean and Dates.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -14136,7 +14557,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1511.5,
    "protein": 42.4,
@@ -14179,7 +14600,10 @@
   "description": "Moist almond cake with lemon, baked until golden.",
   "description_bn": "লেবুর সুগন্ধে সোনালি করে বেক করা নরম বাদামের কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "jachnun-yemen",
@@ -14217,16 +14641,16 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Sugar, Egg, Tomato and Yeast — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Ghee in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Sugar, Egg, Tomato and Yeast and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Egg, Tomato and Yeast and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Ghee, Bird's Eye Chilli and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চিনি, ডিম, টমেটো ও ইস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ঘি গরম করুন।",
    "ময়দা, চিনি, ডিম, টমেটো ও ইস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14237,7 +14661,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1247.8,
    "protein": 37.0,
@@ -14280,7 +14704,10 @@
   "description": "Slow baked rolled pastry from Yemenite Jewish kitchens, served with grated tomato and hard boiled egg.",
   "description_bn": "ধীরে বেক করা পাকানো পেস্ট্রি, কুচানো টমেটো ও সেদ্ধ ডিমের সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "komroh",
@@ -14338,7 +14765,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 406.7,
    "protein": 15.6,
@@ -14380,7 +14807,10 @@
   "description": "Mashed fava beans cooked with garlic and ghee, seasoned with black pepper.",
   "description_bn": "রসুন ও ঘিয়ে রান্না করা মাখা ফাভা বিন, কালো গোলমরিচ দিয়ে মশলা দেওয়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "shawiyah-yemen",
@@ -14442,7 +14872,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 650.6,
    "protein": 67.4,
@@ -14486,7 +14916,10 @@
   "description": "Yemeni rotisserie chicken marinated in spices and slow roasted on a spit until crisp outside and juicy inside.",
   "description_bn": "মশলায় মাখানো ইয়েমেনি রোস্ট মুরগি, ঘূর্ণায়মান শিকে ধীরে ভাজা হয়, বাইরে মচমচে ও ভেতরে রসালো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "malooga",
@@ -14522,11 +14955,11 @@
    "তিল"
   ],
   "steps_en": [
-   "Get Moida (Refined Flour), Yeast, Sugar and Water ready before you start.",
-   "Heat Ghee, Buttermilk (Ghol) and Milk in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Yeast, Sugar, Water, Buttermilk (Ghol) and Milk and stir to mix everything together.",
+   "Get Refined Flour, Yeast, Sugar and Water ready before you start.",
+   "Heat Ghee, Buttermilk and Milk in a large pot over medium heat.",
+   "Add Refined Flour, Yeast, Sugar, Water, Buttermilk and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Buttermilk (Ghol), Milk and Sesame Seeds near the end so they stay fresh.",
+   "Stir in Buttermilk, Milk and Sesame Seeds near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -14542,7 +14975,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1092.6,
    "protein": 30.0,
@@ -14584,7 +15017,10 @@
   "description": "Yeasted Yemeni flatbread baked in a clay oven and brushed with clarified butter.",
   "description_bn": "খামির দেওয়া ইয়েমেনি রুটি, মাটির চুলায় বেক করে পরিষ্কার ঘি মাখানো হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "saluf",
@@ -14618,12 +15054,12 @@
    "ঘোল"
   ],
   "steps_en": [
-   "Get Moida (Refined Flour), Yeast and Water ready before you start.",
-   "Heat Ghee and Buttermilk (Ghol) in a large pot over medium heat.",
+   "Get Refined Flour, Yeast and Water ready before you start.",
+   "Heat Ghee and Buttermilk in a large pot over medium heat.",
    "Add Fenugreek Seeds and stir until fragrant.",
-   "Add Moida (Refined Flour), Yeast, Water and Buttermilk (Ghol) and stir to mix everything together.",
+   "Add Refined Flour, Yeast, Water and Buttermilk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Sesame Seeds and Buttermilk (Ghol) near the end so they stay fresh.",
+   "Stir in Sesame Seeds and Buttermilk near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -14640,7 +15076,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1009.0,
    "protein": 28.0,
@@ -14681,7 +15117,10 @@
   "description": "The everyday fermented wheat flatbread of Yemen, baked in a clay oven and sometimes brushed with fenugreek.",
   "description_bn": "ইয়েমেনের প্রতিদিনের গাঁজানো গমের রুটি, মাটির চুলায় বেক করা হয়, কখনো মেথি মাখানো হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "shahi-haleeb",
@@ -14719,10 +15158,10 @@
    "জাফরান"
   ],
   "steps_en": [
-   "Get Kalo Cha (Black Tea) and Sugar ready before you start.",
+   "Get Black Tea and Sugar ready before you start.",
    "Heat Milk in a large pot over medium heat.",
    "Add Cardamom, Cinnamon and Cloves and stir until fragrant.",
-   "Add Kalo Cha (Black Tea), Sugar and Milk and stir to mix everything together.",
+   "Add Black Tea, Sugar and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Ginger, Mint and Saffron near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -14741,7 +15180,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 146.8,
    "protein": 5.5,
@@ -14784,7 +15223,10 @@
   "description": "Sweet Yemeni milk tea scented with cardamom, cinnamon and clove.",
   "description_bn": "এলাচ, দারুচিনি ও লবঙ্গের সুগন্ধে মিষ্টি ইয়েমেনি দুধ চা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "karkadin-yemen",
@@ -14818,7 +15260,7 @@
    "আদা"
   ],
   "steps_en": [
-   "Wash and prepare Hibiscus Flowers, Water, Sugar and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Mint and stir until fragrant.",
    "Add Hibiscus Flowers, Water, Sugar, Lemon and Rose Water and stir to mix everything together.",
@@ -14828,7 +15270,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "হিবিসকাস ফুল, পানি, চিনি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পুদিনা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "হিবিসকাস ফুল, পানি, চিনি, লেবু ও গোলাপ জল দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14840,7 +15282,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 73.1,
    "protein": 1.3,
@@ -14881,7 +15323,10 @@
   "description": "Chilled or hot infusion of dried hibiscus flowers, sweetened and brightened with lemon.",
   "description_bn": "শুকনো জবা ফুলের ভেজানো পানীয়, ঠান্ডা বা গরম, চিনি ও লেবু দিয়ে মিষ্টি করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "naqee-al-zabib",
@@ -14915,16 +15360,16 @@
    "সোনালি কিশমিশ (সুলতানা)"
   ],
   "steps_en": [
-   "Wash and prepare Kishmish (Raisins), Water, Sugar, Lemon and Rose Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Kishmish (Raisins), Water, Sugar, Lemon and Rose Water and stir to mix everything together.",
+   "Add Raisins, Water, Sugar, Lemon and Rose Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Mint and Golden Raisins (Sultanas) near the end so they stay fresh.",
+   "Stir in Mint and Golden Raisins near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কিশমিশ, পানি, চিনি, লেবু ও গোলাপ জল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "কিশমিশ, পানি, চিনি, লেবু ও গোলাপ জল দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14935,7 +15380,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 271.0,
    "protein": 3.2,
@@ -14976,7 +15421,10 @@
   "description": "Cold drink of raisins soaked in water, strained and sweetened, served chilled.",
   "description_bn": "পানিতে ভেজানো কিশমিশ ছেঁকে মিষ্টি করে ঠান্ডা পরিবেশন করা শরবত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "nasuf",
@@ -15012,11 +15460,11 @@
    "জাফরান"
   ],
   "steps_en": [
-   "Get Cracked Wheat (Jareesh), Water and Sugar ready before you start.",
+   "Get Cracked Wheat, Water and Sugar ready before you start.",
    "Heat Ghee and Milk in a large pot over medium heat.",
-   "Add Cracked Wheat (Jareesh), Water, Sugar and Milk and stir to mix everything together.",
+   "Add Cracked Wheat, Water, Sugar and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Honey (Modhu), Cardamom and Saffron near the end so they stay fresh.",
+   "Stir in Honey, Cardamom and Saffron near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -15032,7 +15480,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 844.6,
    "protein": 21.6,
@@ -15074,7 +15522,10 @@
   "description": "Thin broken wheat porridge sipped from a bowl at breakfast, enriched with clarified butter and sugar.",
   "description_bn": "সকালের নাশতায় বাটি থেকে চুমুক দিয়ে খাওয়া পাতলা ভাঙা গমের পায়েস, পরিষ্কার ঘি ও চিনি দিয়ে সমৃদ্ধ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "dibaa",
@@ -15106,7 +15557,7 @@
    "পুদিনা"
   ],
   "steps_en": [
-   "Wash and prepare Pumpkin, Water, Sugar, Lemon and Rose Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Pumpkin, Water, Sugar, Lemon and Rose Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -15115,7 +15566,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কুমড়া, পানি, চিনি, লেবু ও গোলাপ জল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "কুমড়া, পানি, চিনি, লেবু ও গোলাপ জল দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15126,7 +15577,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 86.2,
    "protein": 1.9,
@@ -15166,7 +15617,10 @@
   "description": "Sweet nectar pressed from cooked squash, thinned with water and served chilled.",
   "description_bn": "সেদ্ধ মিষ্টি কুমড়া থেকে তৈরি মিষ্টি শরবত, পানি মিশিয়ে ঠান্ডা পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "vegetable-saltah-yemen",
@@ -15204,10 +15658,10 @@
    "মেথি"
   ],
   "steps_en": [
-   "Wash and prepare Tomato, Onion, Capsicum, Eggplant (Brinjal) and Zucchini — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato, Onion, Capsicum, Eggplant and Zucchini — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Tomato, Capsicum, Eggplant (Brinjal) and Zucchini and stir to mix everything together.",
+   "Add Tomato, Capsicum, Eggplant and Zucchini and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves, Tomato Paste and Fenugreek Seeds near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -15226,7 +15680,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 196.7,
    "protein": 9.3,
@@ -15269,7 +15723,10 @@
   "description": "Vegetable stew in fenugreek sauce, a Yemeni saltah.",
   "description_bn": "মেথির সসে সবজির ঝোল, ইয়েমেনের সালতাহ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "camel-mandi-yemen",
@@ -15307,10 +15764,10 @@
    "টমেটো পেস্ট"
   ],
   "steps_en": [
-   "Wash and prepare Camel, Basmati Rice (Indian), Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Camel, Basmati Rice, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often.",
-   "Add Camel, Basmati Rice (Indian) and Tomato and stir to mix everything together.",
+   "Add Camel, Basmati Rice and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves, Lemon and Tomato Paste near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -15329,7 +15786,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1160.0,
    "protein": 59.4,
@@ -15372,7 +15829,10 @@
   "description": "Camel meat with smoky spiced rice, a Yemeni mandi.",
   "description_bn": "ধোঁয়াটে মসলাদার ভাতের সঙ্গে উটের মাংস, ইয়েমেনের মান্দি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "shrimp-zurbian-yemen",
@@ -15410,12 +15870,12 @@
    "টমেটো পেস্ট"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Basmati Rice (Indian), Onion and Tomato — cut them into even pieces so they cook at the same speed.",
-   "Heat Yogurt (Doi) in a large pot over medium heat.",
+   "Wash and prepare Shrimp, Basmati Rice, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Heat Yogurt in a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often.",
-   "Add Shrimp (Prawns), Basmati Rice (Indian) and Tomato and stir to mix everything together.",
+   "Add Shrimp, Basmati Rice and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Coriander Leaves, Yogurt (Doi) and Tomato Paste near the end so they stay fresh.",
+   "Stir in Coriander Leaves, Yogurt and Tomato Paste near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -15432,7 +15892,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1014.0,
    "protein": 51.5,
@@ -15475,7 +15935,10 @@
   "description": "Shrimp with spiced rice, a Yemeni zurbian.",
   "description_bn": "মসলাদার ভাতের সঙ্গে চিংড়ি, ইয়েমেনের জুরবিয়ান।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "lamb-madhbi-yemen",
@@ -15535,7 +15998,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 626.0,
    "protein": 43.2,
@@ -15578,7 +16041,10 @@
   "description": "Lamb grilled on hot stones, a Yemeni madhbi.",
   "description_bn": "গরম পাথরে গ্রিল করা খাসির মাংস, ইয়েমেনের মাধবি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "yemeni-cabbage-stew",
@@ -15636,7 +16102,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 655.0,
    "protein": 58.8,
@@ -15678,7 +16144,10 @@
   "description": "Cabbage stewed with meat and tomato, a Yemeni dish.",
   "description_bn": "মাংস ও টমেটো দিয়ে বাঁধাকপির ঝোল, ইয়েমেনের খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "yemeni-pumpkin-stew",
@@ -15736,7 +16205,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 629.5,
    "protein": 43.4,
@@ -15778,7 +16247,10 @@
   "description": "Pumpkin stewed with lamb and tomato, a Yemeni dish.",
   "description_bn": "খাসির মাংস ও টমেটো দিয়ে কুমড়োর ঝোল, ইয়েমেনের খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "yemeni-eggplant-stew",
@@ -15814,10 +16286,10 @@
    "টমেটো পেস্ট"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Tomato, Onion, Capsicum and Beef — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant, Tomato, Onion, Capsicum and Beef — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Eggplant (Brinjal), Tomato, Capsicum and Beef and stir to mix everything together.",
+   "Add Eggplant, Tomato, Capsicum and Beef and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and the stew has thickened a little.",
    "Stir in Coriander Leaves and Tomato Paste near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -15836,7 +16308,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 655.0,
    "protein": 58.3,
@@ -15878,7 +16350,10 @@
   "description": "Eggplant stewed with meat and tomato, a Yemeni dish.",
   "description_bn": "মাংস ও টমেটো দিয়ে বেগুনের ঝোল, ইয়েমেনের খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "yemeni-date-pudding",
@@ -15912,16 +16387,16 @@
    "এলাচ"
   ],
   "steps_en": [
-   "Wash and prepare Dates and Sugar.",
+   "Wash and prepare Dates.",
    "Heat Milk, Butter and Cream in a pan over medium heat.",
    "Add Dates, Sugar, Milk and Cream and cook gently, stirring often.",
    "Keep cooking gently until thickened and set.",
-   "Stir in Almonds (Badam) and Cardamom near the end so they stay fresh.",
+   "Stir in Almonds and Cardamom near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "খেজুর ও চিনি ধুয়ে প্রস্তুত করুন।",
+   "খেজুর ধুয়ে প্রস্তুত করুন।",
    "কড়াইয়ে মাঝারি আঁচে দুধ, মাখন ও ক্রিম গরম করুন।",
    "খেজুর, চিনি, দুধ ও ক্রিম দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
    "ঘন ও জমাট বাঁধা পর্যন্ত হালকা আঁচে রান্না করতে থাকুন।",
@@ -15932,7 +16407,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 834.2,
    "protein": 13.1,
@@ -15973,7 +16448,10 @@
   "description": "Date pudding with milk and cardamom, a Yemeni sweet.",
   "description_bn": "দুধ ও এলাচ দিয়ে খেজুরের পুডিং, ইয়েমেনের মিষ্টি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "yemeni-banana-pudding",
@@ -16007,16 +16485,16 @@
    "এলাচ"
   ],
   "steps_en": [
-   "Wash and prepare Banana and Sugar.",
+   "Wash and prepare Banana.",
    "Heat Milk, Butter and Cream in a pan over medium heat.",
    "Add Banana, Sugar, Milk and Cream and cook gently, stirring often.",
    "Keep cooking gently until thickened and set.",
-   "Stir in Almonds (Badam) and Cardamom near the end so they stay fresh.",
+   "Stir in Almonds and Cardamom near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "কলা ও চিনি ধুয়ে প্রস্তুত করুন।",
+   "কলা ধুয়ে প্রস্তুত করুন।",
    "কড়াইয়ে মাঝারি আঁচে দুধ, মাখন ও ক্রিম গরম করুন।",
    "কলা, চিনি, দুধ ও ক্রিম দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
    "ঘন ও জমাট বাঁধা পর্যন্ত হালকা আঁচে রান্না করতে থাকুন।",
@@ -16027,7 +16505,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 646.2,
    "protein": 12.4,
@@ -16068,7 +16546,10 @@
   "description": "Banana pudding with milk and cardamom, a Yemeni sweet.",
   "description_bn": "দুধ ও এলাচ দিয়ে কলার পুডিং, ইয়েমেনের মিষ্টি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  },
  {
   "id": "yemeni-mango-juice",
@@ -16100,15 +16581,15 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Mango, Sugar, Lemon and Rose Water.",
-   "Put Mango, Sugar, Lemon, Rose Water, Milk and Cream in a blender or jug and blend until smooth.",
+   "Wash and prepare Mango and Lemon.",
+   "Put Mango, Sugar, Milk, Lemon and Rose Water in a blender or jug and blend until smooth.",
    "Add Cream and mix once more.",
    "Stir in Lemon just before serving.",
    "Serve chilled."
   ],
   "steps_bn": [
-   "আম, চিনি, লেবু ও গোলাপ জল ধুয়ে প্রস্তুত করুন।",
-   "ব্লেন্ডার বা জগে আম, চিনি, লেবু, গোলাপ জল, দুধ ও ক্রিম দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
+   "আম ও লেবু ধুয়ে প্রস্তুত করুন।",
+   "ব্লেন্ডার বা জগে আম, চিনি, দুধ, লেবু ও গোলাপ জল দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
    "ক্রিম যোগ করে আরও একবার মিশিয়ে নিন।",
    "পরিবেশনের ঠিক আগে লেবু মিশিয়ে নিন।",
    "ঠান্ডা করে পরিবেশন করুন।"
@@ -16116,7 +16597,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 374.2,
    "protein": 6.3,
@@ -16156,6 +16637,9 @@
   "description": "Fresh mango juice with milk and rose water, a Yemeni drink.",
   "description_bn": "দুধ ও গোলাপজল দিয়ে তাজা আমের জুস, ইয়েমেনের পানীয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Yemen"
+  ]
  }
 ]

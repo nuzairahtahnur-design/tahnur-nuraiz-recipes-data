@@ -105,7 +105,11 @@
    "dhonepata"
   ],
   "description": "Bolivian Lentil Soup — hearty lentil soup with carrot and tomato.",
-  "description_bn": "বলিভিয়ান মসুর ডালের স্যুপ — গাজর ও টমেটো দিয়ে রান্না মসুর ডালের স্যুপ।"
+  "description_bn": "বলিভিয়ান মসুর ডালের স্যুপ — গাজর ও টমেটো দিয়ে রান্না মসুর ডালের স্যুপ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolivian-corn-soup",
@@ -213,7 +217,11 @@
    "lime"
   ],
   "description": "Bolivian Corn Soup — creamy corn soup with coconut milk and peppers.",
-  "description_bn": "বলিভিয়ান ভুট্টার স্যুপ — নারকেলের দুধ ও ক্যাপসিকাম দিয়ে ক্রিমি ভুট্টার স্যুপ।"
+  "description_bn": "বলিভিয়ান ভুট্টার স্যুপ — নারকেলের দুধ ও ক্যাপসিকাম দিয়ে ক্রিমি ভুট্টার স্যুপ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolivian-orange-cake",
@@ -317,7 +325,11 @@
    "vanilla-bean"
   ],
   "description": "Bolivian Orange Cake — light orange cake with citrus zest.",
-  "description_bn": "বলিভিয়ান কমলার কেক — কমলার খোসা দিয়ে হালকা কেক।"
+  "description_bn": "বলিভিয়ান কমলার কেক — কমলার খোসা দিয়ে হালকা কেক।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolivian-carrot-cake",
@@ -423,7 +435,11 @@
    "icing-sugar"
   ],
   "description": "Bolivian Carrot Cake — moist carrot cake with cinnamon and butter.",
-  "description_bn": "বলিভিয়ান গাজরের কেক — দারুচিনি ও মাখন দিয়ে নরম গাজরের কেক।"
+  "description_bn": "বলিভিয়ান গাজরের কেক — দারুচিনি ও মাখন দিয়ে নরম গাজরের কেক।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolivian-chocolate-cake",
@@ -527,7 +543,11 @@
    "vanilla-bean"
   ],
   "description": "Bolivian Chocolate Cake — rich chocolate cake with a soft crumb.",
-  "description_bn": "বলিভিয়ান চকোলেট কেক — নরম ও সমৃদ্ধ চকোলেটের কেক।"
+  "description_bn": "বলিভিয়ান চকোলেট কেক — নরম ও সমৃদ্ধ চকোলেটের কেক।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolivian-cabbage-salad",
@@ -631,7 +651,11 @@
    "dhonepata"
   ],
   "description": "Bolivian Cabbage Salad — crunchy cabbage salad with carrot, lemon and olive oil.",
-  "description_bn": "বলিভিয়ান বাঁধাকপির সালাদ — গাজর, লেবু ও অলিভ অয়েল দিয়ে মুচমুচে বাঁধাকপির সালাদ।"
+  "description_bn": "বলিভিয়ান বাঁধাকপির সালাদ — গাজর, লেবু ও অলিভ অয়েল দিয়ে মুচমুচে বাঁধাকপির সালাদ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolivian-pumpkin-stew",
@@ -729,7 +753,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "piyaj",
    "tomato",
    "roshun",
@@ -741,7 +765,11 @@
    "dhonepata"
   ],
   "description": "Bolivian Pumpkin Stew — pumpkin stewed with tomato, onion and peppers.",
-  "description_bn": "বলিভিয়ান মিষ্টি কুমড়ার স্ট্যু — টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে মিষ্টি কুমড়ার স্ট্যু।"
+  "description_bn": "বলিভিয়ান মিষ্টি কুমড়ার স্ট্যু — টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে মিষ্টি কুমড়ার স্ট্যু।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolivian-mushroom-stew",
@@ -851,7 +879,11 @@
    "dhonepata"
   ],
   "description": "Bolivian Mushroom Stew — mushrooms stewed with tomato, onion and peppers.",
-  "description_bn": "বলিভিয়ান মাশরুমের স্ট্যু — টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে মাশরুমের স্ট্যু।"
+  "description_bn": "বলিভিয়ান মাশরুমের স্ট্যু — টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে মাশরুমের স্ট্যু।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolivian-fish-stew",
@@ -961,7 +993,11 @@
    "chilli-powder"
   ],
   "description": "Bolivian Fish Stew — stewed cod with tomato, onion, peppers and lime.",
-  "description_bn": "বলিভিয়ান মাছের স্ট্যু — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও লেবু দিয়ে কড মাছের স্ট্যু।"
+  "description_bn": "বলিভিয়ান মাছের স্ট্যু — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও লেবু দিয়ে কড মাছের স্ট্যু।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolivian-lamb-stew",
@@ -1073,7 +1109,11 @@
    "dhonepata"
   ],
   "description": "Bolivian Lamb Stew — lamb stewed with tomato, onion and peppers.",
-  "description_bn": "বলিভিয়ান ভেড়ার স্ট্যু — টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে ভেড়ার মাংসের স্ট্যু।"
+  "description_bn": "বলিভিয়ান ভেড়ার স্ট্যু — টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে ভেড়ার মাংসের স্ট্যু।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolivian-cucumber-salad",
@@ -1185,7 +1225,11 @@
    "dhonepata"
   ],
   "description": "Bolivian Cucumber Salad — Bolivian crisp salad of cucumber with onion and vinegar.",
-  "description_bn": "বলিভিয়ান শসার সালাদ — পেঁয়াজ ও ভিনেগার দিয়ে তৈরি বলিভিয়ান মচমচে শসার সালাদ।"
+  "description_bn": "বলিভিয়ান শসার সালাদ — পেঁয়াজ ও ভিনেগার দিয়ে তৈরি বলিভিয়ান মচমচে শসার সালাদ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolivian-carrot-salad",
@@ -1301,7 +1345,11 @@
    "golden-raisins"
   ],
   "description": "Bolivian Carrot Salad — Bolivian spiced carrot salad with walnuts and a vinegar dressing.",
-  "description_bn": "বলিভিয়ান গাজরের সালাদ — আখরোট ও ভিনেগার ড্রেসিং দিয়ে তৈরি বলিভিয়ান মসলাদার গাজরের সালাদ।"
+  "description_bn": "বলিভিয়ান গাজরের সালাদ — আখরোট ও ভিনেগার ড্রেসিং দিয়ে তৈরি বলিভিয়ান মসলাদার গাজরের সালাদ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolivian-sweet-potato-soup",
@@ -1419,7 +1467,11 @@
    "lemon"
   ],
   "description": "Bolivian Sweet Potato Soup — Bolivian creamy soup of sweet potato with carrot.",
-  "description_bn": "বলিভিয়ান মিষ্টি আলুর স্যুপ — গাজর দিয়ে তৈরি বলিভিয়ান মিষ্টি আলুর ক্রিমযুক্ত স্যুপ।"
+  "description_bn": "বলিভিয়ান মিষ্টি আলুর স্যুপ — গাজর দিয়ে তৈরি বলিভিয়ান মিষ্টি আলুর ক্রিমযুক্ত স্যুপ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolivian-chicken-stew",
@@ -1537,7 +1589,11 @@
    "parsley"
   ],
   "description": "Bolivian Chicken Stew — Bolivian slow-cooked chicken stew with potato, carrot and tomato.",
-  "description_bn": "বলিভিয়ান মুরগির তরকারি — আলু, গাজর ও টমেটো দিয়ে ধীরে রান্না করা বলিভিয়ান মুরগির তরকারি।"
+  "description_bn": "বলিভিয়ান মুরগির তরকারি — আলু, গাজর ও টমেটো দিয়ে ধীরে রান্না করা বলিভিয়ান মুরগির তরকারি।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolivian-beef-stew",
@@ -1655,7 +1711,11 @@
    "parsley"
   ],
   "description": "Bolivian Beef Stew — Bolivian slow-cooked beef stew with potato, carrot and tomato.",
-  "description_bn": "বলিভিয়ান গরুর মাংসের তরকারি — আলু, গাজর ও টমেটো দিয়ে ধীরে রান্না করা বলিভিয়ান গরুর মাংসের তরকারি।"
+  "description_bn": "বলিভিয়ান গরুর মাংসের তরকারি — আলু, গাজর ও টমেটো দিয়ে ধীরে রান্না করা বলিভিয়ান গরুর মাংসের তরকারি।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolivian-lemon-cake",
@@ -1769,7 +1829,11 @@
    "icing-sugar"
   ],
   "description": "Bolivian Lemon Cake — Bolivian soft baked cake bright with fresh lemon.",
-  "description_bn": "বলিভিয়ান লেবুর কেক — তাজা লেবুর স্বাদে তৈরি বলিভিয়ান নরম কেক।"
+  "description_bn": "বলিভিয়ান লেবুর কেক — তাজা লেবুর স্বাদে তৈরি বলিভিয়ান নরম কেক।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolivian-apple-cake",
@@ -1885,7 +1949,11 @@
    "icing-sugar"
   ],
   "description": "Bolivian Apple Cake — Bolivian soft baked cake of apple and cinnamon.",
-  "description_bn": "বলিভিয়ান আপেলের কেক — আপেল ও দারুচিনি দিয়ে তৈরি বলিভিয়ান নরম কেক।"
+  "description_bn": "বলিভিয়ান আপেলের কেক — আপেল ও দারুচিনি দিয়ে তৈরি বলিভিয়ান নরম কেক।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolivian-grilled-vegetables",
@@ -1997,7 +2065,11 @@
    "feta"
   ],
   "description": "Bolivian Grilled Vegetables — Bolivian mixed vegetables grilled with garlic and olive oil.",
-  "description_bn": "বলিভিয়ান ঝলসানো সবজি — রসুন ও জলপাই তেল দিয়ে তৈরি বলিভিয়ান মিশ্র ঝলসানো সবজি।"
+  "description_bn": "বলিভিয়ান ঝলসানো সবজি — রসুন ও জলপাই তেল দিয়ে তৈরি বলিভিয়ান মিশ্র ঝলসানো সবজি।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolivian-bean-soup",
@@ -2115,7 +2187,11 @@
    "dhonepata"
   ],
   "description": "Bolivian Bean Soup — Bolivian hearty soup of red beans with tomato, carrot and cumin.",
-  "description_bn": "বলিভিয়ান শিমের স্যুপ — টমেটো, গাজর ও জিরা দিয়ে তৈরি বলিভিয়ান লাল শিমের স্যুপ।"
+  "description_bn": "বলিভিয়ান শিমের স্যুপ — টমেটো, গাজর ও জিরা দিয়ে তৈরি বলিভিয়ান লাল শিমের স্যুপ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolivian-tomato-salad",
@@ -2227,7 +2303,11 @@
    "dhonepata"
   ],
   "description": "Bolivian Tomato Salad — Bolivian simple salad of ripe tomato with onion and olive oil.",
-  "description_bn": "বলিভিয়ান টমেটোর সালাদ — পেঁয়াজ ও জলপাই তেল দিয়ে তৈরি বলিভিয়ান পাকা টমেটোর সালাদ।"
+  "description_bn": "বলিভিয়ান টমেটোর সালাদ — পেঁয়াজ ও জলপাই তেল দিয়ে তৈরি বলিভিয়ান পাকা টমেটোর সালাদ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banana-cake-bo",
@@ -2342,7 +2422,11 @@
    "elach"
   ],
   "description": "Bolivian banana cake — moist cake with ripe banana, butter and walnuts.",
-  "description_bn": "বলিভিয়ান ব্যানানা কেক — পাকা কলা, মাখন ও আখরোট দিয়ে তৈরি নরম কেক।"
+  "description_bn": "বলিভিয়ান ব্যানানা কেক — পাকা কলা, মাখন ও আখরোট দিয়ে তৈরি নরম কেক।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mango-salad-bo",
@@ -2448,7 +2532,11 @@
    "avocado"
   ],
   "description": "Bolivian mango salad — ripe mango with cucumber, lime, onion and coriander leaves.",
-  "description_bn": "বলিভিয়ান ম্যাঙ্গো সালাদ — পাকা আম, শসা, লেবু, পেঁয়াজ ও ধনেপাতা দিয়ে তৈরি।"
+  "description_bn": "বলিভিয়ান ম্যাঙ্গো সালাদ — পাকা আম, শসা, লেবু, পেঁয়াজ ও ধনেপাতা দিয়ে তৈরি।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-curry-bo",
@@ -2569,7 +2657,11 @@
    "dhonepata"
   ],
   "description": "Bolivian chicken curry — chicken simmered in coconut milk with ginger and turmeric.",
-  "description_bn": "বলিভিয়ান মুরগির ঝোল — নারকেল দুধে আদা ও হলুদ দিয়ে রান্না করা মুরগি।"
+  "description_bn": "বলিভিয়ান মুরগির ঝোল — নারকেল দুধে আদা ও হলুদ দিয়ে রান্না করা মুরগি।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "grilled-fish-bo",
@@ -2675,7 +2767,11 @@
    "capsicum"
   ],
   "description": "Bolivian grilled fish — trout grilled with lemon, garlic and olive oil.",
-  "description_bn": "বলিভিয়ান গ্রিলড ফিশ — লেবু, রসুন ও জলপাই তেল দিয়ে গ্রিল করা ট্রাউট মাছ।"
+  "description_bn": "বলিভিয়ান গ্রিলড ফিশ — লেবু, রসুন ও জলপাই তেল দিয়ে গ্রিল করা ট্রাউট মাছ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "grilled-chicken-bo",
@@ -2781,7 +2877,11 @@
    "piyaj"
   ],
   "description": "Bolivian grilled chicken — chicken grilled with lime, garlic and olive oil.",
-  "description_bn": "বলিভিয়ান গ্রিলড চিকেন — লেবু, রসুন ও জলপাই তেল দিয়ে গ্রিল করা মুরগি।"
+  "description_bn": "বলিভিয়ান গ্রিলড চিকেন — লেবু, রসুন ও জলপাই তেল দিয়ে গ্রিল করা মুরগি।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tomato-soup-bo",
@@ -2894,7 +2994,11 @@
    "alu"
   ],
   "description": "Bolivian tomato soup — tomato simmered with onion, garlic, peppers and cream.",
-  "description_bn": "বলিভিয়ান টমেটোর স্যুপ — পেঁয়াজ, রসুন, ক্যাপসিকাম ও ক্রিম দিয়ে রান্না করা টমেটোর স্যুপ।"
+  "description_bn": "বলিভিয়ান টমেটোর স্যুপ — পেঁয়াজ, রসুন, ক্যাপসিকাম ও ক্রিম দিয়ে রান্না করা টমেটোর স্যুপ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vegetable-soup-bo",
@@ -3005,7 +3109,11 @@
    "corn"
   ],
   "description": "Bolivian vegetable soup — potato, carrot, cabbage and peppers with onion.",
-  "description_bn": "বলিভিয়ান সবজির স্যুপ — আলু, গাজর, বাঁধাকপি ও ক্যাপসিকাম দিয়ে রান্না করা সবজির স্যুপ।"
+  "description_bn": "বলিভিয়ান সবজির স্যুপ — আলু, গাজর, বাঁধাকপি ও ক্যাপসিকাম দিয়ে রান্না করা সবজির স্যুপ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fish-soup-bo",
@@ -3121,7 +3229,11 @@
    "gajor"
   ],
   "description": "Bolivian fish soup — trout simmered with tomato, onion, peppers and lemon.",
-  "description_bn": "বলিভিয়ান মাছের স্যুপ — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও লেবু দিয়ে রান্না করা ট্রাউট মাছের স্যুপ।"
+  "description_bn": "বলিভিয়ান মাছের স্যুপ — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও লেবু দিয়ে রান্না করা ট্রাউট মাছের স্যুপ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beef-soup-bo",
@@ -3237,7 +3349,11 @@
    "roshun"
   ],
   "description": "Bolivian beef soup — beef slow-cooked with potato, carrot, onion and tomato.",
-  "description_bn": "বলিভিয়ান গরুর মাংসের স্যুপ — আলু, গাজর, পেঁয়াজ ও টমেটো দিয়ে ধীরে রান্না করা গরুর মাংসের স্যুপ।"
+  "description_bn": "বলিভিয়ান গরুর মাংসের স্যুপ — আলু, গাজর, পেঁয়াজ ও টমেটো দিয়ে ধীরে রান্না করা গরুর মাংসের স্যুপ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-soup-bo",
@@ -3348,7 +3464,11 @@
    "tomato"
   ],
   "description": "Bolivian chicken soup — chicken simmered with potato, carrot, onion and peppers.",
-  "description_bn": "বলিভিয়ান মুরগির স্যুপ — আলু, গাজর, পেঁয়াজ ও ক্যাপসিকাম দিয়ে রান্না করা মুরগির স্যুপ।"
+  "description_bn": "বলিভিয়ান মুরগির স্যুপ — আলু, গাজর, পেঁয়াজ ও ক্যাপসিকাম দিয়ে রান্না করা মুরগির স্যুপ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kalaphurka-bolivia",
@@ -3458,7 +3578,11 @@
    "dhonepata"
   ],
   "description": "Potosí hot-stone soup — beef, potato and corn cooked in a clay pot by dropping fire-heated river stones into the broth.",
-  "description_bn": "পোতোসির গরম পাথরের স্যুপ — মাটির হাঁড়িতে গরুর মাংস, আলু ও ভুট্টা আগুনে গরম করা নদীর পাথর ঝোলে ডুবিয়ে রান্না করা হয়।"
+  "description_bn": "পোতোসির গরম পাথরের স্যুপ — মাটির হাঁড়িতে গরুর মাংস, আলু ও ভুট্টা আগুনে গরম করা নদীর পাথর ঝোলে ডুবিয়ে রান্না করা হয়।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "escabeche-de-pollo-bolivia",
@@ -3575,7 +3699,11 @@
    "tomato"
   ],
   "description": "Bolivian pickled chicken — chicken simmered in vinegar with onion, carrot, bay leaf and oregano, served cold with potatoes.",
-  "description_bn": "বলিভিয়ার ভিনেগারে মুরগি — ভিনেগারে মুরগি পেঁয়াজ, গাজর, তেজপাতা ও ওরেগানো দিয়ে রান্না করা হয়, আলুর সঙ্গে ঠান্ডা পরিবেশন করা হয়।"
+  "description_bn": "বলিভিয়ার ভিনেগারে মুরগি — ভিনেগারে মুরগি পেঁয়াজ, গাজর, তেজপাতা ও ওরেগানো দিয়ে রান্না করা হয়, আলুর সঙ্গে ঠান্ডা পরিবেশন করা হয়।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rosquetes-bolivia",
@@ -3683,7 +3811,11 @@
    "vanilla-bean"
   ],
   "description": "Tarija ring biscuits — crisp golden rings of sweet dough scented with aniseed, baked for festive tables and afternoon coffee.",
-  "description_bn": "তারিহার আংটির বিস্কুট — মৌরি দিয়ে সুগন্ধি মিষ্টি ময়দার সোনালি আংটি, উৎসবের টেবিল ও বিকেলের কফির জন্য সেঁকা হয়।"
+  "description_bn": "তারিহার আংটির বিস্কুট — মৌরি দিয়ে সুগন্ধি মিষ্টি ময়দার সোনালি আংটি, উৎসবের টেবিল ও বিকেলের কফির জন্য সেঁকা হয়।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pan-de-arroz-bolivia",
@@ -3791,7 +3923,11 @@
    "sugar"
   ],
   "description": "Santa Cruz rice bread — a soft, cheesy bread made from rice flour and cassava starch, baked golden and eaten warm with coffee.",
-  "description_bn": "সান্তা ক্রুসের চালের রুটি — চালের গুঁড়া ও কাসাভা ময়দা দিয়ে তৈরি নরম পনিরের রুটি, সোনালি করে সেঁকে কফির সঙ্গে গরম খাওয়া হয়।"
+  "description_bn": "সান্তা ক্রুসের চালের রুটি — চালের গুঁড়া ও কাসাভা ময়দা দিয়ে তৈরি নরম পনিরের রুটি, সোনালি করে সেঁকে কফির সঙ্গে গরম খাওয়া হয়।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mocochinchi-bolivia",
@@ -3891,7 +4027,11 @@
    "lemon"
   ],
   "description": "Bolivian dried-peach drink — sun-dried peaches simmered in water with sugar, cinnamon and clove, served warm in a glass with the peach inside.",
-  "description_bn": "বলিভিয়ার শুকনো পীচের পানীয় — রোদে শুকানো পীচ পানিতে চিনি, দারচিনি ও লবঙ্গ দিয়ে সেদ্ধ করা হয়, গ্লাসে পীচসহ গরম পরিবেশন করা হয়।"
+  "description_bn": "বলিভিয়ার শুকনো পীচের পানীয় — রোদে শুকানো পীচ পানিতে চিনি, দারচিনি ও লবঙ্গ দিয়ে সেদ্ধ করা হয়, গ্লাসে পীচসহ গরম পরিবেশন করা হয়।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-con-leche-bolivia",
@@ -3996,7 +4136,11 @@
    "kishmish"
   ],
   "description": "Bolivian rice pudding — rice simmered slow in milk with cinnamon and vanilla until thick and creamy, served warm or cold.",
-  "description_bn": "বলিভিয়ার দুধ-ভাতের পুডিং — দারচিনি ও ভ্যানিলা দিয়ে দুধে ভাত ধীরে ধীরে ঘন করে রান্না করা হয়, গরম বা ঠান্ডা পরিবেশন করা হয়।"
+  "description_bn": "বলিভিয়ার দুধ-ভাতের পুডিং — দারচিনি ও ভ্যানিলা দিয়ে দুধে ভাত ধীরে ধীরে ঘন করে রান্না করা হয়, গরম বা ঠান্ডা পরিবেশন করা হয়।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-zapallo-bolivia",
@@ -4108,7 +4252,11 @@
    "dhonepata"
   ],
   "description": "Bolivian pumpkin soup — sweet pumpkin and potato blended smooth with milk, a gentle highland soup.",
-  "description_bn": "বলিভিয়ার কুমড়োর স্যুপ — মিষ্টি কুমড়ো ও আলু দুধ দিয়ে মসৃণ করে মেখে নেওয়া হয়, পার্বত্য অঞ্চলের মৃদু স্যুপ।"
+  "description_bn": "বলিভিয়ার কুমড়োর স্যুপ — মিষ্টি কুমড়ো ও আলু দুধ দিয়ে মসৃণ করে মেখে নেওয়া হয়, পার্বত্য অঞ্চলের মৃদু স্যুপ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-fideo-bolivia",
@@ -4221,7 +4369,11 @@
    "green-peas"
   ],
   "description": "Bolivian noodle soup — thin noodles simmered in a beef broth with potato, carrot and onion, a warming everyday soup.",
-  "description_bn": "বলিভিয়ার নুডলসের স্যুপ — গরুর ঝোলে সরু নুডলস আলু, গাজর ও পেঁয়াজ দিয়ে সেদ্ধ করা হয়, প্রতিদিনের উষ্ণ স্যুপ।"
+  "description_bn": "বলিভিয়ার নুডলসের স্যুপ — গরুর ঝোলে সরু নুডলস আলু, গাজর ও পেঁয়াজ দিয়ে সেদ্ধ করা হয়, প্রতিদিনের উষ্ণ স্যুপ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ranga-ranga-bolivia",
@@ -4336,7 +4488,11 @@
    "green-peas"
   ],
   "description": "Cochabamba tripe stew — beef tripe simmered with potato, tomato and chilli, served with rice and llajwa on the side.",
-  "description_bn": "কোচাবাম্বার ট্রাইপের ঝোল — গরুর ভুঁড়ি আলু, টমেটো ও মরিচ দিয়ে রান্না করা হয়, ভাত ও লাহুয়ার সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "কোচাবাম্বার ট্রাইপের ঝোল — গরুর ভুঁড়ি আলু, টমেটো ও মরিচ দিয়ে রান্না করা হয়, ভাত ও লাহুয়ার সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "keperi-bolivia",
@@ -4449,7 +4605,11 @@
    "dhonepata"
   ],
   "description": "Santa Cruz grilled beef ribs — slow-grilled over charcoal and served with rice, boiled yuca and a fresh tomato and onion salad.",
-  "description_bn": "সান্তা ক্রুসের কাঠকয়লায় ধীরে ধীরে ঝলসানো গরুর পাঁজরের মাংস — ভাত, সেদ্ধ কাসাভা ও তাজা টমেটো-পেঁয়াজের সালাদ দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "সান্তা ক্রুসের কাঠকয়লায় ধীরে ধীরে ঝলসানো গরুর পাঁজরের মাংস — ভাত, সেদ্ধ কাসাভা ও তাজা টমেটো-পেঁয়াজের সালাদ দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "aji-de-achakana",
@@ -4569,7 +4729,11 @@
    "corn"
   ],
   "description": "Ají de achakana — a spicy Cochabamba stew of cactus, potato and rocoto chilli.",
-  "description_bn": "আহি দে আচাকানা — ক্যাকটাস, আলু ও রোকোতো মরিচের একটি ঝাল কোচাবাম্বার ঝোল।"
+  "description_bn": "আহি দে আচাকানা — ক্যাকটাস, আলু ও রোকোতো মরিচের একটি ঝাল কোচাবাম্বার ঝোল।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bunuelos-bolivianos",
@@ -4682,7 +4846,11 @@
    "lemon"
   ],
   "description": "Buñuelos bolivianos — golden fried dough fritters dusted with sugar and cinnamon, a festive Bolivian sweet.",
-  "description_bn": "বুনিয়েলোস বোলিভিয়ানোস — চিনি ও দারুচিনি ছিটানো সোনালি ভাজা মিষ্টি, বলিভিয়ার একটি উৎসবের খাবার।"
+  "description_bn": "বুনিয়েলোস বোলিভিয়ানোস — চিনি ও দারুচিনি ছিটানো সোনালি ভাজা মিষ্টি, বলিভিয়ার একটি উৎসবের খাবার।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tamal-boliviano",
@@ -4797,7 +4965,11 @@
    "capsicum"
   ],
   "description": "Tamal boliviano — corn dough filled with spiced beef, wrapped in a corn husk and steamed.",
-  "description_bn": "তামাল বোলিভিয়ানো — মসলাদার গরুর মাংসের পুর ভরা ভুট্টার মণ্ড, ভুট্টার খোসায় মুড়ে ভাপে রান্না করা হয়।"
+  "description_bn": "তামাল বোলিভিয়ানো — মসলাদার গরুর মাংসের পুর ভরা ভুট্টার মণ্ড, ভুট্টার খোসায় মুড়ে ভাপে রান্না করা হয়।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-trigo",
@@ -4915,7 +5087,11 @@
    "chilli-powder"
   ],
   "description": "Sopa de trigo — a rustic Bolivian wheat soup with beef, potato and carrot, cooked slowly for flavour.",
-  "description_bn": "সোপা দে ত্রিগো — গরুর মাংস, আলু ও গাজর দিয়ে বলিভিয়ার একটি গ্রাম্য গমের স্যুপ, ধীরে রান্না করা হয়।"
+  "description_bn": "সোপা দে ত্রিগো — গরুর মাংস, আলু ও গাজর দিয়ে বলিভিয়ার একটি গ্রাম্য গমের স্যুপ, ধীরে রান্না করা হয়।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "aji-de-panza",
@@ -5033,7 +5209,11 @@
    "lemon"
   ],
   "description": "Ají de panza — tender beef tripe in a spicy rocoto sauce with potato, a bold Cochabamba dish.",
-  "description_bn": "আহি দে পানসা — আলুর সঙ্গে ঝাল রোকোতো সসে রান্না করা নরম গরুর ভুঁড়ি, কোচাবাম্বার একটি সাহসী স্বাদের খাবার।"
+  "description_bn": "আহি দে পানসা — আলুর সঙ্গে ঝাল রোকোতো সসে রান্না করা নরম গরুর ভুঁড়ি, কোচাবাম্বার একটি সাহসী স্বাদের খাবার।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "patasca",
@@ -5149,7 +5329,11 @@
    "capsicum"
   ],
   "description": "Patasca — a warming Andean soup of hominy, beef and potato with chilli and herbs.",
-  "description_bn": "পাতাসকা — হোমিনি, গরুর মাংস ও আলুর একটি উষ্ণ আন্দিয়ান স্যুপ, মরিচ ও ভেষজের স্বাদে।"
+  "description_bn": "পাতাসকা — হোমিনি, গরুর মাংস ও আলুর একটি উষ্ণ আন্দিয়ান স্যুপ, মরিচ ও ভেষজের স্বাদে।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "falso-conejo",
@@ -5267,7 +5451,11 @@
    "dhonepata"
   ],
   "description": "Falso conejo — beef simmered in a rich peanut sauce with potato and rice, a Cochabamba favourite.",
-  "description_bn": "ফালসো কোনেহো — বাদামের ঘন সসে আলু ও ভাতের সঙ্গে রান্না করা গরুর মাংস, কোচাবাম্বার একটি প্রিয় খাবার।"
+  "description_bn": "ফালসো কোনেহো — বাদামের ঘন সসে আলু ও ভাতের সঙ্গে রান্না করা গরুর মাংস, কোচাবাম্বার একটি প্রিয় খাবার।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "masaco",
@@ -5377,7 +5565,11 @@
    "lemon"
   ],
   "description": "Masaco — mashed green plantain mixed with dried beef, a hearty dish from Bolivia's eastern lowlands.",
-  "description_bn": "মাসাকো — শুকনো গরুর মাংস মেশানো কাঁচা কলার ভর্তা, বলিভিয়ার পূর্বাঞ্চলের একটি পুষ্টিকর খাবার।"
+  "description_bn": "মাসাকো — শুকনো গরুর মাংস মেশানো কাঁচা কলার ভর্তা, বলিভিয়ার পূর্বাঞ্চলের একটি পুষ্টিকর খাবার।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "churrasco-boliviano",
@@ -5493,7 +5685,11 @@
    "cucumber"
   ],
   "description": "Churrasco boliviano — grilled beef with rice, a fried egg and fresh salad, Bolivia's classic grill plate.",
-  "description_bn": "চুরাসকো বোলিভিয়ানো — ভাজা গরুর মাংস, ভাত, ভাজা ডিম ও তাজা সালাদ, বলিভিয়ার একটি ক্লাসিক গ্রিল খাবার।"
+  "description_bn": "চুরাসকো বোলিভিয়ানো — ভাজা গরুর মাংস, ভাত, ভাজা ডিম ও তাজা সালাদ, বলিভিয়ার একটি ক্লাসিক গ্রিল খাবার।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "locro-de-gallina",
@@ -5611,7 +5807,11 @@
    "capsicum"
   ],
   "description": "Locro de gallina — an Andean chicken and potato stew served with rice, rich with garlic and chilli.",
-  "description_bn": "লোকরো দে গাইয়িনা — আন্দিজের মুরগি ও আলুর ঝোল, ভাতের সঙ্গে পরিবেশন করা হয়, রসুন ও মরিচের স্বাদে ভরপুর।"
+  "description_bn": "লোকরো দে গাইয়িনা — আন্দিজের মুরগি ও আলুর ঝোল, ভাতের সঙ্গে পরিবেশন করা হয়, রসুন ও মরিচের স্বাদে ভরপুর।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "enrollado-bolivia",
@@ -5641,18 +5841,18 @@
    "Water - 150 ml"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
-   "গরুর মাংস - 500 g, কিমা",
-   "চেডার পনির - 200 g, কোরানো",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 300 g",
-   "গোলমরিচ - ১ চা চামচ (2 g)",
-   "সরিষা - ১ টেবিল চামচ (10 g) (ঐচ্ছিক)",
-   "ক্যাপসিকাম - 200 g, কুচি (ঐচ্ছিক)",
+   "ময়দা - 300 গ্রাম",
+   "গরুর মাংস - 500 গ্রাম, কিমা",
+   "চেডার পনির - 200 গ্রাম, কোরানো",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 300 গ্রাম",
+   "গোলমরিচ - ১ চা চামচ (2 গ্রাম)",
+   "সরিষা - ১ টেবিল চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "ক্যাপসিকাম - 200 গ্রাম, কুচি (ঐচ্ছিক)",
    "ধনেপাতা - ২ টেবিল চামচ, কুচি (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 150 ml"
+   "পানি - 150 মিলি"
   ],
   "steps_en": [
    "Put the flour in a bowl with half a teaspoon of salt and 2 tablespoons of oil. Add water a little at a time and knead into a smooth, soft dough.",
@@ -5729,7 +5929,11 @@
    "dhonepata"
   ],
   "description": "Bolivian rolled meat and cheese sandwich, baked until golden.",
-  "description_bn": "সোনালি করে সেঁকা বলিভিয়ার মোড়ানো মাংস ও চিজের স্যান্ডউইচ।"
+  "description_bn": "সোনালি করে সেঁকা বলিভিয়ার মোড়ানো মাংস ও চিজের স্যান্ডউইচ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-papalisa-bolivia",
@@ -5759,15 +5963,15 @@
    "Water - 2 litres"
   ],
   "ingredients_bn": [
-   "আলু - 400 g",
-   "মুরগির মাংস - 500 g",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 300 g",
-   "গাজর - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
+   "আলু - 400 গ্রাম",
+   "মুরগির মাংস - 500 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 300 গ্রাম",
+   "গাজর - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
    "ধনেপাতা - ২ টেবিল চামচ, কুচি (ঐচ্ছিক)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
-   "ক্যাপসিকাম - 200 g, কুচি (ঐচ্ছিক)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "ক্যাপসিকাম - 200 গ্রাম, কুচি (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "পানি - ২ লিটার"
@@ -5844,7 +6048,11 @@
    "capsicum"
   ],
   "description": "Bolivian soup of papalisa, the native Andean potato, with chicken and vegetables.",
-  "description_bn": "মুরগি ও সবজি দিয়ে পাপালিসা, আন্দিজের স্থানীয় আলুর বলিভিয়ার স্যুপ।"
+  "description_bn": "মুরগি ও সবজি দিয়ে পাপালিসা, আন্দিজের স্থানীয় আলুর বলিভিয়ার স্যুপ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-arroz-bolivia",
@@ -5874,15 +6082,15 @@
    "Water - 2 litres"
   ],
   "ingredients_bn": [
-   "লম্বা দানার সাদা চাল - 300 g",
-   "মুরগির মাংস - 500 g",
-   "পেঁয়াজ - 200 g",
-   "গাজর - 200 g",
-   "টমেটো - 300 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "আলু - 300 g (ঐচ্ছিক)",
+   "লম্বা দানার সাদা চাল - 300 গ্রাম",
+   "মুরগির মাংস - 500 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "গাজর - 200 গ্রাম",
+   "টমেটো - 300 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "আলু - 300 গ্রাম (ঐচ্ছিক)",
    "ধনেপাতা - ২ টেবিল চামচ, কুচি (ঐচ্ছিক)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "পানি - ২ লিটার"
@@ -5959,7 +6167,11 @@
    "black-pepper"
   ],
   "description": "Comforting Bolivian rice soup with chicken and vegetables.",
-  "description_bn": "মুরগি ও সবজি দিয়ে আরামদায়ক বলিভিয়ার ভাতের স্যুপ।"
+  "description_bn": "মুরগি ও সবজি দিয়ে আরামদায়ক বলিভিয়ার ভাতের স্যুপ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chuno-con-queso-bolivia",
@@ -5986,14 +6198,14 @@
    "Water - 1 litre"
   ],
   "ingredients_bn": [
-   "আলু - 500 g",
-   "চেডার পনির - 250 g, কোরানো",
-   "দুধ - 250 ml",
-   "মাখন - 30 g",
-   "পেঁয়াজ - 200 g",
+   "আলু - 500 গ্রাম",
+   "চেডার পনির - 250 গ্রাম, কোরানো",
+   "দুধ - 250 মিলি",
+   "মাখন - 30 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "ধনেপাতা - ২ টেবিল চামচ, কুচি (ঐচ্ছিক)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
    "পানি - ১ লিটার"
   ],
   "steps_en": [
@@ -6067,7 +6279,11 @@
    "black-pepper"
   ],
   "description": "Bolivian freeze-dried potatoes with melted cheese, a highland classic.",
-  "description_bn": "গলানো চিজ দিয়ে বলিভিয়ার হিমায়িত-শুকনো আলু, পার্বত্য অঞ্চলের ক্লাসিক পদ।"
+  "description_bn": "গলানো চিজ দিয়ে বলিভিয়ার হিমায়িত-শুকনো আলু, পার্বত্য অঞ্চলের ক্লাসিক পদ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "picana-bolivia",
@@ -6097,15 +6313,15 @@
    "Cooking Oil - 2 tablespoons"
   ],
   "ingredients_bn": [
-   "মুরগির মাংস - 500 g",
-   "গরুর মাংস - 500 g",
-   "আলু - 400 g",
-   "গাজর - 200 g",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 300 g",
-   "ছোলা - 200 g, সিদ্ধ (ঐচ্ছিক)",
+   "মুরগির মাংস - 500 গ্রাম",
+   "গরুর মাংস - 500 গ্রাম",
+   "আলু - 400 গ্রাম",
+   "গাজর - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 300 গ্রাম",
+   "ছোলা - 200 গ্রাম, সিদ্ধ (ঐচ্ছিক)",
    "ধনেপাতা - ২ টেবিল চামচ, কুচি (ঐচ্ছিক)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - ২ লিটার",
    "রান্নার তেল - ২ টেবিল চামচ"
@@ -6185,7 +6401,11 @@
    "black-pepper"
   ],
   "description": "Bolivian festive soup with chicken, beef, potato and carrot, served at Christmas.",
-  "description_bn": "মুরগি, গরুর মাংস, আলু ও গাজর দিয়ে বলিভিয়ার উৎসবের স্যুপ, বড়দিনে পরিবেশন করা হয়।"
+  "description_bn": "মুরগি, গরুর মাংস, আলু ও গাজর দিয়ে বলিভিয়ার উৎসবের স্যুপ, বড়দিনে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "helado-de-canela-bolivia",
@@ -6210,11 +6430,11 @@
    "Lemon - 1/2, zest only (optional)"
   ],
   "ingredients_bn": [
-   "দুধ - 500 ml",
-   "চিনি - 100 g",
-   "দারুচিনি - ২ চা চামচ (4 g)",
-   "ক্রিম - 200 ml",
-   "ভ্যানিলা বিন - ১টি, চেরা (5 g)",
+   "দুধ - 500 মিলি",
+   "চিনি - 100 গ্রাম",
+   "দারুচিনি - ২ চা চামচ (4 গ্রাম)",
+   "ক্রিম - 200 মিলি",
+   "ভ্যানিলা বিন - ১টি, চেরা (5 গ্রাম)",
    "ডিম - ২টির কুসুম (ঐচ্ছিক)",
    "লেবু - ১/২টি, শুধু খোসার কুচি (ঐচ্ছিক)"
   ],
@@ -6288,7 +6508,11 @@
    "lemon"
   ],
   "description": "Bolivian cinnamon ice cream, creamy and fragrant.",
-  "description_bn": "বলিভিয়ার দারচিনি আইসক্রিম, ক্রিমি ও সুবাসিত।"
+  "description_bn": "বলিভিয়ার দারচিনি আইসক্রিম, ক্রিমি ও সুবাসিত।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tojori-bolivia",
@@ -6313,13 +6537,13 @@
    "Cardamom - 1/2 teaspoon (2 g) (optional)"
   ],
   "ingredients_bn": [
-   "ভুট্টার আটা - 200 g",
-   "দুধ - 500 ml",
-   "চিনি - ৩ টেবিল চামচ (30 g)",
-   "দারুচিনি - ১ চা চামচ (2 g)",
-   "পানি - 500 ml",
+   "ভুট্টার আটা - 200 গ্রাম",
+   "দুধ - 500 মিলি",
+   "চিনি - ৩ টেবিল চামচ (30 গ্রাম)",
+   "দারুচিনি - ১ চা চামচ (2 গ্রাম)",
+   "পানি - 500 মিলি",
    "লেবু - ১/২টি, রস করা (ঐচ্ছিক)",
-   "এলাচ - ১/২ চা চামচ (2 g) (ঐচ্ছিক)"
+   "এলাচ - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Put the cornmeal in a bowl and whisk in 250 ml of cold water until smooth with no lumps. Cold water first stops lumps forming later.",
@@ -6394,7 +6618,11 @@
    "elach"
   ],
   "description": "Warm Bolivian corn drink with cinnamon, a highland breakfast favourite.",
-  "description_bn": "দারচিনি দিয়ে গরম বলিভিয়ার ভুট্টার পানীয়, পার্বত্য অঞ্চলের সকালের প্রিয় পানীয়।"
+  "description_bn": "দারচিনি দিয়ে গরম বলিভিয়ার ভুট্টার পানীয়, পার্বত্য অঞ্চলের সকালের প্রিয় পানীয়।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "api-morado-bolivia",
@@ -6419,13 +6647,13 @@
    "Cardamom - 1/2 teaspoon (2 g) (optional)"
   ],
   "ingredients_bn": [
-   "বেগুনি ভুট্টা - 300 g",
-   "চিনি - ৪ টেবিল চামচ (40 g)",
-   "দারুচিনি - ১ চা চামচ (2 g)",
-   "লবঙ্গ - ১/২ চা চামচ (2 g)",
+   "বেগুনি ভুট্টা - 300 গ্রাম",
+   "চিনি - ৪ টেবিল চামচ (40 গ্রাম)",
+   "দারুচিনি - ১ চা চামচ (2 গ্রাম)",
+   "লবঙ্গ - ১/২ চা চামচ (2 গ্রাম)",
    "পানি - ১.৫ লিটার",
    "লেবু - ১টি, কাটা",
-   "এলাচ - ১/২ চা চামচ (2 g) (ঐচ্ছিক)"
+   "এলাচ - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Rinse the purple corn in cold water and pick out any broken or damaged kernels. Drain well.",
@@ -6501,7 +6729,11 @@
    "elach"
   ],
   "description": "Warm Bolivian purple corn drink with cinnamon, a highland breakfast favourite.",
-  "description_bn": "দারচিনি দিয়ে গরম বলিভিয়ার বেগুনি ভুট্টার পানীয়, পার্বত্য অঞ্চলের সকালের প্রিয় পানীয়।"
+  "description_bn": "দারচিনি দিয়ে গরম বলিভিয়ার বেগুনি ভুট্টার পানীয়, পার্বত্য অঞ্চলের সকালের প্রিয় পানীয়।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "llajwa-bolivia",
@@ -6526,13 +6758,13 @@
    "Garlic - 1 teaspoon (5 g), minced (optional)"
   ],
   "ingredients_bn": [
-   "টমেটো - 500 g",
+   "টমেটো - 500 গ্রাম",
    "কাঁচা মরিচ - ৩টি, কুচি",
-   "পেঁয়াজ - 200 g",
+   "পেঁয়াজ - 200 গ্রাম",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "ধনেপাতা - ২ টেবিল চামচ, কুচি",
    "লেবু - ১টি, রস করা (ঐচ্ছিক)",
-   "রসুন - ১ চা চামচ (5 g), কুচি (ঐচ্ছিক)"
+   "রসুন - ১ চা চামচ (5 গ্রাম), কুচি (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Choose ripe, red tomatoes that feel heavy and smell sweet. Cut them into quarters and remove any hard white core.",
@@ -6607,7 +6839,11 @@
    "roshun"
   ],
   "description": "Bolivian spicy tomato and chilli salsa, served with almost every meal.",
-  "description_bn": "বলিভিয়ার ঝাল টমেটো ও মরিচের সালসা, প্রায় প্রতিটি খাবারের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "বলিভিয়ার ঝাল টমেটো ও মরিচের সালসা, প্রায় প্রতিটি খাবারের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "aji-de-fideo-bolivia",
@@ -6637,15 +6873,15 @@
    "Water - 1 litre"
   ],
   "ingredients_bn": [
-   "স্প্যাগেটি - 300 g",
-   "গরুর মাংস - 500 g",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 300 g",
+   "স্প্যাগেটি - 300 গ্রাম",
+   "গরুর মাংস - 500 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 300 গ্রাম",
    "কাঁচা মরিচ - ২টি, কুচি",
-   "হলুদ গুঁড়া - ১ চা চামচ (5 g)",
-   "আলু - 300 g (ঐচ্ছিক)",
+   "হলুদ গুঁড়া - ১ চা চামচ (5 গ্রাম)",
+   "আলু - 300 গ্রাম (ঐচ্ছিক)",
    "ধনেপাতা - ২ টেবিল চামচ, কুচি (ঐচ্ছিক)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - ১ লিটার"
@@ -6722,7 +6958,11 @@
    "black-pepper"
   ],
   "description": "Bolivian spicy noodle stew with beef, potatoes and ají chilli.",
-  "description_bn": "গরুর মাংস, আলু ও আহি মরিচ দিয়ে বলিভিয়ার ঝাল নুডলস স্টু।"
+  "description_bn": "গরুর মাংস, আলু ও আহি মরিচ দিয়ে বলিভিয়ার ঝাল নুডলস স্টু।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lawa-de-choclo",
@@ -6833,7 +7073,11 @@
    "parsley"
   ],
   "description": "Thick fresh-corn soup from Cochabamba with potato, melting cheese and herbs.",
-  "description_bn": "কোচাবাম্বার ঘন তাজা ভুট্টার স্যুপ, আলু, গলানো পনির ও ভেষজ সহ।"
+  "description_bn": "কোচাবাম্বার ঘন তাজা ভুট্টার স্যুপ, আলু, গলানো পনির ও ভেষজ সহ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tawa-tawas",
@@ -6942,7 +7186,11 @@
    "lobon-mota"
   ],
   "description": "Diamond-shaped fried dough soaked in honey or cane syrup, a sweet of Potosí.",
-  "description_bn": "মধু বা আখের সিরায় ভেজানো হীরা আকৃতির ভাজা ময়দার মিষ্টি, পোতোসির পদ।"
+  "description_bn": "মধু বা আখের সিরায় ভেজানো হীরা আকৃতির ভাজা ময়দার মিষ্টি, পোতোসির পদ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "queso-humacha",
@@ -7053,7 +7301,11 @@
    "dhonepata"
   ],
   "description": "Thick creamy soup of Andean corn, potato and fresh cheese with wacataya.",
-  "description_bn": "আন্দিয়ান ভুট্টা, আলু ও তাজা পনিরের ঘন মলাইদার স্যুপ।"
+  "description_bn": "আন্দিয়ান ভুট্টা, আলু ও তাজা পনিরের ঘন মলাইদার স্যুপ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "thimpu-bolivia",
@@ -7168,7 +7420,11 @@
    "parsley"
   ],
   "description": "Lamb braised in golden ají broth with chuño, potato and rice, a highland classic.",
-  "description_bn": "সোনালি আহি ঝোলে রান্না ভেড়ার মাংস, চুনো, আলু ও ভাত সহ পার্বত্য পদ।"
+  "description_bn": "সোনালি আহি ঝোলে রান্না ভেড়ার মাংস, চুনো, আলু ও ভাত সহ পার্বত্য পদ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "picante-de-pollo-bolivia",
@@ -7199,19 +7455,19 @@
    "Water - 500 ml"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g",
-   "আহি পাঙ্কা মরিচের পেস্ট - ২ টেবিল চামচ (30 g)",
-   "আলু - 300 g",
-   "সেলা চাল - 300 g",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "ক্যাপসিকাম - 150 g (ঐচ্ছিক)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "মুরগি - 500 গ্রাম",
+   "আহি পাঙ্কা মরিচের পেস্ট - ২ টেবিল চামচ (30 গ্রাম)",
+   "আলু - 300 গ্রাম",
+   "সেলা চাল - 300 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "ক্যাপসিকাম - 150 গ্রাম (ঐচ্ছিক)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml"
+   "পানি - 500 মিলি"
   ],
   "steps_en": [
    "Rinse the rice 2 to 3 times until the water runs mostly clear. Cook it in 600 ml of salted water: bring to a boil, reduce to low, cover and cook for 20 minutes, then rest covered for 10 minutes. Keep the rice warm.",
@@ -7226,13 +7482,13 @@
    "Serve hot with the rice, sprinkled with coriander leaves if using them. The potatoes soak up the spicy sauce, so spoon plenty of sauce over each plate."
   ],
   "steps_bn": [
-   "চাল ২-৩ বার ধুয়ে নিন, যতক্ষণ না পানি প্রায় স্বচ্ছ হয়৤ 600 ml লবণ পানিতে রান্না করুন: ফুটতে দিন, আঁচ কমিয়ে ঢেকে ২০ মিনিট রান্না করুন, তারপর ঢেকে ১০ মিনিট বিশ্রাম দিন৤ ভাত গরম রাখুন৤",
+   "চাল ২-৩ বার ধুয়ে নিন, যতক্ষণ না পানি প্রায় স্বচ্ছ হয়৤ 600 মিলি লবণ পানিতে রান্না করুন: ফুটতে দিন, আঁচ কমিয়ে ঢেকে ২০ মিনিট রান্না করুন, তারপর ঢেকে ১০ মিনিট বিশ্রাম দিন৤ ভাত গরম রাখুন৤",
    "মুরগি প্রায় ৪ সেমি সমান টুকরো করে কাটুন, হালকা ধুয়ে মুছে নিন৤ লবণ ও গোলমরিচ মাখান৤ কাঁচা মুরগি ধরার পর হাত ভালোভাবে ধুয়ে নিন৤",
    "পেঁয়াজ ও রসুন মিহি করে কুচি করুন, টমেটো কুচি করুন৤ আলুর খোসা ছাড়িয়ে টুকরো করুন৤",
    "ভারী হাঁড়িতে মাঝারি আঁচে তেল গরম করে পেঁয়াজ ৬-৮ মিনিট নাড়তে নাড়তে ভাজুন, যতক্ষণ না নরম ও সোনালি হয়৤ রসুন দিয়ে ১ মিনিট ভাজুন, যতক্ষণ না সুগন্ধ আসে৤",
    "আহি পাঙ্কা পেস্ট দিয়ে অনবরত নাড়তে নাড়তে ২ মিনিট ভাজুন৤ পেস্ট ঝাল ও ধোঁয়াটে, ভাজলে স্বাদ আরও গভীর হয়৤ মরিচের পেস্ট ধরার পর হাত ধুয়ে নিন ও চোখ থেকে দূরে রাখুন৤",
    "মুরগির টুকরো দিয়ে মাঝারি-উচ্চ আঁচে ৬-৮ মিনিট ঘুরিয়ে ঘুরিয়ে ভাজুন, যতক্ষণ না সব দিকে বাদামি হয় ও লাল মরিচের পেস্টে মাখে৤",
-   "টমেটো ও ক্যাপসিকাম (যদি থাকে) দিয়ে ৪-৫ মিনিট রান্না করুন, যতক্ষণ না টমেটো নরম হয়৤ 500 ml পানি ঢেলে ভালোভাবে নাড়ুন৤",
+   "টমেটো ও ক্যাপসিকাম (যদি থাকে) দিয়ে ৪-৫ মিনিট রান্না করুন, যতক্ষণ না টমেটো নরম হয়৤ 500 মিলি পানি ঢেলে ভালোভাবে নাড়ুন৤",
    "ফুটতে দিন, তারপর আঁচ কমিয়ে ঢেকে ২০ মিনিট মৃদু আঁচে রান্না করুন৤ আলু দিয়ে আরও ১৫ মিনিট রান্না করুন, যতক্ষণ না মুরগি পুরোপুরি সেদ্ধ হয় ও আলু নরম হয়৤",
    "সবচেয়ে মোটা টুকরো দেখুন; মাংস সাদা হবে, গোলাপি ভাব থাকবে না ও রস স্বচ্ছ হবে৤ লবণ স্বাদ দেখে ঠিক করুন৤ ঝোল ঘন, সমৃদ্ধ ও গাঢ় লাল হবে৤",
    "ভাতের সঙ্গে গরম গরম পরিবেশন করুন, ধনেপাতা (যদি থাকে) ছিটিয়ে দিন৤ আলু ঝাল সস শুষে নেয়, তাই প্রতিটি প্লেটে প্রচুর সস দিন৤"
@@ -7285,7 +7541,11 @@
    "dhonepata"
   ],
   "description": "Chicken braised in a red chilli sauce, served with potatoes and rice, a classic of Andean home cooking.",
-  "description_bn": "লাল মরিচের সসে রান্না মুরগি, আলু ও ভাতের সঙ্গে পরিবেশিত, আন্দিয়ান ঘরোয়া রান্নার ক্লাসিক।"
+  "description_bn": "লাল মরিচের সসে রান্না মুরগি, আলু ও ভাতের সঙ্গে পরিবেশিত, আন্দিয়ান ঘরোয়া রান্নার ক্লাসিক।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "empanadas-de-queso-bolivia",
@@ -7314,17 +7574,17 @@
    "Warm water - 100 ml"
   ],
   "ingredients_bn": [
-   "ময়দা - 400 g",
-   "চেডার পনির - 300 g",
-   "পেঁয়াজ - 200 g",
-   "মাখন - 50 g",
+   "ময়দা - 400 গ্রাম",
+   "চেডার পনির - 300 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "মাখন - 50 গ্রাম",
    "ডিম - ২টি",
-   "দুধ - 100 ml",
-   "চিনি - ২ চা চামচ (10 g)",
-   "টমেটো - 200 g (ঐচ্ছিক)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "দুধ - 100 মিলি",
+   "চিনি - ২ চা চামচ (10 গ্রাম)",
+   "টমেটো - 200 গ্রাম (ঐচ্ছিক)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১/২ চা চামচ (স্বাদমতো)",
-   "কুসুম গরম পানি - 100 ml"
+   "কুসুম গরম পানি - 100 মিলি"
   ],
   "steps_en": [
    "Make the dough first. Mix the flour, sugar and salt in a large bowl. Rub the cold butter into the flour with your fingertips until it looks like breadcrumbs.",
@@ -7394,7 +7654,11 @@
    "dhonepata"
   ],
   "description": "Baked pastry pockets filled with melted cheese and onion, a Bolivian bakery favourite.",
-  "description_bn": "গলানো পনির ও পেঁয়াজ ভরা বেকড পেস্ট্রি, বলিভিয়ান বেকারির প্রিয় পদ।"
+  "description_bn": "গলানো পনির ও পেঁয়াজ ভরা বেকড পেস্ট্রি, বলিভিয়ান বেকারির প্রিয় পদ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "relleno-de-papa-bolivia",
@@ -7424,16 +7688,16 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "আলু - 500 g",
-   "গরুর মাংস - 500 g",
+   "আলু - 500 গ্রাম",
+   "গরুর মাংস - 500 গ্রাম",
    "ডিম - ২টি",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "কিশমিশ - 50 g",
-   "অলিভ - 50 g (ঐচ্ছিক)",
-   "ক্যাপসিকাম - 150 g (ঐচ্ছিক)",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "কিশমিশ - 50 গ্রাম",
+   "অলিভ - 50 গ্রাম (ঐচ্ছিক)",
+   "ক্যাপসিকাম - 150 গ্রাম (ঐচ্ছিক)",
    "রান্নার তেল - ভাজার জন্য",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
@@ -7506,7 +7770,11 @@
    "capsicum"
   ],
   "description": "Mashed potato balls stuffed with seasoned beef, egg and raisins, then fried golden.",
-  "description_bn": "মশলাদার গরুর মাংস, ডিম ও কিশমিশ ভরা চটকানো আলুর বল, সোনালি করে ভাজা।"
+  "description_bn": "মশলাদার গরুর মাংস, ডিম ও কিশমিশ ভরা চটকানো আলুর বল, সোনালি করে ভাজা।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "charquekan-bolivia",
@@ -7536,15 +7804,15 @@
    "Water - 1 litre"
   ],
   "ingredients_bn": [
-   "বিফ জার্কি - 200 g",
-   "হোমিনি - 300 g",
-   "আলু - 300 g",
-   "চুনো (ফ্রিজ-ড্রাই আলু) - 200 g",
-   "চেডার পনির - 200 g",
+   "বিফ জার্কি - 200 গ্রাম",
+   "হোমিনি - 300 গ্রাম",
+   "আলু - 300 গ্রাম",
+   "চুনো (ফ্রিজ-ড্রাই আলু) - 200 গ্রাম",
+   "চেডার পনির - 200 গ্রাম",
    "ডিম - ৪টি",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g (ঐচ্ছিক)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম (ঐচ্ছিক)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১/২ চা চামচ (স্বাদমতো)",
    "পানি - ১ লিটার"
@@ -7617,7 +7885,11 @@
    "dhonepata"
   ],
   "description": "Dried beef fried with hominy corn, potato, chuño and cheese, an altiplano plate.",
-  "description_bn": "শুকনো গরুর মাংস ভুট্টা, আলু, চুনো ও পনিরের সঙ্গে ভাজা, আলতিপ্লানোর থালা।"
+  "description_bn": "শুকনো গরুর মাংস ভুট্টা, আলু, চুনো ও পনিরের সঙ্গে ভাজা, আলতিপ্লানোর থালা।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "aji-de-lengua-bolivia",
@@ -7648,16 +7920,16 @@
    "Water - 1 litre"
   ],
   "ingredients_bn": [
-   "গরুর জিভ - 500 g",
-   "আহি আমারিলো মরিচের পেস্ট - ২ টেবিল চামচ (30 g)",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "আলু - 300 g",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "জিরা - ১ চা চামচ (5 g)",
-   "ক্যাপসিকাম - 150 g (ঐচ্ছিক)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "গরুর জিভ - 500 গ্রাম",
+   "আহি আমারিলো মরিচের পেস্ট - ২ টেবিল চামচ (30 গ্রাম)",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "আলু - 300 গ্রাম",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "জিরা - ১ চা চামচ (5 গ্রাম)",
+   "ক্যাপসিকাম - 150 গ্রাম (ঐচ্ছিক)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - ১ লিটার"
@@ -7682,7 +7954,7 @@
    "বড় প্যানে মাঝারি আঁচে তেল গরম করে পেঁয়াজ ৫-৬ মিনিট ভাজুন, যতক্ষণ না নরম ও সোনালি হয়, তারপর রসুন, জিরা ও গোলমরিচ দিয়ে ১ মিনিট ভাজুন৤",
    "আহি আমারিলো পেস্ট দিয়ে অনবরত নাড়তে নাড়তে ২ মিনিট রান্না করুন৤ পেস্ট ঝাল ও সুগন্ধি, ভাজলে স্বাদ আরও গভীর হয়৤ মরিচের পেস্ট ধরার পর হাত ধুয়ে নিন ও চোখ থেকে দূরে রাখুন৤",
    "টমেটো ও ক্যাপসিকাম (যদি থাকে) দিয়ে ৪-৫ মিনিট রান্না করুন, যতক্ষণ না টমেটো নরম হয়ে সসে মেশে৤",
-   "জিভের টুকরো ও আলু 300 ml পানিসহ দিন৤ ঢেকে কম আঁচে ২৫-৩০ মিনিট রান্না করুন, যতক্ষণ না আলু নরম হয় ও সস জিভের চারপাশে ঘন হয়৤",
+   "জিভের টুকরো ও আলু 300 মিলি পানিসহ দিন৤ ঢেকে কম আঁচে ২৫-৩০ মিনিট রান্না করুন, যতক্ষণ না আলু নরম হয় ও সস জিভের চারপাশে ঘন হয়৤",
    "লবণ স্বাদ দেখে ঠিক করুন৤ সস সমৃদ্ধ, ঝাল ও আহি আমারিলোতে সোনালি হলুদ হবে৤",
    "ভাত বা সেদ্ধ আলুর সঙ্গে গরম গরম পরিবেশন করুন, ধনেপাতা (যদি থাকে) ছিটিয়ে দিন৤ জিভ গলে যাওয়ার মতো নরম হবে৤"
   ],
@@ -7731,7 +8003,11 @@
    "dhonepata"
   ],
   "description": "Tender beef tongue in a spicy yellow chilli sauce, a Cochabamba classic.",
-  "description_bn": "মশলাদার হলুদ মরিচের সসে নরম গরুর জিভ, কোচাবাম্বার ক্লাসিক পদ।"
+  "description_bn": "মশলাদার হলুদ মরিচের সসে নরম গরুর জিভ, কোচাবাম্বার ক্লাসিক পদ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lomo-montado-bolivia",
@@ -7762,19 +8038,19 @@
    "Water - 600 ml"
   ],
   "ingredients_bn": [
-   "গরুর মাংস - 500 g",
-   "আলু - 300 g",
+   "গরুর মাংস - 500 গ্রাম",
+   "আলু - 300 গ্রাম",
    "ডিম - ৪টি",
-   "সেলা চাল - 300 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "ক্যাপসিকাম - 150 g (ঐচ্ছিক)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "সেলা চাল - 300 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "ক্যাপসিকাম - 150 গ্রাম (ঐচ্ছিক)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 600 ml"
+   "পানি - 600 মিলি"
   ],
   "steps_en": [
    "Rinse the rice 2 to 3 times until the water runs mostly clear. Cook it in 600 ml of salted water: bring to a boil, reduce to low, cover and cook for 20 minutes, then rest covered for 10 minutes. Keep the rice warm.",
@@ -7789,7 +8065,7 @@
    "Serve immediately while everything is hot. Cut the yolk so it runs over the steak and rice as you eat."
   ],
   "steps_bn": [
-   "চাল ২-৩ বার ধুয়ে নিন, যতক্ষণ না পানি প্রায় স্বচ্ছ হয়৤ 600 ml লবণ পানিতে রান্না করুন: ফুটতে দিন, আঁচ কমিয়ে ঢেকে ২০ মিনিট রান্না করুন, তারপর ঢেকে ১০ মিনিট বিশ্রাম দিন৤ ভাত গরম রাখুন৤",
+   "চাল ২-৩ বার ধুয়ে নিন, যতক্ষণ না পানি প্রায় স্বচ্ছ হয়৤ 600 মিলি লবণ পানিতে রান্না করুন: ফুটতে দিন, আঁচ কমিয়ে ঢেকে ২০ মিনিট রান্না করুন, তারপর ঢেকে ১০ মিনিট বিশ্রাম দিন৤ ভাত গরম রাখুন৤",
    "গরুর মাংস প্রায় ২ সেমি পুরু ৪টি মোটা স্টেক করে কাটুন৤ মুছে শুকিয়ে দুই পাশে লবণ ও গোলমরিচ মাখান৤ শুকনো মাংস ভেজা মাংসের চেয়ে ভালো সেঁকা হয়৤",
    "আলুর খোসা ছাড়িয়ে মোটা চিপস করে কাটুন৤ প্যানে মাঝারি-উচ্চ আঁচে ২ টেবিল চামচ তেল গরম করে চিপস ৮-১০ মিনিট ঘুরিয়ে ঘুরিয়ে ভাজুন, যতক্ষণ না বাইরে সোনালি ও মচমচে হয় ও ভেতরে নরম হয়৤ কাগজের তোয়ালের উপর তুলে হালকা লবণ দিন৤",
    "ভারী প্যান বা গ্রিল প্যান উচ্চ আঁচে খুব গরম করুন৤ স্টেক প্রতি পাশ ৩-৪ মিনিট সেঁকুন মাঝারি রান্নার জন্য, অথবা ভালোভাবে রান্না চাইলে আরও বেশি৤ সেঁকার সময় নাড়বেন না, যাতে গাঢ় আবরণ তৈরি হয়৤",
@@ -7845,7 +8121,11 @@
    "dhonepata"
   ],
   "description": "Pan-fried steak topped with a fried egg, served with rice, potatoes and salad.",
-  "description_bn": "ভাজা ডিম দিয়ে সাজানো প্যান-ফ্রাইড স্টেক, ভাত, আলু ও সালাদের সঙ্গে পরিবেশিত।"
+  "description_bn": "ভাজা ডিম দিয়ে সাজানো প্যান-ফ্রাইড স্টেক, ভাত, আলু ও সালাদের সঙ্গে পরিবেশিত।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-quinua-bolivia",
@@ -7876,16 +8156,16 @@
    "Water - 1.5 litres"
   ],
   "ingredients_bn": [
-   "কুইনোয়া - 200 g",
-   "আলু - 300 g",
-   "গাজর - 200 g",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "ধনেপাতা - ২ চা চামচ (10 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "সবুজ মটর - 150 g (ঐচ্ছিক)",
-   "ক্যাপসিকাম - 150 g (ঐচ্ছিক)",
+   "কুইনোয়া - 200 গ্রাম",
+   "আলু - 300 গ্রাম",
+   "গাজর - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "সবুজ মটর - 150 গ্রাম (ঐচ্ছিক)",
+   "ক্যাপসিকাম - 150 গ্রাম (ঐচ্ছিক)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - ১.৫ লিটার"
@@ -7959,7 +8239,11 @@
    "capsicum"
   ],
   "description": "Hearty Andean soup of quinoa, potatoes and vegetables, a highland staple.",
-  "description_bn": "কিনোয়া, আলু ও সবজির পুষ্টিকর আন্দিয়ান স্যুপ, পার্বত্য অঞ্চলের প্রধান খাবার।"
+  "description_bn": "কিনোয়া, আলু ও সবজির পুষ্টিকর আন্দিয়ান স্যুপ, পার্বত্য অঞ্চলের প্রধান খাবার।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "humintas-bolivia",
@@ -7987,15 +8271,15 @@
    "Salt - 1/2 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "ভুট্টা - 400 g",
-   "চেডার পনির - 200 g",
-   "ময়দা - 200 g",
-   "দুধ - 200 ml",
-   "মাখন - 50 g",
-   "চিনি - ২ চা চামচ (10 g)",
+   "ভুট্টা - 400 গ্রাম",
+   "চেডার পনির - 200 গ্রাম",
+   "ময়দা - 200 গ্রাম",
+   "দুধ - 200 মিলি",
+   "মাখন - 50 গ্রাম",
+   "চিনি - ২ চা চামচ (10 গ্রাম)",
    "ডিম - ২টি",
    "ভুট্টার খোসা - ৮টি বড় পাতা",
-   "মৌরি বীজ (অ্যানিস) - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "মৌরি বীজ (অ্যানিস) - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১/২ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -8069,7 +8353,11 @@
    "anise-seeds"
   ],
   "description": "Fresh corn dough, often enriched with cheese, wrapped in corn husks and steamed.",
-  "description_bn": "তাজা ভুট্টার ময়দা, প্রায়ই পনির মেশানো, ভুট্টার খোসায় মুড়ে ভাপে রান্না।"
+  "description_bn": "তাজা ভুট্টার ময়দা, প্রায়ই পনির মেশানো, ভুট্টার খোসায় মুড়ে ভাপে রান্না।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "anticuchos-bolivia",
@@ -8099,16 +8387,16 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "গরুর হৃৎপিণ্ড - 500 g",
-   "আলু - 300 g",
-   "চিনা বাদাম - 60 g",
-   "চিনাবাদামের সস - ৪ টেবিল চামচ (60 g)",
-   "রসুন - ২ চা চামচ (10 g)",
-   "জিরা - ১ চা চামচ (5 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g (ঐচ্ছিক)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "গরুর হৃৎপিণ্ড - 500 গ্রাম",
+   "আলু - 300 গ্রাম",
+   "চিনা বাদাম - 60 গ্রাম",
+   "চিনাবাদামের সস - ৪ টেবিল চামচ (60 গ্রাম)",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "জিরা - ১ চা চামচ (5 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম (ঐচ্ছিক)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
@@ -8184,7 +8472,11 @@
    "dhonepata"
   ],
   "description": "Grilled beef heart skewers served with potatoes and peanut sauce, a La Paz street-food tradition.",
-  "description_bn": "আলু ও বাদামের সসের সঙ্গে গ্রিল করা গরুর হৃদপিণ্ডের শিক, লা পাসের স্ট্রিট ফুড ঐতিহ্য।"
+  "description_bn": "আলু ও বাদামের সসের সঙ্গে গ্রিল করা গরুর হৃদপিণ্ডের শিক, লা পাসের স্ট্রিট ফুড ঐতিহ্য।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cunape",
@@ -8292,7 +8584,11 @@
    "caster-sugar"
   ],
   "description": "A soft cheese bread made from cassava starch, baked until puffed and golden. A beloved snack from the Santa Cruz region.",
-  "description_bn": "কাসাভা স্টার্চ দিয়ে তৈরি নরম পনিরের রুটি, ফুলে সোনালি করে বেক করা। সান্তা ক্রুজ অঞ্চলের প্রিয় স্ন্যাকস।"
+  "description_bn": "কাসাভা স্টার্চ দিয়ে তৈরি নরম পনিরের রুটি, ফুলে সোনালি করে বেক করা। সান্তা ক্রুজ অঞ্চলের প্রিয় স্ন্যাকস।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sonso-de-yuca",
@@ -8402,7 +8698,11 @@
    "dhonepata"
   ],
   "description": "A flatbread of grated cassava and cheese from Santa Cruz, grilled on a griddle and served with coffee or a fried egg. A classic of the Bolivian lowlands.",
-  "description_bn": "সান্তা ক্রুজের কুচানো কাসাভা ও পনিরের ফ্ল্যাটব্রেড, তাওয়ায় সেঁকে কফি বা ভাজা ডিমের সঙ্গে খাওয়া হয়। বলিভিয়ার নিম্নভূমির ক্লাসিক পদ।"
+  "description_bn": "সান্তা ক্রুজের কুচানো কাসাভা ও পনিরের ফ্ল্যাটব্রেড, তাওয়ায় সেঁকে কফি বা ভাজা ডিমের সঙ্গে খাওয়া হয়। বলিভিয়ার নিম্নভূমির ক্লাসিক পদ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chairo-paceno",
@@ -8521,7 +8821,11 @@
    "black-pepper"
   ],
   "description": "A thick La Paz soup of lamb, broad beans, corn and freeze-dried potato, cooked with herbs. A warming highland soup of the Bolivian Andes.",
-  "description_bn": "লা পাজের ঘন স্যুপ — ভেড়া, বড় শিম, ভুট্টা ও শুকনো আলু, ভেষজে রান্না করা। বলিভিয়ার আন্দিজের উষ্ণ উচ্চভূমির স্যুপ।"
+  "description_bn": "লা পাজের ঘন স্যুপ — ভেড়া, বড় শিম, ভুট্টা ও শুকনো আলু, ভেষজে রান্না করা। বলিভিয়ার আন্দিজের উষ্ণ উচ্চভূমির স্যুপ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "saice",
@@ -8639,7 +8943,11 @@
    "lime"
   ],
   "description": "A minced beef stew from Tarija, cooked with potato and vegetables and served with rice and salad. A traditional dish of southern Bolivia.",
-  "description_bn": "তারিহার কিমা মাংসের ঝোল, আলু ও সবজি দিয়ে রান্না করা, ভাত ও সালাদের সঙ্গে খাওয়া হয়। দক্ষিণ বলিভিয়ার ঐতিহ্যবাহী পদ।"
+  "description_bn": "তারিহার কিমা মাংসের ঝোল, আলু ও সবজি দিয়ে রান্না করা, ভাত ও সালাদের সঙ্গে খাওয়া হয়। দক্ষিণ বলিভিয়ার ঐতিহ্যবাহী পদ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tucumana",
@@ -8760,7 +9068,11 @@
    "kishmish"
   ],
   "description": "A fried empanada from La Paz with a juicy filling of chicken, potato, egg and olives, eaten at breakfast. A Bolivian street-food classic.",
-  "description_bn": "লা পাজের ভাজা এমপানাদা, ভেতরে মুরগি, আলু, ডিম ও জলপাইয়ের রসালো পুর, সকালে খাওয়া হয়। বলিভিয়ার স্ট্রিট ফুড ক্লাসিক।"
+  "description_bn": "লা পাজের ভাজা এমপানাদা, ভেতরে মুরগি, আলু, ডিম ও জলপাইয়ের রসালো পুর, সকালে খাওয়া হয়। বলিভিয়ার স্ট্রিট ফুড ক্লাসিক।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "plato-paceno",
@@ -8875,7 +9187,11 @@
    "lime"
   ],
   "description": "The traditional plate of La Paz: broad beans, potato, corn on the cob and fried cheese, served with a spicy sauce. A simple highland classic.",
-  "description_bn": "লা পাজের ঐতিহ্যবাহী প্লেট — বড় শিম, আলু, ভুট্টা ও ভাজা পনির, ঝাল সসের সঙ্গে। সরল উচ্চভূমির ক্লাসিক পদ।"
+  "description_bn": "লা পাজের ঐতিহ্যবাহী প্লেট — বড় শিম, আলু, ভুট্টা ও ভাজা পনির, ঝাল সসের সঙ্গে। সরল উচ্চভূমির ক্লাসিক পদ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "majadito",
@@ -8993,7 +9309,11 @@
    "dhonepata"
   ],
   "description": "A fried rice dish from Santa Cruz, cooked with beef, plantain and urucú, served with a fried egg and fried plantain. A classic of the Bolivian lowlands.",
-  "description_bn": "সান্তা ক্রুজের ভাজা ভাতের পদ, গরু, কলা ও উরুকু দিয়ে রান্না করা, ভাজা ডিম ও ভাজা কলার সঙ্গে পরিবেশন করা হয়। বলিভিয়ার নিম্নভূমির ক্লাসিক পদ।"
+  "description_bn": "সান্তা ক্রুজের ভাজা ভাতের পদ, গরু, কলা ও উরুকু দিয়ে রান্না করা, ভাজা ডিম ও ভাজা কলার সঙ্গে পরিবেশন করা হয়। বলিভিয়ার নিম্নভূমির ক্লাসিক পদ।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-mani",
@@ -9111,7 +9431,11 @@
    "black-pepper"
   ],
   "description": "A creamy peanut soup with chicken, potato and pasta, topped with fried potato straws. One of Bolivia's most beloved soups.",
-  "description_bn": "মুরগি, আলু ও পাস্তা দিয়ে ক্রিমযুক্ত চিনাবাদামের স্যুপ, উপরে ভাজা আলুর কুচি। বলিভিয়ার সবচেয়ে প্রিয় স্যুপগুলোর একটি।"
+  "description_bn": "মুরগি, আলু ও পাস্তা দিয়ে ক্রিমযুক্ত চিনাবাদামের স্যুপ, উপরে ভাজা আলুর কুচি। বলিভিয়ার সবচেয়ে প্রিয় স্যুপগুলোর একটি।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sajta-de-pollo",
@@ -9225,7 +9549,11 @@
    "bashmoti"
   ],
   "description": "Bolivian chicken stewed in a tomato and peanut sauce.",
-  "description_bn": "টমেটো ও বাদামের সসে রান্না করা বলিভিয়ান মুরগি।"
+  "description_bn": "টমেটো ও বাদামের সসে রান্না করা বলিভিয়ান মুরগি।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pique-macho",
@@ -9260,7 +9588,7 @@
    "পেঁয়াজ 2 টি মাঝারি",
    "কাঁচা মরিচ 2, কুচি করা",
    "হট সস 2 টেবিল চামচ",
-   "ডিম 4 টি বড় eগ্রামগ্রামs",
+   "ডিম 4 টি বড়",
    "লবণ ১ চা চামচ",
    "রান্নার তেল ৩ টেবিল চামচ",
    "মুরগি 500 গ্রাম (ঐচ্ছিক)",
@@ -9338,7 +9666,11 @@
    "capsicum"
   ],
   "description": "A hearty Cochabamba platter of beef with fries, tomato, onion, egg and chilli — halal version, no pork sausage.",
-  "description_bn": "কোচাবাম্বার ভরপুর প্লেট — গরুর মাংস, ভাজা আলু, টমেটো, পেঁয়াজ, ডিম ও মরিচ — হালাল সংস্করণ, শুয়োরের সসেজ নেই।"
+  "description_bn": "কোচাবাম্বার ভরপুর প্লেট — গরুর মাংস, ভাজা আলু, টমেটো, পেঁয়াজ, ডিম ও মরিচ — হালাল সংস্করণ, শুয়োরের সসেজ নেই।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolivia-silpancho",
@@ -9452,10 +9784,12 @@
    "black-pepper",
    "capsicum"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Bolivian Silpancho is a Meat & Chicken dish from Bolivia.",
+  "description_bn": "বলিভিয়া সিলপানচো রেসিপি — Bolivia এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Bolivia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9582,10 +9916,12 @@
    "paprika",
    "jira"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Bolivian Salteñas is a Snacks & Street Food dish from Bolivia.",
+  "description_bn": "বলিভিয়া সালতেনিয়াস রেসিপি — Bolivia এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Bolivia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9697,10 +10033,12 @@
   "optional": [
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Bolivian Cheesy Rice is a Rice & Biryani dish from Bolivia.",
+  "description_bn": "বলিভিয়ান চিজি রাইস রেসিপি — Bolivia এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Bolivia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9802,10 +10140,12 @@
    "vegetable-oil"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Bolivian Marraqueta is a Bread & Roti dish from Bolivia.",
+  "description_bn": "বলিভিয়ান মারাকেতা রেসিপি — Bolivia এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Bolivia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9932,10 +10272,12 @@
    "murgi-stock",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Bolivian Arroz con Pollo is a Rice & Biryani dish from Bolivia.",
+  "description_bn": "বলিভিয়ান আরোজ কন পোয়ো রেসিপি — Bolivia এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Bolivia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10050,10 +10392,12 @@
    "black-pepper",
    "alu"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Bolivian Chicken Anticuchos is a BBQ & Grill dish from Bolivia.",
+  "description_bn": "বলিভিয়ান চিকেন আন্তিকুচোস রেসিপি — Bolivia এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Bolivia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10171,10 +10515,12 @@
    "murgi-stock",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Bolivian Picante de Pollo is a Curry dish from Bolivia.",
+  "description_bn": "বলিভিয়ান পিকান্তে দে পোয়ো রেসিপি — Bolivia এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Bolivia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10295,10 +10641,12 @@
    "black-pepper",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Bolivian Chairo Soup is a Soup dish from Bolivia.",
+  "description_bn": "বলিভিয়ান চাইরো স্যুপ রেসিপি — Bolivia এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Bolivia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10419,10 +10767,12 @@
    "jira",
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Bolivian Tucumanas is a Snacks & Street Food dish from Bolivia.",
+  "description_bn": "বলিভিয়ান টুকুমানাস রেসিপি — Bolivia এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Bolivia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10534,10 +10884,12 @@
   "optional": [
    "red-onion"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Bolivian Grilled Trout is a BBQ & Grill dish from Bolivia.",
+  "description_bn": "বলিভিয়ান গ্রিলড ট্রাউট রেসিপি — Bolivia এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Bolivia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10661,10 +11013,12 @@
    "mustard",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Bolivian Pique Macho is a Meat & Chicken dish from Bolivia.",
+  "description_bn": "বলিভিয়ান পিকে মাচো রেসিপি — Bolivia এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Bolivia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10769,10 +11123,12 @@
    "moida"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Bolivian Marraqueta is a Bread & Roti dish from Bolivia.",
+  "description_bn": "বলিভিয়ান মারাকেতা রেসিপি — Bolivia এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Bolivia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10887,12 +11243,14 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Bolivian Anticuchos is a BBQ & Grill dish from Bolivia.",
+  "description_bn": "বলিভিয়ার আন্তিকুচোস রেসিপি — Bolivia এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [
    "Metal skewers, for grilling"
   ],
-  "cuisines": [],
+  "cuisines": [
+   "Bolivia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11007,10 +11365,12 @@
    "lobon-chikon",
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Bolivian Api con Pastel is a Breakfast dish from Bolivia.",
+  "description_bn": "বলিভিয়ান আপি কন পাস্তেল রেসিপি — Bolivia এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Bolivia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11125,10 +11485,12 @@
    "modhu",
    "daruchini"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Bolivian Tawa Tawa is a Desserts & Sweets dish from Bolivia.",
+  "description_bn": "বলিভিয়ান তাওয়া তাওয়া রেসিপি — Bolivia এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Bolivia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11249,10 +11611,12 @@
    "green-peas",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Bolivian Chicken Curry is a Curry dish from Bolivia.",
+  "description_bn": "বলিভিয়ান চিকেন কারি রেসিপি — Bolivia এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Bolivia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11370,10 +11734,12 @@
    "jira",
    "shortcrust-pastry"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Bolivian Chicken Saltena is a Snacks & Street Food dish from Bolivia.",
+  "description_bn": "বলিভীয় চিকেন সালতেনিয়া রেসিপি — Bolivia এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Bolivia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11481,10 +11847,12 @@
    "milk"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Bolivian Humintas is a Vegetarian dish from Bolivia.",
+  "description_bn": "বলিভীয় হুমিন্তাস রেসিপি — Bolivia এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Bolivia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11560,30 +11928,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 4016,
-   "protein": 132,
-   "carbs": 480,
-   "fat": 180,
-   "fiber_g": 29.5,
-   "sugar_g": 26.0,
-   "sodium_mg": 572,
-   "saturated_fat_g": 38.5,
-   "vitamin_a_mcg": 380.1,
-   "vitamin_c_mg": 60.6,
-   "vitamin_d_mcg": 4.5,
-   "vitamin_e_mg": 12.2,
-   "vitamin_k_mcg": 193.4,
-   "vitamin_b1_mg": 1.2,
-   "vitamin_b6_mg": 3.6,
-   "vitamin_b12_mcg": 26.6,
-   "folate_mcg": 228.5,
-   "iron_mg": 28.4,
-   "calcium_mg": 606.4,
-   "potassium_mg": 4119.3,
-   "magnesium_mg": 469.3,
-   "zinc_mg": 34.8
+   "kcal": 3768.5,
+   "protein": 134.5,
+   "carbs": 494.6,
+   "fat": 141.7,
+   "fiber_g": 27.6,
+   "sugar_g": 24.2,
+   "sodium_mg": 534,
+   "saturated_fat_g": 34.7,
+   "vitamin_a_mcg": 355.3,
+   "vitamin_c_mg": 56.6,
+   "vitamin_d_mcg": 4.2,
+   "vitamin_e_mg": 11.4,
+   "vitamin_k_mcg": 180.7,
+   "vitamin_b1_mg": 1.1,
+   "vitamin_b6_mg": 3.4,
+   "vitamin_b12_mcg": 24.9,
+   "folate_mcg": 213.6,
+   "iron_mg": 26.6,
+   "calcium_mg": 566.7,
+   "potassium_mg": 3849.5,
+   "magnesium_mg": 438.6,
+   "zinc_mg": 32.5
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "white-rice-long-grain",
@@ -11599,10 +11967,12 @@
    "dim",
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Bolivian Majadito is a Rice & Biryani dish from Bolivia.",
+  "description_bn": "বলিভিয়ান মাহাদিতো রেসিপি — Bolivia এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Bolivia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11714,10 +12084,12 @@
   "optional": [
    "paprika"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Bolivian Salteñas is a Snacks & Street Food dish from Bolivia.",
+  "description_bn": "বলিভিয়ান সালতেনিয়াস রেসিপি — Bolivia এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Bolivia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11833,10 +12205,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Bolivian Sajta de Pollo is a Curry dish from Bolivia.",
+  "description_bn": "বলিভিয়ান সাহতা দে পোলো রেসিপি — Bolivia এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Bolivia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11912,30 +12286,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 4696,
-   "protein": 416,
-   "carbs": 212,
-   "fat": 224,
-   "fiber_g": 32.1,
-   "sugar_g": 23.0,
-   "sodium_mg": 2654,
-   "saturated_fat_g": 89.7,
-   "vitamin_a_mcg": 342.4,
-   "vitamin_c_mg": 78.2,
-   "vitamin_d_mcg": 7.3,
-   "vitamin_e_mg": 8.7,
-   "vitamin_k_mcg": 326.4,
-   "vitamin_b1_mg": 2.7,
-   "vitamin_b6_mg": 6.9,
-   "vitamin_b12_mcg": 87.3,
-   "folate_mcg": 479.4,
-   "iron_mg": 52.6,
-   "calcium_mg": 685.4,
-   "potassium_mg": 7576.1,
-   "magnesium_mg": 666.5,
-   "zinc_mg": 92.0
+   "kcal": 4439.8,
+   "protein": 381.9,
+   "carbs": 245.6,
+   "fat": 202.0,
+   "fiber_g": 30.3,
+   "sugar_g": 21.7,
+   "sodium_mg": 2509,
+   "saturated_fat_g": 80.5,
+   "vitamin_a_mcg": 323.8,
+   "vitamin_c_mg": 74.0,
+   "vitamin_d_mcg": 6.9,
+   "vitamin_e_mg": 8.2,
+   "vitamin_k_mcg": 308.6,
+   "vitamin_b1_mg": 2.5,
+   "vitamin_b6_mg": 6.5,
+   "vitamin_b12_mcg": 82.5,
+   "folate_mcg": 453.2,
+   "iron_mg": 49.7,
+   "calcium_mg": 648.0,
+   "potassium_mg": 7162.7,
+   "magnesium_mg": 630.2,
+   "zinc_mg": 87.0
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "spaghetti",
@@ -11952,10 +12326,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Bolivian Aji de Fideo is a Noodles & Pasta dish from Bolivia.",
+  "description_bn": "বলিভিয়ান আহি দে ফিদেও রেসিপি — Bolivia এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Bolivia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -12068,7 +12444,11 @@
    "capsicum"
   ],
   "description": "Bolivian plate of rice, potato, thin beef and a fried egg on top.",
-  "description_bn": "বলিভিয়ার প্লেট — ভাত, আলু, পাতলা গরুর মাংস ও উপরে ভাজা ডিম।"
+  "description_bn": "বলিভিয়ার প্লেট — ভাত, আলু, পাতলা গরুর মাংস ও উপরে ভাজা ডিম।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "saltenas",
@@ -12184,7 +12564,11 @@
    "tomato"
   ],
   "description": "Bolivia's juicy baked empanadas with chicken, potato and peas.",
-  "description_bn": "বলিভিয়ার রসালো বেক করা এমপানাডা মুরগি, আলু ও মটরশুঁটি দিয়ে।"
+  "description_bn": "বলিভিয়ার রসালো বেক করা এমপানাডা মুরগি, আলু ও মটরশুঁটি দিয়ে।",
+  "cuisines": [
+   "Bolivia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolivian-chickpea-soup",
@@ -12224,10 +12608,10 @@
    "পাপরিকা"
   ],
   "steps_en": [
-   "Wash and prepare Chhola, Onion, Tomato and Celery — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chickpeas, Onion, Tomato and Celery — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and Black Pepper and stir until fragrant.",
-   "Add Chhola, Tomato and Celery and stir to mix everything together.",
+   "Add Chickpeas, Tomato and Celery and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Lime, Capsicum and Paprika near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -12246,7 +12630,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 699.3,
    "protein": 35.1,
@@ -12290,7 +12674,10 @@
   "description": "Bright chickpea soup with tomato, celery and herbs.",
   "description_bn": "টমেটো, সেলারি ও ভেষজ দিয়ে তৈরি উজ্জ্বল ছোলার ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-barley-soup",
@@ -12330,7 +12717,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Barley, Onion, Carrot, Celery and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion, Carrot, Celery and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
    "Add Barley, Carrot, Celery, Tomato and Cream and stir to mix everything together.",
@@ -12340,7 +12727,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "যব, পেঁয়াজ, গাজর, সেলারি ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ, গাজর, সেলারি ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "যব, গাজর, সেলারি, টমেটো ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12352,7 +12739,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1027.7,
    "protein": 31.6,
@@ -12396,7 +12783,10 @@
   "description": "Rustic barley soup with carrot, celery and herbs.",
   "description_bn": "গাজর, সেলারি ও ভেষজ দিয়ে তৈরি গ্রামীণ যবের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-cabbage-soup",
@@ -12458,7 +12848,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 217.7,
    "protein": 8.3,
@@ -12502,7 +12892,10 @@
   "description": "Light cabbage soup with tomato, celery and herbs.",
   "description_bn": "টমেটো, সেলারি ও ভেষজ দিয়ে তৈরি হালকা বাঁধাকপির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-carrot-soup",
@@ -12564,7 +12957,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 435.7,
    "protein": 9.4,
@@ -12608,7 +13001,10 @@
   "description": "Velvety carrot soup with potato, cream and herbs.",
   "description_bn": "আলু, ক্রিম ও ভেষজ দিয়ে তৈরি মসৃণ গাজরের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-cauliflower-soup",
@@ -12670,7 +13066,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 432.2,
    "protein": 11.4,
@@ -12714,7 +13110,10 @@
   "description": "Creamy cauliflower soup with potato and fresh herbs.",
   "description_bn": "আলু ও তাজা ভেষজ দিয়ে তৈরি ক্রিমযুক্ত ফুলকপির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-potato-soup",
@@ -12776,7 +13175,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 435.7,
    "protein": 9.4,
@@ -12820,7 +13219,10 @@
   "description": "Simple hearty potato soup with carrot, celery and herbs.",
   "description_bn": "গাজর, সেলারি ও ভেষজ দিয়ে তৈরি সরল সমৃদ্ধ আলুর ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-pea-soup",
@@ -12882,7 +13284,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 516.2,
    "protein": 16.6,
@@ -12926,7 +13328,10 @@
   "description": "Bright pea soup with potato, celery and fresh herbs.",
   "description_bn": "আলু, সেলারি ও তাজা ভেষজ দিয়ে তৈরি উজ্জ্বল মটরশুঁটির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-bean-salad",
@@ -12964,8 +13369,8 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash Rajma, Onion, Tomato and Lime and cut into even pieces.",
-   "Put Rajma, Tomato and Lime in a large bowl.",
+   "Wash Kidney Beans, Onion, Tomato and Lime and cut into even pieces.",
+   "Put Kidney Beans, Tomato and Lime in a large bowl.",
    "Drizzle over Olive Oil and Lime and toss gently.",
    "Sprinkle over Coriander Leaves and toss once more.",
    "Add Black Pepper, Capsicum and Garlic and mix once more.",
@@ -12984,7 +13389,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 801.5,
    "protein": 40.2,
@@ -13027,7 +13432,10 @@
   "description": "Fresh bean salad with tomato, onion and lime.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে তৈরি তাজা শিমের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-lentil-salad",
@@ -13085,7 +13493,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 818.7,
    "protein": 41.3,
@@ -13128,7 +13536,10 @@
   "description": "Bright lentil salad with tomato, onion and lime.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে তৈরি উজ্জ্বল মসুরের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-beet-salad",
@@ -13166,7 +13577,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash Beetroot, Walnut, Onion and Lime and cut into even pieces.",
+   "Wash Beetroot, Onion and Lime and cut into even pieces.",
    "Put Beetroot, Walnut and Lime in a large bowl.",
    "Drizzle over Olive Oil and Lime and toss gently.",
    "Sprinkle over Coriander Leaves and toss once more.",
@@ -13175,7 +13586,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "বিটরুট, আখরোট, পেঁয়াজ ও কাগজি লেবু ধুয়ে সমান টুকরো করে কাটুন।",
+   "বিটরুট, পেঁয়াজ ও কাগজি লেবু ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে বিটরুট, আখরোট ও কাগজি লেবু রাখুন।",
    "উপরে জলপাই তেল ও কাগজি লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে ধনেপাতা ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -13186,7 +13597,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 533.4,
    "protein": 10.5,
@@ -13229,7 +13640,10 @@
   "description": "Earthy beet salad with walnuts, onion and lime.",
   "description_bn": "আখরোট, পেঁয়াজ ও লেবু দিয়ে তৈরি মাটির স্বাদের বিটের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-beef-curry",
@@ -13293,7 +13707,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 669.2,
    "protein": 58.5,
@@ -13338,7 +13752,10 @@
   "description": "Beef curry simmered with onion, tomato and ginger.",
   "description_bn": "পেঁয়াজ, টমেটো ও আদা দিয়ে রান্না গরুর মাংসের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-lamb-curry",
@@ -13402,7 +13819,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 655.2,
    "protein": 44.1,
@@ -13447,7 +13864,10 @@
   "description": "Lamb curry simmered with onion, tomato and ginger.",
   "description_bn": "পেঁয়াজ, টমেটো ও আদা দিয়ে রান্না ভেড়ার মাংসের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-fish-curry",
@@ -13511,7 +13931,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 427.2,
    "protein": 58.5,
@@ -13556,7 +13976,10 @@
   "description": "Fish curry simmered with onion, tomato and ginger.",
   "description_bn": "পেঁয়াজ, টমেটো ও আদা দিয়ে রান্না মাছের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-shrimp-curry",
@@ -13620,7 +14043,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 317.7,
    "protein": 42.5,
@@ -13665,7 +14088,10 @@
   "description": "Shrimp curry simmered with onion, tomato and ginger.",
   "description_bn": "পেঁয়াজ, টমেটো ও আদা দিয়ে রান্না চিংড়ির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-vegetable-curry",
@@ -13729,7 +14155,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 306.9,
    "protein": 9.5,
@@ -13774,7 +14200,10 @@
   "description": "Vegetable curry with potato, carrot and sweet pepper.",
   "description_bn": "আলু, গাজর ও মিষ্টি মরিচ দিয়ে সবজির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-eggplant-curry",
@@ -13816,11 +14245,11 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Turmeric, Cumin and Coriander Leaves and stir until fragrant.",
-   "Add Eggplant (Brinjal) and Tomato and stir to mix everything together.",
-   "Cover and cook on low heat until the Eggplant (Brinjal) is tender and the flavours have come together.",
+   "Add Eggplant and Tomato and stir to mix everything together.",
+   "Cover and cook on low heat until the Eggplant is tender and the flavours have come together.",
    "Stir in Capsicum, Lemon and Black Pepper near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
@@ -13838,7 +14267,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 206.7,
    "protein": 8.0,
@@ -13883,7 +14312,10 @@
   "description": "Eggplant curry simmered with onion, tomato and ginger.",
   "description_bn": "পেঁয়াজ, টমেটো ও আদা দিয়ে রান্না বেগুনের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-mushroom-curry",
@@ -13947,7 +14379,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 202.2,
    "protein": 11.2,
@@ -13992,7 +14424,10 @@
   "description": "Mushroom curry simmered with onion, tomato and ginger.",
   "description_bn": "পেঁয়াজ, টমেটো ও আদা দিয়ে রান্না মাশরুমের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-potato-curry",
@@ -14056,7 +14491,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 284.7,
    "protein": 9.5,
@@ -14101,7 +14536,10 @@
   "description": "Potato curry simmered with onion, tomato and ginger.",
   "description_bn": "পেঁয়াজ, টমেটো ও আদা দিয়ে রান্না আলুর ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-mango-chicken",
@@ -14163,7 +14601,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 540.4,
    "protein": 67.7,
@@ -14207,7 +14645,10 @@
   "description": "Chicken simmered with ripe mango, pepper and ginger.",
   "description_bn": "পাকা আম, মরিচ ও আদা দিয়ে রান্না মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-pineapple-chicken",
@@ -14269,7 +14710,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 500.4,
    "protein": 67.0,
@@ -14313,7 +14754,10 @@
   "description": "Chicken cooked with sweet pineapple, pepper and ginger.",
   "description_bn": "মিষ্টি আনারস, মরিচ ও আদা দিয়ে রান্না মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-chicken-empanadas",
@@ -14353,9 +14797,9 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Measure out Chicken, Moida (Refined Flour), Onion, Egg and Capsicum so everything is ready before you start.",
+   "Measure out Chicken, Refined Flour, Onion, Egg and Capsicum so everything is ready before you start.",
    "Melt Olive Oil and stir in Black Pepper and Cumin until fragrant, then mix into the bowl.",
-   "Mix Chicken, Moida (Refined Flour), Egg and Capsicum together in a large bowl until well combined.",
+   "Mix Chicken, Refined Flour, Egg and Capsicum together in a large bowl until well combined.",
    "Fold in Tomato and Coriander Leaves.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -14373,7 +14817,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1503.9,
    "protein": 100.3,
@@ -14417,7 +14861,10 @@
   "description": "Golden empanadas filled with chicken, onion and egg.",
   "description_bn": "মুরগি, পেঁয়াজ ও ডিম দিয়ে ভরা সোনালি এমপানাদা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-beef-empanadas",
@@ -14457,9 +14904,9 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Measure out Beef Mince (Keema), Moida (Refined Flour), Onion, Egg and Capsicum so everything is ready before you start.",
+   "Measure out Beef Mince, Refined Flour, Onion, Egg and Capsicum so everything is ready before you start.",
    "Melt Olive Oil and stir in Black Pepper and Cumin until fragrant, then mix into the bowl.",
-   "Mix Beef Mince (Keema), Moida (Refined Flour), Egg and Capsicum together in a large bowl until well combined.",
+   "Mix Beef Mince, Refined Flour, Egg and Capsicum together in a large bowl until well combined.",
    "Fold in Tomato and Coriander Leaves.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -14477,7 +14924,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1496.4,
    "protein": 66.2,
@@ -14521,7 +14968,10 @@
   "description": "Golden empanadas filled with spiced minced beef.",
   "description_bn": "মসলাদার কিমার গরুর মাংস দিয়ে ভরা সোনালি এমপানাদা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-quinoa-salad",
@@ -14561,7 +15011,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash Quinoa, Tomato, Onion, Cucumber and Lemon and cut into even pieces.",
+   "Wash Tomato, Onion, Cucumber and Lemon and cut into even pieces.",
    "Put Quinoa, Tomato, Cucumber and Lemon in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Sprinkle over Black Pepper and Coriander Leaves and toss once more.",
@@ -14570,7 +15020,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "কুইনোয়া, টমেটো, পেঁয়াজ, শসা ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
+   "টমেটো, পেঁয়াজ, শসা ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে কুইনোয়া, টমেটো, শসা ও লেবু রাখুন।",
    "উপরে জলপাই তেল ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে গোলমরিচ ও ধনেপাতা ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -14581,7 +15031,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 864.7,
    "protein": 26.8,
@@ -14625,7 +15075,10 @@
   "description": "Quinoa salad with tomato, cucumber and lemon.",
   "description_bn": "টমেটো, শসা ও লেবু দিয়ে তৈরি কুইনোয়ার সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-potato-cheese-soup",
@@ -14687,7 +15140,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 663.4,
    "protein": 31.5,
@@ -14731,7 +15184,10 @@
   "description": "Creamy potato and cheese soup with onion and garlic.",
   "description_bn": "পেঁয়াজ ও রসুন দিয়ে তৈরি নরম আলু ও পনিরের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-corn-pie",
@@ -14771,9 +15227,9 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Measure out Corn, Moida (Refined Flour), Egg and Onion so everything is ready before you start.",
+   "Measure out Corn, Refined Flour, Egg and Onion so everything is ready before you start.",
    "Melt Mozzarella and Cream and stir in Black Pepper and Paprika until fragrant, then mix into the bowl.",
-   "Mix Corn, Moida (Refined Flour), Egg and Cream together in a large bowl until well combined.",
+   "Mix Corn, Refined Flour, Egg and Cream together in a large bowl until well combined.",
    "Fold in Capsicum and Parsley.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -14791,7 +15247,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1588.7,
    "protein": 66.0,
@@ -14835,7 +15291,10 @@
   "description": "Golden corn pie with cheese, cream and paprika.",
   "description_bn": "পনির, ক্রিম ও প্যাপরিকা দিয়ে তৈরি সোনালি ভুট্টার পাই।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-avocado-salad",
@@ -14895,7 +15354,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 552.7,
    "protein": 8.7,
@@ -14939,7 +15398,10 @@
   "description": "Fresh avocado salad with tomato, onion and lemon.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে তৈরি তাজা অ্যাভোকাডোর সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-banana-bread",
@@ -14979,7 +15441,7 @@
    "নারকেল"
   ],
   "steps_en": [
-   "Mix Banana, Moida (Refined Flour), Sugar, Egg, Baking Powder, Vanilla Bean and Walnut and knead into a soft dough.",
+   "Mix Banana, Refined Flour, Sugar, Egg, Baking Powder, Vanilla Bean and Walnut and knead into a soft dough.",
    "Rest the dough for a few minutes.",
    "Heat Butter in a pan over medium heat.",
    "Roll out portions of the dough and cook each one in the pan until golden spots appear on both sides.",
@@ -14999,7 +15461,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1700.0,
    "protein": 43.2,
@@ -15043,7 +15505,10 @@
   "description": "Soft banana bread with walnut and vanilla.",
   "description_bn": "আখরোট ও ভ্যানিলা দিয়ে তৈরি নরম কলার রুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-chocolate-brownies",
@@ -15083,9 +15548,9 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Measure out Dark Chocolate, Moida (Refined Flour), Sugar, Egg, Cocoa Powder, Vanilla Bean and Walnut so everything is ready before you start.",
+   "Measure out Dark Chocolate, Refined Flour, Sugar, Egg, Cocoa Powder, Vanilla Bean and Walnut so everything is ready before you start.",
    "Melt Butter and Cream and mix into the bowl.",
-   "Mix Dark Chocolate, Moida (Refined Flour), Sugar, Egg, Cocoa Powder, Vanilla Bean, Walnut and Cream together in a large bowl until well combined.",
+   "Mix Dark Chocolate, Refined Flour, Sugar, Egg, Cocoa Powder, Vanilla Bean, Walnut and Cream together in a large bowl until well combined.",
    "Fold in Lemon and Cream.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -15103,7 +15568,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1517.7,
    "protein": 42.0,
@@ -15147,7 +15612,10 @@
   "description": "Rich chocolate brownies with walnut.",
   "description_bn": "আখরোট দিয়ে তৈরি সমৃদ্ধ চকলেটের ব্রাউনি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-lamb-soup",
@@ -15209,7 +15677,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 767.2,
    "protein": 46.5,
@@ -15253,7 +15721,10 @@
   "description": "Hearty lamb soup with potato, carrot and tomato.",
   "description_bn": "আলু, গাজর ও টমেটো দিয়ে তৈরি পুষ্টিকর খাসির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "bolivian-chicken-rice",
@@ -15315,7 +15786,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1188.3,
    "protein": 81.5,
@@ -15359,7 +15830,10 @@
   "description": "Chicken and rice cooked with pepper, tomato and herbs.",
   "description_bn": "ক্যাপসিকাম, টমেটো ও ভেষজ দিয়ে একসঙ্গে রান্না করা মুরগি ও ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "mondongo-chuquisaqueno-bolivia",
@@ -15397,10 +15871,10 @@
    "লাল মরিচ গুঁড়া"
   ],
   "steps_en": [
-   "Wash and prepare Beef Tripe (Bot), Potato, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Tripe, Potato, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and Green Chilli and stir until fragrant.",
-   "Add Beef Tripe (Bot), Potato, Tomato and Capsicum and stir to mix everything together.",
+   "Add Beef Tripe, Potato, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Red Chilli Powder near the end so it stays fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -15419,7 +15893,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 357.8,
    "protein": 25.8,
@@ -15462,7 +15936,10 @@
   "description": "Beef tripe stew with potato, peppers and herbs from Chuquisaca.",
   "description_bn": "চুকিসাকার আলু, ক্যাপসিকাম ও ভেষজসহ গরুর ভুঁড়ির স্ট্যু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "aji-de-lentejas-bolivia",
@@ -15520,7 +15997,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 754.3,
    "protein": 44.4,
@@ -15562,7 +16039,10 @@
   "description": "Spicy lentil stew with potato, tomato and chillies.",
   "description_bn": "আলু, টমেটো ও মরিচসহ ঝাল মসুরের তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "aji-de-arvejas-bolivia",
@@ -15620,7 +16100,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 347.8,
    "protein": 15.6,
@@ -15662,7 +16142,10 @@
   "description": "Spicy pea stew with potato, tomato and chillies.",
   "description_bn": "আলু, টমেটো ও মরিচসহ ঝাল মটরশুঁটির তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "picante-mixto-bolivia",
@@ -15722,7 +16205,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 673.5,
    "protein": 70.5,
@@ -15765,7 +16248,10 @@
   "description": "Mixed chicken and beef stew with potato, peppers and chillies.",
   "description_bn": "আলু, ক্যাপসিকাম ও মরিচসহ মুরগি ও গরুর মাংসের মিশ্র ঝাল স্ট্যু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "karapecho-bolivia",
@@ -15823,7 +16309,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 444.5,
    "protein": 27.9,
@@ -15865,7 +16351,10 @@
   "description": "Dried beef with corn and potato from Tarija.",
   "description_bn": "তারিহার ভুট্টা ও আলুসহ শুকনো গরুর মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "trucha-frita-bolivia",
@@ -15899,17 +16388,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Trout, Moida (Refined Flour), Lime and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Trout, Lime and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Trout, Moida (Refined Flour), Lime and Tomato and stir to mix everything together.",
+   "Add Trout, Refined Flour, Lime and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum near the end so it stays fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ট্রাউট মাছ, ময়দা, কাগজি লেবু ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ট্রাউট মাছ, কাগজি লেবু ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ট্রাউট মাছ, ময়দা, কাগজি লেবু ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15921,7 +16410,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1048.9,
    "protein": 65.0,
@@ -15962,7 +16451,10 @@
   "description": "Lake Titicaca trout fried crisp with lime and garlic.",
   "description_bn": "লেবু ও রসুন দিয়ে মুচমুচে ভাজা টিটিকাকা হ্রদের ট্রাউট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "pejerrey-frito-bolivia",
@@ -15996,17 +16488,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Lime, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lime, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Moida (Refined Flour), Lime, Tomato and Capsicum and stir to mix everything together.",
+   "Add Refined Flour, Lime, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves near the end so it stays fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, কাগজি লেবু, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাগজি লেবু, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, কাগজি লেবু, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16018,7 +16510,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 813.2,
    "protein": 24.3,
@@ -16059,7 +16551,10 @@
   "description": "Lake Titicaca pejerrey fried crisp with lime and garlic.",
   "description_bn": "লেবু ও রসুন দিয়ে মুচমুচে ভাজা টিটিকাকা হ্রদের পেহেরেই মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "carbonada-boliviana",
@@ -16119,7 +16614,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 815.4,
    "protein": 48.9,
@@ -16162,7 +16657,10 @@
   "description": "Beef stew with potato, corn, sweet potato and peach.",
   "description_bn": "আলু, ভুট্টা, মিষ্টি আলু ও পীচসহ গরুর মাংসের স্ট্যু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "pesque-quinua-bolivia",
@@ -16194,7 +16692,7 @@
    "সবুজ মটর"
   ],
   "steps_en": [
-   "Wash and prepare Quinoa and Chuño — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chuño — cut them into even pieces so they cook at the same speed.",
    "Heat Milk, Cheddar Cheese and Butter in a large pot over medium heat.",
    "Add Quinoa, Chuño and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -16203,7 +16701,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কুইনোয়া ও চুনো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চুনো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ, চেডার পনির ও মাখন গরম করুন।",
    "কুইনোয়া, চুনো ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -16214,7 +16712,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1599.0,
    "protein": 63.8,
@@ -16254,7 +16752,10 @@
   "description": "Quinoa cooked in milk with cheese and butter, served with chuño.",
   "description_bn": "পনির ও মাখন দিয়ে দুধে রান্না করা কিনুয়া, চুনিওসহ পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "api-blanco-bolivia",
@@ -16284,7 +16785,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Corn, Sugar and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Corn and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Cinnamon and Cloves and stir until fragrant.",
    "Add Corn, Sugar and Lemon and stir to mix everything together.",
@@ -16293,7 +16794,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টা, চিনি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভুট্টা ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "দারুচিনি ও লবঙ্গ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভুট্টা, চিনি ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16304,7 +16805,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 207.6,
    "protein": 5.8,
@@ -16342,7 +16843,10 @@
   "description": "Warm white corn drink with cinnamon, clove and lemon.",
   "description_bn": "দারুচিনি, লবঙ্গ ও লেবুসহ গরম সাদা ভুট্টার পানীয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "chanka-de-pollo-bolivia",
@@ -16400,7 +16904,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 666.7,
    "protein": 73.0,
@@ -16442,7 +16946,10 @@
   "description": "Hearty chicken soup with corn and potatoes from Cochabamba.",
   "description_bn": "কোচাবাম্বার ভুট্টা ও আলু দেওয়া মুরগির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "sopa-de-chuno-bolivia",
@@ -16500,7 +17007,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1048.7,
    "protein": 66.3,
@@ -16542,7 +17049,10 @@
   "description": "Soup of freeze dried potatoes with beef and vegetables, an Andean classic.",
   "description_bn": "গরুর মাংস ও সবজি দিয়ে রান্না করা শুকনো আলুর স্যুপ, আন্দিজের ক্লাসিক পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "sopa-de-habas-bolivia",
@@ -16600,7 +17110,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 682.7,
    "protein": 39.8,
@@ -16642,7 +17152,10 @@
   "description": "Creamy broad bean soup with potato and fresh cheese.",
   "description_bn": "আলু ও তাজা পনির দেওয়া ক্রিমি ব্রড বিনের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "picante-de-conejo-bolivia",
@@ -16700,7 +17213,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 660.2,
    "protein": 54.2,
@@ -16742,7 +17255,10 @@
   "description": "Rabbit in a spicy yellow chilli sauce served with potatoes.",
   "description_bn": "হলুদ মরিচের ঝাল সসে রান্না করা খরগোশ, আলুর সঙ্গে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "aji-de-pollo-bolivia",
@@ -16778,17 +17294,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Peanuts (China Badam), Potato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Potato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Aji Amarillo and stir until fragrant.",
-   "Add Chicken, Peanuts (China Badam) and Potato and stir to mix everything together.",
+   "Add Chicken, Peanuts and Potato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tomato and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, চিনা বাদাম, আলু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, আলু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর আহি আমারিলো দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, চিনা বাদাম ও আলু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16800,7 +17316,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 692.8,
    "protein": 75.7,
@@ -16842,7 +17358,10 @@
   "description": "Chicken in a spicy yellow chilli and peanut sauce with potatoes.",
   "description_bn": "হলুদ মরিচ ও বাদামের ঝাল সসে রান্না করা মুরগি, আলুর সঙ্গে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "aji-de-queso-bolivia",
@@ -16900,7 +17419,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 613.2,
    "protein": 32.7,
@@ -16942,7 +17461,10 @@
   "description": "Fresh cheese in a spicy yellow chilli sauce with potatoes.",
   "description_bn": "হলুদ মরিচের ঝাল সসে রান্না করা তাজা পনির, আলুর সঙ্গে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "caldo-de-yuca-bolivia",
@@ -17000,7 +17522,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 834.2,
    "protein": 57.5,
@@ -17042,7 +17564,10 @@
   "description": "Hearty cassava and beef soup from the Bolivian lowlands.",
   "description_bn": "বলিভিয়ার নিম্নভূমির কাসাভা ও গরুর মাংসের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "caldo-de-platano-bolivia",
@@ -17100,7 +17625,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 607.2,
    "protein": 67.3,
@@ -17142,7 +17667,10 @@
   "description": "Chicken soup with ripe plantain from the Bolivian lowlands.",
   "description_bn": "বলিভিয়ার নিম্নভূমির পাকা কলা দেওয়া মুরগির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "caldo-de-camaron-bolivia",
@@ -17178,10 +17706,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Tomato, Onion and Potato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Tomato, Onion and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Shrimp (Prawns), Tomato and Potato and stir to mix everything together.",
+   "Add Shrimp, Tomato and Potato and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -17200,7 +17728,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 337.2,
    "protein": 36.6,
@@ -17242,7 +17770,10 @@
   "description": "Shrimp soup with tomato and potato from the Bolivian lowlands.",
   "description_bn": "বলিভিয়ার নিম্নভূমির টমেটো ও আলু দেওয়া চিংড়ির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  },
  {
   "id": "sopa-de-acelga-bolivia",
@@ -17300,7 +17831,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 569.7,
    "protein": 29.6,
@@ -17342,6 +17873,9 @@
   "description": "Leafy chard soup with potato and fresh cheese.",
   "description_bn": "আলু ও তাজা পনির দেওয়া পাতাযুক্ত চার্ডের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Bolivia"
+  ]
  }
 ]
