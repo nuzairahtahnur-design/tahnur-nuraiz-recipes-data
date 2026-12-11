@@ -100,7 +100,11 @@
    "daruchini"
   ],
   "description": "Zambian Rice Pudding — creamy rice pudding with cardamom.",
-  "description_bn": "জাম্বিয়ার ভাতের পুডিং — এলাচ দিয়ে ক্রিমি ভাতের পুডিং।"
+  "description_bn": "জাম্বিয়ার ভাতের পুডিং — এলাচ দিয়ে ক্রিমি ভাতের পুডিং।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambian-maize-bread",
@@ -206,7 +210,11 @@
    "milk"
   ],
   "description": "Zambian Maize Bread — soft maize meal bread.",
-  "description_bn": "জাম্বিয়ার ভুট্টার রুটি — নরম ভুট্টার রুটি।"
+  "description_bn": "জাম্বিয়ার ভুট্টার রুটি — নরম ভুট্টার রুটি।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambian-sweet-potato-leaves",
@@ -318,7 +326,11 @@
    "lemon"
   ],
   "description": "Zambian Sweet Potato Leaves — sweet potato leaves cooked with groundnuts.",
-  "description_bn": "জাম্বিয়ার মিষ্টি আলুর পাতা — বাদাম দিয়ে রান্না করা মিষ্টি আলুর পাতা।"
+  "description_bn": "জাম্বিয়ার মিষ্টি আলুর পাতা — বাদাম দিয়ে রান্না করা মিষ্টি আলুর পাতা।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambian-okra-stew",
@@ -430,7 +442,11 @@
    "lemon"
   ],
   "description": "Zambian Okra Stew — okra simmered with tomato, onion and ginger.",
-  "description_bn": "জাম্বিয়ার ঢেঁড়সের তরকারি — টমেটো, পেঁয়াজ ও আদা দিয়ে রান্না করা ঢেঁড়স।"
+  "description_bn": "জাম্বিয়ার ঢেঁড়সের তরকারি — টমেটো, পেঁয়াজ ও আদা দিয়ে রান্না করা ঢেঁড়স।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambian-vegetable-curry",
@@ -542,7 +558,11 @@
    "dhonepata"
   ],
   "description": "Zambian Vegetable Curry — pumpkin, potato and cabbage in tomato curry.",
-  "description_bn": "জাম্বিয়ার সবজির কারি — টমেটোর ঝোলে কুমড়া, আলু ও বাঁধাকপির কারি।"
+  "description_bn": "জাম্বিয়ার সবজির কারি — টমেটোর ঝোলে কুমড়া, আলু ও বাঁধাকপির কারি।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambian-catfish-stew",
@@ -654,7 +674,11 @@
    "lemon"
   ],
   "description": "Zambian Catfish Stew — catfish simmered in tomato, ginger and turmeric.",
-  "description_bn": "জাম্বিয়ার ক্যাটফিশের তরকারি — টমেটো, আদা ও হলুদ দিয়ে রান্না করা ক্যাটফিশ।"
+  "description_bn": "জাম্বিয়ার ক্যাটফিশের তরকারি — টমেটো, আদা ও হলুদ দিয়ে রান্না করা ক্যাটফিশ।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambian-dried-fish-stew",
@@ -768,7 +792,11 @@
    "lemon"
   ],
   "description": "Zambian Dried Fish Stew — dried fish simmered with tomato and peppers.",
-  "description_bn": "জাম্বিয়ার শুকনো মাছের তরকারি — টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা শুকনো মাছ।"
+  "description_bn": "জাম্বিয়ার শুকনো মাছের তরকারি — টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা শুকনো মাছ।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambian-oxtail-stew",
@@ -882,7 +910,11 @@
    "dhonepata"
   ],
   "description": "Zambian Oxtail Stew — oxtail slow-cooked with tomato, onion and ginger.",
-  "description_bn": "জাম্বিয়ার গরুর লেজের তরকারি — টমেটো, পেঁয়াজ ও আদা দিয়ে ধীরে রান্না করা গরুর লেজ।"
+  "description_bn": "জাম্বিয়ার গরুর লেজের তরকারি — টমেটো, পেঁয়াজ ও আদা দিয়ে ধীরে রান্না করা গরুর লেজ।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambian-cow-foot-stew",
@@ -996,7 +1028,11 @@
    "dhonepata"
   ],
   "description": "Zambian Cow Foot Stew — slow-cooked cow trotters with tomato and onion.",
-  "description_bn": "জাম্বিয়ার গরুর পায়ের তরকারি — টমেটো ও পেঁয়াজ দিয়ে ধীরে রান্না করা গরুর পা।"
+  "description_bn": "জাম্বিয়ার গরুর পায়ের তরকারি — টমেটো ও পেঁয়াজ দিয়ে ধীরে রান্না করা গরুর পা।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambian-chicken-liver-stew",
@@ -1108,7 +1144,11 @@
    "dhonepata"
   ],
   "description": "Zambian Chicken Liver Stew — chicken liver simmered with tomato and onion.",
-  "description_bn": "জাম্বিয়ার মুরগির কলিজার তরকারি — টমেটো ও পেঁয়াজ দিয়ে রান্না করা মুরগির কলিজা।"
+  "description_bn": "জাম্বিয়ার মুরগির কলিজার তরকারি — টমেটো ও পেঁয়াজ দিয়ে রান্না করা মুরগির কলিজা।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambia-peanut-brittle",
@@ -1213,7 +1253,11 @@
    "lemon"
   ],
   "description": "Zambian Peanut Brittle — Zambian crisp sweet of peanuts set in caramel with sesame.",
-  "description_bn": "জাম্বিয়ার বাদামের চিকি — তিল দিয়ে ক্যারামেলে জমানো জাম্বিয়ার মুচমুচে বাদামের মিষ্টি।"
+  "description_bn": "জাম্বিয়ার বাদামের চিকি — তিল দিয়ে ক্যারামেলে জমানো জাম্বিয়ার মুচমুচে বাদামের মিষ্টি।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambia-goat-soup",
@@ -1333,7 +1377,11 @@
    "celery"
   ],
   "description": "Zambian Goat Soup — Zambian hearty soup of goat meat with potato, carrot and tomato.",
-  "description_bn": "জাম্বিয়ার ছাগলের মাংসের স্যুপ — আলু, গাজর ও টমেটো দিয়ে তৈরি জাম্বিয়ার ছাগলের মাংসের স্যুপ।"
+  "description_bn": "জাম্বিয়ার ছাগলের মাংসের স্যুপ — আলু, গাজর ও টমেটো দিয়ে তৈরি জাম্বিয়ার ছাগলের মাংসের স্যুপ।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambia-grilled-tilapia",
@@ -1447,7 +1495,11 @@
    "lime"
   ],
   "description": "Zambian Grilled Tilapia — Zambian tilapia grilled with garlic, lemon and onion.",
-  "description_bn": "জাম্বিয়ার গ্রিলড তেলাপিয়া — রসুন, লেবু ও পেঁয়াজ দিয়ে ঝলসানো জাম্বিয়ার তেলাপিয়া।"
+  "description_bn": "জাম্বিয়ার গ্রিলড তেলাপিয়া — রসুন, লেবু ও পেঁয়াজ দিয়ে ঝলসানো জাম্বিয়ার তেলাপিয়া।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambia-sweet-potato-soup",
@@ -1565,7 +1617,11 @@
    "capsicum"
   ],
   "description": "Zambian Sweet Potato Soup — Zambian creamy soup of sweet potato with carrot and coconut milk.",
-  "description_bn": "জাম্বিয়ার মিষ্টি আলুর স্যুপ — গাজর ও নারকেলের দুধ দিয়ে তৈরি জাম্বিয়ার মিষ্টি আলুর ক্রিমযুক্ত স্যুপ।"
+  "description_bn": "জাম্বিয়ার মিষ্টি আলুর স্যুপ — গাজর ও নারকেলের দুধ দিয়ে তৈরি জাম্বিয়ার মিষ্টি আলুর ক্রিমযুক্ত স্যুপ।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambia-pumpkin-stew",
@@ -1681,7 +1737,11 @@
    "lemon"
   ],
   "description": "Zambian Pumpkin Stew — Zambian pumpkin simmered with tomato, onion and groundnuts.",
-  "description_bn": "জাম্বিয়ার মিষ্টি কুমড়ার তরকারি — টমেটো, পেঁয়াজ ও বাদাম দিয়ে রান্না করা জাম্বিয়ার মিষ্টি কুমড়ার তরকারি।"
+  "description_bn": "জাম্বিয়ার মিষ্টি কুমড়ার তরকারি — টমেটো, পেঁয়াজ ও বাদাম দিয়ে রান্না করা জাম্বিয়ার মিষ্টি কুমড়ার তরকারি।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambia-tomato-stew",
@@ -1797,7 +1857,11 @@
    "gajor"
   ],
   "description": "Zambian Tomato Stew — Zambian rich stew of ripe tomatoes with onion, capsicum and ginger.",
-  "description_bn": "জাম্বিয়ার টমেটোর তরকারি — পেঁয়াজ, ক্যাপসিকাম ও আদা দিয়ে তৈরি জাম্বিয়ার পাকা টমেটোর তরকারি।"
+  "description_bn": "জাম্বিয়ার টমেটোর তরকারি — পেঁয়াজ, ক্যাপসিকাম ও আদা দিয়ে তৈরি জাম্বিয়ার পাকা টমেটোর তরকারি।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambia-cabbage-stew",
@@ -1913,7 +1977,11 @@
    "lemon"
   ],
   "description": "Zambian Cabbage Stew — Zambian cabbage simmered with tomato, carrot and onion.",
-  "description_bn": "জাম্বিয়ার বাঁধাকপির তরকারি — টমেটো, গাজর ও পেঁয়াজ দিয়ে রান্না করা জাম্বিয়ার বাঁধাকপির তরকারি।"
+  "description_bn": "জাম্বিয়ার বাঁধাকপির তরকারি — টমেটো, গাজর ও পেঁয়াজ দিয়ে রান্না করা জাম্বিয়ার বাঁধাকপির তরকারি।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambia-fish-soup",
@@ -2031,7 +2099,11 @@
    "lemon"
   ],
   "description": "Zambian Fish Soup — Zambian clear soup of tilapia with tomato, carrot and lime.",
-  "description_bn": "জাম্বিয়ার মাছের স্যুপ — টমেটো, গাজর ও লেবু দিয়ে তৈরি জাম্বিয়ার তেলাপিয়া মাছের স্যুপ।"
+  "description_bn": "জাম্বিয়ার মাছের স্যুপ — টমেটো, গাজর ও লেবু দিয়ে তৈরি জাম্বিয়ার তেলাপিয়া মাছের স্যুপ।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambia-chicken-soup",
@@ -2151,7 +2223,11 @@
    "celery"
   ],
   "description": "Zambian Chicken Soup — Zambian hearty soup of chicken with potato, carrot and tomato.",
-  "description_bn": "জাম্বিয়ার মুরগির স্যুপ — আলু, গাজর ও টমেটো দিয়ে তৈরি জাম্বিয়ার মুরগির স্যুপ।"
+  "description_bn": "জাম্বিয়ার মুরগির স্যুপ — আলু, গাজর ও টমেটো দিয়ে তৈরি জাম্বিয়ার মুরগির স্যুপ।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambia-beef-soup",
@@ -2271,7 +2347,11 @@
    "celery"
   ],
   "description": "Zambian Beef Soup — Zambian hearty soup of beef with potato, carrot and tomato.",
-  "description_bn": "জাম্বিয়ার গরুর মাংসের স্যুপ — আলু, গাজর ও টমেটো দিয়ে তৈরি জাম্বিয়ার গরুর মাংসের স্যুপ।"
+  "description_bn": "জাম্বিয়ার গরুর মাংসের স্যুপ — আলু, গাজর ও টমেটো দিয়ে তৈরি জাম্বিয়ার গরুর মাংসের স্যুপ।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambia-okra-soup",
@@ -2386,7 +2466,11 @@
    "gajor"
   ],
   "description": "Zambian okra soup — okra simmered with tomato, onion, garlic and groundnuts.",
-  "description_bn": "জাম্বিয়ার ঢেঁড়সের স্যুপ — টমেটো, পেঁয়াজ, রসুন ও বাদাম দিয়ে রান্না করা ঢেঁড়সের স্যুপ।"
+  "description_bn": "জাম্বিয়ার ঢেঁড়সের স্যুপ — টমেটো, পেঁয়াজ, রসুন ও বাদাম দিয়ে রান্না করা ঢেঁড়সের স্যুপ।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambia-grilled-chicken",
@@ -2500,7 +2584,11 @@
    "dhonepata"
   ],
   "description": "Zambian grilled chicken — chicken marinated with lemon, garlic and onion, grilled over coals.",
-  "description_bn": "জাম্বিয়ার গ্রিল করা মুরগি — লেবু, রসুন ও পেঁয়াজ দিয়ে ম্যারিনেট করে কয়লায় গ্রিল করা মুরগি।"
+  "description_bn": "জাম্বিয়ার গ্রিল করা মুরগি — লেবু, রসুন ও পেঁয়াজ দিয়ে ম্যারিনেট করে কয়লায় গ্রিল করা মুরগি।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambia-pumpkin-beans",
@@ -2613,7 +2701,11 @@
    "peanuts"
   ],
   "description": "Zambian pumpkin and beans — pumpkin simmered with beans, tomato and onion.",
-  "description_bn": "জাম্বিয়ার কুমড়া ও বিন — বিন, টমেটো ও পেঁয়াজ দিয়ে রান্না করা কুমড়া।"
+  "description_bn": "জাম্বিয়ার কুমড়া ও বিন — বিন, টমেটো ও পেঁয়াজ দিয়ে রান্না করা কুমড়া।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambia-sweet-potato-beans",
@@ -2726,7 +2818,11 @@
    "peanuts"
   ],
   "description": "Zambian sweet potato and beans — sweet potato simmered with beans, tomato and onion.",
-  "description_bn": "জাম্বিয়ার মিষ্টি আলু ও বিন — বিন, টমেটো ও পেঁয়াজ দিয়ে রান্না করা মিষ্টি আলু।"
+  "description_bn": "জাম্বিয়ার মিষ্টি আলু ও বিন — বিন, টমেটো ও পেঁয়াজ দিয়ে রান্না করা মিষ্টি আলু।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambia-banana-cake",
@@ -2837,7 +2933,11 @@
    "lemon"
   ],
   "description": "Zambian banana cake — ripe banana cake with cinnamon, baked soft and sweet.",
-  "description_bn": "জাম্বিয়ার কলার কেক — পাকা কলা ও দারুচিনি দিয়ে বেক করা নরম মিষ্টি কেক।"
+  "description_bn": "জাম্বিয়ার কলার কেক — পাকা কলা ও দারুচিনি দিয়ে বেক করা নরম মিষ্টি কেক।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambia-mango-salad",
@@ -2945,7 +3045,11 @@
    "avocado"
   ],
   "description": "Zambian mango salad — ripe mango with cucumber, lime, onion and coriander leaves.",
-  "description_bn": "জাম্বিয়ার আমের সালাদ — পাকা আম, শসা, লেবু, পেঁয়াজ ও ধনেপাতা দিয়ে তৈরি।"
+  "description_bn": "জাম্বিয়ার আমের সালাদ — পাকা আম, শসা, লেবু, পেঁয়াজ ও ধনেপাতা দিয়ে তৈরি।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambia-goat-curry",
@@ -3061,7 +3165,11 @@
    "gajor"
   ],
   "description": "Zambian goat curry — goat simmered in a spiced tomato sauce with ginger and turmeric.",
-  "description_bn": "জাম্বিয়ার ছাগলের ঝোল — আদা ও হলুদ দিয়ে মসলাদার টমেটো সসে রান্না করা ছাগলের মাংস।"
+  "description_bn": "জাম্বিয়ার ছাগলের ঝোল — আদা ও হলুদ দিয়ে মসলাদার টমেটো সসে রান্না করা ছাগলের মাংস।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambia-beef-curry",
@@ -3177,7 +3285,11 @@
    "gajor"
   ],
   "description": "Zambian beef curry — beef simmered in a spiced tomato sauce with ginger and turmeric.",
-  "description_bn": "জাম্বিয়ার গরুর ঝোল — আদা ও হলুদ দিয়ে মসলাদার টমেটো সসে রান্না করা গরুর মাংস।"
+  "description_bn": "জাম্বিয়ার গরুর ঝোল — আদা ও হলুদ দিয়ে মসলাদার টমেটো সসে রান্না করা গরুর মাংস।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambia-chicken-stew",
@@ -3290,7 +3402,11 @@
    "alu"
   ],
   "description": "Zambian chicken stew — chicken simmered with tomato, carrot, onion and garlic.",
-  "description_bn": "জাম্বিয়ার মুরগির ঝোল — টমেটো, গাজর, পেঁয়াজ ও রসুন দিয়ে রান্না করা মুরগি।"
+  "description_bn": "জাম্বিয়ার মুরগির ঝোল — টমেটো, গাজর, পেঁয়াজ ও রসুন দিয়ে রান্না করা মুরগি।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambia-fish-stew",
@@ -3403,7 +3519,11 @@
    "gajor"
   ],
   "description": "Zambian fish stew — tilapia simmered with tomato, onion, garlic and groundnuts.",
-  "description_bn": "জাম্বিয়ার মাছের ঝোল — টমেটো, পেঁয়াজ, রসুন ও বাদাম দিয়ে রান্না করা তেলাপিয়া।"
+  "description_bn": "জাম্বিয়ার মাছের ঝোল — টমেটো, পেঁয়াজ, রসুন ও বাদাম দিয়ে রান্না করা তেলাপিয়া।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "matumbo-zambia",
@@ -3517,7 +3637,11 @@
    "kacha-morich"
   ],
   "description": "Matumbo — beef tripe slow-cooked with tomato, onion and pepper until tender, a Zambian family stew served with nshima.",
-  "description_bn": "মাতুম্বো — গরুর ভুঁড়ি টমেটো, পেঁয়াজ ও মরিচ দিয়ে ধীরে রান্না করা হয়, নরম না হওয়া পর্যন্ত, এনশিমার সঙ্গে খাওয়া জাম্বিয়ার পারিবারিক স্টু।"
+  "description_bn": "মাতুম্বো — গরুর ভুঁড়ি টমেটো, পেঁয়াজ ও মরিচ দিয়ে ধীরে রান্না করা হয়, নরম না হওয়া পর্যন্ত, এনশিমার সঙ্গে খাওয়া জাম্বিয়ার পারিবারিক স্টু।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soya-chunks-zambia",
@@ -3631,7 +3755,11 @@
    "alu"
   ],
   "description": "Soya chunks stew — soya chunks simmered in a spiced tomato sauce, a popular Zambian vegetarian stew eaten with nshima.",
-  "description_bn": "সয়া চাঙ্কসের স্টু — সয়া চাঙ্কস মশলাদার টমেটোর ঝোলে সেদ্ধ করা হয়, এনশিমার সঙ্গে খাওয়া জাম্বিয়ার জনপ্রিয় নিরামিষ স্টু।"
+  "description_bn": "সয়া চাঙ্কসের স্টু — সয়া চাঙ্কস মশলাদার টমেটোর ঝোলে সেদ্ধ করা হয়, এনশিমার সঙ্গে খাওয়া জাম্বিয়ার জনপ্রিয় নিরামিষ স্টু।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mukeke-zambia",
@@ -3746,7 +3874,11 @@
    "ada"
   ],
   "description": "Mukeke — fish from Lake Tanganyika cooked with tomato and onion, a lakeside favourite of northern Zambia.",
-  "description_bn": "মুকেকে — টাঙ্গানিকা হ্রদের মাছ টমেটো ও পেঁয়াজ দিয়ে রান্না করা হয়, উত্তর জাম্বিয়ার হ্রদতীরের প্রিয় খাবার।"
+  "description_bn": "মুকেকে — টাঙ্গানিকা হ্রদের মাছ টমেটো ও পেঁয়াজ দিয়ে রান্না করা হয়, উত্তর জাম্বিয়ার হ্রদতীরের প্রিয় খাবার।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "michopo-zambia",
@@ -3862,7 +3994,11 @@
    "kacha-morich"
   ],
   "description": "Michopo — Zambian braai, meat marinated with lemon, garlic and black pepper and grilled over charcoal, eaten with nshima.",
-  "description_bn": "মিচোপো — লেবু, রসুন ও গোলমরিচে ম্যারিনেট করা মাংস কাঠকয়লার আগুনে ঝলসানো জাম্বিয়ার বারবিকিউ, এনশিমার সঙ্গে খাওয়া হয়।"
+  "description_bn": "মিচোপো — লেবু, রসুন ও গোলমরিচে ম্যারিনেট করা মাংস কাঠকয়লার আগুনে ঝলসানো জাম্বিয়ার বারবিকিউ, এনশিমার সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beef-liver-zambia",
@@ -3976,7 +4112,11 @@
    "kacha-morich"
   ],
   "description": "Beef liver stew — beef liver fried with tomato, onion, pepper and black pepper until tender, a Zambian stew served with nshima.",
-  "description_bn": "গরুর কলিজার স্টু — গরুর কলিজা টমেটো, পেঁয়াজ, ক্যাপসিকাম ও গোলমরিচ দিয়ে ভেজে নরম করে রান্না করা হয়, এনশিমার সঙ্গে খাওয়া জাম্বিয়ার স্টু।"
+  "description_bn": "গরুর কলিজার স্টু — গরুর কলিজা টমেটো, পেঁয়াজ, ক্যাপসিকাম ও গোলমরিচ দিয়ে ভেজে নরম করে রান্না করা হয়, এনশিমার সঙ্গে খাওয়া জাম্বিয়ার স্টু।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-curry-zambia",
@@ -4093,7 +4233,11 @@
    "kacha-morich"
   ],
   "description": "Chicken curry — Zambian chicken curry simmered with tomato, onion, ginger and curry powder, served with nshima or rice.",
-  "description_bn": "চিকেন কারি — টমেটো, পেঁয়াজ, আদা ও কারি পাউডার দিয়ে রান্না করা জাম্বিয়ার মুরগির কারি, এনশিমা বা ভাতের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "চিকেন কারি — টমেটো, পেঁয়াজ, আদা ও কারি পাউডার দিয়ে রান্না করা জাম্বিয়ার মুরগির কারি, এনশিমা বা ভাতের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samosa-zambia",
@@ -4210,7 +4354,11 @@
    "jira"
   ],
   "description": "Samosa — crisp fried pastry filled with spiced minced beef, onion and chilli, a popular Zambian snack eaten with tea.",
-  "description_bn": "সামোসা — মশলাদার কিমা করা গরুর মাংস, পেঁয়াজ ও মরিচের পুর ভরা মুচমুচে ভাজা পিঠা, চায়ের সঙ্গে খাওয়া জাম্বিয়ার জনপ্রিয় নাস্তা।"
+  "description_bn": "সামোসা — মশলাদার কিমা করা গরুর মাংস, পেঁয়াজ ও মরিচের পুর ভরা মুচমুচে ভাজা পিঠা, চায়ের সঙ্গে খাওয়া জাম্বিয়ার জনপ্রিয় নাস্তা।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mandazi-zambia",
@@ -4323,7 +4471,11 @@
    "coconut-milk"
   ],
   "description": "Mandazi — soft slightly sweet fried dough flavoured with cardamom, a Zambian breakfast bread eaten warm with tea.",
-  "description_bn": "মান্দাজি — এলাচের স্বাদে নরম হালকা মিষ্টি ভাজা ময়দার রুটি, সকালের নাস্তায় গরম গরম চায়ের সঙ্গে খাওয়া জাম্বিয়ার জনপ্রিয় খাবার।"
+  "description_bn": "মান্দাজি — এলাচের স্বাদে নরম হালকা মিষ্টি ভাজা ময়দার রুটি, সকালের নাস্তায় গরম গরম চায়ের সঙ্গে খাওয়া জাম্বিয়ার জনপ্রিয় খাবার।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "maize-porridge-zambia",
@@ -4430,7 +4582,11 @@
    "peanuts"
   ],
   "description": "Maize porridge — soft mealie meal porridge cooked with milk and a little sugar, a nourishing Zambian breakfast.",
-  "description_bn": "ভুট্টার পোরিজ — দুধ ও সামান্য চিনি দিয়ে রান্না করা নরম ভুট্টার পোরিজ, জাম্বিয়ার পুষ্টিকর সকালের নাস্তা।"
+  "description_bn": "ভুট্টার পোরিজ — দুধ ও সামান্য চিনি দিয়ে রান্না করা নরম ভুট্টার পোরিজ, জাম্বিয়ার পুষ্টিকর সকালের নাস্তা।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nshima-zambia",
@@ -4528,7 +4684,11 @@
   ],
   "optional": [],
   "description": "Nshima — stiff maize meal porridge stirred into boiling water, Zambia's staple food, rolled into balls by hand and eaten with relish, fish or meat.",
-  "description_bn": "এনশিমা — গরম পানিতে ভুট্টার আটা নেড়ে তৈরি শক্ত পোরিজ, জাম্বিয়ার প্রধান খাবার, হাতে গোল করে তরকারি, মাছ বা মাংসের সঙ্গে খাওয়া হয়।"
+  "description_bn": "এনশিমা — গরম পানিতে ভুট্টার আটা নেড়ে তৈরি শক্ত পোরিজ, জাম্বিয়ার প্রধান খাবার, হাতে গোল করে তরকারি, মাছ বা মাংসের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tilapia-groundnut-zambia",
@@ -4641,7 +4801,11 @@
    "ada"
   ],
   "description": "Tilapia simmered in a rich groundnut sauce with tomato, onion and pepper — a Zambian lake-fish favourite with nshima.",
-  "description_bn": "তেলাপিয়া টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে সমৃদ্ধ চিনাবাদামের সসে সেদ্ধ করা হয় — এনশিমার সঙ্গে জাম্বিয়ার হ্রদের মাছের প্রিয় খাবার।"
+  "description_bn": "তেলাপিয়া টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে সমৃদ্ধ চিনাবাদামের সসে সেদ্ধ করা হয় — এনশিমার সঙ্গে জাম্বিয়ার হ্রদের মাছের প্রিয় খাবার।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-okra-zambia",
@@ -4754,7 +4918,11 @@
    "scotch-bonnet"
   ],
   "description": "Chicken braised with okra, tomato and pepper — a Zambian family stew served with nshima.",
-  "description_bn": "মুরগি ঢেঁড়স, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা হয় — এনশিমার সঙ্গে পরিবেশন করা জাম্বিয়ার পারিবারিক স্টু।"
+  "description_bn": "মুরগি ঢেঁড়স, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা হয় — এনশিমার সঙ্গে পরিবেশন করা জাম্বিয়ার পারিবারিক স্টু।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cabbage-groundnut-zambia",
@@ -4781,15 +4949,15 @@
    "Cooking Oil - 3 tablespoons (45 ml)"
   ],
   "ingredients_bn": [
-   "বাঁধাকপি - 300 g, shredded",
-   "চিনা বাদাম - 100 g",
-   "টমেটো - 2 medium, chopped",
-   "পেঁয়াজ - 2 medium, finely chopped",
-   "রসুন - 6 cloves, minced",
-   "চিকন লবণ - 1 teaspoon (5 g)",
-   "ক্যাপসিকাম - 2, diced (ঐচ্ছিক)",
-   "গাজর - 2 medium, diced (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons (45 ml)"
+   "বাঁধাকপি - 300 গ্রাম, কুচি করা",
+   "চিনা বাদাম - 100 গ্রাম",
+   "টমেটো - 2 মাঝারি, কুচি করা",
+   "পেঁয়াজ - 2 মাঝারি, মিহি করে কুচি করা",
+   "রসুন - 6 কোয়া, কিমা করা",
+   "চিকন লবণ - 1 চা চামচ (5 গ্রাম)",
+   "ক্যাপসিকাম - 2, কুচি (ঐচ্ছিক)",
+   "গাজর - 2 মাঝারি, কুচি (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)"
   ],
   "steps_en": [
    "Prepare the main vegetable: peel it, wash it well and cut it into even pieces about 2 to 3 cm across so it cooks at the same speed.",
@@ -4862,7 +5030,11 @@
    "gajor"
   ],
   "description": "Cabbage cooked down in groundnut sauce with tomato and onion — a Zambian side dish served with nshima.",
-  "description_bn": "বাঁধাকপি টমেটো ও পেঁয়াজের সঙ্গে চিনাবাদামের সসে রান্না করা হয় — এনশিমার সঙ্গে পরিবেশন করা জাম্বিয়ার সাইড ডিশ।"
+  "description_bn": "বাঁধাকপি টমেটো ও পেঁয়াজের সঙ্গে চিনাবাদামের সসে রান্না করা হয় — এনশিমার সঙ্গে পরিবেশন করা জাম্বিয়ার সাইড ডিশ।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pumpkin-soup-zambia",
@@ -4890,16 +5062,16 @@
    "Cooking Oil - 3 tablespoons (45 ml)"
   ],
   "ingredients_bn": [
-   "কুমড়া - 400 g, peeled and cubed",
-   "চিনা বাদাম - 100 g",
-   "পেঁয়াজ - 2 medium, finely chopped",
-   "রসুন - 6 cloves, minced",
-   "টমেটো - 2 medium, chopped",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "চিকন লবণ - 1 teaspoon (5 g)",
-   "পানি - 500 ml",
-   "ক্রিম - 100 ml (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons (45 ml)"
+   "কুমড়া - 400 গ্রাম, খোসা ছাড়ানো ও কাটা",
+   "চিনা বাদাম - 100 গ্রাম",
+   "পেঁয়াজ - 2 মাঝারি, মিহি করে কুচি করা",
+   "রসুন - 6 কোয়া, কিমা করা",
+   "টমেটো - 2 মাঝারি, কুচি করা",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "চিকন লবণ - 1 চা চামচ (5 গ্রাম)",
+   "পানি - 500 মিলি",
+   "ক্রিম - 100 মিলি (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)"
   ],
   "steps_en": [
    "Prepare all the vegetables for the Zambian Pumpkin Soup: peel, wash and chop them into even pieces about 2 cm across so they cook at the same speed.",
@@ -4973,7 +5145,11 @@
    "cream"
   ],
   "description": "Smooth Zambian pumpkin soup enriched with groundnuts, onion and tomato — a warming soup for cool evenings.",
-  "description_bn": "চিনাবাদাম, পেঁয়াজ ও টমেটো দিয়ে সমৃদ্ধ মসৃণ জাম্বিয়ার কুমড়োর স্যুপ — ঠান্ডা সন্ধ্যার উষ্ণ স্যুপ।"
+  "description_bn": "চিনাবাদাম, পেঁয়াজ ও টমেটো দিয়ে সমৃদ্ধ মসৃণ জাম্বিয়ার কুমড়োর স্যুপ — ঠান্ডা সন্ধ্যার উষ্ণ স্যুপ।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cowpea-groundnut-zambia",
@@ -5000,15 +5176,15 @@
    "Cooking Oil - 3 tablespoons (45 ml)"
   ],
   "ingredients_bn": [
-   "বরবটি পাতা - 400 g, washed and chopped",
-   "চিনা বাদাম - 100 g",
-   "টমেটো - 2 medium, chopped",
-   "পেঁয়াজ - 2 medium, finely chopped",
-   "রসুন - 6 cloves, minced",
-   "চিকন লবণ - 1 teaspoon (5 g)",
-   "ক্যাপসিকাম - 2, diced (ঐচ্ছিক)",
-   "স্কচ বনেট - 1 chilli, finely chopped (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons (45 ml)"
+   "বরবটি পাতা - 400 গ্রাম, ধোয়া ও কুচি করা",
+   "চিনা বাদাম - 100 গ্রাম",
+   "টমেটো - 2 মাঝারি, কুচি করা",
+   "পেঁয়াজ - 2 মাঝারি, মিহি করে কুচি করা",
+   "রসুন - 6 কোয়া, কিমা করা",
+   "চিকন লবণ - 1 চা চামচ (5 গ্রাম)",
+   "ক্যাপসিকাম - 2, কুচি (ঐচ্ছিক)",
+   "স্কচ বনেট - 1 মরিচ, মিহি করে কুচি করা (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)"
   ],
   "steps_en": [
    "Wash the cowpea leaves well in several changes of cold water to remove grit, then chop them coarsely.",
@@ -5081,7 +5257,11 @@
    "scotch-bonnet"
   ],
   "description": "Cowpea leaves simmered in groundnut sauce with tomato and onion — a Zambian green relish eaten with nshima.",
-  "description_bn": "কাউপি পাতা টমেটো ও পেঁয়াজের সঙ্গে চিনাবাদামের সসে সেদ্ধ করা হয় — এনশিমার সঙ্গে খাওয়া জাম্বিয়ার সবুজ তরকারি।"
+  "description_bn": "কাউপি পাতা টমেটো ও পেঁয়াজের সঙ্গে চিনাবাদামের সসে সেদ্ধ করা হয় — এনশিমার সঙ্গে খাওয়া জাম্বিয়ার সবুজ তরকারি।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sweet-potato-groundnut-zambia",
@@ -5108,15 +5288,15 @@
    "Cooking Oil - 3 tablespoons (45 ml)"
   ],
   "ingredients_bn": [
-   "মিষ্টি আলু - 400 g, peeled and cubed",
-   "চিনা বাদাম - 100 g",
-   "টমেটো - 2 medium, chopped",
-   "পেঁয়াজ - 2 medium, finely chopped",
-   "রসুন - 6 cloves, minced",
-   "চিকন লবণ - 1 teaspoon (5 g)",
-   "ক্যাপসিকাম - 2, diced (ঐচ্ছিক)",
-   "স্কচ বনেট - 1 chilli, finely chopped (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons (45 ml)"
+   "মিষ্টি আলু - 400 গ্রাম, খোসা ছাড়ানো ও কাটা",
+   "চিনা বাদাম - 100 গ্রাম",
+   "টমেটো - 2 মাঝারি, কুচি করা",
+   "পেঁয়াজ - 2 মাঝারি, মিহি করে কুচি করা",
+   "রসুন - 6 কোয়া, কিমা করা",
+   "চিকন লবণ - 1 চা চামচ (5 গ্রাম)",
+   "ক্যাপসিকাম - 2, কুচি (ঐচ্ছিক)",
+   "স্কচ বনেট - 1 মরিচ, মিহি করে কুচি করা (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)"
   ],
   "steps_en": [
    "Prepare the main vegetable: peel it, wash it well and cut it into even pieces about 2 to 3 cm across so it cooks at the same speed.",
@@ -5189,7 +5369,11 @@
    "scotch-bonnet"
   ],
   "description": "Sweet potato cooked in a groundnut sauce with tomato and onion — a comforting Zambian relish for nshima.",
-  "description_bn": "মিষ্টি আলু টমেটো ও পেঁয়াজের সঙ্গে চিনাবাদামের সসে রান্না করা হয় — এনশিমার জন্য জাম্বিয়ার আরামদায়ক তরকারি।"
+  "description_bn": "মিষ্টি আলু টমেটো ও পেঁয়াজের সঙ্গে চিনাবাদামের সসে রান্না করা হয় — এনশিমার জন্য জাম্বিয়ার আরামদায়ক তরকারি।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bean-groundnut-stew-zambia",
@@ -5217,16 +5401,16 @@
    "Cooking Oil - 3 tablespoons (45 ml)"
   ],
   "ingredients_bn": [
-   "লাল রাজমা শিম - 400 g, soaked overnight",
-   "চিনা বাদাম - 100 g",
-   "টমেটো - 2 medium, chopped",
-   "পেঁয়াজ - 2 medium, finely chopped",
-   "রসুন - 6 cloves, minced",
-   "ক্যাপসিকাম - 2, diced",
-   "চিকন লবণ - 1 teaspoon (5 g)",
-   "স্কচ বনেট - 1 chilli, finely chopped (ঐচ্ছিক)",
-   "আদা - 1 tablespoon, grated (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons (45 ml)"
+   "লাল রাজমা শিম - 400 গ্রাম, সারারাত ভেজানো",
+   "চিনা বাদাম - 100 গ্রাম",
+   "টমেটো - 2 মাঝারি, কুচি করা",
+   "পেঁয়াজ - 2 মাঝারি, মিহি করে কুচি করা",
+   "রসুন - 6 কোয়া, কিমা করা",
+   "ক্যাপসিকাম - 2, কুচি",
+   "চিকন লবণ - 1 চা চামচ (5 গ্রাম)",
+   "স্কচ বনেট - 1 মরিচ, মিহি করে কুচি করা (ঐচ্ছিক)",
+   "আদা - 1 টেবিল চামচ, কোরা (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)"
   ],
   "steps_en": [
    "Drain the soaked beans and rinse them under cold water, then put them in a pot with fresh water and simmer for 30 minutes until just tender; drain and set aside.",
@@ -5300,7 +5484,11 @@
    "ada"
   ],
   "description": "Beans simmered in a rich groundnut sauce with tomato and onion — a hearty Zambian stew eaten with nshima.",
-  "description_bn": "শিম টমেটো ও পেঁয়াজের সঙ্গে সমৃদ্ধ চিনাবাদামের সসে সেদ্ধ করা হয় — এনশিমার সঙ্গে খাওয়া জাম্বিয়ার হৃদয়গ্রাহী স্টু।"
+  "description_bn": "শিম টমেটো ও পেঁয়াজের সঙ্গে সমৃদ্ধ চিনাবাদামের সসে সেদ্ধ করা হয় — এনশিমার সঙ্গে খাওয়া জাম্বিয়ার হৃদয়গ্রাহী স্টু।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "millet-porridge-zambia",
@@ -5325,13 +5513,13 @@
    "Banana - 4 ripe (optional)"
   ],
   "ingredients_bn": [
-   "মিলেট (চিনা) - 200 g",
-   "পানি - 500 ml",
-   "দুধ - 500 ml",
-   "চিনি - 2 tablespoons (30 g)",
-   "চিকন লবণ - 1 teaspoon (5 g)",
-   "চিনা বাদাম - 100 g (ঐচ্ছিক)",
-   "কলা - 4 ripe (ঐচ্ছিক)"
+   "মিলেট (চিনা) - 200 গ্রাম",
+   "পানি - 500 মিলি",
+   "দুধ - 500 মিলি",
+   "চিনি - 2 টেবিল চামচ (30 গ্রাম)",
+   "চিকন লবণ - 1 চা চামচ (5 গ্রাম)",
+   "চিনা বাদাম - 100 গ্রাম (ঐচ্ছিক)",
+   "কলা - 4 পাকা (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Measure out all the ingredients for the Millet Porridge and keep them within reach, so you are not searching for things once the pot is hot.",
@@ -5403,7 +5591,11 @@
    "banana"
   ],
   "description": "Creamy Zambian millet porridge with milk and sugar — a wholesome breakfast eaten across Zambia.",
-  "description_bn": "দুধ ও চিনি দিয়ে তৈরি ক্রিমি জাম্বিয়ার বাজরার পোরিজ — জাম্বিয়া জুড়ে খাওয়া স্বাস্থ্যকর সকালের নাস্তা।"
+  "description_bn": "দুধ ও চিনি দিয়ে তৈরি ক্রিমি জাম্বিয়ার বাজরার পোরিজ — জাম্বিয়া জুড়ে খাওয়া স্বাস্থ্যকর সকালের নাস্তা।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sorghum-porridge-zambia",
@@ -5428,13 +5620,13 @@
    "Banana - 4 ripe (optional)"
   ],
   "ingredients_bn": [
-   "জোয়ার - 200 g",
-   "পানি - 500 ml",
-   "দুধ - 500 ml",
-   "চিনি - 2 tablespoons (30 g)",
-   "চিকন লবণ - 1 teaspoon (5 g)",
-   "চিনা বাদাম - 100 g (ঐচ্ছিক)",
-   "কলা - 4 ripe (ঐচ্ছিক)"
+   "জোয়ার - 200 গ্রাম",
+   "পানি - 500 মিলি",
+   "দুধ - 500 মিলি",
+   "চিনি - 2 টেবিল চামচ (30 গ্রাম)",
+   "চিকন লবণ - 1 চা চামচ (5 গ্রাম)",
+   "চিনা বাদাম - 100 গ্রাম (ঐচ্ছিক)",
+   "কলা - 4 পাকা (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Measure out all the ingredients for the Sorghum Porridge and keep them within reach, so you are not searching for things once the pot is hot.",
@@ -5506,7 +5698,11 @@
    "banana"
   ],
   "description": "Smooth Zambian sorghum porridge cooked with milk and a little sugar — a nourishing breakfast porridge.",
-  "description_bn": "দুধ ও সামান্য চিনি দিয়ে রান্না করা মসৃণ জাম্বিয়ার জোয়ারের পোরিজ — পুষ্টিকর সকালের নাস্তা।"
+  "description_bn": "দুধ ও সামান্য চিনি দিয়ে রান্না করা মসৃণ জাম্বিয়ার জোয়ারের পোরিজ — পুষ্টিকর সকালের নাস্তা।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nshima-dried-fish-zambia",
@@ -5535,17 +5731,17 @@
    "Water - 1 litre"
   ],
   "ingredients_bn": [
-   "ভুট্টার গুঁড়া - 200 g",
-   "শুকনো মাছ - 200 g",
-   "টমেটো - 2 medium, chopped",
-   "পেঁয়াজ - 2 medium, finely chopped",
-   "রসুন - 6 cloves, minced",
-   "ক্যাপসিকাম - 2, diced",
-   "চিকন লবণ - 1 teaspoon (5 g)",
-   "ঢেঁড়স - 200 g, sliced (ঐচ্ছিক)",
-   "স্কচ বনেট - 1 chilli, finely chopped (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons (45 ml)",
-   "পানি - 1 litre"
+   "ভুট্টার গুঁড়া - 200 গ্রাম",
+   "শুকনো মাছ - 200 গ্রাম",
+   "টমেটো - 2 মাঝারি, কুচি করা",
+   "পেঁয়াজ - 2 মাঝারি, মিহি করে কুচি করা",
+   "রসুন - 6 কোয়া, কিমা করা",
+   "ক্যাপসিকাম - 2, কুচি",
+   "চিকন লবণ - 1 চা চামচ (5 গ্রাম)",
+   "ঢেঁড়স - 200 গ্রাম, কাটা (ঐচ্ছিক)",
+   "স্কচ বনেট - 1 মরিচ, মিহি করে কুচি করা (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)",
+   "পানি - 1 লিটার"
   ],
   "steps_en": [
    "Buy ready-made dried fish from a trusted shop for this dish; never try to dry or ferment fish at home, as it is unsafe without proper equipment.",
@@ -5619,7 +5815,11 @@
    "scotch-bonnet"
   ],
   "description": "Zambian nshima served with dried fish stewed in tomato, onion and pepper — a classic lakeside meal.",
-  "description_bn": "জাম্বিয়ার এনশিমা টমেটো, পেঁয়াজ ও ক্যাপসিকামে সেদ্ধ শুকনো মাছের সঙ্গে পরিবেশন করা হয় — হ্রদতীরের ক্লাসিক খাবার।"
+  "description_bn": "জাম্বিয়ার এনশিমা টমেটো, পেঁয়াজ ও ক্যাপসিকামে সেদ্ধ শুকনো মাছের সঙ্গে পরিবেশন করা হয় — হ্রদতীরের ক্লাসিক খাবার।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "groundnut-soup-zambia",
@@ -5735,7 +5935,11 @@
    "dhonepata"
   ],
   "description": "Rich groundnut soup with chicken, tomato and ginger.",
-  "description_bn": "মুরগি, টমেটো ও আদা দিয়ে সমৃদ্ধ বাদামের স্যুপ।"
+  "description_bn": "মুরগি, টমেটো ও আদা দিয়ে সমৃদ্ধ বাদামের স্যুপ।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bondwe-zambia",
@@ -5848,7 +6052,11 @@
    "lime"
   ],
   "description": "Tender amaranth leaves simmered with tomato, onion and chilli.",
-  "description_bn": "টমেটো, পেঁয়াজ ও মরিচ দিয়ে সেদ্ধ কোমল অ্যামারান্থ পাতা।"
+  "description_bn": "টমেটো, পেঁয়াজ ও মরিচ দিয়ে সেদ্ধ কোমল অ্যামারান্থ পাতা।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chisoyo-zambia",
@@ -5963,7 +6171,11 @@
    "dhonepata"
   ],
   "description": "Wild blackjack leaves cooked with groundnuts, tomato and onion.",
-  "description_bn": "বাদাম, টমেটো ও পেঁয়াজ দিয়ে রান্না বুনো ব্ল্যাকজ্যাক পাতা।"
+  "description_bn": "বাদাম, টমেটো ও পেঁয়াজ দিয়ে রান্না বুনো ব্ল্যাকজ্যাক পাতা।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "impwa-zambia",
@@ -6073,7 +6285,11 @@
    "dhonepata"
   ],
   "description": "African garden eggs stewed in tomato, onion and palm oil with chilli.",
-  "description_bn": "টমেটো, পেঁয়াজ ও তালের তেলে মরিচ দিয়ে কষানো আফ্রিকান গার্ডেন এগ।"
+  "description_bn": "টমেটো, পেঁয়াজ ও তালের তেলে মরিচ দিয়ে কষানো আফ্রিকান গার্ডেন এগ।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samp-beans-zambia",
@@ -6183,7 +6399,11 @@
    "capsicum"
   ],
   "description": "Cracked maize and beans cooked together until soft, a Zambian harvest plate.",
-  "description_bn": "ভাঙা ভুট্টা ও ডাল একসঙ্গে নরম হওয়া পর্যন্ত রান্না, জাম্বিয়ান ফসলের থালা।"
+  "description_bn": "ভাঙা ভুট্টা ও ডাল একসঙ্গে নরম হওয়া পর্যন্ত রান্না, জাম্বিয়ান ফসলের থালা।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bean-soup-zambia",
@@ -6293,7 +6513,11 @@
    "gajor"
   ],
   "description": "Slow-cooked cowpea bean soup with tomato and onion, a Zambian protein staple.",
-  "description_bn": "টমেটো ও পেঁয়াজ দিয়ে ধীরে রান্না কাউপি ডালের স্যুপ, জাম্বিয়ান প্রোটিনের প্রধান খাবার।"
+  "description_bn": "টমেটো ও পেঁয়াজ দিয়ে ধীরে রান্না কাউপি ডালের স্যুপ, জাম্বিয়ান প্রোটিনের প্রধান খাবার।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tilapia-vegetables-zambia",
@@ -6406,7 +6630,11 @@
    "gajor"
   ],
   "description": "Tilapia simmered with tomato, onion and peppers, a Zambian river fish plate.",
-  "description_bn": "টমেটো, পেঁয়াজ ও মরিচ দিয়ে রান্না তেলাপিয়া, জাম্বিয়ান নদীর মাছের থালা।"
+  "description_bn": "টমেটো, পেঁয়াজ ও মরিচ দিয়ে রান্না তেলাপিয়া, জাম্বিয়ান নদীর মাছের থালা।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cassava-beans-zambia",
@@ -6516,7 +6744,11 @@
    "capsicum"
   ],
   "description": "Cassava and beans cooked together with tomato and onion, a filling Zambian plate.",
-  "description_bn": "টমেটো ও পেঁয়াজ দিয়ে একসঙ্গে রান্না কাসাভা ও ডাল, পেট ভরা জাম্বিয়ান থালা।"
+  "description_bn": "টমেটো ও পেঁয়াজ দিয়ে একসঙ্গে রান্না কাসাভা ও ডাল, পেট ভরা জাম্বিয়ান থালা।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "roasted-maize-zambia",
@@ -6616,7 +6848,11 @@
    "kacha-morich"
   ],
   "description": "Corn roasted over charcoal and buttered, the Zambian street snack.",
-  "description_bn": "কয়লায় ভেজে মাখন মাখানো ভুট্টা, জাম্বিয়ান রাস্তার স্ন্যাকস।"
+  "description_bn": "কয়লায় ভেজে মাখন মাখানো ভুট্টা, জাম্বিয়ান রাস্তার স্ন্যাকস।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-groundnuts-zambia",
@@ -6729,7 +6965,11 @@
    "capsicum"
   ],
   "description": "Chicken braised in a groundnut sauce with tomato and ginger, served with nshima.",
-  "description_bn": "টমেটো ও আদা দিয়ে বাদামের সসে রান্না মুরগি, নশিমার সঙ্গে পরিবেশিত।"
+  "description_bn": "টমেটো ও আদা দিয়ে বাদামের সসে রান্না মুরগি, নশিমার সঙ্গে পরিবেশিত।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kalembula-zambia",
@@ -6839,7 +7079,11 @@
    "capsicum"
   ],
   "description": "Sweet potato leaves stewed with tomato and groundnut paste, a Zambian green dish.",
-  "description_bn": "টমেটো ও বাদামের পেস্ট দিয়ে রান্না মিষ্টি আলুর পাতা, জাম্বিয়ান সবুজ পদ।"
+  "description_bn": "টমেটো ও বাদামের পেস্ট দিয়ে রান্না মিষ্টি আলুর পাতা, জাম্বিয়ান সবুজ পদ।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "goat-stew-zambia",
@@ -6952,7 +7196,11 @@
    "capsicum"
   ],
   "description": "Goat stewed with tomato and potato, a Zambian family favourite with nshima.",
-  "description_bn": "টমেটো ও আলু দিয়ে রান্না ছাগলের স্টু, নশিমার সঙ্গে জাম্বিয়ান পরিবারের প্রিয় পদ।"
+  "description_bn": "টমেটো ও আলু দিয়ে রান্না ছাগলের স্টু, নশিমার সঙ্গে জাম্বিয়ান পরিবারের প্রিয় পদ।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beef-stew-zambia",
@@ -7065,7 +7313,11 @@
    "gajor"
   ],
   "description": "Beef stewed with tomato and potato until tender, served with nshima.",
-  "description_bn": "টমেটো ও আলু দিয়ে নরম হওয়া পর্যন্ত রান্না গরুর স্টু, নশিমার সঙ্গে পরিবেশিত।"
+  "description_bn": "টমেটো ও আলু দিয়ে নরম হওয়া পর্যন্ত রান্না গরুর স্টু, নশিমার সঙ্গে পরিবেশিত।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "grilled-bream-zambia",
@@ -7118,7 +7370,7 @@
   ],
   "steps_bn": [
    "তেলাপিয়া মাছ ঠান্ডা পানিতে ধুয়ে কিচেন পেপারে সম্পূর্ণ শুকিয়ে নিন এবং সমান টুকরো করে কাটুন, যাতে সব টুকরো একসাথে সেদ্ধ হয়৤",
-   "Grilled Zambezi Bream-এর মেরিনেড বানাতে একটি বড় বাটিতে রসুন, পেঁয়াজ, লেবুর রস, কাঁচা মরিচ ও তেল মিশিয়ে নিন৤",
+   "গ্রিল করা Zambezi Bream-এর মেরিনেড বানাতে একটি বড় বাটিতে রসুন, পেঁয়াজ, লেবুর রস, কাঁচা মরিচ ও তেল মিশিয়ে নিন৤",
    "মেরিনেডটি তেলাপিয়া মাছ-এর গায়ে ভালো করে মাখিয়ে বাটি ঢেকে ২০ মিনিট রেখে দিন, যাতে লেবু ও রসুন স্বাদ ভেতরে ঢোকে৤",
    "গ্রিল প্যান, বারবিকিউ বা তাওয়া মাঝারি-উঁচু আঁচে ৫ মিনিট গরম করুন, যতক্ষণ না পানির ফোঁটা পড়ে সঙ্গে সঙ্গে শিস দিয়ে শুকিয়ে যায়৤",
    "গরম গ্রিলে হালকা করে তেল ব্রাশ করুন, যাতে মাছ বা মাংস লেগে না যায়, এবং চিমটা হাতের কাছে রাখুন৤",
@@ -7127,7 +7379,7 @@
    "গ্রিল করার সময় টুকরোগুলো চেপে ধরবেন না, কারণ চাপ দিলে রস বেরিয়ে গিয়ে খাবার শুকনো হয়ে যায়৤",
    "কাঁচা মাছ বা মাংস ধরার পর হাত, ছুরি ও কাটিং বোর্ড গরম সাবান পানিতে ধুয়ে নিন এবং কাঁচা খাবার রাখা প্লেটে রান্না করা খাবার রাখবেন না৤",
    "গ্রিল করা তেলাপিয়া মাছ পরিষ্কার প্লেটে তুলে উপরে থাকলে তাজা ধনেপাতা ছড়িয়ে ৩ মিনিট রেখে দিন৤",
-   "স্বাদ দেখে প্রয়োজনে এক চিমটি লবণ বা আরও একটু লেবুর রস দিন, তারপর Grilled Zambezi Bream গরম গরম ভাত, সালাদ বা রুটির সঙ্গে পরিবেশন করুন৤",
+   "স্বাদ দেখে প্রয়োজনে এক চিমটি লবণ বা আরও একটু লেবুর রস দিন, তারপর গ্রিল করা Zambezi Bream গরম গরম ভাত, সালাদ বা রুটির সঙ্গে পরিবেশন করুন৤",
    "বেঁচে যাওয়া খাবার ঢাকনা দেওয়া পাত্রে ফ্রিজে রেখে ১ দিনের মধ্যে খেয়ে ফেলুন; গরম করার সময় ভেতর পর্যন্ত ভালো করে গরম করুন৤"
   ],
   "photos": [],
@@ -7172,7 +7424,11 @@
    "dhone-gura"
   ],
   "description": "Bream from the Zambezi grilled over charcoal with garlic, lemon and chilli — a Zambian riverside favourite.",
-  "description_bn": "রসুন, লেবু ও মরিচ দিয়ে কাঠকয়লায় গ্রিল করা জাম্বেজি নদীর ব্রিম মাছ — জাম্বিয়ার নদীতীরের প্রিয় খাবার।"
+  "description_bn": "রসুন, লেবু ও মরিচ দিয়ে কাঠকয়লায় গ্রিল করা জাম্বেজি নদীর ব্রিম মাছ — জাম্বিয়ার নদীতীরের প্রিয় খাবার।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tente-zambia",
@@ -7281,7 +7537,11 @@
    "lebur-rosh"
   ],
   "description": "Wild mushrooms stewed with tomato and onion — a seasonal Zambian relish, eaten with nshima.",
-  "description_bn": "টমেটো ও পেঁয়াজ দিয়ে সেদ্ধ বুনো মাশরুম — নশিমার সঙ্গে খাওয়া জাম্বিয়ার মৌসুমি তরকারি।"
+  "description_bn": "টমেটো ও পেঁয়াজ দিয়ে সেদ্ধ বুনো মাশরুম — নশিমার সঙ্গে খাওয়া জাম্বিয়ার মৌসুমি তরকারি।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kandolo-zambia",
@@ -7393,7 +7653,11 @@
    "lebur-rosh"
   ],
   "description": "Sweet potato leaves simmered in a peanut sauce — a Zambian green relish for nshima.",
-  "description_bn": "বাদামের ঝোলে সেদ্ধ মিষ্টি আলুর পাতা — নশিমার সঙ্গে খাওয়া জাম্বিয়ার সবুজ তরকারি।"
+  "description_bn": "বাদামের ঝোলে সেদ্ধ মিষ্টি আলুর পাতা — নশিমার সঙ্গে খাওয়া জাম্বিয়ার সবুজ তরকারি।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lumanda-zambia",
@@ -7504,7 +7768,11 @@
    "lebur-rosh"
   ],
   "description": "Zambian hibiscus-leaf relish cooked down in groundnut sauce — a tangy green ndiwo eaten with nshima.",
-  "description_bn": "বাদামের ঝোলে সেদ্ধ টক জবা পাতার তরকারি — নশিমার সঙ্গে খাওয়া জাম্বিয়ার টক সবুজ নদিও।"
+  "description_bn": "বাদামের ঝোলে সেদ্ধ টক জবা পাতার তরকারি — নশিমার সঙ্গে খাওয়া জাম্বিয়ার টক সবুজ নদিও।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vitumbuwa",
@@ -7608,7 +7876,11 @@
    "banana"
   ],
   "description": "Fried dough balls, golden and slightly sweet, sold warm at Zambian markets.",
-  "description_bn": "ভাজা ময়দার বল, সোনালি ও হালকা মিষ্টি, জাম্বিয়ার বাজারে গরম বিক্রি হয়।"
+  "description_bn": "ভাজা ময়দার বল, সোনালি ও হালকা মিষ্টি, জাম্বিয়ার বাজারে গরম বিক্রি হয়।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "katapa",
@@ -7708,7 +7980,11 @@
    "kacha-morich"
   ],
   "description": "Cassava leaves relish pounded with groundnuts, served with nshima.",
-  "description_bn": "কাসাভার পাতা বাদাম দিয়ে পিষে রান্না তরকারি, নশিমার সঙ্গে পরিবেশন।"
+  "description_bn": "কাসাভার পাতা বাদাম দিয়ে পিষে রান্না তরকারি, নশিমার সঙ্গে পরিবেশন।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chibwabwa",
@@ -7813,7 +8089,11 @@
    "kacha-morich"
   ],
   "description": "Pumpkin leaves relish with tomato and groundnuts, a Zambian everyday side.",
-  "description_bn": "কুমড়ার পাতা টমেটো ও বাদাম দিয়ে রান্না, জাম্বিয়ার দৈনন্দিন সাইড ডিশ।"
+  "description_bn": "কুমড়ার পাতা টমেটো ও বাদাম দিয়ে রান্না, জাম্বিয়ার দৈনন্দিন সাইড ডিশ।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "delele",
@@ -7915,7 +8195,11 @@
    "kacha-morich"
   ],
   "description": "Okra relish, cooked deliberately slippery with a pinch of soda, eaten with nshima.",
-  "description_bn": "ঢেঁড়সের তরকারি, সামান্য সোডা দিয়ে ইচ্ছে করে পিচ্ছিল করে রান্না, নশিমার সঙ্গে খাওয়া হয়।"
+  "description_bn": "ঢেঁড়সের তরকারি, সামান্য সোডা দিয়ে ইচ্ছে করে পিচ্ছিল করে রান্না, নশিমার সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chikanda",
@@ -8021,7 +8305,11 @@
    "chilli-powder"
   ],
   "description": "African polony — orchid tubers pounded with peanuts and chilli into a firm, sliceable cake.",
-  "description_bn": "আফ্রিকান পোলনি — অর্কিডের কন্দ বাদাম ও মরিচ দিয়ে পিষে জমাট কেক তৈরি।"
+  "description_bn": "আফ্রিকান পোলনি — অর্কিডের কন্দ বাদাম ও মরিচ দিয়ে পিষে জমাট কেক তৈরি।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "village-chicken",
@@ -8130,7 +8418,11 @@
    "dhonepata"
   ],
   "description": "Free-range chicken slow-cooked in a groundnut and tomato sauce.",
-  "description_bn": "চিনাবাদাম ও টমেটোর ঝোলে ধীরে রান্না করা দেশি মুরগি।"
+  "description_bn": "চিনাবাদাম ও টমেটোর ঝোলে ধীরে রান্না করা দেশি মুরগি।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kapenta-zambia",
@@ -8195,7 +8487,7 @@
    "আঁচ মাঝারি করে আরও ৩-৪ মিনিট ঘন ঘন নেড়ে রান্না করুন, যতক্ষণ না ১২৫ গ্রাম কাপেন্তা ভেতর পর্যন্ত সেদ্ধ হয়৤ সবচেয়ে মোটা টুকরা কেটে দেখুন — ভেতরে গোলাপি কাঁচা অংশ থাকবে না৤",
    "চেখে দেখুন, এক চিমটি করে লবণ দিন, তারপর প্যানে লেবুর রস চিপে আরেকবার নেড়ে নিন৤ লেবু সমৃদ্ধ মসলাদার স্বাদকে উজ্জ্বল করে৤",
    "আঁচ বন্ধ করে প্যান ২ মিনিট রেখে দিন৤ এই অল্প বিশ্রামে মাংস একটু শিথিল হয় ও পরিবেশনের সময় রসালো থাকে৤",
-   "গরম Kapenta with Tomato প্লেটে তুলে ন্সিমা সহ সঙ্গে সঙ্গে পরিবেশন করুন৤ গরম গরম, সিজল করা অবস্থায় রুটি দিয়ে তুলে খান৤"
+   "গরম Kapenta সাথে টমেটো প্লেটে তুলে ন্সিমা সহ সঙ্গে সঙ্গে পরিবেশন করুন৤ গরম গরম, সিজল করা অবস্থায় রুটি দিয়ে তুলে খান৤"
   ],
   "photos": [],
   "video_url": "",
@@ -8240,7 +8532,11 @@
    "scotch-bonnet"
   ],
   "description": "Zambia's kapenta — tiny lake fish fried with tomato and onion, eaten with nshima.",
-  "description_bn": "জাম্বিয়ার কাপেন্তা — হ্রদের ছোট মাছ টমেটো ও পেঁয়াজ দিয়ে ভাজা, এনশিমার সাথে খাওয়া হয়।"
+  "description_bn": "জাম্বিয়ার কাপেন্তা — হ্রদের ছোট মাছ টমেটো ও পেঁয়াজ দিয়ে ভাজা, এনশিমার সাথে খাওয়া হয়।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nshima-ifisashi",
@@ -8307,7 +8603,7 @@
    "শাক ৬-৮ মিনিট ঘন ঘন নেড়ে রান্না করুন, যতক্ষণ না নরম, গাঢ় সবুজ ও সেদ্ধ হয়৤ এক চিমটি লবণ ও লেবুর রস দিলে দিন৤",
    "পোরিজ ও শাক দুটোই চেখে লবণ ঠিক করুন৤ পোরিজে লবণ হালকা থাকবে — শাকই মূল স্বাদ দেবে৤",
    "আঁচ বন্ধ করে পোরিজ ৩-৪ মিনিট রেখে দিন৤ আকৃতি দেওয়ার আগে হাত বা চামচ ঠান্ডা পানিতে ভিজিয়ে নিন, যাতে না লাগে৤",
-   "গরম Nshima with Ifisashi প্লেটে সুন্দর ঢিবি করে তুলে পাশে শাক দিন৤ ইফিসাশি চিনাবাদাম শাক সহ গরম গরম পরিবেশন করুন, হাত বা চামচ দিয়ে গরম অবস্থায় খান৤"
+   "গরম Nshima সাথে Ifisashi প্লেটে সুন্দর ঢিবি করে তুলে পাশে শাক দিন৤ ইফিসাশি চিনাবাদাম শাক সহ গরম গরম পরিবেশন করুন, হাত বা চামচ দিয়ে গরম অবস্থায় খান৤"
   ],
   "photos": [],
   "video_url": "",
@@ -8342,7 +8638,7 @@
   "core": [
    "cornmeal",
    "peanuts",
-   "palak",
+   "spinach",
    "tomato",
    "piyaj",
    "roshun"
@@ -8352,7 +8648,11 @@
    "scotch-bonnet"
   ],
   "description": "Zambia's nshima with ifisashi — greens cooked in groundnut sauce.",
-  "description_bn": "জাম্বিয়ার এনশিমা ইফিসাশি দিয়ে — চিনাবাদামের সসে রান্না করা শাক।"
+  "description_bn": "জাম্বিয়ার এনশিমা ইফিসাশি দিয়ে — চিনাবাদামের সসে রান্না করা শাক।",
+  "cuisines": [
+   "Zambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zambian-grilled-kapenta",
@@ -8459,10 +8759,12 @@
    "lobon-chikon"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Zambian Grilled Kapenta is a Fish & Seafood dish from Zambia.",
+  "description_bn": "জাম্বিয়ান গ্রিলড কাপেন্টা রেসিপি — Zambia এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Zambia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8570,10 +8872,12 @@
    "lobon-chikon"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Zambian Groundnut Soup is a Soup dish from Zambia.",
+  "description_bn": "জাম্বিয়ান গ্রাউন্ডনাট স্যুপ রেসিপি — Zambia এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Zambia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8681,10 +8985,12 @@
    "peyaj-pata"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Zambian Peanut Noodles is a Noodles & Pasta dish from Zambia.",
+  "description_bn": "জাম্বিয়ান পিনাট নুডলস রেসিপি — Zambia এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Zambia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8758,30 +9064,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 5752,
-   "protein": 36,
-   "carbs": 276,
-   "fat": 512,
-   "fiber_g": 34.1,
-   "sugar_g": 172.4,
-   "sodium_mg": 15000,
-   "saturated_fat_g": 149.0,
-   "vitamin_a_mcg": 278.6,
-   "vitamin_c_mg": 63.7,
-   "vitamin_d_mcg": 2.4,
-   "vitamin_e_mg": 152.6,
-   "vitamin_k_mcg": 115.7,
-   "vitamin_b1_mg": 1.0,
-   "vitamin_b6_mg": 3.3,
-   "vitamin_b12_mcg": 1.7,
-   "folate_mcg": 382.0,
-   "iron_mg": 11.5,
-   "calcium_mg": 432.6,
-   "potassium_mg": 3688.9,
-   "magnesium_mg": 347.9,
-   "zinc_mg": 7.0
+   "kcal": 1427.3,
+   "protein": 39.2,
+   "carbs": 293.1,
+   "fat": 19.1,
+   "fiber_g": 16.1,
+   "sugar_g": 85.8,
+   "sodium_mg": 697,
+   "saturated_fat_g": 9.9,
+   "vitamin_a_mcg": 137.4,
+   "vitamin_c_mg": 31.5,
+   "vitamin_d_mcg": 1.2,
+   "vitamin_e_mg": 8.7,
+   "vitamin_k_mcg": 9.1,
+   "vitamin_b1_mg": 0.5,
+   "vitamin_b6_mg": 1.6,
+   "vitamin_b12_mcg": 0.9,
+   "folate_mcg": 189.1,
+   "iron_mg": 4.7,
+   "calcium_mg": 195.9,
+   "potassium_mg": 1797.6,
+   "magnesium_mg": 164.3,
+   "zinc_mg": 3.4
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "ripe-bananas",
@@ -8796,10 +9102,12 @@
   "optional": [
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Zambian Vitumbuwa is a Snacks & Street Food dish from Zambia.",
+  "description_bn": "জাম্বিয়ান ভিতুম্বুয়া রেসিপি — Zambia এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Zambia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8926,10 +9234,12 @@
    "black-pepper",
    "peyaj-pata"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Zambian Groundnut Chicken is a Meat & Chicken dish from Zambia.",
+  "description_bn": "জাম্বিয়ান গ্রাউন্ডনাট চিকেন রেসিপি — Zambia এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Zambia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9053,10 +9363,12 @@
    "tomato",
    "lemon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Zambian Grilled Fish is a BBQ & Grill dish from Zambia.",
+  "description_bn": "জাম্বিয়ান গ্রিলড ফিশ রেসিপি — Zambia এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Zambia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9177,10 +9489,12 @@
    "peyaj-pata",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Zambian Chikanda is a Snacks & Street Food dish from Zambia.",
+  "description_bn": "জাম্বিয়ান চিকান্ডা রেসিপি — Zambia এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Zambia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9301,10 +9615,12 @@
    "pani",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Zambian Bean Stew is a Vegetarian dish from Zambia.",
+  "description_bn": "জাম্বিয়ান বিন স্টু রেসিপি — Zambia এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Zambia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9419,10 +9735,12 @@
    "black-pepper",
    "ugali"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Zambian Grilled Chicken is a BBQ & Grill dish from Zambia.",
+  "description_bn": "জাম্বিয়ান গ্রিলড চিকেন রেসিপি — Zambia এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Zambia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9459,7 +9777,7 @@
    "গাজর"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Beef Sirloin, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Sirloin, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
    "Add Cornmeal, Beef Sirloin and Tomato and stir to mix everything together.",
@@ -9469,7 +9787,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, গরুর সারলয়েন, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর সারলয়েন, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভুট্টার গুঁড়া, গরুর সারলয়েন ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9481,7 +9799,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 749.2,
    "protein": 45.5,
@@ -9523,7 +9841,10 @@
   "description": "Zambian nshima served with beef stew.",
   "description_bn": "গরুর স্টুর সঙ্গে পরিবেশিত জাম্বিয়ার নশিমা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "nshima-chicken-stew-zambia",
@@ -9559,7 +9880,7 @@
    "গাজর"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Chicken, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
    "Add Cornmeal, Chicken and Tomato and stir to mix everything together.",
@@ -9569,7 +9890,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, মুরগি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভুট্টার গুঁড়া, মুরগি ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9581,7 +9902,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 812.2,
    "protein": 74.0,
@@ -9623,7 +9944,10 @@
   "description": "Zambian nshima served with chicken stew.",
   "description_bn": "মুরগির স্টুর সঙ্গে পরিবেশিত জাম্বিয়ার নশিমা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "nshima-vegetables-zambia",
@@ -9659,7 +9983,7 @@
    "ঢেঁড়স"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Cabbage, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cabbage, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
    "Add Cornmeal, Cabbage and Tomato and stir to mix everything together.",
@@ -9669,7 +9993,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, বাঁধাকপি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বাঁধাকপি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভুট্টার গুঁড়া, বাঁধাকপি ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9681,7 +10005,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 511.7,
    "protein": 15.0,
@@ -9723,7 +10047,10 @@
   "description": "Zambian nshima served with stewed vegetables.",
   "description_bn": "সবজির স্টুর সঙ্গে পরিবেশিত জাম্বিয়ার নশিমা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "zambia-cassava-porridge",
@@ -9755,16 +10082,16 @@
    "কলা"
   ],
   "steps_en": [
-   "Wash and prepare Cassava, Sugar and Peanuts (China Badam) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cassava — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Butter in a large pot over medium heat.",
-   "Add Cassava, Sugar, Peanuts (China Badam) and Milk and stir to mix everything together.",
+   "Add Cassava, Sugar, Peanuts and Milk and stir to mix everything together.",
    "Simmer gently, stirring now and then, until thick and creamy.",
    "Stir in Banana near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কাসাভা, চিনি ও চিনা বাদাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাসাভা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "কাসাভা, চিনি, চিনা বাদাম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "হালকা আঁচে সেদ্ধ করুন, মাঝে মাঝে নেড়ে, যতক্ষণ না ঘন ও মসৃণ হয়।",
@@ -9775,7 +10102,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 706.3,
    "protein": 14.3,
@@ -9815,7 +10142,10 @@
   "description": "Zambian cassava porridge with milk and groundnuts.",
   "description_bn": "দুধ ও বাদাম দিয়ে তৈরি জাম্বিয়ার কাসাভার পায়েস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "zambia-sweet-potato-porridge",
@@ -9847,16 +10177,16 @@
    "কলা"
   ],
   "steps_en": [
-   "Wash and prepare Sweet Potato, Sugar and Peanuts (China Badam) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sweet Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Butter in a large pot over medium heat.",
-   "Add Sweet Potato, Sugar, Peanuts (China Badam) and Milk and stir to mix everything together.",
+   "Add Sweet Potato, Sugar, Peanuts and Milk and stir to mix everything together.",
    "Simmer gently, stirring now and then, until thick and creamy.",
    "Stir in Banana near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মিষ্টি আলু, চিনি ও চিনা বাদাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মিষ্টি আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "মিষ্টি আলু, চিনি, চিনা বাদাম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "হালকা আঁচে সেদ্ধ করুন, মাঝে মাঝে নেড়ে, যতক্ষণ না ঘন ও মসৃণ হয়।",
@@ -9867,7 +10197,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 595.3,
    "protein": 14.6,
@@ -9907,7 +10237,10 @@
   "description": "Zambian sweet potato porridge with milk and groundnuts.",
   "description_bn": "দুধ ও বাদাম দিয়ে তৈরি জাম্বিয়ার মিষ্টি আলুর পায়েস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "zambia-bream-stew",
@@ -9965,7 +10298,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 268.2,
    "protein": 33.2,
@@ -10007,7 +10340,10 @@
   "description": "Zambian bream stewed with tomato and onion.",
   "description_bn": "টমেটো ও পেঁয়াজ দিয়ে রান্না জাম্বিয়ার ব্রিম মাছের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "zambia-fried-bream",
@@ -10065,7 +10401,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 243.2,
    "protein": 32.1,
@@ -10107,7 +10443,10 @@
   "description": "Zambian fried bream with garlic and lime.",
   "description_bn": "রসুন ও লেবু দিয়ে ভাজা জাম্বিয়ার ব্রিম মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "zambia-goat-groundnut",
@@ -10143,17 +10482,17 @@
    "ঢেঁড়স"
   ],
   "steps_en": [
-   "Wash and prepare Goat Meat, Peanuts (China Badam), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Goat Meat, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Goat Meat, Peanuts (China Badam) and Tomato and stir to mix everything together.",
+   "Add Goat Meat, Peanuts and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Okra near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ছাগলের মাংস, চিনা বাদাম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ছাগলের মাংস, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ছাগলের মাংস, চিনা বাদাম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10165,7 +10504,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 568.3,
    "protein": 66.7,
@@ -10207,7 +10546,10 @@
   "description": "Zambian goat stewed in groundnut sauce.",
   "description_bn": "বাদাম সসে রান্না জাম্বিয়ার ছাগলের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "zambia-fish-groundnut",
@@ -10243,17 +10585,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Tilapia Fish, Peanuts (China Badam), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tilapia Fish, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Tilapia Fish, Peanuts (China Badam) and Tomato and stir to mix everything together.",
+   "Add Tilapia Fish, Peanuts and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Capsicum near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "তেলাপিয়া মাছ, চিনা বাদাম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "তেলাপিয়া মাছ, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "তেলাপিয়া মাছ, চিনা বাদাম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10265,7 +10607,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 537.3,
    "protein": 64.1,
@@ -10307,7 +10649,10 @@
   "description": "Zambian fish stewed in groundnut sauce.",
   "description_bn": "বাদাম সসে রান্না জাম্বিয়ার মাছের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "zambia-okra-groundnut",
@@ -10343,8 +10688,8 @@
    "গাজর"
   ],
   "steps_en": [
-   "Wash and prepare Okra, Peanuts (China Badam), Tomato and Onion.",
-   "Put Okra, Peanuts (China Badam) and Tomato in a bowl and mix well.",
+   "Wash and prepare Okra, Tomato and Onion.",
+   "Put Okra, Peanuts and Tomato in a bowl and mix well.",
    "Stir in Garlic and Coriander Leaves and mix well.",
    "Leave it to sit for a few minutes so the flavours come together.",
    "Stir in Green Chilli and Carrot near the end so they stay fresh.",
@@ -10352,7 +10697,7 @@
    "Serve with the main dish."
   ],
   "steps_bn": [
-   "ঢেঁড়স, চিনা বাদাম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন।",
+   "ঢেঁড়স, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন।",
    "বাটিতে ঢেঁড়স, চিনা বাদাম ও টমেটো ভালো করে মিশিয়ে নিন।",
    "রসুন ও ধনেপাতা মিশিয়ে ভালো করে নাড়ুন।",
    "কিছুক্ষণ রেখে দিন, যাতে স্বাদগুলো মিশে যায়।",
@@ -10363,7 +10708,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 323.3,
    "protein": 13.6,
@@ -10405,7 +10750,10 @@
   "description": "Zambian okra stewed in groundnut sauce.",
   "description_bn": "বাদাম সসে রান্না জাম্বিয়ার ঢেঁড়সের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "nshima-kapenta",
@@ -10443,7 +10791,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Dried Fish, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Dried Fish, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Cornmeal, Dried Fish, Tomato and Capsicum and stir to mix everything together.",
@@ -10453,7 +10801,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, শুকনো মাছ, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "শুকনো মাছ, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ভুট্টার গুঁড়া, শুকনো মাছ, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10465,7 +10813,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 631.7,
    "protein": 44.5,
@@ -10508,7 +10856,10 @@
   "description": "Zambian maize meal served with kapenta and tomato.",
   "description_bn": "কাপেন্তা ও টমেটোর সঙ্গে পরিবেশিত জাম্বিয়ার নশিমা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "kapenta-groundnuts",
@@ -10546,17 +10897,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Dried Fish, Peanuts (China Badam), Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Dried Fish, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Dried Fish, Peanuts (China Badam), Tomato and Capsicum and stir to mix everything together.",
+   "Add Dried Fish, Peanuts, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves, Lemon and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "শুকনো মাছ, চিনা বাদাম, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "শুকনো মাছ, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "শুকনো মাছ, চিনা বাদাম, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10568,7 +10919,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 439.8,
    "protein": 44.1,
@@ -10611,7 +10962,10 @@
   "description": "Zambian kapenta in groundnut sauce with tomato.",
   "description_bn": "টমেটো দিয়ে চিনাবাদামের ঝোলে জাম্বিয়ার কাপেন্তা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "village-chicken-groundnuts",
@@ -10649,17 +11003,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Peanuts (China Badam), Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Chicken, Peanuts (China Badam), Tomato and Capsicum and stir to mix everything together.",
+   "Add Chicken, Peanuts, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves, Lemon and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, চিনা বাদাম, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মুরগি, চিনা বাদাম, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10671,7 +11025,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 624.8,
    "protein": 74.7,
@@ -10714,7 +11068,10 @@
   "description": "Zambian village chicken in groundnut sauce with tomato.",
   "description_bn": "টমেটো দিয়ে চিনাবাদামের ঝোলে জাম্বিয়ার গ্রামের মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "bream-groundnuts",
@@ -10752,17 +11109,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Tilapia Fish, Peanuts (China Badam), Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tilapia Fish, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Tilapia Fish, Peanuts (China Badam), Tomato and Capsicum and stir to mix everything together.",
+   "Add Tilapia Fish, Peanuts, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves, Lemon and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "তেলাপিয়া মাছ, চিনা বাদাম, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "তেলাপিয়া মাছ, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "তেলাপিয়া মাছ, চিনা বাদাম, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10774,7 +11131,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 552.8,
    "protein": 64.7,
@@ -10817,7 +11174,10 @@
   "description": "Zambian bream in groundnut sauce with tomato.",
   "description_bn": "টমেটো দিয়ে চিনাবাদামের ঝোলে জাম্বিয়ার ব্রিম মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "nshima-delele",
@@ -10855,7 +11215,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Okra, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Okra, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Cornmeal, Okra, Tomato and Capsicum and stir to mix everything together.",
@@ -10865,7 +11225,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, ঢেঁড়স, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ঢেঁড়স, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ভুট্টার গুঁড়া, ঢেঁড়স, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10877,7 +11237,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 519.7,
    "protein": 15.0,
@@ -10920,7 +11280,10 @@
   "description": "Zambian maize meal served with okra and tomato.",
   "description_bn": "ঢেঁড়স ও টমেটোর সঙ্গে পরিবেশিত জাম্বিয়ার নশিমা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "nshima-katapa",
@@ -10958,7 +11321,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Cassava, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cassava, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Cornmeal, Cassava, Tomato and Capsicum and stir to mix everything together.",
@@ -10968,7 +11331,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, কাসাভা, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাসাভা, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ভুট্টার গুঁড়া, কাসাভা, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10980,7 +11343,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 726.7,
    "protein": 15.2,
@@ -11023,7 +11386,10 @@
   "description": "Zambian maize meal served with cassava leaves and tomato.",
   "description_bn": "কাসাভা পাতা ও টমেটোর সঙ্গে পরিবেশিত জাম্বিয়ার নশিমা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "ifisashi-vegetables",
@@ -11061,16 +11427,16 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Peanuts (China Badam), Pumpkin, Potato, Carrot, Cabbage and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin, Potato, Carrot, Cabbage and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Peanuts (China Badam), Pumpkin, Potato, Carrot, Cabbage and Tomato and stir to mix everything together.",
+   "Add Peanuts, Pumpkin, Potato, Carrot, Cabbage and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Onion, Garlic and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিনা বাদাম, কুমড়া, আলু, গাজর, বাঁধাকপি ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া, আলু, গাজর, বাঁধাকপি ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "চিনা বাদাম, কুমড়া, আলু, গাজর, বাঁধাকপি ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -11081,7 +11447,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 465.3,
    "protein": 17.4,
@@ -11124,7 +11490,10 @@
   "description": "Zambian groundnut stew with pumpkin, potato and cabbage.",
   "description_bn": "কুমড়া, আলু ও বাঁধাকপি দিয়ে জাম্বিয়ার চিনাবাদামের ইফিসাশি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "kapenta-stew",
@@ -11184,7 +11553,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 310.7,
    "protein": 37.3,
@@ -11227,7 +11596,10 @@
   "description": "Zambian kapenta stewed with tomato, onion and peppers.",
   "description_bn": "টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে জাম্বিয়ার কাপেন্তার তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "tilapia-stew-zambia",
@@ -11287,7 +11659,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 423.7,
    "protein": 57.9,
@@ -11330,7 +11702,10 @@
   "description": "Zambian tilapia stewed with tomato, onion and peppers.",
   "description_bn": "টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে জাম্বিয়ার তেলাপিয়ার তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "mushroom-stew-zambia",
@@ -11390,7 +11765,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 198.7,
    "protein": 10.5,
@@ -11433,7 +11808,10 @@
   "description": "Zambian mushroom stewed with tomato, onion and peppers.",
   "description_bn": "টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে জাম্বিয়ার মাশরুমের তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "zambia-maize-beans",
@@ -11491,7 +11869,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 444.7,
    "protein": 22.9,
@@ -11533,7 +11911,10 @@
   "description": "Maize and kidney beans cooked together with tomato and onion.",
   "description_bn": "টমেটো ও পেঁয়াজ দিয়ে একসঙ্গে রান্না করা ভুট্টা ও রাজমা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "zambia-rice-beans",
@@ -11591,7 +11972,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1030.7,
    "protein": 32.0,
@@ -11633,7 +12014,10 @@
   "description": "Rice and kidney beans cooked with tomato, onion and black pepper.",
   "description_bn": "টমেটো, পেঁয়াজ ও গোলমরিচ দিয়ে রান্না করা ভাত ও রাজমা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "zambia-katapa-groundnuts",
@@ -11669,17 +12053,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Cassava Leaves, Peanuts (China Badam), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cassava Leaves, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Cassava Leaves, Peanuts (China Badam) and Tomato and stir to mix everything together.",
+   "Add Cassava Leaves, Peanuts and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কাসাভার পাতা, চিনা বাদাম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাসাভার পাতা, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কাসাভার পাতা, চিনা বাদাম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11691,7 +12075,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 317.3,
    "protein": 18.1,
@@ -11733,7 +12117,10 @@
   "description": "Cassava leaves simmered in groundnut sauce with tomato and onion.",
   "description_bn": "টমেটো ও পেঁয়াজ দিয়ে বাদামের সসে রান্না করা কাসাভা পাতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "zambia-mushroom-groundnuts",
@@ -11769,17 +12156,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Mushroom, Peanuts (China Badam), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mushroom, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Mushroom, Peanuts (China Badam) and Tomato and stir to mix everything together.",
+   "Add Mushroom, Peanuts and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মাশরুম, চিনা বাদাম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মাশরুম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মাশরুম, চিনা বাদাম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11791,7 +12178,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 313.3,
    "protein": 16.8,
@@ -11833,7 +12220,10 @@
   "description": "Mushrooms simmered in groundnut sauce with tomato and onion.",
   "description_bn": "টমেটো ও পেঁয়াজ দিয়ে বাদামের সসে রান্না করা মাশরুম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "zambia-impwa-groundnuts",
@@ -11869,17 +12259,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Brinjal, Peanuts (China Badam), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Brinjal, Peanuts (China Badam) and Tomato and stir to mix everything together.",
+   "Add Eggplant, Peanuts and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেগুন, চিনা বাদাম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বেগুন, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বেগুন, চিনা বাদাম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11891,7 +12281,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 317.8,
    "protein": 13.6,
@@ -11933,7 +12323,10 @@
   "description": "Garden eggplant simmered in groundnut sauce with tomato and onion.",
   "description_bn": "টমেটো ও পেঁয়াজ দিয়ে বাদামের সসে রান্না করা বেগুন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "zambia-dried-fish-groundnuts",
@@ -11969,17 +12362,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Dried Fish, Peanuts (China Badam), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Dried Fish, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Dried Fish, Peanuts (China Badam) and Tomato and stir to mix everything together.",
+   "Add Dried Fish, Peanuts and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "শুকনো মাছ, চিনা বাদাম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "শুকনো মাছ, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "শুকনো মাছ, চিনা বাদাম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11991,7 +12384,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 425.3,
    "protein": 43.5,
@@ -12033,7 +12426,10 @@
   "description": "Dried fish simmered in groundnut sauce with tomato and onion.",
   "description_bn": "টমেটো ও পেঁয়াজ দিয়ে বাদামের সসে রান্না করা শুকনো মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "zambia-bream-vegetables",
@@ -12093,7 +12489,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 309.7,
    "protein": 34.4,
@@ -12136,7 +12532,10 @@
   "description": "Bream cooked with tomato, onion and peppers.",
   "description_bn": "টমেটো, পেঁয়াজ ও মরিচ দিয়ে রান্না করা ব্রিম মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "zambia-catfish-vegetables",
@@ -12196,7 +12595,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 323.2,
    "protein": 30.5,
@@ -12239,7 +12638,10 @@
   "description": "Catfish cooked with tomato, onion and peppers.",
   "description_bn": "টমেটো, পেঁয়াজ ও মরিচ দিয়ে রান্না করা ক্যাটফিশ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "zambia-fried-kapenta",
@@ -12297,7 +12699,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 431.6,
    "protein": 28.3,
@@ -12339,7 +12741,10 @@
   "description": "Small kapenta fish fried crisp with tomato, onion and lemon.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে মুচমুচে করে ভাজা ছোট কাপেন্টা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "zambia-tilapia-curry",
@@ -12401,7 +12806,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 608.4,
    "protein": 58.6,
@@ -12445,7 +12850,10 @@
   "description": "Tilapia simmered in spiced coconut milk with tomato and turmeric.",
   "description_bn": "টমেটো ও হলুদ দিয়ে মসলাদার নারকেলের দুধে রান্না করা তিলাপিয়ার কারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "shongonono-zambia",
@@ -12481,7 +12889,7 @@
   "steps_en": [
    "Wash and prepare Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Sunflower Oil in a pan over medium heat.",
-   "Add Onion and cook until soft and fragrant, stirring often, then add Green Chilli and Lobon Mota (Coarse Salt) and stir until fragrant.",
+   "Add Onion and cook until soft and fragrant, stirring often, then add Green Chilli and Coarse Salt and stir until fragrant.",
    "Add Tomato in a single layer and fry until golden on one side.",
    "Turn them over and fry the other side until golden and cooked through.",
    "Stir in Garlic and Coriander Leaves near the end so they stay fresh.",
@@ -12501,7 +12909,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 256.0,
    "protein": 3.1,
@@ -12542,7 +12950,10 @@
   "description": "Seasonal green grasshoppers fried crisp with onion, tomato and chilli, a Zambian rainy season delicacy.",
   "description_bn": "মৌসুমি সবুজ ফড়িং পেঁয়াজ, টমেটো ও মরিচ দিয়ে মুচমুচে ভাজা, জাম্বিয়ার বর্ষার বিশেষ খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "chikwanga-zambia",
@@ -12574,9 +12985,9 @@
    "নারকেল"
   ],
   "steps_en": [
-   "Wash and prepare Cassava, Sugar and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cassava — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
-   "Add Lobon Chikon (Fine Salt) and stir until fragrant.",
+   "Add Fine Salt and stir until fragrant.",
    "Add Cassava, Sugar, Water and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coconut near the end so it stays fresh.",
@@ -12584,7 +12995,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কাসাভা, চিনি ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাসাভা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "চিকন লবণ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কাসাভা, চিনি, পানি ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12596,7 +13007,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 862.7,
    "protein": 7.7,
@@ -12636,7 +13047,10 @@
   "description": "Grated cassava steamed with coconut milk and sugar into a dense moist cake, eaten as a side dish or snack.",
   "description_bn": "কাসাভা ও নারকেলের দুধ দিয়ে ভাপে তৈরি ঘন নরম কেক, সাইড ডিশ বা নাশতা হিসেবে খাওয়া হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "chikwamba-zambia",
@@ -12677,7 +13091,7 @@
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
    "Add Banana, Tomato and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Peanuts (China Badam) and Coriander Leaves near the end so they stay fresh.",
+   "Stir in Peanuts and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -12694,7 +13108,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 568.3,
    "protein": 14.2,
@@ -12736,7 +13150,10 @@
   "description": "Green bananas simmered in coconut sauce with tomato and onion, served as a relish with nshima.",
   "description_bn": "কাঁচা কলা নারকেলের ঝোলে টমেটো ও পেঁয়াজ দিয়ে রান্না, এনশিমার সাথে পরিবেশিত হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "umushibwamosa",
@@ -12778,7 +13195,7 @@
   "steps_en": [
    "Wash and prepare Red Kidney Beans, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Sunflower Oil in a large pot over medium heat.",
-   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Lobon Mota (Coarse Salt) and stir until fragrant.",
+   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Coarse Salt and stir until fragrant.",
    "Add Red Kidney Beans and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum, Coriander Leaves and Green Chilli near the end so they stay fresh.",
@@ -12798,7 +13215,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 481.5,
    "protein": 18.0,
@@ -12842,7 +13259,10 @@
   "description": "Bean stew slow cooked with onion, tomato and spices, served with nshima.",
   "description_bn": "পেঁয়াজ, টমেটো ও মসলা দিয়ে ধীরে রান্না করা শিমের তরকারি, এনশিমার সাথে পরিবেশিত হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "tute-ne-mbalala",
@@ -12872,16 +13292,16 @@
    "পানি"
   ],
   "steps_en": [
-   "Wash and prepare Cassava, Peanuts (China Badam) and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cassava — cut them into even pieces so they cook at the same speed.",
    "Heat Sunflower Oil in a large pot over medium heat.",
-   "Add Lobon Mota (Coarse Salt) and stir until fragrant.",
-   "Add Cassava, Peanuts (China Badam) and Water and stir to mix everything together.",
+   "Add Coarse Salt and stir until fragrant.",
+   "Add Cassava, Peanuts and Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কাসাভা, চিনা বাদাম ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাসাভা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে সূর্যমুখী তেল গরম করুন।",
    "মোটা লবণ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কাসাভা, চিনা বাদাম ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12892,7 +13312,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 586.9,
    "protein": 9.8,
@@ -12930,7 +13350,10 @@
   "description": "Soaked cassava roasted over charcoal and eaten with salted roasted groundnuts, a Zambian street snack.",
   "description_bn": "ভেজানো কাসাভা কয়লায় সেঁকে লবণ দেওয়া ভাজা বাদামের সাথে খাওয়া হয়, জাম্বিয়ার রাস্তার নাশতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "chilli-chicken-gizzards-zambia",
@@ -12974,7 +13397,7 @@
   "steps_en": [
    "Wash and prepare Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Sunflower Oil in a large pot over medium heat.",
-   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli, Black Pepper and Lobon Mota (Coarse Salt) and stir until fragrant.",
+   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli, Black Pepper and Coarse Salt and stir until fragrant.",
    "Add Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves, Lemon and Ginger near the end so they stay fresh.",
@@ -12994,7 +13417,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 313.5,
    "protein": 5.3,
@@ -13039,7 +13462,10 @@
   "description": "Chicken gizzards cooked with chilli, tomato and onion into a spicy relish, a Zambian favourite.",
   "description_bn": "মুরগির গিজার্ড মরিচ, টমেটো ও পেঁয়াজ দিয়ে ঝাল তরকারি হিসেবে রান্না, জাম্বিয়ার প্রিয় খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "buka-zambia",
@@ -13079,7 +13505,7 @@
   "steps_en": [
    "Wash and prepare Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Sunflower Oil in a large pot over medium heat.",
-   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Lobon Mota (Coarse Salt) and Green Chilli and stir until fragrant.",
+   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coarse Salt and Green Chilli and stir until fragrant.",
    "Add Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and the stew has thickened a little.",
    "Stir in Lemon and Coriander Leaves near the end so they stay fresh.",
@@ -13099,7 +13525,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 300.5,
    "protein": 5.0,
@@ -13142,7 +13568,10 @@
   "description": "Buka, a large Lake Tanganyika fish from Mpulungu, fried and simmered in tomato and onion sauce.",
   "description_bn": "মপুলুঙ্গুর টাঙ্গানিকা হ্রদের বড় বুকা মাছ ভেজে টমেটো ও পেঁয়াজের ঝোলে রান্না করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "sweet-potato-chips-zambia",
@@ -13176,7 +13605,7 @@
   "steps_en": [
    "Wash and prepare Sweet Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Sunflower Oil in a large pot over medium heat.",
-   "Add Lobon Mota (Coarse Salt), Black Pepper and Green Chilli and stir until fragrant.",
+   "Add Coarse Salt, Black Pepper and Green Chilli and stir until fragrant.",
    "Add Sweet Potato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon near the end so it stays fresh.",
@@ -13196,7 +13625,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 329.3,
    "protein": 3.4,
@@ -13236,7 +13665,10 @@
   "description": "Crisp fried sweet potato slices seasoned with salt, pepper and chilli, a Zambian street snack.",
   "description_bn": "মুচমুচে ভাজা মিষ্টি আলুর টুকরো, লবণ, গোলমরিচ ও মরিচ দিয়ে মসলা দেওয়া, জাম্বিয়ার রাস্তার নাশতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "scones-zambia",
@@ -13272,16 +13704,16 @@
    "নারকেল"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Sugar, Baking Powder and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Butter in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Sugar, Baking Powder, Egg and Milk and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Baking Powder, Egg and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cardamom and Coconut near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চিনি, বেকিং পাউডার ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "ময়দা, চিনি, বেকিং পাউডার, ডিম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13292,7 +13724,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1453.1,
    "protein": 40.5,
@@ -13334,7 +13766,10 @@
   "description": "Soft baked scones sold by street vendors, eaten with tea.",
   "description_bn": "রাস্তার দোকানে বিক্রি হওয়া নরম বেক করা স্কোনস, চায়ের সাথে খাওয়া হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "beef-groundnut-zambia",
@@ -13374,9 +13809,9 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Peanut Butter, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Black Pepper and Lobon Mota (Coarse Salt) and stir until fragrant.",
+   "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Black Pepper and Coarse Salt and stir until fragrant.",
    "Add Beef, Peanut Butter and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum and Coriander Leaves near the end so they stay fresh.",
@@ -13384,7 +13819,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, চিনাবাদাম মাখন, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও মোটা লবণ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর মাংস, চিনাবাদাম মাখন ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13396,7 +13831,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 794.6,
    "protein": 64.1,
@@ -13440,7 +13875,10 @@
   "description": "Beef simmered in a thick groundnut sauce with tomato, onion and ginger, served with nshima.",
   "description_bn": "গরুর মাংস টমেটো, পেঁয়াজ ও আদা দিয়ে ঘন বাদামের ঝোলে রান্না, এনশিমার সাথে পরিবেশিত হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "nshima-mushrooms-zambia",
@@ -13476,7 +13914,7 @@
    "চিনাবাদাম মাখন"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Mushroom, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mushroom, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Cornmeal, Mushroom, Tomato and Capsicum and stir to mix everything together.",
@@ -13486,7 +13924,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, মাশরুম, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মাশরুম, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ভুট্টার গুঁড়া, মাশরুম, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13498,7 +13936,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 676.6,
    "protein": 24.5,
@@ -13540,7 +13978,10 @@
   "description": "Maize meal porridge served with mushroom relish, a Zambian dish.",
   "description_bn": "মাশরুমের তরকারি দিয়ে ভুট্টার পোরিজ, জাম্বিয়ার খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "chicken-ifisashi-zambia",
@@ -13576,7 +14017,7 @@
    "আদা"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Peanut Butter, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Chicken, Peanut Butter, Tomato and Capsicum and stir to mix everything together.",
@@ -13586,7 +14027,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, চিনাবাদাম মাখন, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মুরগি, চিনাবাদাম মাখন, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13598,7 +14039,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 619.6,
    "protein": 73.9,
@@ -13640,7 +14081,10 @@
   "description": "Chicken in groundnut stew, a Zambian ifisashi.",
   "description_bn": "চিনাবাদামের ঝোলে মুরগি, জাম্বিয়ার ইফিসাশি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "kapenta-vegetables-zambia",
@@ -13698,7 +14142,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 464.1,
    "protein": 37.7,
@@ -13740,7 +14184,10 @@
   "description": "Small dried fish cooked with vegetables, a Zambian dish.",
   "description_bn": "সবজি দিয়ে রান্না ছোট শুকনো মাছ, জাম্বিয়ার খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "zambian-cassava-groundnuts",
@@ -13774,7 +14221,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Cassava, Peanut Butter, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cassava, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Cassava, Peanut Butter, Tomato and Capsicum and stir to mix everything together.",
@@ -13784,7 +14231,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কাসাভা, চিনাবাদাম মাখন, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাসাভা, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "কাসাভা, চিনাবাদাম মাখন, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13796,7 +14243,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 521.6,
    "protein": 13.8,
@@ -13837,7 +14284,10 @@
   "description": "Cassava cooked in groundnut sauce, a Zambian dish.",
   "description_bn": "চিনাবাদামের সসে কাসাভা, জাম্বিয়ার খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "zambian-maize-groundnut-porridge",
@@ -13867,15 +14317,15 @@
    "কলা"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Peanuts (China Badam), Sugar and Banana — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Banana — cut them into even pieces so they cook at the same speed.",
    "Heat Milk in a large pot over medium heat.",
-   "Add Cornmeal, Peanuts (China Badam), Sugar, Banana and Milk and stir to mix everything together.",
+   "Add Cornmeal, Peanuts, Sugar, Banana and Milk and stir to mix everything together.",
    "Simmer gently, stirring now and then, until thick and creamy.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, চিনা বাদাম, চিনি ও কলা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কলা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ গরম করুন।",
    "ভুট্টার গুঁড়া, চিনা বাদাম, চিনি, কলা ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "হালকা আঁচে সেদ্ধ করুন, মাঝে মাঝে নেড়ে, যতক্ষণ না ঘন ও মসৃণ হয়।",
@@ -13885,7 +14335,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 720.8,
    "protein": 20.1,
@@ -13923,7 +14373,10 @@
   "description": "Maize porridge with groundnuts and banana, a Zambian dish.",
   "description_bn": "চিনাবাদাম ও কলা দিয়ে ভুট্টার পোরিজ, জাম্বিয়ার খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "zambian-pumpkin-groundnuts",
@@ -13957,7 +14410,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Pumpkin, Peanut Butter, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Pumpkin, Peanut Butter, Tomato and Capsicum and stir to mix everything together.",
@@ -13967,7 +14420,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কুমড়া, চিনাবাদাম মাখন, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "কুমড়া, চিনাবাদাম মাখন, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13979,7 +14432,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 307.6,
    "protein": 12.7,
@@ -14020,7 +14473,10 @@
   "description": "Pumpkin cooked in groundnut sauce, a Zambian dish.",
   "description_bn": "চিনাবাদামের সসে কুমড়ো, জাম্বিয়ার খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "zambian-eggplant-stew",
@@ -14054,17 +14510,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Tomato, Onion, Capsicum and Peanut Butter — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Eggplant (Brinjal), Tomato, Capsicum and Peanut Butter and stir to mix everything together.",
+   "Add Eggplant, Tomato, Capsicum and Peanut Butter and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and the stew has thickened a little.",
    "Stir in Coriander Leaves near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেগুন, টমেটো, পেঁয়াজ, ক্যাপসিকাম ও চিনাবাদাম মাখন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বেগুন, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "বেগুন, টমেটো, ক্যাপসিকাম ও চিনাবাদাম মাখন দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14076,7 +14532,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 319.1,
    "protein": 13.2,
@@ -14117,7 +14573,10 @@
   "description": "Eggplant stewed with tomato and groundnuts, a Zambian dish.",
   "description_bn": "টমেটো ও চিনাবাদাম দিয়ে বেগুনের ঝোল, জাম্বিয়ার খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "zambian-green-bean-stew",
@@ -14151,7 +14610,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Green Beans, Tomato, Onion, Capsicum and Peanut Butter — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Green Beans, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Green Beans, Tomato, Capsicum and Peanut Butter and stir to mix everything together.",
@@ -14161,7 +14620,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "সবুজ শিম, টমেটো, পেঁয়াজ, ক্যাপসিকাম ও চিনাবাদাম মাখন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সবুজ শিম, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "সবুজ শিম, টমেটো, ক্যাপসিকাম ও চিনাবাদাম মাখন দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14173,7 +14632,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 328.1,
    "protein": 14.4,
@@ -14214,7 +14673,10 @@
   "description": "Green beans stewed with tomato and groundnuts, a Zambian dish.",
   "description_bn": "টমেটো ও চিনাবাদাম দিয়ে সবুজ মটরশুঁটির ঝোল, জাম্বিয়ার খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "zambian-mango-pudding",
@@ -14246,7 +14708,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Mango and Sugar.",
+   "Wash and prepare Mango.",
    "Heat Milk, Butter and Cream in a pan over medium heat.",
    "Add Mango, Sugar, Milk and Cream and cook gently, stirring often.",
    "Keep cooking gently until thickened and set.",
@@ -14255,7 +14717,7 @@
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "আম ও চিনি ধুয়ে প্রস্তুত করুন।",
+   "আম ধুয়ে প্রস্তুত করুন।",
    "কড়াইয়ে মাঝারি আঁচে দুধ, মাখন ও ক্রিম গরম করুন।",
    "আম, চিনি, দুধ ও ক্রিম দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
    "ঘন ও জমাট বাঁধা পর্যন্ত হালকা আঁচে রান্না করতে থাকুন।",
@@ -14266,7 +14728,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 481.8,
    "protein": 6.5,
@@ -14306,7 +14768,10 @@
   "description": "Mango pudding with milk and cream, a Zambian sweet.",
   "description_bn": "দুধ ও ক্রিম দিয়ে আমের পুডিং, জাম্বিয়ার মিষ্টি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  },
  {
   "id": "zambian-guava-jam",
@@ -14336,7 +14801,7 @@
    "গোলাপ জল"
   ],
   "steps_en": [
-   "Wash and prepare Guava, Sugar, Lemon, Lime and Rose Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Guava, Lemon and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Guava, Sugar, Lemon, Lime and Rose Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -14344,7 +14809,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "পেয়ারা, চিনি, লেবু, কাগজি লেবু ও গোলাপ জল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেয়ারা, লেবু ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেয়ারা, চিনি, লেবু, কাগজি লেবু ও গোলাপ জল দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14354,7 +14819,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 136.2,
    "protein": 3.5,
@@ -14392,6 +14857,9 @@
   "description": "Sweet guava jam, a Zambian preserve.",
   "description_bn": "মিষ্টি পেয়ারার জ্যাম, জাম্বিয়ার সংরক্ষিত খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Zambia"
+  ]
  }
 ]
