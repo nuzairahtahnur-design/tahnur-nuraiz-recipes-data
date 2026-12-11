@@ -105,7 +105,11 @@
    "capsicum"
   ],
   "description": "Khmer Grilled Fish — grilled cod with lemon, garlic and parsley.",
-  "description_bn": "খেমার গ্রিলড মাছ — লেবু, রসুন ও পার্সলে দিয়ে গ্রিল করা কড মাছ।"
+  "description_bn": "খেমার গ্রিলড মাছ — লেবু, রসুন ও পার্সলে দিয়ে গ্রিল করা কড মাছ।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-chocolate-cake",
@@ -213,7 +217,11 @@
    "vanilla-bean"
   ],
   "description": "Khmer Chocolate Cake — rich chocolate cake with a soft crumb.",
-  "description_bn": "খেমার চকোলেট কেক — নরম ও সমৃদ্ধ চকোলেটের কেক।"
+  "description_bn": "খেমার চকোলেট কেক — নরম ও সমৃদ্ধ চকোলেটের কেক।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-cabbage-salad",
@@ -321,7 +329,11 @@
    "dhonepata"
   ],
   "description": "Khmer Cabbage Salad — crunchy cabbage salad with carrot, lemon and olive oil.",
-  "description_bn": "খেমার বাঁধাকপির সালাদ — গাজর, লেবু ও অলিভ অয়েল দিয়ে মুচমুচে বাঁধাকপির সালাদ।"
+  "description_bn": "খেমার বাঁধাকপির সালাদ — গাজর, লেবু ও অলিভ অয়েল দিয়ে মুচমুচে বাঁধাকপির সালাদ।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-tomato-soup",
@@ -429,7 +441,11 @@
    "basil"
   ],
   "description": "Khmer Tomato Soup — smooth tomato soup with onion, garlic and butter.",
-  "description_bn": "খেমার টমেটোর স্যুপ — পেঁয়াজ, রসুন ও মাখন দিয়ে মসৃণ টমেটোর স্যুপ।"
+  "description_bn": "খেমার টমেটোর স্যুপ — পেঁয়াজ, রসুন ও মাখন দিয়ে মসৃণ টমেটোর স্যুপ।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-vegetable-soup",
@@ -539,7 +555,11 @@
    "dhonepata"
   ],
   "description": "Khmer Vegetable Soup — hearty soup with carrot, potato, celery and onion.",
-  "description_bn": "খেমার সবজির স্যুপ — গাজর, আলু, সেলারি ও পেঁয়াজ দিয়ে ঘন স্যুপ।"
+  "description_bn": "খেমার সবজির স্যুপ — গাজর, আলু, সেলারি ও পেঁয়াজ দিয়ে ঘন স্যুপ।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-pumpkin-curry",
@@ -641,7 +661,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "curry-powder",
    "piyaj",
    "tomato",
@@ -654,7 +674,11 @@
    "chilli-powder"
   ],
   "description": "Khmer Pumpkin Curry — pumpkin curry with curry powder and tomato.",
-  "description_bn": "খেমার মিষ্টি কুমড়ার কারি — কারি মসলা ও টমেটো দিয়ে মিষ্টি কুমড়ার তরকারি।"
+  "description_bn": "খেমার মিষ্টি কুমড়ার কারি — কারি মসলা ও টমেটো দিয়ে মিষ্টি কুমড়ার তরকারি।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-mushroom-curry",
@@ -769,7 +793,11 @@
    "chilli-powder"
   ],
   "description": "Khmer Mushroom Curry — mushroom curry with curry powder and tomato.",
-  "description_bn": "খেমার মাশরুমের কারি — কারি মসলা ও টমেটো দিয়ে মাশরুমের তরকারি।"
+  "description_bn": "খেমার মাশরুমের কারি — কারি মসলা ও টমেটো দিয়ে মাশরুমের তরকারি।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-vegetable-curry",
@@ -884,7 +912,11 @@
    "chilli-powder"
   ],
   "description": "Khmer Vegetable Curry — mixed vegetable curry with curry powder and tomato.",
-  "description_bn": "খেমার সবজির কারি — কারি মসলা ও টমেটো দিয়ে মিশ্র সবজির তরকারি।"
+  "description_bn": "খেমার সবজির কারি — কারি মসলা ও টমেটো দিয়ে মিশ্র সবজির তরকারি।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-prawn-curry",
@@ -999,7 +1031,11 @@
    "dhonepata"
   ],
   "description": "Khmer Prawn Curry — prawn curry with coconut milk and curry powder.",
-  "description_bn": "খেমার চিংড়ির কারি — নারকেলের দুধ ও কারি মসলা দিয়ে চিংড়ির তরকারি।"
+  "description_bn": "খেমার চিংড়ির কারি — নারকেলের দুধ ও কারি মসলা দিয়ে চিংড়ির তরকারি।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-lamb-curry",
@@ -1114,7 +1150,11 @@
    "dhonepata"
   ],
   "description": "Khmer Lamb Curry — lamb curry with coconut milk and curry powder.",
-  "description_bn": "খেমার ভেড়ার কারি — নারকেলের দুধ ও কারি মসলা দিয়ে ভেড়ার মাংসের তরকারি।"
+  "description_bn": "খেমার ভেড়ার কারি — নারকেলের দুধ ও কারি মসলা দিয়ে ভেড়ার মাংসের তরকারি।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-coconut-rice",
@@ -1230,7 +1270,11 @@
    "kacha-morich"
   ],
   "description": "Khmer Coconut Rice — Khmer fragrant rice cooked in coconut milk with onion and pepper.",
-  "description_bn": "খমের নারকেল ভাত — নারকেল দুধে পেঁয়াজ ও মরিচ দিয়ে রান্না করা খমের সুগন্ধি ভাত।"
+  "description_bn": "খমের নারকেল ভাত — নারকেল দুধে পেঁয়াজ ও মরিচ দিয়ে রান্না করা খমের সুগন্ধি ভাত।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-lemon-cake",
@@ -1342,7 +1386,11 @@
    "icing-sugar"
   ],
   "description": "Khmer Lemon Cake — Khmer soft baked cake bright with fresh lemon.",
-  "description_bn": "খমের লেবুর কেক — তাজা লেবুর স্বাদে তৈরি খমের নরম কেক।"
+  "description_bn": "খমের লেবুর কেক — তাজা লেবুর স্বাদে তৈরি খমের নরম কেক।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-grilled-shrimp",
@@ -1454,7 +1502,11 @@
    "lime"
   ],
   "description": "Khmer Grilled Shrimp — Khmer shrimp grilled with garlic, lemon and chilli.",
-  "description_bn": "খমের ঝলসানো চিংড়ি — রসুন, লেবু ও মরিচ দিয়ে তৈরি খমের ঝলসানো চিংড়ি।"
+  "description_bn": "খমের ঝলসানো চিংড়ি — রসুন, লেবু ও মরিচ দিয়ে তৈরি খমের ঝলসানো চিংড়ি।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-eggplant-curry",
@@ -1570,7 +1622,11 @@
    "lemon"
   ],
   "description": "Khmer Eggplant Curry — Khmer eggplant simmered with tomato, ginger and cumin.",
-  "description_bn": "খমের বেগুনের তরকারি — টমেটো, আদা ও জিরা দিয়ে রান্না করা খমের বেগুনের তরকারি।"
+  "description_bn": "খমের বেগুনের তরকারি — টমেটো, আদা ও জিরা দিয়ে রান্না করা খমের বেগুনের তরকারি।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-green-bean-curry",
@@ -1686,7 +1742,11 @@
    "capsicum"
   ],
   "description": "Khmer Green Bean Curry — Khmer green beans simmered with tomato and coconut milk.",
-  "description_bn": "খমের সবুজ শিমের তরকারি — টমেটো ও নারকেল দুধ দিয়ে রান্না করা খমের সবুজ শিমের তরকারি।"
+  "description_bn": "খমের সবুজ শিমের তরকারি — টমেটো ও নারকেল দুধ দিয়ে রান্না করা খমের সবুজ শিমের তরকারি।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-cauliflower-curry",
@@ -1802,7 +1862,11 @@
    "lemon"
   ],
   "description": "Khmer Cauliflower Curry — Khmer cauliflower simmered with tomato, ginger and cumin.",
-  "description_bn": "খমের ফুলকপির তরকারি — টমেটো, আদা ও জিরা দিয়ে রান্না করা খমের ফুলকপির তরকারি।"
+  "description_bn": "খমের ফুলকপির তরকারি — টমেটো, আদা ও জিরা দিয়ে রান্না করা খমের ফুলকপির তরকারি।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-spinach-soup",
@@ -1920,7 +1984,11 @@
    "capsicum"
   ],
   "description": "Khmer Spinach Soup — Khmer light soup of spinach with potato and coconut milk.",
-  "description_bn": "খমের পালং শাকের স্যুপ — আলু ও নারকেল দুধ দিয়ে তৈরি খমের পালং শাকের হালকা স্যুপ।"
+  "description_bn": "খমের পালং শাকের স্যুপ — আলু ও নারকেল দুধ দিয়ে তৈরি খমের পালং শাকের হালকা স্যুপ।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-carrot-salad",
@@ -2036,7 +2104,11 @@
    "kacha-morich"
   ],
   "description": "Khmer Carrot Salad — Khmer spiced carrot salad with walnuts and vinegar.",
-  "description_bn": "খমের গাজরের সালাদ — আখরোট ও ভিনেগার দিয়ে তৈরি খমের মসলাদার গাজরের সালাদ।"
+  "description_bn": "খমের গাজরের সালাদ — আখরোট ও ভিনেগার দিয়ে তৈরি খমের মসলাদার গাজরের সালাদ।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-cucumber-salad",
@@ -2152,7 +2224,11 @@
    "kacha-morich"
   ],
   "description": "Khmer Cucumber Salad — Khmer crisp salad of cucumber with onion and chilli.",
-  "description_bn": "খমের শসার সালাদ — পেঁয়াজ ও মরিচ দিয়ে তৈরি খমের মচমচে শসার সালাদ।"
+  "description_bn": "খমের শসার সালাদ — পেঁয়াজ ও মরিচ দিয়ে তৈরি খমের মচমচে শসার সালাদ।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-tomato-salad",
@@ -2270,7 +2346,11 @@
    "kacha-morich"
   ],
   "description": "Khmer Tomato Salad — Khmer fresh salad of ripe tomato with onion and herbs.",
-  "description_bn": "খমের টমেটোর সালাদ — পেঁয়াজ ও ভেষজ দিয়ে তৈরি খমের পাকা টমেটোর তাজা সালাদ।"
+  "description_bn": "খমের টমেটোর সালাদ — পেঁয়াজ ও ভেষজ দিয়ে তৈরি খমের পাকা টমেটোর তাজা সালাদ।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-taro-soup-kh",
@@ -2383,7 +2463,11 @@
    "capsicum"
   ],
   "description": "Khmer taro soup — taro simmered in coconut milk with ginger, onion and garlic.",
-  "description_bn": "খেমার তারো স্যুপ — নারকেল দুধে আদা, পেঁয়াজ ও রসুন দিয়ে রান্না করা কচু।"
+  "description_bn": "খেমার তারো স্যুপ — নারকেল দুধে আদা, পেঁয়াজ ও রসুন দিয়ে রান্না করা কচু।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-pumpkin-soup-kh",
@@ -2494,7 +2578,11 @@
    "capsicum"
   ],
   "description": "Khmer pumpkin soup — pumpkin simmered in coconut milk with ginger and onion.",
-  "description_bn": "খেমার কুমড়ার স্যুপ — নারকেল দুধে আদা ও পেঁয়াজ দিয়ে রান্না করা কুমড়ার স্যুপ।"
+  "description_bn": "খেমার কুমড়ার স্যুপ — নারকেল দুধে আদা ও পেঁয়াজ দিয়ে রান্না করা কুমড়ার স্যুপ।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-banana-cake-kh",
@@ -2607,7 +2695,11 @@
    "elach"
   ],
   "description": "Khmer banana cake — moist cake with ripe banana, butter and walnuts.",
-  "description_bn": "খেমার ব্যানানা কেক — পাকা কলা, মাখন ও আখরোট দিয়ে তৈরি নরম কেক।"
+  "description_bn": "খেমার ব্যানানা কেক — পাকা কলা, মাখন ও আখরোট দিয়ে তৈরি নরম কেক।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-grilled-chicken-kh",
@@ -2711,7 +2803,11 @@
    "piyaj"
   ],
   "description": "Khmer grilled chicken — chicken grilled with lime, garlic and olive oil.",
-  "description_bn": "খেমার গ্রিলড চিকেন — লেবু, রসুন ও জলপাই তেল দিয়ে গ্রিল করা মুরগি।"
+  "description_bn": "খেমার গ্রিলড চিকেন — লেবু, রসুন ও জলপাই তেল দিয়ে গ্রিল করা মুরগি।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-fish-soup-kh",
@@ -2825,7 +2921,11 @@
    "gajor"
   ],
   "description": "Khmer fish soup — snapper simmered with tomato, onion, peppers and lemon.",
-  "description_bn": "খেমার মাছের স্যুপ — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও লেবু দিয়ে রান্না করা স্ন্যাপার।"
+  "description_bn": "খেমার মাছের স্যুপ — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও লেবু দিয়ে রান্না করা স্ন্যাপার।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-beef-soup-kh",
@@ -2939,7 +3039,11 @@
    "roshun"
   ],
   "description": "Khmer beef soup — beef slow-cooked with potato, carrot, onion and tomato.",
-  "description_bn": "খেমার গরুর মাংসের স্যুপ — আলু, গাজর, পেঁয়াজ ও টমেটো দিয়ে ধীরে রান্না করা গরুর মাংসের স্যুপ।"
+  "description_bn": "খেমার গরুর মাংসের স্যুপ — আলু, গাজর, পেঁয়াজ ও টমেটো দিয়ে ধীরে রান্না করা গরুর মাংসের স্যুপ।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-chicken-soup-kh",
@@ -3050,7 +3154,11 @@
    "tomato"
   ],
   "description": "Khmer chicken soup — chicken simmered with potato, carrot, onion and peppers.",
-  "description_bn": "খেমার মুরগির স্যুপ — আলু, গাজর, পেঁয়াজ ও ক্যাপসিকাম দিয়ে রান্না করা মুরগির স্যুপ।"
+  "description_bn": "খেমার মুরগির স্যুপ — আলু, গাজর, পেঁয়াজ ও ক্যাপসিকাম দিয়ে রান্না করা মুরগির স্যুপ।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-fish-curry-kh",
@@ -3168,7 +3276,11 @@
    "dhonepata"
   ],
   "description": "Khmer fish curry — snapper simmered in coconut milk with ginger and turmeric.",
-  "description_bn": "খেমার মাছের ঝোল — নারকেল দুধে আদা ও হলুদ দিয়ে রান্না করা স্ন্যাপার।"
+  "description_bn": "খেমার মাছের ঝোল — নারকেল দুধে আদা ও হলুদ দিয়ে রান্না করা স্ন্যাপার।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-beef-curry-kh",
@@ -3286,7 +3398,11 @@
    "dhonepata"
   ],
   "description": "Khmer beef curry — beef simmered in coconut milk with ginger and turmeric.",
-  "description_bn": "খেমার গরুর ঝোল — নারকেল দুধে আদা ও হলুদ দিয়ে রান্না করা গরুর মাংস।"
+  "description_bn": "খেমার গরুর ঝোল — নারকেল দুধে আদা ও হলুদ দিয়ে রান্না করা গরুর মাংস।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-chicken-curry-kh",
@@ -3404,7 +3520,11 @@
    "dhonepata"
   ],
   "description": "Khmer chicken curry — chicken simmered in coconut milk with ginger and turmeric.",
-  "description_bn": "খেমার মুরগির ঝোল — নারকেল দুধে আদা ও হলুদ দিয়ে রান্না করা মুরগি।"
+  "description_bn": "খেমার মুরগির ঝোল — নারকেল দুধে আদা ও হলুদ দিয়ে রান্না করা মুরগি।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banh-sung",
@@ -3507,7 +3627,11 @@
    "desiccated-coconut"
   ],
   "description": "Banh sung — Cambodian steamed rice cakes soaked in sweet coconut milk with palm sugar, soft little cakes served as a market dessert.",
-  "description_bn": "বান সাং — তালের গুড় মেশানো মিষ্টি নারকেলের দুধে ভেজানো কম্বোডিয়ান ভাপা চালের কেক, নরম ছোট কেক বাজারের মিষ্টান্ন হিসেবে পরিবেশন করা হয়।"
+  "description_bn": "বান সাং — তালের গুড় মেশানো মিষ্টি নারকেলের দুধে ভেজানো কম্বোডিয়ান ভাপা চালের কেক, নরম ছোট কেক বাজারের মিষ্টান্ন হিসেবে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "num-thnot",
@@ -3610,7 +3734,11 @@
    "desiccated-coconut"
   ],
   "description": "Num thnot — a Cambodian steamed palm-sugar cake, flour and coconut milk sweetened with palm sugar, soft, dark and fragrant, sold at markets across the country.",
-  "description_bn": "নম থনট — কম্বোডিয়ান ভাপে তৈরি তালের গুড়ের কেক, ময়দা ও নারকেলের দুধ তালের গুড়ে মিষ্টি করা হয়, নরম, গাঢ় ও সুগন্ধি, দেশজুড়ে বাজারে বিক্রি হয়।"
+  "description_bn": "নম থনট — কম্বোডিয়ান ভাপে তৈরি তালের গুড়ের কেক, ময়দা ও নারকেলের দুধ তালের গুড়ে মিষ্টি করা হয়, নরম, গাঢ় ও সুগন্ধি, দেশজুড়ে বাজারে বিক্রি হয়।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samlor-brorher",
@@ -3724,7 +3852,11 @@
    "basil"
   ],
   "description": "Samlor brorher — a traditional Cambodian soup of fish and water spinach simmered with lemongrass and tamarind, light, sour and herb-fresh.",
-  "description_bn": "সামলর ব্রোরহের — মাছ ও কলমি শাক লেমনগ্রাস ও তেঁতুল দিয়ে রান্না করা কম্বোডিয়ার ঐতিহ্যবাহী স্যুপ, হালকা, টক ও ভেষজ-সতেজ।"
+  "description_bn": "সামলর ব্রোরহের — মাছ ও কলমি শাক লেমনগ্রাস ও তেঁতুল দিয়ে রান্না করা কম্বোডিয়ার ঐতিহ্যবাহী স্যুপ, হালকা, টক ও ভেষজ-সতেজ।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samlor-machu-kroeung",
@@ -3841,7 +3973,11 @@
    "chives"
   ],
   "description": "Samlor machu kroeung — a Cambodian sour soup where fish, pineapple and tomato are simmered with kroeung lemongrass paste and tamarind, sour, aromatic and golden.",
-  "description_bn": "সামলর মাচু ক্রোয়েং — কম্বোডিয়ান টক স্যুপ, যেখানে মাছ, আনারস ও টমেটো ক্রোয়েং লেমনগ্রাস পেস্ট ও তেঁতুল দিয়ে রান্না করা হয়, টক, সুগন্ধি ও সোনালি।"
+  "description_bn": "সামলর মাচু ক্রোয়েং — কম্বোডিয়ান টক স্যুপ, যেখানে মাছ, আনারস ও টমেটো ক্রোয়েং লেমনগ্রাস পেস্ট ও তেঁতুল দিয়ে রান্না করা হয়, টক, সুগন্ধি ও সোনালি।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bobor-sach-ko",
@@ -3956,7 +4092,11 @@
    "kacha-morich"
   ],
   "description": "Bobor sach ko — Cambodian beef rice porridge, jasmine rice simmered soft with beef, ginger and onion, a warming breakfast bowl finished with fish sauce.",
-  "description_bn": "বোবর সাচ কো — কম্বোডিয়ান গরুর মাংসের জাউ, জেসমিন চাল গরুর মাংস, আদা ও পেঁয়াজ দিয়ে নরম করে রান্না করা হয়, মাছের সস দিয়ে শেষ করা এই গরম সকালের বাটি।"
+  "description_bn": "বোবর সাচ কো — কম্বোডিয়ান গরুর মাংসের জাউ, জেসমিন চাল গরুর মাংস, আদা ও পেঁয়াজ দিয়ে নরম করে রান্না করা হয়, মাছের সস দিয়ে শেষ করা এই গরম সকালের বাটি।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cha-kroeung-trey",
@@ -4069,7 +4209,11 @@
    "coconut-milk"
   ],
   "description": "Cha kroeung trey — fish stir-fried in kroeung, the Khmer lemongrass paste of lemongrass, turmeric, galangal and garlic, fragrant and golden.",
-  "description_bn": "চা ক্রোয়েং ট্রে — ক্রোয়েং পেস্টে ভাজা মাছ, লেমনগ্রাস, হলুদ, গালাঙ্গাল ও রসুনের এই খেমার পেস্টে রান্না হয় সুগন্ধি ও সোনালি।"
+  "description_bn": "চা ক্রোয়েং ট্রে — ক্রোয়েং পেস্টে ভাজা মাছ, লেমনগ্রাস, হলুদ, গালাঙ্গাল ও রসুনের এই খেমার পেস্টে রান্না হয় সুগন্ধি ও সোনালি।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kampot-pepper-chicken",
@@ -4188,7 +4332,11 @@
    "lime"
   ],
   "description": "Kampot pepper chicken — chicken stir-fried with Kampot green peppercorns, garlic and onion, the famous pepper of Kampot province giving it a fresh, floral heat.",
-  "description_bn": "কামপট গোলমরিচের মুরগি — কামপটের সবুজ গোলমরিচ, রসুন ও পেঁয়াজ দিয়ে ভাজা মুরগি, কামপট প্রদেশের বিখ্যাত গোলমরিচ এতে দেয় সতেজ ও ফুলের মতো ঝাল।"
+  "description_bn": "কামপট গোলমরিচের মুরগি — কামপটের সবুজ গোলমরিচ, রসুন ও পেঁয়াজ দিয়ে ভাজা মুরগি, কামপট প্রদেশের বিখ্যাত গোলমরিচ এতে দেয় সতেজ ও ফুলের মতো ঝাল।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pleah-sach-moan",
@@ -4300,7 +4448,11 @@
    "pudina"
   ],
   "description": "Pleah sach moan — Cambodian chicken salad of shredded chicken tossed with lime, lemongrass, onion and fresh herbs, bright, sour and lightly spiced.",
-  "description_bn": "প্লেয়াহ সাচ মোয়ান — ছেঁড়া মুরগি লেবু, লেমনগ্রাস, পেঁয়াজ ও তাজা ভেষজ দিয়ে মেশানো কম্বোডিয়ান সালাদ, টক, সতেজ ও হালকা ঝাল।"
+  "description_bn": "প্লেয়াহ সাচ মোয়ান — ছেঁড়া মুরগি লেবু, লেমনগ্রাস, পেঁয়াজ ও তাজা ভেষজ দিয়ে মেশানো কম্বোডিয়ান সালাদ, টক, সতেজ ও হালকা ঝাল।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kway-chap",
@@ -4411,7 +4563,11 @@
    "kacha-morich"
   ],
   "description": "Kway chap — Cambodian-Chinese rolled rice noodles in a clear chicken broth with bean sprouts, chives and fish sauce, eaten with lime and chilli.",
-  "description_bn": "কোয়ে চাপ — পরিষ্কার মুরগির ঝোলে গুটানো চালের নুডলস, সঙ্গে বিন স্প্রাউট, চাইভ ও মাছের সস, লেবু ও মরিচ দিয়ে খাওয়া হয়।"
+  "description_bn": "কোয়ে চাপ — পরিষ্কার মুরগির ঝোলে গুটানো চালের নুডলস, সঙ্গে বিন স্প্রাউট, চাইভ ও মাছের সস, লেবু ও মরিচ দিয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mee-chaa",
@@ -4529,7 +4685,11 @@
    "dim"
   ],
   "description": "Mee chaa — Cambodian stir-fried egg noodles with shrimp, bean sprouts and chives, tossed in soy sauce and garlic, a quick street-stall favourite.",
-  "description_bn": "মী চা — চিংড়ি, বিন স্প্রাউট ও চাইভ দিয়ে ভাজা কম্বোডিয়ান ডিমের নুডলস, সয়া সস ও রসুনে মেশানো, রাস্তার দোকানের একটি জনপ্রিয় খাবার।"
+  "description_bn": "মী চা — চিংড়ি, বিন স্প্রাউট ও চাইভ দিয়ে ভাজা কম্বোডিয়ান ডিমের নুডলস, সয়া সস ও রসুনে মেশানো, রাস্তার দোকানের একটি জনপ্রিয় খাবার।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nom-krouk",
@@ -4639,7 +4799,11 @@
    "banana"
   ],
   "description": "Nom krouk — little coconut rice cakes, crisp outside and soft inside, sold warm from market stalls.",
-  "description_bn": "নম ক্রুক — ছোট নারকেলের চালের কেক, বাইরে মুচমুচে ভেতরে নরম, বাজার থেকে গরম গরম বিক্রি হয়।"
+  "description_bn": "নম ক্রুক — ছোট নারকেলের চালের কেক, বাইরে মুচমুচে ভেতরে নরম, বাজার থেকে গরম গরম বিক্রি হয়।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cha-traop",
@@ -4750,7 +4914,11 @@
    "lime"
   ],
   "description": "Cha traop — stir-fried eggplant with garlic, fish sauce and chilli, soft and savoury with rice.",
-  "description_bn": "চা ত্রাওপ — রসুন, ফিশ সস ও মরিচে ভাজা বেগুন, ভাতের সঙ্গে নরম ও সুস্বাদু।"
+  "description_bn": "চা ত্রাওপ — রসুন, ফিশ সস ও মরিচে ভাজা বেগুন, ভাতের সঙ্গে নরম ও সুস্বাদু।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pleah-trey",
@@ -4859,7 +5027,11 @@
    "thai-basil"
   ],
   "description": "Pleah trey — Khmer lime-cured fish tossed with lemongrass, chilli and peanuts, sharp and fresh.",
-  "description_bn": "প্লিয়া ত্রে — লেবুর রসে মাখানো খেমার মাছ লেমনগ্রাস, মরিচ ও চিনাবাদামের সঙ্গে, ঝাঁঝালো ও তাজা।"
+  "description_bn": "প্লিয়া ত্রে — লেবুর রসে মাখানো খেমার মাছ লেমনগ্রাস, মরিচ ও চিনাবাদামের সঙ্গে, ঝাঁঝালো ও তাজা।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nhoam-trey",
@@ -4966,7 +5138,11 @@
    "kacha-morich"
   ],
   "description": "Nhoam trey — bright Khmer fish salad with cucumber, lime, peanuts and herbs in a sweet-sour dressing.",
-  "description_bn": "ঞোম ত্রে — শসা, লেবু, চিনাবাদাম ও ভেষজ দিয়ে মিষ্টি-টক ড্রেসিংয়ে মাখানো খেমার মাছের সালাদ।"
+  "description_bn": "ঞোম ত্রে — শসা, লেবু, চিনাবাদাম ও ভেষজ দিয়ে মিষ্টি-টক ড্রেসিংয়ে মাখানো খেমার মাছের সালাদ।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cha-kroeung-sach-ko",
@@ -5079,7 +5255,11 @@
    "lime"
   ],
   "description": "Cha kroeung sach ko — beef stir-fried fast with fragrant lemongrass paste, chilli and fish sauce.",
-  "description_bn": "চা ক্রোয়েং সাচ কো — সুগন্ধি লেমনগ্রাস পেস্ট, মরিচ ও ফিশ সসে দ্রুত ভাজা গরুর মাংস।"
+  "description_bn": "চা ক্রোয়েং সাচ কো — সুগন্ধি লেমনগ্রাস পেস্ট, মরিচ ও ফিশ সসে দ্রুত ভাজা গরুর মাংস।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bobor-trey",
@@ -5192,7 +5372,11 @@
    "dhonepata"
   ],
   "description": "Bobor trey — comforting fish rice porridge with ginger and lime, a gentle Khmer breakfast.",
-  "description_bn": "বোবর ত্রে — আদা ও লেবু দিয়ে মাছের নরম চালের জাউ, খেমারদের কোমল সকালের খাবার।"
+  "description_bn": "বোবর ত্রে — আদা ও লেবু দিয়ে মাছের নরম চালের জাউ, খেমারদের কোমল সকালের খাবার।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banh-chao",
@@ -5309,7 +5493,11 @@
    "lime"
   ],
   "description": "Banh chao — a crisp golden turmeric crêpe filled with shrimp and bean sprouts, folded and eaten with herbs.",
-  "description_bn": "বান চাও — চিংড়ি ও অঙ্কুর ভরা মুচমুচে সোনালি হলুদ প্যানকেক, ভেষজের সঙ্গে ভাঁজ করে খাওয়া হয়।"
+  "description_bn": "বান চাও — চিংড়ি ও অঙ্কুর ভরা মুচমুচে সোনালি হলুদ প্যানকেক, ভেষজের সঙ্গে ভাঁজ করে খাওয়া হয়।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samlor-kari",
@@ -5429,7 +5617,11 @@
    "basil"
   ],
   "description": "Samlor kari — Khmer yellow curry of chicken, potato and sweet potato in turmeric and coconut milk, eaten with baguette.",
-  "description_bn": "সামলর কারি — হলুদ ও নারকেলের দুধে মুরগি, আলু ও মিষ্টি আলুর খেমার হলুদ তরকারি, ব্যাগেটের সঙ্গে খাওয়া হয়।"
+  "description_bn": "সামলর কারি — হলুদ ও নারকেলের দুধে মুরগি, আলু ও মিষ্টি আলুর খেমার হলুদ তরকারি, ব্যাগেটের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "prahok-ang",
@@ -5542,7 +5734,11 @@
    "galangal"
   ],
   "description": "Prahok ang — pungent fermented fish paste mixed with chicken and egg, grilled until smoky and rich.",
-  "description_bn": "প্রাহক আং — ঝাঁঝালো গাঁজানো মাছের পেস্ট মুরগি ও ডিমের সঙ্গে মিশিয়ে ধোঁয়াটে করে গ্রিল করা হয়।"
+  "description_bn": "প্রাহক আং — ঝাঁঝালো গাঁজানো মাছের পেস্ট মুরগি ও ডিমের সঙ্গে মিশিয়ে ধোঁয়াটে করে গ্রিল করা হয়।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sach-ko-jakak",
@@ -5649,7 +5845,11 @@
    "kacha-morich"
   ],
   "description": "Sach ko jakak — smoky beef skewers marinated in lemongrass, garlic and fish sauce, grilled over charcoal.",
-  "description_bn": "সাচ কো জাকাক — লেমনগ্রাস, রসুন ও ফিশ সসে মাখানো গরুর মাংসের শিক কয়লার আগুনে ঝলসানো।"
+  "description_bn": "সাচ কো জাকাক — লেমনগ্রাস, রসুন ও ফিশ সসে মাখানো গরুর মাংসের শিক কয়লার আগুনে ঝলসানো।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cha-kway",
@@ -5759,7 +5959,11 @@
    "pandan-leaf"
   ],
   "description": "Golden fried dough sticks, crisp outside and airy inside, eaten with Cambodian porridge or coffee.",
-  "description_bn": "সোনালি ভাজা ময়দার লাঠি, বাইরে মুচমুচে ভেতরে ফাঁপা, কম্বোডিয়ার জাউ বা কফির সঙ্গে খাওয়া হয়।"
+  "description_bn": "সোনালি ভাজা ময়দার লাঠি, বাইরে মুচমুচে ভেতরে ফাঁপা, কম্বোডিয়ার জাউ বা কফির সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mee-kiew",
@@ -5877,7 +6081,11 @@
    "bean-sprouts"
   ],
   "description": "Egg noodles in a clear broth with chicken and shrimp wontons, Cambodia's beloved noodle soup.",
-  "description_bn": "পরিষ্কার ঝোলে মুরগি ও চিংড়ির ওয়ানটন দিয়ে ডিমের নুডলস, কম্বোডিয়ার প্রিয় নুডলস স্যুপ।"
+  "description_bn": "পরিষ্কার ঝোলে মুরগি ও চিংড়ির ওয়ানটন দিয়ে ডিমের নুডলস, কম্বোডিয়ার প্রিয় নুডলস স্যুপ।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ang-dtray-meuk",
@@ -5990,7 +6198,11 @@
    "lemongrass"
   ],
   "description": "Fresh squid grilled over coals with lime and garlic, a Cambodian market snack.",
-  "description_bn": "লেবু ও রসুন দিয়ে কয়লায় গ্রিল করা তাজা স্কুইড, কম্বোডিয়ার বাজারের নাশতা।"
+  "description_bn": "লেবু ও রসুন দিয়ে কয়লায় গ্রিল করা তাজা স্কুইড, কম্বোডিয়ার বাজারের নাশতা।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "trey-aing",
@@ -6103,7 +6315,11 @@
    "fish-sauce"
   ],
   "description": "Whole fish grilled over charcoal with lemongrass and lime, a Cambodian riverside classic.",
-  "description_bn": "লেমনগ্রাস ও লেবু দিয়ে কয়লায় গ্রিল করা পুরো মাছ, কম্বোডিয়ার নদীতীরের ক্লাসিক।"
+  "description_bn": "লেমনগ্রাস ও লেবু দিয়ে কয়লায় গ্রিল করা পুরো মাছ, কম্বোডিয়ার নদীতীরের ক্লাসিক।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bobor-sach-moan",
@@ -6221,7 +6437,11 @@
    "dhonepata"
   ],
   "description": "Soothing chicken rice porridge with ginger and scallions, Cambodia's comfort breakfast.",
-  "description_bn": "আদা ও পেঁয়াজকলি দিয়ে মুরগির চালের জাউ, কম্বোডিয়ার আরামের নাশতা।"
+  "description_bn": "আদা ও পেঁয়াজকলি দিয়ে মুরগির চালের জাউ, কম্বোডিয়ার আরামের নাশতা।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nhoam-svay",
@@ -6335,7 +6555,11 @@
    "cucumber"
   ],
   "description": "Green mango salad with shrimp, peanuts and lime, sharp and refreshing.",
-  "description_bn": "চিংড়ি, বাদাম ও লেবু দিয়ে কাঁচা আমের সালাদ, তীক্ষ্ণ ও সতেজ।"
+  "description_bn": "চিংড়ি, বাদাম ও লেবু দিয়ে কাঁচা আমের সালাদ, তীক্ষ্ণ ও সতেজ।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bok-lahong",
@@ -6449,7 +6673,11 @@
    "gajor"
   ],
   "description": "Shredded green papaya pounded with lime, fish sauce, chilli and peanuts — Cambodia's tangy papaya salad.",
-  "description_bn": "লেবু, মাছের সস, মরিচ ও বাদাম দিয়ে থেঁতলানো কাঁচা পেঁপের সালাদ — কম্বোডিয়ার টক ঝাল পেঁপের সালাদ।"
+  "description_bn": "লেবু, মাছের সস, মরিচ ও বাদাম দিয়ে থেঁতলানো কাঁচা পেঁপের সালাদ — কম্বোডিয়ার টক ঝাল পেঁপের সালাদ।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "num-ansom",
@@ -6559,7 +6787,11 @@
    "sesame-seeds"
   ],
   "description": "Sticky rice cakes filled with banana and coconut, wrapped in banana leaf and steamed.",
-  "description_bn": "কলা ও নারকেল ভরা আঠালো চালের কেক, কলাপাতায় মুড়ে ভাপানো হয়।"
+  "description_bn": "কলা ও নারকেল ভরা আঠালো চালের কেক, কলাপাতায় মুড়ে ভাপানো হয়।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "num-kachay",
@@ -6672,7 +6904,11 @@
    "lime"
   ],
   "description": "Crisp pan-fried chive cakes made with rice flour, served with a soy dipping sauce.",
-  "description_bn": "চালের ময়দা দিয়ে তৈরি মুচমুচে ভাজা চিভ কেক, সয়া ডিপিং সসের সঙ্গে পরিবেশিত হয়।"
+  "description_bn": "চালের ময়দা দিয়ে তৈরি মুচমুচে ভাজা চিভ কেক, সয়া ডিপিং সসের সঙ্গে পরিবেশিত হয়।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lort-cha",
@@ -6788,7 +7024,11 @@
    "lime"
   ],
   "description": "Stir-fried short rice noodles with chicken, egg and bean sprouts, a Cambodian street favourite.",
-  "description_bn": "মুরগি, ডিম ও বিন স্প্রাউট দিয়ে ভাজা ছোট চালের নুডলস, কম্বোডিয়ার রাস্তার প্রিয় খাবার।"
+  "description_bn": "মুরগি, ডিম ও বিন স্প্রাউট দিয়ে ভাজা ছোট চালের নুডলস, কম্বোডিয়ার রাস্তার প্রিয় খাবার।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kralan",
@@ -6898,7 +7138,11 @@
    "desiccated-coconut"
   ],
   "description": "Sticky rice with coconut milk and beans roasted inside bamboo tubes, sold at Cambodian festivals.",
-  "description_bn": "বাঁশের নলের ভেতরে নারকেলের দুধ ও শিম দিয়ে ভাজা আঠালো চাল, কম্বোডিয়ার উৎসবে বিক্রি হয়।"
+  "description_bn": "বাঁশের নলের ভেতরে নারকেলের দুধ ও শিম দিয়ে ভাজা আঠালো চাল, কম্বোডিয়ার উৎসবে বিক্রি হয়।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mee-kola",
@@ -7014,7 +7258,11 @@
    "dim"
   ],
   "description": "Dry rice noodles from Pailin tossed with chicken, peanuts and lime — a Kola people speciality.",
-  "description_bn": "পাইলিনের শুকনো চালের নুডলস, মুরগি, বাদাম ও লেবু দিয়ে মেশানো — কোলা জনগোষ্ঠীর বিশেষ পদ।"
+  "description_bn": "পাইলিনের শুকনো চালের নুডলস, মুরগি, বাদাম ও লেবু দিয়ে মেশানো — কোলা জনগোষ্ঠীর বিশেষ পদ।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bai-cha",
@@ -7130,7 +7378,11 @@
    "lime"
   ],
   "description": "Cambodian fried rice with chicken, egg, garlic and tomato, served with a fried egg on top.",
-  "description_bn": "মুরগি, ডিম, রসুন ও টমেটো দিয়ে কম্বোডিয়ার ভাজা ভাত, উপরে ভাজা ডিম দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "মুরগি, ডিম, রসুন ও টমেটো দিয়ে কম্বোডিয়ার ভাজা ভাত, উপরে ভাজা ডিম দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sankhya-lapov",
@@ -7235,7 +7487,11 @@
    "desiccated-coconut"
   ],
   "description": "Pumpkin filled with coconut-egg custard and steamed — a Cambodian dessert from the royal kitchens.",
-  "description_bn": "নারকেল-ডিমের কাস্টার্ড ভরা কুমড়া ভাপে সেদ্ধ — কম্বোডিয়ার রাজকীয় রান্নাঘরের মিষ্টি।"
+  "description_bn": "নারকেল-ডিমের কাস্টার্ড ভরা কুমড়া ভাপে সেদ্ধ — কম্বোডিয়ার রাজকীয় রান্নাঘরের মিষ্টি।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nom-kom",
@@ -7343,7 +7599,11 @@
    "banana"
   ],
   "description": "Steamed sticky-rice cakes filled with palm sugar and coconut, a Cambodian festival sweet.",
-  "description_bn": "তালের গুড় ও নারকেলের পুর ভরা ভাপে সেদ্ধ আঠালো চালের পিঠা, কম্বোডিয়ার উৎসবের মিষ্টি।"
+  "description_bn": "তালের গুড় ও নারকেলের পুর ভরা ভাপে সেদ্ধ আঠালো চালের পিঠা, কম্বোডিয়ার উৎসবের মিষ্টি।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cha-kroeung-sach-moan",
@@ -7461,7 +7721,11 @@
    "holy-basil"
   ],
   "description": "Chicken stir-fried in lemongrass paste with kaffir lime leaves and coconut milk.",
-  "description_bn": "লেমনগ্রাস বাটা, কাফির লাইম পাতা ও নারকেলের দুধে ভাজা মুরগি।"
+  "description_bn": "লেমনগ্রাস বাটা, কাফির লাইম পাতা ও নারকেলের দুধে ভাজা মুরগি।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sach-ko-ang",
@@ -7579,7 +7843,11 @@
    "kacha-morich"
   ],
   "description": "Charcoal-grilled beef skewers marinated in lemongrass, garlic and palm sugar.",
-  "description_bn": "লেমনগ্রাস, রসুন ও তালের গুড়ে মাখানো কয়লায় গ্রিল করা গরুর মাংসের শিক।"
+  "description_bn": "লেমনগ্রাস, রসুন ও তালের গুড়ে মাখানো কয়লায় গ্রিল করা গরুর মাংসের শিক।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kdam-chaa-kroeung",
@@ -7694,7 +7962,11 @@
    "peyaj-pata"
   ],
   "description": "Crab stir-fried in fragrant lemongrass paste (kroeung) with garlic and black pepper.",
-  "description_bn": "সুগন্ধি লেমনগ্রাস বাটা (ক্রোয়েং), রসুন ও গোলমরিচ দিয়ে ভাজা কাঁকড়া।"
+  "description_bn": "সুগন্ধি লেমনগ্রাস বাটা (ক্রোয়েং), রসুন ও গোলমরিচ দিয়ে ভাজা কাঁকড়া।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samlor-kako",
@@ -7809,7 +8081,11 @@
    "coconut-milk"
   ],
   "description": "Sour Khmer soup with fermented fish, lemongrass, eggplant and tomato — one of Cambodia’s oldest soups.",
-  "description_bn": "গাঁজানো মাছ, লেমনগ্রাস, বেগুন ও টমেটো দিয়ে টক খেমার স্যুপ — কম্বোডিয়ার প্রাচীনতম স্যুপগুলোর একটি।"
+  "description_bn": "গাঁজানো মাছ, লেমনগ্রাস, বেগুন ও টমেটো দিয়ে টক খেমার স্যুপ — কম্বোডিয়ার প্রাচীনতম স্যুপগুলোর একটি।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "krob-knor",
@@ -7914,7 +8190,11 @@
    "peanuts"
   ],
   "description": "A Cambodian dessert of sticky rice and banana in sweet coconut milk.",
-  "description_bn": "কম্বোডিয়ান ডেজার্ট: আঠালো ভাত ও কলা মিষ্টি নারকেলের দুধে।"
+  "description_bn": "কম্বোডিয়ান ডেজার্ট: আঠালো ভাত ও কলা মিষ্টি নারকেলের দুধে।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "num-plae-ai",
@@ -8019,7 +8299,11 @@
    "peanuts"
   ],
   "description": "Cambodian glutinous rice balls filled with palm sugar, rolled in coconut.",
-  "description_bn": "কম্বোডিয়ান আঠালো চালের বল, তালের চিনি ভরা, নারকেলে গড়ানো।"
+  "description_bn": "কম্বোডিয়ান আঠালো চালের বল, তালের চিনি ভরা, নারকেলে গড়ানো।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cha-houy-teuk",
@@ -8124,7 +8408,11 @@
    "tapioca-pearls"
   ],
   "description": "A Cambodian dessert of coconut jelly with pandan, served over ice.",
-  "description_bn": "কম্বোডিয়ান ডেজার্ট: নারকেলের জেলি পানদানসহ, বরফের উপর পরিবেশন করা হয়।"
+  "description_bn": "কম্বোডিয়ান ডেজার্ট: নারকেলের জেলি পানদানসহ, বরফের উপর পরিবেশন করা হয়।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "num-pang",
@@ -8238,7 +8526,11 @@
    "tomato"
   ],
   "description": "A Cambodian baguette sandwich with chicken, pickled carrot and herbs.",
-  "description_bn": "কম্বোডিয়ান ব্যাগেট স্যান্ডউইচ: মুরগি, আচার গাজর ও ভেষজসহ।"
+  "description_bn": "কম্বোডিয়ান ব্যাগেট স্যান্ডউইচ: মুরগি, আচার গাজর ও ভেষজসহ।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kampot-pepper-crab",
@@ -8345,7 +8637,11 @@
    "kacha-morich"
   ],
   "description": "Kampot's famous crab stir-fried with green Kampot pepper and garlic.",
-  "description_bn": "কামপটের বিখ্যাত কাঁকড়া, সবুজ কামপট মরিচ ও রসুনসহ ভাজা।"
+  "description_bn": "কামপটের বিখ্যাত কাঁকড়া, সবুজ কামপট মরিচ ও রসুনসহ ভাজা।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "prahok-ktis",
@@ -8457,7 +8753,11 @@
    "cucumber"
   ],
   "description": "A Cambodian dip of fermented fish, coconut milk and chicken, eaten with vegetables.",
-  "description_bn": "কম্বোডিয়ান ডিপ: ফারমেন্টেড মাছ, নারকেলের দুধ ও মুরগি, সবজিসহ খাওয়া হয়।"
+  "description_bn": "কম্বোডিয়ান ডিপ: ফারমেন্টেড মাছ, নারকেলের দুধ ও মুরগি, সবজিসহ খাওয়া হয়।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pleah-sach-ko",
@@ -8571,7 +8871,11 @@
    "cucumber"
   ],
   "description": "A Khmer salad of beef with lime, peanuts, herbs and chillies.",
-  "description_bn": "খেমার সালাদ: গরুর মাংস, লেবু, চিনাবাদাম, ভেষজ ও মরিচসহ।"
+  "description_bn": "খেমার সালাদ: গরুর মাংস, লেবু, চিনাবাদাম, ভেষজ ও মরিচসহ।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cambodia-khmer-red-curry",
@@ -8691,10 +8995,12 @@
    "lobon-chikon",
    "bamboo-shoots"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cambodian Khmer Red Curry is a Curry dish from Cambodia.",
+  "description_bn": "কম্বোডিয়া খেমার লাল কারি রেসিপি — Cambodia এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cambodia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8809,7 +9115,11 @@
    "chives"
   ],
   "description": "A Cambodian sour soup with fish, pineapple, tomato and tamarind.",
-  "description_bn": "কম্বোডিয়ান টক স্যুপ: মাছ, আনারস, টমেটো ও তেঁতুলসহ।"
+  "description_bn": "কম্বোডিয়ান টক স্যুপ: মাছ, আনারস, টমেটো ও তেঁতুলসহ।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samlor-korko",
@@ -8923,7 +9233,11 @@
    "chicken-breast"
   ],
   "description": "A Khmer soup of pumpkin, beans and eggplant with lemongrass and basil.",
-  "description_bn": "খেমার স্যুপ: কুমড়ো, শিম ও বেগুন, লেমনগ্রাস ও তুলসীসহ।"
+  "description_bn": "খেমার স্যুপ: কুমড়ো, শিম ও বেগুন, লেমনগ্রাস ও তুলসীসহ।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "num-banhchok",
@@ -9030,7 +9344,11 @@
   ],
   "optional": [],
   "description": "Khmer rice noodles in fish curry, eaten for breakfast across Cambodia.",
-  "description_bn": "মাছের কারিতে খেমার রাইস নুডলস, কম্বোডিয়াজুড়ে প্রাতঃরাশে খাওয়া হয়।"
+  "description_bn": "মাছের কারিতে খেমার রাইস নুডলস, কম্বোডিয়াজুড়ে প্রাতঃরাশে খাওয়া হয়।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bai-sach-chrouk",
@@ -9143,7 +9461,11 @@
    "lime"
   ],
   "description": "Grilled chicken over broken rice with cucumber, tomato and a fried egg.",
-  "description_bn": "ভাঙা চালের ভাতের ওপর গ্রিল করা মুরগি, শসা, টমেটো ও ভাজা ডিম।"
+  "description_bn": "ভাঙা চালের ভাতের ওপর গ্রিল করা মুরগি, শসা, টমেটো ও ভাজা ডিম।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nom-banh-chok",
@@ -9259,7 +9581,11 @@
    "lime"
   ],
   "description": "Khmer rice noodles in a fish and coconut curry, piled with fresh herbs.",
-  "description_bn": "মাছ ও নারকেলের কারিতে খমের চালের নুডলস, ওপরে তাজা ভেষজ।"
+  "description_bn": "মাছ ও নারকেলের কারিতে খমের চালের নুডলস, ওপরে তাজা ভেষজ।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kuy-teav",
@@ -9289,18 +9615,18 @@
    "Butterhead Lettuce 200 g (optional)"
   ],
   "ingredients_bn": [
-   "চ্যাপ্টা চালের নুডলস 150 g",
-   "মুরগির বুকের মাংস 450 g",
-   "মুগের অঙ্কুর 200 g",
-   "চাইভস 10 g",
-   "মাছের সস 30 g",
-   "রসুনের পেস্ট 30 g",
+   "চ্যাপ্টা চালের নুডলস 150 গ্রাম",
+   "মুরগির বুকের মাংস 450 গ্রাম",
+   "মুগের অঙ্কুর 200 গ্রাম",
+   "চাইভস 10 গ্রাম",
+   "মাছের সস 30 গ্রাম",
+   "রসুনের পেস্ট 30 গ্রাম",
    "রান্নার তেল 3 টেবিল চামচ (45 মিলি)",
    "লবণ 1 চা চামচ (5 গ্রাম)",
    "পানি 500 মিলি",
-   "কাগজি লেবু 100 g (ঐচ্ছিক)",
-   "চিলি-গার্লিক সস 30 g (ঐচ্ছিক)",
-   "বাটারহেড লেটুস 200 g (ঐচ্ছিক)"
+   "কাগজি লেবু 100 গ্রাম (ঐচ্ছিক)",
+   "চিলি-গার্লিক সস 30 গ্রাম (ঐচ্ছিক)",
+   "বাটারহেড লেটুস 200 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Cut the Chicken Breast into bite-size pieces and chop the Bean Sprouts. If it is raw meat, wash your hands, the knife and the board well afterwards.",
@@ -9376,7 +9702,11 @@
    "butterhead-lettuce"
   ],
   "description": "Cambodian breakfast noodle soup with chicken, herbs and bean sprouts.",
-  "description_bn": "মুরগি, ভেষজ ও অঙ্কুর দিয়ে কম্বোডিয়ান সকালের নুডলস স্যুপ।"
+  "description_bn": "মুরগি, ভেষজ ও অঙ্কুর দিয়ে কম্বোডিয়ান সকালের নুডলস স্যুপ।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cambodia-lok-lak",
@@ -9435,14 +9765,14 @@
   ],
   "steps_bn": [
    "Lok Lak রান্নার জন্য সব উপকরণ পরিষ্কার কাউন্টারে সাজিয়ে নিন, সাথে একটি কাটিং বোর্ড, ধারালো ছুরি, ভারী হাঁড়ি ও কাঠের চামচ রাখুন৤",
-   "beef ঠান্ডা পানিতে ভালো করে ধুয়ে নিন; মাংস, মাছ বা সবজি হলে সমান ছোট টুকরো করে কাটুন ও পরিষ্কার কাপড়ে মুছে শুকিয়ে নিন যাতে ভাজার সময় পানি না ছাড়ে৤",
+   "গরুর মাংস ঠান্ডা পানিতে ভালো করে ধুয়ে নিন; মাংস, মাছ বা সবজি হলে সমান ছোট টুকরো করে কাটুন ও পরিষ্কার কাপড়ে মুছে শুকিয়ে নিন যাতে ভাজার সময় পানি না ছাড়ে৤",
    "ভারী হাঁড়িতে ৩ টেবিল চামচ তেল মাঝারি আঁচে ২ মিনিট গরম করুন, তেল চকচক করলে ও এক টুকরো পেঁয়াজ দিলে ছ্যাঁক করে উঠলে বুঝবেন তৈরি৤",
    "কুচি করা পেঁয়াজ দিয়ে মাঝারি আঁচে ৫ থেকে ৬ মিনিট নাড়তে নাড়তে ভাজুন, যতক্ষণ না নরম হয়ে হালকা সোনালি হয় ও মিষ্টি গন্ধ আসে৤",
    "আদা ও রসুন দিয়ে আরও ১ মিনিট রান্না করুন, কাঁচা গন্ধ চলে গিয়ে সুগন্ধ উঠলেই হবে৤",
    "টমেটো বা সসের ভিত্তি ও গুঁড়া মসলা দিয়ে মাঝারি আঁচে ৫ মিনিট রান্না করুন, ধারে তেল ছাড়তে শুরু করলে ও সস চকচকে হলে বুঝবেন ঠিক হয়েছে৤",
-   "beef (500 g) দিয়ে ভালো করে মেশান যাতে প্রতিটি টুকরো সসে মাখা যায়, তারপর ৫ মিনিট রান্না করুন যতক্ষণ না প্রতিটি টুকরো মাখা যায় ও বাইরের রং বদলে যায় বা নরম হয়৤",
-   "প্রায় ১ কাপ (২৪০ মিলি) গরম পানি দিয়ে একবার নেড়ে ঢাকনা দিয়ে আঁচ কমিয়ে ২০ থেকে ২৫ মিনিট অল্প আঁচে রান্না করুন, যতক্ষণ না beef নরম হয়৤",
-   "ঢাকনা তুলে দেখুন: সস চামচে লেগে থাকার মতো ঘন হওয়া চাই ও beef চামচে চাপ দিলে নরম হওয়া চাই৤ পাতলা হলে ঢাকনা খুলে আরও ৫ মিনিট রান্না করুন৤",
+   "গরুর মাংস (500 গ্রাম) দিয়ে ভালো করে মেশান যাতে প্রতিটি টুকরো সসে মাখা যায়, তারপর ৫ মিনিট রান্না করুন যতক্ষণ না প্রতিটি টুকরো মাখা যায় ও বাইরের রং বদলে যায় বা নরম হয়৤",
+   "প্রায় ১ কাপ (২৪০ মিলি) গরম পানি দিয়ে একবার নেড়ে ঢাকনা দিয়ে আঁচ কমিয়ে ২০ থেকে ২৫ মিনিট অল্প আঁচে রান্না করুন, যতক্ষণ না গরুর মাংস নরম হয়৤",
+   "ঢাকনা তুলে দেখুন: সস চামচে লেগে থাকার মতো ঘন হওয়া চাই ও গরুর মাংস চামচে চাপ দিলে নরম হওয়া চাই৤ পাতলা হলে ঢাকনা খুলে আরও ৫ মিনিট রান্না করুন৤",
    "লবণ ও ঝাল একটু একটু করে দিয়ে স্বাদ দেখে নিন, কারণ একবার বেশি লবণ পড়লে তা আর তোলা যায় না৤",
    "আঁচ বন্ধ করে ঢাকনা দিয়ে ৫ মিনিট রাখুন যাতে স্বাদ বসে, তারপর উপরে কুচি করা ধনেপাতা ছড়িয়ে দিন৤",
    "ভাত বা রুটির সাথে গরম গরম পরিবেশন করুন৤ সতর্কতা: হাঁড়ির হাতল ভেতরের দিকে রাখুন, গরম তেল ফেলে যাবেন না, কাঁচা মাংস ধরার পর হাত ও বোর্ড ভালো করে ধুয়ে নিন৤ ফ্রিজে ২ দিন ভালো থাকে৤"
@@ -9496,10 +9826,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cambodian Lok Lak is a Meat & Chicken dish from Cambodia.",
+  "description_bn": "কম্বোডিয়া লক লাক রেসিপি — Cambodia এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cambodia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9558,13 +9890,13 @@
    "Serve hot with rice or bread. Safety note: keep the pot handle turned inward, never leave hot oil unattended, and wash your hands and board well after handling raw meat. Leftovers keep 2 days in the fridge."
   ],
   "steps_bn": [
-   "Fish Amok রান্নার জন্য সব উপকরণ পরিষ্কার কাউন্টারে সাজিয়ে নিন, সাথে একটি কাটিং বোর্ড, ধারালো ছুরি, ভারী হাঁড়ি ও কাঠের চামচ রাখুন৤",
+   "মাছ Amok রান্নার জন্য সব উপকরণ পরিষ্কার কাউন্টারে সাজিয়ে নিন, সাথে একটি কাটিং বোর্ড, ধারালো ছুরি, ভারী হাঁড়ি ও কাঠের চামচ রাখুন৤",
    "snapper ঠান্ডা পানিতে ভালো করে ধুয়ে নিন; মাংস, মাছ বা সবজি হলে সমান ছোট টুকরো করে কাটুন ও পরিষ্কার কাপড়ে মুছে শুকিয়ে নিন যাতে ভাজার সময় পানি না ছাড়ে৤",
    "ভারী হাঁড়িতে ৩ টেবিল চামচ তেল মাঝারি আঁচে ২ মিনিট গরম করুন, তেল চকচক করলে ও এক টুকরো পেঁয়াজ দিলে ছ্যাঁক করে উঠলে বুঝবেন তৈরি৤",
    "কুচি করা পেঁয়াজ দিয়ে মাঝারি আঁচে ৫ থেকে ৬ মিনিট নাড়তে নাড়তে ভাজুন, যতক্ষণ না নরম হয়ে হালকা সোনালি হয় ও মিষ্টি গন্ধ আসে৤",
    "আদা ও রসুন দিয়ে আরও ১ মিনিট রান্না করুন, কাঁচা গন্ধ চলে গিয়ে সুগন্ধ উঠলেই হবে৤",
    "টমেটো বা সসের ভিত্তি ও গুঁড়া মসলা দিয়ে মাঝারি আঁচে ৫ মিনিট রান্না করুন, ধারে তেল ছাড়তে শুরু করলে ও সস চকচকে হলে বুঝবেন ঠিক হয়েছে৤",
-   "snapper (500 g) দিয়ে ভালো করে মেশান যাতে প্রতিটি টুকরো সসে মাখা যায়, তারপর ৫ মিনিট রান্না করুন যতক্ষণ না প্রতিটি টুকরো মাখা যায় ও বাইরের রং বদলে যায় বা নরম হয়৤",
+   "snapper (500 গ্রাম) দিয়ে ভালো করে মেশান যাতে প্রতিটি টুকরো সসে মাখা যায়, তারপর ৫ মিনিট রান্না করুন যতক্ষণ না প্রতিটি টুকরো মাখা যায় ও বাইরের রং বদলে যায় বা নরম হয়৤",
    "প্রায় ১ কাপ (২৪০ মিলি) গরম পানি দিয়ে একবার নেড়ে ঢাকনা দিয়ে আঁচ কমিয়ে ২০ থেকে ২৫ মিনিট অল্প আঁচে রান্না করুন, যতক্ষণ না snapper নরম হয়৤",
    "ঢাকনা তুলে দেখুন: সস চামচে লেগে থাকার মতো ঘন হওয়া চাই ও snapper চামচে চাপ দিলে নরম হওয়া চাই৤ পাতলা হলে ঢাকনা খুলে আরও ৫ মিনিট রান্না করুন৤",
    "লবণ ও ঝাল একটু একটু করে দিয়ে স্বাদ দেখে নিন, কারণ একবার বেশি লবণ পড়লে তা আর তোলা যায় না৤",
@@ -9620,10 +9952,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cambodian Fish Amok is a Fish & Seafood dish from Cambodia.",
+  "description_bn": "কম্বোডিয়া ফিশ আমক রেসিপি — Cambodia এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cambodia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9735,10 +10069,12 @@
   "optional": [
    "peyaj-pata"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cambodian Chicken Fried Rice is a Rice & Biryani dish from Cambodia.",
+  "description_bn": "কম্বোডিয়ান চিকেন ফ্রাইড রাইস রেসিপি — Cambodia এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cambodia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9856,10 +10192,12 @@
    "spinach-leaves",
    "jasmine-rice"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cambodian Fish Amok is a Fish & Seafood dish from Cambodia.",
+  "description_bn": "কম্বোডিয়ান ফিশ আমক রেসিপি — Cambodia এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cambodia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9982,12 +10320,14 @@
    "roasted-peanuts",
    "lime"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cambodian Grilled Beef Skewers is a BBQ & Grill dish from Cambodia.",
+  "description_bn": "কম্বোডিয়ান গ্রিলড বিফ স্কিউয়ার রেসিপি — Cambodia এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [
    "8 bamboo skewers, soaked in water"
   ],
-  "cuisines": [],
+  "cuisines": [
+   "Cambodia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10108,10 +10448,12 @@
    "vegetable-oil",
    "lime"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cambodian Lort Cha is a Noodles & Pasta dish from Cambodia.",
+  "description_bn": "কম্বোডিয়ান লর্ট চা রেসিপি — Cambodia এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cambodia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10232,10 +10574,12 @@
    "green-beans",
    "fish-sauce"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cambodian Chicken Curry is a Curry dish from Cambodia.",
+  "description_bn": "কম্বোডিয়ান চিকেন কারি রেসিপি — Cambodia এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cambodia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10356,10 +10700,12 @@
    "peyaj-pata",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cambodian Fish Sour Soup is a Soup dish from Cambodia.",
+  "description_bn": "কম্বোডিয়ান ফিশ সাওয়ার স্যুপ রেসিপি — Cambodia এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cambodia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10480,10 +10826,12 @@
    "shukna-morich",
    "dhonepata"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cambodian Num Pang is a Snacks & Street Food dish from Cambodia.",
+  "description_bn": "কম্বোডিয়ান নুম পাং রেসিপি — Cambodia এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cambodia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10605,10 +10953,12 @@
    "pudina",
    "basil-leaves"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cambodian Nom Banh Chok is a Noodles & Pasta dish from Cambodia.",
+  "description_bn": "কম্বোডিয়ান নম বান চক রেসিপি — Cambodia এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cambodia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10683,7 +11033,7 @@
    "kcal": 440,
    "protein": 4,
    "carbs": 108,
-   "fat": 0,
+   "fat": 23.2,
    "fiber_g": 11.3,
    "sugar_g": 108.0,
    "sodium_mg": 978,
@@ -10716,10 +11066,12 @@
    "mint-leaves"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Cambodian Sugarcane Juice is a Drinks dish from Cambodia.",
+  "description_bn": "কম্বোডিয়ান আখের রস রেসিপি — Cambodia এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cambodia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10832,14 +11184,16 @@
   ],
   "optional": [
    "banana-leaves",
-   "palak",
+   "spinach",
    "lobon-chikon",
    "steamed-rice"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cambodian Fish Amok is a Fish & Seafood dish from Cambodia.",
+  "description_bn": "কম্বোডিয়ান ফিশ আমোক রেসিপি — Cambodia এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cambodia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10961,10 +11315,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cambodian Kuy Teav is a Noodles & Pasta dish from Cambodia.",
+  "description_bn": "ক্যাম্বোডিয়ান কুই তিউ রেসিপি — Cambodia এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cambodia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11070,7 +11426,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "green-beans",
    "eggplant",
    "long-beans",
@@ -11085,10 +11441,12 @@
    "lime-juice",
    "holy-basil-leaves"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cambodian Samlor Korko is a Vegetarian dish from Cambodia.",
+  "description_bn": "কম্বোডিয়ান সামলর করকো রেসিপি — Cambodia এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cambodia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11209,10 +11567,12 @@
    "black-pepper",
    "lettuce"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cambodian Beef Lok Lak is a Meat & Chicken dish from Cambodia.",
+  "description_bn": "কম্বোডিয়ান গরুর লোক লাক রেসিপি — Cambodia এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cambodia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11327,14 +11687,15 @@
   ],
   "optional": [
    "taler-gur",
-   "peyaj-pata"
+   "peyaj-pata",
+   "mixed-herbs"
   ],
-  "description": "",
-  "description_bn": "",
-  "unmatched_ingredients": [
-   "Fresh herbs (basil and sawtooth coriander), to serve"
+  "description": "Cambodian Samlor Machu is a Soup dish from Cambodia.",
+  "description_bn": "কম্বোডিয়ান সামলর মাচু রেসিপি — Cambodia এর একটি Soup খাবার।",
+  "unmatched_ingredients": [],
+  "cuisines": [
+   "Cambodia"
   ],
-  "cuisines": [],
   "unified_from": "blog"
  },
  {
@@ -11444,12 +11805,14 @@
    "banana-leaves"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Kralan is a Desserts & Sweets dish from Cambodia.",
+  "description_bn": "ক্রালান রেসিপি — Cambodia এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [
    "Bamboo tubes or heatproof ramekins, for cooking"
   ],
-  "cuisines": [],
+  "cuisines": [
+   "Cambodia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11564,10 +11927,12 @@
    "pani",
    "peyaj-pata"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cambodian Stir-Fried Morning Glory is a Vegetarian dish from Cambodia.",
+  "description_bn": "কম্বোডিয়ান ভাজা কলমি শাক রেসিপি — Cambodia এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cambodia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11685,10 +12050,12 @@
    "lime",
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cambodian Bobor is a Breakfast dish from Cambodia.",
+  "description_bn": "কম্বোডিয়ান বোবর রেসিপি — Cambodia এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cambodia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11800,10 +12167,12 @@
   "optional": [
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cambodian Lemongrass Chicken is a Meat & Chicken dish from Cambodia.",
+  "description_bn": "কম্বোডিয়ান লেমনগ্রাস চিকেন রেসিপি — Cambodia এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cambodia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11879,30 +12248,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 4368,
-   "protein": 224,
-   "carbs": 748,
-   "fat": 40,
+   "kcal": 4363.4,
+   "protein": 224.3,
+   "carbs": 747.2,
+   "fat": 40.3,
    "fiber_g": 26.8,
-   "sugar_g": 22.6,
-   "sodium_mg": 4708,
-   "saturated_fat_g": 22.8,
-   "vitamin_a_mcg": 626.4,
+   "sugar_g": 21.8,
+   "sodium_mg": 4704,
+   "saturated_fat_g": 15.8,
+   "vitamin_a_mcg": 625.8,
    "vitamin_c_mg": 50.9,
    "vitamin_d_mcg": 8.2,
    "vitamin_e_mg": 8.8,
-   "vitamin_k_mcg": 183.4,
+   "vitamin_k_mcg": 183.2,
    "vitamin_b1_mg": 3.1,
    "vitamin_b6_mg": 7.5,
    "vitamin_b12_mcg": 6.8,
-   "folate_mcg": 727.0,
+   "folate_mcg": 726.2,
    "iron_mg": 28.0,
-   "calcium_mg": 561.4,
-   "potassium_mg": 5301.6,
-   "magnesium_mg": 644.6,
+   "calcium_mg": 560.8,
+   "potassium_mg": 5296.0,
+   "magnesium_mg": 643.9,
    "zinc_mg": 20.9
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "wonton-wrappers",
@@ -11918,10 +12287,12 @@
    "peyaj-pata",
    "sesame-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cambodian Mee Kiev is a Noodles & Pasta dish from Cambodia.",
+  "description_bn": "কম্বোডিয়ান মি কিয়েভ রেসিপি — Cambodia এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cambodia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -12039,7 +12410,11 @@
    "bamboo-shoots"
   ],
   "description": "Cambodia's red curry with chicken, sweet potato and green beans in coconut milk.",
-  "description_bn": "কম্বোডিয়ার লাল কারি: মুরগি, মিষ্টি আলু ও সবুজ শিম নারকেলের দুধে।"
+  "description_bn": "কম্বোডিয়ার লাল কারি: মুরগি, মিষ্টি আলু ও সবুজ শিম নারকেলের দুধে।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lok-lak",
@@ -12155,7 +12530,11 @@
    "dhonepata"
   ],
   "description": "Stir-fried beef with lime and black pepper, served with rice and fresh tomato.",
-  "description_bn": "লেবু ও গোলমরিচ দিয়ে ভাজা গরুর মাংস, ভাত ও তাজা টমেটোর সাথে পরিবেশন করা হয়।"
+  "description_bn": "লেবু ও গোলমরিচ দিয়ে ভাজা গরুর মাংস, ভাত ও তাজা টমেটোর সাথে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fish-amok",
@@ -12275,7 +12654,11 @@
    "kacha-morich"
   ],
   "description": "Steamed fish curry in coconut milk — Cambodia's royal national dish.",
-  "description_bn": "নারকেলের দুধে ভাপে রান্না করা মাছের তরকারি — কম্বোডিয়ার রাজকীয় জাতীয় খাবার।"
+  "description_bn": "নারকেলের দুধে ভাপে রান্না করা মাছের তরকারি — কম্বোডিয়ার রাজকীয় জাতীয় খাবার।",
+  "cuisines": [
+   "Cambodia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khmer-crab-soup",
@@ -12337,7 +12720,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 323.1,
    "protein": 41.8,
@@ -12381,7 +12764,10 @@
   "description": "Light crab soup with tomato, celery and lemongrass.",
   "description_bn": "টমেটো, সেলারি ও লেমনগ্রাস দিয়ে তৈরি হালকা কাঁকড়ার ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-shrimp-soup",
@@ -12443,7 +12829,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 297.6,
    "protein": 41.6,
@@ -12487,7 +12873,10 @@
   "description": "Bright shrimp soup with tomato, celery and lemongrass.",
   "description_bn": "টমেটো, সেলারি ও লেমনগ্রাস দিয়ে তৈরি উজ্জ্বল চিংড়ির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-squid-soup",
@@ -12549,7 +12938,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 333.1,
    "protein": 36.8,
@@ -12593,7 +12982,10 @@
   "description": "Light squid soup with tomato, celery and lemongrass.",
   "description_bn": "টমেটো, সেলারি ও লেমনগ্রাস দিয়ে তৈরি হালকা স্কুইডের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-mushroom-soup",
@@ -12655,7 +13047,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 182.1,
    "protein": 10.3,
@@ -12699,7 +13091,10 @@
   "description": "Earthy mushroom soup with tomato, celery and lemongrass.",
   "description_bn": "টমেটো, সেলারি ও লেমনগ্রাস দিয়ে তৈরি মাটির স্বাদের মাশরুমের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-bean-salad",
@@ -12757,7 +13152,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 348.5,
    "protein": 7.5,
@@ -12800,7 +13195,10 @@
   "description": "Crisp bean salad with tomato, onion and lime.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে তৈরি মুচমুচে শিমের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-eggplant-salad",
@@ -12838,8 +13236,8 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash Brinjal, Tomato, Onion and Lime and cut into even pieces.",
-   "Put Brinjal, Tomato and Lime in a large bowl.",
+   "Wash Eggplant, Tomato, Onion and Lime and cut into even pieces.",
+   "Put Eggplant, Tomato and Lime in a large bowl.",
    "Drizzle over Olive Oil and Lime and toss gently.",
    "Sprinkle over Coriander Leaves and toss once more.",
    "Add Garlic, Black Pepper and Capsicum and mix once more.",
@@ -12858,7 +13256,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 339.5,
    "protein": 6.3,
@@ -12901,7 +13299,10 @@
   "description": "Smoky aubergine salad with tomato, onion and lime.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে তৈরি ধোঁয়াটে বেগুনের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-pineapple-salad",
@@ -12959,7 +13360,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 352.0,
    "protein": 5.3,
@@ -13002,7 +13403,10 @@
   "description": "Sweet and sour pineapple salad with onion and lime.",
   "description_bn": "পেঁয়াজ ও লেবু দিয়ে তৈরি টক-মিষ্টি আনারসের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-shrimp-salad",
@@ -13060,7 +13464,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 296.2,
    "protein": 41.8,
@@ -13103,7 +13507,10 @@
   "description": "Fresh shrimp salad with cucumber, tomato and lime.",
   "description_bn": "শসা, টমেটো ও লেবু দিয়ে তৈরি তাজা চিংড়ির সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-crab-salad",
@@ -13161,7 +13568,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 321.7,
    "protein": 42.0,
@@ -13204,7 +13611,10 @@
   "description": "Fresh crab salad with cucumber, tomato and lime.",
   "description_bn": "শসা, টমেটো ও লেবু দিয়ে তৈরি তাজা কাঁকড়ার সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-squid-salad",
@@ -13262,7 +13672,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 331.7,
    "protein": 37.0,
@@ -13305,7 +13715,10 @@
   "description": "Fresh squid salad with cucumber, tomato and lime.",
   "description_bn": "শসা, টমেটো ও লেবু দিয়ে তৈরি তাজা স্কুইডের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-shrimp-curry",
@@ -13369,7 +13782,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 317.7,
    "protein": 42.5,
@@ -13414,7 +13827,10 @@
   "description": "Shrimp curry simmered with onion, tomato and ginger.",
   "description_bn": "পেঁয়াজ, টমেটো ও আদা দিয়ে রান্না চিংড়ির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-squid-curry",
@@ -13478,7 +13894,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 353.2,
    "protein": 37.7,
@@ -13523,7 +13939,10 @@
   "description": "Squid curry simmered with onion, tomato and ginger.",
   "description_bn": "পেঁয়াজ, টমেটো ও আদা দিয়ে রান্না স্কুইডের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-duck-curry",
@@ -13587,7 +14006,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 439.2,
    "protein": 43.1,
@@ -13632,7 +14051,10 @@
   "description": "Duck curry simmered with onion, tomato and ginger.",
   "description_bn": "পেঁয়াজ, টমেটো ও আদা দিয়ে রান্না হাঁসের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-mango-chicken",
@@ -13694,7 +14116,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 540.4,
    "protein": 67.7,
@@ -13738,7 +14160,10 @@
   "description": "Chicken simmered with ripe mango, pepper and ginger.",
   "description_bn": "পাকা আম, মরিচ ও আদা দিয়ে রান্না মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-pineapple-chicken",
@@ -13800,7 +14225,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 500.4,
    "protein": 67.0,
@@ -13844,7 +14269,10 @@
   "description": "Chicken cooked with sweet pineapple, pepper and ginger.",
   "description_bn": "মিষ্টি আনারস, মরিচ ও আদা দিয়ে রান্না মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-coconut-fish",
@@ -13906,7 +14334,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 834.4,
    "protein": 39.0,
@@ -13950,7 +14378,10 @@
   "description": "Grouper in a creamy coconut sauce with sweet pepper.",
   "description_bn": "মিষ্টি মরিচসহ মোলায়েম নারকেলের সসে রান্না গ্রুপার মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-onion-soup",
@@ -13990,17 +14421,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Onion, Egg, Moida (Refined Flour) and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Milk and Parmesan in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Egg, Moida (Refined Flour) and Milk and stir to mix everything together.",
+   "Add Egg, Refined Flour and Milk and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Parmesan and Lemon near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "পেঁয়াজ, ডিম, ময়দা ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, দুধ ও পারমেজান পনির গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ডিম, ময়দা ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14012,7 +14443,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1560.6,
    "protein": 78.2,
@@ -14056,7 +14487,10 @@
   "description": "Silky onion soup thickened with egg and a light roux.",
   "description_bn": "ডিম ও হালকা রু দিয়ে ঘন করা মোলায়েম পেঁয়াজের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-leek-soup",
@@ -14096,7 +14530,7 @@
    "পারমেজান পনির"
   ],
   "steps_en": [
-   "Wash and prepare Leek, Onion, Potato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Leek, Onion and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Cream and Parmesan in a large pot over medium heat.",
    "Add Leek, Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Potato and Cream and stir to mix everything together.",
@@ -14106,7 +14540,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "লিক, পেঁয়াজ, আলু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লিক, পেঁয়াজ ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, ক্রিম ও পারমেজান পনির গরম করুন।",
    "লিক, পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14118,7 +14552,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 963.1,
    "protein": 47.3,
@@ -14162,7 +14596,10 @@
   "description": "Gentle leek soup with potato, butter and cream.",
   "description_bn": "আলু, মাখন ও ক্রিম দিয়ে হালকা লিকের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-zucchini-soup",
@@ -14202,7 +14639,7 @@
    "পারমেজান পনির"
   ],
   "steps_en": [
-   "Wash and prepare Zucchini, Onion, Potato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Zucchini, Onion and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Cream and Parmesan in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Zucchini, Potato and Cream and stir to mix everything together.",
@@ -14212,7 +14649,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "জুকিনি, পেঁয়াজ, আলু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "জুকিনি, পেঁয়াজ ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, ক্রিম ও পারমেজান পনির গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "জুকিনি, আলু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14224,7 +14661,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 927.6,
    "protein": 47.6,
@@ -14268,7 +14705,10 @@
   "description": "Smooth zucchini soup with potato, butter and cream.",
   "description_bn": "আলু, মাখন ও ক্রিম দিয়ে মোলায়েম জুকিনির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-cheese-soup",
@@ -14308,7 +14748,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Onion, Potato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Cheddar Cheese, Butter, Milk and Cream in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Potato, Milk and Cream and stir to mix everything together.",
@@ -14318,7 +14758,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "পেঁয়াজ, আলু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে চেডার পনির, মাখন, দুধ ও ক্রিম গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, দুধ ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14330,7 +14770,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 935.1,
    "protein": 33.4,
@@ -14374,7 +14814,10 @@
   "description": "Rich cheese soup with potato, milk and butter.",
   "description_bn": "আলু, দুধ ও মাখন দিয়ে সমৃদ্ধ চিজ স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-chicken-amok",
@@ -14436,7 +14879,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 808.2,
    "protein": 81.1,
@@ -14480,7 +14923,10 @@
   "description": "Chicken steamed in coconut milk with egg, ginger and pepper.",
   "description_bn": "নারকেলের দুধে ডিম, আদা ও ক্যাপসিকাম দিয়ে ভাপা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-beef-amok",
@@ -14542,7 +14988,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 978.2,
    "protein": 71.1,
@@ -14586,7 +15032,10 @@
   "description": "Beef steamed in coconut milk with egg, ginger and pepper.",
   "description_bn": "নারকেলের দুধে ডিম, আদা ও ক্যাপসিকাম দিয়ে ভাপা গরুর মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-shrimp-amok",
@@ -14626,10 +15075,10 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Egg, Capsicum and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Egg, Capsicum and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Garlic and Ginger and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Shrimp (Prawns), Egg, Capsicum, Lime and Coconut Milk and stir to mix everything together.",
+   "Add Shrimp, Egg, Capsicum, Lime and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves and Tomato near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
@@ -14648,7 +15097,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 605.7,
    "protein": 49.3,
@@ -14692,7 +15141,10 @@
   "description": "Shrimp steamed in coconut milk with egg, ginger and pepper.",
   "description_bn": "নারকেলের দুধে ডিম, আদা ও ক্যাপসিকাম দিয়ে ভাপা চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-chicken-noodle-soup",
@@ -14732,17 +15184,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Vermicelli (Semai), Onion, Carrot and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion, Carrot and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Coriander Leaves and stir until fragrant.",
-   "Add Chicken, Vermicelli (Semai), Carrot and Lime and stir to mix everything together.",
+   "Add Chicken, Vermicelli, Carrot and Lime and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Capsicum and Parsley near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves and squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, সেমাই, পেঁয়াজ, গাজর ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ, গাজর ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, সেমাই, গাজর ও কাগজি লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14754,7 +15206,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 840.8,
    "protein": 79.5,
@@ -14798,7 +15250,10 @@
   "description": "Clear chicken noodle soup with carrot and lime.",
   "description_bn": "গাজর ও লেবু দিয়ে তৈরি পরিষ্কার মুরগির নুডলসের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-beef-noodle-soup",
@@ -14838,17 +15293,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Vermicelli (Semai), Onion, Carrot and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Onion, Carrot and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Coriander Leaves and stir until fragrant.",
-   "Add Beef, Vermicelli (Semai), Carrot and Lime and stir to mix everything together.",
+   "Add Beef, Vermicelli, Carrot and Lime and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Capsicum and Parsley near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves and squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, সেমাই, পেঁয়াজ, গাজর ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, পেঁয়াজ, গাজর ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর মাংস, সেমাই, গাজর ও কাগজি লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14860,7 +15315,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1010.8,
    "protein": 69.5,
@@ -14904,7 +15359,10 @@
   "description": "Clear beef noodle soup with carrot and lime.",
   "description_bn": "গাজর ও লেবু দিয়ে তৈরি পরিষ্কার গরুর নুডলসের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-vegetable-noodle-soup",
@@ -14944,17 +15402,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Vermicelli (Semai), Carrot, Cabbage, Onion and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Carrot, Cabbage, Onion and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Coriander Leaves and stir until fragrant.",
-   "Add Vermicelli (Semai), Carrot, Cabbage and Lime and stir to mix everything together.",
+   "Add Vermicelli, Carrot, Cabbage and Lime and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Capsicum and Parsley near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves and squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "সেমাই, গাজর, বাঁধাকপি, পেঁয়াজ ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গাজর, বাঁধাকপি, পেঁয়াজ ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "সেমাই, গাজর, বাঁধাকপি ও কাগজি লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14966,7 +15424,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 548.3,
    "protein": 19.4,
@@ -15010,7 +15468,10 @@
   "description": "Clear vegetable noodle soup with carrot, cabbage and lime.",
   "description_bn": "গাজর, বাঁধাকপি ও লেবু দিয়ে তৈরি পরিষ্কার সবজির নুডলসের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-mango-salad",
@@ -15070,7 +15531,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 359.0,
    "protein": 6.7,
@@ -15114,7 +15575,10 @@
   "description": "Fresh mango salad with tomato, onion and lime.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে তৈরি তাজা আমের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-papaya-salad",
@@ -15174,7 +15638,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 333.5,
    "protein": 6.2,
@@ -15218,7 +15682,10 @@
   "description": "Fresh papaya salad with tomato, onion and lime.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে তৈরি তাজা পেঁপের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-banana-pudding",
@@ -15256,7 +15723,7 @@
    "নারকেল"
   ],
   "steps_en": [
-   "Wash and prepare Banana, Sugar, Vanilla Bean and Egg.",
+   "Wash and prepare Banana and Egg.",
    "Heat Coconut Milk, Milk and Cream in a pan over medium heat.",
    "Add Banana, Sugar, Vanilla Bean, Egg, Coconut Milk, Milk and Cream and cook gently, stirring often.",
    "Keep cooking gently until thickened and set.",
@@ -15265,7 +15732,7 @@
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "কলা, চিনি, ভ্যানিলা বিন ও ডিম ধুয়ে প্রস্তুত করুন।",
+   "কলা ও ডিম ধুয়ে প্রস্তুত করুন।",
    "কড়াইয়ে মাঝারি আঁচে নারকেলের দুধ, দুধ ও ক্রিম গরম করুন।",
    "কলা, চিনি, ভ্যানিলা বিন, ডিম, নারকেলের দুধ, দুধ ও ক্রিম দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
    "ঘন ও জমাট বাঁধা পর্যন্ত হালকা আঁচে রান্না করতে থাকুন।",
@@ -15276,7 +15743,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1127.1,
    "protein": 24.7,
@@ -15319,7 +15786,10 @@
   "description": "Creamy banana pudding with coconut milk and vanilla.",
   "description_bn": "নারকেলের দুধ ও ভ্যানিলা দিয়ে তৈরি নরম কলার পুডিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-coconut-pudding",
@@ -15357,7 +15827,7 @@
    "পুদিনা"
   ],
   "steps_en": [
-   "Wash and prepare Sugar, Vanilla Bean, Egg and Coconut.",
+   "Wash and prepare Egg and Coconut.",
    "Heat Coconut Milk, Milk and Cream in a pan over medium heat.",
    "Add Sugar, Vanilla Bean, Egg, Coconut, Coconut Milk, Milk and Cream and cook gently, stirring often.",
    "Keep cooking gently until thickened and set.",
@@ -15366,7 +15836,7 @@
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "চিনি, ভ্যানিলা বিন, ডিম ও নারকেল ধুয়ে প্রস্তুত করুন।",
+   "ডিম ও নারকেল ধুয়ে প্রস্তুত করুন।",
    "কড়াইয়ে মাঝারি আঁচে নারকেলের দুধ, দুধ ও ক্রিম গরম করুন।",
    "চিনি, ভ্যানিলা বিন, ডিম, নারকেল, নারকেলের দুধ, দুধ ও ক্রিম দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
    "ঘন ও জমাট বাঁধা পর্যন্ত হালকা আঁচে রান্না করতে থাকুন।",
@@ -15377,7 +15847,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1045.1,
    "protein": 23.9,
@@ -15420,7 +15890,10 @@
   "description": "Silky coconut pudding with vanilla.",
   "description_bn": "ভ্যানিলা দিয়ে তৈরি মসৃণ নারকেলের পুডিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "bai-sach-moan",
@@ -15458,7 +15931,7 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Long-Grain White Rice, Fish Sauce, Palm Sugar and Cucumber — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Long-Grain White Rice and Cucumber — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often.",
    "Add Chicken, Long-Grain White Rice, Fish Sauce, Palm Sugar and Cucumber and stir to mix everything together.",
@@ -15468,7 +15941,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, লম্বা দানার সাদা চাল, মাছের সস, তালের চিনি (পাম সুগার) ও শসা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, লম্বা দানার সাদা চাল ও শসা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মুরগি, লম্বা দানার সাদা চাল, মাছের সস, তালের চিনি (পাম সুগার) ও শসা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15480,7 +15953,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1252.2,
    "protein": 80.1,
@@ -15523,7 +15996,10 @@
   "description": "Grilled chicken marinated in garlic and fish sauce, served over rice with cucumber.",
   "description_bn": "রসুন ও মাছের সসে মাখানো গ্রিল করা মুরগি, শসা দিয়ে ভাতের উপর পরিবেশিত হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "cha-trakuon",
@@ -15559,17 +16035,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Water Spinach (Kangkong), Fish Sauce and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Soybean Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Water Spinach (Kangkong), Fish Sauce and Lime and stir to mix everything together.",
+   "Add Water Spinach, Fish Sauce and Lime and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Palm Sugar and Black Pepper near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কলমি শাক, মাছের সস ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে সয়াবিন তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কলমি শাক, মাছের সস ও কাগজি লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15581,7 +16057,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 368.0,
    "protein": 6.5,
@@ -15623,7 +16099,10 @@
   "description": "Morning glory stir-fried with garlic, chilli and fish sauce, a classic Khmer side dish.",
   "description_bn": "রসুন, মরিচ ও মাছের সস দিয়ে ভাজা কলমি শাক, খেমারদের প্রচলিত পার্শ্ব পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "sankhya-cambodia",
@@ -15655,7 +16134,7 @@
    "পানদান পাতা"
   ],
   "steps_en": [
-   "Wash and prepare Egg, Palm Sugar and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk and Milk in a large pot over medium heat.",
    "Add Egg, Palm Sugar, Sugar, Coconut Milk and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -15664,7 +16143,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ডিম, তালের চিনি (পাম সুগার) ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ ও দুধ গরম করুন।",
    "ডিম, তালের চিনি (পাম সুগার), চিনি, নারকেলের দুধ ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15675,7 +16154,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 607.1,
    "protein": 18.7,
@@ -15715,7 +16194,10 @@
   "description": "Silky steamed coconut and egg custard, a beloved Khmer dessert.",
   "description_bn": "মসৃণ ভাপে রান্না নারকেল ও ডিমের কাস্টার্ড, খেমারদের প্রিয় মিষ্টি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "samlor-ktis",
@@ -15753,7 +16235,7 @@
    "মাশরুম"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Lime and Fish Sauce — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Lemongrass and Galangal and stir until fragrant.",
    "Add Chicken, Lime, Fish Sauce and Coconut Milk and stir to mix everything together.",
@@ -15763,7 +16245,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, কাগজি লেবু ও মাছের সস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "লেমনগ্রাস ও গালাঙ্গাল দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, কাগজি লেবু, মাছের সস ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15775,7 +16257,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 639.8,
    "protein": 71.1,
@@ -15818,7 +16300,10 @@
   "description": "Creamy Khmer coconut soup with chicken, lemongrass and galangal.",
   "description_bn": "লেমনগ্রাস ও গালাঙ্গাল দিয়ে মুরগি ও নারকেল দুধের ক্রিমি খেমার স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "nhoam-cheung-moan",
@@ -15856,17 +16341,17 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Chicken Feet, Lime, Fish Sauce and Peanuts (China Badam) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken Feet and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Green Chilli and Coriander Leaves and stir until fragrant.",
-   "Add Chicken Feet, Lime, Fish Sauce and Peanuts (China Badam) and stir to mix everything together.",
+   "Add Chicken Feet, Lime, Fish Sauce and Peanuts and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Palm Sugar, Garlic and Tomato near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves and squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগির পা, কাগজি লেবু, মাছের সস ও চিনা বাদাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগির পা ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "কাঁচা মরিচ ও ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগির পা, কাগজি লেবু, মাছের সস ও চিনা বাদাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15878,7 +16363,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 664.5,
    "protein": 39.9,
@@ -15921,7 +16406,10 @@
   "description": "Tangy Khmer chicken feet salad with lime, chilli, peanuts and fresh herbs.",
   "description_bn": "লেবু, মরিচ, চিনাবাদাম ও তাজা ভেষজ দিয়ে তৈরি খেমার মুরগির পায়ের টক সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "traop-ang",
@@ -15959,17 +16447,17 @@
    "তালের চিনি (পাম সুগার)"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Onion, Lime and Fish Sauce — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant, Onion and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Garlic and Onion and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Eggplant (Brinjal), Lime and Fish Sauce and stir to mix everything together.",
+   "Add Eggplant, Lime and Fish Sauce and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Peanuts (China Badam), Coriander Leaves and Palm Sugar near the end so they stay fresh.",
+   "Stir in Peanuts, Coriander Leaves and Palm Sugar near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেগুন, পেঁয়াজ, কাগজি লেবু ও মাছের সস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বেগুন, পেঁয়াজ ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "রসুন ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বেগুন, কাগজি লেবু ও মাছের সস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15981,7 +16469,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 401.6,
    "protein": 12.5,
@@ -16024,7 +16512,10 @@
   "description": "Grilled eggplant dressed with lime, garlic, fish sauce and chilli.",
   "description_bn": "লেবু, রসুন, মাছের সস ও মরিচ দিয়ে সাজানো গ্রিল করা বেগুন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "chek-ang",
@@ -16056,7 +16547,7 @@
    "তিল"
   ],
   "steps_en": [
-   "Wash and prepare Banana, Palm Sugar, Coconut and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Banana and Coconut — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Banana, Palm Sugar, Coconut, Sugar and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -16065,7 +16556,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কলা, তালের চিনি (পাম সুগার), নারকেল ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কলা ও নারকেল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "কলা, তালের চিনি (পাম সুগার), নারকেল, চিনি ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -16076,7 +16567,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 852.9,
    "protein": 7.6,
@@ -16116,7 +16607,10 @@
   "description": "Grilled bananas glazed with palm sugar and coconut milk, a Cambodian street snack.",
   "description_bn": "তালের চিনি ও নারকেল দুধে গ্লেজ করা গ্রিল কলা, কম্বোডিয়ার রাস্তার খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-fresh-spring-rolls",
@@ -16154,12 +16648,12 @@
    "চিনা বাদাম"
   ],
   "steps_en": [
-   "Wash and prepare Rice Paper, Shrimp (Prawns), Chicken, Rice Noodles and Bean Sprouts — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Rice Paper, Shrimp, Chicken, Rice Noodles and Bean Sprouts — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Basil and stir until fragrant.",
-   "Add Rice Paper, Shrimp (Prawns), Chicken, Rice Noodles and Bean Sprouts and stir to mix everything together.",
+   "Add Rice Paper, Shrimp, Chicken, Rice Noodles and Bean Sprouts and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Butterhead Lettuce, Cucumber and Peanuts (China Badam) near the end so they stay fresh.",
+   "Stir in Butterhead Lettuce, Cucumber and Peanuts near the end so they stay fresh.",
    "Sprinkle over Basil just before serving.",
    "Serve hot."
   ],
@@ -16176,7 +16670,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1391.8,
    "protein": 117.6,
@@ -16219,7 +16713,10 @@
   "description": "Fresh rice paper rolls filled with shrimp, chicken, noodles and herbs.",
   "description_bn": "চিংড়ি, মুরগি, নুডলস ও ভেষজে ভরা তাজা চালের কাগজের রোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "bai-cha-mnoah",
@@ -16257,7 +16754,7 @@
    "কাজু বাদাম"
   ],
   "steps_en": [
-   "Wash and prepare Long-Grain White Rice, Pineapple, Egg, Chicken and Fish Sauce — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Long-Grain White Rice, Pineapple, Egg and Chicken — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often.",
    "Add Long-Grain White Rice, Pineapple, Egg, Chicken and Fish Sauce and stir to mix everything together.",
@@ -16267,7 +16764,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "লম্বা দানার সাদা চাল, আনারস, ডিম, মুরগি ও মাছের সস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লম্বা দানার সাদা চাল, আনারস, ডিম ও মুরগি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "লম্বা দানার সাদা চাল, আনারস, ডিম, মুরগি ও মাছের সস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16279,7 +16776,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1605.7,
    "protein": 101.5,
@@ -16322,7 +16819,10 @@
   "description": "Khmer fried rice with sweet pineapple, egg and chicken, seasoned with fish sauce.",
   "description_bn": "মিষ্টি আনারস, ডিম ও মুরগি দিয়ে মাছের সসে ভাজা খেমার ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "traov-ktiss",
@@ -16354,7 +16854,7 @@
    "তিল"
   ],
   "steps_en": [
-   "Wash and prepare Taro, Palm Sugar, Sugar and Coconut — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Taro and Coconut — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Taro, Palm Sugar, Sugar, Coconut and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -16363,7 +16863,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কচু, তালের চিনি (পাম সুগার), চিনি ও নারকেল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কচু ও নারকেল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "কচু, তালের চিনি (পাম সুগার), চিনি, নারকেল ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -16374,7 +16874,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 931.9,
    "protein": 8.7,
@@ -16414,7 +16914,10 @@
   "description": "Taro simmered in sweet coconut milk, a comforting Khmer dessert.",
   "description_bn": "মিষ্টি নারকেল দুধে রান্না করা কচু, খেমারদের আরামদায়ক মিষ্টি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "trey-chha-khnhei",
@@ -16450,7 +16953,7 @@
    "বেসিল"
   ],
   "steps_en": [
-   "Wash and prepare Sea Bass, Onion and Fish Sauce — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sea Bass and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Ginger, Garlic and Onion and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
    "Add Sea Bass and Fish Sauce and stir to mix everything together.",
@@ -16460,7 +16963,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "সি বাস মাছ, পেঁয়াজ ও মাছের সস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সি বাস মাছ ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "আদা, রসুন ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "সি বাস মাছ ও মাছের সস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16472,7 +16975,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 273.8,
    "protein": 40.5,
@@ -16514,7 +17017,10 @@
   "description": "Fish stir fried with fresh ginger, garlic and onion in a savoury sauce.",
   "description_bn": "আদা ও রসুন দিয়ে ভাজা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-lemongrass-shrimp",
@@ -16550,17 +17056,17 @@
    "চিনি"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Fish Sauce and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Lemongrass and Green Chilli and stir until fragrant.",
-   "Add Shrimp (Prawns), Fish Sauce and Lime and stir to mix everything together.",
+   "Add Shrimp, Fish Sauce and Lime and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Onion and Sugar near the end so they stay fresh.",
    "Squeeze over Lemongrass and Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিংড়ি, মাছের সস ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর লেমনগ্রাস ও কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "চিংড়ি, মাছের সস ও কাগজি লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16572,7 +17078,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 255.2,
    "protein": 33.4,
@@ -16614,7 +17120,10 @@
   "description": "Shrimp stir fried with lemongrass, garlic and lime.",
   "description_bn": "লেমনগ্রাস, রসুন ও লেবু দিয়ে ভাজা চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "samlor-machu-sach-moan",
@@ -16652,7 +17161,7 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Pineapple, Tomato, Tamarind Paste, Fish Sauce and Bean Sprouts — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Pineapple, Tomato and Bean Sprouts — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Basil and stir until fragrant.",
    "Add Chicken, Pineapple, Tomato, Tamarind Paste, Fish Sauce and Bean Sprouts and stir to mix everything together.",
@@ -16662,7 +17171,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, আনারস, টমেটো, তেঁতুলের পেস্ট, মাছের সস ও মুগের অঙ্কুর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, আনারস, টমেটো ও মুগের অঙ্কুর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "বেসিল দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, আনারস, টমেটো, তেঁতুলের পেস্ট, মাছের সস ও মুগের অঙ্কুর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16674,7 +17183,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 487.8,
    "protein": 68.5,
@@ -16717,7 +17226,10 @@
   "description": "Sour Cambodian chicken soup with pineapple, tomato and tamarind.",
   "description_bn": "আনারস, টমেটো ও তেঁতুল দিয়ে রান্না করা টক মুরগির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "chek-ktis",
@@ -16751,7 +17263,7 @@
    "নারকেলের ফ্লেকস"
   ],
   "steps_en": [
-   "Wash and prepare Banana, Palm Sugar and Sticky Rice — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Banana and Sticky Rice — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Pandan Leaf and stir until fragrant.",
    "Add Banana, Palm Sugar, Sticky Rice and Coconut Milk and stir to mix everything together.",
@@ -16761,7 +17273,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কলা, তালের চিনি (পাম সুগার) ও আঠালো চাল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কলা ও আঠালো চাল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "পানদান পাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কলা, তালের চিনি (পাম সুগার), আঠালো চাল ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16773,7 +17285,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1506.1,
    "protein": 21.4,
@@ -16814,7 +17326,10 @@
   "description": "Ripe bananas poached in sweetened coconut milk with sticky rice.",
   "description_bn": "নারকেলের দুধে রান্না করা মিষ্টি কলা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "khmer-mango-sticky-rice",
@@ -16848,7 +17363,7 @@
    "পানদান পাতা"
   ],
   "steps_en": [
-   "Wash and prepare Mango, Sticky Rice and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mango and Sticky Rice — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Sesame Seeds and stir until fragrant.",
    "Add Mango, Sticky Rice, Sugar and Coconut Milk and stir to mix everything together.",
@@ -16858,7 +17373,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আম, আঠালো চাল ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আম ও আঠালো চাল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "তিল দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আম, আঠালো চাল, চিনি ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16870,7 +17385,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1433.3,
    "protein": 21.5,
@@ -16911,7 +17426,10 @@
   "description": "Ripe mango served over sticky rice with sweet coconut milk and sesame.",
   "description_bn": "নারকেলের দুধ ও তিল দিয়ে আঠালো ভাতের সঙ্গে পাকা আম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "nhoam-tralach",
@@ -16947,17 +17465,17 @@
    "বেসিল"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Lime, Fish Sauce, Peanuts (China Badam) and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Lime and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Shrimp (Prawns), Lime, Fish Sauce and Peanuts (China Badam) and stir to mix everything together.",
+   "Add Shrimp, Lime, Fish Sauce and Peanuts and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Garlic and Basil near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিংড়ি, কাগজি লেবু, মাছের সস, চিনা বাদাম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, কাগজি লেবু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "চিংড়ি, কাগজি লেবু, মাছের সস ও চিনা বাদাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16969,7 +17487,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 381.4,
    "protein": 41.4,
@@ -17011,7 +17529,10 @@
   "description": "Banana blossom salad with shrimp, lime, fish sauce and roasted peanuts.",
   "description_bn": "চিংড়ি, লেবু ও চিনাবাদাম দিয়ে বানানো কলার মোচার সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "sach-ko-ngout",
@@ -17047,7 +17568,7 @@
    "তালের চিনি (পাম সুগার)"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Light Soy Sauce and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Sesame Seeds and stir until fragrant.",
    "Add Beef, Light Soy Sauce and Sugar and stir to mix everything together.",
@@ -17057,7 +17578,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, হালকা সয়া সস ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও তিল দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর মাংস, হালকা সয়া সস ও চিনি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -17069,7 +17590,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 711.7,
    "protein": 55.1,
@@ -17111,7 +17632,10 @@
   "description": "Beef marinated in soy sauce and sugar, then sun dried into chewy jerky.",
   "description_bn": "সয়া সস ও চিনি দিয়ে মাখিয়ে রোদে শুকানো গরুর মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "bai-cha-sach-moan",
@@ -17149,7 +17673,7 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Jasmine Rice, Chicken, Egg, Light Soy Sauce and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Jasmine Rice, Chicken, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Garlic and Onion and cook until soft and fragrant, stirring often.",
    "Add Jasmine Rice, Chicken, Egg and Light Soy Sauce and stir to mix everything together.",
@@ -17159,7 +17683,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "জেসমিন চাল, মুরগি, ডিম, হালকা সয়া সস ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "জেসমিন চাল, মুরগি, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "রসুন ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "জেসমিন চাল, মুরগি, ডিম ও হালকা সয়া সস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -17171,7 +17695,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1322.4,
    "protein": 94.3,
@@ -17214,7 +17738,10 @@
   "description": "Fried rice with chicken, egg and soy sauce, a Cambodian street food classic.",
   "description_bn": "মুরগি, ডিম ও সয়া সস দিয়ে ভাজা ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "mee-chha-sach-ko",
@@ -17252,7 +17779,7 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Egg Noodles, Beef, Light Soy Sauce, Bean Sprouts and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Bean Sprouts and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Garlic and Onion and cook until soft and fragrant, stirring often.",
    "Add Egg Noodles, Beef, Light Soy Sauce and Bean Sprouts and stir to mix everything together.",
@@ -17262,7 +17789,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ডিমের নুডলস, গরুর মাংস, হালকা সয়া সস, মুগের অঙ্কুর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, মুগের অঙ্কুর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "রসুন ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ডিমের নুডলস, গরুর মাংস, হালকা সয়া সস ও মুগের অঙ্কুর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -17274,7 +17801,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 998.9,
    "protein": 73.0,
@@ -17317,7 +17844,10 @@
   "description": "Fried egg noodles with beef, bean sprouts and soy sauce.",
   "description_bn": "গরুর মাংস, নুডলস ও বিন স্প্রাউট দিয়ে ভাজা নুডলস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  },
  {
   "id": "pong-moan-chha",
@@ -17355,7 +17885,7 @@
    "মুগের অঙ্কুর"
   ],
   "steps_en": [
-   "Wash and prepare Egg, Chicken, Onion and Fish Sauce — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg, Chicken and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
    "Add Egg, Chicken and Fish Sauce and stir to mix everything together.",
@@ -17365,7 +17895,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ডিম, মুরগি, পেঁয়াজ ও মাছের সস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম, মুরগি ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ডিম, মুরগি ও মাছের সস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -17377,7 +17907,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 600.1,
    "protein": 81.9,
@@ -17420,6 +17950,9 @@
   "description": "Khmer omelette with minced chicken, onion and fish sauce.",
   "description_bn": "মুরগি, পেঁয়াজ ও মাছের সস দিয়ে বানানো খেমার অমলেট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cambodia"
+  ]
  }
 ]

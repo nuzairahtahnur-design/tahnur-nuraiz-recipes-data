@@ -108,7 +108,11 @@
    "cream"
   ],
   "description": "Meggyes Pite — Hungarian cherry pie with cinnamon and butter.",
-  "description_bn": "মেগ্যেশ পিতে — দারুচিনি ও মাখন দিয়ে তৈরি হাঙ্গেরির চেরির পাই।"
+  "description_bn": "মেগ্যেশ পিতে — দারুচিনি ও মাখন দিয়ে তৈরি হাঙ্গেরির চেরির পাই।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "paradicsomsalata",
@@ -185,7 +189,7 @@
    "kcal": 107,
    "protein": 3,
    "carbs": 25,
-   "fat": 0,
+   "fat": 22.3,
    "fiber_g": 13.3,
    "sugar_g": 25.0,
    "sodium_mg": 743,
@@ -221,7 +225,11 @@
    "capsicum"
   ],
   "description": "Paradicsomsaláta — Hungarian tomato salad with vinegar, sugar and parsley.",
-  "description_bn": "পারাদিচোমশালাতা — ভিনেগার, চিনি ও পার্সলে দিয়ে তৈরি হাঙ্গেরির টমেটোর সালাদ।"
+  "description_bn": "পারাদিচোমশালাতা — ভিনেগার, চিনি ও পার্সলে দিয়ে তৈরি হাঙ্গেরির টমেটোর সালাদ।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "uborkasalata",
@@ -296,7 +304,7 @@
    "kcal": 112,
    "protein": 3,
    "carbs": 27,
-   "fat": 0,
+   "fat": 22.3,
    "fiber_g": 9.3,
    "sugar_g": 21.0,
    "sodium_mg": 703,
@@ -332,7 +340,11 @@
    "tomato"
   ],
   "description": "Uborkasaláta — Hungarian cucumber salad with vinegar, sugar and dill.",
-  "description_bn": "উবোরকাশালাতা — ভিনেগার, চিনি ও ডিল দিয়ে তৈরি হাঙ্গেরির শসার সালাদ।"
+  "description_bn": "উবোরকাশালাতা — ভিনেগার, চিনি ও ডিল দিয়ে তৈরি হাঙ্গেরির শসার সালাদ।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sargarepa-fozelek",
@@ -452,7 +464,11 @@
    "cream"
   ],
   "description": "Sárgarépa Főzelék — Hungarian carrot stew with paprika and sour cream.",
-  "description_bn": "শারগারেপা ফোজেলেক — পাপ্রিকা ও টক ক্রিম দিয়ে তৈরি হাঙ্গেরির গাজরের স্ট্যু।"
+  "description_bn": "শারগারেপা ফোজেলেক — পাপ্রিকা ও টক ক্রিম দিয়ে তৈরি হাঙ্গেরির গাজরের স্ট্যু।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kelkaposzta-fozelek",
@@ -572,7 +588,11 @@
    "vinegar"
   ],
   "description": "Kelkáposzta Főzelék — Hungarian cabbage stew with paprika and sour cream.",
-  "description_bn": "কেলকাপোসতা ফোজেলেক — পাপ্রিকা ও টক ক্রিম দিয়ে তৈরি হাঙ্গেরির বাঁধাকপির স্ট্যু।"
+  "description_bn": "কেলকাপোসতা ফোজেলেক — পাপ্রিকা ও টক ক্রিম দিয়ে তৈরি হাঙ্গেরির বাঁধাকপির স্ট্যু।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "babfozelek",
@@ -692,7 +712,11 @@
    "vinegar"
   ],
   "description": "Babfőzelék — Hungarian bean stew with paprika and sour cream.",
-  "description_bn": "বাবফোজেলেক — পাপ্রিকা ও টক ক্রিম দিয়ে তৈরি হাঙ্গেরির শিমের স্ট্যু।"
+  "description_bn": "বাবফোজেলেক — পাপ্রিকা ও টক ক্রিম দিয়ে তৈরি হাঙ্গেরির শিমের স্ট্যু।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zoldseg-gulyas",
@@ -812,7 +836,11 @@
    "green-beans"
   ],
   "description": "Zöldség Gulyás — Hungarian vegetable goulash with paprika and tomato.",
-  "description_bn": "জোল্ডশেগ গুইয়াশ — পাপ্রিকা ও টমেটো দিয়ে তৈরি হাঙ্গেরির সবজির গুলাশ।"
+  "description_bn": "জোল্ডশেগ গুইয়াশ — পাপ্রিকা ও টমেটো দিয়ে তৈরি হাঙ্গেরির সবজির গুলাশ।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "csirkegulyas",
@@ -930,7 +958,11 @@
    "black-pepper"
   ],
   "description": "Csirkegulyás — Hungarian chicken goulash with tomato, carrot and potato.",
-  "description_bn": "চির্কেগুইয়াশ — টমেটো, গাজর ও আলু দিয়ে তৈরি হাঙ্গেরির মুরগির গুলাশ।"
+  "description_bn": "চির্কেগুইয়াশ — টমেটো, গাজর ও আলু দিয়ে তৈরি হাঙ্গেরির মুরগির গুলাশ।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "halpaprikas",
@@ -1048,7 +1080,11 @@
    "lemon"
   ],
   "description": "Halpaprikás — Hungarian fish paprikash with tomato and sour cream.",
-  "description_bn": "হালপাপ্রিকাশ — টমেটো ও টক ক্রিম দিয়ে তৈরি হাঙ্গেরির মাছের পাপ্রিকাশ।"
+  "description_bn": "হালপাপ্রিকাশ — টমেটো ও টক ক্রিম দিয়ে তৈরি হাঙ্গেরির মাছের পাপ্রিকাশ।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "borjupaprikas",
@@ -1166,7 +1202,11 @@
    "dhonepata"
   ],
   "description": "Borjúpaprikás — Hungarian veal paprikash with tomato and sour cream.",
-  "description_bn": "বোর্যুপাপ্রিকাশ — টমেটো ও টক ক্রিম দিয়ে তৈরি হাঙ্গেরির বাছুরের মাংসের পাপ্রিকাশ।"
+  "description_bn": "বোর্যুপাপ্রিকাশ — টমেটো ও টক ক্রিম দিয়ে তৈরি হাঙ্গেরির বাছুরের মাংসের পাপ্রিকাশ।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turos-palacsinta",
@@ -1278,7 +1318,11 @@
    "kishmish"
   ],
   "description": "Túrós Palacsinta — Hungarian pancakes filled with sweet cottage cheese and vanilla.",
-  "description_bn": "তুরোশ পালাচিন্তা — মিষ্টি ছানা পনির ও ভ্যানিলার পুর ভরা হাঙ্গেরির প্যানকেক।"
+  "description_bn": "তুরোশ পালাচিন্তা — মিষ্টি ছানা পনির ও ভ্যানিলার পুর ভরা হাঙ্গেরির প্যানকেক।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "karfiolleves",
@@ -1395,7 +1439,11 @@
    "parsley"
   ],
   "description": "Karfiolleves — Hungarian creamy cauliflower soup with onion, nutmeg and black pepper.",
-  "description_bn": "কারফিওল্লেভেস — পেঁয়াজ, জায়ফল ও গোলমরিচ দিয়ে রান্না করা হাঙ্গেরির ক্রিমযুক্ত ফুলকপির স্যুপ।"
+  "description_bn": "কারফিওল্লেভেস — পেঁয়াজ, জায়ফল ও গোলমরিচ দিয়ে রান্না করা হাঙ্গেরির ক্রিমযুক্ত ফুলকপির স্যুপ।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zoldsegleves",
@@ -1513,7 +1561,11 @@
    "celery"
   ],
   "description": "Zöldségleves — Hungarian vegetable soup with carrot, potato, cabbage and tomato.",
-  "description_bn": "জোলদশেগলেভেস — গাজর, আলু, বাঁধাকপি ও টমেটো দিয়ে রান্না করা হাঙ্গেরির সবজির স্যুপ।"
+  "description_bn": "জোলদশেগলেভেস — গাজর, আলু, বাঁধাকপি ও টমেটো দিয়ে রান্না করা হাঙ্গেরির সবজির স্যুপ।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "marhahusleves",
@@ -1631,7 +1683,11 @@
    "roshun"
   ],
   "description": "Marhahúsleves — Hungarian beef broth with carrot, potato, celery and parsley.",
-  "description_bn": "মারহাহুস্লেভেস — গাজর, আলু, সেলারি ও পার্সলে দিয়ে রান্না করা হাঙ্গেরির গরুর মাংসের ঝোল।"
+  "description_bn": "মারহাহুস্লেভেস — গাজর, আলু, সেলারি ও পার্সলে দিয়ে রান্না করা হাঙ্গেরির গরুর মাংসের ঝোল।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gulyasleves",
@@ -1756,7 +1812,11 @@
    "roshun"
   ],
   "description": "Gulyásleves — Hungarian goulash soup with beef, potato, carrot and caraway.",
-  "description_bn": "গুলিয়াশলেভেস — গরুর মাংস, আলু, গাজর ও জিরা বীজ দিয়ে রান্না করা হাঙ্গেরির গুলাশ স্যুপ।"
+  "description_bn": "গুলিয়াশলেভেস — গরুর মাংস, আলু, গাজর ও জিরা বীজ দিয়ে রান্না করা হাঙ্গেরির গুলাশ স্যুপ।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lecso-with-beef",
@@ -1872,7 +1932,11 @@
    "gajor"
   ],
   "description": "Lecsó with Beef — Hungarian pepper and tomato stew with beef and egg.",
-  "description_bn": "লেচো উইথ বিফ — গরুর মাংস ও ডিম দিয়ে রান্না করা হাঙ্গেরির ক্যাপসিকাম ও টমেটোর ঝোল।"
+  "description_bn": "লেচো উইথ বিফ — গরুর মাংস ও ডিম দিয়ে রান্না করা হাঙ্গেরির ক্যাপসিকাম ও টমেটোর ঝোল।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lecso-with-chicken",
@@ -1988,7 +2052,11 @@
    "gajor"
   ],
   "description": "Lecsó with Chicken — Hungarian pepper and tomato stew with chicken and egg.",
-  "description_bn": "লেচো উইথ চিকেন — মুরগি ও ডিম দিয়ে রান্না করা হাঙ্গেরির ক্যাপসিকাম ও টমেটোর ঝোল।"
+  "description_bn": "লেচো উইথ চিকেন — মুরগি ও ডিম দিয়ে রান্না করা হাঙ্গেরির ক্যাপসিকাম ও টমেটোর ঝোল।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tojaspaprikas",
@@ -2108,7 +2176,11 @@
    "gajor"
   ],
   "description": "Tojáspaprikás — Hungarian egg paprikash with pepper, onion and sour cream.",
-  "description_bn": "তোইয়াশপাপরিকাশ — ক্যাপসিকাম, পেঁয়াজ ও টক ক্রিম দিয়ে রান্না করা হাঙ্গেরির ডিমের পাপরিকাশ।"
+  "description_bn": "তোইয়াশপাপরিকাশ — ক্যাপসিকাম, পেঁয়াজ ও টক ক্রিম দিয়ে রান্না করা হাঙ্গেরির ডিমের পাপরিকাশ।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pontypaprikas",
@@ -2228,7 +2300,11 @@
    "gajor"
   ],
   "description": "Pontypaprikás — Hungarian carp paprikash with pepper, onion and sour cream.",
-  "description_bn": "পোনতিপাপরিকাশ — ক্যাপসিকাম, পেঁয়াজ ও টক ক্রিম দিয়ে রান্না করা হাঙ্গেরির কার্পের পাপরিকাশ।"
+  "description_bn": "পোনতিপাপরিকাশ — ক্যাপসিকাম, পেঁয়াজ ও টক ক্রিম দিয়ে রান্না করা হাঙ্গেরির কার্পের পাপরিকাশ।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "marhapaprikas",
@@ -2348,7 +2424,11 @@
    "gajor"
   ],
   "description": "Marhapaprikás — Hungarian beef paprikash with pepper, onion and sour cream.",
-  "description_bn": "মারহাপাপরিকাশ — ক্যাপসিকাম, পেঁয়াজ ও টক ক্রিম দিয়ে রান্না করা হাঙ্গেরির গরুর মাংসের পাপরিকাশ।"
+  "description_bn": "মারহাপাপরিকাশ — ক্যাপসিকাম, পেঁয়াজ ও টক ক্রিম দিয়ে রান্না করা হাঙ্গেরির গরুর মাংসের পাপরিকাশ।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mezes-kremes",
@@ -2378,18 +2458,18 @@
    "Cocoa Powder - 30 g (optional)"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
-   "মধু - 80 g",
-   "চিনি - 100 g",
-   "মাখন - ৩ টেবিল চামচ (50 g)",
-   "ডিম - 100 g (২টি ডিম)",
-   "সুজি - 150 g",
-   "দুধ - 500 ml",
-   "বেকিং সোডা - ১ চা চামচ (5 g)",
+   "ময়দা - 300 গ্রাম",
+   "মধু - 80 গ্রাম",
+   "চিনি - 100 গ্রাম",
+   "মাখন - ৩ টেবিল চামচ (50 গ্রাম)",
+   "ডিম - 100 গ্রাম (২টি ডিম)",
+   "সুজি - 150 গ্রাম",
+   "দুধ - 500 মিলি",
+   "বেকিং সোডা - ১ চা চামচ (5 গ্রাম)",
    "লবণ - ১ চিমটি",
-   "লেবু - ১টি (প্রায় 50 g) (ঐচ্ছিক)",
-   "দারুচিনি - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
-   "কোকো পাউডার - 30 g (ঐচ্ছিক)"
+   "লেবু - ১টি (প্রায় 50 গ্রাম) (ঐচ্ছিক)",
+   "দারুচিনি - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "কোকো পাউডার - 30 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Heat the oven to 180°C (about 350°F). Line two baking trays about 25 cm by 30 cm with baking paper so the thin sponge layers lift off cleanly.",
@@ -2464,7 +2544,11 @@
    "cocoa-powder"
   ],
   "description": "Mezes kremes — thin honey sponge layers stacked with a smooth semolina cream, a soft Hungarian honey cake that slices cleanly after resting.",
-  "description_bn": "মেজেশ ক্রেমেশ — পাতলা মধুর স্পঞ্জের স্তরের মাঝে মসৃণ সুজির ক্রিম সাজানো হয়, বিশ্রাম নেওয়ার পর সুন্দরভাবে কাটা যায় এমন নরম হাঙ্গেরীয় মধুর কেক।"
+  "description_bn": "মেজেশ ক্রেমেশ — পাতলা মধুর স্পঞ্জের স্তরের মাঝে মসৃণ সুজির ক্রিম সাজানো হয়, বিশ্রাম নেওয়ার পর সুন্দরভাবে কাটা যায় এমন নরম হাঙ্গেরীয় মধুর কেক।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "korozott",
@@ -2494,18 +2578,18 @@
    "Lemon - 1 (about 50 g) (optional)"
   ],
   "ingredients_bn": [
-   "কটেজ পনির - 250 g",
-   "পাপরিকা - ১ চা চামচ (5 g)",
-   "পেঁয়াজ - 200 g",
-   "সরষে সস - ২ চা চামচ (10 g)",
-   "মাখন - ২ টেবিল চামচ (30 g)",
-   "চাইভস - ২ চা চামচ (10 g)",
-   "ক্যারাওয়ে বীজ - ১ চা চামচ (5 g)",
+   "কটেজ পনির - 250 গ্রাম",
+   "পাপরিকা - ১ চা চামচ (5 গ্রাম)",
+   "পেঁয়াজ - 200 গ্রাম",
+   "সরষে সস - ২ চা চামচ (10 গ্রাম)",
+   "মাখন - ২ টেবিল চামচ (30 গ্রাম)",
+   "চাইভস - ২ চা চামচ (10 গ্রাম)",
+   "ক্যারাওয়ে বীজ - ১ চা চামচ (5 গ্রাম)",
    "লবণ - ১/২ চা চামচ (স্বাদমতো)",
-   "রুটি - ৪ টুকরো (প্রায় 150 g)",
-   "পার্সলে - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "কাঁচা মরিচ - ১টি (প্রায় 10 g) (ঐচ্ছিক)",
-   "লেবু - ১টি (প্রায় 50 g) (ঐচ্ছিক)"
+   "রুটি - ৪ টুকরো (প্রায় 150 গ্রাম)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "কাঁচা মরিচ - ১টি (প্রায় 10 গ্রাম) (ঐচ্ছিক)",
+   "লেবু - ১টি (প্রায় 50 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Put the 250 g of cottage cheese in a bowl and mash it with a fork until it is mostly smooth with a few small lumps left. A little texture is good, but large lumps make the spread hard to spread on bread.",
@@ -2580,7 +2664,11 @@
    "lemon"
   ],
   "description": "Korozott — cottage cheese whipped with paprika, onion, mustard and butter into a spiced pink spread, served on bread as a Hungarian snack.",
-  "description_bn": "কোরোজট — ছানা, পাপরিকা, পেঁয়াজ, সরিষা ও মাখন মিশিয়ে মশলাদার গোলাপি মাখন বানানো হয়, রুটির উপর ছড়িয়ে হাঙ্গেরির একটি নাস্তা হিসেবে খাওয়া হয়।"
+  "description_bn": "কোরোজট — ছানা, পাপরিকা, পেঁয়াজ, সরিষা ও মাখন মিশিয়ে মশলাদার গোলাপি মাখন বানানো হয়, রুটির উপর ছড়িয়ে হাঙ্গেরির একটি নাস্তা হিসেবে খাওয়া হয়।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tarhonya",
@@ -2609,17 +2697,17 @@
    "Water - 600 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
-   "ডিম - 100 g (২টি ডিম)",
-   "পেঁয়াজ - 200 g",
-   "পাপরিকা - ১ চা চামচ (5 g)",
-   "মাখন - ২ টেবিল চামচ (30 g)",
-   "রসুন - ২ চা চামচ (10 g)",
+   "ময়দা - 300 গ্রাম",
+   "ডিম - 100 গ্রাম (২টি ডিম)",
+   "পেঁয়াজ - 200 গ্রাম",
+   "পাপরিকা - ১ চা চামচ (5 গ্রাম)",
+   "মাখন - ২ টেবিল চামচ (30 গ্রাম)",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "টমেটো - 200 g (ঐচ্ছিক)",
-   "পার্সলে - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "টমেটো - 200 গ্রাম (ঐচ্ছিক)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "ঘি - ২ টেবিল চামচ (ঐচ্ছিক)",
-   "পানি - 600 ml (প্রয়োজনমতো)"
+   "পানি - 600 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Sift the 300 g of flour and 1/2 teaspoon of salt into a large bowl and make a well in the centre. Beat the 2 eggs lightly in a small bowl and pour them into the well.",
@@ -2693,7 +2781,11 @@
    "ghee"
   ],
   "description": "Tarhonya — tiny hand-rolled egg barley pasta toasted golden and cooked with onion and paprika, the traditional Hungarian side for stews.",
-  "description_bn": "তারহোনিয়া — হাতে গড়া ছোট ছোট ডিমের পাস্তা সোনালি করে ভেজে পেঁয়াজ ও পাপরিকা দিয়ে রান্না করা হয়, হাঙ্গেরির স্ট্যুর ঐতিহ্যবাহী সঙ্গী।"
+  "description_bn": "তারহোনিয়া — হাতে গড়া ছোট ছোট ডিমের পাস্তা সোনালি করে ভেজে পেঁয়াজ ও পাপরিকা দিয়ে রান্না করা হয়, হাঙ্গেরির স্ট্যুর ঐতিহ্যবাহী সঙ্গী।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fank",
@@ -2722,17 +2814,17 @@
    "Cinnamon - 1/2 teaspoon (2 g) (optional)"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
-   "ডিম - 100 g (২টি ডিম)",
-   "দুধ - 150 ml",
-   "চিনি - 60 g",
-   "ইস্ট - ১ চা চামচ (5 g)",
-   "মাখন - ২ টেবিল চামচ (30 g)",
-   "লবণ - ১/২ চা চামচ (2 g)",
-   "রান্নার তেল - 500 ml (ভাজার জন্য)",
-   "খুবানির জ্যাম - 100 g (ঐচ্ছিক)",
-   "লেবু - ১টি (প্রায় 50 g) (ঐচ্ছিক)",
-   "দারুচিনি - ১/২ চা চামচ (2 g) (ঐচ্ছিক)"
+   "ময়দা - 300 গ্রাম",
+   "ডিম - 100 গ্রাম (২টি ডিম)",
+   "দুধ - 150 মিলি",
+   "চিনি - 60 গ্রাম",
+   "ইস্ট - ১ চা চামচ (5 গ্রাম)",
+   "মাখন - ২ টেবিল চামচ (30 গ্রাম)",
+   "লবণ - ১/২ চা চামচ (2 গ্রাম)",
+   "রান্নার তেল - 500 মিলি (ভাজার জন্য)",
+   "খুবানির জ্যাম - 100 গ্রাম (ঐচ্ছিক)",
+   "লেবু - ১টি (প্রায় 50 গ্রাম) (ঐচ্ছিক)",
+   "দারুচিনি - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Warm the 150 ml of milk until it feels just warm on your wrist, about 40°C. Stir in the yeast and 1 teaspoon of the sugar and leave it for 10 minutes until it turns foamy on top. If it does not foam, the yeast is dead, so start again with fresh yeast.",
@@ -2809,7 +2901,11 @@
    "daruchini"
   ],
   "description": "Fank — a light Hungarian doughnut fried until golden and dusted with sugar, filled with apricot jam, the classic treat of carnival season.",
-  "description_bn": "ফাংক — সোনালি করে ভাজা হালকা হাঙ্গেরীয় ডোনাট, উপরে চিনি ছড়ানো ও ভেতরে খুবানির জ্যাম, কার্নিভাল মৌসুমের ধ্রুপদী মিষ্টি।"
+  "description_bn": "ফাংক — সোনালি করে ভাজা হালকা হাঙ্গেরীয় ডোনাট, উপরে চিনি ছড়ানো ও ভেতরে খুবানির জ্যাম, কার্নিভাল মৌসুমের ধ্রুপদী মিষ্টি।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kakaos-csiga",
@@ -2839,18 +2935,18 @@
    "Water - 50 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
-   "কোকো পাউডার - 30 g",
-   "চিনি - 80 g",
-   "দুধ - 150 ml",
-   "মাখন - ২ টেবিল চামচ (30 g)",
-   "ইস্ট - ১ চা চামচ (5 g)",
-   "ডিম - 50 g (১টি ডিম)",
-   "লবণ - ১/২ চা চামচ (2 g)",
-   "দারুচিনি - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
-   "লেবু - ১টি (প্রায় 50 g) (ঐচ্ছিক)",
-   "খুবানি - 100 g (ঐচ্ছিক)",
-   "পানি - 50 ml (প্রয়োজনমতো)"
+   "ময়দা - 300 গ্রাম",
+   "কোকো পাউডার - 30 গ্রাম",
+   "চিনি - 80 গ্রাম",
+   "দুধ - 150 মিলি",
+   "মাখন - ২ টেবিল চামচ (30 গ্রাম)",
+   "ইস্ট - ১ চা চামচ (5 গ্রাম)",
+   "ডিম - 50 গ্রাম (১টি ডিম)",
+   "লবণ - ১/২ চা চামচ (2 গ্রাম)",
+   "দারুচিনি - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "লেবু - ১টি (প্রায় 50 গ্রাম) (ঐচ্ছিক)",
+   "খুবানি - 100 গ্রাম (ঐচ্ছিক)",
+   "পানি - 50 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Warm the 150 ml of milk until it feels just warm on your wrist, about 40°C. Stir in the yeast and 1 teaspoon of the sugar and leave it for 10 minutes until it turns foamy on top. If it does not foam, the yeast is dead, so start again with fresh yeast.",
@@ -2925,7 +3021,11 @@
    "apricot"
   ],
   "description": "Kakaos csiga — a soft yeasted snail-shaped roll swirled with cocoa and sugar, a beloved Hungarian bakery treat eaten with coffee.",
-  "description_bn": "কাকাওশ চিগা — কোকো ও চিনি মেশানো নরম খামিরের শামুক আকৃতির রোল, কফির সঙ্গে খাওয়া হাঙ্গেরির একটি প্রিয় বেকারির খাবার।"
+  "description_bn": "কাকাওশ চিগা — কোকো ও চিনি মেশানো নরম খামিরের শামুক আকৃতির রোল, কফির সঙ্গে খাওয়া হাঙ্গেরির একটি প্রিয় বেকারির খাবার।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "makos-guba",
@@ -2952,15 +3052,15 @@
    "Cinnamon - 1/2 teaspoon (2 g) (optional)"
   ],
   "ingredients_bn": [
-   "পোস্ত - 50 g",
-   "পাউরুটি - 300 g",
-   "দুধ - 500 ml",
-   "চিনি - 60 g",
-   "মাখন - ২ টেবিল চামচ (30 g)",
-   "লেবু - ১টি (প্রায় 50 g)",
-   "আখরোট - 30 g (ঐচ্ছিক)",
-   "খুবানি - 100 g (ঐচ্ছিক)",
-   "দারুচিনি - ১/২ চা চামচ (2 g) (ঐচ্ছিক)"
+   "পোস্ত - 50 গ্রাম",
+   "পাউরুটি - 300 গ্রাম",
+   "দুধ - 500 মিলি",
+   "চিনি - 60 গ্রাম",
+   "মাখন - ২ টেবিল চামচ (30 গ্রাম)",
+   "লেবু - ১টি (প্রায় 50 গ্রাম)",
+   "আখরোট - 30 গ্রাম (ঐচ্ছিক)",
+   "খুবানি - 100 গ্রাম (ঐচ্ছিক)",
+   "দারুচিনি - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Heat the oven to 180°C (about 350°F). Lightly grease a baking dish about 20 cm across with half of the butter so the pudding lifts out cleanly.",
@@ -3034,7 +3134,11 @@
    "daruchini"
   ],
   "description": "Makos guba — torn bread soaked in sweet milk and layered thickly with ground poppy seeds, a comforting Hungarian dessert served warm with butter.",
-  "description_bn": "মাকোশ গুবা — মিষ্টি দুধে ভেজানো ছেঁড়া রুটির উপর ঘন করে পোস্তদানা ছড়ানো হয়, গরম গরম মাখনের সঙ্গে পরিবেশন করা হাঙ্গেরির একটি আরামদায়ক মিষ্টি।"
+  "description_bn": "মাকোশ গুবা — মিষ্টি দুধে ভেজানো ছেঁড়া রুটির উপর ঘন করে পোস্তদানা ছড়ানো হয়, গরম গরম মাখনের সঙ্গে পরিবেশন করা হাঙ্গেরির একটি আরামদায়ক মিষ্টি।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sult-kacsacomb",
@@ -3063,17 +3167,17 @@
    "Water - 100 ml (as needed)"
   ],
   "ingredients_bn": [
-   "হাঁসের মাংস - 500 g (২টি রান)",
-   "আলু - 400 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "মারজোরাম - ১ টেবিল চামচ (10 g)",
-   "গাজর - 200 g",
+   "হাঁসের মাংস - 500 গ্রাম (২টি রান)",
+   "আলু - 400 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "মারজোরাম - ১ টেবিল চামচ (10 গ্রাম)",
+   "গাজর - 200 গ্রাম",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "আপেল - 100 g (ঐচ্ছিক)",
-   "লেবু - ১টি (প্রায় 50 g) (ঐচ্ছিক)",
-   "পার্সলে - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "পানি - 100 ml (প্রয়োজনমতো)"
+   "আপেল - 100 গ্রাম (ঐচ্ছিক)",
+   "লেবু - ১টি (প্রায় 50 গ্রাম) (ঐচ্ছিক)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "পানি - 100 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the 2 duck legs under cold water and pat them completely dry with paper towel. Dry skin is the key to crisp skin, so take time over this step. Score the skin lightly in a criss-cross pattern with a sharp knife, cutting through the skin and fat but not into the meat.",
@@ -3147,7 +3251,11 @@
    "parsley"
   ],
   "description": "Sult kacsacomb — duck leg roasted slowly until the skin turns crisp and golden, served with roast potatoes, onion and marjoram.",
-  "description_bn": "শ্যুল্ট কাচাকম্ব — হাঁসের রান ধীরে ধীরে ভেজে নেওয়া হয়, যতক্ষণ না চামড়া মুচমুচে ও সোনালি হয়; ভাজা আলু, পেঁয়াজ ও মারজোরামের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "শ্যুল্ট কাচাকম্ব — হাঁসের রান ধীরে ধীরে ভেজে নেওয়া হয়, যতক্ষণ না চামড়া মুচমুচে ও সোনালি হয়; ভাজা আলু, পেঁয়াজ ও মারজোরামের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vadas-marha",
@@ -3179,20 +3287,20 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "গরুর মাংস - 500 g",
-   "গাজর - 200 g",
-   "পার্সনিপ - 300 g",
-   "সেলারি - 100 g",
-   "পেঁয়াজ - 200 g",
-   "টক ক্রিম - 200 ml",
-   "সরষে সস - ২ চা চামচ (10 g)",
-   "লেবু - ১টি (প্রায় 50 g)",
+   "গরুর মাংস - 500 গ্রাম",
+   "গাজর - 200 গ্রাম",
+   "পার্সনিপ - 300 গ্রাম",
+   "সেলারি - 100 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টক ক্রিম - 200 মিলি",
+   "সরষে সস - ২ চা চামচ (10 গ্রাম)",
+   "লেবু - ১টি (প্রায় 50 গ্রাম)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "চিনি - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "তেজপাতা - ২টি পাতা (প্রায় 5 g) (ঐচ্ছিক)",
-   "পার্সলে - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "চিনি - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "তেজপাতা - ২টি পাতা (প্রায় 5 গ্রাম) (ঐচ্ছিক)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the 500 g of beef into even cubes about 4 cm across, rinse briefly and pat completely dry. Dry beef browns properly, while wet beef steams and stays grey. Wash your hands well after touching raw meat.",
@@ -3268,7 +3376,11 @@
    "parsley"
   ],
   "description": "Vadas marha — beef braised with carrots, parsnip and celery, then served in a creamy vegetable sauce sharpened with mustard and lemon.",
-  "description_bn": "ভাদাশ মারহা — গাজর, পার্সনিপ ও সেলারির সঙ্গে গরুর মাংস নরম করে রান্না করা হয়, তারপর সরিষা ও লেবুর টক ভাব যুক্ত ক্রিমি সবজির ঝোলে পরিবেশন করা হয়।"
+  "description_bn": "ভাদাশ মারহা — গাজর, পার্সনিপ ও সেলারির সঙ্গে গরুর মাংস নরম করে রান্না করা হয়, তারপর সরিষা ও লেবুর টক ভাব যুক্ত ক্রিমি সবজির ঝোলে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "harcsapaprikas",
@@ -3299,19 +3411,19 @@
    "Water - 300 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ক্যাটফিশ - 500 g",
-   "পাপরিকা - ১ চা চামচ (5 g)",
-   "টক ক্রিম - 200 ml",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "টমেটো - 200 g",
+   "ক্যাটফিশ - 500 গ্রাম",
+   "পাপরিকা - ১ চা চামচ (5 গ্রাম)",
+   "টক ক্রিম - 200 মিলি",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "টমেটো - 200 গ্রাম",
    "ঘি - ২ টেবিল চামচ",
-   "আদা - ২ চা চামচ (10 g)",
+   "আদা - ২ চা চামচ (10 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "কাঁচা মরিচ - ১টি (প্রায় 10 g) (ঐচ্ছিক)",
-   "পার্সলে - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "লেবু - ১টি (প্রায় 50 g) (ঐচ্ছিক)",
-   "পানি - 300 ml (প্রয়োজনমতো)"
+   "কাঁচা মরিচ - ১টি (প্রায় 10 গ্রাম) (ঐচ্ছিক)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "লেবু - ১টি (প্রায় 50 গ্রাম) (ঐচ্ছিক)",
+   "পানি - 300 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Buy the catfish fresh on the same day you cook, from a seller you trust. Ask the seller to clean it and cut it into 4 even steaks about 3 cm thick. Rinse the steaks briefly and pat them dry.",
@@ -3388,7 +3500,11 @@
    "lemon"
   ],
   "description": "Harcsapaprikas — catfish simmered in a rich paprika sauce with onion and tomato, finished with sour cream, a classic fish dish of the Hungarian rivers.",
-  "description_bn": "হরচাপাপরিকাশ — পাপরিকার ঘন ঝোলে পেঁয়াজ ও টমেটোর সঙ্গে ক্যাটফিশ রান্না করা হয়, শেষে টক ক্রিম মেশানো হয়; হাঙ্গেরির নদীর মাছের একটি ধ্রুপদী খাবার।"
+  "description_bn": "হরচাপাপরিকাশ — পাপরিকার ঘন ঝোলে পেঁয়াজ ও টমেটোর সঙ্গে ক্যাটফিশ রান্না করা হয়, শেষে টক ক্রিম মেশানো হয়; হাঙ্গেরির নদীর মাছের একটি ধ্রুপদী খাবার।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "palocleves",
@@ -3420,19 +3536,19 @@
    "Water - 1.5 litres (as needed)"
   ],
   "ingredients_bn": [
-   "ভেড়ার মাংস - 500 g",
-   "সবুজ শিম - 300 g",
-   "আলু - 400 g",
-   "পেঁয়াজ - 200 g",
-   "টক ক্রিম - 200 ml",
-   "পাপরিকা - ১ চা চামচ (5 g)",
-   "ডিল - ২ চা চামচ (10 g)",
-   "রসুন - ২ চা চামচ (10 g)",
+   "ভেড়ার মাংস - 500 গ্রাম",
+   "সবুজ শিম - 300 গ্রাম",
+   "আলু - 400 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টক ক্রিম - 200 মিলি",
+   "পাপরিকা - ১ চা চামচ (5 গ্রাম)",
+   "ডিল - ২ চা চামচ (10 গ্রাম)",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "লেবু - ১টি (প্রায় 50 g) (ঐচ্ছিক)",
-   "পার্সলে - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "কাঁচা মরিচ - ১টি (প্রায় 10 g) (ঐচ্ছিক)",
+   "লেবু - ১টি (প্রায় 50 গ্রাম) (ঐচ্ছিক)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "কাঁচা মরিচ - ১টি (প্রায় 10 গ্রাম) (ঐচ্ছিক)",
    "পানি - ১.৫ লিটার (প্রয়োজনমতো)"
   ],
   "steps_en": [
@@ -3509,7 +3625,11 @@
    "kacha-morich"
   ],
   "description": "Palocleves — a lamb soup with green beans and potatoes, soured with cream and flavoured with paprika and dill, a hearty soup of northern Hungary.",
-  "description_bn": "পালোচলেভেশ — সবুজ শিম ও আলু দিয়ে রান্না করা মাটনের স্যুপ, ক্রিমে টক ভাব ও পাপরিকা এবং ডিলের সুগন্ধ যুক্ত, উত্তর হাঙ্গেরির একটি পেট-ভরা স্যুপ।"
+  "description_bn": "পালোচলেভেশ — সবুজ শিম ও আলু দিয়ে রান্না করা মাটনের স্যুপ, ক্রিমে টক ভাব ও পাপরিকা এবং ডিলের সুগন্ধ যুক্ত, উত্তর হাঙ্গেরির একটি পেট-ভরা স্যুপ।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rigo-jancsi",
@@ -3610,7 +3730,11 @@
    "vanilla-bean"
   ],
   "description": "Rigó Jancsi — a rich chocolate sponge layered with chocolate cream and glazed with dark chocolate, a Budapest café classic.",
-  "description_bn": "রিগো ইয়ানচি — চকলেট স্পঞ্জে চকলেট ক্রিমের স্তর ও ওপরে ডার্ক চকলেটের গ্লেজ, বুদাপেস্টের ক্যাফে ক্লাসিক।"
+  "description_bn": "রিগো ইয়ানচি — চকলেট স্পঞ্জে চকলেট ক্রিমের স্তর ও ওপরে ডার্ক চকলেটের গ্লেজ, বুদাপেস্টের ক্যাফে ক্লাসিক।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "eszterhazy-torta",
@@ -3717,7 +3841,11 @@
    "walnut"
   ],
   "description": "Eszterházy Torta — layers of nut meringue and buttercream with a marbled chocolate top, one of Hungary's grandest cakes.",
-  "description_bn": "এস্তেরহাজি তোর্তা — বাদামের মেরাং ও বাটারক্রিমের স্তর, ওপরে মার্বেল চকলেটের প্রলেপ, হাঙ্গেরির অন্যতম সেরা কেক।"
+  "description_bn": "এস্তেরহাজি তোর্তা — বাদামের মেরাং ও বাটারক্রিমের স্তর, ওপরে মার্বেল চকলেটের প্রলেপ, হাঙ্গেরির অন্যতম সেরা কেক।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "meggyes-retes",
@@ -3826,7 +3954,11 @@
    "almond"
   ],
   "description": "Meggyes Rétes — thin crisp strudel pastry wrapped around tart sour cherries with sugar and cinnamon.",
-  "description_bn": "মেগগ্যেশ রেতেশ — পাতলা মুচমুচে স্ট্রুডেল পেস্ট্রিতে টক চেরি, চিনি ও দারুচিনি মুড়িয়ে বেক করা হয়।"
+  "description_bn": "মেগগ্যেশ রেতেশ — পাতলা মুচমুচে স্ট্রুডেল পেস্ট্রিতে টক চেরি, চিনি ও দারুচিনি মুড়িয়ে বেক করা হয়।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "aranygaluska",
@@ -3933,7 +4065,11 @@
    "kishmish"
   ],
   "description": "Aranygaluska — small yeasted dough balls rolled in butter, sugar and walnuts and baked into a golden pull-apart cake.",
-  "description_bn": "অরনিগালুশকা — ছোট ছোট খামিরের বল মাখন, চিনি ও আখরোটে মুড়িয়ে সোনালি কেকের মতো বেক করা হয়, টুকরো করে খাওয়া যায়।"
+  "description_bn": "অরনিগালুশকা — ছোট ছোট খামিরের বল মাখন, চিনি ও আখরোটে মুড়িয়ে সোনালি কেকের মতো বেক করা হয়, টুকরো করে খাওয়া যায়।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gombaleves",
@@ -4046,7 +4182,11 @@
    "dill"
   ],
   "description": "Gombaleves — a creamy mushroom soup with potato and paprika, finished with sour cream and parsley.",
-  "description_bn": "গোম্বালেভেশ — আলু ও পাপরিকা দিয়ে মসৃণ মাশরুমের স্যুপ, টক ক্রিম ও ধনেপাতা দিয়ে শেষ করা হয়।"
+  "description_bn": "গোম্বালেভেশ — আলু ও পাপরিকা দিয়ে মসৃণ মাশরুমের স্যুপ, টক ক্রিম ও ধনেপাতা দিয়ে শেষ করা হয়।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turos-csusza",
@@ -4147,7 +4287,11 @@
    "chives"
   ],
   "description": "Túrós Csusza — wide egg noodles tossed with fresh curd cheese, sour cream and butter, a simple and comforting Hungarian classic.",
-  "description_bn": "তুরোশ চুসা — চওড়া ডিমের নুডলস তাজা ছানা, টক ক্রিম ও মাখন দিয়ে মেশানো হয়, হাঙ্গেরির সহজ ও আরামদায়ক ক্লাসিক।"
+  "description_bn": "তুরোশ চুসা — চওড়া ডিমের নুডলস তাজা ছানা, টক ক্রিম ও মাখন দিয়ে মেশানো হয়, হাঙ্গেরির সহজ ও আরামদায়ক ক্লাসিক।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rakott-kelkaposzta",
@@ -4255,7 +4399,11 @@
    "roshun"
   ],
   "description": "Rakott Kelkáposzta — layers of savoy cabbage, spiced beef mince and rice baked with sour cream until bubbling and golden.",
-  "description_bn": "রাকোত কেলকাপোস্তা — স্যাভয় বাঁধাকপি, মসলাদার গরুর কিমা ও ভাত স্তরে স্তরে সাজিয়ে টক ক্রিম দিয়ে সোনালি করে বেক করা হয়।"
+  "description_bn": "রাকোত কেলকাপোস্তা — স্যাভয় বাঁধাকপি, মসলাদার গরুর কিমা ও ভাত স্তরে স্তরে সাজিয়ে টক ক্রিম দিয়ে সোনালি করে বেক করা হয়।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rantott-csirke",
@@ -4357,7 +4505,11 @@
    "lemon"
   ],
   "description": "Rántott Csirke — chicken pieces coated in flour, egg and breadcrumbs and fried until golden and crisp, served with potato or rice.",
-  "description_bn": "রানতোত চিরকে — মুরগির টুকরো ময়দা, ডিম ও ব্রেডক্রাম্বে মুড়িয়ে সোনালি ও মুচমুচে করে ভাজা হয়, আলু বা ভাতের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "রানতোত চিরকে — মুরগির টুকরো ময়দা, ডিম ও ব্রেডক্রাম্বে মুড়িয়ে সোনালি ও মুচমুচে করে ভাজা হয়, আলু বা ভাতের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ujhazi-chicken-soup",
@@ -4466,7 +4618,11 @@
    "egg-noodles"
   ],
   "description": "Újházi Chicken Soup — a clear golden chicken soup with root vegetables, served with noodles and the cooked chicken on the side.",
-  "description_bn": "উইহাজি চিকেন সুপ — মূল শাকসবজি দিয়ে স্বচ্ছ সোনালি মুরগির স্যুপ, নুডলস ও সেদ্ধ মুরগি আলাদা করে পরিবেশন করা হয়।"
+  "description_bn": "উইহাজি চিকেন সুপ — মূল শাকসবজি দিয়ে স্বচ্ছ সোনালি মুরগির স্যুপ, নুডলস ও সেদ্ধ মুরগি আলাদা করে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "babgulyas",
@@ -4576,7 +4732,11 @@
    "chilli-powder"
   ],
   "description": "Babgulyás — a hearty bean goulash of beef, beans, potato and carrot simmered with paprika, a filling Hungarian soup.",
-  "description_bn": "বাবগুইয়াশ — গরুর মাংস, শিম, আলু ও গাজর পাপরিকা দিয়ে ধীরে রান্না করা ঘন স্যুপ, হাঙ্গেরির পেট ভরা খাবার।"
+  "description_bn": "বাবগুইয়াশ — গরুর মাংস, শিম, আলু ও গাজর পাপরিকা দিয়ে ধীরে রান্না করা ঘন স্যুপ, হাঙ্গেরির পেট ভরা খাবার।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gesztenyepure",
@@ -4682,7 +4842,11 @@
    "cocoa-powder"
   ],
   "description": "Sweetened chestnut purée pressed into fine strands and crowned with whipped cream, a beloved Hungarian dessert.",
-  "description_bn": "মিষ্টি করা চেস্টনাটের পিউরি সরু সুতোর মতো চেপে ওপরে হুইপড ক্রিম দিয়ে সাজানো হয়, হাঙ্গেরির প্রিয় মিষ্টান্ন।"
+  "description_bn": "মিষ্টি করা চেস্টনাটের পিউরি সরু সুতোর মতো চেপে ওপরে হুইপড ক্রিম দিয়ে সাজানো হয়, হাঙ্গেরির প্রিয় মিষ্টান্ন।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kremes",
@@ -4796,7 +4960,11 @@
    "corn-flour"
   ],
   "description": "Hungarian cream slice — crisp pastry layers filled with vanilla custard and whipped cream, dusted with icing sugar.",
-  "description_bn": "হাঙ্গেরির ক্রিম স্লাইস — মুচমুচে পেস্ট্রির স্তরের মাঝে ভ্যানিলা কাস্টার্ড ও হুইপড ক্রিম, ওপরে আইসিং সুগার।"
+  "description_bn": "হাঙ্গেরির ক্রিম স্লাইস — মুচমুচে পেস্ট্রির স্তরের মাঝে ভ্যানিলা কাস্টার্ড ও হুইপড ক্রিম, ওপরে আইসিং সুগার।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rakoczi-turos",
@@ -4907,7 +5075,11 @@
    "golden-raisins"
   ],
   "description": "Hungarian cottage cheese cake on a shortcrust base, topped with apricot jam and a lattice of meringue.",
-  "description_bn": "শর্টক্রাস্টের ওপর হাঙ্গেরির ছানা পনিরের কেক, ওপরে এপ্রিকট জ্যাম ও মেরাংয়ের জালি।"
+  "description_bn": "শর্টক্রাস্টের ওপর হাঙ্গেরির ছানা পনিরের কেক, ওপরে এপ্রিকট জ্যাম ও মেরাংয়ের জালি।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "madartej",
@@ -5010,7 +5182,11 @@
    "almond"
   ],
   "description": "Hungarian floating island — soft clouds of sweetened egg white floating on vanilla custard, a classic festive dessert.",
-  "description_bn": "হাঙ্গেরির ভাসমান দ্বীপ — ভ্যানিলা কাস্টার্ডের ওপর ভাসমান মিষ্টি ডিমের সাদা অংশের নরম মেঘ, উৎসবের ক্লাসিক মিষ্টান্ন।"
+  "description_bn": "হাঙ্গেরির ভাসমান দ্বীপ — ভ্যানিলা কাস্টার্ডের ওপর ভাসমান মিষ্টি ডিমের সাদা অংশের নরম মেঘ, উৎসবের ক্লাসিক মিষ্টান্ন।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pogacsa",
@@ -5120,7 +5296,11 @@
    "paprika"
   ],
   "description": "Flaky savoury Hungarian scones made with butter, yoghurt and cheese, baked golden and eaten warm with soup or on their own.",
-  "description_bn": "মাখন, দই ও পনির দিয়ে তৈরি হাঙ্গেরির ঝুরঝুরে নোনতা স্কোন, সোনালি করে বেক করে স্যুপের সঙ্গে বা এমনিতেই গরম খাওয়া হয়।"
+  "description_bn": "মাখন, দই ও পনির দিয়ে তৈরি হাঙ্গেরির ঝুরঝুরে নোনতা স্কোন, সোনালি করে বেক করে স্যুপের সঙ্গে বা এমনিতেই গরম খাওয়া হয়।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zoldborsofozelek",
@@ -5231,7 +5411,11 @@
    "sugar"
   ],
   "description": "Creamy Hungarian pea stew thickened with a milky roux and flavoured with dill, often served with a poached egg.",
-  "description_bn": "দুধের রু দিয়ে ঘন করা ক্রিমি হাঙ্গেরিয়ান মটরশুঁটির ঝোল, ডিলের সুগন্ধে ভরপুর, প্রায়ই পোচ করা ডিমের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "দুধের রু দিয়ে ঘন করা ক্রিমি হাঙ্গেরিয়ান মটরশুঁটির ঝোল, ডিলের সুগন্ধে ভরপুর, প্রায়ই পোচ করা ডিমের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kaposztas-teszta",
@@ -5339,7 +5523,11 @@
    "paprika"
   ],
   "description": "Egg noodles tossed with soft caramelised cabbage and black pepper, a humble and beloved Hungarian pasta dish.",
-  "description_bn": "নরম ক্যারামেল করা বাঁধাকপি ও গোলমরিচ দিয়ে মেশানো ডিমের নুডলস, হাঙ্গেরির সরল ও প্রিয় পাস্তা পদ।"
+  "description_bn": "নরম ক্যারামেল করা বাঁধাকপি ও গোলমরিচ দিয়ে মেশানো ডিমের নুডলস, হাঙ্গেরির সরল ও প্রিয় পাস্তা পদ।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gombapaprikas",
@@ -5455,7 +5643,11 @@
    "egg-noodles"
   ],
   "description": "Mushrooms simmered in a rich paprika and sour cream sauce, the vegetarian cousin of chicken paprikash.",
-  "description_bn": "পাপরিকা ও টক দইয়ের ক্রিমের ঘন সসে সেদ্ধ মাশরুম, চিকেন পাপরিকাশের নিরামিষ ভাই।"
+  "description_bn": "পাপরিকা ও টক দইয়ের ক্রিমের ঘন সসে সেদ্ধ মাশরুম, চিকেন পাপরিকাশের নিরামিষ ভাই।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "paprikas-krumpli",
@@ -5573,7 +5765,11 @@
    "smoked-paprika"
   ],
   "description": "Hearty paprika potatoes simmered with onion, tomato and pepper, finished with sour cream — a classic Hungarian home dish.",
-  "description_bn": "পেঁয়াজ, টমেটো ও ক্যাপসিকাম দিয়ে পাপরিকায় সেদ্ধ হৃদয়গ্রাহী আলু, টক দইয়ের ক্রিম দিয়ে শেষ করা হয় — হাঙ্গেরির ক্লাসিক ঘরোয়া পদ।"
+  "description_bn": "পেঁয়াজ, টমেটো ও ক্যাপসিকাম দিয়ে পাপরিকায় সেদ্ধ হৃদয়গ্রাহী আলু, টক দইয়ের ক্রিম দিয়ে শেষ করা হয় — হাঙ্গেরির ক্লাসিক ঘরোয়া পদ।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "toltott-paprika",
@@ -5694,7 +5890,11 @@
    "dim"
   ],
   "description": "Sweet peppers stuffed with seasoned beef and rice, baked in a paprika tomato sauce and served with sour cream.",
-  "description_bn": "মশলা দেওয়া গরুর মাংস ও ভাত ভরা মিষ্টি ক্যাপসিকাম, পাপরিকা টমেটো সসে বেক করে টক দইয়ের ক্রিমের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "মশলা দেওয়া গরুর মাংস ও ভাত ভরা মিষ্টি ক্যাপসিকাম, পাপরিকা টমেটো সসে বেক করে টক দইয়ের ক্রিমের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vargabeles",
@@ -5802,7 +6002,11 @@
    "lemon"
   ],
   "description": "Strudel of noodles and sweet cottage cheese with raisins, baked golden.",
-  "description_bn": "নুডলস ও মিষ্টি ছানার স্ট্রুডেল, কিশমিশ দিয়ে সোনালি করে বেক করা।"
+  "description_bn": "নুডলস ও মিষ্টি ছানার স্ট্রুডেল, কিশমিশ দিয়ে সোনালি করে বেক করা।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rantott-ponty",
@@ -5912,7 +6116,11 @@
    "alu"
   ],
   "description": "Carp fillets in crisp breadcrumbs with lemon — Hungary’s classic fried fish.",
-  "description_bn": "লেবুর সঙ্গে মুচমুচে ব্রেডক্রাম্বে মোড়ানো কার্প মাছের ফিলে — হাঙ্গেরির ক্লাসিক ভাজা মাছ।"
+  "description_bn": "লেবুর সঙ্গে মুচমুচে ব্রেডক্রাম্বে মোড়ানো কার্প মাছের ফিলে — হাঙ্গেরির ক্লাসিক ভাজা মাছ।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zserbo",
@@ -6022,7 +6230,11 @@
    "lemon"
   ],
   "description": "Layered yeast cake with walnut and apricot jam under a chocolate glaze — Budapest’s famous slice.",
-  "description_bn": "আখরোট ও এপ্রিকট জ্যামের স্তর দেওয়া ইস্টের কেক, উপরে চকলেটের প্রলেপ — বুদাপেস্টের বিখ্যাত স্লাইস।"
+  "description_bn": "আখরোট ও এপ্রিকট জ্যামের স্তর দেওয়া ইস্টের কেক, উপরে চকলেটের প্রলেপ — বুদাপেস্টের বিখ্যাত স্লাইস।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "szilvas-gomboc",
@@ -6130,7 +6342,11 @@
    "butter"
   ],
   "description": "Potato dumplings wrapped around plums, rolled in buttered breadcrumbs and cinnamon.",
-  "description_bn": "আলুর মণ্ডে মোড়ানো বরই, মাখনে ভাজা ব্রেডক্রাম্ব ও দারুচিনিতে গড়ানো।"
+  "description_bn": "আলুর মণ্ডে মোড়ানো বরই, মাখনে ভাজা ব্রেডক্রাম্ব ও দারুচিনিতে গড়ানো।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "makos-teszta",
@@ -6233,7 +6449,11 @@
    "lemon"
   ],
   "description": "Noodles tossed with ground poppy seeds and sugar — a Hungarian sweet pasta.",
-  "description_bn": "পোস্তদানা ও চিনিতে মাখানো নুডল — হাঙ্গেরির মিষ্টি পাস্তা।"
+  "description_bn": "পোস্তদানা ও চিনিতে মাখানো নুডল — হাঙ্গেরির মিষ্টি পাস্তা।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "somloi-galuska",
@@ -6345,7 +6565,11 @@
    "butter"
   ],
   "description": "A layered sponge trifle with walnut, chocolate and cream.",
-  "description_bn": "আখরোট, চকলেট ও ক্রিমের স্তরযুক্ত স্পঞ্জ ট্রাইফল।"
+  "description_bn": "আখরোট, চকলেট ও ক্রিমের স্তরযুক্ত স্পঞ্জ ট্রাইফল।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "palacsinta-hungary",
@@ -6453,7 +6677,11 @@
    "lemon"
   ],
   "description": "Thin pancakes rolled with apricot jam.",
-  "description_bn": "এপ্রিকট জ্যামে মোড়ানো পাতলা প্যানকেক।"
+  "description_bn": "এপ্রিকট জ্যামে মোড়ানো পাতলা প্যানকেক।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "krumplis-teszta",
@@ -6564,7 +6792,11 @@
    "tomato"
   ],
   "description": "Pasta tossed with potato, onion and paprika.",
-  "description_bn": "আলু, পেঁয়াজ ও পাপরিকায় মাখানো পাস্তা।"
+  "description_bn": "আলু, পেঁয়াজ ও পাপরিকায় মাখানো পাস্তা।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nokedli",
@@ -6670,7 +6902,11 @@
    "cream"
   ],
   "description": "Small soft egg dumplings — Hungary's classic side dish.",
-  "description_bn": "ছোট নরম ডিমের ডাম্পলিং — হাঙ্গেরির ক্লাসিক সাইড ডিশ।"
+  "description_bn": "ছোট নরম ডিমের ডাম্পলিং — হাঙ্গেরির ক্লাসিক সাইড ডিশ।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "toltott-kaposzta",
@@ -6788,7 +7024,11 @@
    "bay-leaf"
   ],
   "description": "Cabbage rolls stuffed with minced beef and rice in a paprika tomato sauce.",
-  "description_bn": "পাপরিকা টমেটো ঝোলে গরুর কিমা ও ভাত ভরা বাঁধাকপির রোল।"
+  "description_bn": "পাপরিকা টমেটো ঝোলে গরুর কিমা ও ভাত ভরা বাঁধাকপির রোল।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tokany",
@@ -6909,7 +7149,11 @@
    "dhonepata"
   ],
   "description": "Beef stewed with mushrooms and paprika, finished with sour cream.",
-  "description_bn": "মাশরুম ও পাপরিকায় গরুর মাংসের স্টু, টক ক্রিম দিয়ে শেষ করা।"
+  "description_bn": "মাশরুম ও পাপরিকায় গরুর মাংসের স্টু, টক ক্রিম দিয়ে শেষ করা।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "meggyleves",
@@ -7019,7 +7263,11 @@
    "cream"
   ],
   "description": "Hungarian chilled sour-cherry soup with sour cream, the meggyleves.",
-  "description_bn": "টক ক্রিম দিয়ে হাঙ্গেরির ঠান্ডা টক-চেরি স্যুপ, মেগিলেভেশ।"
+  "description_bn": "টক ক্রিম দিয়ে হাঙ্গেরির ঠান্ডা টক-চেরি স্যুপ, মেগিলেভেশ।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rakott-krumpli",
@@ -7129,7 +7377,11 @@
    "paprika"
   ],
   "description": "Hungarian layered potato casserole with egg and sour cream, the rakott krumpli.",
-  "description_bn": "ডিম ও টক ক্রিম দিয়ে হাঙ্গেরির স্তরযুক্ত আলুর ক্যাসেরোল, রাকোত্ত ক্রুমপ্লি।"
+  "description_bn": "ডিম ও টক ক্রিম দিয়ে হাঙ্গেরির স্তরযুক্ত আলুর ক্যাসেরোল, রাকোত্ত ক্রুমপ্লি।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "almas-retes",
@@ -7244,7 +7496,11 @@
    "lemon"
   ],
   "description": "Hungarian apple strudel with cinnamon, the almás rétes.",
-  "description_bn": "দারুচিনি দিয়ে হাঙ্গেরির আপেলের স্ত্রুডেল, আলমাশ রেতেশ।"
+  "description_bn": "দারুচিনি দিয়ে হাঙ্গেরির আপেলের স্ত্রুডেল, আলমাশ রেতেশ।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turogomboc",
@@ -7356,7 +7612,11 @@
    "kishmish"
   ],
   "description": "Hungarian cottage-cheese dumplings with sour cream, the túrógombóc.",
-  "description_bn": "টক ক্রিম দিয়ে হাঙ্গেরির ছানার ডাম্পলিং, তুরোগোম্বোচ।"
+  "description_bn": "টক ক্রিম দিয়ে হাঙ্গেরির ছানার ডাম্পলিং, তুরোগোম্বোচ।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hungary-dobos-torte",
@@ -7473,10 +7733,12 @@
    "lobon-chikon",
    "extra-caster-sugar"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Hungarian Dobos Torte is a Desserts & Sweets dish from Hungary.",
+  "description_bn": "হাঙ্গেরি দোবোশ তোর্তে রেসিপি — Hungary এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Hungary"
+  ],
   "unified_from": "blog"
  },
  {
@@ -7591,7 +7853,11 @@
    "vanilla-bean"
   ],
   "description": "Hungarian walnut roll for Christmas, the bejgli.",
-  "description_bn": "বড়দিনের জন্য হাঙ্গেরির আখরোটের রোল, বেইগলি।"
+  "description_bn": "বড়দিনের জন্য হাঙ্গেরির আখরোটের রোল, বেইগলি।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kurtoskalacs",
@@ -7705,7 +7971,11 @@
    "almond"
   ],
   "description": "Hungarian chimney cake rolled in cinnamon sugar, the kürtőskalács.",
-  "description_bn": "দারুচিনি চিনিতে গড়ানো হাঙ্গেরির চিমনি কেক, কুর্তোশকালাচ।"
+  "description_bn": "দারুচিনি চিনিতে গড়ানো হাঙ্গেরির চিমনি কেক, কুর্তোশকালাচ।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hortobagyi-palacsinta",
@@ -7819,7 +8089,11 @@
    "black-pepper"
   ],
   "description": "Hungarian savoury crêpes filled with paprika chicken and sour cream sauce.",
-  "description_bn": "হাঙ্গেরির ঝাল ক্রেপ, ভেতরে পাপরিকা মুরগি ও টক ক্রিমের সস।"
+  "description_bn": "হাঙ্গেরির ঝাল ক্রেপ, ভেতরে পাপরিকা মুরগি ও টক ক্রিমের সস।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "porkolt",
@@ -7935,7 +8209,11 @@
    "parsley"
   ],
   "description": "Hungarian beef paprika stew, rich and red with sweet paprika and onion.",
-  "description_bn": "হাঙ্গেরির গরুর মাংসের পাপরিকা স্টু, মিষ্টি পাপরিকা ও পেঁয়াজে ঘন ও লাল।"
+  "description_bn": "হাঙ্গেরির গরুর মাংসের পাপরিকা স্টু, মিষ্টি পাপরিকা ও পেঁয়াজে ঘন ও লাল।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hungary-langos",
@@ -8052,10 +8330,12 @@
    "pani",
    "chini-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Hungarian Langos is a Bread & Roti dish from Hungary.",
+  "description_bn": "হাঙ্গেরি লাঙ্গোস রেসিপি — Hungary এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Hungary"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8171,7 +8451,11 @@
    "parsley"
   ],
   "description": "Spicy Hungarian fisherman's soup, rich with paprika.",
-  "description_bn": "পাপরিকায় ভরপুর ঝাল হাঙ্গেরিয়ান জেলেদের স্যুপ।"
+  "description_bn": "পাপরিকায় ভরপুর ঝাল হাঙ্গেরিয়ান জেলেদের স্যুপ।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lecso",
@@ -8283,7 +8567,11 @@
    "parsley"
   ],
   "description": "Hungarian pepper and tomato stew with egg — halal version.",
-  "description_bn": "হাঙ্গেরির মরিচ ও টমেটোর স্টু ডিম দিয়ে — হালাল সংস্করণ, আসলে সসেজ দিয়ে হয়।"
+  "description_bn": "হাঙ্গেরির মরিচ ও টমেটোর স্টু ডিম দিয়ে — হালাল সংস্করণ, আসলে সসেজ দিয়ে হয়।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hungary-chicken-paprikash",
@@ -8344,12 +8632,12 @@
    "প্রয়োজনীয় কড়াই বা হাঁড়ি, কাঠের চামচ, ধারালো ছুরি, কাটার বোর্ড ও পরিবেশনের প্লেট সাজিয়ে রাখুন৤ পাশে একটি পরিষ্কার তোয়ালে রাখুন, আর ভাজাভাজির কাজ হলে তেল ছিটকালে ঢাকনা দেওয়ার জন্য ঢাকনাটি হাতের কাছে রাখুন৤",
    "বড় গভীর কড়াইয়ে 2 টেবিল চামচ তেল মাঝারি আঁচে গরম করুন৤ পেঁয়াজ দিয়ে ঘন ঘন নেড়ে 5 থেকে 6 মিনিট রান্না করুন, যতক্ষণ না নরম, হালকা সোনালি ও মিষ্টি গন্ধ ছড়ায়৤ রসুন দিয়ে আরও 1 মিনিট রান্না করুন৤",
    "কড়াই চুলা থেকে নামিয়ে সাথে সাথে পাপরিকা মেশান৤ এটা খুব জরুরি: গরম কড়াইয়ে পাপরিকা কয়েক সেকেন্ডে পুড়ে তেতো হয়ে যায়, তাই সবসময় চুলা থেকে নামিয়ে পেঁয়াজে 30 সেকেন্ড নেড়ে মেশান৤",
-   "কড়াই আবার মাঝারি আঁচে রেখে chicken ও কুচি করা টমেটো ও ক্যাপসিকাম দিয়ে 5 মিনিট রান্না করুন, টুকরোগুলো উল্টে দিন যাতে লাল পাপরিকার তেলে মোড়ানো হয় ও বাইরে হালকা রং ধরে৤",
-   "টুকরোগুলোর অর্ধেক পর্যন্ত পানি দিন, এক চিমটি লবণ দিয়ে হালকা ফুটতে দিন৤ ঢাকনা দিয়ে কম আঁচে 25 থেকে 30 মিনিট রান্না করুন, যতক্ষণ না chicken নরম ও পুরোপুরি সেদ্ধ হয়৤",
+   "কড়াই আবার মাঝারি আঁচে রেখে মুরগি ও কুচি করা টমেটো ও ক্যাপসিকাম দিয়ে 5 মিনিট রান্না করুন, টুকরোগুলো উল্টে দিন যাতে লাল পাপরিকার তেলে মোড়ানো হয় ও বাইরে হালকা রং ধরে৤",
+   "টুকরোগুলোর অর্ধেক পর্যন্ত পানি দিন, এক চিমটি লবণ দিয়ে হালকা ফুটতে দিন৤ ঢাকনা দিয়ে কম আঁচে 25 থেকে 30 মিনিট রান্না করুন, যতক্ষণ না মুরগি নরম ও পুরোপুরি সেদ্ধ হয়৤",
    "কড়াই চুলা থেকে নামিয়ে 2 মিনিট অপেক্ষা করুন৤ টক ক্রিম এক চামচ করে মেশান — ফুটন্ত কড়াইয়ে কখনো টক ক্রিম দেবেন না, তা হলে দানা দানা হয়ে ফেটে যাবে৤ সস হালকা গোলাপি-কমলা হয়ে মসৃণ ও চকচকে দেখাবে৤",
    "কড়াই খুব কম আঁচে 2 মিনিট ফিরিয়ে শুধু সস গরম করুন — ফোটাতে দেবেন না৤ চেখে দেখুন, প্রয়োজনে লবণ বা গোলমরিচ দিন, এবং নুডলস, ভাত বা রুটির সাথে গরম পরিবেশন করুন, যাতে সস মাখিয়ে খাওয়া যায়৤",
    "এক চামচ নিয়ে চেখে দেখুন, প্রয়োজন হলে এক চিমটি লবণ বা একটু লেবুর রস দিন৤ মনে রাখবেন, লবণ পরে বাড়ানো যায়, কিন্তু বেশি হয়ে গেলে কমানো যায় না, তাই অল্প অল্প করে দিন৤",
-   "চুলা বন্ধ করে খাবারটি 5 মিনিট রেখে দিন, যাতে স্বাদ বসে যায় এবং খাবারটি নিরাপদে ধরার মতো ঠান্ডা হয়৤ Chicken Paprikash গরম প্লেটে গরম গরম পরিবেশন করুন, রেসিপিতে বলা সঙ্গের খাবারের সাথে৤",
+   "চুলা বন্ধ করে খাবারটি 5 মিনিট রেখে দিন, যাতে স্বাদ বসে যায় এবং খাবারটি নিরাপদে ধরার মতো ঠান্ডা হয়৤ মুরগি Paprikash গরম প্লেটে গরম গরম পরিবেশন করুন, রেসিপিতে বলা সঙ্গের খাবারের সাথে৤",
    "বেঁচে যাওয়া খাবার 2 ঘণ্টার বেশি বাইরে রাখবেন না; ঢাকনা দেওয়া পাত্রে ফ্রিজে রেখে 2 দিনের মধ্যে খেয়ে ফেলুন৤ গরম করার সময় ভেতর পর্যন্ত ভালোভাবে গরম করুন, আর কড়াই গরম থাকতেই ধুয়ে ফেলুন — তখন ধোয়া অনেক সহজ৤"
   ],
   "photos": [
@@ -8400,10 +8688,12 @@
    "cooking-oil",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Hungarian Chicken Paprikash is a Meat & Chicken dish from Hungary.",
+  "description_bn": "হাঙ্গেরি চিকেন পাপরিকাশ রেসিপি — Hungary এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Hungary"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8461,14 +8751,14 @@
   ],
   "steps_bn": [
    "Goulash রান্নার জন্য সব উপকরণ পরিষ্কার কাউন্টারে সাজিয়ে নিন, সাথে একটি কাটিং বোর্ড, ধারালো ছুরি, ভারী হাঁড়ি ও কাঠের চামচ রাখুন৤",
-   "beef ঠান্ডা পানিতে ভালো করে ধুয়ে নিন; মাংস, মাছ বা সবজি হলে সমান ছোট টুকরো করে কাটুন ও পরিষ্কার কাপড়ে মুছে শুকিয়ে নিন যাতে ভাজার সময় পানি না ছাড়ে৤",
+   "গরুর মাংস ঠান্ডা পানিতে ভালো করে ধুয়ে নিন; মাংস, মাছ বা সবজি হলে সমান ছোট টুকরো করে কাটুন ও পরিষ্কার কাপড়ে মুছে শুকিয়ে নিন যাতে ভাজার সময় পানি না ছাড়ে৤",
    "ভারী হাঁড়িতে ৩ টেবিল চামচ তেল মাঝারি আঁচে ২ মিনিট গরম করুন, তেল চকচক করলে ও এক টুকরো পেঁয়াজ দিলে ছ্যাঁক করে উঠলে বুঝবেন তৈরি৤",
    "কুচি করা পেঁয়াজ দিয়ে মাঝারি আঁচে ৫ থেকে ৬ মিনিট নাড়তে নাড়তে ভাজুন, যতক্ষণ না নরম হয়ে হালকা সোনালি হয় ও মিষ্টি গন্ধ আসে৤",
    "আদা ও রসুন দিয়ে আরও ১ মিনিট রান্না করুন, কাঁচা গন্ধ চলে গিয়ে সুগন্ধ উঠলেই হবে৤",
    "টমেটো বা সসের ভিত্তি ও গুঁড়া মসলা দিয়ে মাঝারি আঁচে ৫ মিনিট রান্না করুন, ধারে তেল ছাড়তে শুরু করলে ও সস চকচকে হলে বুঝবেন ঠিক হয়েছে৤",
-   "beef (500 g) দিয়ে ভালো করে মেশান যাতে প্রতিটি টুকরো সসে মাখা যায়, তারপর ৫ মিনিট রান্না করুন যতক্ষণ না প্রতিটি টুকরো মাখা যায় ও বাইরের রং বদলে যায় বা নরম হয়৤",
-   "প্রায় ১ কাপ (২৪০ মিলি) গরম পানি দিয়ে একবার নেড়ে ঢাকনা দিয়ে আঁচ কমিয়ে ২০ থেকে ২৫ মিনিট অল্প আঁচে রান্না করুন, যতক্ষণ না beef নরম হয়৤",
-   "ঢাকনা তুলে দেখুন: সস চামচে লেগে থাকার মতো ঘন হওয়া চাই ও beef চামচে চাপ দিলে নরম হওয়া চাই৤ পাতলা হলে ঢাকনা খুলে আরও ৫ মিনিট রান্না করুন৤",
+   "গরুর মাংস (500 গ্রাম) দিয়ে ভালো করে মেশান যাতে প্রতিটি টুকরো সসে মাখা যায়, তারপর ৫ মিনিট রান্না করুন যতক্ষণ না প্রতিটি টুকরো মাখা যায় ও বাইরের রং বদলে যায় বা নরম হয়৤",
+   "প্রায় ১ কাপ (২৪০ মিলি) গরম পানি দিয়ে একবার নেড়ে ঢাকনা দিয়ে আঁচ কমিয়ে ২০ থেকে ২৫ মিনিট অল্প আঁচে রান্না করুন, যতক্ষণ না গরুর মাংস নরম হয়৤",
+   "ঢাকনা তুলে দেখুন: সস চামচে লেগে থাকার মতো ঘন হওয়া চাই ও গরুর মাংস চামচে চাপ দিলে নরম হওয়া চাই৤ পাতলা হলে ঢাকনা খুলে আরও ৫ মিনিট রান্না করুন৤",
    "লবণ ও ঝাল একটু একটু করে দিয়ে স্বাদ দেখে নিন, কারণ একবার বেশি লবণ পড়লে তা আর তোলা যায় না৤",
    "আঁচ বন্ধ করে ঢাকনা দিয়ে ৫ মিনিট রাখুন যাতে স্বাদ বসে, তারপর উপরে কুচি করা ধনেপাতা ছড়িয়ে দিন৤",
    "ভাত বা রুটির সাথে গরম গরম পরিবেশন করুন৤ সতর্কতা: হাঁড়ির হাতল ভেতরের দিকে রাখুন, গরম তেল ফেলে যাবেন না, কাঁচা মাংস ধরার পর হাত ও বোর্ড ভালো করে ধুয়ে নিন৤ ফ্রিজে ২ দিন ভালো থাকে৤"
@@ -8520,10 +8810,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Hungarian Goulash is a Meat & Chicken dish from Hungary.",
+  "description_bn": "হাঙ্গেরি গুলাশ (গরু) রেসিপি — Hungary এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Hungary"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8633,10 +8925,12 @@
   "optional": [
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Hungarian Cottage Cheese Noodles (Túrós Csusza) is a Noodles & Pasta dish from Hungary.",
+  "description_bn": "হাঙ্গেরিয়ান কটেজ চিজ নুডলস (তুরোশ চুসা) রেসিপি — Hungary এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Hungary"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8757,10 +9051,12 @@
    "black-pepper",
    "chives"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Hungarian Potato Salad is a Salad & Sides dish from Hungary.",
+  "description_bn": "হাঙ্গেরিয়ান পটেটো সালাদ রেসিপি — Hungary এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Hungary"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8875,10 +9171,12 @@
    "halal-cheese",
    "chives"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Hungarian Bundaskenyer is a Breakfast dish from Hungary.",
+  "description_bn": "হাঙ্গেরিয়ান বুন্দাশকেনিয়ের রেসিপি — Hungary এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Hungary"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8962,30 +9260,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 4784,
-   "protein": 380,
-   "carbs": 252,
-   "fat": 272,
-   "fiber_g": 106.6,
-   "sugar_g": 68.5,
-   "sodium_mg": 2284,
-   "saturated_fat_g": 133.3,
-   "vitamin_a_mcg": 963.2,
-   "vitamin_c_mg": 290.8,
-   "vitamin_d_mcg": 9.5,
-   "vitamin_e_mg": 26.9,
-   "vitamin_k_mcg": 1060.4,
-   "vitamin_b1_mg": 3.7,
-   "vitamin_b6_mg": 11.6,
-   "vitamin_b12_mcg": 113.8,
-   "folate_mcg": 623.7,
-   "iron_mg": 104.4,
-   "calcium_mg": 2028.0,
-   "potassium_mg": 15010.0,
-   "magnesium_mg": 1455.6,
-   "zinc_mg": 123.7
+   "kcal": 3310.5,
+   "protein": 257.2,
+   "carbs": 266.7,
+   "fat": 159.4,
+   "fiber_g": 73.1,
+   "sugar_g": 46.8,
+   "sodium_mg": 1566,
+   "saturated_fat_g": 61.1,
+   "vitamin_a_mcg": 660.3,
+   "vitamin_c_mg": 199.4,
+   "vitamin_d_mcg": 6.5,
+   "vitamin_e_mg": 18.4,
+   "vitamin_k_mcg": 726.9,
+   "vitamin_b1_mg": 2.6,
+   "vitamin_b6_mg": 7.9,
+   "vitamin_b12_mcg": 78.0,
+   "folate_mcg": 427.6,
+   "iron_mg": 71.6,
+   "calcium_mg": 1390.2,
+   "potassium_mg": 10289.5,
+   "magnesium_mg": 997.9,
+   "zinc_mg": 84.8
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "beef-chuck",
@@ -8999,16 +9297,18 @@
   ],
   "optional": [
    "goru-stock",
-   "tejpata",
+   "bay-leaf",
    "caraway-seeds",
    "marjoram",
    "alu",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Hungarian Beef Goulash is a Meat & Chicken dish from Hungary.",
+  "description_bn": "হাঙ্গেরিয়ান বিফ গুলাশ রেসিপি — Hungary এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Hungary"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9126,10 +9426,12 @@
    "cheese",
    "chives"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Hungarian Langosh is a Snacks & Street Food dish from Hungary.",
+  "description_bn": "হাঙ্গেরিয়ান ল্যাঙ্গোস রেসিপি — Hungary এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Hungary"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9244,10 +9546,12 @@
    "kishmish",
    "icing-sugar"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Hungarian Rizskoch is a Rice & Biryani dish from Hungary.",
+  "description_bn": "হাঙ্গেরিয়ান রিজস্কোখ রেসিপি — Hungary এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Hungary"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9362,10 +9666,12 @@
    "plain-flour",
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Hungarian Chicken Paprikash is a Curry dish from Hungary.",
+  "description_bn": "হাঙ্গেরিয়ান চিকেন পাপরিকাশ রেসিপি — Hungary এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Hungary"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9486,10 +9792,12 @@
    "black-pepper",
    "moida"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Hungarian Cheese Pogacsa is a Snacks & Street Food dish from Hungary.",
+  "description_bn": "হাঙ্গেরিয়ান চিজ পোগাচা রেসিপি — Hungary এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Hungary"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9610,10 +9918,12 @@
    "black-pepper",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Hungarian Rizses Hús is a Rice & Biryani dish from Hungary.",
+  "description_bn": "হাঙ্গেরিয়ান রিজেস হুস রেসিপি — Hungary এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Hungary"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9725,10 +10035,12 @@
   "optional": [
    "dill"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Hungarian Cucumber Salad is a Salad & Sides dish from Hungary.",
+  "description_bn": "হাঙ্গেরিয়ান শসার সালাদ রেসিপি — Hungary এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Hungary"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9848,10 +10160,12 @@
    "pani",
    "lebur-rosh"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Hungarian Dobos Torte is a Desserts & Sweets dish from Hungary.",
+  "description_bn": "হাঙ্গেরিয়ান ডোবোস তোর্তে রেসিপি — Hungary এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Hungary"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9971,10 +10285,12 @@
    "black-pepper",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Hungarian Paprika Rice with Peppers is a Rice & Biryani dish from Hungary.",
+  "description_bn": "হাঙ্গেরিয়ান পেপরিকা ভাত ও মরিচ রেসিপি — Hungary এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Hungary"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10089,10 +10405,12 @@
    "black-pepper",
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Hungarian Fish Soup (Halaszle) is a Fish & Seafood dish from Hungary.",
+  "description_bn": "হাঙ্গেরিয়ান ফিশ স্যুপ (হালাসলে) রেসিপি — Hungary এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Hungary"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10207,10 +10525,12 @@
    "egg-yolk",
    "caraway-seeds"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Hungarian Pogacsa is a Bread & Roti dish from Hungary.",
+  "description_bn": "হাঙ্গেরিয়ান পোগাচা রেসিপি — Hungary এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Hungary"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10286,30 +10606,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 6336,
-   "protein": 56,
-   "carbs": 332,
-   "fat": 540,
-   "fiber_g": 22.7,
-   "sugar_g": 53.6,
-   "sodium_mg": 5997,
-   "saturated_fat_g": 239.1,
-   "vitamin_a_mcg": 1922.3,
-   "vitamin_c_mg": 45.5,
-   "vitamin_d_mcg": 3.0,
-   "vitamin_e_mg": 136.5,
-   "vitamin_k_mcg": 111.1,
-   "vitamin_b1_mg": 1.4,
-   "vitamin_b6_mg": 1.0,
-   "vitamin_b12_mcg": 6.1,
-   "folate_mcg": 394.5,
-   "iron_mg": 10.4,
-   "calcium_mg": 2609.4,
-   "potassium_mg": 2306.0,
-   "magnesium_mg": 318.6,
-   "zinc_mg": 15.8
+   "kcal": 2574.2,
+   "protein": 92.9,
+   "carbs": 359.8,
+   "fat": 98.2,
+   "fiber_g": 12.9,
+   "sugar_g": 29.9,
+   "sodium_mg": 3416,
+   "saturated_fat_g": 67.8,
+   "vitamin_a_mcg": 1095.0,
+   "vitamin_c_mg": 25.9,
+   "vitamin_d_mcg": 1.7,
+   "vitamin_e_mg": 10.3,
+   "vitamin_k_mcg": 18.3,
+   "vitamin_b1_mg": 0.8,
+   "vitamin_b6_mg": 0.6,
+   "vitamin_b12_mcg": 3.5,
+   "folate_mcg": 224.7,
+   "iron_mg": 5.4,
+   "calcium_mg": 1486.4,
+   "potassium_mg": 1313.6,
+   "magnesium_mg": 181.5,
+   "zinc_mg": 9.0
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "plain-flour",
@@ -10325,10 +10645,12 @@
    "halal-hard-cheese",
    "roshun"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Hungarian Langos is a Snacks & Street Food dish from Hungary.",
+  "description_bn": "হাঙ্গেরিয়ান ল্যাংগোস রেসিপি — Hungary এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Hungary"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10436,10 +10758,12 @@
    "mint-leaves"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Hungarian Elderflower Cordial is a Drinks dish from Hungary.",
+  "description_bn": "হাঙ্গেরিয়ান এল্ডারফ্লাওয়ার কর্ডিয়াল রেসিপি — Hungary এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Hungary"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10515,30 +10839,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 5616,
-   "protein": 500,
-   "carbs": 184,
-   "fat": 320,
-   "fiber_g": 88.8,
-   "sugar_g": 65.1,
-   "sodium_mg": 2843,
-   "saturated_fat_g": 214.4,
-   "vitamin_a_mcg": 817.6,
-   "vitamin_c_mg": 365.6,
-   "vitamin_d_mcg": 16.7,
-   "vitamin_e_mg": 28.2,
-   "vitamin_k_mcg": 807.7,
-   "vitamin_b1_mg": 5.2,
-   "vitamin_b6_mg": 18.2,
-   "vitamin_b12_mcg": 199.9,
-   "folate_mcg": 731.0,
-   "iron_mg": 128.3,
-   "calcium_mg": 1831.3,
-   "potassium_mg": 20601.1,
-   "magnesium_mg": 1589.9,
-   "zinc_mg": 208.8
+   "kcal": 3066.6,
+   "protein": 253.4,
+   "carbs": 204.3,
+   "fat": 148.1,
+   "fiber_g": 48.0,
+   "sugar_g": 35.1,
+   "sodium_mg": 1537,
+   "saturated_fat_g": 57.1,
+   "vitamin_a_mcg": 442.0,
+   "vitamin_c_mg": 197.6,
+   "vitamin_d_mcg": 9.0,
+   "vitamin_e_mg": 15.2,
+   "vitamin_k_mcg": 436.6,
+   "vitamin_b1_mg": 2.8,
+   "vitamin_b6_mg": 9.8,
+   "vitamin_b12_mcg": 108.0,
+   "folate_mcg": 395.2,
+   "iron_mg": 69.4,
+   "calcium_mg": 989.9,
+   "potassium_mg": 11135.6,
+   "magnesium_mg": 859.4,
+   "zinc_mg": 112.8
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "halal-beef-chuck",
@@ -10554,10 +10878,12 @@
    "goru-stock",
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Hungarian Goulash is a Meat & Chicken dish from Hungary.",
+  "description_bn": "হাঙ্গেরিয়ান গুলাশ রেসিপি — Hungary এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Hungary"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10667,7 +10993,11 @@
    "almond"
   ],
   "description": "Hungary's famous layered chocolate-and-caramel cake, the Dobos torte.",
-  "description_bn": "হাঙ্গেরির বিখ্যাত স্তরযুক্ত চকোলেট-ক্যারামেল কেক, দোবোশ তোর্তে।"
+  "description_bn": "হাঙ্গেরির বিখ্যাত স্তরযুক্ত চকোলেট-ক্যারামেল কেক, দোবোশ তোর্তে।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "langos",
@@ -10780,7 +11110,11 @@
    "parsley"
   ],
   "description": "Deep-fried Hungarian flatbread, usually topped with sour cream and garlic.",
-  "description_bn": "গভীর তেলে ভাজা হাঙ্গেরিয়ান ফ্ল্যাটব্রেড, সাধারণত টক ক্রিম ও রসুন দিয়ে খাওয়া হয়।"
+  "description_bn": "গভীর তেলে ভাজা হাঙ্গেরিয়ান ফ্ল্যাটব্রেড, সাধারণত টক ক্রিম ও রসুন দিয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-paprikash",
@@ -10896,7 +11230,11 @@
    "spaetzle"
   ],
   "description": "Chicken braised in a paprika and sour-cream sauce — Hungary's comfort classic.",
-  "description_bn": "পাপরিকা ও টক ক্রিমের সসে রান্না করা মুরগি — হাঙ্গেরির আরামের আসল খাবার।"
+  "description_bn": "পাপরিকা ও টক ক্রিমের সসে রান্না করা মুরগি — হাঙ্গেরির আরামের আসল খাবার।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "goulash",
@@ -10976,30 +11314,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 4920,
-   "protein": 464,
-   "carbs": 144,
-   "fat": 268,
-   "fiber_g": 38.6,
-   "sugar_g": 22.6,
-   "sodium_mg": 2446,
-   "saturated_fat_g": 115.8,
-   "vitamin_a_mcg": 603.9,
-   "vitamin_c_mg": 164.5,
-   "vitamin_d_mcg": 8.3,
-   "vitamin_e_mg": 10.4,
-   "vitamin_k_mcg": 425.9,
-   "vitamin_b1_mg": 2.4,
-   "vitamin_b6_mg": 8.4,
-   "vitamin_b12_mcg": 96.5,
-   "folate_mcg": 342.2,
-   "iron_mg": 59.2,
-   "calcium_mg": 825.5,
-   "potassium_mg": 9456.6,
-   "magnesium_mg": 715.1,
-   "zinc_mg": 100.2
+   "kcal": 5217.8,
+   "protein": 400.0,
+   "carbs": 149.4,
+   "fat": 299.2,
+   "fiber_g": 40.8,
+   "sugar_g": 23.9,
+   "sodium_mg": 2586,
+   "saturated_fat_g": 122.5,
+   "vitamin_a_mcg": 638.6,
+   "vitamin_c_mg": 173.9,
+   "vitamin_d_mcg": 8.8,
+   "vitamin_e_mg": 11.0,
+   "vitamin_k_mcg": 450.3,
+   "vitamin_b1_mg": 2.5,
+   "vitamin_b6_mg": 8.9,
+   "vitamin_b12_mcg": 102.1,
+   "folate_mcg": 361.9,
+   "iron_mg": 62.6,
+   "calcium_mg": 872.8,
+   "potassium_mg": 9999.1,
+   "magnesium_mg": 756.1,
+   "zinc_mg": 106.0
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "goru",
@@ -11014,7 +11352,11 @@
    "roshun"
   ],
   "description": "Slow-cooked beef stew with paprika — Hungary's national dish, halal beef version.",
-  "description_bn": "পাপরিকা দিয়ে ধীরে রান্না করা গরুর মাংসের স্টু — হাঙ্গেরির জাতীয় খাবার, হালাল গরুর সংস্করণ।"
+  "description_bn": "পাপরিকা দিয়ে ধীরে রান্না করা গরুর মাংসের স্টু — হাঙ্গেরির জাতীয় খাবার, হালাল গরুর সংস্করণ।",
+  "cuisines": [
+   "Hungary"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gulyas-with-chicken-hungary",
@@ -11074,7 +11416,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 786.6,
    "protein": 72.6,
@@ -11117,7 +11459,10 @@
   "description": "Hungarian gulyás made with chicken, potatoes, carrots and paprika.",
   "description_bn": "মুরগি, আলু, গাজর ও পাপরিকা দিয়ে রান্না হাঙ্গেরির গুলিয়াশ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "gulyas-with-lamb-hungary",
@@ -11177,7 +11522,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 942.6,
    "protein": 48.2,
@@ -11220,7 +11565,10 @@
   "description": "Hungarian gulyás made with lamb, potatoes, carrots and paprika.",
   "description_bn": "ভেড়ার মাংস, আলু, গাজর ও পাপরিকা দিয়ে রান্না হাঙ্গেরির গুলিয়াশ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "porkolt-with-chicken-hungary",
@@ -11278,7 +11626,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 645.0,
    "protein": 69.3,
@@ -11320,7 +11668,10 @@
   "description": "Hungarian pörkölt, chicken braised with onion, tomato and paprika.",
   "description_bn": "মুরগি, পেঁয়াজ, টমেটো ও পাপরিকা দিয়ে রান্না হাঙ্গেরির পোরকোল্ট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "porkolt-with-lamb-hungary",
@@ -11378,7 +11729,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 801.0,
    "protein": 44.9,
@@ -11420,7 +11771,10 @@
   "description": "Hungarian pörkölt, lamb braised with onion, tomato and paprika.",
   "description_bn": "ভেড়ার মাংস, পেঁয়াজ, টমেটো ও পাপরিকা দিয়ে রান্না হাঙ্গেরির পোরকোল্ট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "porkolt-with-beef-hungary",
@@ -11478,7 +11832,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 815.0,
    "protein": 59.3,
@@ -11520,7 +11874,10 @@
   "description": "Hungarian pörkölt, beef braised with onion, tomato and paprika.",
   "description_bn": "গরুর মাংস, পেঁয়াজ, টমেটো ও পাপরিকা দিয়ে রান্না হাঙ্গেরির পোরকোল্ট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "tokany-with-chicken-hungary",
@@ -11578,7 +11935,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 663.1,
    "protein": 73.3,
@@ -11620,7 +11977,10 @@
   "description": "Hungarian tokány, chicken stewed with mushrooms, onion, tomato and paprika.",
   "description_bn": "মুরগি, মাশরুম, পেঁয়াজ, টমেটো ও পাপরিকা দিয়ে রান্না হাঙ্গেরির টোকানি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "tokany-with-lamb-hungary",
@@ -11678,7 +12038,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 819.1,
    "protein": 48.9,
@@ -11720,7 +12080,10 @@
   "description": "Hungarian tokány, lamb stewed with mushrooms, onion, tomato and paprika.",
   "description_bn": "ভেড়ার মাংস, মাশরুম, পেঁয়াজ, টমেটো ও পাপরিকা দিয়ে রান্না হাঙ্গেরির টোকানি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "tokany-with-beef-hungary",
@@ -11778,7 +12141,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 833.1,
    "protein": 63.3,
@@ -11820,7 +12183,10 @@
   "description": "Hungarian tokány, beef stewed with mushrooms, onion, tomato and paprika.",
   "description_bn": "গরুর মাংস, মাশরুম, পেঁয়াজ, টমেটো ও পাপরিকা দিয়ে রান্না হাঙ্গেরির টোকানি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "lecso-with-lamb-hungary",
@@ -11878,7 +12244,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 801.0,
    "protein": 44.9,
@@ -11920,7 +12286,10 @@
   "description": "Hungarian lecsó, lamb cooked with tomato, sweet pepper, onion and paprika.",
   "description_bn": "ভেড়ার মাংস, টমেটো, ক্যাপসিকাম, পেঁয়াজ ও পাপরিকা দিয়ে রান্না হাঙ্গেরির লেচো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "paprikas-with-chicken-hungary",
@@ -11978,7 +12347,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 663.1,
    "protein": 73.3,
@@ -12020,7 +12389,10 @@
   "description": "Hungarian paprikás, chicken braised in a paprika and sour cream sauce.",
   "description_bn": "পাপরিকা ও টক ক্রিমের সসে রান্না মুরগি, হাঙ্গেরির পাপরিকাশ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "paprikas-barany",
@@ -12080,7 +12452,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 803.3,
    "protein": 45.1,
@@ -12123,7 +12495,10 @@
   "description": "Lamb paprikash with tomato, onion and sour cream.",
   "description_bn": "টমেটো, পেঁয়াজ ও টক ক্রিমের সঙ্গে ভেড়ার মাংসের পাপরিকাশ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "paprikas-kacsa",
@@ -12183,7 +12558,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 587.3,
    "protein": 44.1,
@@ -12226,7 +12601,10 @@
   "description": "Duck paprikash with tomato, onion and sour cream.",
   "description_bn": "টমেটো, পেঁয়াজ ও টক ক্রিমের সঙ্গে হাঁসের মাংসের পাপরিকাশ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "paprikas-lazac",
@@ -12286,7 +12664,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 733.3,
    "protein": 47.5,
@@ -12329,7 +12707,10 @@
   "description": "Salmon paprikash with tomato, onion and sour cream.",
   "description_bn": "টমেটো, পেঁয়াজ ও টক ক্রিমের সঙ্গে স্যামন মাছের পাপরিকাশ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "gulyas-with-beef-hungary",
@@ -12389,7 +12770,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 754.2,
    "protein": 60.9,
@@ -12432,7 +12813,10 @@
   "description": "Beef goulash with potato, paprika and tomato.",
   "description_bn": "আলু, পাপরিকা ও টমেটোর সঙ্গে গরুর মাংসের গুলাশ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "halgulyas",
@@ -12492,7 +12876,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 377.2,
    "protein": 35.7,
@@ -12535,7 +12919,10 @@
   "description": "Fish goulash with potato, paprika and tomato.",
   "description_bn": "আলু, পাপরিকা ও টমেটোর সঙ্গে মাছের গুলাশ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "lecso-with-fish",
@@ -12595,7 +12982,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 402.3,
    "protein": 45.0,
@@ -12638,7 +13025,10 @@
   "description": "Fish lecso with tomato, peppers and paprika.",
   "description_bn": "টমেটো, মরিচ ও পাপরিকার সঙ্গে মাছের লেচো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "toltott-paradicsom",
@@ -12676,10 +13066,10 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Tomato, Beef, Basmati Rice (General) and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato, Beef, Basmati Rice and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Parmesan in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Tomato, Beef and Basmati Rice (General) and stir to mix everything together.",
+   "Add Tomato, Beef and Basmati Rice and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper, Parmesan and Capsicum near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -12698,7 +13088,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1761.2,
    "protein": 108.9,
@@ -12741,7 +13131,10 @@
   "description": "Tomatoes stuffed with beef, rice and herbs.",
   "description_bn": "গরুর মাংস, ভাত ও ভেষজ ভরা টমেটো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "toltott-uborka",
@@ -12779,10 +13172,10 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Cucumber, Beef, Basmati Rice (General) and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cucumber, Beef, Basmati Rice and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Parmesan in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Cucumber, Beef and Basmati Rice (General) and stir to mix everything together.",
+   "Add Cucumber, Beef and Basmati Rice and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper, Parmesan and Capsicum near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -12801,7 +13194,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1765.7,
    "protein": 109.1,
@@ -12844,7 +13237,10 @@
   "description": "Cucumbers stuffed with beef, rice and herbs.",
   "description_bn": "গরুর মাংস, ভাত ও ভেষজ ভরা শসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "rakott-karfiol",
@@ -12882,7 +13278,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Cauliflower, Egg and Breadcrumbs — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cauliflower and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Sour Cream, Cheddar Cheese and Butter in a large pot over medium heat.",
    "Add Cauliflower, Egg, Breadcrumbs and Sour Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -12891,7 +13287,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ফুলকপি, ডিম ও ব্রেডক্রাম্ব ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ফুলকপি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে টক ক্রিম, চেডার পনির ও মাখন গরম করুন।",
    "ফুলকপি, ডিম, ব্রেডক্রাম্ব ও টক ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -12902,7 +13298,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1111.2,
    "protein": 48.6,
@@ -12945,7 +13341,10 @@
   "description": "Layered cauliflower bake with egg, cheese and sour cream.",
   "description_bn": "ডিম, পনির ও টক ক্রিমের সঙ্গে স্তরে সাজানো ফুলকপির বেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "rakott-zoldbab",
@@ -12983,7 +13382,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Green Beans, Egg and Breadcrumbs — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Green Beans and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Sour Cream, Cheddar Cheese and Butter in a large pot over medium heat.",
    "Add Green Beans, Egg, Breadcrumbs and Sour Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -12992,7 +13391,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "সবুজ শিম, ডিম ও ব্রেডক্রাম্ব ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সবুজ শিম ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে টক ক্রিম, চেডার পনির ও মাখন গরম করুন।",
    "সবুজ শিম, ডিম, ব্রেডক্রাম্ব ও টক ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13003,7 +13402,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1120.2,
    "protein": 48.5,
@@ -13046,7 +13445,10 @@
   "description": "Layered green bean bake with egg, cheese and sour cream.",
   "description_bn": "ডিম, পনির ও টক ক্রিমের সঙ্গে স্তরে সাজানো সবুজ শিমের বেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "porkolt-with-fish-hungary",
@@ -13102,7 +13504,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 377.3,
    "protein": 56.9,
@@ -13143,7 +13545,10 @@
   "description": "Fish stewed with paprika, tomato and peppers.",
   "description_bn": "পাপরিকা, টমেটো ও মরিচ দিয়ে রান্না করা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "porkolt-with-turkey-hungary",
@@ -13199,7 +13604,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 343.3,
    "protein": 48.1,
@@ -13240,7 +13645,10 @@
   "description": "Turkey stewed with paprika, tomato and peppers.",
   "description_bn": "পাপরিকা, টমেটো ও মরিচ দিয়ে রান্না করা টার্কি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "tokany-with-fish-hungary",
@@ -13296,7 +13704,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 377.3,
    "protein": 56.9,
@@ -13337,7 +13745,10 @@
   "description": "Fish tokány with paprika, tomato and peppers.",
   "description_bn": "পাপরিকা, টমেটো ও মরিচ দিয়ে মাছের তোকানি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "tokany-with-turkey-hungary",
@@ -13393,7 +13804,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 343.3,
    "protein": 48.1,
@@ -13434,7 +13845,10 @@
   "description": "Turkey tokány with paprika, tomato and peppers.",
   "description_bn": "পাপরিকা, টমেটো ও মরিচ দিয়ে টার্কির তোকানি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "gulyas-with-turkey-hungary",
@@ -13490,7 +13904,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 482.6,
    "protein": 51.2,
@@ -13531,7 +13945,10 @@
   "description": "Turkey goulash with potato, tomato and paprika.",
   "description_bn": "আলু, টমেটো ও পাপরিকা দিয়ে টার্কির গুলাশ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "lecso-with-turkey-hungary",
@@ -13587,7 +14004,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 486.1,
    "protein": 60.5,
@@ -13628,7 +14045,10 @@
   "description": "Peppers stewed with turkey, tomato and paprika.",
   "description_bn": "টমেটো ও পাপরিকা দিয়ে টার্কির মরিচের তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "paprikas-with-turkey-hungary",
@@ -13684,7 +14104,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 498.4,
    "protein": 48.9,
@@ -13725,7 +14145,10 @@
   "description": "Turkey in a paprika cream sauce.",
   "description_bn": "পাপরিকার ক্রিম সসে টার্কি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "paprikas-with-trout-hungary",
@@ -13781,7 +14204,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 512.4,
    "protein": 46.7,
@@ -13822,7 +14245,10 @@
   "description": "Trout in a paprika cream sauce.",
   "description_bn": "পাপরিকার ক্রিম সসে ট্রাউট মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "rakott-krumpli-with-chicken-hungary",
@@ -13878,7 +14304,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1218.5,
    "protein": 103.6,
@@ -13919,7 +14345,10 @@
   "description": "Layered potato bake with chicken, egg and cheese.",
   "description_bn": "মুরগি, ডিম ও পনিরের স্তরে বেক করা আলু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "toltott-paprika-with-chicken-hungary",
@@ -13953,10 +14382,10 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Capsicum, Chicken, Basmati Rice (General), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Capsicum, Chicken, Basmati Rice, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Capsicum, Chicken, Basmati Rice (General), Tomato and Cream and stir to mix everything together.",
+   "Add Capsicum, Chicken, Basmati Rice, Tomato and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cream near the end so it stays fresh.",
    "Give it one last gentle stir.",
@@ -13975,7 +14404,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1313.0,
    "protein": 81.0,
@@ -14016,7 +14445,10 @@
   "description": "Peppers stuffed with chicken and rice.",
   "description_bn": "মুরগি ও ভাত ভরা মরিচ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "kaposztaleves-hungary",
@@ -14080,7 +14512,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 497.3,
    "protein": 12.9,
@@ -14125,7 +14557,10 @@
   "description": "Hungarian cabbage soup with potato, carrot and tomato, gently spiced with sweet paprika.",
   "description_bn": "আলু, গাজর ও টমেটো দিয়ে তৈরি হাঙ্গেরির বাঁধাকপির স্যুপ, মিষ্টি পাপরিকায় হালকা মসলা দেওয়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "lencseleves-hungary",
@@ -14189,7 +14624,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 808.0,
    "protein": 45.4,
@@ -14234,7 +14669,10 @@
   "description": "Hearty Hungarian lentil soup with potato and carrot, flavoured with paprika and bay leaf.",
   "description_bn": "আলু ও গাজর দিয়ে তৈরি হাঙ্গেরির মসুর ডালের হৃদয়গ্রাহী স্যুপ, পাপরিকা ও তেজপাতায় স্বাদ দেওয়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "borsoleves-hungary",
@@ -14274,17 +14712,17 @@
    "সেলারি"
   ],
   "steps_en": [
-   "Wash and prepare Green Peas, Potato, Carrot, Onion, Dill and Moida (Refined Flour) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Green Peas, Potato, Carrot and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Green Peas, Potato, Carrot, Moida (Refined Flour) and Cream and stir to mix everything together.",
+   "Add Green Peas, Potato, Carrot, Refined Flour and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cream and Celery near the end so they stay fresh.",
    "Sprinkle over Dill just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "সবুজ মটর, আলু, গাজর, পেঁয়াজ, ডিল ও ময়দা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সবুজ মটর, আলু, গাজর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "সবুজ মটর, আলু, গাজর, ময়দা ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14296,7 +14734,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1254.2,
    "protein": 37.0,
@@ -14340,7 +14778,10 @@
   "description": "Bright Hungarian pea soup with potato, carrot and dill, thickened lightly with flour dumplings.",
   "description_bn": "আলু, গাজর ও ডিল দিয়ে তৈরি হাঙ্গেরির উজ্জ্বল মটরশুঁটির স্যুপ, ময়দার ডাম্পলিং দিয়ে হালকা ঘন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "paradicsomleves-hungary",
@@ -14382,17 +14823,17 @@
    "সেলারি"
   ],
   "steps_en": [
-   "Wash and prepare Tomato, Onion, Carrot, Sugar and Moida (Refined Flour) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato, Onion and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Paprika and Black Pepper and stir until fragrant.",
-   "Add Tomato, Carrot, Sugar, Moida (Refined Flour) and Cream and stir to mix everything together.",
+   "Add Tomato, Carrot, Sugar, Refined Flour and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Basil, Cream and Celery near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "টমেটো, পেঁয়াজ, গাজর, চিনি ও ময়দা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো, পেঁয়াজ ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর পাপরিকা ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "টমেটো, গাজর, চিনি, ময়দা ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14404,7 +14845,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1088.4,
    "protein": 27.6,
@@ -14449,7 +14890,10 @@
   "description": "Smooth Hungarian tomato soup sweetened lightly, with paprika and a flour thickened base.",
   "description_bn": "হালকা মিষ্টি হাঙ্গেরির মসৃণ টমেটো স্যুপ, পাপরিকা ও ময়দায় ঘন করা ভিত্তি দিয়ে তৈরি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "szilvas-retes-hungary",
@@ -14487,17 +14931,17 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Wash and prepare Plum, Moida (Refined Flour), Sugar, Breadcrumbs and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Plum and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Plum, Moida (Refined Flour), Sugar, Breadcrumbs and Lemon and stir to mix everything together.",
+   "Add Plum, Refined Flour, Sugar, Breadcrumbs and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Walnuts (Akhrot) and Vanilla Bean near the end so they stay fresh.",
+   "Stir in Walnuts and Vanilla Bean near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "আলুবোখারা, ময়দা, চিনি, ব্রেডক্রাম্ব ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলুবোখারা ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলুবোখারা, ময়দা, চিনি, ব্রেডক্রাম্ব ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14509,7 +14953,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1346.3,
    "protein": 33.3,
@@ -14552,7 +14996,10 @@
   "description": "Crisp Hungarian plum strudel with cinnamon spiced plums in thin flaky pastry.",
   "description_bn": "পাতলা খাস্তা পেস্ট্রিতে দারুচিনিতে মসলা দেওয়া বরই দিয়ে তৈরি হাঙ্গেরির মুচমুচে প্লাম স্ট্রুডেল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "dios-torta-hungary",
@@ -14590,9 +15037,9 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Measure out Walnuts (Akhrot), Moida (Refined Flour), Sugar, Egg, Vanilla Bean and Baking Powder so everything is ready before you start.",
+   "Measure out Walnuts, Refined Flour, Sugar, Egg, Vanilla Bean and Baking Powder so everything is ready before you start.",
    "Melt Butter and Cream and mix into the bowl.",
-   "Mix Walnuts (Akhrot), Moida (Refined Flour), Sugar, Egg, Vanilla Bean, Baking Powder and Cream together in a large bowl until well combined.",
+   "Mix Walnuts, Refined Flour, Sugar, Egg, Vanilla Bean, Baking Powder and Cream together in a large bowl until well combined.",
    "Fold in Dark Chocolate and Cream.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -14610,7 +15057,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1494.4,
    "protein": 40.4,
@@ -14653,7 +15100,10 @@
   "description": "Rich Hungarian walnut cake with vanilla, moist, nutty and baked until golden.",
   "description_bn": "ভ্যানিলা দিয়ে তৈরি হাঙ্গেরির সমৃদ্ধ আখরোটের কেক, নরম, বাদামি স্বাদের ও সোনালি হওয়া পর্যন্ত বেক করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "mezeskalacs-hungary",
@@ -14693,17 +15143,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Honey (Modhu), Moida (Refined Flour), Sugar, Egg and Baking Soda — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Honey (Modhu), Moida (Refined Flour), Sugar, Egg and Baking Soda and stir to mix everything together.",
+   "Add Honey, Refined Flour, Sugar, Egg and Baking Soda and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Nutmeg, Cardamom and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মধু, ময়দা, চিনি, ডিম ও বেকিং সোডা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মধু, ময়দা, চিনি, ডিম ও বেকিং সোডা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14715,7 +15165,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1111.0,
    "protein": 34.7,
@@ -14759,7 +15209,10 @@
   "description": "Traditional Hungarian honey gingerbread, spiced with cinnamon and baked until fragrant and golden.",
   "description_bn": "দারুচিনিতে মসলা দেওয়া হাঙ্গেরির ঐতিহ্যবাহী মধুর জিঞ্জারব্রেড, সুগন্ধি ও সোনালি হওয়া পর্যন্ত বেক করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "tejbegriz-hungary",
@@ -14795,10 +15248,10 @@
    "ফলের জ্যাম"
   ],
   "steps_en": [
-   "Get Semolina (Suji), Sugar and Vanilla Bean ready before you start.",
+   "Get Semolina, Sugar and Vanilla Bean ready before you start.",
    "Heat Milk and Butter in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Semolina (Suji), Sugar, Vanilla Bean and Milk and stir to mix everything together.",
+   "Add Semolina, Sugar, Vanilla Bean and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cocoa Powder and Fruit Jam near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -14817,7 +15270,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 639.7,
    "protein": 17.2,
@@ -14859,7 +15312,10 @@
   "description": "Creamy Hungarian semolina pudding cooked in milk with vanilla and cinnamon, served warm.",
   "description_bn": "দুধে ভ্যানিলা ও দারুচিনি দিয়ে রান্না করা হাঙ্গেরির ক্রিমি সুজির পুডিং, গরম পরিবেশিত হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "tocsni-hungary",
@@ -14897,17 +15353,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Egg, Moida (Refined Flour) and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Sour Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Potato, Egg, Moida (Refined Flour) and Sour Cream and stir to mix everything together.",
+   "Add Potato, Egg, Refined Flour and Sour Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Capsicum near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, ডিম, ময়দা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে টক ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, ডিম, ময়দা ও টক ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14919,7 +15375,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1285.0,
    "protein": 42.6,
@@ -14962,7 +15418,10 @@
   "description": "Crisp Hungarian potato pancakes with onion and garlic, served hot with sour cream.",
   "description_bn": "পেঁয়াজ ও রসুন দিয়ে তৈরি হাঙ্গেরির মুচমুচে আলুর প্যানকেক, টক ক্রিমের সঙ্গে গরম পরিবেশিত হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "gombas-csirke-hungary",
@@ -15026,7 +15485,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 613.4,
    "protein": 40.8,
@@ -15071,7 +15530,10 @@
   "description": "Hungarian chicken with mushrooms in a creamy paprika sauce, served with noodles or potatoes.",
   "description_bn": "ক্রিমি পাপরিকা সসে মাশরুম দিয়ে তৈরি হাঙ্গেরির মুরগি, নুডলস বা আলুর সঙ্গে পরিবেশিত হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "gulyas-with-fish-hungary",
@@ -15131,7 +15593,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 521.1,
    "protein": 59.8,
@@ -15174,7 +15636,10 @@
   "description": "Fish gulyás stewed with paprika, tomato and potato.",
   "description_bn": "প্যাপরিকা, টমেটো ও আলু দিয়ে রান্না মাছের গুলিয়াস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "porkolt-with-mushroom-hungary",
@@ -15232,7 +15697,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 169.7,
    "protein": 9.9,
@@ -15274,7 +15739,10 @@
   "description": "Mushroom pörkölt stewed with paprika, tomato and pepper.",
   "description_bn": "প্যাপরিকা, টমেটো ও মরিচ দিয়ে রান্না মাশরুমের পোরকোল্ট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "lecso-with-egg-hungary",
@@ -15332,7 +15800,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 291.6,
    "protein": 18.3,
@@ -15374,7 +15842,10 @@
   "description": "Eggs poached in lecsó peppers, tomato and paprika.",
   "description_bn": "প্যাপরিকা, টমেটো ও মরিচে সিদ্ধ ডিমের লেচো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "toltott-paprika-with-beef-hungary",
@@ -15432,7 +15903,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1362.7,
    "protein": 71.3,
@@ -15474,7 +15945,10 @@
   "description": "Stuffed peppers filled with beef, rice and tomato.",
   "description_bn": "গরুর মাংস, ভাত ও টমেটো ভরা স্টাফড মরিচ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "rakott-krumpli-with-beef-hungary",
@@ -15532,7 +16006,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1105.7,
    "protein": 71.6,
@@ -15574,7 +16048,10 @@
   "description": "Layered potato rakott with beef, egg and cream.",
   "description_bn": "গরুর মাংস, ডিম ও ক্রিম দিয়ে স্তরে স্তরে সাজানো আলুর রাকোত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "palacsinta-with-mushroom-hungary",
@@ -15610,17 +16087,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Button Mushroom and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Button Mushroom and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Butter in a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Moida (Refined Flour), Button Mushroom and Cream and stir to mix everything together.",
+   "Add Refined Flour, Button Mushroom and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Paprika and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, বাটন মাশরুম ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বাটন মাশরুম ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম ও মাখন গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ময়দা, বাটন মাশরুম ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15632,7 +16109,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1111.1,
    "protein": 29.5,
@@ -15674,7 +16151,10 @@
   "description": "Thin pancakes filled with creamy mushrooms and onion.",
   "description_bn": "ক্রিমি মাশরুম ও পেঁয়াজ ভরা পাতলা প্যানকেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "retes-with-cheese-hungary",
@@ -15710,16 +16190,16 @@
    "কিশমিশ"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Sugar, Egg and Lemon Zest — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg and Lemon Zest — cut them into even pieces so they cook at the same speed.",
    "Heat Cottage Cheese and Butter in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Sugar, Egg and Lemon Zest and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Egg and Lemon Zest and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Vanilla Bean and Kishmish (Raisins) near the end so they stay fresh.",
+   "Stir in Vanilla Bean and Raisins near the end so they stay fresh.",
    "Squeeze over Lemon Zest just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চিনি, ডিম ও লেবুর খোসা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ও লেবুর খোসা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে কটেজ পনির ও মাখন গরম করুন।",
    "ময়দা, চিনি, ডিম ও লেবুর খোসা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15730,7 +16210,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1203.8,
    "protein": 45.5,
@@ -15772,7 +16252,10 @@
   "description": "Flaky rétes strudel filled with sweet cottage cheese.",
   "description_bn": "মিষ্টি কটেজ পনির ভরা খাস্তা রেতেস স্ট্রুডেল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "torta-with-chocolate-hungary",
@@ -15808,9 +16291,9 @@
    "ডার্ক চকলেট"
   ],
   "steps_en": [
-   "Measure out Cocoa Powder, Moida (Refined Flour), Sugar, Egg and Baking Powder so everything is ready before you start.",
+   "Measure out Cocoa Powder, Refined Flour, Sugar, Egg and Baking Powder so everything is ready before you start.",
    "Melt Butter and mix into the bowl.",
-   "Mix Cocoa Powder, Moida (Refined Flour), Sugar, Egg and Baking Powder together in a large bowl until well combined.",
+   "Mix Cocoa Powder, Refined Flour, Sugar, Egg and Baking Powder together in a large bowl until well combined.",
    "Fold in Vanilla Bean and Dark Chocolate.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -15828,7 +16311,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1139.6,
    "protein": 35.5,
@@ -15870,7 +16353,10 @@
   "description": "Rich chocolate torta with a moist crumb.",
   "description_bn": "আর্দ্র স্তরে তৈরি সমৃদ্ধ চকলেটের তোর্তা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "leves-with-potato-hungary",
@@ -15906,7 +16392,7 @@
    "পাপরিকা"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Spanish Yellow Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often, then add Bay Leaf and stir until fragrant.",
    "Add Potato and Cream and stir to mix everything together.",
@@ -15916,7 +16402,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, স্প্যানিশ হলুদ পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর তেজপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15928,7 +16414,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 378.8,
    "protein": 7.7,
@@ -15970,7 +16456,10 @@
   "description": "Creamy potato soup with onion, garlic and bay leaf.",
   "description_bn": "পেঁয়াজ, রসুন ও তেজপাতা দিয়ে তৈরি ক্রিমি আলুর স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "fozelek-with-potato-hungary",
@@ -16006,17 +16495,17 @@
    "পাপরিকা"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Moida (Refined Flour), Spanish Yellow Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Butter in a large pot over medium heat.",
    "Add Spanish Yellow Onion and cook until soft and fragrant, stirring often.",
-   "Add Potato, Moida (Refined Flour) and Milk and stir to mix everything together.",
+   "Add Potato, Refined Flour and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper and Paprika near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, ময়দা, স্প্যানিশ হলুদ পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "আলু, ময়দা ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16028,7 +16517,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1074.8,
    "protein": 29.2,
@@ -16070,7 +16559,10 @@
   "description": "Thick potato főzelék with milk, butter and onion.",
   "description_bn": "দুধ, মাখন ও পেঁয়াজ দিয়ে তৈরি ঘন আলুর ফোজেলেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "toltott-cukkini-hungary",
@@ -16106,10 +16598,10 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Zucchini, Beef Mince (Keema), Basmati Rice (General), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Zucchini, Beef Mince, Basmati Rice, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Sour Cream in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Paprika and stir until fragrant.",
-   "Add Zucchini, Beef Mince (Keema), Basmati Rice (General), Tomato and Sour Cream and stir to mix everything together.",
+   "Add Zucchini, Beef Mince, Basmati Rice, Tomato and Sour Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Sour Cream and Garlic near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -16128,7 +16620,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1348.0,
    "protein": 49.4,
@@ -16170,7 +16662,10 @@
   "description": "Zucchini hollowed and stuffed with seasoned beef mince and rice, baked in tomato sauce.",
   "description_bn": "মশলা করা কিমা গরুর মাংস ও ভাত ভরে টমেটোর ঝোলে বেক করা চুক্কিনি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "toltott-gomba-hungary",
@@ -16206,17 +16701,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Mushroom, Beef Mince (Keema), Breadcrumbs and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mushroom, Beef Mince and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Sour Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Paprika and stir until fragrant.",
-   "Add Mushroom, Beef Mince (Keema), Breadcrumbs and Sour Cream and stir to mix everything together.",
+   "Add Mushroom, Beef Mince, Breadcrumbs and Sour Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Sour Cream and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মাশরুম, গরুর কিমা, ব্রেডক্রাম্ব ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মাশরুম, গরুর কিমা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে টক ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর পাপরিকা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মাশরুম, গরুর কিমা, ব্রেডক্রাম্ব ও টক ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16228,7 +16723,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 817.1,
    "protein": 44.4,
@@ -16270,7 +16765,10 @@
   "description": "Mushroom caps filled with seasoned beef mince and breadcrumbs, baked until golden.",
   "description_bn": "মশলা করা কিমা গরুর মাংস ও ব্রেডক্রাম্ব ভরে সোনালি করে বেক করা মাশরুম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "rakott-brokkoli-hungary",
@@ -16328,7 +16826,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 779.1,
    "protein": 30.0,
@@ -16370,7 +16868,10 @@
   "description": "Layered broccoli baked with egg, sour cream and butter into a golden casserole.",
   "description_bn": "ডিম, টক ক্রিম ও মাখন দিয়ে স্তরে স্তরে সাজিয়ে সোনালি করে বেক করা ব্রোক্কোলির ক্যাসেরোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "spenotfozelek-hungary",
@@ -16406,17 +16907,17 @@
    "জায়ফল"
   ],
   "steps_en": [
-   "Wash and prepare Spinach and Moida (Refined Flour) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Spinach — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Butter in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often.",
-   "Add Spinach, Moida (Refined Flour) and Milk and stir to mix everything together.",
+   "Add Spinach, Refined Flour and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Egg, Black Pepper and Nutmeg near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "পালং শাক ও ময়দা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পালং শাক ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "পালং শাক, ময়দা ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16428,7 +16929,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1105.0,
    "protein": 40.8,
@@ -16470,7 +16971,10 @@
   "description": "Creamed spinach stewed in milk with garlic, thickened with flour and butter.",
   "description_bn": "রসুন দিয়ে দুধে রান্না করা পালং শাকের ঝোল, ময়দা ও মাখন দিয়ে ঘন করা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "jokai-bableves-hungary",
@@ -16530,7 +17034,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 725.1,
    "protein": 55.4,
@@ -16573,7 +17077,10 @@
   "description": "A hearty bean soup with beef and root vegetables in a paprika broth, finished with sour cream.",
   "description_bn": "পাপরিকার ঝোলে গরুর মাংস ও মূল সবজি দিয়ে রান্না করা ভরপুর শিমের স্যুপ, টক ক্রিম দিয়ে শেষ করা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "rantott-gomba-hungary",
@@ -16609,17 +17116,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Mushroom, Moida (Refined Flour), Egg and Breadcrumbs — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mushroom and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Lobon Chikon (Fine Salt) and Black Pepper and stir until fragrant.",
-   "Add Mushroom, Moida (Refined Flour), Egg and Breadcrumbs and stir to mix everything together.",
+   "Add Fine Salt and Black Pepper and stir until fragrant.",
+   "Add Mushroom, Refined Flour, Egg and Breadcrumbs and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মাশরুম, ময়দা, ডিম ও ব্রেডক্রাম্ব ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মাশরুম ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "চিকন লবণ ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মাশরুম, ময়দা, ডিম ও ব্রেডক্রাম্ব দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16631,7 +17138,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1135.1,
    "protein": 46.0,
@@ -16673,7 +17180,10 @@
   "description": "Mushrooms coated in flour, egg and breadcrumbs, fried until crisp and golden.",
   "description_bn": "ময়দা, ডিম ও ব্রেডক্রাম্বের আবরণে মুচমুচে সোনালি করে ভাজা মাশরুম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "rantott-karfiol-hungary",
@@ -16709,17 +17219,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Cauliflower, Moida (Refined Flour), Egg and Breadcrumbs — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cauliflower and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Lobon Chikon (Fine Salt) and Black Pepper and stir until fragrant.",
-   "Add Cauliflower, Moida (Refined Flour), Egg and Breadcrumbs and stir to mix everything together.",
+   "Add Fine Salt and Black Pepper and stir until fragrant.",
+   "Add Cauliflower, Refined Flour, Egg and Breadcrumbs and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ফুলকপি, ময়দা, ডিম ও ব্রেডক্রাম্ব ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ফুলকপি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "চিকন লবণ ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ফুলকপি, ময়দা, ডিম ও ব্রেডক্রাম্ব দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16731,7 +17241,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1139.6,
    "protein": 44.2,
@@ -16773,7 +17283,10 @@
   "description": "Cauliflower florets coated in flour, egg and breadcrumbs, fried until crisp.",
   "description_bn": "ময়দা, ডিম ও ব্রেডক্রাম্বের আবরণে মুচমুচে করে ভাজা ফুলকপির টুকরো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "krumplileves-hungary",
@@ -16811,7 +17324,7 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Carrot, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Carrot and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Sour Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Paprika and stir until fragrant.",
    "Add Potato, Carrot and Sour Cream and stir to mix everything together.",
@@ -16821,7 +17334,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, গাজর, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, গাজর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে টক ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর পাপরিকা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, গাজর ও টক ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16833,7 +17346,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 456.8,
    "protein": 10.9,
@@ -16876,7 +17389,10 @@
   "description": "A simple potato soup with carrot, onion and paprika, served with parsley.",
   "description_bn": "গাজর, পেঁয়াজ ও পাপরিকা দিয়ে তৈরি সাধারণ আলুর স্যুপ, ধনেপাতা দিয়ে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "almas-pite-hungary",
@@ -16914,17 +17430,17 @@
    "খুবানির জ্যাম"
   ],
   "steps_en": [
-   "Wash and prepare Apple, Moida (Refined Flour), Caster Sugar, Egg and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Apple, Egg and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Apple, Moida (Refined Flour), Caster Sugar, Egg and Lemon and stir to mix everything together.",
+   "Add Apple, Refined Flour, Caster Sugar, Egg and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Walnut and Apricot Jam near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "আপেল, ময়দা, ক্যাস্টার সুগার, ডিম ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আপেল, ডিম ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আপেল, ময়দা, ক্যাস্টার সুগার, ডিম ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16936,7 +17452,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1523.7,
    "protein": 39.3,
@@ -16979,7 +17495,10 @@
   "description": "A buttery pastry pie filled with spiced apples, sugar, cinnamon and lemon.",
   "description_bn": "মশলা দেওয়া আপেল, চিনি, দারচিনি ও লেবু ভরা মাখনের খাস্তা পাই।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  },
  {
   "id": "kakaos-kalacs-hungary",
@@ -17017,16 +17536,16 @@
    "আখরোট"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Cocoa Powder, Caster Sugar, Yeast and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Milk in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Cocoa Powder, Caster Sugar, Yeast, Egg and Milk and stir to mix everything together.",
+   "Add Refined Flour, Cocoa Powder, Caster Sugar, Yeast, Egg and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean and Walnut near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, কোকো পাউডার, ক্যাস্টার সুগার, ইস্ট ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও দুধ গরম করুন।",
    "ময়দা, কোকো পাউডার, ক্যাস্টার সুগার, ইস্ট, ডিম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -17037,7 +17556,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1483.3,
    "protein": 44.5,
@@ -17080,6 +17599,9 @@
   "description": "A soft braided yeast loaf swirled with a rich cocoa and sugar filling.",
   "description_bn": "ঘন কোকো ও চিনির পুর দিয়ে প্যাঁচানো নরম খামিরের বেণি রুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Hungary"
+  ]
  }
 ]
