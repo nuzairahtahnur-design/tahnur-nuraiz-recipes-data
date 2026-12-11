@@ -111,7 +111,11 @@
    "tomato"
   ],
   "description": "Gomen be Ayib — Eritrean stewed greens served with fresh ayib cheese.",
-  "description_bn": "গোমেন বে আইয়িব — তাজা আইয়িব পনিরের সঙ্গে খাওয়া ইরিত্রিয়ার রান্না করা শাক।"
+  "description_bn": "গোমেন বে আইয়িব — তাজা আইয়িব পনিরের সঙ্গে খাওয়া ইরিত্রিয়ার রান্না করা শাক।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ayib-be-tibs-eritrea",
@@ -225,7 +229,11 @@
    "lemon"
   ],
   "description": "Ayib be Tibs — Eritrean fresh ayib cheese served with pan-fried beef.",
-  "description_bn": "আইয়িব বে তিবস — ভাজা গরুর মাংসের সঙ্গে খাওয়া ইরিত্রিয়ার তাজা আইয়িব পনির।"
+  "description_bn": "আইয়িব বে তিবস — ভাজা গরুর মাংসের সঙ্গে খাওয়া ইরিত্রিয়ার তাজা আইয়িব পনির।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "selata-be-tibs-eritrea",
@@ -339,7 +347,11 @@
    "jalapeno"
   ],
   "description": "Selata be Tibs — Eritrean fresh salad topped with pan-fried beef.",
-  "description_bn": "সেলাতা বে তিবস — ভাজা গরুর মাংস দিয়ে সাজানো ইরিত্রিয়ার তাজা সালাদ।"
+  "description_bn": "সেলাতা বে তিবস — ভাজা গরুর মাংস দিয়ে সাজানো ইরিত্রিয়ার তাজা সালাদ।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kitcha-be-ayib-eritrea",
@@ -452,7 +464,11 @@
    "lemon"
   ],
   "description": "Kitcha be Ayib — Eritrean flatbread pieces served with fresh ayib cheese.",
-  "description_bn": "কিচা বে আইয়িব — তাজা আইয়িব পনিরের সঙ্গে খাওয়া ইরিত্রিয়ার ফ্ল্যাটব্রেডের টুকরো।"
+  "description_bn": "কিচা বে আইয়িব — তাজা আইয়িব পনিরের সঙ্গে খাওয়া ইরিত্রিয়ার ফ্ল্যাটব্রেডের টুকরো।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fata-be-shiro-eritrea",
@@ -568,7 +584,11 @@
    "lemon"
   ],
   "description": "Fata be Shiro — Eritrean torn flatbread soaked in chickpea flour stew.",
-  "description_bn": "ফাতা বে শিরো — ছোলার বেসনের তরকারিতে ভেজানো ইরিত্রিয়ার ছেঁড়া ফ্ল্যাটব্রেড।"
+  "description_bn": "ফাতা বে শিরো — ছোলার বেসনের তরকারিতে ভেজানো ইরিত্রিয়ার ছেঁড়া ফ্ল্যাটব্রেড।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "qulwa-be-siga-eritrea",
@@ -684,7 +704,11 @@
    "lemon"
   ],
   "description": "Qulwa be Siga — Eritrean pan-fried beef with berbere and spiced butter.",
-  "description_bn": "কুলওয়া বে সিগা — বেরবেরে ও মসলাদার মাখন দিয়ে তৈরি ইরিত্রিয়ার ভাজা গরুর মাংস।"
+  "description_bn": "কুলওয়া বে সিগা — বেরবেরে ও মসলাদার মাখন দিয়ে তৈরি ইরিত্রিয়ার ভাজা গরুর মাংস।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "misir-alicha-eritrea",
@@ -800,7 +824,11 @@
    "capsicum"
   ],
   "description": "Misir Alicha — Eritrean mild lentil stew with turmeric and ginger.",
-  "description_bn": "মিসির আলিচা — হলুদ ও আদা দিয়ে তৈরি ইরিত্রিয়ার হালকা মসুর ডালের তরকারি।"
+  "description_bn": "মিসির আলিচা — হলুদ ও আদা দিয়ে তৈরি ইরিত্রিয়ার হালকা মসুর ডালের তরকারি।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shiro-wat-eritrea",
@@ -916,7 +944,11 @@
    "capsicum"
   ],
   "description": "Shiro Wat — Eritrean chickpea flour stew with berbere and spiced butter.",
-  "description_bn": "শিরো ওয়াত — বেরবেরে ও মসলাদার মাখন দিয়ে তৈরি ইরিত্রিয়ার ছোলার বেসনের তরকারি।"
+  "description_bn": "শিরো ওয়াত — বেরবেরে ও মসলাদার মাখন দিয়ে তৈরি ইরিত্রিয়ার ছোলার বেসনের তরকারি।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "inguday-wat-eritrea",
@@ -1032,7 +1064,11 @@
    "capsicum"
   ],
   "description": "Inguday Wat — Eritrean spicy mushroom stew with berbere and onion.",
-  "description_bn": "ইনগুদায় ওয়াত — বেরবেরে ও পেঁয়াজ দিয়ে তৈরি ইরিত্রিয়ার ঝাল মাশরুমের তরকারি।"
+  "description_bn": "ইনগুদায় ওয়াত — বেরবেরে ও পেঁয়াজ দিয়ে তৈরি ইরিত্রিয়ার ঝাল মাশরুমের তরকারি।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "alicha-doro-eritrea",
@@ -1148,7 +1184,11 @@
    "tomato"
   ],
   "description": "Alicha Doro — Eritrean mild chicken stew with turmeric and spiced butter.",
-  "description_bn": "আলিচা দোরো — হলুদ ও মসলাদার মাখন দিয়ে তৈরি ইরিত্রিয়ার হালকা মুরগির তরকারি।"
+  "description_bn": "আলিচা দোরো — হলুদ ও মসলাদার মাখন দিয়ে তৈরি ইরিত্রিয়ার হালকা মুরগির তরকারি।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kitcha-be-shiro",
@@ -1259,7 +1299,11 @@
    "lemon"
   ],
   "description": "Kitcha Be Shiro — Eritrean torn flatbread soaked in chickpea stew with onion.",
-  "description_bn": "কিচ্ছা বে শিরো — পেঁয়াজ দিয়ে ছোলার ঝোলে ভেজানো ইরিত্রিয়ার ছেঁড়া রুটি।"
+  "description_bn": "কিচ্ছা বে শিরো — পেঁয়াজ দিয়ে ছোলার ঝোলে ভেজানো ইরিত্রিয়ার ছেঁড়া রুটি।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "qulwa-be-doro",
@@ -1369,7 +1413,11 @@
    "capsicum"
   ],
   "description": "Qulwa Be Doro — Eritrean sautéed chicken with onion, tomato, ginger and butter.",
-  "description_bn": "কুলওয়া বে দোরো — পেঁয়াজ, টমেটো, আদা ও মাখন দিয়ে ভাজা ইরিত্রিয়ার মুরগি।"
+  "description_bn": "কুলওয়া বে দোরো — পেঁয়াজ, টমেটো, আদা ও মাখন দিয়ে ভাজা ইরিত্রিয়ার মুরগি।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "selata-be-ayib",
@@ -1478,7 +1526,11 @@
    "roshun"
   ],
   "description": "Selata Be Ayib — Eritrean tomato and onion salad topped with fresh cheese.",
-  "description_bn": "সেলাতা বে আয়িব — তাজা পনির দিয়ে সাজানো ইরিত্রিয়ার টমেটো ও পেঁয়াজের সালাদ।"
+  "description_bn": "সেলাতা বে আয়িব — তাজা পনির দিয়ে সাজানো ইরিত্রিয়ার টমেটো ও পেঁয়াজের সালাদ।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "enkulal-be-gomen",
@@ -1588,7 +1640,11 @@
    "lemon"
   ],
   "description": "Enkulal Be Gomen — Eritrean eggs scrambled with collard greens, onion and tomato.",
-  "description_bn": "এনকুলাল বে গোমেন — সবুজ শাক, পেঁয়াজ ও টমেটো দিয়ে ভাজা ইরিত্রিয়ার ডিম।"
+  "description_bn": "এনকুলাল বে গোমেন — সবুজ শাক, পেঁয়াজ ও টমেটো দিয়ে ভাজা ইরিত্রিয়ার ডিম।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ayib-be-shiro",
@@ -1697,7 +1753,11 @@
    "lemon"
   ],
   "description": "Ayib Be Shiro — Eritrean fresh cheese served with chickpea stew and onion.",
-  "description_bn": "আয়িব বে শিরো — পেঁয়াজ দিয়ে ছোলার ঝোলের সঙ্গে পরিবেশিত ইরিত্রিয়ার তাজা পনির।"
+  "description_bn": "আয়িব বে শিরো — পেঁয়াজ দিয়ে ছোলার ঝোলের সঙ্গে পরিবেশিত ইরিত্রিয়ার তাজা পনির।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sambusa-be-siga",
@@ -1806,7 +1866,11 @@
    "lemon"
   ],
   "description": "Sambusa Be Siga — Eritrean fried pastry stuffed with seasoned minced beef.",
-  "description_bn": "সাম্বুসা বে সিগা — মসলাদার কিমা ভরা ইরিত্রিয়ার ভাজা পেস্ট্রি।"
+  "description_bn": "সাম্বুসা বে সিগা — মসলাদার কিমা ভরা ইরিত্রিয়ার ভাজা পেস্ট্রি।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dinich-be-siga",
@@ -1918,7 +1982,11 @@
    "lemon"
   ],
   "description": "Dinich Be Siga — Eritrean potato stew cooked with lamb, onion and tomato.",
-  "description_bn": "দিনিচ বে সিগা — ভেড়ার মাংস, পেঁয়াজ ও টমেটো দিয়ে রান্না করা ইরিত্রিয়ার আলুর ঝোল।"
+  "description_bn": "দিনিচ বে সিগা — ভেড়ার মাংস, পেঁয়াজ ও টমেটো দিয়ে রান্না করা ইরিত্রিয়ার আলুর ঝোল।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "misir-be-siga",
@@ -2030,7 +2098,11 @@
    "lemon"
   ],
   "description": "Misir Be Siga — Eritrean lentil stew cooked with lamb, onion and tomato.",
-  "description_bn": "মিসির বে সিগা — ভেড়ার মাংস, পেঁয়াজ ও টমেটো দিয়ে রান্না করা ইরিত্রিয়ার ডালের ঝোল।"
+  "description_bn": "মিসির বে সিগা — ভেড়ার মাংস, পেঁয়াজ ও টমেটো দিয়ে রান্না করা ইরিত্রিয়ার ডালের ঝোল।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shiro-be-siga",
@@ -2142,7 +2214,11 @@
    "lemon"
   ],
   "description": "Shiro Be Siga — Eritrean chickpea stew cooked with lamb, onion and tomato.",
-  "description_bn": "শিরো বে সিগা — ভেড়ার মাংস, পেঁয়াজ ও টমেটো দিয়ে রান্না করা ইরিত্রিয়ার ছোলার ঝোল।"
+  "description_bn": "শিরো বে সিগা — ভেড়ার মাংস, পেঁয়াজ ও টমেটো দিয়ে রান্না করা ইরিত্রিয়ার ছোলার ঝোল।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gomen-be-doro",
@@ -2254,7 +2330,11 @@
    "lemon"
   ],
   "description": "Gomen Be Doro — Eritrean collard greens cooked with chicken, ginger and onion.",
-  "description_bn": "গোমেন বে দোরো — মুরগি, আদা ও পেঁয়াজ দিয়ে রান্না করা ইরিত্রিয়ার সবুজ শাক।"
+  "description_bn": "গোমেন বে দোরো — মুরগি, আদা ও পেঁয়াজ দিয়ে রান্না করা ইরিত্রিয়ার সবুজ শাক।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sambusa-eritrea",
@@ -2369,7 +2449,11 @@
    "dhonepata"
   ],
   "description": "Sambusa — crisp fried pastry triangles filled with spiced lentils, an Eritrean street snack served with tea or as a starter.",
-  "description_bn": "সাম্বুসা (ইরিত্রিয়া) — মসলাদার ডালের পুর ভরা মুচমুচে ভাজা ত্রিভুজ পেস্ট্রি, চায়ের সঙ্গে বা শুরুর খাবার হিসেবে পরিবেশন করা হয়।"
+  "description_bn": "সাম্বুসা (ইরিত্রিয়া) — মসলাদার ডালের পুর ভরা মুচমুচে ভাজা ত্রিভুজ পেস্ট্রি, চায়ের সঙ্গে বা শুরুর খাবার হিসেবে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "frittata-eritrea",
@@ -2484,7 +2568,11 @@
    "kacha-morich"
   ],
   "description": "Frittata — eggs set with potato, onion, tomato and peppers in a pan and finished golden, an Asmara cafe breakfast from the Italian era.",
-  "description_bn": "ফ্রিত্তাতা — আলু, পেঁয়াজ, টমেটো ও মরিচের সঙ্গে ডিম প্যানে জমিয়ে সোনালি করে ভাজা হয়, ইতালীয় যুগের আসমারার ক্যাফের নাস্তা।"
+  "description_bn": "ফ্রিত্তাতা — আলু, পেঁয়াজ, টমেটো ও মরিচের সঙ্গে ডিম প্যানে জমিয়ে সোনালি করে ভাজা হয়, ইতালীয় যুগের আসমারার ক্যাফের নাস্তা।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tsebhi-sga",
@@ -2599,7 +2687,11 @@
    "lemon"
   ],
   "description": "Tsebhi sga — cubes of beef simmered in a thick berbere sauce until tender, a drier, firmer stew than zigni, eaten with injera.",
-  "description_bn": "সেবহি সগা — গরুর মাংসের টুকরো ঘন বেরবেরে সসে সেদ্ধ করা হয়, যতক্ষণ না নরম হয়; জিগনির চেয়ে শুকনো ও শক্ত তরকারি, ইনজেরার সঙ্গে খাওয়া হয়।"
+  "description_bn": "সেবহি সগা — গরুর মাংসের টুকরো ঘন বেরবেরে সসে সেদ্ধ করা হয়, যতক্ষণ না নরম হয়; জিগনির চেয়ে শুকনো ও শক্ত তরকারি, ইনজেরার সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "alicha-birsen",
@@ -2711,7 +2803,11 @@
    "dhonepata"
   ],
   "description": "Alicha birsen — red lentils simmered gently with turmeric, onion and ginger into a mild golden stew, served with injera on fasting days.",
-  "description_bn": "আলিচা বিরসেন — মসুর ডাল হলুদ, পেঁয়াজ ও আদা দিয়ে হালকা আঁচে রান্না করে সোনালি নরম তরকারি বানানো হয়, উপোসের দিনে ইনজেরার সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "আলিচা বিরসেন — মসুর ডাল হলুদ, পেঁয়াজ ও আদা দিয়ে হালকা আঁচে রান্না করে সোনালি নরম তরকারি বানানো হয়, উপোসের দিনে ইনজেরার সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "qwanta",
@@ -2765,7 +2861,7 @@
    "মাংস আঁশের আড়াআড়ি প্রায় 3 মিমি পুরু পাতলা ফিতার মতো কাটুন৤ দৃশ্যমান চর্বি ছেঁটে ফেলুন — শুকানোর সময় চর্বি নষ্ট হয়ে যায়৤",
    "বেরবেরে, রসুন, আদা, কাঁচা মরিচ, লবণ ও জিরা (ব্যবহার করলে) লেবুর রস (ব্যবহার করলে) দিয়ে মিশিয়ে পেস্ট বানান৤",
    "মশলার পেস্ট গরুর ফিতার সব দিকে মাখিয়ে 30 মিনিট মেরিনেট করুন৤",
-   "ওভেন সবচেয়ে কম আঁচে, প্রায় 70-80°C-এ গরম করুন৤ ঐতিহ্যগতভাবে এই জার্কি পাহাড়ি রোদে শুকানো হয়; এই ঘরোয়া ওভেন সংস্করণ রোদে শুকানোর বদলে নিরাপদে একই চিবানো ফল দেয়৤",
+   "ওভেন সবচেয়ে কম আঁচে, প্রায় 70-80°সে-এ গরম করুন৤ ঐতিহ্যগতভাবে এই জার্কি পাহাড়ি রোদে শুকানো হয়; এই ঘরোয়া ওভেন সংস্করণ রোদে শুকানোর বদলে নিরাপদে একই চিবানো ফল দেয়৤",
    "বেকিং ট্রের ওপরে তারের র‍্যাকে ফিতাগুলো এক স্তরে সাজান যাতে প্রতিটি টুকরোর চারপাশে বাতাস চলতে পারে৤ একটার ওপর একটা রাখবেন না, নইলে অসমান শুকাবে৤",
    "ওভেনে 4-6 ঘণ্টা শুকান, প্রতি ঘণ্টায় ফিতা উল্টে দিন, যতক্ষণ না পুরো শুকনো, গাঢ় ও চামড়ার মতো হয়, কোনো নরম বা ভেজা জায়গা না থাকে৤ ভেজা জায়গা থাকলে নষ্ট হয়ে যাবে, তাই ধৈর্য ধরে ভালো করে দেখুন৤",
    "ওভেন বন্ধ করে ফিতা ভেতরে 30 মিনিট রাখুন যাতে ঠান্ডা হয় ও শুকানো শেষ হয়৤",
@@ -2816,7 +2912,11 @@
    "lemon"
   ],
   "description": "Qwanta — lean beef cut into ribbons, rubbed with berbere and garlic, and air-dried in the highland sun into a chewy, fiery jerky snack.",
-  "description_bn": "কুয়ান্তা — চর্বিহীন গরুর মাংস ফিতার মতো কেটে বেরবেরে ও রসুন মাখিয়ে পাহাড়ি রোদে শুকিয়ে তৈরি করা হয়, চিবানো যায় এমন ঝাল শুকনো মাংসের নাস্তা।"
+  "description_bn": "কুয়ান্তা — চর্বিহীন গরুর মাংস ফিতার মতো কেটে বেরবেরে ও রসুন মাখিয়ে পাহাড়ি রোদে শুকিয়ে তৈরি করা হয়, চিবানো যায় এমন ঝাল শুকনো মাংসের নাস্তা।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "silsi",
@@ -2923,7 +3023,11 @@
    "ada"
   ],
   "description": "Silsi — tomatoes cooked down with berbere and onion into a thick spicy sauce, the classic partner for hilbet and injera.",
-  "description_bn": "সিলসি — টমেটো বেরবেরে ও পেঁয়াজ দিয়ে রান্না করে ঘন ঝাল সস বানানো হয়, হিলবেত ও ইনজেরার ক্লাসিক সঙ্গী।"
+  "description_bn": "সিলসি — টমেটো বেরবেরে ও পেঁয়াজ দিয়ে রান্না করে ঘন ঝাল সস বানানো হয়, হিলবেত ও ইনজেরার ক্লাসিক সঙ্গী।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "capretto",
@@ -2983,7 +3087,7 @@
   "steps_bn": [
    "ছাগলের মাংস মুছে শুকিয়ে লবণ ও গোলমরিচ মাখান৤",
    "রসুন, আদা, রোজমেরি ও লেবুর রস 2 টেবিল চামচ জলপাই তেলের সঙ্গে মিশিয়ে পেস্ট বানান৤ মাংসের সব দিকে মাখিয়ে ঘরের তাপমাত্রায় 30 মিনিট, বা গভীর স্বাদের জন্য ফ্রিজে সারারাত মেরিনেট করুন৤",
-   "ওভেন 180°C-এ গরম করুন৤",
+   "ওভেন 180°সে-এ গরম করুন৤",
    "ওভেনে দেওয়ার মতো হাঁড়িতে মাঝারি-বেশি আঁচে বাকি জলপাই তেল গরম করুন৤ ছাগলের টুকরো কয়েকবারে প্রতিপাশ 4-5 মিনিট ভেজে সোনালি করুন, তারপর তুলে রাখুন৤",
    "আঁচ মাঝারি করুন৤ একই হাঁড়িতে পাতলা কাটা পেঁয়াজ 4-5 মিনিট ভাজুন যতক্ষণ না নরম ও সোনালি হয়৤",
    "টমেটো ও কাঁচা মরিচ (ব্যবহার করলে) দিয়ে 4 মিনিট রান্না করুন যতক্ষণ না টমেটো নরম হয়৤",
@@ -3038,7 +3142,11 @@
    "kacha-morich"
   ],
   "description": "Capretto — young goat roasted slowly with garlic, ginger, rosemary and lemon until tender, a festive Asmara dish from the Italian era.",
-  "description_bn": "কাপ্রেত্তো — কচি ছাগলের মাংস রসুন, আদা, রোজমেরি ও লেবু দিয়ে ধীরে ধীরে রোস্ট করা হয়, যতক্ষণ না নরম হয়; আসমারার উৎসবের একটি খাবার।"
+  "description_bn": "কাপ্রেত্তো — কচি ছাগলের মাংস রসুন, আদা, রোজমেরি ও লেবু দিয়ে ধীরে ধীরে রোস্ট করা হয়, যতক্ষণ না নরম হয়; আসমারার উৎসবের একটি খাবার।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cotoletta-alla-milanese",
@@ -3145,7 +3253,11 @@
    "tomato"
   ],
   "description": "Cotoletta alla milanese — a thin beef cutlet coated in egg and breadcrumbs and fried in butter until golden, served with lemon, an Asmara Italian legacy.",
-  "description_bn": "কোতোলেত্তা আল্লা মিলানেজে — ডিম ও ব্রেডক্রাম্বে মোড়ানো পাতলা গরুর কাটলেট মাখনে ভেজে সোনালি করা হয়, লেবু দিয়ে পরিবেশন করা হয়, আসমারার ইতালীয় ঐতিহ্য।"
+  "description_bn": "কোতোলেত্তা আল্লা মিলানেজে — ডিম ও ব্রেডক্রাম্বে মোড়ানো পাতলা গরুর কাটলেট মাখনে ভেজে সোনালি করা হয়, লেবু দিয়ে পরিবেশন করা হয়, আসমারার ইতালীয় ঐতিহ্য।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "eritrean-lasagne",
@@ -3203,7 +3315,7 @@
    "Remove the foil and bake for another 15 minutes until the top is golden and bubbling. Rest for 10 minutes before slicing and serving hot."
   ],
   "steps_bn": [
-   "ওভেন 190°C-এ গরম করুন৤ মাঝারি বেকিং ছাঁচে মাখন মাখিয়ে নিন৤",
+   "ওভেন 190°সে-এ গরম করুন৤ মাঝারি বেকিং ছাঁচে মাখন মাখিয়ে নিন৤",
    "চওড়া কড়াইয়ে মাঝারি আঁচে পেঁয়াজ 4 মিনিট ভাজুন যতক্ষণ না নরম হয়৤",
    "রসুন ও বেরবেরে দিয়ে 1 মিনিট ভাজুন যতক্ষণ না সুগন্ধ ছড়ায়৤ বেরবেরে সহজে পুড়ে যায়, তাই আঁচ মাঝারি রাখুন ও অনবরত নাড়ুন৤",
    "গরুর কিমা দিয়ে চামচ দিয়ে ভেঙে ভেঙে 8-10 মিনিট রান্না করুন যতক্ষণ না সব দিকে বাদামি হয় ও গোলাপি ভাব না থাকে৤",
@@ -3264,7 +3376,11 @@
    "butter"
   ],
   "description": "Eritrean lasagne — layers of pasta with berbere-spiced beef and tomato sauce, baked under melted cheese, the Asmara take on the Italian classic.",
-  "description_bn": "ইরিত্রিয়ান লাজানিয়া — বেরবেরে মসলায় গরুর মাংস ও টমেটো সসের সঙ্গে পাস্তার স্তর সাজিয়ে উপরে গলানো চিজ দিয়ে বেক করা হয়, ইতালীয় ক্লাসিকের আসমারার নিজস্ব রূপ।"
+  "description_bn": "ইরিত্রিয়ান লাজানিয়া — বেরবেরে মসলায় গরুর মাংস ও টমেটো সসের সঙ্গে পাস্তার স্তর সাজিয়ে উপরে গলানো চিজ দিয়ে বেক করা হয়, ইতালীয় ক্লাসিকের আসমারার নিজস্ব রূপ।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pasta-al-forno",
@@ -3324,7 +3440,7 @@
    "Rest for 10 minutes before serving so the bake firms up enough to slice. Sprinkle with the basil, if using, and serve hot."
   ],
   "steps_bn": [
-   "ওভেন 190°C-এ গরম করুন৤ মাঝারি বেকিং ছাঁচে মাখন মাখিয়ে নিন৤",
+   "ওভেন 190°সে-এ গরম করুন৤ মাঝারি বেকিং ছাঁচে মাখন মাখিয়ে নিন৤",
    "বড় হাঁড়িতে পানি ও অর্ধেক লবণ ফুটান৤ পেনে দিয়ে প্যাকেটের সময়ের চেয়ে 2 মিনিট কম সেদ্ধ করুন — ওভেনে বাকিটা সেদ্ধ হবে৤ পানি ঝরিয়ে একপাশে রাখুন৤",
    "চওড়া কড়াইয়ে মাঝারি-বেশি আঁচে মাখন গলান৤ পেঁয়াজ 4 মিনিট ভাজুন যতক্ষণ না নরম হয়৤",
    "রসুন দিয়ে 1 মিনিট ভাজুন যতক্ষণ না সুগন্ধ ছড়ায়৤",
@@ -3384,7 +3500,11 @@
    "basil"
   ],
   "description": "Pasta al forno — penne baked in a rich tomato and beef sauce under melted mozzarella, an Asmara oven classic from the Italian era.",
-  "description_bn": "পাস্তা আল ফোর্নো — টমেটো ও গরুর মাংসের সসে পেন্নে সাজিয়ে উপরে মোজারেলা গলিয়ে ওভেনে বেক করা হয়, ইতালীয় যুগের আসমারার একটি ক্লাসিক খাবার।"
+  "description_bn": "পাস্তা আল ফোর্নো — টমেটো ও গরুর মাংসের সসে পেন্নে সাজিয়ে উপরে মোজারেলা গলিয়ে ওভেনে বেক করা হয়, ইতালীয় যুগের আসমারার একটি ক্লাসিক খাবার।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "key-sir",
@@ -3488,7 +3608,11 @@
    "kacha-morich"
   ],
   "description": "Key sir — beetroot gently stewed with onion, garlic and ginger, a sweet earthy red dish served with injera.",
-  "description_bn": "কে সির — বিটরুট পেঁয়াজ, রসুন ও আদা দিয়ে ধীরে রান্না করা, মিষ্টি মাটির স্বাদের লাল পদ, ইনজেরার সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "কে সির — বিটরুট পেঁয়াজ, রসুন ও আদা দিয়ে ধীরে রান্না করা, মিষ্টি মাটির স্বাদের লাল পদ, ইনজেরার সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "enkulal-tibs",
@@ -3594,7 +3718,11 @@
    "dhonepata"
   ],
   "description": "Enkulal tibs — eggs scrambled with tomato, onion and green chilli, a quick spiced Eritrean breakfast with injera or bread.",
-  "description_bn": "এনকুলাল টিবস — টমেটো, পেঁয়াজ ও কাঁচা মরিচ দিয়ে ডিম ভাজা, ইনজেরা বা রুটির সঙ্গে দ্রুত মসলাদার ইরিত্রিয়ান নাশতা।"
+  "description_bn": "এনকুলাল টিবস — টমেটো, পেঁয়াজ ও কাঁচা মরিচ দিয়ে ডিম ভাজা, ইনজেরা বা রুটির সঙ্গে দ্রুত মসলাদার ইরিত্রিয়ান নাশতা।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fatira-eritrea",
@@ -3698,7 +3826,11 @@
    "daruchini"
   ],
   "description": "Fatira — thin layered Eritrean pancake, crisp at the edges and soft inside, eaten with honey or sugar for breakfast.",
-  "description_bn": "ফাতিরা — পাতলা স্তরযুক্ত ইরিত্রিয়ান প্যানকেক, কিনারা মুচমুচে ও ভেতর নরম, মধু বা চিনি দিয়ে সকালের নাশতায় খাওয়া হয়।"
+  "description_bn": "ফাতিরা — পাতলা স্তরযুক্ত ইরিত্রিয়ান প্যানকেক, কিনারা মুচমুচে ও ভেতর নরম, মধু বা চিনি দিয়ে সকালের নাশতায় খাওয়া হয়।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "buna-eritrea",
@@ -3761,7 +3893,7 @@
    "kcal": 205,
    "protein": 0,
    "carbs": 53,
-   "fat": 0,
+   "fat": 0.1,
    "fiber_g": 1.1,
    "sugar_g": 26.6,
    "sodium_mg": 6,
@@ -3792,7 +3924,11 @@
   ],
   "optional": [],
   "description": "Buna — Eritrean coffee ceremony, beans roasted, ground and brewed in a jebena, served sweet with cardamom and cinnamon.",
-  "description_bn": "বুনা — ইরিত্রিয়ান কফি অনুষ্ঠান, দানা ভেজে গুঁড়ো করে জেবেনায় তৈরি করা হয়, এলাচ ও দারুচিনি দিয়ে মিষ্টি করে পরিবেশন করা হয়।"
+  "description_bn": "বুনা — ইরিত্রিয়ান কফি অনুষ্ঠান, দানা ভেজে গুঁড়ো করে জেবেনায় তৈরি করা হয়, এলাচ ও দারুচিনি দিয়ে মিষ্টি করে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dabo-eritrea",
@@ -3895,7 +4031,11 @@
    "sesame-seeds"
   ],
   "description": "Dabo — soft round Eritrean bread, baked golden and served warm to scoop up stews and wats.",
-  "description_bn": "দাবো — নরম গোল ইরিত্রিয়ান রুটি, সোনালি করে বেক করা, ঝোল ও ওয়াট তুলে খাওয়ার জন্য গরম পরিবেশন করা হয়।"
+  "description_bn": "দাবো — নরম গোল ইরিত্রিয়ান রুটি, সোনালি করে বেক করা, ঝোল ও ওয়াট তুলে খাওয়ার জন্য গরম পরিবেশন করা হয়।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yetsom-beyaynetu",
@@ -4010,7 +4150,11 @@
    "gajor"
   ],
   "description": "Yetsom beyaynetu — a fasting platter of lentils, chickpeas, cabbage, spinach and potato stews served together on injera.",
-  "description_bn": "ইয়েৎসোম বেয়ায়নেতু — ডাল, ছোলা, বাঁধাকপি, পালং শাক ও আলুর ঝোল একসঙ্গে ইনজেরার ওপর সাজানো উপবাসের থালা।"
+  "description_bn": "ইয়েৎসোম বেয়ায়নেতু — ডাল, ছোলা, বাঁধাকপি, পালং শাক ও আলুর ঝোল একসঙ্গে ইনজেরার ওপর সাজানো উপবাসের থালা।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "siga-tibs",
@@ -4120,7 +4264,11 @@
    "lemon"
   ],
   "description": "Siga tibs — cubes of beef quickly sauteed with onion, tomato and berbere, a fiery Eritrean stir-fry served with injera.",
-  "description_bn": "সিগা টিবস — গরুর মাংসের টুকরো পেঁয়াজ, টমেটো ও বেরবেরে দিয়ে দ্রুত ভাজা, ইনজেরার সঙ্গে পরিবেশন করা ঝাল ইরিত্রিয়ান পদ।"
+  "description_bn": "সিগা টিবস — গরুর মাংসের টুকরো পেঁয়াজ, টমেটো ও বেরবেরে দিয়ে দ্রুত ভাজা, ইনজেরার সঙ্গে পরিবেশন করা ঝাল ইরিত্রিয়ান পদ।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kik-alicha-eritrea",
@@ -4227,7 +4375,11 @@
    "tomato"
   ],
   "description": "Kik alicha — mild yellow split pea stew with onion, ginger and turmeric, a gentle golden dish served with injera.",
-  "description_bn": "কিক আলিচা — পেঁয়াজ, আদা ও হলুদ দিয়ে হালকা হলুদ ডালের ঝোল, ইনজেরার সঙ্গে পরিবেশন করা মৃদু সোনালি পদ।"
+  "description_bn": "কিক আলিচা — পেঁয়াজ, আদা ও হলুদ দিয়ে হালকা হলুদ ডালের ঝোল, ইনজেরার সঙ্গে পরিবেশন করা মৃদু সোনালি পদ।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gomen-wat",
@@ -4337,7 +4489,11 @@
    "kacha-morich"
   ],
   "description": "Gomen wat — collard greens stewed with onion, garlic and ginger in olive oil, finished with lemon, a classic Eritrean side.",
-  "description_bn": "গোমেন ওয়াট — কলার্ড শাক পেঁয়াজ, রসুন ও আদা দিয়ে জলপাই তেলে রান্না করা, লেবু দিয়ে শেষ করা, ইরিত্রিয়ার ক্লাসিক পদ।"
+  "description_bn": "গোমেন ওয়াট — কলার্ড শাক পেঁয়াজ, রসুন ও আদা দিয়ে জলপাই তেলে রান্না করা, লেবু দিয়ে শেষ করা, ইরিত্রিয়ার ক্লাসিক পদ।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "atakilt-wat-eritrea",
@@ -4450,7 +4606,11 @@
    "tomato"
   ],
   "description": "Atakilt wat — cabbage, potato and carrot gently simmered with ginger and turmeric, a mild golden stew served with injera.",
-  "description_bn": "আতাকিল্ট ওয়াট — বাঁধাকপি, আলু ও গাজর আদা ও হলুদ দিয়ে ধীরে রান্না করা হালকা সোনালি ঝোল, ইনজেরার সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "আতাকিল্ট ওয়াট — বাঁধাকপি, আলু ও গাজর আদা ও হলুদ দিয়ে ধীরে রান্না করা হালকা সোনালি ঝোল, ইনজেরার সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shai-eritrea",
@@ -4523,7 +4683,7 @@
    "kcal": 57,
    "protein": 1,
    "carbs": 14,
-   "fat": 0,
+   "fat": 4.8,
    "fiber_g": 2.3,
    "sugar_g": 14.0,
    "sodium_mg": 115,
@@ -4559,7 +4719,11 @@
    "milk"
   ],
   "description": "Eritrean spiced tea brewed with mint, cardamom and cinnamon, poured small and sweet after meals.",
-  "description_bn": "পুদিনা, এলাচ ও দারচিনি দিয়ে তৈরি ইরিত্রিয়ান মশলাদার চা, খাবারের পর ছোট কাপে মিষ্টি করে পরিবেশন করা হয়।"
+  "description_bn": "পুদিনা, এলাচ ও দারচিনি দিয়ে তৈরি ইরিত্রিয়ান মশলাদার চা, খাবারের পর ছোট কাপে মিষ্টি করে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "inguday-tibs",
@@ -4676,7 +4840,11 @@
    "lemon"
   ],
   "description": "Mushrooms sautéed tibs-style with onion, tomato and berbere, a meat-free take on the classic pan-fry.",
-  "description_bn": "মাশরুম পেঁয়াজ, টমেটো ও বেরবেরে দিয়ে তিবস ধাঁচে ভাজা হয়, ক্লাসিক প্যান-ফ্রাইয়ের মাংস ছাড়া সংস্করণ।"
+  "description_bn": "মাশরুম পেঁয়াজ, টমেটো ও বেরবেরে দিয়ে তিবস ধাঁচে ভাজা হয়, ক্লাসিক প্যান-ফ্রাইয়ের মাংস ছাড়া সংস্করণ।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "selata-eritrea",
@@ -4784,7 +4952,11 @@
    "capsicum"
   ],
   "description": "Bright Eritrean salad of tomato, onion and green chilli dressed with lemon and olive oil.",
-  "description_bn": "টমেটো, পেঁয়াজ ও কাঁচা মরিচের উজ্জ্বল ইরিত্রিয়ান সালাদ, লেবু ও জলপাই তেল দিয়ে সাজানো হয়।"
+  "description_bn": "টমেটো, পেঁয়াজ ও কাঁচা মরিচের উজ্জ্বল ইরিত্রিয়ান সালাদ, লেবু ও জলপাই তেল দিয়ে সাজানো হয়।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ayib-be-gomen",
@@ -4898,7 +5070,11 @@
    "kacha-morich"
   ],
   "description": "Fresh ayib cottage cheese folded into garlicky collard greens, a gentle counterpoint to fiery wats.",
-  "description_bn": "তাজা আয়িব ছানা রসুন দেওয়া কলার্ড শাকে মেশানো হয়, ঝাল ওয়াটের পাশে নরম স্বাদের পদ।"
+  "description_bn": "তাজা আয়িব ছানা রসুন দেওয়া কলার্ড শাকে মেশানো হয়, ঝাল ওয়াটের পাশে নরম স্বাদের পদ।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tsebhi-bamia",
@@ -5012,7 +5188,11 @@
    "lemon"
   ],
   "description": "Okra stewed in a spiced tomato sauce until tender, a classic tsebhi served with injera.",
-  "description_bn": "ঢেঁড়স মশলাদার টমেটো সসে নরম হওয়া পর্যন্ত সেদ্ধ করা হয়, ইনজেরার সঙ্গে পরিবেশন করা ক্লাসিক সেবহি।"
+  "description_bn": "ঢেঁড়স মশলাদার টমেটো সসে নরম হওয়া পর্যন্ত সেদ্ধ করা হয়, ইনজেরার সঙ্গে পরিবেশন করা ক্লাসিক সেবহি।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "besso",
@@ -5115,7 +5295,11 @@
    "pani"
   ],
   "description": "Roasted barley flour worked into a soft porridge with butter and milk, an old Eritrean highland food.",
-  "description_bn": "ভাজা বার্লির আটা মাখন ও দুধ দিয়ে নরম পোরিজ হিসেবে তৈরি করা হয়, ইরিত্রিয়ার পার্বত্য অঞ্চলের পুরনো খাবার।"
+  "description_bn": "ভাজা বার্লির আটা মাখন ও দুধ দিয়ে নরম পোরিজ হিসেবে তৈরি করা হয়, ইরিত্রিয়ার পার্বত্য অঞ্চলের পুরনো খাবার।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kolo",
@@ -5218,7 +5402,11 @@
    "sugar"
   ],
   "description": "Crunchy roasted barley mixed with chickpeas and groundnuts, the snack of Eritrean coffee ceremonies and journeys.",
-  "description_bn": "মুচমুচে ভাজা বার্লি ছোলা ও বাদামের সঙ্গে মেশানো হয়, ইরিত্রিয়ার কফি অনুষ্ঠান ও ভ্রমণের নাস্তা।"
+  "description_bn": "মুচমুচে ভাজা বার্লি ছোলা ও বাদামের সঙ্গে মেশানো হয়, ইরিত্রিয়ার কফি অনুষ্ঠান ও ভ্রমণের নাস্তা।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fasolia",
@@ -5332,7 +5520,11 @@
    "kacha-morich"
   ],
   "description": "Green beans stewed soft with tomato, onion and berbere, served as part of an Eritrean wat platter.",
-  "description_bn": "সবুজ শিম টমেটো, পেঁয়াজ ও বেরবেরে দিয়ে নরম করে সেদ্ধ করা হয়, ইরিত্রিয়ার ওয়াট প্ল্যাটারের অংশ হিসেবে পরিবেশন করা হয়।"
+  "description_bn": "সবুজ শিম টমেটো, পেঁয়াজ ও বেরবেরে দিয়ে নরম করে সেদ্ধ করা হয়, ইরিত্রিয়ার ওয়াট প্ল্যাটারের অংশ হিসেবে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kategna",
@@ -5437,7 +5629,11 @@
    "tomato"
   ],
   "description": "Torn injera folded through spiced butter and berbere with fresh ayib cheese, a beloved Eritrean breakfast.",
-  "description_bn": "ছেঁড়া ইনজেরা মশলাদার মাখন ও বেরবেরের সঙ্গে তাজা আয়িব পনির মিশিয়ে তৈরি, ইরিত্রিয়ার প্রিয় সকালের নাস্তা।"
+  "description_bn": "ছেঁড়া ইনজেরা মশলাদার মাখন ও বেরবেরের সঙ্গে তাজা আয়িব পনির মিশিয়ে তৈরি, ইরিত্রিয়ার প্রিয় সকালের নাস্তা।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "misir-wot",
@@ -5554,7 +5750,11 @@
    "holud"
   ],
   "description": "Red lentils simmered thick and spicy with berbere, onion and garlic, scooped up with injera.",
-  "description_bn": "লাল মসুর ডাল বেরবেরে, পেঁয়াজ ও রসুন দিয়ে ঘন ও ঝাল করে সেদ্ধ করা হয়, ইনজেরা দিয়ে তুলে খাওয়া হয়।"
+  "description_bn": "লাল মসুর ডাল বেরবেরে, পেঁয়াজ ও রসুন দিয়ে ঘন ও ঝাল করে সেদ্ধ করা হয়, ইনজেরা দিয়ে তুলে খাওয়া হয়।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shiro-fit-fit-eritrea",
@@ -5670,7 +5870,11 @@
    "dhonepata"
   ],
   "description": "Torn injera folded through spiced chickpea-flour stew — a filling Eritrean comfort dish.",
-  "description_bn": "মসলাদার ছোলার আটার ঝোলে মেশানো ছেঁড়া ইনজেরা — ইরিত্রিয়ার পেট-ভরা আরামের পদ।"
+  "description_bn": "মসলাদার ছোলার আটার ঝোলে মেশানো ছেঁড়া ইনজেরা — ইরিত্রিয়ার পেট-ভরা আরামের পদ।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kitcha-eritrea",
@@ -5776,7 +5980,11 @@
    "milk"
   ],
   "description": "Unleavened wheat flatbread, torn and mixed into fit-fit or eaten with stews in Eritrea.",
-  "description_bn": "খামির ছাড়া গমের রুটি, ফিট-ফিটে মিশিয়ে বা ঝোলের সঙ্গে খাওয়া হয় ইরিত্রিয়ায়।"
+  "description_bn": "খামির ছাড়া গমের রুটি, ফিট-ফিটে মিশিয়ে বা ঝোলের সঙ্গে খাওয়া হয় ইরিত্রিয়ায়।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "timtimo-eritrea",
@@ -5889,7 +6097,11 @@
    "injera"
   ],
   "description": "Slow-simmered red lentils in berbere spice, a rich vegetarian wat served with injera.",
-  "description_bn": "বেরবেরে মসলায় ধীরে সেদ্ধ লাল মসুর ডাল, ইনজেরার সঙ্গে পরিবেশিত নিরামিষ ওয়াত।"
+  "description_bn": "বেরবেরে মসলায় ধীরে সেদ্ধ লাল মসুর ডাল, ইনজেরার সঙ্গে পরিবেশিত নিরামিষ ওয়াত।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fata-eritrea",
@@ -6002,7 +6214,11 @@
    "dhonepata"
   ],
   "description": "Torn injera soaked in spicy berbere stew — a warming Eritrean breakfast, often with chicken.",
-  "description_bn": "মসলাদার বেরবেরে ঝোলে ভেজানো ছেঁড়া ইনজেরা — মুরগি দিয়ে উষ্ণ ইরিত্রীয় নাশতা।"
+  "description_bn": "মসলাদার বেরবেরে ঝোলে ভেজানো ছেঁড়া ইনজেরা — মুরগি দিয়ে উষ্ণ ইরিত্রীয় নাশতা।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tegabino-shiro",
@@ -6112,7 +6328,11 @@
    "dhonepata"
   ],
   "description": "A heavily spiced stew of chickpeas and fava beans, a vegan Eritrean favourite.",
-  "description_bn": "ছোলা ও ফাভা শিমের ভারী মসলাদার স্টু, নিরামিষ ইরিত্রিয়ানদের প্রিয় খাবার।"
+  "description_bn": "ছোলা ও ফাভা শিমের ভারী মসলাদার স্টু, নিরামিষ ইরিত্রিয়ানদের প্রিয় খাবার।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "suf-fit-fit",
@@ -6226,7 +6446,11 @@
    "dhonepata"
   ],
   "description": "Shredded injera soaked in a liquid made from sunflower seeds, a light breakfast.",
-  "description_bn": "সূর্যমুখী বীজের তরলে ভেজানো ছেঁড়া ইনজেরা, হালকা প্রাতঃরাশ।"
+  "description_bn": "সূর্যমুখী বীজের তরলে ভেজানো ছেঁড়া ইনজেরা, হালকা প্রাতঃরাশ।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "enkulal-fir-fir",
@@ -6334,7 +6558,11 @@
    "yogurt"
   ],
   "description": "Scrambled eggs with jalapeño, tomato, onion, clarified butter and berbere, served over injera.",
-  "description_bn": "জালাপেনো, টমেটো, পেঁয়াজ, ঘি ও বেরবেরে দিয়ে ভাজা ডিম, ইনজেরার উপর পরিবেশিত।"
+  "description_bn": "জালাপেনো, টমেটো, পেঁয়াজ, ঘি ও বেরবেরে দিয়ে ভাজা ডিম, ইনজেরার উপর পরিবেশিত।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "eritrean-berbere-pasta",
@@ -6445,7 +6673,11 @@
    "basil"
   ],
   "description": "Pasta in a spicy tomato sauce with berbere, Eritrea's Italian-influenced classic.",
-  "description_bn": "বেরবেরে মেশানো ঝাল টমেটো সসে পাস্তা, ইরিত্রিয়ার ইতালীয়-প্রভাবিত ক্লাসিক খাবার।"
+  "description_bn": "বেরবেরে মেশানো ঝাল টমেটো সসে পাস্তা, ইরিত্রিয়ার ইতালীয়-প্রভাবিত ক্লাসিক খাবার।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "injera",
@@ -6547,7 +6779,11 @@
    "moida"
   ],
   "description": "A spongy, slightly sour flatbread of fermented teff flour, the base of every Eritrean meal.",
-  "description_bn": "গাঁজানো তেফ ময়দার স্পঞ্জি, হালকা টক ফ্ল্যাটব্রেড, প্রতিটি ইরিত্রিয়ান খাবারের ভিত্তি।"
+  "description_bn": "গাঁজানো তেফ ময়দার স্পঞ্জি, হালকা টক ফ্ল্যাটব্রেড, প্রতিটি ইরিত্রিয়ান খাবারের ভিত্তি।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dabo-kolo",
@@ -6649,7 +6885,11 @@
    "sesame-seeds"
   ],
   "description": "Small crunchy pieces of fried dough served as a snack, lightly spiced.",
-  "description_bn": "ভাজা ময়দার ছোট মচমচে টুকরো, হালকা মসলাদার স্ন্যাকস।"
+  "description_bn": "ভাজা ময়দার ছোট মচমচে টুকরো, হালকা মসলাদার স্ন্যাকস।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "himbasha",
@@ -6757,7 +6997,11 @@
    "daruchini"
   ],
   "description": "A wheel-shaped lightly sweet bread flavoured with raisins and cardamom, baked for celebrations.",
-  "description_bn": "কিশমিশ ও এলাচের স্বাদে হালকা মিষ্টি চাকার মতো রুটি, উৎসবে বেক করা হয়।"
+  "description_bn": "কিশমিশ ও এলাচের স্বাদে হালকা মিষ্টি চাকার মতো রুটি, উৎসবে বেক করা হয়।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "injera-fir-fir",
@@ -6867,7 +7111,11 @@
    "dhonepata"
   ],
   "description": "Torn injera mixed with berbere, clarified butter and onion, a hearty breakfast.",
-  "description_bn": "ছেঁড়া ইনজেরা বেরবেরে, ঘি ও পেঁয়াজে মেশানো, ভারী প্রাতঃরাশ।"
+  "description_bn": "ছেঁড়া ইনজেরা বেরবেরে, ঘি ও পেঁয়াজে মেশানো, ভারী প্রাতঃরাশ।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shahan-ful",
@@ -6975,7 +7223,11 @@
    "dhonepata"
   ],
   "description": "Sautéed and mashed fava beans with onion, tomato, jalapeño, cumin, yogurt and olive oil.",
-  "description_bn": "পেঁয়াজ, টমেটো, জালাপেনো, জিরা, দই ও জলপাই তেলে ভাজা ও মাখানো ফাভা শিম।"
+  "description_bn": "পেঁয়াজ, টমেটো, জালাপেনো, জিরা, দই ও জলপাই তেলে ভাজা ও মাখানো ফাভা শিম।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tsebhi-asah",
@@ -7003,16 +7255,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "তেলাপিয়া মাছ - 500 g",
-   "টমেটো - 300 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "বেরবেরে - ১ চা চামচ (5 g)",
-   "আদা - ২ চা চামচ (10 g)",
-   "লেবুর রস - ২ টেবিল চামচ (30 ml) (ঐচ্ছিক)",
+   "তেলাপিয়া মাছ - 500 গ্রাম",
+   "টমেটো - 300 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "বেরবেরে - ১ চা চামচ (5 গ্রাম)",
+   "আদা - ২ চা চামচ (10 গ্রাম)",
+   "লেবুর রস - ২ টেবিল চামচ (30 মিলি) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Clean the fish for Tsebhi Asah first: rinse the Tilapia Fish pieces under cold water and pat dry with a clean cloth. Cut into even pieces about 4 cm across and sprinkle with a little salt and lemon juice. Dry fish browns and cooks far better than wet fish.",
@@ -7033,7 +7285,7 @@
    "পেঁয়াজ খোসা ছাড়িয়ে কুচি করুন, রসুন কুচি করুন, টমেটো ছোট টুকরো করুন৤ কুচানো ভেষজ ও মসলা চুলার পাশে রাখুন, যাতে ঠিক সময়ে দিতে পারেন৤",
    "চওড়া পাত্রে মাঝারি আঁচে ৩ টেবিল চামচ তেল ১ মিনিট গরম করুন৤ পেঁয়াজ দিয়ে ৫ থেকে ৬ মিনিট নেড়ে ভাজুন, যতক্ষণ না নরম ও হালকা সোনালি হয়৤ গাঢ় বাদামি হতে দেবেন না, নইলে তরকারি তেতো হবে৤",
    "রসুন ও গুঁড়া মসলা দিয়ে ১ মিনিট সুগন্ধ না আসা পর্যন্ত ভাজুন, তারপর টমেটো দিয়ে ৪ মিনিট রান্না করুন যতক্ষণ না নরম ও গলে যায়৤ মাছ দেওয়ার আগে ভিত্তিটা ঘন লাল সসের মতো দেখাতে হবে৤",
-   "প্রায় ২০০ ml গরম পানি ঢেলে মাঝারি আঁচে মৃদু ফুটতে দিন৤ এখনই ঝোল চেখে লবণ ঠিক করুন: মাছ দেওয়ার পর বেশি নাড়লে মাছ ভেঙে যাবে৤",
+   "প্রায় ২০০ মিলি গরম পানি ঢেলে মাঝারি আঁচে মৃদু ফুটতে দিন৤ এখনই ঝোল চেখে লবণ ঠিক করুন: মাছ দেওয়ার পর বেশি নাড়লে মাছ ভেঙে যাবে৤",
    "তেলাপিয়া মাছ-এর টুকরোগুলো সাবধানে ফুটন্ত ঝোলে এক স্তরে বসান, ওপরে সামান্য ঝোল তুলে দিন৤ টুকরো একটার ওপর একটা রাখবেন না, নইলে সমানভাবে রান্না হবে না৤ কাঁচা মাছ ধরার পর হাত ধুয়ে নিন৤",
    "ঢাকনা দিয়ে কম আঁচে ১২ থেকে ১৫ মিনিট না নেড়ে রান্না করুন৤ কাঁটাচামচে সহজে খুলে গেলে ও ভেতর পর্যন্ত অস্বচ্ছ দেখালে মাছ তৈরি৤ বেশি রান্না করলে মাছ শুকনো ও শক্ত হয়ে যায়, তাই সময় খেয়াল রাখুন৤",
    "ঐচ্ছিক উপকরণ, যেমন ঝিনুক বা অতিরিক্ত ভেষজ, শেষ ৫ মিনিটে দেবেন৤ ঝিনুকের খোসা খুলে গেলেই তৈরি; রান্নার পরও যেগুলো বন্ধ থাকে সেগুলো ফেলে দিন৤",
@@ -7084,7 +7336,11 @@
    "lebur-rosh"
   ],
   "description": "Red Sea fish poached in a rich, deeply spiced tomato and berbere sauce — the coastal Eritrean stew.",
-  "description_bn": "ঘন মশলাদার টমেটো ও বেরবেরের ঝোলে সেদ্ধ লোহিত সাগরের মাছ — উপকূলীয় ইরিত্রিয়ার তরকারি।"
+  "description_bn": "ঘন মশলাদার টমেটো ও বেরবেরের ঝোলে সেদ্ধ লোহিত সাগরের মাছ — উপকূলীয় ইরিত্রিয়ার তরকারি।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hamli",
@@ -7113,17 +7369,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ডাঁটা শাক - 300 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 300 g",
-   "আদা - ২ চা চামচ (10 g)",
-   "কাঁচা মরিচ - ২ চা চামচ (10 g)",
+   "ডাঁটা শাক - 300 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 300 গ্রাম",
+   "আদা - ২ চা চামচ (10 গ্রাম)",
+   "কাঁচা মরিচ - ২ চা চামচ (10 গ্রাম)",
    "জলপাই তেল - ৩ টেবিল চামচ",
-   "কলার্ড শাক - 300 g",
-   "বেরবেরে - ১ চা চামচ (5 g) (ঐচ্ছিক)",
+   "কলার্ড শাক - 300 গ্রাম",
+   "বেরবেরে - ১ চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash the leaves for Hamli very well: fill a large bowl with cold water, swish the leaves through it, lift them out, and repeat with fresh water until no grit remains at the bottom. Sandy greens ruin the whole dish.",
@@ -7197,7 +7453,11 @@
    "berbere"
   ],
   "description": "Sautéed leafy greens with garlic, onion, ginger and tomato — the classic vegetable side of an Eritrean injera meal.",
-  "description_bn": "রসুন, পেঁয়াজ, আদা ও টমেটো দিয়ে ভাজা পাতাযুক্ত শাক — ইরিত্রিয়ান ইনজেরা খাবারের ক্লাসিক সবজির পদ।"
+  "description_bn": "রসুন, পেঁয়াজ, আদা ও টমেটো দিয়ে ভাজা পাতাযুক্ত শাক — ইরিত্রিয়ান ইনজেরা খাবারের ক্লাসিক সবজির পদ।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tihlo",
@@ -7227,18 +7487,18 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
-   "গরুর মাংস - 500 g",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 300 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "বেরবেরে - ১ চা চামচ (5 g)",
-   "যবের আটা - 200 g",
-   "আদা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "কাঁচা মরিচ - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "ময়দা - 300 গ্রাম",
+   "গরুর মাংস - 500 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 300 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "বেরবেরে - ১ চা চামচ (5 গ্রাম)",
+   "যবের আটা - 200 গ্রাম",
+   "আদা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "কাঁচা মরিচ - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Sift the flour for Tihlo into a large bowl and add the salt and yeast or raising agent. Mix with your hand so the dry ingredients are evenly spread before any liquid goes in.",
@@ -7263,7 +7523,7 @@
    "ফুলে ওঠা ডো আলতো করে চেপে সমান ভাগে ভাগ করুন৤ ময়দা ছিটানো জায়গায় প্রতিটি ভাগ বেলে বা চাপ দিয়ে চ্যাপ্টা করুন; পুর ভরলে কিনারা মাঝখানের চেয়ে সামান্য পাতলা রাখুন৤",
    "প্রতিটি টুকরোর মাঝখানে এক চামচ পুর দিয়ে ডো ভাঁজ করে কিনারা শক্ত করে চেপে বন্ধ করুন৤ চাইলে কাঁটাচামচে চেপে সুন্দর কিনারা করুন৤ ফাঁক থাকলে চুলা বা তাওয়ায় পুর বেরিয়ে যাবে৤",
    "টুকরোগুলো তেল মাখানো ট্রে বা গরম তাওয়ায় ফাঁক রেখে সাজান, কারণ ফুলে উঠবে৤ সোনালি রঙের জন্য ওপরে হালকা করে ডিম, দুধ বা তেল ব্রাশ করুন৤",
-   "আগে থেকে ১৮০°C-এ গরম করা ওভেনে ২০ থেকে ২৫ মিনিট বেক করুন, অথবা মাঝারি আঁচে প্রতি পাশে ৩ থেকে ৪ মিনিট ভাজুন, যতক্ষণ না সোনালি ও ফুলে ওঠে৤ তলায় টোকা দিলে ফাঁপা শব্দ হওয়া উচিত৤",
+   "আগে থেকে ১৮০°সে-এ গরম করা ওভেনে ২০ থেকে ২৫ মিনিট বেক করুন, অথবা মাঝারি আঁচে প্রতি পাশে ৩ থেকে ৪ মিনিট ভাজুন, যতক্ষণ না সোনালি ও ফুলে ওঠে৤ তলায় টোকা দিলে ফাঁপা শব্দ হওয়া উচিত৤",
    "তারের র‍্যাক বা পরিষ্কার কাপড়ে তুলে পরিবেশনের আগে ৫ মিনিট রাখুন৤ এতে ভেতর নরম ও বাইরে মুচমুচে থাকে, নেতিয়ে যায় না৤",
    "তিহলো গরম গরম পরিবেশন করুন, ভাপ বের হতে ছিঁড়ে দিন৤ স্যুপ, তরকারি বা সাধারণ সালাদের সঙ্গে ভালো যায়; ঢাকনাযুক্ত পাত্রে ১ দিন রাখা যায়, খাওয়ার আগে সামান্য গরম করুন৤",
    "নিরাপত্তা: ওভেন ও গরম তাওয়া দ্রুত পোড়ায়, তাই ওভেন গ্লাভস ব্যবহার করুন, কাপড় আগুন থেকে দূরে রাখুন, আর ভেজা ট্রে গরম তেলে দেবেন না৤"
@@ -7312,7 +7572,11 @@
    "kacha-morich"
   ],
   "description": "Unfilled barley dumpling balls dipped in a spicy meat stew — a traditional Eritrean highland dish.",
-  "description_bn": "মশলাদার মাংসের ঝোলে ডুবিয়ে খাওয়া যবের আটার ডাম্পলিং বল — ইরিত্রিয়ার পার্বত্য অঞ্চলের ঐতিহ্যবাহী পদ।"
+  "description_bn": "মশলাদার মাংসের ঝোলে ডুবিয়ে খাওয়া যবের আটার ডাম্পলিং বল — ইরিত্রিয়ার পার্বত্য অঞ্চলের ঐতিহ্যবাহী পদ।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tsebhi-shiro",
@@ -7341,17 +7605,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ছোলা - 200 g",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 300 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "বেরবেরে - ১ চা চামচ (5 g)",
-   "আদা - ২ চা চামচ (10 g)",
-   "ছাতু - 200 g",
-   "টমেটো পেস্ট - ১ টেবিল চামচ (15 g) (ঐচ্ছিক)",
+   "ছোলা - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 300 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "বেরবেরে - ১ চা চামচ (5 গ্রাম)",
+   "আদা - ২ চা চামচ (10 গ্রাম)",
+   "ছাতু - 200 গ্রাম",
+   "টমেটো পেস্ট - ১ টেবিল চামচ (15 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash and prepare all the ingredients for Tsebhi Shiro first. Peel and finely chop the onion, mince the garlic, and chop the tomato. Cut the Chhola into even pieces about 4 cm across and pat them dry. Keeping everything ready before you light the stove makes the cooking calm and even.",
@@ -7373,7 +7637,7 @@
    "রসুন ও গুঁড়া মসলা দিয়ে মাঝারি আঁচে ১ মিনিট ভাজুন, যতক্ষণ না সুগন্ধ ছড়ায়৤ মসলা তেলে ফুটে উঠবে ও উষ্ণ গন্ধ আসবে৤ রসুন গাঢ় বাদামি হতে শুরু করলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন, নইলে তেতো লাগবে৤",
    "কাটা টমেটো দিয়ে মাঝারি আঁচে ৪ থেকে ৫ মিনিট নেড়ে রান্না করুন, যতক্ষণ না নরম হয় ও পাত্রের কিনারায় তেল আলাদা হতে শুরু করে৤ টমেটো টুকরো না থেকে ঘন নরম সসে পরিণত হওয়া উচিত৤",
    "ছোলা-এর টুকরোগুলো ও লবণ দিয়ে ভালোভাবে নাড়ুন, যাতে প্রতিটি টুকরোয় মসলা লাগে৤ মাঝারি-বেশি আঁচে ৫ মিনিট রান্না করুন, টুকরোগুলো উল্টেপাল্টে, যতক্ষণ না বাইরের রং সবদিকে বদলায়৤ কাঁচা মাংস ধরার পর হাত ভালোভাবে ধুয়ে নিন৤",
-   "প্রায় ২৫০ ml গরম পানি ঢেলে নাড়ুন, পাত্রের তলা ঘষে বাদামি অংশগুলো তুলে নিন৤ এই অংশগুলোতেই অনেক স্বাদ থাকে, তাই তলায় লেগে থাকতে দেবেন না৤",
+   "প্রায় ২৫০ মিলি গরম পানি ঢেলে নাড়ুন, পাত্রের তলা ঘষে বাদামি অংশগুলো তুলে নিন৤ এই অংশগুলোতেই অনেক স্বাদ থাকে, তাই তলায় লেগে থাকতে দেবেন না৤",
    "পাত্র ফুটতে শুরু করলে আঁচ কমিয়ে ঢাকনা দিয়ে ঢেকে ২৫ থেকে ৩০ মিনিট মৃদু আঁচে রান্না করুন৤ মাঝখানে একবার দেখে আলতো করে নাড়ুন, বেশি শুকনো মনে হলে সামান্য গরম পানি দিন৤ ছুরি দিয়ে খোঁচালে ছোলা নরম হওয়া উচিত৤",
    "এখন ঐচ্ছিক উপকরণগুলো, যেমন তাজা ভেষজ বা অতিরিক্ত সবজি, দিয়ে নাড়ুন৤ আরও ৫ মিনিট রান্না করুন, যাতে নরম হয় কিন্তু রং ঠিক থাকে৤ লবণ চেখে ঠিক করুন; একবারে বেশি না দিয়ে অল্প অল্প করে দেওয়াই নিরাপদ৤",
    "ঝোল পরীক্ষা করুন: চামচের পেছনে লেগে থাকা উচিত৤ বেশি পাতলা হলে ঢাকনা ছাড়া মাঝারি আঁচে ৩ থেকে ৫ মিনিট রান্না করুন; বেশি ঘন হলে ২ থেকে ৩ টেবিল চামচ গরম পানি দিন৤ পানসে ঝোল পরিবেশন করা সাধারণ ভুল, তাই এই পরীক্ষা এড়িয়ে যাবেন না৤",
@@ -7424,7 +7688,11 @@
    "tomato-paste"
   ],
   "description": "Silky stew of ground chickpea flour simmered with onion, tomato and berbere — a fasting-day staple served over injera.",
-  "description_bn": "পেঁয়াজ, টমেটো ও বেরবেরে দিয়ে সেদ্ধ ভাজা ছোলার আটার মসৃণ তরকারি — উপবাসের দিনের প্রধান খাবার, ইনজেরার উপর পরিবেশিত।"
+  "description_bn": "পেঁয়াজ, টমেটো ও বেরবেরে দিয়ে সেদ্ধ ভাজা ছোলার আটার মসৃণ তরকারি — উপবাসের দিনের প্রধান খাবার, ইনজেরার উপর পরিবেশিত।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gaat-eritrea",
@@ -7531,7 +7799,11 @@
    "ghee"
   ],
   "description": "Stiff barley porridge with a well of melted butter and berbere in the middle, yogurt around the sides.",
-  "description_bn": "শক্ত বার্লি পোরিজ, মাঝে গলানো মাখন ও বেরবেরের গর্ত, পাশে দই।"
+  "description_bn": "শক্ত বার্লি পোরিজ, মাঝে গলানো মাখন ও বেরবেরের গর্ত, পাশে দই।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kitcha-fit-fit",
@@ -7640,7 +7912,11 @@
    "roshun"
   ],
   "description": "Shredded flatbread tossed in spiced butter and berbere, served for breakfast with yogurt.",
-  "description_bn": "মসলাযুক্ত মাখন ও বেরবেরেতে মাখানো ছেঁড়া ফ্ল্যাটব্রেড, দই দিয়ে নাস্তায় পরিবেশন।"
+  "description_bn": "মসলাযুক্ত মাখন ও বেরবেরেতে মাখানো ছেঁড়া ফ্ল্যাটব্রেড, দই দিয়ে নাস্তায় পরিবেশন।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "qulwa",
@@ -7745,7 +8021,11 @@
    "kacha-morich"
   ],
   "description": "Sautéed meat with onion and berbere, served sizzling with its sauce.",
-  "description_bn": "বেরবেরে ও পেঁয়াজ দিয়ে ভাজা মাংস, সসসহ গরম পরিবেশন।"
+  "description_bn": "বেরবেরে ও পেঁয়াজ দিয়ে ভাজা মাংস, সসসহ গরম পরিবেশন।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "alicha",
@@ -7852,7 +8132,11 @@
    "cabbage"
   ],
   "description": "Mild vegetable stew with potato, green beans and carrots, coloured with turmeric and made without berbere.",
-  "description_bn": "আলু, বরবটি ও গাজরের হালকা তরকারি, হলুদে রঙ করা, বেরবেরে ছাড়া রান্না।"
+  "description_bn": "আলু, বরবটি ও গাজরের হালকা তরকারি, হলুদে রঙ করা, বেরবেরে ছাড়া রান্না।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hilbet",
@@ -7959,7 +8243,11 @@
    "roshun"
   ],
   "description": "Whipped paste of fenugreek, lentil and fava beans, served creamy beside tomato sauce and injera.",
-  "description_bn": "মেথি, মসুর ও ফাভা ডাল ফেটিয়ে তৈরি ক্রিমি পেস্ট, টমেটো সস ও ইনজেরার সঙ্গে পরিবেশন।"
+  "description_bn": "মেথি, মসুর ও ফাভা ডাল ফেটিয়ে তৈরি ক্রিমি পেস্ট, টমেটো সস ও ইনজেরার সঙ্গে পরিবেশন।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tsebhi-derho",
@@ -8067,7 +8355,11 @@
    "ada"
   ],
   "description": "Spicy chicken stew with berbere, served on injera with a boiled egg.",
-  "description_bn": "বেরবেরে মশলা দিয়ে ঝাল মুরগির তরকারি, ইনজেরার উপর সেদ্ধ ডিমসহ পরিবেশন করা হয়।"
+  "description_bn": "বেরবেরে মশলা দিয়ে ঝাল মুরগির তরকারি, ইনজেরার উপর সেদ্ধ ডিমসহ পরিবেশন করা হয়।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tsebhi-birsen",
@@ -8127,14 +8419,14 @@
    "পেঁয়াজ খোসা ছাড়িয়ে কুচি করুন, টমেটো কাটুন, বাকি সবজি সমান টুকরা করুন৤ টুকরা সমান হলে কোনোটি বেশি সেদ্ধ হবে না, কোনোটি কাঁচা থাকবে না৤",
    "বড় ভারী হাঁড়িতে মাঝারি আঁচে ৩ টেবিল চামচ রান্নার তেল প্রায় ২ মিনিট গরম করুন, যতক্ষণ না তেল চকচক করে৤ গরম তেল ছিটতে পারে, তাই একটু দূরে দাঁড়ান ও হাতল ভেতরের দিকে রাখুন৤",
    "কাটা পেঁয়াজ দিয়ে ৫-৬ মিনিট ঘন ঘন নেড়ে ভাজুন, যতক্ষণ না নরম ও সোনালি হয়৤ এই ধীরে ভাজা পুরো তরকারির মিষ্টি ভিত্তি তৈরি করে, তাই তাড়াহুড়ো করবেন না৤",
-   "মসলাদার উপকরণ ও মসলা (বেরবেরে and রসুন) দিয়ে ১-২ মিনিট ভাজুন, যতক্ষণ না রান্নাঘরে উষ্ণ সুগন্ধ ছড়ায় ও মসলা এক ধাপ গাঢ় হয়৤ মসলা দ্রুত পোড়ে, তাই নাড়তে থাকুন, ধোঁয়া উঠলে আঁচ কমান৤",
+   "মসলাদার উপকরণ ও মসলা (বেরবেরে ও রসুন) দিয়ে ১-২ মিনিট ভাজুন, যতক্ষণ না রান্নাঘরে উষ্ণ সুগন্ধ ছড়ায় ও মসলা এক ধাপ গাঢ় হয়৤ মসলা দ্রুত পোড়ে, তাই নাড়তে থাকুন, ধোঁয়া উঠলে আঁচ কমান৤",
    "কাটা টমেটো দিয়ে ৪-৫ মিনিট রান্না করুন, চামচ দিয়ে চেপে নরম করে ঘন সসে মিশিয়ে নিন৤ কিনারা দিয়ে তেল আলাদা হতে শুরু করলে বুঝবেন ভিত্তি তৈরি৤",
    "২০০ গ্রাম মসুর ডাল দিয়ে ৩-৪ মিনিট নাড়ুন, যাতে প্রতিটি টুকরা সসে মাখা হয় ও বাইরেটা হালকা সিল হয়৤ কাঁচা মাংস বা মাছ ধরার পর হাত ভালো করে ধুয়ে নিন, একই চামচ না ধুয়ে কাঁচা ও রান্না খাবারে ব্যবহার করবেন না৤",
    "৫০০ মিলি পানি ঢেলে তলা থেকে নেড়ে নিন, যাতে কিছু লেগে না যায়৤ বেশি আঁচে হালকা ফুটতে দিন, বুদবুদ উঠলেই আঁচ কমিয়ে দিন৤",
    "বাকি সবজি দিয়ে ঢাকনা একটু ফাঁকা রেখে ৩০-৪০ মিনিট অল্প আঁচে রান্না করুন, প্রতি ১০ মিনিটে নাড়ুন৤ চামচ দিয়ে চাপলে ২০০ গ্রাম মসুর ডাল পুরোপুরি নরম হওয়া উচিত৤",
    "সস চেখে দেখুন, স্বাদ ভারসাম্যপূর্ণ না হওয়া পর্যন্ত এক চিমটি করে লবণ দিন৤ সস পাতলা হলে ঢাকনা খুলে আরও ৫ মিনিট রান্না করুন; ঘন হলে একটু গরম পানি মেশান৤",
    "আঁচ বন্ধ করে ঢাকনা দিয়ে ৫ মিনিট রেখে দিন৤ এই অল্প বিশ্রামে স্বাদ মিশে যায় ও সস একটু ঘন হয়৤",
-   "গরম Tsebhi Birsen (Lentil Wat) বাটিতে তুলে ইনজেরা সহ সঙ্গে সঙ্গে পরিবেশন করুন৤ রুটি বা ভাত দিয়ে সস তুলে খান — এটাই সবচেয়ে মজার অংশ৤"
+   "গরম Tsebhi Birsen (ডাল Wat) বাটিতে তুলে ইনজেরা সহ সঙ্গে সঙ্গে পরিবেশন করুন৤ রুটি বা ভাত দিয়ে সস তুলে খান — এটাই সবচেয়ে মজার অংশ৤"
   ],
   "photos": [],
   "video_url": "",
@@ -8179,7 +8471,11 @@
    "niter-kibbeh"
   ],
   "description": "Eritrea's spicy lentil wat — a fasting-day classic eaten with injera.",
-  "description_bn": "ইরিত্রিয়ার ঝাল ডালের ওয়াট — উপোসের দিনের আসল খাবার, ইনজেরার সাথে খাওয়া হয়।"
+  "description_bn": "ইরিত্রিয়ার ঝাল ডালের ওয়াট — উপোসের দিনের আসল খাবার, ইনজেরার সাথে খাওয়া হয়।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zigni",
@@ -8239,7 +8535,7 @@
    "পেঁয়াজ খোসা ছাড়িয়ে কুচি করুন, টমেটো কাটুন, বাকি সবজি সমান টুকরা করুন৤ টুকরা সমান হলে কোনোটি বেশি সেদ্ধ হবে না, কোনোটি কাঁচা থাকবে না৤",
    "বড় ভারী হাঁড়িতে মাঝারি আঁচে ৩ টেবিল চামচ রান্নার তেল প্রায় ২ মিনিট গরম করুন, যতক্ষণ না তেল চকচক করে৤ গরম তেল ছিটতে পারে, তাই একটু দূরে দাঁড়ান ও হাতল ভেতরের দিকে রাখুন৤",
    "কাটা পেঁয়াজ দিয়ে ৫-৬ মিনিট ঘন ঘন নেড়ে ভাজুন, যতক্ষণ না নরম ও সোনালি হয়৤ এই ধীরে ভাজা পুরো তরকারির মিষ্টি ভিত্তি তৈরি করে, তাই তাড়াহুড়ো করবেন না৤",
-   "মসলাদার উপকরণ ও মসলা (বেরবেরে and রসুন) দিয়ে ১-২ মিনিট ভাজুন, যতক্ষণ না রান্নাঘরে উষ্ণ সুগন্ধ ছড়ায় ও মসলা এক ধাপ গাঢ় হয়৤ মসলা দ্রুত পোড়ে, তাই নাড়তে থাকুন, ধোঁয়া উঠলে আঁচ কমান৤",
+   "মসলাদার উপকরণ ও মসলা (বেরবেরে ও রসুন) দিয়ে ১-২ মিনিট ভাজুন, যতক্ষণ না রান্নাঘরে উষ্ণ সুগন্ধ ছড়ায় ও মসলা এক ধাপ গাঢ় হয়৤ মসলা দ্রুত পোড়ে, তাই নাড়তে থাকুন, ধোঁয়া উঠলে আঁচ কমান৤",
    "কাটা টমেটো দিয়ে ৪-৫ মিনিট রান্না করুন, চামচ দিয়ে চেপে নরম করে ঘন সসে মিশিয়ে নিন৤ কিনারা দিয়ে তেল আলাদা হতে শুরু করলে বুঝবেন ভিত্তি তৈরি৤",
    "৫০০ গ্রাম গরুর মাংস দিয়ে ৩-৪ মিনিট নাড়ুন, যাতে প্রতিটি টুকরা সসে মাখা হয় ও বাইরেটা হালকা সিল হয়৤ কাঁচা মাংস বা মাছ ধরার পর হাত ভালো করে ধুয়ে নিন, একই চামচ না ধুয়ে কাঁচা ও রান্না খাবারে ব্যবহার করবেন না৤",
    "৪০০ মিলি পানি ঢেলে তলা থেকে নেড়ে নিন, যাতে কিছু লেগে না যায়৤ বেশি আঁচে হালকা ফুটতে দিন, বুদবুদ উঠলেই আঁচ কমিয়ে দিন৤",
@@ -8291,7 +8587,11 @@
    "lemon"
   ],
   "description": "Eritrea's fiery beef stew with berbere, scooped up with injera.",
-  "description_bn": "ইরিত্রিয়ার ঝাল গরুর মাংসের স্টু বেরবেরে দিয়ে, ইনজেরা দিয়ে তুলে খাওয়া হয়।"
+  "description_bn": "ইরিত্রিয়ার ঝাল গরুর মাংসের স্টু বেরবেরে দিয়ে, ইনজেরা দিয়ে তুলে খাওয়া হয়।",
+  "cuisines": [
+   "Eritrea"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tsebhi-hamli-eritrea",
@@ -8351,7 +8651,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 821.5,
    "protein": 59.0,
@@ -8394,7 +8694,10 @@
   "description": "Tsebhi Hamli — Eritrean collard greens stewed with beef and berbere.",
   "description_bn": "সেবহি হামলি — গরুর মাংস ও বেরবেরে দিয়ে রান্না ইরিত্রিয়ার শাকের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "tsebhi-dinich-eritrea",
@@ -8454,7 +8757,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 892.8,
    "protein": 58.7,
@@ -8497,7 +8800,10 @@
   "description": "Tsebhi Dinich — Eritrean potato stew with beef and berbere.",
   "description_bn": "সেবহি দিনিচ — গরুর মাংস ও বেরবেরে দিয়ে রান্না ইরিত্রিয়ার আলুর ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "zigni-be-doro-eritrea",
@@ -8557,7 +8863,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 889.5,
    "protein": 72.8,
@@ -8600,7 +8906,10 @@
   "description": "Zigni be Doro — Eritrean spicy chicken stew with berbere and clarified butter.",
   "description_bn": "জিগনি বে দোরো — বেরবেরে ও ঘি দিয়ে রান্না ইরিত্রিয়ার ঝাল মুরগির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "alicha-be-siga-eritrea",
@@ -8660,7 +8969,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1051.6,
    "protein": 62.3,
@@ -8703,7 +9012,10 @@
   "description": "Alicha be Siga — Eritrean mild beef stew with turmeric, ginger and cumin.",
   "description_bn": "আলিচা বে সিগা — হলুদ, আদা ও জিরা দিয়ে রান্না ইরিত্রিয়ার হালকা গরুর ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "shiro-be-doro-eritrea",
@@ -8741,17 +9053,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Besan (Chickpea Flour), Chicken, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
-   "Add Besan (Chickpea Flour), Chicken and Tomato and stir to mix everything together.",
+   "Add Chickpea Flour, Chicken and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Injera and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেসন (ছোলার আটা), মুরগি, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বেসন (ছোলার আটা), মুরগি ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -8763,7 +9075,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1290.0,
    "protein": 106.4,
@@ -8806,7 +9118,10 @@
   "description": "Shiro be Doro — Eritrean chickpea-flour stew with chicken and berbere.",
   "description_bn": "শিরো বে দোরো — মুরগি ও বেরবেরে দিয়ে রান্না ইরিত্রিয়ার ছোলার বেসনের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "fata-be-doro-eritrea",
@@ -8844,7 +9159,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Injera, Chicken, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Ghee in a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
    "Add Injera, Chicken and Tomato and stir to mix everything together.",
@@ -8854,7 +9169,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ইনজেরা, মুরগি, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ঘি গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ইনজেরা, মুরগি ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -8866,7 +9181,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 889.5,
    "protein": 72.8,
@@ -8909,7 +9224,10 @@
   "description": "Fata be Doro — Eritrean torn injera soaked in spicy chicken stew.",
   "description_bn": "ফাতা বে দোরো — ঝাল মুরগির ঝোলে ভেজানো ইরিত্রিয়ার ছেঁড়া ইনজেরা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "kitcha-be-doro-eritrea",
@@ -8947,17 +9265,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Chicken, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Ghee in a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
-   "Add Moida (Refined Flour), Chicken and Tomato and stir to mix everything together.",
+   "Add Refined Flour, Chicken and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Ghee and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, মুরগি, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ঘি গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, মুরগি ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -8969,7 +9287,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1347.5,
    "protein": 86.6,
@@ -9012,7 +9330,10 @@
   "description": "Kitcha be Doro — Eritrean flatbread torn into spicy chicken stew.",
   "description_bn": "কিচা বে দোরো — ঝাল মুরগির ঝোলে ভেজানো ইরিত্রিয়ার ছেঁড়া রুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "enkulal-be-shiro-eritrea",
@@ -9050,17 +9371,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Egg, Besan (Chickpea Flour), Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
-   "Add Egg, Besan (Chickpea Flour) and Tomato and stir to mix everything together.",
+   "Add Egg, Chickpea Flour and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Injera and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ডিম, বেসন (ছোলার আটা), পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ডিম, বেসন (ছোলার আটা) ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9072,7 +9393,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1102.8,
    "protein": 57.1,
@@ -9115,7 +9436,10 @@
   "description": "Enkulal be Shiro — Eritrean eggs cooked in a chickpea-flour stew.",
   "description_bn": "এনকুলাল বে শিরো — ছোলার বেসনের ঝোলে রান্না ইরিত্রিয়ার ডিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "sambusa-be-doro-eritrea",
@@ -9153,21 +9477,21 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Chicken and Onion — cut them into even pieces so they cook at the same speed.",
-   "Heat Canola Oil in a large pot over medium heat.",
+   "Wash and prepare Chicken and Onion — cut them into even pieces so they cook at the same speed.",
+   "Heat Canola Oil in a pan over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Berbere and Cumin and stir until fragrant.",
-   "Add Moida (Refined Flour) and Chicken and stir to mix everything together.",
-   "Cover and cook on low heat until everything is tender and cooked through.",
+   "Add Refined Flour and Chicken in a single layer and fry until golden on one side.",
+   "Turn them over and fry the other side until golden and cooked through.",
    "Stir in Lemon and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, মুরগি ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
-   "বড় হাঁড়িতে মাঝারি আঁচে ক্যানোলা তেল গরম করুন।",
+   "মুরগি ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কড়াইয়ে মাঝারি আঁচে ক্যানোলা তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে ও জিরা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
-   "ময়দা ও মুরগি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
-   "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
+   "ময়দা ও মুরগি এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
+   "উল্টে অন্য দিকটাও সোনালি ও ভালোভাবে ভাজা হওয়া পর্যন্ত ভাজুন।",
    "শেষের দিকে লেবু ও ধনেপাতা মিশিয়ে নিন, যাতে তাজা থাকে।",
    "শেষে হালকা করে একবার নেড়ে নিন।",
    "গরম গরম পরিবেশন করুন।"
@@ -9175,7 +9499,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1295.1,
    "protein": 86.7,
@@ -9218,7 +9542,10 @@
   "description": "Sambusa be Doro — Eritrean crisp pastry filled with spiced chicken.",
   "description_bn": "সামবুসা বে দোরো — মসলাদার মুরগির পুর ভরা ইরিত্রিয়ার মুচমুচে পিঠা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "pasta-be-siga-eritrea",
@@ -9256,7 +9583,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Penne, Beef, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil and Parmesan in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
    "Add Penne, Beef and Tomato and stir to mix everything together.",
@@ -9266,7 +9593,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "পেনে, গরুর মাংস, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল ও পারমেজান পনির গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "পেনে, গরুর মাংস ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9278,7 +9605,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1568.1,
    "protein": 107.0,
@@ -9321,7 +9648,10 @@
   "description": "Pasta be Siga — Eritrean-Italian pasta with beef and berbere tomato sauce.",
   "description_bn": "পাস্তা বে সিগা — গরুর মাংস ও বেরবেরে টমেটো সস দিয়ে রান্না ইরিত্রিয়ার পাস্তা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "alicha-dinich-eritrea",
@@ -9381,7 +9711,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 248.7,
    "protein": 7.9,
@@ -9424,7 +9754,10 @@
   "description": "Mild potato stew with onion, garlic and ginger, served with injera.",
   "description_bn": "পেঁয়াজ, রসুন ও আদার সঙ্গে হালকা আলুর ঝোল, ইনজেরার সঙ্গে পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "shiro-be-dinich-eritrea",
@@ -9464,17 +9797,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Besan (Chickpea Flour), Potato, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Niter Kibbeh in a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
-   "Add Besan (Chickpea Flour), Potato and Tomato and stir to mix everything together.",
+   "Add Chickpea Flour, Potato and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Niter Kibbeh, Coriander Leaves and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেসন (ছোলার আটা), আলু, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নিতের কিব্বে গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বেসন (ছোলার আটা), আলু ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9486,7 +9819,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1070.6,
    "protein": 40.9,
@@ -9530,7 +9863,10 @@
   "description": "Chickpea flour stew with potato, spiced with berbere.",
   "description_bn": "আলুর সঙ্গে বেরবেরে মসলায় ছোলার বেসনের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "gomen-be-dinich-eritrea",
@@ -9590,7 +9926,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 275.7,
    "protein": 10.7,
@@ -9633,7 +9969,10 @@
   "description": "Collard greens simmered with potato, onion and ginger.",
   "description_bn": "আলু, পেঁয়াজ ও আদার সঙ্গে রান্না করা কলার্ড শাক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "fasolia-be-siga-eritrea",
@@ -9693,7 +10032,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 673.8,
    "protein": 59.8,
@@ -9736,7 +10075,10 @@
   "description": "Green beans stewed with beef and berbere spice.",
   "description_bn": "গরুর মাংস ও বেরবেরে মসলার সঙ্গে রান্না করা সবুজ শিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "inguday-be-siga-eritrea",
@@ -9796,7 +10138,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 667.3,
    "protein": 61.9,
@@ -9839,7 +10181,10 @@
   "description": "Mushrooms stewed with beef and berbere spice.",
   "description_bn": "গরুর মাংস ও বেরবেরে মসলার সঙ্গে রান্না করা মাশরুম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "qulwa-be-ayib-eritrea",
@@ -9899,7 +10244,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 734.3,
    "protein": 68.2,
@@ -9942,7 +10287,10 @@
   "description": "Spiced beef tibs served with fresh ayib curd cheese.",
   "description_bn": "তাজা আইব দই-পনিরের সঙ্গে মসলাদার গরুর মাংসের টিবস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "enkulal-be-dinich-eritrea",
@@ -10002,7 +10350,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 394.7,
    "protein": 20.8,
@@ -10045,7 +10393,10 @@
   "description": "Scrambled eggs with potato, tomato and onion.",
   "description_bn": "আলু, টমেটো ও পেঁয়াজের সঙ্গে ভাজা ডিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "kitcha-be-tibs-eritrea",
@@ -10083,17 +10434,17 @@
    "বেরবেরে"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Beef, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Moida (Refined Flour), Beef and Tomato and stir to mix everything together.",
+   "Add Refined Flour, Beef and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum, Lime and Berbere near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, গরুর মাংস, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, গরুর মাংস ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10105,7 +10456,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1362.3,
    "protein": 77.8,
@@ -10148,7 +10499,10 @@
   "description": "Flatbread torn into spiced beef tibs and sauce.",
   "description_bn": "মসলাদার গরুর মাংসের টিবস ও ঝোলে ছেঁড়া রুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "fata-be-ayib-eritrea",
@@ -10186,17 +10540,17 @@
    "বেরবেরে"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Ayib in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Moida (Refined Flour) and Tomato and stir to mix everything together.",
+   "Add Refined Flour and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum, Lime and Berbere near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে আইয়িব গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10208,7 +10562,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 962.3,
    "protein": 36.8,
@@ -10251,7 +10605,10 @@
   "description": "Flatbread torn into fresh ayib cheese and tomato sauce.",
   "description_bn": "তাজা আইব পনির ও টমেটো সসে ছেঁড়া রুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "pasta-al-pomodoro-eritrea",
@@ -10289,7 +10646,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Spaghetti, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil and Parmesan in a large pot over medium heat.",
    "Add Garlic and Onion and cook until soft and fragrant, stirring often, then add Basil and stir until fragrant.",
    "Add Spaghetti and Tomato and stir to mix everything together.",
@@ -10299,7 +10656,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "স্প্যাগেটি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল ও পারমেজান পনির গরম করুন।",
    "রসুন ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেসিল দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "স্প্যাগেটি ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10311,7 +10668,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1091.4,
    "protein": 56.2,
@@ -10354,7 +10711,10 @@
   "description": "Eritrean-Italian tomato pasta with garlic and basil.",
   "description_bn": "রসুন ও তুলসীর সঙ্গে ইরিত্রিয়ান-ইতালীয় টমেটো পাস্তা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "zigni-be-hamli-eritrea",
@@ -10414,7 +10774,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 911.5,
    "protein": 65.8,
@@ -10457,7 +10817,10 @@
   "description": "Spiced beef stew served with collard greens.",
   "description_bn": "মশলাদার গরুর মাংসের তরকারি, কোলার্ড শাক দিয়ে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "shiro-be-hamli-eritrea",
@@ -10495,17 +10858,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Besan (Chickpea Flour), Collard Greens, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Collard Greens, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
-   "Add Besan (Chickpea Flour), Collard Greens and Tomato and stir to mix everything together.",
+   "Add Chickpea Flour, Collard Greens and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Injera and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেসন (ছোলার আটা), কলার্ড শাক, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কলার্ড শাক, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বেসন (ছোলার আটা), কলার্ড শাক ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10517,7 +10880,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 992.0,
    "protein": 47.4,
@@ -10560,7 +10923,10 @@
   "description": "Chickpea flour stew with collard greens and berbere.",
   "description_bn": "বেরবেরে দিয়ে ছোলার আটার তরকারি ও কোলার্ড শাক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "gomen-be-shiro-eritrea",
@@ -10596,17 +10962,17 @@
    "ইনজেরা"
   ],
   "steps_en": [
-   "Wash and prepare Collard Greens, Besan (Chickpea Flour) and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Collard Greens and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
-   "Add Collard Greens and Besan (Chickpea Flour) and stir to mix everything together.",
+   "Add Collard Greens and Chickpea Flour and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tomato and Injera near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কলার্ড শাক, বেসন (ছোলার আটা) ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কলার্ড শাক ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কলার্ড শাক ও বেসন (ছোলার আটা) দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10618,7 +10984,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 977.5,
    "protein": 46.8,
@@ -10660,7 +11026,10 @@
   "description": "Collard greens cooked with chickpea flour stew.",
   "description_bn": "ছোলার আটার তরকারি দিয়ে রান্না করা কোলার্ড শাক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "ayib-be-dinich-eritrea",
@@ -10697,7 +11066,7 @@
   ],
   "steps_en": [
    "Wash and prepare Potato and Onion — cut them into even pieces so they cook at the same speed.",
-   "Heat Yogurt (Doi) in a large pot over medium heat.",
+   "Heat Yogurt in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and Black Pepper and stir until fragrant.",
    "Add Potato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -10718,7 +11087,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 526.7,
    "protein": 16.3,
@@ -10760,7 +11129,10 @@
   "description": "Fresh cheese with boiled potatoes, onion and herbs.",
   "description_bn": "সেদ্ধ আলু, পেঁয়াজ ও ভেষজ দিয়ে তাজা পনির।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "kitcha-be-hamli-eritrea",
@@ -10796,17 +11168,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Collard Greens, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Collard Greens, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Ghee in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
-   "Add Moida (Refined Flour), Collard Greens and Tomato and stir to mix everything together.",
+   "Add Refined Flour, Collard Greens and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Ghee and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, কলার্ড শাক, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কলার্ড শাক, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ঘি গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, কলার্ড শাক ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10818,7 +11190,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1041.5,
    "protein": 27.5,
@@ -10860,7 +11232,10 @@
   "description": "Flatbread with collard greens and berbere.",
   "description_bn": "কোলার্ড শাক ও বেরবেরে দিয়ে রুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "fata-be-hamli-eritrea",
@@ -10896,17 +11271,17 @@
    "দই"
   ],
   "steps_en": [
-   "Wash and prepare Bread Loaf, Collard Greens, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
-   "Heat Ghee and Yogurt (Doi) in a large pot over medium heat.",
+   "Wash and prepare Collard Greens, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Heat Ghee and Yogurt in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
    "Add Bread Loaf, Collard Greens and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Ghee and Yogurt (Doi) near the end so they stay fresh.",
+   "Stir in Ghee and Yogurt near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "পাউরুটি, কলার্ড শাক, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কলার্ড শাক, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ঘি ও দই গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "পাউরুটি, কলার্ড শাক ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10918,7 +11293,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 757.5,
    "protein": 23.3,
@@ -10960,7 +11335,10 @@
   "description": "Torn bread soaked in collard green stew.",
   "description_bn": "কোলার্ড শাকের তরকারিতে ভেজানো ছেঁড়া রুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "enkulal-be-hamli-eritrea",
@@ -11018,7 +11396,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 564.9,
    "protein": 26.9,
@@ -11060,7 +11438,10 @@
   "description": "Eggs scrambled with collard greens and tomato.",
   "description_bn": "কোলার্ড শাক ও টমেটো দিয়ে ডিম ভাজি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "selata-be-hamli-eritrea",
@@ -11118,7 +11499,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 336.1,
    "protein": 8.2,
@@ -11160,7 +11541,10 @@
   "description": "Fresh salad of tomato and collard greens with lemon.",
   "description_bn": "লেবু দিয়ে টমেটো ও কোলার্ড শাকের তাজা সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "sambusa-be-hamli-eritrea",
@@ -11196,21 +11580,21 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Collard Greens and Onion — cut them into even pieces so they cook at the same speed.",
-   "Heat Olive Oil in a large pot over medium heat.",
+   "Wash and prepare Collard Greens and Onion — cut them into even pieces so they cook at the same speed.",
+   "Heat Olive Oil in a pan over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
-   "Add Moida (Refined Flour) and Collard Greens and stir to mix everything together.",
-   "Cover and cook on low heat until everything is tender and cooked through.",
+   "Add Refined Flour and Collard Greens in a single layer and fry until golden on one side.",
+   "Turn them over and fry the other side until golden and cooked through.",
    "Stir in Tomato and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, কলার্ড শাক ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
-   "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
+   "কলার্ড শাক ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কড়াইয়ে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
-   "ময়দা ও কলার্ড শাক দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
-   "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
+   "ময়দা ও কলার্ড শাক এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
+   "উল্টে অন্য দিকটাও সোনালি ও ভালোভাবে ভাজা হওয়া পর্যন্ত ভাজুন।",
    "শেষের দিকে টমেটো ও লেবু মিশিয়ে নিন, যাতে তাজা থাকে।",
    "শেষে হালকা করে একবার নেড়ে নিন।",
    "গরম গরম পরিবেশন করুন।"
@@ -11218,7 +11602,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1038.3,
    "protein": 27.5,
@@ -11260,7 +11644,10 @@
   "description": "Crisp pastry filled with collard greens and berbere.",
   "description_bn": "কোলার্ড শাক ও বেরবেরে ভরা মচমচে পিঠা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "qulwa-be-hamli-eritrea",
@@ -11320,7 +11707,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 888.4,
    "protein": 64.6,
@@ -11363,7 +11750,10 @@
   "description": "Dry-fried beef with collard greens and green chilli.",
   "description_bn": "কোলার্ড শাক ও কাঁচা মরিচ দিয়ে ভাজা গরুর মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "derho-tibs-eritrea",
@@ -11423,7 +11813,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 579.9,
    "protein": 39.2,
@@ -11466,7 +11856,10 @@
   "description": "Chicken cubes sauteed with onion, tomato, berbere and spiced butter.",
   "description_bn": "পেঁয়াজ, টমেটো, বেরবেরে ও মসলাদার মাখনে ভাজা মুরগির টুকরো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "asa-tibs-eritrea",
@@ -11526,7 +11919,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 397.4,
    "protein": 57.7,
@@ -11569,7 +11962,10 @@
   "description": "Fish cubes fried with onion, tomato and berbere, served hot with injera.",
   "description_bn": "পেঁয়াজ, টমেটো ও বেরবেরে দিয়ে ভাজা মাছের টুকরো, ইনজেরার সঙ্গে গরম পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "lamb-tibs-eritrea",
@@ -11629,7 +12025,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 885.9,
    "protein": 43.1,
@@ -11672,7 +12068,10 @@
   "description": "Tender lamb cubes sauteed with onion, tomato, berbere and spiced butter.",
   "description_bn": "পেঁয়াজ, টমেটো, বেরবেরে ও মসলাদার মাখনে ভাজা নরম ভেড়ার মাংসের টুকরো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "kulicha-eritrea",
@@ -11706,10 +12105,10 @@
    "দুধ"
   ],
   "steps_en": [
-   "Get Maida (Refined Flour), Sugar and Yeast ready before you start.",
+   "Get Refined Flour, Sugar and Yeast ready before you start.",
    "Heat Butter and Milk in a large pot over medium heat.",
    "Add Cardamom and stir until fragrant.",
-   "Add Maida (Refined Flour), Sugar, Yeast and Milk and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Yeast and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Nutmeg and Milk near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -11728,7 +12127,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 604.2,
    "protein": 16.0,
@@ -11769,7 +12168,10 @@
   "description": "Buttery cardamom cookies baked for holidays and coffee ceremonies.",
   "description_bn": "ছুটির দিন ও কফি অনুষ্ঠানের জন্য বেক করা মাখন ও এলাচের বিস্কুট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "gomen-be-siga-eritrea",
@@ -11829,7 +12231,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 901.9,
    "protein": 59.1,
@@ -11872,7 +12274,10 @@
   "description": "Collard greens simmered with beef, onion and berbere in spiced butter.",
   "description_bn": "গরুর মাংস, পেঁয়াজ ও বেরবেরেসহ মসলাদার মাখনে রান্না করা কলার্ড শাক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "enkulal-be-siga-eritrea",
@@ -11932,7 +12337,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1040.4,
    "protein": 69.9,
@@ -11975,7 +12380,10 @@
   "description": "Eggs scrambled with beef, onion, tomato and berbere.",
   "description_bn": "গরুর মাংস, পেঁয়াজ, টমেটো ও বেরবেরে দিয়ে ভাজা ডিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "ayib-be-siga-eritrea",
@@ -12013,7 +12421,7 @@
    "মিটমিটা"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Onion, Tomato and Injera — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Ayib and Niter Kibbeh in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
    "Add Beef, Tomato and Injera and stir to mix everything together.",
@@ -12023,7 +12431,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, পেঁয়াজ, টমেটো ও ইনজেরা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে আইয়িব ও নিতের কিব্বে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর মাংস, টমেটো ও ইনজেরা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12035,7 +12443,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1225.4,
    "protein": 73.3,
@@ -12078,7 +12486,10 @@
   "description": "Fresh ayib cheese served with spicy beef stew and injera.",
   "description_bn": "ঝাল গরুর মাংসের স্টু ও ইনজেরার সঙ্গে পরিবেশিত তাজা আইব পনির।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "dinich-be-doro-eritrea",
@@ -12138,7 +12549,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 680.9,
    "protein": 41.7,
@@ -12181,7 +12592,10 @@
   "description": "Potatoes simmered with chicken, onion and berbere in spiced butter.",
   "description_bn": "মুরগি, পেঁয়াজ ও বেরবেরেসহ মসলাদার মাখনে রান্না করা আলু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "fasolia-be-doro-eritrea",
@@ -12241,7 +12655,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 620.8,
    "protein": 41.7,
@@ -12284,7 +12698,10 @@
   "description": "Green beans simmered with chicken, onion and berbere in spiced butter.",
   "description_bn": "মুরগি, পেঁয়াজ ও বেরবেরেসহ মসলাদার মাখনে রান্না করা সবুজ শিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "sambusa-be-ayib-eritrea",
@@ -12322,21 +12739,21 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Maida (Refined Flour), Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
-   "Heat Ayib in a large pot over medium heat.",
+   "Wash and prepare Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Heat Ayib in a pan over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Cumin and Green Chilli and stir until fragrant.",
-   "Add Maida (Refined Flour) and Capsicum and stir to mix everything together.",
-   "Cover and cook on low heat until everything is tender and cooked through.",
+   "Add Refined Flour and Capsicum in a single layer and fry until golden on one side.",
+   "Turn them over and fry the other side until golden and cooked through.",
    "Stir in Coriander Leaves and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
-   "বড় হাঁড়িতে মাঝারি আঁচে আইয়িব গরম করুন।",
+   "পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কড়াইয়ে মাঝারি আঁচে আইয়িব গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর জিরা ও কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
-   "ময়দা ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
-   "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
+   "ময়দা ও ক্যাপসিকাম এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
+   "উল্টে অন্য দিকটাও সোনালি ও ভালোভাবে ভাজা হওয়া পর্যন্ত ভাজুন।",
    "শেষের দিকে ধনেপাতা ও গোলমরিচ মিশিয়ে নিন, যাতে তাজা থাকে।",
    "শেষে হালকা করে একবার নেড়ে নিন।",
    "গরম গরম পরিবেশন করুন।"
@@ -12344,7 +12761,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 579.0,
    "protein": 25.9,
@@ -12387,7 +12804,10 @@
   "description": "Crisp pastry triangles filled with fresh ayib cheese and onion.",
   "description_bn": "তাজা আইব পনির ও পেঁয়াজ ভরা মচমচে ত্রিভুজ পিঠা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "zigni-be-ayib-eritrea",
@@ -12445,7 +12865,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 961.0,
    "protein": 73.3,
@@ -12487,7 +12907,10 @@
   "description": "Spicy beef zigni stew finished with fresh ayib cheese.",
   "description_bn": "তাজা আয়িব পনির দিয়ে সাজানো ঝাল গরুর মাংসের জিগনি স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "alicha-be-ayib-eritrea",
@@ -12545,7 +12968,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 644.6,
    "protein": 21.1,
@@ -12587,7 +13010,10 @@
   "description": "Mild turmeric stew with ayib cheese, onion and tomato.",
   "description_bn": "হলুদ, পেঁয়াজ ও টমেটো দিয়ে তৈরি মৃদু আয়িব পনিরের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "gomen-be-tibs-eritrea",
@@ -12645,7 +13071,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 893.0,
    "protein": 65.3,
@@ -12687,7 +13113,10 @@
   "description": "Collard greens simmered with beef tibs and berbere spice.",
   "description_bn": "বেরবেরে মশলা ও গরুর মাংসের টিবসের সঙ্গে রান্না কলার্ড শাক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "fata-be-siga-eritrea",
@@ -12723,7 +13152,7 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Injera, Beef, Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Ayib in a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
    "Add Injera, Beef and Tomato and stir to mix everything together.",
@@ -12733,7 +13162,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ইনজেরা, গরুর মাংস, টমেটো ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, টমেটো ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে আইয়িব গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ইনজেরা, গরুর মাংস ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12745,7 +13174,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 961.0,
    "protein": 73.3,
@@ -12787,7 +13216,10 @@
   "description": "Torn injera soaked in spicy beef stew, eaten by hand.",
   "description_bn": "ঝাল গরুর মাংসের ঝোলে ভেজানো ছেঁড়া ইনজেরা, হাতে খাওয়া হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "kitcha-be-siga-eritrea",
@@ -12823,17 +13255,17 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Beef, Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Ayib in a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
-   "Add Moida (Refined Flour), Beef and Tomato and stir to mix everything together.",
+   "Add Refined Flour, Beef and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Ayib and Green Chilli near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, গরুর মাংস, টমেটো ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, টমেটো ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে আইয়িব গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, গরুর মাংস ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12845,7 +13277,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1419.0,
    "protein": 87.1,
@@ -12887,7 +13319,10 @@
   "description": "Crisp kitcha flatbread torn into spicy beef stew.",
   "description_bn": "ঝাল গরুর মাংসের ঝোলে ছেঁড়া মুচমুচে কিচা রুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "enkulal-be-ayib-eritrea",
@@ -12945,7 +13380,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 616.0,
    "protein": 34.3,
@@ -12987,7 +13422,10 @@
   "description": "Scrambled eggs with ayib cheese in a spicy tomato sauce.",
   "description_bn": "ঝাল টমেটো সসে আয়িব পনির দিয়ে ভাজা ডিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "sambusa-be-dinich-eritrea",
@@ -13023,21 +13461,21 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Potato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
-   "Heat a large pot over medium heat.",
+   "Wash and prepare Potato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Heat a pan over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often, then add Berbere and Cumin and stir until fragrant.",
-   "Add Moida (Refined Flour) and Potato and stir to mix everything together.",
-   "Cover and cook on low heat until everything is tender and cooked through.",
+   "Add Refined Flour and Potato in a single layer and fry until golden on one side.",
+   "Turn them over and fry the other side until golden and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, আলু ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
-   "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
+   "আলু ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কড়াই মাঝারি আঁচে গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে ও জিরা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
-   "ময়দা ও আলু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
-   "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
+   "ময়দা ও আলু এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
+   "উল্টে অন্য দিকটাও সোনালি ও ভালোভাবে ভাজা হওয়া পর্যন্ত ভাজুন।",
    "শেষের দিকে কাঁচা মরিচ ও কাগজি লেবু মিশিয়ে নিন, যাতে তাজা থাকে।",
    "শেষে হালকা করে একবার নেড়ে নিন।",
    "গরম গরম পরিবেশন করুন।"
@@ -13045,7 +13483,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 950.2,
    "protein": 27.5,
@@ -13087,7 +13525,10 @@
   "description": "Crisp pastry sambusa filled with spiced potatoes.",
   "description_bn": "মশলাদার আলু ভরা মুচমুচে সাম্বুসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "selata-be-siga-eritrea",
@@ -13145,7 +13586,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1038.2,
    "protein": 62.1,
@@ -13187,7 +13628,10 @@
   "description": "Fresh tomato and onion salad with strips of beef tibs.",
   "description_bn": "গরুর মাংসের টিবসের টুকরো দিয়ে তাজা টমেটো ও পেঁয়াজের সালাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "qulwa-be-dinich-eritrea",
@@ -13245,7 +13689,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 656.5,
    "protein": 13.3,
@@ -13287,7 +13731,10 @@
   "description": "Potato and tomato stew with berbere, cooked in ghee.",
   "description_bn": "বেরবেরে মশলা ও ঘিয়ে রান্না আলু ও টমেটোর স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "doro-tibs-eritrea",
@@ -13345,7 +13792,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 871.0,
    "protein": 72.3,
@@ -13387,7 +13834,10 @@
   "description": "Pan-fried chicken tibs with berbere, tomato and onion.",
   "description_bn": "বেরবেরে, টমেটো ও পেঁয়াজ দিয়ে প্যানে ভাজা মুরগির টিবস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "doro-wat-eritrea",
@@ -13449,7 +13899,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1127.3,
    "protein": 85.8,
@@ -13493,7 +13943,10 @@
   "description": "Chicken stewed in a fiery berbere sauce with onion, tomato, ginger and spiced butter.",
   "description_bn": "পেঁয়াজ, টমেটো, আদা ও মসলাদার মাখন দিয়ে ঝাল বেরবেরে সসে রান্না করা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "siga-wat-eritrea",
@@ -13555,7 +14008,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1144.6,
    "protein": 63.0,
@@ -13599,7 +14052,10 @@
   "description": "Beef stewed in a fiery berbere sauce with onion, tomato, ginger and spiced butter.",
   "description_bn": "পেঁয়াজ, টমেটো, আদা ও মসলাদার মাখন দিয়ে ঝাল বেরবেরে সসে রান্না করা গরুর মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "tsebhi-ater-eritrea",
@@ -13639,17 +14095,17 @@
    "নিতের কিব্বে"
   ],
   "steps_en": [
-   "Wash and prepare Chhola, Onion, Tomato and Injera — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chickpeas, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Niter Kibbeh in a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
-   "Add Chhola, Tomato and Injera and stir to mix everything together.",
+   "Add Chickpeas, Tomato and Injera and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon, Coriander Leaves and Niter Kibbeh near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ছোলা, পেঁয়াজ, টমেটো ও ইনজেরা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ছোলা, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নিতের কিব্বে গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ছোলা, টমেটো ও ইনজেরা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13661,7 +14117,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1190.6,
    "protein": 40.0,
@@ -13705,7 +14161,10 @@
   "description": "Chickpeas stewed in berbere sauce with onion, tomato and ginger, served with injera.",
   "description_bn": "পেঁয়াজ, টমেটো ও আদা দিয়ে বেরবেরে সসে রান্না করা ছোলা, ইনজেরার সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "pasta-al-sugo-eritrea",
@@ -13743,7 +14202,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Spaghetti, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil and Parmesan in a large pot over medium heat.",
    "Add Garlic and Onion and cook until soft and fragrant, stirring often, then add Basil and stir until fragrant.",
    "Add Spaghetti and Tomato and stir to mix everything together.",
@@ -13753,7 +14212,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "স্প্যাগেটি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল ও পারমেজান পনির গরম করুন।",
    "রসুন ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেসিল দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "স্প্যাগেটি ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13765,7 +14224,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1091.4,
    "protein": 56.2,
@@ -13808,7 +14267,10 @@
   "description": "Spaghetti in a simple tomato sauce with garlic, onion, basil and olive oil.",
   "description_bn": "রসুন, পেঁয়াজ, বেসিল ও অলিভ অয়েল দিয়ে টমেটো সসে রান্না করা স্প্যাগেটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "alicha-be-tibs-eritrea",
@@ -13848,7 +14310,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Onion, Capsicum and Injera — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Turmeric and stir until fragrant.",
    "Add Beef, Capsicum and Injera and stir to mix everything together.",
@@ -13858,7 +14320,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, পেঁয়াজ, ক্যাপসিকাম ও ইনজেরা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর হলুদ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর মাংস, ক্যাপসিকাম ও ইনজেরা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13870,7 +14332,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 915.4,
    "protein": 64.2,
@@ -13914,7 +14376,10 @@
   "description": "Mild turmeric beef with onion, ginger and peppers, served with injera.",
   "description_bn": "পেঁয়াজ, আদা ও মরিচ দিয়ে হালকা হলুদের মসলায় রান্না করা গরুর মাংস, ইনজেরার সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "shiro-be-gomen-eritrea",
@@ -13954,17 +14419,17 @@
    "নিতের কিব্বে"
   ],
   "steps_en": [
-   "Wash and prepare Besan (Chickpea Flour), Collard Greens, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Collard Greens, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Niter Kibbeh in a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
-   "Add Besan (Chickpea Flour), Collard Greens and Tomato and stir to mix everything together.",
+   "Add Chickpea Flour, Collard Greens and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon, Injera and Niter Kibbeh near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেসন (ছোলার আটা), কলার্ড শাক, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কলার্ড শাক, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নিতের কিব্বে গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বেসন (ছোলার আটা), কলার্ড শাক ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13976,7 +14441,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1254.8,
    "protein": 47.4,
@@ -14020,7 +14485,10 @@
   "description": "Chickpea flour stew with collard greens, onion, ginger and berbere spice.",
   "description_bn": "কলার্ড শাক, পেঁয়াজ, আদা ও বেরবেরে মসলা দিয়ে রান্না করা ছোলার বেসনের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "enkulal-be-tibs-eritrea",
@@ -14060,7 +14528,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Egg, Beef, Onion, Capsicum and Injera — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg, Beef, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Berbere and stir until fragrant.",
    "Add Egg, Beef, Capsicum and Injera and stir to mix everything together.",
@@ -14070,7 +14538,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ডিম, গরুর মাংস, পেঁয়াজ, ক্যাপসিকাম ও ইনজেরা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম, গরুর মাংস, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ডিম, গরুর মাংস, ক্যাপসিকাম ও ইনজেরা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14082,7 +14550,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1058.8,
    "protein": 77.2,
@@ -14126,7 +14594,10 @@
   "description": "Scrambled eggs with sauteed beef, onion, peppers and berbere spice, served with injera.",
   "description_bn": "ভাজা গরুর মাংস, পেঁয়াজ, মরিচ ও বেরবেরে মসলা দিয়ে রান্না করা ডিম ভাজি, ইনজেরার সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "zigni-be-gomen-eritrea",
@@ -14188,7 +14659,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1174.3,
    "protein": 65.8,
@@ -14232,7 +14703,10 @@
   "description": "Spicy beef stew with collard greens, onion, tomato and ginger in berbere sauce.",
   "description_bn": "কলার্ড শাক, পেঁয়াজ, টমেটো ও আদা দিয়ে বেরবেরে সসে রান্না করা ঝাল গরুর মাংসের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "fata-be-gomen-eritrea",
@@ -14272,7 +14746,7 @@
    "আইয়িব"
   ],
   "steps_en": [
-   "Wash and prepare Injera, Collard Greens, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Collard Greens, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Ayib in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Berbere and Green Chilli and stir until fragrant.",
    "Add Injera, Collard Greens and Tomato and stir to mix everything together.",
@@ -14282,7 +14756,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ইনজেরা, কলার্ড শাক, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কলার্ড শাক, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে আইয়িব গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেরবেরে ও কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ইনজেরা, কলার্ড শাক ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14294,7 +14768,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 509.8,
    "protein": 25.0,
@@ -14338,7 +14812,10 @@
   "description": "Torn injera mixed with collard greens, berbere, onion and tomato into a soft savoury dish.",
   "description_bn": "কলার্ড শাক, বেরবেরে, পেঁয়াজ ও টমেটো দিয়ে ছেঁড়া ইনজেরা মিশিয়ে তৈরি নরম ঝাল খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  },
  {
   "id": "selata-be-doro-eritrea",
@@ -14400,7 +14877,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 908.1,
    "protein": 74.1,
@@ -14444,6 +14921,9 @@
   "description": "A fresh chicken salad with tomato, onion, cucumber, lemon and coriander.",
   "description_bn": "টমেটো, পেঁয়াজ, শসা, লেবু ও ধনেপাতা দিয়ে তৈরি তাজা মুরগির সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Eritrea"
+  ]
  }
 ]

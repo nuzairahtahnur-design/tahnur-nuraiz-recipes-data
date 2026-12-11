@@ -93,11 +93,13 @@
    "lemon",
    "daruchini"
   ],
-  "optional": [
-   "daruchini"
-  ],
+  "optional": [],
   "description": "Palestinian Mint Tea — Palestinian tea brewed with fresh mint and lemon.",
-  "description_bn": "ফিলিস্তিনের পুদিনা চা — তাজা পুদিনা ও লেবু দিয়ে তৈরি ফিলিস্তিনের চা।"
+  "description_bn": "ফিলিস্তিনের পুদিনা চা — তাজা পুদিনা ও লেবু দিয়ে তৈরি ফিলিস্তিনের চা।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "palestinian-date-cake",
@@ -205,7 +207,11 @@
    "daruchini"
   ],
   "description": "Palestinian Date Cake — Palestinian date cake with butter and sugar.",
-  "description_bn": "ফিলিস্তিনের খেজুরের কেক — মাখন ও চিনি দিয়ে তৈরি ফিলিস্তিনের খেজুরের কেক।"
+  "description_bn": "ফিলিস্তিনের খেজুরের কেক — মাখন ও চিনি দিয়ে তৈরি ফিলিস্তিনের খেজুরের কেক।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "palestinian-tomato-salad",
@@ -315,7 +321,11 @@
    "lemon"
   ],
   "description": "Palestinian Tomato Salad — Palestinian tomato salad with onion, garlic and cucumber.",
-  "description_bn": "ফিলিস্তিনের টমেটোর সালাদ — পেঁয়াজ, রসুন ও শসা দিয়ে তৈরি ফিলিস্তিনের টমেটোর সালাদ।"
+  "description_bn": "ফিলিস্তিনের টমেটোর সালাদ — পেঁয়াজ, রসুন ও শসা দিয়ে তৈরি ফিলিস্তিনের টমেটোর সালাদ।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "palestinian-stuffed-peppers",
@@ -430,7 +440,11 @@
    "tomato-paste"
   ],
   "description": "Palestinian Stuffed Peppers — Palestinian peppers stuffed with spiced beef and rice.",
-  "description_bn": "ফিলিস্তিনের ভরা ক্যাপসিকাম — মসলাদার গরুর কিমা ও ভাত ভরা ফিলিস্তিনের ক্যাপসিকাম।"
+  "description_bn": "ফিলিস্তিনের ভরা ক্যাপসিকাম — মসলাদার গরুর কিমা ও ভাত ভরা ফিলিস্তিনের ক্যাপসিকাম।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "palestinian-okra-lamb",
@@ -545,7 +559,11 @@
    "lemon"
   ],
   "description": "Palestinian Okra with Lamb — Palestinian okra stewed with lamb in tomato sauce.",
-  "description_bn": "ভেড়া দিয়ে ফিলিস্তিনের ঢেঁড়স — টমেটো সসে ভেড়ার মাংস দিয়ে রান্না করা ফিলিস্তিনের ঢেঁড়স।"
+  "description_bn": "ভেড়া দিয়ে ফিলিস্তিনের ঢেঁড়স — টমেটো সসে ভেড়ার মাংস দিয়ে রান্না করা ফিলিস্তিনের ঢেঁড়স।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "palestinian-beef-stew",
@@ -660,7 +678,11 @@
    "gajor"
   ],
   "description": "Palestinian Beef Stew — Palestinian beef stewed with tomato, onion and turmeric.",
-  "description_bn": "ফিলিস্তিনের গরুর ঝোল — টমেটো, পেঁয়াজ ও হলুদ দিয়ে রান্না করা ফিলিস্তিনের গরুর মাংস।"
+  "description_bn": "ফিলিস্তিনের গরুর ঝোল — টমেটো, পেঁয়াজ ও হলুদ দিয়ে রান্না করা ফিলিস্তিনের গরুর মাংস।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "palestinian-grilled-fish",
@@ -773,7 +795,11 @@
    "gajor"
   ],
   "description": "Palestinian Grilled Fish — Palestinian fish grilled with lemon, garlic and herbs.",
-  "description_bn": "ফিলিস্তিনের গ্রিল মাছ — লেবু, রসুন ও ভেষজ দিয়ে গ্রিল করা ফিলিস্তিনের মাছ।"
+  "description_bn": "ফিলিস্তিনের গ্রিল মাছ — লেবু, রসুন ও ভেষজ দিয়ে গ্রিল করা ফিলিস্তিনের মাছ।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "palestinian-lentil-soup",
@@ -888,7 +914,11 @@
    "lemon"
   ],
   "description": "Palestinian Lentil Soup — Palestinian lentil soup with tomato, onion and turmeric.",
-  "description_bn": "ফিলিস্তিনের ডালের স্যুপ — টমেটো, পেঁয়াজ ও হলুদ দিয়ে তৈরি ফিলিস্তিনের ডালের স্যুপ।"
+  "description_bn": "ফিলিস্তিনের ডালের স্যুপ — টমেটো, পেঁয়াজ ও হলুদ দিয়ে তৈরি ফিলিস্তিনের ডালের স্যুপ।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "palestinian-fish-soup",
@@ -1003,7 +1033,11 @@
    "lemon"
   ],
   "description": "Palestinian Fish Soup — Palestinian fish soup with tomato, onion and pepper.",
-  "description_bn": "ফিলিস্তিনের মাছের স্যুপ — টমেটো, পেঁয়াজ ও মরিচ দিয়ে তৈরি ফিলিস্তিনের মাছের স্যুপ।"
+  "description_bn": "ফিলিস্তিনের মাছের স্যুপ — টমেটো, পেঁয়াজ ও মরিচ দিয়ে তৈরি ফিলিস্তিনের মাছের স্যুপ।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "palestinian-chicken-soup",
@@ -1118,7 +1152,11 @@
    "celery"
   ],
   "description": "Palestinian Chicken Soup — Palestinian chicken soup with vermicelli, carrot and lemon.",
-  "description_bn": "ফিলিস্তিনের মুরগির স্যুপ — সেমাই, গাজর ও লেবু দিয়ে তৈরি ফিলিস্তিনের মুরগির স্যুপ।"
+  "description_bn": "ফিলিস্তিনের মুরগির স্যুপ — সেমাই, গাজর ও লেবু দিয়ে তৈরি ফিলিস্তিনের মুরগির স্যুপ।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bamia-au-poulet-ps",
@@ -1233,7 +1271,11 @@
    "parsley"
   ],
   "description": "Bamia au Poulet — Palestinian okra stew with chicken, onion and tomato.",
-  "description_bn": "বামিয়া ও পুলে — মুরগি, পেঁয়াজ ও টমেটো দিয়ে তৈরি ফিলিস্তিনের ঢেঁড়সের স্টু।"
+  "description_bn": "বামিয়া ও পুলে — মুরগি, পেঁয়াজ ও টমেটো দিয়ে তৈরি ফিলিস্তিনের ঢেঁড়সের স্টু।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shawarma-au-poulet-ps",
@@ -1344,7 +1386,11 @@
    "sumac"
   ],
   "description": "Shawarma au Poulet — Palestinian shawarma chicken with onion, garlic and lemon.",
-  "description_bn": "শাওয়ারমা ও পুলে — পেঁয়াজ, রসুন ও লেবু দিয়ে তৈরি ফিলিস্তিনের শাওয়ারমা মুরগি।"
+  "description_bn": "শাওয়ারমা ও পুলে — পেঁয়াজ, রসুন ও লেবু দিয়ে তৈরি ফিলিস্তিনের শাওয়ারমা মুরগি।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kofta-au-poulet-ps",
@@ -1459,7 +1505,11 @@
    "sumac"
   ],
   "description": "Kofta au Poulet — Palestinian chicken kofta with onion, parsley and cinnamon.",
-  "description_bn": "কোফতা ও পুলে — পেঁয়াজ, পার্সলে ও দারুচিনি দিয়ে তৈরি ফিলিস্তিনের মুরগির কোফতা।"
+  "description_bn": "কোফতা ও পুলে — পেঁয়াজ, পার্সলে ও দারুচিনি দিয়ে তৈরি ফিলিস্তিনের মুরগির কোফতা।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sambousek-au-poulet-ps",
@@ -1574,7 +1624,11 @@
    "sumac"
   ],
   "description": "Sambousek au Poulet — Palestinian pastry parcels filled with chicken and onion.",
-  "description_bn": "সাম্বুসেক ও পুলে — মুরগি ও পেঁয়াজের পুর ভরা ফিলিস্তিনের পেস্ট্রি।"
+  "description_bn": "সাম্বুসেক ও পুলে — মুরগি ও পেঁয়াজের পুর ভরা ফিলিস্তিনের পেস্ট্রি।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sfiha-au-poulet-ps",
@@ -1691,7 +1745,11 @@
    "sumac"
   ],
   "description": "Sfiha au Poulet — Palestinian open flatbread topped with chicken and tomato.",
-  "description_bn": "সফিহা ও পুলে — মুরগি ও টমেটো দিয়ে সাজানো ফিলিস্তিনের খোলা রুটি।"
+  "description_bn": "সফিহা ও পুলে — মুরগি ও টমেটো দিয়ে সাজানো ফিলিস্তিনের খোলা রুটি।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fatteh-au-poulet-ps",
@@ -1808,7 +1866,11 @@
    "olive-oil"
   ],
   "description": "Fatteh au Poulet — Palestinian chickpeas with yogurt and crisp bread.",
-  "description_bn": "ফাত্তেহ ও পুলে — দই ও মুচমুচে রুটি দিয়ে তৈরি ফিলিস্তিনের ছোলা।"
+  "description_bn": "ফাত্তেহ ও পুলে — দই ও মুচমুচে রুটি দিয়ে তৈরি ফিলিস্তিনের ছোলা।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "qedra-au-poulet-ps",
@@ -1923,7 +1985,11 @@
    "parsley"
   ],
   "description": "Qedra au Poulet — Palestinian spiced rice with chicken, cardamom and cinnamon.",
-  "description_bn": "কেদ্রা ও পুলে — মুরগি, এলাচ ও দারুচিনি দিয়ে তৈরি ফিলিস্তিনের মসলাযুক্ত ভাত।"
+  "description_bn": "কেদ্রা ও পুলে — মুরগি, এলাচ ও দারুচিনি দিয়ে তৈরি ফিলিস্তিনের মসলাযুক্ত ভাত।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "maqluba-au-boeuf-ps",
@@ -2038,7 +2104,11 @@
    "parsley"
   ],
   "description": "Maqluba au Bœuf — Palestinian upside-down rice with beef, potato and carrot.",
-  "description_bn": "মাকলুবা ও বোফ — গরুর মাংস, আলু ও গাজর দিয়ে তৈরি ফিলিস্তিনের উল্টানো ভাত।"
+  "description_bn": "মাকলুবা ও বোফ — গরুর মাংস, আলু ও গাজর দিয়ে তৈরি ফিলিস্তিনের উল্টানো ভাত।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "maqluba-au-poulet-ps",
@@ -2153,7 +2223,11 @@
    "parsley"
   ],
   "description": "Maqluba au Poulet — Palestinian upside-down rice with chicken, potato and carrot.",
-  "description_bn": "মাকলুবা ও পুলে — মুরগি, আলু ও গাজর দিয়ে তৈরি ফিলিস্তিনের উল্টানো ভাত।"
+  "description_bn": "মাকলুবা ও পুলে — মুরগি, আলু ও গাজর দিয়ে তৈরি ফিলিস্তিনের উল্টানো ভাত।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "musakhan-au-poulet-ps",
@@ -2268,7 +2342,11 @@
    "parsley"
   ],
   "description": "Musakhan au Poulet — Palestinian chicken with sumac onions on flatbread.",
-  "description_bn": "মুসাখান ও পুলে — সুমাক পেঁয়াজ ও রুটির ওপর পরিবেশিত ফিলিস্তিনের মুরগি।"
+  "description_bn": "মুসাখান ও পুলে — সুমাক পেঁয়াজ ও রুটির ওপর পরিবেশিত ফিলিস্তিনের মুরগি।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kubbeh-bil-laban-palestine",
@@ -2299,19 +2377,19 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "গরুর কিমা - ৫০০ g",
-   "বুলগুর - ৩০০ g",
-   "দই - ৪০০ g",
-   "পেঁয়াজ - ১০০ g",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "ধনেপাতা - ২ চা চামচ (10 g)",
-   "ময়দা - ২০০ g",
-   "লেবু - ১টি লেবু (50 g) (ঐচ্ছিক)",
-   "ক্যাপসিকাম - ১৫০ g (ঐচ্ছিক)",
-   "টমেটো - ১০০ g (ঐচ্ছিক)",
-   "রান্নার তেল - ৩ টেবিল চামচ (45 ml)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "গরুর কিমা - ৫০০ গ্রাম",
+   "বুলগুর - ৩০০ গ্রাম",
+   "দই - ৪০০ গ্রাম",
+   "পেঁয়াজ - ১০০ গ্রাম",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম)",
+   "ময়দা - ২০০ গ্রাম",
+   "লেবু - ১টি লেবু (50 গ্রাম) (ঐচ্ছিক)",
+   "ক্যাপসিকাম - ১৫০ গ্রাম (ঐচ্ছিক)",
+   "টমেটো - ১০০ গ্রাম (ঐচ্ছিক)",
+   "রান্নার তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Finely chop the onion and set it aside. Keep the yogurt at room temperature so it does not split when it is warmed.",
@@ -2383,7 +2461,11 @@
    "tomato"
   ],
   "description": "Kubbeh bil laban — bulgur kubbeh simmered in yogurt sauce with onion and herbs.",
-  "description_bn": "কুব্বেহ বিল লাবান — পেঁয়াজ ও ভেষজ দিয়ে দইয়ের সসে সিদ্ধ করা বুলগুরের কুব্বেহ।"
+  "description_bn": "কুব্বেহ বিল লাবান — পেঁয়াজ ও ভেষজ দিয়ে দইয়ের সসে সিদ্ধ করা বুলগুরের কুব্বেহ।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shish-tawook-palestine",
@@ -2411,16 +2493,16 @@
    "Salt - 1 teaspoon (5 g) (or to taste)"
   ],
   "ingredients_bn": [
-   "মুরগির বুকের মাংস - ৫০০ g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "লেবু - ১টি লেবু (50 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "ধনেপাতা - ২ চা চামচ (10 g)",
-   "ক্যাপসিকাম - ১৫০ g",
-   "টমেটো - ১০০ g (ঐচ্ছিক)",
-   "পার্সলে - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "জলপাই তেল - ১ টেবিল চামচ (20 ml) (ঐচ্ছিক)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)"
+   "মুরগির বুকের মাংস - ৫০০ গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "লেবু - ১টি লেবু (50 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম)",
+   "ক্যাপসিকাম - ১৫০ গ্রাম",
+   "টমেটো - ১০০ গ্রাম (ঐচ্ছিক)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "জলপাই তেল - ১ টেবিল চামচ (20 মিলি) (ঐচ্ছিক)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)"
   ],
   "steps_en": [
    "Cut the chicken breast into even 3 cm cubes and put them in a wide bowl. Cut the capsicum into squares about the same size as the chicken so they cook together.",
@@ -2495,7 +2577,11 @@
    "olive-oil"
   ],
   "description": "Shish tawook — Palestinian marinated chicken skewers with garlic, lemon and peppers.",
-  "description_bn": "শিশ তাউক — রসুন, লেবু ও ক্যাপসিকাম দিয়ে ম্যারিনেট করা ফিলিস্তিনের মুরগির শিক কাবাব।"
+  "description_bn": "শিশ তাউক — রসুন, লেবু ও ক্যাপসিকাম দিয়ে ম্যারিনেট করা ফিলিস্তিনের মুরগির শিক কাবাব।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sambusek-palestine",
@@ -2525,18 +2611,18 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ময়দা - ৩০০ g",
-   "ফেটা পনির - ২০০ g",
-   "পেঁয়াজ - ১০০ g",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "পার্সলে - ২ চা চামচ (10 g)",
-   "মাখন - ১ টেবিল চামচ (15 g)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "টমেটো - ১০০ g (ঐচ্ছিক)",
-   "লেবু - ১টি লেবু (50 g) (ঐচ্ছিক)",
-   "রান্নার তেল - ৩ টেবিল চামচ (45 ml)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "ময়দা - ৩০০ গ্রাম",
+   "ফেটা পনির - ২০০ গ্রাম",
+   "পেঁয়াজ - ১০০ গ্রাম",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম)",
+   "মাখন - ১ টেবিল চামচ (15 গ্রাম)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "টমেটো - ১০০ গ্রাম (ঐচ্ছিক)",
+   "লেবু - ১টি লেবু (50 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Crumble the feta into a bowl and stir in the chopped onion and parsley. Keep the filling dry so it does not soak through the dough.",
@@ -2608,7 +2694,11 @@
    "lemon"
   ],
   "description": "Sambusek — Palestinian fried pastries filled with cheese, onion and parsley.",
-  "description_bn": "সামবুসেক — পনির, পেঁয়াজ ও পার্সলে ভরা ফিলিস্তিনের ভাজা পেস্ট্রি।"
+  "description_bn": "সামবুসেক — পনির, পেঁয়াজ ও পার্সলে ভরা ফিলিস্তিনের ভাজা পেস্ট্রি।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fatayer-jibneh-palestine",
@@ -2637,17 +2727,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ময়দা - ৩০০ g",
-   "ফেটা পনির - ২০০ g",
-   "পেঁয়াজ - ১০০ g",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "পার্সলে - ২ চা চামচ (10 g)",
-   "জলপাই তেল - ১ টেবিল চামচ (20 ml)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "টমেটো - ১০০ g (ঐচ্ছিক)",
-   "লেবু - ১টি লেবু (50 g) (ঐচ্ছিক)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "ময়দা - ৩০০ গ্রাম",
+   "ফেটা পনির - ২০০ গ্রাম",
+   "পেঁয়াজ - ১০০ গ্রাম",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম)",
+   "জলপাই তেল - ১ টেবিল চামচ (20 মিলি)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "টমেটো - ১০০ গ্রাম (ঐচ্ছিক)",
+   "লেবু - ১টি লেবু (50 গ্রাম) (ঐচ্ছিক)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Crumble the feta into a bowl and stir in the chopped onion and parsley. Keep the filling dry so it does not soak through the dough.",
@@ -2721,7 +2811,11 @@
    "lemon"
   ],
   "description": "Fatayer jibneh — Palestinian cheese pastries with onion, parsley and olive oil.",
-  "description_bn": "ফাতায়ের জিবনেহ — পেঁয়াজ, পার্সলে ও জলপাই তেল দিয়ে ফিলিস্তিনের পনিরের পেস্ট্রি।"
+  "description_bn": "ফাতায়ের জিবনেহ — পেঁয়াজ, পার্সলে ও জলপাই তেল দিয়ে ফিলিস্তিনের পনিরের পেস্ট্রি।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fatayer-sabanekh-palestine",
@@ -2750,17 +2844,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ময়দা - ৩০০ g",
-   "পালং শাক - ৪০০ g",
-   "পেঁয়াজ - ১০০ g",
-   "লেবু - ১টি লেবু (50 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "জলপাই তেল - ১ টেবিল চামচ (20 ml)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "টমেটো - ১০০ g (ঐচ্ছিক)",
-   "পার্সলে - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "ময়দা - ৩০০ গ্রাম",
+   "পালং শাক - ৪০০ গ্রাম",
+   "পেঁয়াজ - ১০০ গ্রাম",
+   "লেবু - ১টি লেবু (50 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "জলপাই তেল - ১ টেবিল চামচ (20 মিলি)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "টমেটো - ১০০ গ্রাম (ঐচ্ছিক)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash the spinach well in several changes of cold water, then squeeze it dry in handfuls and chop it finely. Wet spinach makes the pastry soggy, so squeeze out as much water as you can.",
@@ -2832,7 +2926,11 @@
    "parsley"
   ],
   "description": "Fatayer sabanekh — Palestinian spinach pastries with onion, lemon and olive oil.",
-  "description_bn": "ফাতায়ের সাবানেখ — পেঁয়াজ, লেবু ও জলপাই তেল দিয়ে ফিলিস্তিনের পালং শাকের পেস্ট্রি।"
+  "description_bn": "ফাতায়ের সাবানেখ — পেঁয়াজ, লেবু ও জলপাই তেল দিয়ে ফিলিস্তিনের পালং শাকের পেস্ট্রি।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "manakish-lahm-palestine",
@@ -2864,20 +2962,20 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ময়দা - ৩০০ g",
-   "গরুর কিমা - ৫০০ g",
-   "পেঁয়াজ - ১০০ g",
-   "টমেটো - ১০০ g",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "ধনেপাতা - ২ চা চামচ (10 g)",
-   "জলপাই তেল - ৩০ ml",
-   "শুকনো ইস্ট - ৭ g",
-   "চিনি - ৫ g",
-   "ক্যাপসিকাম - ১৫০ g (ঐচ্ছিক)",
-   "লেবু - ১টি লেবু (50 g) (ঐচ্ছিক)",
-   "পার্সলে - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "ময়দা - ৩০০ গ্রাম",
+   "গরুর কিমা - ৫০০ গ্রাম",
+   "পেঁয়াজ - ১০০ গ্রাম",
+   "টমেটো - ১০০ গ্রাম",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম)",
+   "জলপাই তেল - ৩০ মিলি",
+   "শুকনো ইস্ট - ৭ গ্রাম",
+   "চিনি - ৫ গ্রাম",
+   "ক্যাপসিকাম - ১৫০ গ্রাম (ঐচ্ছিক)",
+   "লেবু - ১টি লেবু (50 গ্রাম) (ঐচ্ছিক)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Measure out the flour and set the beef mince, onion, tomato and coriander leaves ready on the counter. Chop the tomato finely so the topping spreads evenly.",
@@ -2949,7 +3047,11 @@
    "parsley"
   ],
   "description": "Manakish lahm — a Palestinian flatbread topped with spiced minced beef and tomato.",
-  "description_bn": "মানাকিশ লাহম — মশলাদার কিমা গরুর মাংস ও টমেটো দিয়ে ফিলিস্তিনের একটি ফ্ল্যাটব্রেড।"
+  "description_bn": "মানাকিশ লাহম — মশলাদার কিমা গরুর মাংস ও টমেটো দিয়ে ফিলিস্তিনের একটি ফ্ল্যাটব্রেড।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "manakish-jibneh-palestine",
@@ -2980,19 +3082,19 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ময়দা - ৩০০ g",
-   "ফেটা পনির - ২০০ g",
-   "পেঁয়াজ - ১০০ g",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "জলপাই তেল - ১ টেবিল চামচ (20 ml)",
-   "পার্সলে - ২ চা চামচ (10 g)",
-   "শুকনো ইস্ট - ৭ g",
-   "চিনি - ৫ g",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "টমেটো - ১০০ g (ঐচ্ছিক)",
-   "লেবু - ১টি লেবু (50 g) (ঐচ্ছিক)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "ময়দা - ৩০০ গ্রাম",
+   "ফেটা পনির - ২০০ গ্রাম",
+   "পেঁয়াজ - ১০০ গ্রাম",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "জলপাই তেল - ১ টেবিল চামচ (20 মিলি)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম)",
+   "শুকনো ইস্ট - ৭ গ্রাম",
+   "চিনি - ৫ গ্রাম",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "টমেটো - ১০০ গ্রাম (ঐচ্ছিক)",
+   "লেবু - ১টি লেবু (50 গ্রাম) (ঐচ্ছিক)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Measure out the flour and set the feta, onion and parsley ready on the counter. Crumble the feta into small pieces so it spreads evenly over the bread.",
@@ -3064,7 +3166,11 @@
    "lemon"
   ],
   "description": "Manakish jibneh — a Palestinian flatbread topped with cheese, onion and herbs.",
-  "description_bn": "মানাকিশ জিবনেহ — পনির, পেঁয়াজ ও ভেষজ দিয়ে ফিলিস্তিনের একটি ফ্ল্যাটব্রেড।"
+  "description_bn": "মানাকিশ জিবনেহ — পনির, পেঁয়াজ ও ভেষজ দিয়ে ফিলিস্তিনের একটি ফ্ল্যাটব্রেড।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kubbeh-mahshi-palestine",
@@ -3095,19 +3201,19 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "গরুর কিমা - ৫০০ g",
-   "বুলগুর - ৩০০ g",
-   "পেঁয়াজ - ১০০ g",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "ধনেপাতা - ২ চা চামচ (10 g)",
-   "ক্যাপসিকাম - ১৫০ g",
-   "ময়দা - ১০০ g",
-   "লেবু - ১টি লেবু (50 g) (ঐচ্ছিক)",
-   "টমেটো - ১০০ g (ঐচ্ছিক)",
-   "পার্সলে - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "রান্নার তেল - ৩ টেবিল চামচ (45 ml)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "গরুর কিমা - ৫০০ গ্রাম",
+   "বুলগুর - ৩০০ গ্রাম",
+   "পেঁয়াজ - ১০০ গ্রাম",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম)",
+   "ক্যাপসিকাম - ১৫০ গ্রাম",
+   "ময়দা - ১০০ গ্রাম",
+   "লেবু - ১টি লেবু (50 গ্রাম) (ঐচ্ছিক)",
+   "টমেটো - ১০০ গ্রাম (ঐচ্ছিক)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the bulgur in cold water and drain it well. Finely chop the onion and the capsicum and set them aside.",
@@ -3179,7 +3285,11 @@
    "parsley"
   ],
   "description": "Kubbeh mahshi — fried bulgur shells stuffed with spiced minced beef and onion.",
-  "description_bn": "কুব্বেহ মাহশি — মশলাদার কিমা গরুর মাংস ও পেঁয়াজ ভরা ভাজা বুলগুরের খোসা।"
+  "description_bn": "কুব্বেহ মাহশি — মশলাদার কিমা গরুর মাংস ও পেঁয়াজ ভরা ভাজা বুলগুরের খোসা।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kubbeh-nayyeh-palestine",
@@ -3209,18 +3319,18 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "গরুর কিমা - ৫০০ g",
-   "বুলগুর - ৩০০ g",
-   "পেঁয়াজ - ১০০ g",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "ধনেপাতা - ২ চা চামচ (10 g)",
-   "লেবু - ১টি লেবু (50 g)",
-   "জলপাই তেল - ৩০ ml",
-   "ক্যাপসিকাম - ১৫০ g (ঐচ্ছিক)",
-   "টমেটো - ১০০ g (ঐচ্ছিক)",
-   "পার্সলে - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "গরুর কিমা - ৫০০ গ্রাম",
+   "বুলগুর - ৩০০ গ্রাম",
+   "পেঁয়াজ - ১০০ গ্রাম",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম)",
+   "লেবু - ১টি লেবু (50 গ্রাম)",
+   "জলপাই তেল - ৩০ মিলি",
+   "ক্যাপসিকাম - ১৫০ গ্রাম (ঐচ্ছিক)",
+   "টমেটো - ১০০ গ্রাম (ঐচ্ছিক)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the bulgur in cold water and drain it well. Finely chop the onion and the coriander leaves and set them aside in separate bowls.",
@@ -3294,7 +3404,11 @@
    "parsley"
   ],
   "description": "Kubbeh nayyeh — raw minced beef kneaded with bulgur, onion and herbs, a Levantine delicacy.",
-  "description_bn": "কুব্বেহ নাইয়েহ — বুলগুর, পেঁয়াজ ও ভেষজ দিয়ে মাখানো কাঁচা কিমা গরুর মাংস, লেভান্টের একটি বিশেষ খাবার।"
+  "description_bn": "কুব্বেহ নাইয়েহ — বুলগুর, পেঁয়াজ ও ভেষজ দিয়ে মাখানো কাঁচা কিমা গরুর মাংস, লেভান্টের একটি বিশেষ খাবার।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shish-barak-palestine",
@@ -3325,19 +3439,19 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ময়দা - ৩০০ g",
-   "গরুর কিমা - ৫০০ g",
-   "দই - ৪০০ g",
-   "পেঁয়াজ - ১০০ g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "ধনেপাতা - ২ চা চামচ (10 g)",
-   "লেবু - ১টি লেবু (50 g) (ঐচ্ছিক)",
-   "ক্যাপসিকাম - ১৫০ g (ঐচ্ছিক)",
-   "টমেটো - ১০০ g (ঐচ্ছিক)",
-   "রান্নার তেল - ৩ টেবিল চামচ (45 ml)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "ময়দা - ৩০০ গ্রাম",
+   "গরুর কিমা - ৫০০ গ্রাম",
+   "দই - ৪০০ গ্রাম",
+   "পেঁয়াজ - ১০০ গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম)",
+   "লেবু - ১টি লেবু (50 গ্রাম) (ঐচ্ছিক)",
+   "ক্যাপসিকাম - ১৫০ গ্রাম (ঐচ্ছিক)",
+   "টমেটো - ১০০ গ্রাম (ঐচ্ছিক)",
+   "রান্নার তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Finely chop the onion and the garlic and set them aside. Keep the yogurt at room temperature so it does not split when it is warmed.",
@@ -3410,7 +3524,11 @@
    "tomato"
   ],
   "description": "Shish barak — small meat dumplings simmered in yogurt sauce with onion and garlic, a Levantine classic.",
-  "description_bn": "শিশ বারাক — পেঁয়াজ ও রসুন দিয়ে দইয়ের সসে সিদ্ধ করা ছোট মাংসের ডাম্পলিং, লেভান্টের একটি ক্লাসিক খাবার।"
+  "description_bn": "শিশ বারাক — পেঁয়াজ ও রসুন দিয়ে দইয়ের সসে সিদ্ধ করা ছোট মাংসের ডাম্পলিং, লেভান্টের একটি ক্লাসিক খাবার।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "baba-ghanoush-palestine",
@@ -3517,7 +3635,11 @@
    "yogurt"
   ],
   "description": "Baba ghanoush — smoky roasted aubergine mashed with tahini, lemon and garlic, served with bread.",
-  "description_bn": "বাবা গানুশ — ধোঁয়ার গন্ধযুক্ত ভাজা বেগুন তাহিনি, লেবু ও রসুন দিয়ে মেখে রুটির সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "বাবা গানুশ — ধোঁয়ার গন্ধযুক্ত ভাজা বেগুন তাহিনি, লেবু ও রসুন দিয়ে মেখে রুটির সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tabbouleh-palestine",
@@ -3621,7 +3743,11 @@
    "cucumber"
   ],
   "description": "Tabbouleh — a bright parsley salad with bulgur, tomato and lemon, a fresh Levantine meze.",
-  "description_bn": "তাব্বুলেহ — পার্সলে, বুলগুর, টমেটো ও লেবুর তাজা সালাদ, লেভান্টের জনপ্রিয় মেজে।"
+  "description_bn": "তাব্বুলেহ — পার্সলে, বুলগুর, টমেটো ও লেবুর তাজা সালাদ, লেভান্টের জনপ্রিয় মেজে।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "awwama-palestine",
@@ -3727,7 +3853,11 @@
    "elach"
   ],
   "description": "Awwama — crisp fried dough balls drowned in rose-scented sugar syrup, a Levantine sweet for celebrations.",
-  "description_bn": "আওয়ামা — গোলাপের গন্ধযুক্ত চিনির সিরাপে ভেজানো মচমচে ভাজা ময়দার বল, উৎসবের মিষ্টি।"
+  "description_bn": "আওয়ামা — গোলাপের গন্ধযুক্ত চিনির সিরাপে ভেজানো মচমচে ভাজা ময়দার বল, উৎসবের মিষ্টি।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sfeeha-palestine",
@@ -3841,7 +3971,11 @@
    "tahini"
   ],
   "description": "Sfeeha — open-faced meat pies with spiced minced beef, tomato and onion on a thin yeasted dough.",
-  "description_bn": "সফিহা — পাতলা খামিরের রুটির ওপর মসলাযুক্ত কিমা, টমেটো ও পেঁয়াজ দিয়ে বানানো খোলা মাংসের পিঠা।"
+  "description_bn": "সফিহা — পাতলা খামিরের রুটির ওপর মসলাযুক্ত কিমা, টমেটো ও পেঁয়াজ দিয়ে বানানো খোলা মাংসের পিঠা।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rishta-palestine",
@@ -3949,7 +4083,11 @@
    "lemon"
   ],
   "description": "Rishta — a Palestinian comfort dish of hand-cut pasta ribbons simmered with lentils, onion and olive oil.",
-  "description_bn": "রিশতা — হাতে কাটা পাস্তার ফিতা মসুর ডাল, পেঁয়াজ ও জলপাই তেল দিয়ে রান্না করা ফিলিস্তিনের প্রিয় খাবার।"
+  "description_bn": "রিশতা — হাতে কাটা পাস্তার ফিতা মসুর ডাল, পেঁয়াজ ও জলপাই তেল দিয়ে রান্না করা ফিলিস্তিনের প্রিয় খাবার।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mujaddara-palestine",
@@ -4055,7 +4193,11 @@
    "lemon"
   ],
   "description": "Mujaddara — lentils and rice cooked together and topped with caramelised onions, a humble Levantine classic.",
-  "description_bn": "মুজাদ্দারা — মসুর ডাল ও ভাত একসঙ্গে রান্না করে ক্যারামেল করা পেঁয়াজ দিয়ে সাজানো হয়, লেভান্টের ঐতিহ্যবাহী খাবার।"
+  "description_bn": "মুজাদ্দারা — মসুর ডাল ও ভাত একসঙ্গে রান্না করে ক্যারামেল করা পেঁয়াজ দিয়ে সাজানো হয়, লেভান্টের ঐতিহ্যবাহী খাবার।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shakshuka-palestine",
@@ -4167,7 +4309,11 @@
    "feta"
   ],
   "description": "Shakshuka — eggs poached in a simmering tomato, pepper and onion sauce, scooped up with warm bread.",
-  "description_bn": "শাকশুকা — টমেটো, ক্যাপসিকাম ও পেঁয়াজের ঝোলে ডিম পোচ করা হয়, গরম রুটি দিয়ে খাওয়া হয়।"
+  "description_bn": "শাকশুকা — টমেটো, ক্যাপসিকাম ও পেঁয়াজের ঝোলে ডিম পোচ করা হয়, গরম রুটি দিয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zibdiyeh-palestine",
@@ -4279,7 +4425,11 @@
    "olive-oil"
   ],
   "description": "Zibdiyeh — a Gazan speciality of shrimp cooked in a spicy tomato sauce with garlic, chilli and lemon.",
-  "description_bn": "জিবদিয়েহ — গাজার বিশেষ খাবার; চিংড়ি মসলাযুক্ত টমেটোর ঝোলে রসুন, মরিচ ও লেবু দিয়ে রান্না করা হয়।"
+  "description_bn": "জিবদিয়েহ — গাজার বিশেষ খাবার; চিংড়ি মসলাযুক্ত টমেটোর ঝোলে রসুন, মরিচ ও লেবু দিয়ে রান্না করা হয়।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kebab-hindi-palestine",
@@ -4393,7 +4543,11 @@
    "lemon"
   ],
   "description": "Kebab hindi — small beef kebabs baked in a rich tomato sauce with onion and allspice, eaten with rice or bread.",
-  "description_bn": "কাবাব হিন্দি — ছোট গরুর কাবাব ঘন টমেটোর ঝোলে পেঁয়াজ ও অলস্পাইস দিয়ে বেক করা হয়, ভাত বা রুটির সঙ্গে খাওয়া হয়।"
+  "description_bn": "কাবাব হিন্দি — ছোট গরুর কাবাব ঘন টমেটোর ঝোলে পেঁয়াজ ও অলস্পাইস দিয়ে বেক করা হয়, ভাত বা রুটির সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shawarma-palestine",
@@ -4511,7 +4665,11 @@
    "pita"
   ],
   "description": "Palestinian shawarma — spiced chicken shaved off the spit and wrapped in pita with garlic sauce, pickles and sumac onions.",
-  "description_bn": "শাওয়ারমা — মসলাযুক্ত মুরগি শিক থেকে কেটে পিটায় মুড়িয়ে রসুনের সস, আচার ও সুমাক-পেঁয়াজের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "শাওয়ারমা — মসলাযুক্ত মুরগি শিক থেকে কেটে পিটায় মুড়িয়ে রসুনের সস, আচার ও সুমাক-পেঁয়াজের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ghriba-palestine",
@@ -4620,7 +4778,11 @@
    "milk"
   ],
   "description": "Crumbly melt-in-the-mouth almond shortbread cookies, a simple Palestinian sweet for tea time.",
-  "description_bn": "মুখে গলে যাওয়া ঝুরঝুরে বাদামের শর্টব্রেড কুকি, চায়ের সময়ের জন্য ফিলিস্তিনের সহজ মিষ্টি।"
+  "description_bn": "মুখে গলে যাওয়া ঝুরঝুরে বাদামের শর্টব্রেড কুকি, চায়ের সময়ের জন্য ফিলিস্তিনের সহজ মিষ্টি।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nammoura-palestine",
@@ -4734,7 +4896,11 @@
    "coconut-flakes"
   ],
   "description": "Moist semolina cake soaked in lemon syrup and studded with almonds, cut into squares for sharing.",
-  "description_bn": "লেবুর সিরায় ভেজানো নরম সুজির কেক বাদাম দিয়ে সাজিয়ে ভাগ করে খাওয়ার জন্য চৌকো করে কাটা হয়।"
+  "description_bn": "লেবুর সিরায় ভেজানো নরম সুজির কেক বাদাম দিয়ে সাজিয়ে ভাগ করে খাওয়ার জন্য চৌকো করে কাটা হয়।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "halawet-jibn-palestine",
@@ -4845,7 +5011,11 @@
    "coconut-flakes"
   ],
   "description": "Soft semolina and cheese rolls filled with cream and topped with pistachio — a beloved Levantine sweet.",
-  "description_bn": "সুজি ও পনিরের নরম রোল ক্রিম ভরে পেস্তা দিয়ে সাজানো হয় — লেভান্তের প্রিয় মিষ্টি।"
+  "description_bn": "সুজি ও পনিরের নরম রোল ক্রিম ভরে পেস্তা দিয়ে সাজানো হয় — লেভান্তের প্রিয় মিষ্টি।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kubbeh-saniyeh-palestine",
@@ -4962,7 +5132,11 @@
    "sumac"
   ],
   "description": "Baked tray kibbeh — a bulgur and beef shell layered over spiced minced beef and pine nuts, cut into diamonds.",
-  "description_bn": "ট্রেতে বেক করা কিব্বেহ — বুলগুর ও গরুর মাংসের খোলের নিচে মশলা দেওয়া কিমা ও পাইন বাদাম, হীরার আকারে কাটা হয়।"
+  "description_bn": "ট্রেতে বেক করা কিব্বেহ — বুলগুর ও গরুর মাংসের খোলের নিচে মশলা দেওয়া কিমা ও পাইন বাদাম, হীরার আকারে কাটা হয়।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "labneh-palestine",
@@ -5070,7 +5244,11 @@
    "tomato"
   ],
   "description": "Thick strained yogurt drizzled with olive oil and served with olives — a creamy Palestinian breakfast staple.",
-  "description_bn": "ঘন ছাঁকা দই জলপাই তেল দিয়ে সাজিয়ে জলপাইয়ের সঙ্গে পরিবেশন করা হয় — ফিলিস্তিনের ক্রিমি নাশতার প্রধান পদ।"
+  "description_bn": "ঘন ছাঁকা দই জলপাই তেল দিয়ে সাজিয়ে জলপাইয়ের সঙ্গে পরিবেশন করা হয় — ফিলিস্তিনের ক্রিমি নাশতার প্রধান পদ।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "barazek-palestine",
@@ -5184,7 +5362,11 @@
    "almond"
   ],
   "description": "Thin buttery cookies coated in sesame and crushed pistachio, crisp and fragrant with coffee or tea.",
-  "description_bn": "তিল ও গুঁড়ো পেস্তায় মোড়ানো পাতলা মাখনের কুকি, কফি বা চায়ের সঙ্গে মুচমুচে ও সুগন্ধি।"
+  "description_bn": "তিল ও গুঁড়ো পেস্তায় মোড়ানো পাতলা মাখনের কুকি, কফি বা চায়ের সঙ্গে মুচমুচে ও সুগন্ধি।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mamoul-palestine",
@@ -5299,7 +5481,11 @@
    "baking-powder"
   ],
   "description": "Delicate semolina shortbread cookies filled with dates or nuts, pressed in carved moulds for festive tables.",
-  "description_bn": "খেজুর বা বাদাম ভরা নাজুক সুজির শর্টব্রেড কুকি, খোদাই করা ছাঁচে চেপে উৎসবের টেবিলের জন্য তৈরি করা হয়।"
+  "description_bn": "খেজুর বা বাদাম ভরা নাজুক সুজির শর্টব্রেড কুকি, খোদাই করা ছাঁচে চেপে উৎসবের টেবিলের জন্য তৈরি করা হয়।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "makdous-palestine",
@@ -5407,7 +5593,11 @@
    "chilli-powder"
   ],
   "description": "Baby eggplants stuffed with walnuts and garlic, cured in olive oil — a prized Palestinian preserve eaten with bread.",
-  "description_bn": "আখরোট ও রসুন ভরা ছোট বেগুন জলপাই তেলে সংরক্ষিত — রুটির সঙ্গে খাওয়া ফিলিস্তিনের মূল্যবান আচার।"
+  "description_bn": "আখরোট ও রসুন ভরা ছোট বেগুন জলপাই তেলে সংরক্ষিত — রুটির সঙ্গে খাওয়া ফিলিস্তিনের মূল্যবান আচার।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bazella-palestine",
@@ -5521,7 +5711,11 @@
    "olive-oil"
   ],
   "description": "Tender green peas stewed with mutton, tomato and lemon — a classic Palestinian home stew over rice.",
-  "description_bn": "নরম সবুজ মটরশুঁটি গরুর মাংস, টমেটো ও লেবু দিয়ে ঝোল করা হয় — ভাতের সঙ্গে ফিলিস্তিনের ক্লাসিক ঘরোয়া ঝোল।"
+  "description_bn": "নরম সবুজ মটরশুঁটি গরুর মাংস, টমেটো ও লেবু দিয়ে ঝোল করা হয় — ভাতের সঙ্গে ফিলিস্তিনের ক্লাসিক ঘরোয়া ঝোল।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fasoulia-palestine",
@@ -5635,7 +5829,11 @@
    "olive-oil"
   ],
   "description": "Green beans slow-cooked with mutton and tomato in a lemony stew, a comforting Palestinian family dish served with rice.",
-  "description_bn": "সবুজ শিম গরুর মাংস ও টমেটো দিয়ে লেবুর ঝোলে ধীরে রান্না করা হয়, ভাতের সঙ্গে পরিবেশিত ফিলিস্তিনের আরামদায়ক পারিবারিক পদ।"
+  "description_bn": "সবুজ শিম গরুর মাংস ও টমেটো দিয়ে লেবুর ঝোলে ধীরে রান্না করা হয়, ভাতের সঙ্গে পরিবেশিত ফিলিস্তিনের আরামদায়ক পারিবারিক পদ।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arayes-palestine",
@@ -5749,7 +5947,11 @@
    "feta"
   ],
   "description": "Pita stuffed with spiced minced beef and grilled crisp, a Levantine street favourite.",
-  "description_bn": "মসলাদার কিমা গরুর মাংস ভরা পিটা মুচমুচে করে গ্রিল করা, লেভান্তের রাস্তার প্রিয় খাবার।"
+  "description_bn": "মসলাদার কিমা গরুর মাংস ভরা পিটা মুচমুচে করে গ্রিল করা, লেভান্তের রাস্তার প্রিয় খাবার।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kebab-halabi",
@@ -5860,7 +6062,11 @@
    "dhonepata"
   ],
   "description": "Spiced minced beef kebabs grilled and served with tomato and parsley, an Aleppo-style favourite in Palestine.",
-  "description_bn": "মসলাদার কিমা গরুর মাংসের কাবাব গ্রিল করে টমেটো ও ধনেপাতার সঙ্গে পরিবেশিত, ফিলিস্তিনে প্রিয় আলেপ্পো ধাঁচের পদ।"
+  "description_bn": "মসলাদার কিমা গরুর মাংসের কাবাব গ্রিল করে টমেটো ও ধনেপাতার সঙ্গে পরিবেশিত, ফিলিস্তিনে প্রিয় আলেপ্পো ধাঁচের পদ।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kaak-al-quds",
@@ -5969,7 +6175,11 @@
    "milk"
   ],
   "description": "Jerusalem's sesame-coated bread rings, crisp outside and soft inside, eaten with za'atar.",
-  "description_bn": "জেরুজালেমের তিল মোড়ানো রুটির রিং, বাইরে মুচমুচে ভেতরে নরম, জা'তারের সঙ্গে খাওয়া হয়।"
+  "description_bn": "জেরুজালেমের তিল মোড়ানো রুটির রিং, বাইরে মুচমুচে ভেতরে নরম, জা'তারের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "manakish-zaatar",
@@ -6084,7 +6294,11 @@
    "lemon"
   ],
   "description": "Flatbread topped with za'atar and olive oil, baked until crisp — a Palestinian breakfast classic.",
-  "description_bn": "জা'তার ও জলপাই তেল দিয়ে সাজানো ফ্ল্যাটব্রেড, মুচমুচে করে বেক করা — ফিলিস্তিনের নাশতার ক্লাসিক।"
+  "description_bn": "জা'তার ও জলপাই তেল দিয়ে সাজানো ফ্ল্যাটব্রেড, মুচমুচে করে বেক করা — ফিলিস্তিনের নাশতার ক্লাসিক।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "muhallabia",
@@ -6194,7 +6408,11 @@
    "orange-zest"
   ],
   "description": "Palestinian muhallabia — a silky milk pudding set with starch and rose water, topped with pistachio.",
-  "description_bn": "ফিলিস্তিনি মুহাল্লাবিয়া — স্টার্চ ও গোলাপজলে জমানো মসৃণ দুধের পুডিং, উপরে পেস্তা।"
+  "description_bn": "ফিলিস্তিনি মুহাল্লাবিয়া — স্টার্চ ও গোলাপজলে জমানো মসৃণ দুধের পুডিং, উপরে পেস্তা।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "qatayef-palestine",
@@ -6306,7 +6524,11 @@
    "pistachio"
   ],
   "description": "Palestinian qatayef — small griddle pancakes filled with walnuts and cinnamon, soaked in rose syrup.",
-  "description_bn": "ফিলিস্তিনি কাতায়েফ — আখরোট ও দারুচিনি ভরা ছোট তাওয়ার প্যানকেক, গোলাপ সিরাপে ভেজানো।"
+  "description_bn": "ফিলিস্তিনি কাতায়েফ — আখরোট ও দারুচিনি ভরা ছোট তাওয়ার প্যানকেক, গোলাপ সিরাপে ভেজানো।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hummus-palestine",
@@ -6418,7 +6640,11 @@
    "parsley"
   ],
   "description": "Palestinian hummus — silky chickpeas whipped with tahini, lemon and garlic, swirled with olive oil.",
-  "description_bn": "ফিলিস্তিনি হুমুস — তাহিনি, লেবু ও রসুন দিয়ে মসৃণ করে বাটা ছোলা, জলপাই তেল ছিটিয়ে পরিবেশন।"
+  "description_bn": "ফিলিস্তিনি হুমুস — তাহিনি, লেবু ও রসুন দিয়ে মসৃণ করে বাটা ছোলা, জলপাই তেল ছিটিয়ে পরিবেশন।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "falafel-palestine",
@@ -6534,7 +6760,11 @@
    "pita"
   ],
   "description": "Palestinian falafel — crisp chickpea fritters with herbs and cumin, eaten in flatbread with salad.",
-  "description_bn": "ফিলিস্তিনি ফালাফেল — ভেষজ ও জিরা দেওয়া মুচমুচে ছোলার বড়া, ফ্ল্যাটব্রেডে সালাদ দিয়ে খাওয়া হয়।"
+  "description_bn": "ফিলিস্তিনি ফালাফেল — ভেষজ ও জিরা দেওয়া মুচমুচে ছোলার বড়া, ফ্ল্যাটব্রেডে সালাদ দিয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "warak-enab-palestine",
@@ -6648,7 +6878,11 @@
    "pudina"
   ],
   "description": "Palestinian warak enab — vine leaves stuffed with beef and rice, layered in a pot and cooked in lemon broth.",
-  "description_bn": "ফিলিস্তিনি ওয়ারাক এনাব — গরুর মাংস ও ভাত ভরা আঙুরপাতা হাঁড়িতে সাজিয়ে লেবুর ঝোলে রান্না।"
+  "description_bn": "ফিলিস্তিনি ওয়ারাক এনাব — গরুর মাংস ও ভাত ভরা আঙুরপাতা হাঁড়িতে সাজিয়ে লেবুর ঝোলে রান্না।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "malfouf",
@@ -6762,7 +6996,11 @@
    "pudina"
   ],
   "description": "Palestinian malfouf — cabbage leaves rolled around beef and rice, simmered in lemon and tomato.",
-  "description_bn": "ফিলিস্তিনি মালফুফ — গরুর মাংস ও ভাত বাঁধাকপির পাতায় মুড়ে লেবু ও টমেটোতে সিদ্ধ।"
+  "description_bn": "ফিলিস্তিনি মালফুফ — গরুর মাংস ও ভাত বাঁধাকপির পাতায় মুড়ে লেবু ও টমেটোতে সিদ্ধ।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "qidreh-palestine",
@@ -6874,7 +7112,11 @@
    "sumac"
   ],
   "description": "Palestinian qidreh — chickpeas, lamb and rice slow-cooked in a clay pot, the signature dish of Hebron.",
-  "description_bn": "ফিলিস্তিনি কিদরেহ — ছোলা, ভেড়ার মাংস ও ভাত মাটির পাত্রে ধীরে রান্না, হেবরনের স্বাক্ষর খাবার।"
+  "description_bn": "ফিলিস্তিনি কিদরেহ — ছোলা, ভেড়ার মাংস ও ভাত মাটির পাত্রে ধীরে রান্না, হেবরনের স্বাক্ষর খাবার।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fattoush-palestine",
@@ -6901,14 +7143,14 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "টমেটো - 2 medium (200 g)",
-   "শসা - 200 g",
-   "পেঁয়াজ - 2 medium (200 g)",
-   "পিটা রুটি - 4 pita breads",
-   "লেবু - 1 lemon",
-   "পার্সলে - 1 small bunch (20 g)",
-   "জলপাই তেল - 3 tablespoons (ঐচ্ছিক)",
-   "গোলমরিচ - 1/2 teaspoon (ঐচ্ছিক)",
+   "টমেটো - 2 মাঝারি (200 গ্রাম)",
+   "শসা - 200 গ্রাম",
+   "পেঁয়াজ - 2 মাঝারি (200 গ্রাম)",
+   "পিটা রুটি - 4",
+   "লেবু - 1 লেবু",
+   "পার্সলে - 1 ছোট আঁটি (20 গ্রাম)",
+   "জলপাই তেল - 3 টেবিল চামচ (ঐচ্ছিক)",
+   "গোলমরিচ - 1/2 চা চামচ (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -6982,7 +7224,11 @@
    "black-pepper"
   ],
   "description": "Palestinian fattoush — toasted bread salad with tomato and cucumber.",
-  "description_bn": "ফিলিস্তিনের ফাত্তুশ — টমেটো ও শসা দিয়ে ভাজা রুটির সালাদ।"
+  "description_bn": "ফিলিস্তিনের ফাত্তুশ — টমেটো ও শসা দিয়ে ভাজা রুটির সালাদ।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sayadieh-palestine",
@@ -7010,14 +7256,14 @@
    "Water - 1 litre (as needed)"
   ],
   "ingredients_bn": [
-   "বাসমতি চাল (সাধারণ) - 300 g",
-   "কড মাছ - 500 g",
-   "পেঁয়াজ - ২টি মাঝারি পেঁয়াজ, 200 g",
-   "টমেটো - 300 g, প্রায় ৩টি মাঝারি",
-   "পার্সলে - ২ টেবিল চামচ, কুচি করা (10 g)",
+   "বাসমতি চাল (সাধারণ) - 300 গ্রাম",
+   "কড মাছ - 500 গ্রাম",
+   "পেঁয়াজ - ২টি মাঝারি পেঁয়াজ, 200 গ্রাম",
+   "টমেটো - 300 গ্রাম, প্রায় ৩টি মাঝারি",
+   "পার্সলে - ২ টেবিল চামচ, কুচি করা (10 গ্রাম)",
    "লেবু - ১টি লেবু, রস করা",
-   "কাঠবাদাম - 50 g (ঐচ্ছিক)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
+   "কাঠবাদাম - 50 গ্রাম (ঐচ্ছিক)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - ১ লিটার (প্রয়োজনমতো)"
   ],
@@ -7092,7 +7338,11 @@
    "black-pepper"
   ],
   "description": "Palestinian fish rice with caramelised onion and tomato, the sayadieh.",
-  "description_bn": "ক্যারামেলাইজড পেঁয়াজ ও টমেটো দিয়ে ফিলিস্তিনের মাছের ভাত, সায়াদিয়েহ।"
+  "description_bn": "ক্যারামেলাইজড পেঁয়াজ ও টমেটো দিয়ে ফিলিস্তিনের মাছের ভাত, সায়াদিয়েহ।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "taboon",
@@ -7118,14 +7368,14 @@
    "Black Pepper - 1/2 teaspoon (2 g) (optional)"
   ],
   "ingredients_bn": [
-   "ময়দা - 400 g",
-   "ইস্ট - ২ চা চামচ (7 g)",
-   "দুধ - 250 ml",
-   "জলপাই তেল - ৩ টেবিল চামচ (30 ml)",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
-   "ক্যাস্টার সুগার - 100 g",
-   "তিল - ২ টেবিল চামচ (10 g) (ঐচ্ছিক)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g) (ঐচ্ছিক)"
+   "ময়দা - 400 গ্রাম",
+   "ইস্ট - ২ চা চামচ (7 গ্রাম)",
+   "দুধ - 250 মিলি",
+   "জলপাই তেল - ৩ টেবিল চামচ (30 মিলি)",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
+   "ক্যাস্টার সুগার - 100 গ্রাম",
+   "তিল - ২ টেবিল চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Read the whole recipe once and set out every ingredient on the counter, measured and ready. Wash your hands well and tie back long hair before you start.",
@@ -7198,7 +7448,11 @@
    "black-pepper"
   ],
   "description": "Palestinian taboon bread baked on hot stones, the taboon.",
-  "description_bn": "গরম পাথরে বেক করা ফিলিস্তিনের তাবুন রুটি, তাবুন।"
+  "description_bn": "গরম পাথরে বেক করা ফিলিস্তিনের তাবুন রুটি, তাবুন।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "freekeh-palestine",
@@ -7226,13 +7480,13 @@
    "Water - 1 litre (as needed)"
   ],
   "ingredients_bn": [
-   "বুলগুর - 300 g",
-   "মুরগির বুকের মাংস - 500 g",
-   "পেঁয়াজ - ২টি মাঝারি পেঁয়াজ, 200 g",
-   "টমেটো - 300 g, প্রায় ৩টি মাঝারি",
-   "পার্সলে - ২ টেবিল চামচ, কুচি করা (10 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "কাঠবাদাম - 50 g (ঐচ্ছিক)",
+   "বুলগুর - 300 গ্রাম",
+   "মুরগির বুকের মাংস - 500 গ্রাম",
+   "পেঁয়াজ - ২টি মাঝারি পেঁয়াজ, 200 গ্রাম",
+   "টমেটো - 300 গ্রাম, প্রায় ৩টি মাঝারি",
+   "পার্সলে - ২ টেবিল চামচ, কুচি করা (10 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "কাঠবাদাম - 50 গ্রাম (ঐচ্ছিক)",
    "লেবু - ১টি লেবু, রস করা (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - ১ লিটার (প্রয়োজনমতো)"
@@ -7308,7 +7562,11 @@
    "lemon"
   ],
   "description": "Palestinian freekeh — smoked green wheat with chicken and tomato.",
-  "description_bn": "ফিলিস্তিনের ফ্রিকেহ — মুরগি ও টমেটো দিয়ে ধোঁয়া দেওয়া সবুজ গম।"
+  "description_bn": "ফিলিস্তিনের ফ্রিকেহ — মুরগি ও টমেটো দিয়ে ধোঁয়া দেওয়া সবুজ গম।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kaak-palestine",
@@ -7336,14 +7594,14 @@
    "Cooking oil - 3 tablespoons"
   ],
   "ingredients_bn": [
-   "ময়দা - 400 g",
-   "তিল - ২ টেবিল চামচ (10 g)",
+   "ময়দা - 400 গ্রাম",
+   "তিল - ২ টেবিল চামচ (10 গ্রাম)",
    "ডিম - ৪টি ডিম",
-   "দুধ - 250 ml",
-   "ইস্ট - ২ চা চামচ (7 g)",
-   "ক্যাস্টার সুগার - 100 g",
-   "জলপাই তেল - ৩ টেবিল চামচ (30 ml) (ঐচ্ছিক)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
+   "দুধ - 250 মিলি",
+   "ইস্ট - ২ চা চামচ (7 গ্রাম)",
+   "ক্যাস্টার সুগার - 100 গ্রাম",
+   "জলপাই তেল - ৩ টেবিল চামচ (30 মিলি) (ঐচ্ছিক)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "রান্নার তেল - ৩ টেবিল চামচ"
   ],
@@ -7418,7 +7676,11 @@
    "black-pepper"
   ],
   "description": "Palestinian sesame bread rings, the ka'ak — eaten with za'atar.",
-  "description_bn": "ফিলিস্তিনের তিলের রুটির আংটি, কা'আক — জা'আতারের সাথে খাওয়া হয়।"
+  "description_bn": "ফিলিস্তিনের তিলের রুটির আংটি, কা'আক — জা'আতারের সাথে খাওয়া হয়।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fatteh-palestine",
@@ -7445,14 +7707,14 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "ছোলা - 400 g সেদ্ধ ছোলা",
+   "ছোলা - 400 গ্রাম সেদ্ধ ছোলা",
    "পিটা রুটি - ৪টি পিটা রুটি",
-   "দই - 400 g",
-   "রসুন - ২ চা চামচ, কুচি করা (10 g)",
+   "দই - 400 গ্রাম",
+   "রসুন - ২ চা চামচ, কুচি করা (10 গ্রাম)",
    "লেবু - ১টি লেবু, রস করা",
-   "পার্সলে - ২ টেবিল চামচ, কুচি করা (10 g)",
-   "জলপাই তেল - ৩ টেবিল চামচ (30 ml) (ঐচ্ছিক)",
-   "পাপরিকা - ১ চা চামচ (5 g) (ঐচ্ছিক)",
+   "পার্সলে - ২ টেবিল চামচ, কুচি করা (10 গ্রাম)",
+   "জলপাই তেল - ৩ টেবিল চামচ (30 মিলি) (ঐচ্ছিক)",
+   "পাপরিকা - ১ চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -7526,7 +7788,11 @@
    "paprika"
   ],
   "description": "Palestinian chickpea fatteh — crisp bread layered with chickpeas, yoghurt and garlic.",
-  "description_bn": "ফিলিস্তিনের ছোলার ফাত্তেহ — মচমচে রুটি, ছোলা, দই ও রসুন দিয়ে স্তরযুক্ত।"
+  "description_bn": "ফিলিস্তিনের ছোলার ফাত্তেহ — মচমচে রুটি, ছোলা, দই ও রসুন দিয়ে স্তরযুক্ত।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "maqluba-palestine",
@@ -7554,14 +7820,14 @@
    "Water - 1 litre (as needed)"
   ],
   "ingredients_bn": [
-   "বাসমতি চাল (সাধারণ) - 300 g",
-   "মুরগির বুকের মাংস - 500 g",
-   "বেগুন - 400 g",
-   "আলু - 300 g",
-   "টমেটো - 300 g, প্রায় ৩টি মাঝারি",
-   "পেঁয়াজ - ২টি মাঝারি পেঁয়াজ, 200 g",
-   "গোলমরিচ - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
-   "বাঁধাকপি - 200 g (ঐচ্ছিক)",
+   "বাসমতি চাল (সাধারণ) - 300 গ্রাম",
+   "মুরগির বুকের মাংস - 500 গ্রাম",
+   "বেগুন - 400 গ্রাম",
+   "আলু - 300 গ্রাম",
+   "টমেটো - 300 গ্রাম, প্রায় ৩টি মাঝারি",
+   "পেঁয়াজ - ২টি মাঝারি পেঁয়াজ, 200 গ্রাম",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "বাঁধাকপি - 200 গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - ১ লিটার (প্রয়োজনমতো)"
   ],
@@ -7636,7 +7902,11 @@
    "cabbage"
   ],
   "description": "Palestinian upside-down rice with chicken, eggplant and potato, flipped from the pot.",
-  "description_bn": "মুরগি, বেগুন ও আলু দিয়ে ফিলিস্তিনের উল্টো ভাত, পাত্র থেকে উল্টে পরিবেশন করা হয়।"
+  "description_bn": "মুরগি, বেগুন ও আলু দিয়ে ফিলিস্তিনের উল্টো ভাত, পাত্র থেকে উল্টে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mloukiyyeh",
@@ -7749,7 +8019,11 @@
    "chilli-powder"
   ],
   "description": "Palestinian jute leaf stew with chicken, garlic and coriander, served over rice.",
-  "description_bn": "ফিলিস্তিনের পাট শাকের স্টু, মুরগি, রসুন ও ধনেপাতা দিয়ে, ভাতের ওপর পরিবেশন করা হয়।"
+  "description_bn": "ফিলিস্তিনের পাট শাকের স্টু, মুরগি, রসুন ও ধনেপাতা দিয়ে, ভাতের ওপর পরিবেশন করা হয়।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kousa-mahshi",
@@ -7865,7 +8139,11 @@
    "lemon"
   ],
   "description": "Palestinian zucchini stuffed with rice and minced meat, cooked in garlicky tomato broth.",
-  "description_bn": "ফিলিস্তিনের জুকিনি, ভেতরে চাল ও কিমা মাংসের পুর, রসুনের টমেটো ঝোলে রান্না করা।"
+  "description_bn": "ফিলিস্তিনের জুকিনি, ভেতরে চাল ও কিমা মাংসের পুর, রসুনের টমেটো ঝোলে রান্না করা।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sumaghiyeh",
@@ -7977,7 +8255,11 @@
    "kacha-morich"
   ],
   "description": "Gazan stew of lamb, chard and chickpeas in a deep-red sumac sauce.",
-  "description_bn": "গাজার মাংস, শাক ও ছোলার ঝোল, গাঢ় লাল সুমাক সসে রান্না করা হয়।"
+  "description_bn": "গাজার মাংস, শাক ও ছোলার ঝোল, গাঢ় লাল সুমাক সসে রান্না করা হয়।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "maftoul",
@@ -8089,7 +8371,11 @@
    "lemon"
   ],
   "description": "Hand-rolled Palestinian couscous pearls steamed and served with chicken and broth.",
-  "description_bn": "হাতে গড়া ফিলিস্তিনি কুসকুস দানা ভাপে রান্না করে মুরগি ও ঝোলসহ পরিবেশন করা হয়।"
+  "description_bn": "হাতে গড়া ফিলিস্তিনি কুসকুস দানা ভাপে রান্না করে মুরগি ও ঝোলসহ পরিবেশন করা হয়।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rummaniyya",
@@ -8199,7 +8485,11 @@
    "dhonepata"
   ],
   "description": "Palestinian lentil and eggplant stew finished with pomegranate seeds.",
-  "description_bn": "ফিলিস্তিনি মসুর ও বেগুনের ঝোল, উপরে ডালিমের দানা দেওয়া হয়।"
+  "description_bn": "ফিলিস্তিনি মসুর ও বেগুনের ঝোল, উপরে ডালিমের দানা দেওয়া হয়।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "knafeh",
@@ -8311,7 +8601,11 @@
    "orange-blossom-jol"
   ],
   "description": "Crisp shredded pastry with melted cheese and rose syrup — from Nablus.",
-  "description_bn": "মচমচে ছেঁড়া পেস্ট্রি গলানো চিজ ও গোলাপের সিরা দিয়ে — নাবলুস থেকে।"
+  "description_bn": "মচমচে ছেঁড়া পেস্ট্রি গলানো চিজ ও গোলাপের সিরা দিয়ে — নাবলুস থেকে।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "musakhan",
@@ -8420,7 +8714,11 @@
    "lemon"
   ],
   "description": "Roast chicken with sumac onions on flatbread — Palestine's national dish.",
-  "description_bn": "সুমাক পেঁয়াজ দিয়ে রোস্ট মুরগি ফ্ল্যাটব্রেডের উপরে — ফিলিস্তিনের জাতীয় খাবার।"
+  "description_bn": "সুমাক পেঁয়াজ দিয়ে রোস্ট মুরগি ফ্ল্যাটব্রেডের উপরে — ফিলিস্তিনের জাতীয় খাবার।",
+  "cuisines": [
+   "Palestine"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "palestinian-chicken-maqluba",
@@ -8480,7 +8778,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1311.8,
    "protein": 83.9,
@@ -8523,7 +8821,10 @@
   "description": "Palestinian Chicken Maqluba — upside-down rice with chicken, potato and carrot.",
   "description_bn": "প্যালেস্টিনিয়ান চিকেন মাকলুবা — মুরগি, আলু ও গাজর দিয়ে উল্টে তৈরি ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-beef-maqluba",
@@ -8583,7 +8884,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1481.8,
    "protein": 73.9,
@@ -8626,7 +8927,10 @@
   "description": "Palestinian Beef Maqluba — upside-down rice with beef, potato and carrot.",
   "description_bn": "প্যালেস্টিনিয়ান বিফ মাকলুবা — গরুর মাংস, আলু ও গাজর দিয়ে উল্টে তৈরি ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-lamb-maqluba",
@@ -8686,7 +8990,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1467.8,
    "protein": 59.5,
@@ -8729,7 +9033,10 @@
   "description": "Palestinian Lamb Maqluba — upside-down rice with lamb, potato and carrot.",
   "description_bn": "প্যালেস্টিনিয়ান ল্যাম্ব মাকলুবা — ভেড়ার মাংস, আলু ও গাজর দিয়ে উল্টে তৈরি ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-vegetable-maqluba",
@@ -8789,7 +9096,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 996.7,
    "protein": 22.5,
@@ -8832,7 +9139,10 @@
   "description": "Palestinian Vegetable Maqluba — upside-down rice with potato, carrot and pepper.",
   "description_bn": "প্যালেস্টিনিয়ান ভেজিটেবল মাকলুবা — আলু, গাজর ও ক্যাপসিকাম দিয়ে উল্টে তৈরি ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-chicken-musakhan",
@@ -8870,7 +9180,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Onion, Lemon and Pita Bread — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Sumac and Black Pepper and stir until fragrant.",
    "Add Chicken, Lemon and Pita Bread and stir to mix everything together.",
@@ -8880,7 +9190,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, পেঁয়াজ, লেবু ও পিটা রুটি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর সুমাক ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, লেবু ও পিটা রুটি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -8892,7 +9202,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 885.6,
    "protein": 74.7,
@@ -8935,7 +9245,10 @@
   "description": "Palestinian Chicken Musakhan — sumac chicken with onion on taboon bread.",
   "description_bn": "প্যালেস্টিনিয়ান চিকেন মুসাখান — তাবুন রুটির উপর সুমাক, পেঁয়াজ ও লেবু দিয়ে তৈরি মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-tomato-soup",
@@ -8973,17 +9286,17 @@
    "গাজর"
   ],
   "steps_en": [
-   "Wash and prepare Tomato, Onion, Capsicum and Sobji Stock (Vegetable Stock) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Coriander Leaves and stir until fragrant.",
-   "Add Tomato, Capsicum and Sobji Stock (Vegetable Stock) and stir to mix everything together.",
+   "Add Tomato, Capsicum and Vegetable Stock and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Lemon and Carrot near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "টমেটো, পেঁয়াজ, ক্যাপসিকাম ও সবজির স্টক ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "টমেটো, ক্যাপসিকাম ও সবজির স্টক দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -8995,7 +9308,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 170.7,
    "protein": 6.1,
@@ -9038,7 +9351,10 @@
   "description": "Palestinian Tomato Soup — tomato soup with onion, pepper and herbs.",
   "description_bn": "প্যালেস্টিনিয়ান টমেটো স্যুপ — পেঁয়াজ, ক্যাপসিকাম ও ভেষজ দিয়ে রান্না করা টমেটোর স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-cucumber-salad",
@@ -9094,7 +9410,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 309.1,
    "protein": 5.4,
@@ -9136,7 +9452,10 @@
   "description": "Palestinian Cucumber Salad — crisp cucumber salad with tomato and lemon.",
   "description_bn": "প্যালেস্টিনিয়ান কিউকাম্বার সালাদ — টমেটো ও লেবু দিয়ে তৈরি মচমচে শসার সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-carrot-cake",
@@ -9172,9 +9491,9 @@
    "আখরোট"
   ],
   "steps_en": [
-   "Measure out Carrot, Moida (Refined Flour), Sugar and Egg so everything is ready before you start.",
+   "Measure out Carrot, Refined Flour, Sugar and Egg so everything is ready before you start.",
    "Melt Butter and stir in Cinnamon until fragrant, then mix into the bowl.",
-   "Mix Carrot, Moida (Refined Flour), Sugar and Egg together in a large bowl until well combined.",
+   "Mix Carrot, Refined Flour, Sugar and Egg together in a large bowl until well combined.",
    "Fold in Vanilla Bean and Walnut.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -9192,7 +9511,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1285.8,
    "protein": 39.3,
@@ -9234,7 +9553,10 @@
   "description": "Palestinian Carrot Cake — spiced carrot cake with cinnamon and butter.",
   "description_bn": "প্যালেস্টিনিয়ান ক্যারট কেক — দারুচিনি ও মাখন দিয়ে তৈরি মসলাদার গাজরের কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-lemon-cake",
@@ -9270,9 +9592,9 @@
    "ব্লুবেরি"
   ],
   "steps_en": [
-   "Measure out Lemon, Moida (Refined Flour), Sugar, Egg and Vanilla Bean so everything is ready before you start.",
+   "Measure out Lemon, Refined Flour, Sugar, Egg and Vanilla Bean so everything is ready before you start.",
    "Melt Butter and Milk and mix into the bowl.",
-   "Mix Lemon, Moida (Refined Flour), Sugar, Egg, Vanilla Bean and Milk together in a large bowl until well combined.",
+   "Mix Lemon, Refined Flour, Sugar, Egg, Vanilla Bean and Milk together in a large bowl until well combined.",
    "Fold in Milk and Blueberry.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -9290,7 +9612,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1176.2,
    "protein": 38.2,
@@ -9332,7 +9654,10 @@
   "description": "Palestinian Lemon Cake — lemon cake with vanilla and butter.",
   "description_bn": "প্যালেস্টিনিয়ান লেমন কেক — ভ্যানিলা ও মাখন দিয়ে তৈরি লেবুর কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-grilled-chicken",
@@ -9388,7 +9713,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 591.5,
    "protein": 65.9,
@@ -9430,7 +9755,10 @@
   "description": "Palestinian Grilled Chicken — chicken grilled with lemon, garlic and herbs.",
   "description_bn": "প্যালেস্টিনিয়ান গ্রিলড চিকেন — লেবু, রসুন ও ভেষজ দিয়ে গ্রিল করা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-lamb-stew",
@@ -9490,7 +9818,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 754.0,
    "protein": 46.0,
@@ -9533,7 +9861,10 @@
   "description": "Slow-cooked lamb stew with potato, carrot and onion.",
   "description_bn": "আলু, গাজর ও পেঁয়াজ দিয়ে ধীরে রান্না করা ভেড়ার মাংসের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-chicken-stew",
@@ -9593,7 +9924,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 598.0,
    "protein": 70.4,
@@ -9636,7 +9967,10 @@
   "description": "Hearty chicken stew with potato, carrot and onion.",
   "description_bn": "আলু, গাজর ও পেঁয়াজ দিয়ে ঘন মুরগির স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-mushroom-soup",
@@ -9696,7 +10030,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 519.6,
    "protein": 12.8,
@@ -9739,7 +10073,10 @@
   "description": "Creamy mushroom soup with onion, garlic and potato.",
   "description_bn": "পেঁয়াজ, রসুন ও আলু দিয়ে ক্রিমি মাশরুমের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-cabbage-soup",
@@ -9799,7 +10136,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 305.5,
    "protein": 10.3,
@@ -9842,7 +10179,10 @@
   "description": "Hearty cabbage soup with potato, carrot and tomato.",
   "description_bn": "আলু, গাজর ও টমেটো দিয়ে ঘন বাঁধাকপির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-grilled-salmon",
@@ -9880,7 +10220,7 @@
    "পেঁয়াজ"
   ],
   "steps_en": [
-   "Wash and prepare Salmon, Lemon, Dill and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Salmon, Lemon and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Rub Salmon, Lemon and Capsicum all over with Garlic.",
    "Brush the grill pan with Butter and heat it over medium-high heat.",
    "Grill Salmon, Lemon and Capsicum until cooked through and lightly charred at the edges, turning once.",
@@ -9889,7 +10229,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "স্যামন মাছ, লেবু, ডিল ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্যামন মাছ, লেবু ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "স্যামন মাছ, লেবু ও ক্যাপসিকাম-এর গায়ে রসুন ভালো করে মাখুন।",
    "গ্রিল প্যানে মাখন মাখিয়ে মাঝারি-বেশি আঁচে গরম করুন।",
    "স্যামন মাছ, লেবু ও ক্যাপসিকাম গ্রিল করুন, একবার উল্টে, যতক্ষণ না ভালোভাবে রান্না হয় ও কিনারায় হালকা পোড়া দাগ পড়ে।",
@@ -9900,7 +10240,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 648.8,
    "protein": 45.3,
@@ -9943,7 +10283,10 @@
   "description": "Grilled salmon with lemon butter, dill and garlic.",
   "description_bn": "লেবুর মাখন, ডিল ও রসুন দিয়ে গ্রিল করা স্যামন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-fried-shrimp",
@@ -9981,17 +10324,17 @@
    "পেঁয়াজ"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Moida (Refined Flour), Lemon and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Lemon and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a pan over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Shrimp (Prawns), Moida (Refined Flour), Lemon and Capsicum in a single layer and fry until golden on one side.",
+   "Add Shrimp, Refined Flour, Lemon and Capsicum in a single layer and fry until golden on one side.",
    "Turn them over and fry the other side until golden and cooked through.",
    "Stir in Parsley, Tomato and Onion near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিংড়ি, ময়দা, লেবু ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, লেবু ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "কড়াই মাঝারি আঁচে গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "চিংড়ি, ময়দা, লেবু ও ক্যাপসিকাম এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
@@ -10003,7 +10346,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 981.5,
    "protein": 55.8,
@@ -10046,7 +10389,10 @@
   "description": "Crisp fried shrimp with lemon, garlic and pepper.",
   "description_bn": "লেবু, রসুন ও মরিচ দিয়ে মচমচে ভাজা চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-avocado-salad",
@@ -10102,7 +10448,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 534.9,
    "protein": 7.8,
@@ -10145,7 +10491,10 @@
   "description": "Fresh avocado and tomato salad with lemon dressing.",
   "description_bn": "লেবুর ড্রেসিংয়ে তাজা অ্যাভোকাডো ও টমেটোর সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-almond-cake",
@@ -10183,9 +10532,9 @@
    "কমলার খোসা"
   ],
   "steps_en": [
-   "Measure out Almond, Moida (Refined Flour), Sugar, Egg and Lemon so everything is ready before you start.",
+   "Measure out Almond, Refined Flour, Sugar, Egg and Lemon so everything is ready before you start.",
    "Melt Butter and mix into the bowl.",
-   "Mix Almond, Moida (Refined Flour), Sugar, Egg and Lemon together in a large bowl until well combined.",
+   "Mix Almond, Refined Flour, Sugar, Egg and Lemon together in a large bowl until well combined.",
    "Fold in Vanilla Bean, Cinnamon and Orange Zest.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -10203,7 +10552,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1241.6,
    "protein": 40.8,
@@ -10246,7 +10595,10 @@
   "description": "Soft almond cake with lemon, baked golden.",
   "description_bn": "লেবু দিয়ে নরম বাদামের কেক, সোনালি বেক করা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-orange-cake",
@@ -10284,9 +10636,9 @@
    "লেবু"
   ],
   "steps_en": [
-   "Measure out Mandarin Orange, Moida (Refined Flour), Sugar, Egg and Orange Zest so everything is ready before you start.",
+   "Measure out Mandarin Orange, Refined Flour, Sugar, Egg and Orange Zest so everything is ready before you start.",
    "Melt Butter and mix into the bowl.",
-   "Mix Mandarin Orange, Moida (Refined Flour), Sugar, Egg and Orange Zest together in a large bowl until well combined.",
+   "Mix Mandarin Orange, Refined Flour, Sugar, Egg and Orange Zest together in a large bowl until well combined.",
    "Fold in Vanilla Bean, Almond and Lemon.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -10304,7 +10656,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1289.7,
    "protein": 41.5,
@@ -10347,7 +10699,10 @@
   "description": "Soft orange cake with zest, baked golden.",
   "description_bn": "জেস্ট দিয়ে নরম কমলার কেক, সোনালি বেক করা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-lemonade",
@@ -10383,16 +10738,16 @@
    "বরফ"
   ],
   "steps_en": [
-   "Wash and prepare Lemon, Sugar and Lime.",
-   "Put Lemon, Sugar, Lime and Ice Cubes in a blender or jug and blend until smooth.",
+   "Wash and prepare Lemon and Lime.",
+   "Put Lemon, Sugar, Mint, Lime and Ginger in a blender or jug and blend until smooth.",
    "Stir in Mint and Ginger.",
    "Add Orange Zest, Mandarin Orange and Ice Cubes and mix once more.",
    "Stir in Lemon and Lime just before serving.",
    "Serve chilled."
   ],
   "steps_bn": [
-   "লেবু, চিনি ও কাগজি লেবু ধুয়ে প্রস্তুত করুন।",
-   "ব্লেন্ডার বা জগে লেবু, চিনি, কাগজি লেবু ও বরফ দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
+   "লেবু ও কাগজি লেবু ধুয়ে প্রস্তুত করুন।",
+   "ব্লেন্ডার বা জগে লেবু, চিনি, পুদিনা, কাগজি লেবু ও আদা দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
    "পুদিনা ও আদা মিশিয়ে নিন।",
    "কমলার খোসা, কমলা ও বরফ যোগ করে আরও একবার মিশিয়ে নিন।",
    "পরিবেশনের ঠিক আগে লেবু ও কাগজি লেবু মিশিয়ে নিন।",
@@ -10401,7 +10756,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 141.1,
    "protein": 2.3,
@@ -10443,7 +10798,10 @@
   "description": "Cool lemonade with mint, lime and ginger.",
   "description_bn": "পুদিনা, লাইম ও আদা দিয়ে ঠান্ডা লেমনেড।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-bean-soup",
@@ -10483,7 +10841,7 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Red Kidney Beans, Potato, Carrot, Onion and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Red Kidney Beans, Potato, Carrot and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Bay Leaf and stir until fragrant.",
    "Add Red Kidney Beans, Potato, Carrot and Water and stir to mix everything together.",
@@ -10493,7 +10851,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "লাল রাজমা শিম, আলু, গাজর, পেঁয়াজ ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লাল রাজমা শিম, আলু, গাজর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও তেজপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "লাল রাজমা শিম, আলু, গাজর ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10505,7 +10863,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 430.5,
    "protein": 20.2,
@@ -10549,7 +10907,10 @@
   "description": "Hearty bean soup with potato, carrot and bay leaf, cooked slowly.",
   "description_bn": "আলু, গাজর ও তেজপাতা দিয়ে ধীরে রান্না করা ভরপুর শিমের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-potato-soup",
@@ -10589,7 +10950,7 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Carrot, Onion, Tomato and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Carrot, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Potato, Carrot, Tomato, Water and Cream and stir to mix everything together.",
@@ -10599,7 +10960,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, গাজর, পেঁয়াজ, টমেটো ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, গাজর, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, গাজর, টমেটো, পানি ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10611,7 +10972,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 412.3,
    "protein": 8.8,
@@ -10655,7 +11016,10 @@
   "description": "Creamy potato soup with carrot, tomato and onion.",
   "description_bn": "গাজর, টমেটো ও পেঁয়াজ দিয়ে তৈরি আলুর ক্রিম স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-chicken-noodle-soup",
@@ -10695,7 +11059,7 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Rotini, Carrot, Onion, Celery and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Carrot, Onion and Celery — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Chicken, Rotini, Carrot, Celery and Water and stir to mix everything together.",
@@ -10705,7 +11069,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, রোটিনি, গাজর, পেঁয়াজ, সেলারি ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, গাজর, পেঁয়াজ ও সেলারি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, রোটিনি, গাজর, সেলারি ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10717,7 +11081,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 823.8,
    "protein": 79.2,
@@ -10761,7 +11125,10 @@
   "description": "Chicken noodle soup with carrot, celery and onion, a warming bowl.",
   "description_bn": "গাজর, সেলারি ও পেঁয়াজ দিয়ে তৈরি মুরগির নুডলস স্যুপ, উষ্ণ খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-fish-stew",
@@ -10823,7 +11190,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 569.3,
    "protein": 57.0,
@@ -10867,7 +11234,10 @@
   "description": "Fish stewed with tomato, onion and olive oil, with lime.",
   "description_bn": "টমেটো, পেঁয়াজ ও জলপাই তেল দিয়ে সিদ্ধ করা মাছ, লেবু মেশানো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-stuffed-tomatoes",
@@ -10905,17 +11275,17 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Tomato, Long-Grain White Rice, Beef Mince (Keema), Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato, Long-Grain White Rice, Beef Mince and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Tomato, Long-Grain White Rice and Beef Mince (Keema) and stir to mix everything together.",
+   "Add Tomato, Long-Grain White Rice and Beef Mince and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Pine Nut and Dill near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "টমেটো, লম্বা দানার সাদা চাল, গরুর কিমা, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো, লম্বা দানার সাদা চাল, গরুর কিমা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "টমেটো, লম্বা দানার সাদা চাল ও গরুর কিমা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10927,7 +11297,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1340.2,
    "protein": 49.7,
@@ -10970,7 +11340,10 @@
   "description": "Ripe tomatoes stuffed with seasoned minced beef and rice, baked soft.",
   "description_bn": "মসলা মাখানো কিমা ও ভাতের পুর ভরা পাকা টমেটো, নরম করে বেক করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-meatballs",
@@ -11010,17 +11383,17 @@
    "দারুচিনি"
   ],
   "steps_en": [
-   "Wash and prepare Beef Mince (Keema), Onion, Egg, Breadcrumbs, Moida (Refined Flour) and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince, Onion and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Beef Mince (Keema), Egg, Breadcrumbs and Moida (Refined Flour) and stir to mix everything together.",
+   "Add Beef Mince, Egg, Breadcrumbs and Refined Flour and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tomato and Cinnamon near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর কিমা, পেঁয়াজ, ডিম, ব্রেডক্রাম্ব, ময়দা ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা, পেঁয়াজ ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর কিমা, ডিম, ব্রেডক্রাম্ব ও ময়দা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11032,7 +11405,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1580.6,
    "protein": 70.9,
@@ -11076,7 +11449,10 @@
   "description": "Tender beef meatballs with onion and parsley, pan fried in butter.",
   "description_bn": "পেঁয়াজ ও পার্সলে দিয়ে তৈরি নরম গরুর মাংসের বল, মাখনে ভাজা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-walnut-cake",
@@ -11116,9 +11492,9 @@
    "লেবু"
   ],
   "steps_en": [
-   "Measure out Walnut, Moida (Refined Flour), Egg, Sugar, Baking Powder and Vanilla Bean so everything is ready before you start.",
+   "Measure out Walnut, Refined Flour, Egg, Sugar, Baking Powder and Vanilla Bean so everything is ready before you start.",
    "Melt Butter and Milk and mix into the bowl.",
-   "Mix Walnut, Moida (Refined Flour), Egg, Sugar, Baking Powder, Vanilla Bean and Milk together in a large bowl until well combined.",
+   "Mix Walnut, Refined Flour, Egg, Sugar, Baking Powder, Vanilla Bean and Milk together in a large bowl until well combined.",
    "Fold in Cinnamon and Lemon.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -11136,7 +11512,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1322.9,
    "protein": 42.1,
@@ -11180,7 +11556,10 @@
   "description": "Rich walnut cake with vanilla, moist and nutty.",
   "description_bn": "ভ্যানিলা দিয়ে তৈরি সমৃদ্ধ আখরোটের কেক, নরম ও বাদামের স্বাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-roast-chicken",
@@ -11240,7 +11619,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 638.0,
    "protein": 66.0,
@@ -11284,7 +11663,10 @@
   "description": "Whole chicken roasted with lemon, garlic, thyme and vegetables.",
   "description_bn": "লেবু, রসুন, থাইম ও সবজি দিয়ে ভাজা আস্ত মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-grilled-shrimp",
@@ -11322,16 +11704,16 @@
    "অরেগানো"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Lemon, Parsley and Capsicum — cut them into even pieces so they cook at the same speed.",
-   "Rub Shrimp (Prawns), Lemon and Capsicum all over with Garlic and Black Pepper.",
+   "Wash and prepare Shrimp, Lemon and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Rub Shrimp, Lemon and Capsicum all over with Garlic and Black Pepper.",
    "Brush the grill pan with Olive Oil and heat it over medium-high heat.",
-   "Grill Shrimp (Prawns), Lemon and Capsicum until cooked through and lightly charred at the edges, turning once.",
+   "Grill Shrimp, Lemon and Capsicum until cooked through and lightly charred at the edges, turning once.",
    "Serve with Tomato and Oregano on the side.",
    "Sprinkle over Parsley and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিংড়ি, লেবু, পার্সলে ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, লেবু ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "চিংড়ি, লেবু ও ক্যাপসিকাম-এর গায়ে রসুন ও গোলমরিচ ভালো করে মাখুন।",
    "গ্রিল প্যানে জলপাই তেল মাখিয়ে মাঝারি-বেশি আঁচে গরম করুন।",
    "চিংড়ি, লেবু ও ক্যাপসিকাম গ্রিল করুন, একবার উল্টে, যতক্ষণ না ভালোভাবে রান্না হয় ও কিনারায় হালকা পোড়া দাগ পড়ে।",
@@ -11342,7 +11724,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 395.6,
    "protein": 34.3,
@@ -11385,7 +11767,10 @@
   "description": "Shrimp grilled over charcoal with lemon, garlic and parsley.",
   "description_bn": "লেবু, রসুন ও পার্সলে দিয়ে কয়লায় গ্রিল করা চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "palestinian-beet-salad",
@@ -11423,7 +11808,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash Beetroot, Onion, Lemon, Parsley and Dill and cut into even pieces.",
+   "Wash Beetroot, Onion and Lemon and cut into even pieces.",
    "Put Beetroot and Lemon in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Sprinkle over Black Pepper and toss once more.",
@@ -11432,7 +11817,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "বিটরুট, পেঁয়াজ, লেবু, পার্সলে ও ডিল ধুয়ে সমান টুকরো করে কাটুন।",
+   "বিটরুট, পেঁয়াজ ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে বিটরুট ও লেবু রাখুন।",
    "উপরে জলপাই তেল ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে গোলমরিচ ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -11443,7 +11828,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 379.7,
    "protein": 7.2,
@@ -11486,7 +11871,10 @@
   "description": "Boiled beetroot salad with onion, lemon, olive oil and herbs.",
   "description_bn": "পেঁয়াজ, লেবু, জলপাই তেল ও ভেষজ দিয়ে সিদ্ধ বিটের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "mansaf-palestine",
@@ -11524,17 +11912,17 @@
    "হলুদ"
   ],
   "steps_en": [
-   "Wash and prepare Lamb, Basmati Rice (Pakistani), Almond, Pine Nuts (Chilgoza) and Parsley — cut them into even pieces so they cook at the same speed.",
-   "Heat Jameed and Yogurt (Doi) in a large pot over medium heat.",
+   "Wash and prepare Lamb and Basmati Rice — cut them into even pieces so they cook at the same speed.",
+   "Heat Jameed and Yogurt in a large pot over medium heat.",
    "Add Black Pepper and stir until fragrant.",
-   "Add Lamb, Basmati Rice (Pakistani), Almond and Pine Nuts (Chilgoza) and stir to mix everything together.",
+   "Add Lamb, Basmati Rice, Almond and Pine Nuts and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Yogurt (Doi) and Turmeric near the end so they stay fresh.",
+   "Stir in Yogurt and Turmeric near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ভেড়ার মাংস, বাসমতি চাল (পাকিস্তানি), কাঠবাদাম, চিলগোজা ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার মাংস ও বাসমতি চাল (পাকিস্তানি) ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জামিদ ও দই গরম করুন।",
    "গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভেড়ার মাংস, বাসমতি চাল (পাকিস্তানি), কাঠবাদাম ও চিলগোজা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11546,7 +11934,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 2038.9,
    "protein": 104.8,
@@ -11589,7 +11977,10 @@
   "description": "Lamb cooked in dried yogurt sauce over rice, topped with almonds and pine nuts.",
   "description_bn": "শুকনো দইয়ের ঝোলে রান্না করা মাংস, ভাতের ওপর বাদাম ও পাইন বাদাম দিয়ে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "maghmour-palestine",
@@ -11629,17 +12020,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Chhola, Tomato, Onion, Tomato Paste and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant, Chickpeas, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Eggplant (Brinjal), Chhola, Tomato and Tomato Paste and stir to mix everything together.",
+   "Add Eggplant, Chickpeas, Tomato and Tomato Paste and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves and Lemon near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেগুন, ছোলা, টমেটো, পেঁয়াজ, টমেটো পেস্ট ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বেগুন, ছোলা, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বেগুন, ছোলা, টমেটো ও টমেটো পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11651,7 +12042,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 694.1,
    "protein": 35.0,
@@ -11695,7 +12086,10 @@
   "description": "Eggplant and chickpeas simmered in tomato sauce with onion and garlic.",
   "description_bn": "টমেটো সসে পেঁয়াজ ও রসুন দিয়ে রান্না করা বেগুন ও ছোলা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "foul-palestine",
@@ -11733,7 +12127,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Broad Beans, Lemon, Tomato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Broad Beans, Lemon and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Cumin and stir until fragrant.",
    "Add Broad Beans, Lemon and Tomato and stir to mix everything together.",
@@ -11743,7 +12137,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ব্রড বিনস, লেবু, টমেটো ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ব্রড বিনস, লেবু ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর জিরা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ব্রড বিনস, লেবু ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11755,7 +12149,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 413.6,
    "protein": 16.8,
@@ -11798,7 +12192,10 @@
   "description": "Slow cooked fava beans mashed with lemon, olive oil, garlic and tomato.",
   "description_bn": "ধীরে রান্না করা ফাভা শিম, লেবু, জলপাই তেল, রসুন ও টমেটো দিয়ে মাখানো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "kafta-saniyeh-palestine",
@@ -11838,17 +12235,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Beef Mince (Keema), Onion, Tomato, Potato, Parsley and Tomato Paste — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince, Onion, Tomato and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and Allspice (Ground) and stir until fragrant.",
-   "Add Beef Mince (Keema), Tomato, Potato and Tomato Paste and stir to mix everything together.",
+   "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and Allspice and stir until fragrant.",
+   "Add Beef Mince, Tomato, Potato and Tomato Paste and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum and Lemon near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর কিমা, পেঁয়াজ, টমেটো, আলু, পার্সলে ও টমেটো পেস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা, পেঁয়াজ, টমেটো ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও অলস্পাইস দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর কিমা, টমেটো, আলু ও টমেটো পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11860,7 +12257,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 574.6,
    "protein": 36.3,
@@ -11904,7 +12301,10 @@
   "description": "Spiced minced beef baked in a tray with potato, tomato and onion.",
   "description_bn": "মশলা দেওয়া গরুর কিমা, আলু, টমেটো ও পেঁয়াজ দিয়ে ট্রেতে বেক করা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "salata-arabiya-palestine",
@@ -11942,7 +12342,7 @@
    "সুমাক"
   ],
   "steps_en": [
-   "Wash Tomato, Cucumber, Onion, Parsley and Lemon and cut into even pieces.",
+   "Wash Tomato, Cucumber, Onion and Lemon and cut into even pieces.",
    "Put Tomato, Cucumber and Lemon in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Sprinkle over Dried Mint and toss once more.",
@@ -11951,7 +12351,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "টমেটো, শসা, পেঁয়াজ, পার্সলে ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
+   "টমেটো, শসা, পেঁয়াজ ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে টমেটো, শসা ও লেবু রাখুন।",
    "উপরে জলপাই তেল ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে শুকনো পুদিনা ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -11962,7 +12362,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 331.6,
    "protein": 6.4,
@@ -12005,7 +12405,10 @@
   "description": "Finely chopped tomato, cucumber, onion and parsley dressed with lemon and olive oil.",
   "description_bn": "টমেটো, শসা, পেঁয়াজ ও পার্সলে কুচি করে লেবু ও জলপাই তেল দিয়ে মাখানো সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "fatayer-lahm-palestine",
@@ -12045,17 +12448,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Bread Flour, Beef Mince (Keema), Onion, Tomato and Yeast — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Sumac and Black Pepper and stir until fragrant.",
-   "Add Bread Flour, Beef Mince (Keema), Tomato and Yeast and stir to mix everything together.",
+   "Add Bread Flour, Beef Mince, Tomato and Yeast and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Garlic and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ব্রেডের আটা, গরুর কিমা, পেঁয়াজ, টমেটো ও ইস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর সুমাক ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ব্রেডের আটা, গরুর কিমা, টমেটো ও ইস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12067,7 +12470,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 970.0,
    "protein": 45.9,
@@ -12111,7 +12514,10 @@
   "description": "Small baked pastry parcels filled with spiced minced beef, onion and sumac.",
   "description_bn": "মশলা দেওয়া গরুর কিমা, পেঁয়াজ ও সুমাক ভরা ছোট বেক করা পেস্ট্রি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "batinjan-mahshi-palestine",
@@ -12151,17 +12557,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Basmati Rice (Pakistani), Tomato, Onion, Parsley and Tomato Paste — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant, Basmati Rice, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and Coriander Leaves and stir until fragrant.",
-   "Add Eggplant (Brinjal), Basmati Rice (Pakistani), Tomato and Tomato Paste and stir to mix everything together.",
+   "Add Eggplant, Basmati Rice, Tomato and Tomato Paste and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Beef Mince (Keema) and Lemon near the end so they stay fresh.",
+   "Stir in Beef Mince and Lemon near the end so they stay fresh.",
    "Sprinkle over Parsley and Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেগুন, বাসমতি চাল (পাকিস্তানি), টমেটো, পেঁয়াজ, পার্সলে ও টমেটো পেস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বেগুন, বাসমতি চাল (পাকিস্তানি), টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বেগুন, বাসমতি চাল (পাকিস্তানি), টমেটো ও টমেটো পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12173,7 +12579,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1185.7,
    "protein": 47.5,
@@ -12217,7 +12623,10 @@
   "description": "Eggplants stuffed with spiced rice and tomato, simmered in tomato sauce.",
   "description_bn": "মশলা দেওয়া ভাত ও টমেটো ভরা বেগুন, টমেটো সসে রান্না করা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "saj-palestine",
@@ -12253,10 +12662,10 @@
    "সুমাক"
   ],
   "steps_en": [
-   "Get Bread Flour, Whole Wheat Flour (Atta), Yeast and Sugar ready before you start.",
+   "Get Bread Flour, Whole Wheat Flour, Yeast and Sugar ready before you start.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Sesame Seeds and stir until fragrant.",
-   "Add Bread Flour, Whole Wheat Flour (Atta), Yeast and Sugar and stir to mix everything together.",
+   "Add Bread Flour, Whole Wheat Flour, Yeast and Sugar and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Za'atar and Sumac near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12275,7 +12684,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 986.6,
    "protein": 29.4,
@@ -12317,7 +12726,10 @@
   "description": "A thin flatbread baked on a hot domed griddle, served warm with dips or wraps.",
   "description_bn": "গরম গম্বুজ আকৃতির তাওয়ায় বেক করা পাতলা ফ্ল্যাটব্রেড, ডিপ বা র‍্যাপের সঙ্গে গরম পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "mashawi-palestine",
@@ -12379,7 +12791,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1206.1,
    "protein": 137.7,
@@ -12423,7 +12835,10 @@
   "description": "A mixed grill of lamb, chicken and beef with onion, tomato and pepper, cooked over charcoal.",
   "description_bn": "কয়লার আগুনে গ্রিল করা মাংস, মুরগি ও গরুর মিশ্র গ্রিল, পেঁয়াজ, টমেটো ও ক্যাপসিকাম দিয়ে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "galayet-bandora-palestine",
@@ -12461,7 +12876,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Tomato, Onion, Capsicum and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Tomato and Capsicum and stir to mix everything together.",
@@ -12471,7 +12886,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "টমেটো, পেঁয়াজ, ক্যাপসিকাম ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12483,7 +12898,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 308.5,
    "protein": 5.3,
@@ -12526,7 +12941,10 @@
   "description": "Tomatoes cooked down with onion, garlic and pepper into a thick rustic sauce.",
   "description_bn": "পেঁয়াজ, রসুন ও ক্যাপসিকাম দিয়ে ঘন করে রান্না করা টমেটোর ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "kufta-bil-tahini-palestine",
@@ -12566,17 +12984,17 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Beef Mince (Keema), Tahini, Onion, Parsley and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Beef Mince (Keema), Tahini and Lemon and stir to mix everything together.",
+   "Add Beef Mince, Tahini and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cumin and Tomato near the end so they stay fresh.",
    "Sprinkle over Parsley and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর কিমা, তাহিনি, পেঁয়াজ, পার্সলে ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর কিমা, তাহিনি ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12588,7 +13006,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 703.3,
    "protein": 35.0,
@@ -12632,7 +13050,10 @@
   "description": "Beef meatballs baked in a creamy tahini lemon sauce with onion and parsley.",
   "description_bn": "তাহিনি ও লেবুর ক্রিমি সসে বেক করা গরুর মাংসের কোফতা, পেঁয়াজ ও ধনেপাতা দিয়ে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "burghul-bil-banadura-palestine",
@@ -12670,7 +13091,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Bulgur, Tomato, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Bulgur and Tomato and stir to mix everything together.",
@@ -12680,7 +13101,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "বুলগুর, টমেটো, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বুলগুর ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12692,7 +13113,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 815.8,
    "protein": 23.5,
@@ -12735,7 +13156,10 @@
   "description": "Cracked wheat simmered with tomato, onion and garlic in olive oil.",
   "description_bn": "টমেটো, পেঁয়াজ ও রসুন দিয়ে অলিভ অয়েলে রান্না ভাঙা গমের বুরঘুল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "khiyar-bil-laban-palestine",
@@ -12772,7 +13196,7 @@
   ],
   "steps_en": [
    "Wash and prepare Cucumber and Lemon — cut them into even pieces so they cook at the same speed.",
-   "Heat Yogurt (Doi) and Olive Oil in a large pot over medium heat.",
+   "Heat Yogurt and Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Mint and stir until fragrant.",
    "Add Cucumber and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -12793,7 +13217,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 305.3,
    "protein": 6.6,
@@ -12835,7 +13259,10 @@
   "description": "Cool cucumber folded into thick yogurt with garlic, mint and lemon.",
   "description_bn": "শসা ঘন দইয়ে মেশানো, রসুন, পুদিনা ও লেবু দিয়ে ঠান্ডা সালাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "djej-mahshi-palestine",
@@ -12873,17 +13300,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Basmati Rice (Indian), Almond and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Basmati Rice and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Allspice (Ground) and Black Pepper and stir until fragrant.",
-   "Add Chicken, Basmati Rice (Indian) and Almond and stir to mix everything together.",
+   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Allspice and Black Pepper and stir until fragrant.",
+   "Add Chicken, Basmati Rice and Almond and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cashew Nuts and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, বাসমতি চাল (ভারতীয়), কাঠবাদাম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, বাসমতি চাল (ভারতীয়) ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর অলস্পাইস ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, বাসমতি চাল (ভারতীয়) ও কাঠবাদাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12895,7 +13322,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1586.9,
    "protein": 94.2,
@@ -12938,7 +13365,10 @@
   "description": "Whole chicken stuffed with spiced rice and almonds, roasted until golden.",
   "description_bn": "মসলাদার ভাত ও বাদাম ভরে সোনালি করে রোস্ট করা আস্ত মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "ruz-bil-shaariyeh-palestine",
@@ -12972,17 +13402,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Get Basmati Rice (Indian) and Vermicelli (Semai) ready before you start.",
+   "Wash and prepare Basmati Rice — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
-   "Add Lobon Mota (Coarse Salt) and Bay Leaf and stir until fragrant.",
-   "Add Basmati Rice (Indian) and Vermicelli (Semai) and stir to mix everything together.",
+   "Add Coarse Salt and Bay Leaf and stir until fragrant.",
+   "Add Basmati Rice and Vermicelli and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Almond and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বাসমতি চাল (ভারতীয়) ও সেমাই প্রস্তুত রাখুন।",
+   "বাসমতি চাল (ভারতীয়) ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "মোটা লবণ ও তেজপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বাসমতি চাল (ভারতীয়) ও সেমাই দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12994,7 +13424,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1389.5,
    "protein": 33.8,
@@ -13035,7 +13465,10 @@
   "description": "Fluffy rice toasted with golden vermicelli and butter.",
   "description_bn": "সোনালি ভার্মিসেলি ও মাখন দিয়ে ভেজে রান্না ঝরঝরে ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "shorbat-jazar-palestine",
@@ -13095,7 +13528,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 487.6,
    "protein": 6.0,
@@ -13138,7 +13571,10 @@
   "description": "Smooth carrot soup with cumin, ginger and a squeeze of lemon.",
   "description_bn": "জিরা, আদা ও লেবু দিয়ে রান্না মসৃণ গাজরের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "kafta-bil-bandora-palestine",
@@ -13176,17 +13612,17 @@
    "জিরা"
   ],
   "steps_en": [
-   "Wash and prepare Beef Mince (Keema), Tomato, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Beef Mince (Keema) and Tomato and stir to mix everything together.",
+   "Add Beef Mince and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum and Cumin near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর কিমা, টমেটো, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর কিমা ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13198,7 +13634,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 629.6,
    "protein": 33.3,
@@ -13241,7 +13677,10 @@
   "description": "Beef kafta patties simmered in a rich tomato sauce with onion and herbs.",
   "description_bn": "টমেটোর ঘন সসে পেঁয়াজ ও ভেষজ দিয়ে রান্না গরুর মাংসের কাফতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "salatet-tahini-palestine",
@@ -13279,7 +13718,7 @@
    "শসা"
   ],
   "steps_en": [
-   "Wash Tahini, Lemon, Onion and Parsley and cut into even pieces.",
+   "Wash Lemon and Onion and cut into even pieces.",
    "Put Tahini and Lemon in a large bowl.",
    "Drizzle over Tahini, Olive Oil and Lemon and toss gently.",
    "Sprinkle over Garlic and Black Pepper and toss once more.",
@@ -13288,7 +13727,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "তাহিনি, লেবু, পেঁয়াজ ও পার্সলে ধুয়ে সমান টুকরো করে কাটুন।",
+   "লেবু ও পেঁয়াজ ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে তাহিনি ও লেবু রাখুন।",
    "উপরে তাহিনি, জলপাই তেল ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে রসুন ও গোলমরিচ ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -13299,7 +13738,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 384.6,
    "protein": 7.3,
@@ -13342,7 +13781,10 @@
   "description": "Creamy tahini salad whipped with lemon, garlic and parsley.",
   "description_bn": "লেবু, রসুন ও ধনেপাতা দিয়ে ফেটানো ক্রিমি তাহিনি সালাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "samak-harra-palestine",
@@ -13402,7 +13844,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 481.6,
    "protein": 45.8,
@@ -13445,7 +13887,10 @@
   "description": "Spicy baked fish topped with tomato, chilli and garlic.",
   "description_bn": "টমেটো, মরিচ ও রসুন দিয়ে ঝাল করে বেক করা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  },
  {
   "id": "moughrabieh-palestine",
@@ -13483,17 +13928,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Couscous, Chicken, Chhola and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Chickpeas and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Cumin and Black Pepper and stir until fragrant.",
-   "Add Couscous, Chicken and Chhola and stir to mix everything together.",
+   "Add Couscous, Chicken and Chickpeas and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Carrot and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কুসকুস, মুরগি, ছোলা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, ছোলা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর জিরা ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুসকুস, মুরগি ও ছোলা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13505,7 +13950,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1563.3,
    "protein": 114.2,
@@ -13548,6 +13993,9 @@
   "description": "Giant couscous pearls stewed with chicken, chickpeas and cumin.",
   "description_bn": "মুরগি, ছোলা ও জিরা দিয়ে রান্না বড় কুসকুসের মুঘরাবিয়েহ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Palestine"
+  ]
  }
 ]
