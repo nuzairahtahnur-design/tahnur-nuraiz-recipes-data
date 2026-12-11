@@ -108,7 +108,11 @@
    "capsicum"
   ],
   "description": "Tuvalu Lobster in Coconut Cream — lobster gently cooked in coconut cream with lemon.",
-  "description_bn": "নারকেলের দুধে টুভালুর লবস্টার — লেবু দিয়ে নারকেলের ক্রিমে রান্না করা লবস্টার।"
+  "description_bn": "নারকেলের দুধে টুভালুর লবস্টার — লেবু দিয়ে নারকেলের ক্রিমে রান্না করা লবস্টার।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-taro-fritters",
@@ -218,7 +222,11 @@
    "capsicum"
   ],
   "description": "Tuvalu Taro Fritters — crisp golden fritters of grated taro.",
-  "description_bn": "টুভালুর তারোর বড়া — কোরানো তারোর সোনালি মচমচে বড়া।"
+  "description_bn": "টুভালুর তারোর বড়া — কোরানো তারোর সোনালি মচমচে বড়া।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-pumpkin-curry",
@@ -329,7 +337,11 @@
    "dhonepata"
   ],
   "description": "Tuvalu Pumpkin Curry — sweet pumpkin simmered in spiced coconut milk.",
-  "description_bn": "টুভালুর মিষ্টি কুমড়ার কারি — মসলাদার নারকেলের দুধে রান্না করা মিষ্টি কুমড়া।"
+  "description_bn": "টুভালুর মিষ্টি কুমড়ার কারি — মসলাদার নারকেলের দুধে রান্না করা মিষ্টি কুমড়া।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-chicken-soup",
@@ -440,7 +452,11 @@
    "capsicum"
   ],
   "description": "Tuvalu Chicken Soup — island chicken soup with taro and lemon.",
-  "description_bn": "টুভালুর মুরগির স্যুপ — তারো ও লেবু দিয়ে দ্বীপের মুরগির স্যুপ।"
+  "description_bn": "টুভালুর মুরগির স্যুপ — তারো ও লেবু দিয়ে দ্বীপের মুরগির স্যুপ।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-octopus-curry",
@@ -553,7 +569,11 @@
    "lemon"
   ],
   "description": "Tuvalu Octopus Curry — tender octopus in spiced coconut milk.",
-  "description_bn": "টুভালুর অক্টোপাস কারি — মসলাদার নারকেলের দুধে নরম অক্টোপাস।"
+  "description_bn": "টুভালুর অক্টোপাস কারি — মসলাদার নারকেলের দুধে নরম অক্টোপাস।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-prawn-curry",
@@ -664,7 +684,11 @@
    "dhonepata"
   ],
   "description": "Tuvalu Prawn Curry — prawns simmered in coconut milk with ginger and turmeric.",
-  "description_bn": "টুভালুর চিংড়ি কারি — আদা ও হলুদ দিয়ে নারকেলের দুধে রান্না করা চিংড়ি।"
+  "description_bn": "টুভালুর চিংড়ি কারি — আদা ও হলুদ দিয়ে নারকেলের দুধে রান্না করা চিংড়ি।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-tuvalu-tuna-coconut-curry",
@@ -779,10 +803,12 @@
    "capsicum",
    "dhonepata"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Tuvaluan Tuna Coconut Curry is a Curry dish from Tuvalu.",
+  "description_bn": "টুভালুর টুনা কারি রেসিপি — Tuvalu এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Tuvalu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -888,7 +914,11 @@
    "walnuts"
   ],
   "description": "Tuvalu Banana Bread — moist banana loaf with coconut milk.",
-  "description_bn": "টুভালুর কলার কেক — নারকেলের দুধ দিয়ে নরম কলার কেক।"
+  "description_bn": "টুভালুর কলার কেক — নারকেলের দুধ দিয়ে নরম কলার কেক।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-coconut-bread",
@@ -993,7 +1023,11 @@
    "coconut-cream"
   ],
   "description": "Tuvalu Coconut Bread — soft island bread baked with coconut milk.",
-  "description_bn": "টুভালুর নারকেলের রুটি — নারকেলের দুধ দিয়ে বেক করা নরম দ্বীপের রুটি।"
+  "description_bn": "টুভালুর নারকেলের রুটি — নারকেলের দুধ দিয়ে বেক করা নরম দ্বীপের রুটি।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-banana-fritters",
@@ -1098,7 +1132,11 @@
    "coconut-flakes"
   ],
   "description": "Banana Fritters — Tuvaluan ripe banana fritters, crisp outside and soft inside.",
-  "description_bn": "কলার বড়া — বাইরে মচমচে ভেতরে নরম টুভালুর পাকা কলার বড়া।"
+  "description_bn": "কলার বড়া — বাইরে মচমচে ভেতরে নরম টুভালুর পাকা কলার বড়া।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-taro-leaf-soup",
@@ -1216,7 +1254,11 @@
    "tomato"
   ],
   "description": "Tuvalu Taro Leaf Soup — Tuvaluan leafy greens simmered in coconut milk with lime.",
-  "description_bn": "টুভালুর কচু পাতার স্যুপ — লেবু দিয়ে নারকেলের দুধে রান্না করা টুভালুর শাকের স্যুপ।"
+  "description_bn": "টুভালুর কচু পাতার স্যুপ — লেবু দিয়ে নারকেলের দুধে রান্না করা টুভালুর শাকের স্যুপ।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-pumpkin-pudding",
@@ -1327,7 +1369,11 @@
    "nutmeg"
   ],
   "description": "Tuvalu Pumpkin Pudding — Tuvaluan baked pudding of pumpkin and coconut milk.",
-  "description_bn": "টুভালুর মিষ্টি কুমড়ার পুডিং — মিষ্টি কুমড়া ও নারকেলের দুধ দিয়ে তৈরি টুভালুর পুডিং।"
+  "description_bn": "টুভালুর মিষ্টি কুমড়ার পুডিং — মিষ্টি কুমড়া ও নারকেলের দুধ দিয়ে তৈরি টুভালুর পুডিং।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-chicken-breadfruit-stew",
@@ -1402,7 +1448,7 @@
    "ঝোলের স্বাদ দেখে অল্প অল্প করে লবণ দিন৤ ঝোল বেশি ঘন হলে একটু গরম পানি দিন; বেশি পাতলা হলে ঢাকনা খুলে আরও ৫ মিনিট রান্না করুন৤",
    "স্বাদ দেখে প্রয়োজনে আরেকটু লবণ দিন৤",
    "উপরে ধনেপাতা ছড়িয়ে দিন৤",
-   "আঁচ বন্ধ করে ঢাকনা দিয়ে ৫ মিনিট রেখে দিন, তারপর ভাত বা রুটির সঙ্গে গরম গরম পরিবেশন করুন৤ Always wash your hands and the chopping board after handling raw meat, and never put cooked food back on the plate that held it raw."
+   "আঁচ বন্ধ করে ঢাকনা দিয়ে ৫ মিনিট রেখে দিন, তারপর ভাত বা রুটির সঙ্গে গরম গরম পরিবেশন করুন৤ Always ধোয়া your hands ও the chopping board after handling কাঁচা meat, ও never put রান্না করা food back on the plate that held it কাঁচা."
   ],
   "photos": [],
   "video_url": "",
@@ -1449,7 +1495,11 @@
    "dhonepata"
   ],
   "description": "Tuvalu Chicken Breadfruit Stew — Tuvaluan chicken stewed with breadfruit in coconut milk.",
-  "description_bn": "টুভালুর মুরগি ও ব্রেডফ্রুটের তরকারি — নারকেলের দুধে ব্রেডফ্রুট দিয়ে রান্না করা টুভালুর মুরগির তরকারি।"
+  "description_bn": "টুভালুর মুরগি ও ব্রেডফ্রুটের তরকারি — নারকেলের দুধে ব্রেডফ্রুট দিয়ে রান্না করা টুভালুর মুরগির তরকারি।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-crab-soup",
@@ -1567,7 +1617,11 @@
    "dhonepata"
   ],
   "description": "Tuvalu Crab Soup — Tuvaluan crab simmered in coconut milk with tomato and lime.",
-  "description_bn": "টুভালুর কাঁকড়ার স্যুপ — টমেটো ও লেবু দিয়ে নারকেলের দুধে রান্না করা টুভালুর কাঁকড়ার স্যুপ।"
+  "description_bn": "টুভালুর কাঁকড়ার স্যুপ — টমেটো ও লেবু দিয়ে নারকেলের দুধে রান্না করা টুভালুর কাঁকড়ার স্যুপ।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-lobster-soup",
@@ -1685,7 +1739,11 @@
    "dhonepata"
   ],
   "description": "Tuvalu Lobster Soup — Tuvaluan lobster simmered in coconut milk with lime.",
-  "description_bn": "টুভালুর লবস্টার স্যুপ — লেবু দিয়ে নারকেলের দুধে রান্না করা টুভালুর লবস্টার স্যুপ।"
+  "description_bn": "টুভালুর লবস্টার স্যুপ — লেবু দিয়ে নারকেলের দুধে রান্না করা টুভালুর লবস্টার স্যুপ।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-coconut-rice-pudding",
@@ -1794,7 +1852,11 @@
    "nutmeg"
   ],
   "description": "Tuvalu Coconut Rice Pudding — Tuvaluan creamy pudding of sticky rice simmered in coconut milk.",
-  "description_bn": "টুভালুর নারকেল চালের পুডিং — নারকেলের দুধে রান্না করা টুভালুর আঠালো চালের ক্রিমযুক্ত পুডিং।"
+  "description_bn": "টুভালুর নারকেল চালের পুডিং — নারকেলের দুধে রান্না করা টুভালুর আঠালো চালের ক্রিমযুক্ত পুডিং।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-sweet-potato-pudding",
@@ -1905,7 +1967,11 @@
    "nutmeg"
   ],
   "description": "Tuvalu Sweet Potato Pudding — Tuvaluan baked pudding of sweet potato and coconut milk.",
-  "description_bn": "টুভালুর মিষ্টি আলুর পুডিং — মিষ্টি আলু ও নারকেলের দুধ দিয়ে তৈরি টুভালুর পুডিং।"
+  "description_bn": "টুভালুর মিষ্টি আলুর পুডিং — মিষ্টি আলু ও নারকেলের দুধ দিয়ে তৈরি টুভালুর পুডিং।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-banana-cake",
@@ -2019,7 +2085,11 @@
    "nutmeg"
   ],
   "description": "Tuvalu Banana Cake — Tuvaluan moist baked cake of ripe banana and coconut milk.",
-  "description_bn": "টুভালুর কলার কেক — পাকা কলা ও নারকেলের দুধ দিয়ে তৈরি টুভালুর নরম কেক।"
+  "description_bn": "টুভালুর কলার কেক — পাকা কলা ও নারকেলের দুধ দিয়ে তৈরি টুভালুর নরম কেক।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-grilled-prawns",
@@ -2128,7 +2198,11 @@
    "lime"
   ],
   "description": "Tuvalu Grilled Prawns — Tuvaluan prawns grilled with garlic, lemon and black pepper.",
-  "description_bn": "টুভালুর গ্রিলড চিংড়ি — রসুন, লেবু ও কালো মরিচ দিয়ে ঝলসানো টুভালুর চিংড়ি।"
+  "description_bn": "টুভালুর গ্রিলড চিংড়ি — রসুন, লেবু ও কালো মরিচ দিয়ে ঝলসানো টুভালুর চিংড়ি।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-coconut-fish-soup",
@@ -2246,7 +2320,11 @@
    "dhonepata"
   ],
   "description": "Tuvalu Coconut Fish Soup — Tuvaluan fresh fish simmered in coconut milk with lime.",
-  "description_bn": "টুভালুর নারকেল মাছের স্যুপ — লেবু দিয়ে নারকেলের দুধে রান্না করা টুভালুর তাজা মাছের স্যুপ।"
+  "description_bn": "টুভালুর নারকেল মাছের স্যুপ — লেবু দিয়ে নারকেলের দুধে রান্না করা টুভালুর তাজা মাছের স্যুপ।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-grilled-crab",
@@ -2352,7 +2430,11 @@
    "capsicum"
   ],
   "description": "Tuvalu grilled crab — fresh crab grilled with lime, garlic and coconut oil.",
-  "description_bn": "টুভালুর গ্রিল করা কাঁকড়া — লেবু, রসুন ও নারকেল তেল দিয়ে গ্রিল করা তাজা কাঁকড়া।"
+  "description_bn": "টুভালুর গ্রিল করা কাঁকড়া — লেবু, রসুন ও নারকেল তেল দিয়ে গ্রিল করা তাজা কাঁকড়া।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-coconut-shrimp",
@@ -2470,7 +2552,11 @@
    "dhonepata"
   ],
   "description": "Tuvalu coconut shrimp — shrimp simmered in coconut milk with ginger, turmeric and onion.",
-  "description_bn": "টুভালুর নারকেল-চিংড়ি — নারকেল দুধে আদা, হলুদ ও পেঁয়াজ দিয়ে রান্না করা চিংড়ি।"
+  "description_bn": "টুভালুর নারকেল-চিংড়ি — নারকেল দুধে আদা, হলুদ ও পেঁয়াজ দিয়ে রান্না করা চিংড়ি।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-sweet-potato-soup",
@@ -2585,7 +2671,11 @@
    "capsicum"
   ],
   "description": "Tuvalu sweet potato soup — sweet potato simmered in coconut milk with ginger, onion and garlic.",
-  "description_bn": "টুভালুর মিষ্টি আলুর স্যুপ — নারকেল দুধে আদা, পেঁয়াজ ও রসুন দিয়ে রান্না করা মিষ্টি আলু।"
+  "description_bn": "টুভালুর মিষ্টি আলুর স্যুপ — নারকেল দুধে আদা, পেঁয়াজ ও রসুন দিয়ে রান্না করা মিষ্টি আলু।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-fish-curry",
@@ -2703,7 +2793,11 @@
    "lime"
   ],
   "description": "Tuvalu fish curry — tuna simmered in coconut milk with ginger, turmeric and tomato.",
-  "description_bn": "টুভালুর মাছের ঝোল — নারকেল দুধে আদা, হলুদ ও টমেটো দিয়ে রান্না করা টুনা।"
+  "description_bn": "টুভালুর মাছের ঝোল — নারকেল দুধে আদা, হলুদ ও টমেটো দিয়ে রান্না করা টুনা।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-banana-pudding",
@@ -2811,7 +2905,11 @@
    "lemon"
   ],
   "description": "Tuvalu banana pudding — ripe banana baked with coconut cream, sugar and vanilla.",
-  "description_bn": "টুভালুর কলার পুডিং — পাকা কলা, নারকেল ক্রিম, চিনি ও ভ্যানিলা দিয়ে বেক করা মিষ্টি।"
+  "description_bn": "টুভালুর কলার পুডিং — পাকা কলা, নারকেল ক্রিম, চিনি ও ভ্যানিলা দিয়ে বেক করা মিষ্টি।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-breadfruit-soup",
@@ -2923,7 +3021,11 @@
    "capsicum"
   ],
   "description": "Tuvalu breadfruit soup — breadfruit simmered in coconut milk with onion, garlic and pepper.",
-  "description_bn": "টুভালুর ব্রেডফ্রুটের স্যুপ — নারকেল দুধে পেঁয়াজ, রসুন ও গোলমরিচ দিয়ে রান্না করা ব্রেডফ্রুট।"
+  "description_bn": "টুভালুর ব্রেডফ্রুটের স্যুপ — নারকেল দুধে পেঁয়াজ, রসুন ও গোলমরিচ দিয়ে রান্না করা ব্রেডফ্রুট।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-taro-soup",
@@ -3035,7 +3137,11 @@
    "tomato"
   ],
   "description": "Tuvalu taro soup — taro simmered in coconut milk with onion, garlic and pepper.",
-  "description_bn": "টুভালুর কচুর স্যুপ — নারকেল দুধে পেঁয়াজ, রসুন ও গোলমরিচ দিয়ে রান্না করা কচু।"
+  "description_bn": "টুভালুর কচুর স্যুপ — নারকেল দুধে পেঁয়াজ, রসুন ও গোলমরিচ দিয়ে রান্না করা কচু।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-mango-salad",
@@ -3139,7 +3245,11 @@
    "coconut"
   ],
   "description": "Tuvalu mango salad — ripe mango with cucumber, lime, onion and coriander leaves.",
-  "description_bn": "টুভালুর আমের সালাদ — পাকা আম, শসা, লেবু, পেঁয়াজ ও ধনেপাতা দিয়ে তৈরি।"
+  "description_bn": "টুভালুর আমের সালাদ — পাকা আম, শসা, লেবু, পেঁয়াজ ও ধনেপাতা দিয়ে তৈরি।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-chicken-curry",
@@ -3257,7 +3367,11 @@
    "dhonepata"
   ],
   "description": "Tuvalu chicken curry — chicken simmered in coconut milk with ginger, turmeric and onion.",
-  "description_bn": "টুভালুর মুরগির ঝোল — নারকেল দুধে আদা, হলুদ ও পেঁয়াজ দিয়ে রান্না করা মুরগি।"
+  "description_bn": "টুভালুর মুরগির ঝোল — নারকেল দুধে আদা, হলুদ ও পেঁয়াজ দিয়ে রান্না করা মুরগি।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-grilled-lobster",
@@ -3363,7 +3477,11 @@
    "capsicum"
   ],
   "description": "Tuvalu grilled lobster — fresh lobster grilled with lime, garlic and coconut oil.",
-  "description_bn": "টুভালুর গ্রিল করা লবস্টার — লেবু, রসুন ও নারকেল তেল দিয়ে গ্রিল করা তাজা লবস্টার।"
+  "description_bn": "টুভালুর গ্রিল করা লবস্টার — লেবু, রসুন ও নারকেল তেল দিয়ে গ্রিল করা তাজা লবস্টার।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-papai",
@@ -3465,7 +3583,11 @@
   ],
   "optional": [],
   "description": "Papai, a Nanumanga meal in a pot — breadfruit, germinating nuts, bele leaves and tuna layered in a pot with coconut cream and baked together.",
-  "description_bn": "পাপাই, নানুমাঙ্গার হাঁড়ির খাবার — ব্রেডফ্রুট, অঙ্কুরিত নারকেল, বেলে পাতা ও টুনা মাছ হাঁড়িতে সাজিয়ে নারকেলের ক্রিম দিয়ে একসঙ্গে সেঁকা হয়।"
+  "description_bn": "পাপাই, নানুমাঙ্গার হাঁড়ির খাবার — ব্রেডফ্রুট, অঙ্কুরিত নারকেল, বেলে পাতা ও টুনা মাছ হাঁড়িতে সাজিয়ে নারকেলের ক্রিম দিয়ে একসঙ্গে সেঁকা হয়।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-grilled-flying-fish",
@@ -3572,7 +3694,11 @@
    "tomato"
   ],
   "description": "Grilled flying fish — fresh-caught flying fish grilled over coconut husks with lime, onion and black pepper, a lagoon catch served the same day.",
-  "description_bn": "গ্রিল করা উড়ুক্কু মাছ — সদ্য ধরা উড়ুক্কু মাছ লেবু, পেঁয়াজ ও গোলমরিচ দিয়ে নারকেলের খোসার আগুনে গ্রিল করা হয়, লেগুনের মাছ সেদিনই পরিবেশন করা হয়।"
+  "description_bn": "গ্রিল করা উড়ুক্কু মাছ — সদ্য ধরা উড়ুক্কু মাছ লেবু, পেঁয়াজ ও গোলমরিচ দিয়ে নারকেলের খোসার আগুনে গ্রিল করা হয়, লেগুনের মাছ সেদিনই পরিবেশন করা হয়।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-taro-leaf-au-gratin",
@@ -3679,7 +3805,11 @@
    "black-pepper"
   ],
   "description": "Coconut taro au gratin — taro leaves covered in coconut cream and baked under a golden cheese topping, a Tuvaluan take on the French gratin.",
-  "description_bn": "নারকেলের ক্রিমে তারো পাতার গ্রাটিন — তারো পাতা নারকেলের ক্রিমে ঢেকে পনিরের সোনালি আস্তরণ দিয়ে সেঁকা হয়, ফরাসি গ্রাটিনের টুভালুর নিজস্ব রূপ।"
+  "description_bn": "নারকেলের ক্রিমে তারো পাতার গ্রাটিন — তারো পাতা নারকেলের ক্রিমে ঢেকে পনিরের সোনালি আস্তরণ দিয়ে সেঁকা হয়, ফরাসি গ্রাটিনের টুভালুর নিজস্ব রূপ।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "funafuna-tuvalu",
@@ -3792,7 +3922,11 @@
    "desiccated-coconut"
   ],
   "description": "Funafuna — Tuvalu's traditional fried doughnut, a sweet yeasted dough of flour, milk, butter and egg, filled with coconut jam, fried golden and dusted with sugar, served warm with a hot drink.",
-  "description_bn": "ফুনাফুনা — টুভালুর ঐতিহ্যবাহী ভাজা ডোনাট, ময়দা, দুধ, মাখন ও ডিমের মিষ্টি খামিরের ময়দা দিয়ে তৈরি, ভেতরে নারকেলের জ্যাম ভরে সোনালি করে ভাজা হয় এবং উপরে চিনি ছিটিয়ে গরম গরম পরিবেশন করা হয়।"
+  "description_bn": "ফুনাফুনা — টুভালুর ঐতিহ্যবাহী ভাজা ডোনাট, ময়দা, দুধ, মাখন ও ডিমের মিষ্টি খামিরের ময়দা দিয়ে তৈরি, ভেতরে নারকেলের জ্যাম ভরে সোনালি করে ভাজা হয় এবং উপরে চিনি ছিটিয়ে গরম গরম পরিবেশন করা হয়।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-grilled-breadfruit-miti",
@@ -3894,7 +4028,11 @@
    "lime"
   ],
   "description": "Grilled breadfruit with miti — breadfruit grilled over coconut charcoal until soft and yellow, eaten dipped in miti, a coconut cream and onion dip.",
-  "description_bn": "মিতি দিয়ে গ্রিল করা ব্রেডফ্রুট — ব্রেডফ্রুট নারকেলের কয়লার আগুনে নরম ও হলুদ না হওয়া পর্যন্ত গ্রিল করা হয়, পেঁয়াজ ও নারকেলের ক্রিমের মিতি ডিপে ডুবিয়ে খাওয়া হয়।"
+  "description_bn": "মিতি দিয়ে গ্রিল করা ব্রেডফ্রুট — ব্রেডফ্রুট নারকেলের কয়লার আগুনে নরম ও হলুদ না হওয়া পর্যন্ত গ্রিল করা হয়, পেঁয়াজ ও নারকেলের ক্রিমের মিতি ডিপে ডুবিয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-crab-coconut-cream",
@@ -3999,7 +4137,11 @@
    "black-pepper"
   ],
   "description": "Crab in coconut cream — large crabs boiled, then simmered briefly in coconut cream with chopped onion, served from the pot.",
-  "description_bn": "নারকেলের ক্রিমে কাঁকড়া — বড় কাঁকড়া সেদ্ধ করে কুচি করা পেঁয়াজ দিয়ে নারকেলের ক্রিমে অল্পক্ষণ রান্না করা হয়, হাঁড়ি থেকেই পরিবেশন করা হয়।"
+  "description_bn": "নারকেলের ক্রিমে কাঁকড়া — বড় কাঁকড়া সেদ্ধ করে কুচি করা পেঁয়াজ দিয়ে নারকেলের ক্রিমে অল্পক্ষণ রান্না করা হয়, হাঁড়ি থেকেই পরিবেশন করা হয়।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-taro-leaf-puree-tuna",
@@ -4104,7 +4246,11 @@
    "black-pepper"
   ],
   "description": "Taro leaf puree with tuna — taro leaves boiled soft and simmered in coconut cream, then stirred through with shredded cooked tuna.",
-  "description_bn": "টুনা দিয়ে তারো পাতার ভর্তা — তারো পাতা নরম করে সেদ্ধ করে নারকেলের ক্রিমে রান্না করা হয়, তারপর রান্না করা টুনা মাছ ছিঁড়ে মেশানো হয়।"
+  "description_bn": "টুনা দিয়ে তারো পাতার ভর্তা — তারো পাতা নরম করে সেদ্ধ করে নারকেলের ক্রিমে রান্না করা হয়, তারপর রান্না করা টুনা মাছ ছিঁড়ে মেশানো হয়।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-pulaka-pie",
@@ -4206,7 +4352,11 @@
    "sugar"
   ],
   "description": "Pulaka pie — mashed swamp taro mixed with coconut cream and flour, spread on a tray and baked, a Funafuti favourite.",
-  "description_bn": "পুলাকা পাই — মথে নেওয়া পুলাকা নারকেলের ক্রিম ও ময়দার সঙ্গে মিশিয়ে ট্রেতে ছড়িয়ে সেঁকা হয়, ফুনাফুতির একটি প্রিয় খাবার।"
+  "description_bn": "পুলাকা পাই — মথে নেওয়া পুলাকা নারকেলের ক্রিম ও ময়দার সঙ্গে মিশিয়ে ট্রেতে ছড়িয়ে সেঁকা হয়, ফুনাফুতির একটি প্রিয় খাবার।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-breadfruit-pudding",
@@ -4308,7 +4458,11 @@
    "coconut-milk"
   ],
   "description": "Breadfruit pudding — boiled breadfruit mashed to a pulp with coconut cream and flour, baked in leaf-lined baskets in the earth oven; it keeps for over a month when frozen.",
-  "description_bn": "ব্রেডফ্রুট পুডিং — সেদ্ধ ব্রেডফ্রুট নারকেলের ক্রিম ও ময়দা দিয়ে মেখে পাতা দিয়ে মোড়া ঝুড়িতে মাটির চুলায় সেঁকা হয়; জমিয়ে রাখলে এক মাসের বেশি ভালো থাকে।"
+  "description_bn": "ব্রেডফ্রুট পুডিং — সেদ্ধ ব্রেডফ্রুট নারকেলের ক্রিম ও ময়দা দিয়ে মেখে পাতা দিয়ে মোড়া ঝুড়িতে মাটির চুলায় সেঁকা হয়; জমিয়ে রাখলে এক মাসের বেশি ভালো থাকে।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pawpaw-soup-tuvalu",
@@ -4412,7 +4566,11 @@
    "coconut-milk"
   ],
   "description": "Pawpaw soup — very ripe papaya simmered soft, thickened with a flour paste and finished with coconut cream, a gentle Funafuti soup served even to infants.",
-  "description_bn": "পেঁপের স্যুপ — খুব পাকা পেঁপে নরম করে সেদ্ধ করে ময়দার পেস্ট দিয়ে ঘন করা হয় এবং নারকেলের ক্রিম দিয়ে শেষ করা হয়, ফুনাফুতির এই মৃদু স্যুপ শিশুদেরও খাওয়ানো হয়।"
+  "description_bn": "পেঁপের স্যুপ — খুব পাকা পেঁপে নরম করে সেদ্ধ করে ময়দার পেস্ট দিয়ে ঘন করা হয় এবং নারকেলের ক্রিম দিয়ে শেষ করা হয়, ফুনাফুতির এই মৃদু স্যুপ শিশুদেরও খাওয়ানো হয়।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-sweet-potato-coconut",
@@ -4514,7 +4672,11 @@
    "coconut"
   ],
   "description": "Tuvalu sweet potato in coconut cream — tender sweet potato simmered in sweet coconut milk with cinnamon, a gentle island dessert.",
-  "description_bn": "টুভালু নারকেলের দুধে মিষ্টি আলু — নরম মিষ্টি আলু দারুচিনি দিয়ে মিষ্টি নারকেলের দুধে সেদ্ধ করা হয়, দ্বীপের মৃদু মিষ্টান্ন।"
+  "description_bn": "টুভালু নারকেলের দুধে মিষ্টি আলু — নরম মিষ্টি আলু দারুচিনি দিয়ে মিষ্টি নারকেলের দুধে সেদ্ধ করা হয়, দ্বীপের মৃদু মিষ্টান্ন।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-fried-fish",
@@ -4616,7 +4778,11 @@
    "capsicum"
   ],
   "description": "Tuvalu fried fish — fresh fish floured, seasoned and fried crisp, served hot with lime and coconut rice.",
-  "description_bn": "টুভালু ভাজা মাছ — তাজা মাছ ময়দায় গড়িয়ে মশলা দিয়ে মুচমুচে করে ভাজা হয়, লেবু ও নারকেল ভাতের সঙ্গে গরম পরিবেশন করা হয়।"
+  "description_bn": "টুভালু ভাজা মাছ — তাজা মাছ ময়দায় গড়িয়ে মশলা দিয়ে মুচমুচে করে ভাজা হয়, লেবু ও নারকেল ভাতের সঙ্গে গরম পরিবেশন করা হয়।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-coconut-cake",
@@ -4729,7 +4895,11 @@
    "palm-sugar"
   ],
   "description": "Tuvalu coconut cake — a soft, moist cake rich with grated coconut and vanilla, baked for celebrations and family gatherings.",
-  "description_bn": "টুভালু নারকেল কেক — কোরানো নারকেল ও ভ্যানিলায় সমৃদ্ধ নরম, আর্দ্র কেক, উৎসব ও পারিবারিক আয়োজনে বেক করা হয়।"
+  "description_bn": "টুভালু নারকেল কেক — কোরানো নারকেল ও ভ্যানিলায় সমৃদ্ধ নরম, আর্দ্র কেক, উৎসব ও পারিবারিক আয়োজনে বেক করা হয়।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-pumpkin-coconut",
@@ -4831,7 +5001,11 @@
    "dhonepata"
   ],
   "description": "Tuvalu pumpkin in coconut cream — sweet pumpkin simmered gently in coconut milk with onion and garlic until meltingly soft.",
-  "description_bn": "টুভালু নারকেলের দুধে কুমড়ো — মিষ্টি কুমড়ো নারকেলের দুধে পেঁয়াজ ও রসুন দিয়ে ধীরে সেদ্ধ করে গলে যাওয়ার মতো নরম করা হয়।"
+  "description_bn": "টুভালু নারকেলের দুধে কুমড়ো — মিষ্টি কুমড়ো নারকেলের দুধে পেঁয়াজ ও রসুন দিয়ে ধীরে সেদ্ধ করে গলে যাওয়ার মতো নরম করা হয়।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-kumala-chips",
@@ -4923,7 +5097,11 @@
   ],
   "optional": [],
   "description": "Tuvalu kumala chips — thin slices of sweet potato fried crisp in coconut oil and salted, a popular island snack.",
-  "description_bn": "টুভালু কুমালা চিপস — মিষ্টি আলুর পাতলা টুকরো নারকেল তেলে মুচমুচে করে ভেজে লবণ দেওয়া হয়, দ্বীপের জনপ্রিয় স্ন্যাক।"
+  "description_bn": "টুভালু কুমালা চিপস — মিষ্টি আলুর পাতলা টুকরো নারকেল তেলে মুচমুচে করে ভেজে লবণ দেওয়া হয়, দ্বীপের জনপ্রিয় স্ন্যাক।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-boiled-breadfruit",
@@ -5021,7 +5199,11 @@
    "black-pepper"
   ],
   "description": "Tuvalu boiled breadfruit — starchy breadfruit boiled until soft and served with coconut milk, a plain island staple.",
-  "description_bn": "টুভালু সেদ্ধ ব্রেডফ্রুট — স্টার্চযুক্ত ব্রেডফ্রুট সেদ্ধ করে নরম করা হয়, নারকেলের দুধের সঙ্গে দ্বীপের সাধারণ প্রধান খাবার হিসেবে পরিবেশন করা হয়।"
+  "description_bn": "টুভালু সেদ্ধ ব্রেডফ্রুট — স্টার্চযুক্ত ব্রেডফ্রুট সেদ্ধ করে নরম করা হয়, নারকেলের দুধের সঙ্গে দ্বীপের সাধারণ প্রধান খাবার হিসেবে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-grilled-octopus",
@@ -5123,7 +5305,11 @@
    "parsley"
   ],
   "description": "Tuvalu grilled octopus — tender octopus brushed with garlic and lime, grilled over coals until lightly charred at the edges.",
-  "description_bn": "টুভালু গ্রিলড অক্টোপাস — রসুন ও লেবু মাখিয়ে নরম অক্টোপাস কয়লার আগুনে গ্রিল করে কিনারায় হালকা পোড়া করা হয়।"
+  "description_bn": "টুভালু গ্রিলড অক্টোপাস — রসুন ও লেবু মাখিয়ে নরম অক্টোপাস কয়লার আগুনে গ্রিল করে কিনারায় হালকা পোড়া করা হয়।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-papaya-salad",
@@ -5230,7 +5416,11 @@
    "dhonepata"
   ],
   "description": "Tuvalu papaya salad — crisp green papaya tossed with lime, onion and capsicum, bright and refreshing beside grilled fish.",
-  "description_bn": "টুভালু পেঁপে সালাদ — কচি পেঁপে লেবু, পেঁয়াজ ও ক্যাপসিকামের সঙ্গে মেশানো হয়, গ্রিল করা মাছের পাশে সতেজ ও প্রাণবন্ত।"
+  "description_bn": "টুভালু পেঁপে সালাদ — কচি পেঁপে লেবু, পেঁয়াজ ও ক্যাপসিকামের সঙ্গে মেশানো হয়, গ্রিল করা মাছের পাশে সতেজ ও প্রাণবন্ত।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-baked-fish",
@@ -5337,7 +5527,11 @@
    "black-pepper"
   ],
   "description": "Tuvalu baked fish — whole reef fish baked in coconut milk with lime, tomato and capsicum until tender and fragrant.",
-  "description_bn": "টুভালু বেকড মাছ — আস্ত রিফ মাছ নারকেলের দুধে লেবু, টমেটো ও ক্যাপসিকাম দিয়ে বেক করে নরম ও সুগন্ধি করা হয়।"
+  "description_bn": "টুভালু বেকড মাছ — আস্ত রিফ মাছ নারকেলের দুধে লেবু, টমেটো ও ক্যাপসিকাম দিয়ে বেক করে নরম ও সুগন্ধি করা হয়।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-coconut-rice",
@@ -5436,7 +5630,11 @@
    "bay-leaf"
   ],
   "description": "Tuvalu coconut rice — fragrant rice simmered in coconut milk, a soft and creamy staple served with fish and island dishes.",
-  "description_bn": "টুভালু নারকেল ভাত — নারকেলের দুধে রান্না করা সুগন্ধি ভাত, মাছ ও দ্বীপের খাবারের সঙ্গে পরিবেশন করা নরম ও ক্রিমি প্রধান খাবার।"
+  "description_bn": "টুভালু নারকেল ভাত — নারকেলের দুধে রান্না করা সুগন্ধি ভাত, মাছ ও দ্বীপের খাবারের সঙ্গে পরিবেশন করা নরম ও ক্রিমি প্রধান খাবার।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-taro-pudding",
@@ -5536,7 +5734,11 @@
    "coconut-flakes"
   ],
   "description": "Sweet steamed pudding of taro and coconut cream with vanilla.",
-  "description_bn": "ভ্যানিলা দিয়ে টারো ও নারকেলের ক্রিমের মিষ্টি ভাপে রান্না পুডিং।"
+  "description_bn": "ভ্যানিলা দিয়ে টারো ও নারকেলের ক্রিমের মিষ্টি ভাপে রান্না পুডিং।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-fish-soup",
@@ -5649,7 +5851,11 @@
    "dhonepata"
   ],
   "description": "Fresh reef fish simmered in coconut milk with tomato, onion and lime.",
-  "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে নারকেলের দুধে সেদ্ধ তাজা রিফ মাছ।"
+  "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে নারকেলের দুধে সেদ্ধ তাজা রিফ মাছ।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-banana-chips",
@@ -5749,7 +5955,11 @@
    "chilli-powder"
   ],
   "description": "Crisp fried banana chips with a touch of sugar and lime.",
-  "description_bn": "সামান্য চিনি ও লেবু দিয়ে মুচমুচে করে ভাজা কলার চিপস।"
+  "description_bn": "সামান্য চিনি ও লেবু দিয়ে মুচমুচে করে ভাজা কলার চিপস।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-taro-chips",
@@ -5849,7 +6059,11 @@
    "coconut-flakes"
   ],
   "description": "Thin slices of taro fried crisp with salt, chilli and lime.",
-  "description_bn": "লবণ, মরিচ ও লেবু দিয়ে মুচমুচে করে ভাজা পাতলা টারোর টুকরো।"
+  "description_bn": "লবণ, মরিচ ও লেবু দিয়ে মুচমুচে করে ভাজা পাতলা টারোর টুকরো।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-kumala-coconut",
@@ -5951,7 +6165,11 @@
    "tomato"
   ],
   "description": "Sweet potato simmered in coconut cream, a Tuvalu staple side dish.",
-  "description_bn": "নারকেলের ক্রিমে রান্না মিষ্টি আলু, টুভালুর প্রধান সাইড ডিশ।"
+  "description_bn": "নারকেলের ক্রিমে রান্না মিষ্টি আলু, টুভালুর প্রধান সাইড ডিশ।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-pumpkin-soup",
@@ -6064,7 +6282,11 @@
    "dhonepata"
   ],
   "description": "Smooth pumpkin soup enriched with coconut milk, a Tuvalu comfort soup.",
-  "description_bn": "নারকেল দুধে সমৃদ্ধ মসৃণ কুমড়োর স্যুপ, টুভালুর আরামের স্যুপ।"
+  "description_bn": "নারকেল দুধে সমৃদ্ধ মসৃণ কুমড়োর স্যুপ, টুভালুর আরামের স্যুপ।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-chicken-coconut",
@@ -6178,7 +6400,11 @@
    "lime"
   ],
   "description": "Chicken braised in coconut cream with ginger and tomato, a Tuvalu family meal.",
-  "description_bn": "আদা ও টমেটো সহ নারকেলের ক্রিমে রান্না মুরগি, টুভালুর পারিবারিক খাবার।"
+  "description_bn": "আদা ও টমেটো সহ নারকেলের ক্রিমে রান্না মুরগি, টুভালুর পারিবারিক খাবার।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-breadfruit-chips",
@@ -6274,7 +6500,11 @@
    "black-pepper"
   ],
   "description": "Thin slices of breadfruit fried crisp and salted, a Tuvalu snack.",
-  "description_bn": "ব্রেডফ্রুটের পাতলা টুকরো মুচমুচে ভেজে লবণ দেওয়া, টুভালুর স্ন্যাকস।"
+  "description_bn": "ব্রেডফ্রুটের পাতলা টুকরো মুচমুচে ভেজে লবণ দেওয়া, টুভালুর স্ন্যাকস।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-octopus-coconut",
@@ -6385,7 +6615,11 @@
    "capsicum"
   ],
   "description": "Tender octopus simmered in coconut cream with onion and lime, a Tuvalu island dish.",
-  "description_bn": "পেঁয়াজ ও লেবু সহ নারকেলের ক্রিমে রান্না নরম অক্টোপাস, টুভালুর দ্বীপের পদ।"
+  "description_bn": "পেঁয়াজ ও লেবু সহ নারকেলের ক্রিমে রান্না নরম অক্টোপাস, টুভালুর দ্বীপের পদ।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-banana-coconut",
@@ -6479,7 +6713,11 @@
   ],
   "optional": [],
   "description": "Ripe bananas simmered in sweet coconut cream, a simple Tuvalu dessert.",
-  "description_bn": "মিষ্টি নারকেলের ক্রিমে রান্না পাকা কলা, টুভালুর সহজ মিষ্টান্ন।"
+  "description_bn": "মিষ্টি নারকেলের ক্রিমে রান্না পাকা কলা, টুভালুর সহজ মিষ্টান্ন।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-pandanus-paste",
@@ -6506,15 +6744,15 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "নারকেলের ক্রিম - ৪০০ ml",
-   "ব্রাউন সুগার - ৩০ g",
-   "নারকেলের দুধ - ৪০০ ml",
+   "নারকেলের ক্রিম - ৪০০ মিলি",
+   "ব্রাউন সুগার - ৩০ গ্রাম",
+   "নারকেলের দুধ - ৪০০ মিলি",
    "কাগজি লেবু - ১টি",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
-   "পানদানুস ফল - ২০০ g",
-   "কলা - ৪টি পাকা কলা (400 g) (ঐচ্ছিক)",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
+   "পানদানুস ফল - ২০০ গ্রাম",
+   "কলা - ৪টি পাকা কলা (400 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut 200 g pandanus fruit into chunks and remove any tough fibres. Rinse the chunks under cold water and drain well.",
@@ -6586,7 +6824,11 @@
    "banana"
   ],
   "description": "Sweet pandanus fruit cooked and pounded into a sticky paste, an outer-island treat.",
-  "description_bn": "মিষ্টি পানদানুস ফল রান্না করে পিষে তৈরি আঠালো পেস্ট, বাইরের দ্বীপের খাবার।"
+  "description_bn": "মিষ্টি পানদানুস ফল রান্না করে পিষে তৈরি আঠালো পেস্ট, বাইরের দ্বীপের খাবার।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-tuvalu-grilled-tuna",
@@ -6614,16 +6856,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "টুনা মাছ - ৫০০ g",
+   "টুনা মাছ - ৫০০ গ্রাম",
    "কাগজি লেবু - ১টি",
-   "রসুন - ৪ কোয়া (15 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "নারকেলের দুধ - ৪০০ ml",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
-   "টমেটো - ২০০ g (২টি মাঝারি টমেটো) (ঐচ্ছিক)",
-   "শসা - ৩০০ g (ঐচ্ছিক)",
+   "রসুন - ৪ কোয়া (15 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "নারকেলের দুধ - ৪০০ মিলি",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
+   "টমেটো - ২০০ গ্রাম (২টি মাঝারি টমেটো) (ঐচ্ছিক)",
+   "শসা - ৩০০ গ্রাম (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut 500 g tuna into steaks about 2 cm thick and pat them dry with paper towels. Dry fish sears properly; wet fish steams and sticks to the grill.",
@@ -6700,10 +6942,12 @@
    "cooking-oil",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Tuvaluan Grilled Tuna is a BBQ & Grill dish from Tuvalu.",
+  "description_bn": "টুভালু গ্রিলড টুনা রেসিপি — Tuvalu এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Tuvalu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6731,15 +6975,15 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ব্রেডফ্রুট - ৪০০ g",
-   "নারকেলের ক্রিম - ৪০০ ml",
-   "নারকেলের দুধ - ৪০০ ml",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
-   "পেঁয়াজ - ২০০ g (২টি মাঝারি পেঁয়াজ)",
+   "ব্রেডফ্রুট - ৪০০ গ্রাম",
+   "নারকেলের ক্রিম - ৪০০ মিলি",
+   "নারকেলের দুধ - ৪০০ মিলি",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
+   "পেঁয়াজ - ২০০ গ্রাম (২টি মাঝারি পেঁয়াজ)",
    "কাগজি লেবু - ১টি (ঐচ্ছিক)",
-   "পার্সলে - ৩০ g (১ ছোট আঁটি) (ঐচ্ছিক)",
+   "পার্সলে - ৩০ গ্রাম (১ ছোট আঁটি) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Choose a firm, ripe breadfruit that gives slightly when pressed. Peel 400 g breadfruit, cut it in half and remove the core, then cut the flesh into chunks about 4 cm across.",
@@ -6811,7 +7055,11 @@
    "parsley"
   ],
   "description": "Roasted breadfruit simmered in coconut cream until soft and rich, a staple island side.",
-  "description_bn": "ভাজা ব্রেডফ্রুট নারকেলের ক্রিমে রান্না করা নরম ও সমৃদ্ধ খাবার, দ্বীপের প্রধান খাবার।"
+  "description_bn": "ভাজা ব্রেডফ্রুট নারকেলের ক্রিমে রান্না করা নরম ও সমৃদ্ধ খাবার, দ্বীপের প্রধান খাবার।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ika-mata-tuvalu",
@@ -6839,16 +7087,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "টুনা মাছ - ৫০০ g",
-   "নারকেলের ক্রিম - ৪০০ ml",
+   "টুনা মাছ - ৫০০ গ্রাম",
+   "নারকেলের ক্রিম - ৪০০ মিলি",
    "কাগজি লেবু - ১টি",
-   "পেঁয়াজ - ২০০ g (২টি মাঝারি পেঁয়াজ)",
-   "টমেটো - ২০০ g (২টি মাঝারি টমেটো)",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
-   "শসা - ৩০০ g (ঐচ্ছিক)",
-   "কাঁচা মরিচ - ২টি কাঁচা মরিচ (10 g) (ঐচ্ছিক)",
+   "পেঁয়াজ - ২০০ গ্রাম (২টি মাঝারি পেঁয়াজ)",
+   "টমেটো - ২০০ গ্রাম (২টি মাঝারি টমেটো)",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
+   "শসা - ৩০০ গ্রাম (ঐচ্ছিক)",
+   "কাঁচা মরিচ - ২টি কাঁচা মরিচ (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Buy the freshest tuna you can find and keep it cold until you start. Cut 500 g tuna into neat cubes about 2 cm across and place them in a glass or ceramic bowl. Do not use a metal bowl; the lime juice can react with metal and taste strange.",
@@ -6921,7 +7169,11 @@
    "kacha-morich"
   ],
   "description": "Fresh raw fish cured in lime and folded through coconut cream, bright and cooling.",
-  "description_bn": "লেবুর রসে মাখানো কাঁচা মাছ নারকেলের ক্রিমে মেশানো, হালকা ও সতেজ।"
+  "description_bn": "লেবুর রসে মাখানো কাঁচা মাছ নারকেলের ক্রিমে মেশানো, হালকা ও সতেজ।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "palusami-tuvalu",
@@ -6949,16 +7201,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "পালং শাক - ৪০০ g",
-   "নারকেলের ক্রিম - ৪০০ ml",
-   "পেঁয়াজ - ২০০ g (২টি মাঝারি পেঁয়াজ)",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
-   "নারকেলের দুধ - ৪০০ ml",
-   "কচু পাতা - ২০০ g",
-   "টমেটো - ২০০ g (২টি মাঝারি টমেটো) (ঐচ্ছিক)",
+   "পালং শাক - ৪০০ গ্রাম",
+   "নারকেলের ক্রিম - ৪০০ মিলি",
+   "পেঁয়াজ - ২০০ গ্রাম (২টি মাঝারি পেঁয়াজ)",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
+   "নারকেলের দুধ - ৪০০ মিলি",
+   "কচু পাতা - ২০০ গ্রাম",
+   "টমেটো - ২০০ গ্রাম (২টি মাঝারি টমেটো) (ঐচ্ছিক)",
    "কাগজি লেবু - ১টি (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash 200 g taro leaves well under cold water and pat them dry. Taro leaves must be cooked thoroughly; never eat them raw because they irritate the mouth and throat.",
@@ -7031,7 +7283,11 @@
    "lime"
   ],
   "description": "Taro leaves wrapped around rich coconut cream and baked in the earth oven until silky.",
-  "description_bn": "কচুপাতায় ঘন নারকেলের ক্রিম মুড়িয়ে মাটির চুলায় বেকড নরম খাবার।"
+  "description_bn": "কচুপাতায় ঘন নারকেলের ক্রিম মুড়িয়ে মাটির চুলায় বেকড নরম খাবার।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-coconut-pudding",
@@ -7133,7 +7389,11 @@
    "vanilla-bean"
   ],
   "description": "A cool refreshing coconut pudding, a favourite treat in the tropical heat.",
-  "description_bn": "ঠান্ডা ও সতেজ নারকেলের পুডিং, গ্রীষ্মমণ্ডলীয় গরমে প্রিয় মিষ্টি।"
+  "description_bn": "ঠান্ডা ও সতেজ নারকেলের পুডিং, গ্রীষ্মমণ্ডলীয় গরমে প্রিয় মিষ্টি।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fausi-tuvalu",
@@ -7239,7 +7499,11 @@
    "taro-root"
   ],
   "description": "A sweet local bread of pumpkin or taro in coconut cream, sweetened with toddy.",
-  "description_bn": "কুমড়া বা কচুর মিষ্টি স্থানীয় রুটি, নারকেলের দুধে রান্না ও তালের রসে মিষ্টি করা হয়।"
+  "description_bn": "কুমড়া বা কচুর মিষ্টি স্থানীয় রুটি, নারকেলের দুধে রান্না ও তালের রসে মিষ্টি করা হয়।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fakapapa",
@@ -7346,7 +7610,11 @@
    "tender-coconut"
   ],
   "description": "Beaten pulaka corms served with coconut cream, the Nukufetau version of tulolo.",
-  "description_bn": "পেষা পুলাকার কন্দ নারকেলের দুধের সঙ্গে পরিবেশন করা হয়, নুকুফেতাউয়ের তুলোলোর রূপ।"
+  "description_bn": "পেষা পুলাকার কন্দ নারকেলের দুধের সঙ্গে পরিবেশন করা হয়, নুকুফেতাউয়ের তুলোলোর রূপ।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-coconut-crab-curry",
@@ -7456,7 +7724,11 @@
    "kacha-morich"
   ],
   "description": "Coconut crab cooked in a spiced coconut curry, one of Tuvalu's most important island dishes.",
-  "description_bn": "নারকেল কাঁকড়া মশলাদার নারকেল কারিতে রান্না করা হয়, টুভালুর অন্যতম গুরুত্বপূর্ণ দ্বীপের খাবার।"
+  "description_bn": "নারকেল কাঁকড়া মশলাদার নারকেল কারিতে রান্না করা হয়, টুভালুর অন্যতম গুরুত্বপূর্ণ দ্বীপের খাবার।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "puleleti",
@@ -7558,7 +7830,11 @@
    "coconut-milk"
   ],
   "description": "A sweet made from desiccated coconut mixed with coconut syrup.",
-  "description_bn": "শুকনো নারকেল নারকেলের সিরাপে মিশিয়ে বানানো মিষ্টি।"
+  "description_bn": "শুকনো নারকেল নারকেলের সিরাপে মিশিয়ে বানানো মিষ্টি।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-tuna-curry",
@@ -7671,7 +7947,11 @@
    "kacha-morich"
   ],
   "description": "Tuna steaks simmered in a thick coconut cream curry with curry powder and a hint of soy sauce.",
-  "description_bn": "টুনা মাছের টুকরো ঘন নারকেল কারিতে কারি পাউডার ও সামান্য সয়া সস দিয়ে রান্না করা হয়।"
+  "description_bn": "টুনা মাছের টুকরো ঘন নারকেল কারিতে কারি পাউডার ও সামান্য সয়া সস দিয়ে রান্না করা হয়।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "laulu-tuvalu",
@@ -7781,7 +8061,11 @@
    "kacha-morich"
   ],
   "description": "Young taro leaves cooked in coconut cream, the green dish of the Tuvaluan table.",
-  "description_bn": "কচুর কচি পাতা নারকেলের দুধে রান্না করা হয়, টুভালুর খাবারের সবুজ পদ।"
+  "description_bn": "কচুর কচি পাতা নারকেলের দুধে রান্না করা হয়, টুভালুর খাবারের সবুজ পদ।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tulolo-tuvalu",
@@ -7891,7 +8175,11 @@
    "tender-coconut"
   ],
   "description": "Beaten pulaka pulp with coconut cream poured over it, made from Tuvalu's national crop.",
-  "description_bn": "পেষা পুলাকার মণ্ডের ওপর নারকেলের দুধ ঢেলে পরিবেশন করা হয়, টুভালুর জাতীয় ফসল দিয়ে বানানো।"
+  "description_bn": "পেষা পুলাকার মণ্ডের ওপর নারকেলের দুধ ঢেলে পরিবেশন করা হয়, টুভালুর জাতীয় ফসল দিয়ে বানানো।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fekei",
@@ -7999,7 +8287,11 @@
    "pandan-pani"
   ],
   "description": "Tuvaluan pudding of grated cassava and taro in coconut cream.",
-  "description_bn": "টুভালুর পুডিং, কুচানো কাসাভা ও কচু নারকেলের ক্রিমে।"
+  "description_bn": "টুভালুর পুডিং, কুচানো কাসাভা ও কচু নারকেলের ক্রিমে।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pulaka-coconut-cream",
@@ -8097,7 +8389,11 @@
   ],
   "optional": [],
   "description": "Tuvalu's staple swamp taro baked in rich coconut cream.",
-  "description_bn": "টুভালুর প্রধান জলাভূমির কচু সমৃদ্ধ নারকেল ক্রিমে সেঁকা।"
+  "description_bn": "টুভালুর প্রধান জলাভূমির কচু সমৃদ্ধ নারকেল ক্রিমে সেঁকা।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvaluan-fish-soup",
@@ -8204,10 +8500,12 @@
    "lime"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Tuvaluan Fish Soup is a Soup dish from Tuvalu.",
+  "description_bn": "টুভালুয়ান ফিশ স্যুপ রেসিপি — Tuvalu এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Tuvalu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8309,10 +8607,12 @@
    "tender-coconut-flesh"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Tuvaluan Coconut Water is a Drinks dish from Tuvalu.",
+  "description_bn": "তুভালুয়ান ডাবের পানি রেসিপি — Tuvalu এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Tuvalu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8427,10 +8727,12 @@
    "modhu",
    "dim"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Tuvaluan Coconut Bread is a Bread & Roti dish from Tuvalu.",
+  "description_bn": "টুভালুয়ান নারকেল রুটি রেসিপি — Tuvalu এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Tuvalu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8551,10 +8853,12 @@
    "parsley",
    "lime"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Tuvaluan Tuna Spaghetti is a Noodles & Pasta dish from Tuvalu.",
+  "description_bn": "তুভালুয়ান টুনা স্প্যাগেটি রেসিপি — Tuvalu এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Tuvalu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8675,10 +8979,12 @@
    "peyaj-pata",
    "taro"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Tuvaluan Grilled Fish is a BBQ & Grill dish from Tuvalu.",
+  "description_bn": "টুভালুয়ান গ্রিলড ফিশ রেসিপি — Tuvalu এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Tuvalu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8796,10 +9102,12 @@
    "chilli",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Tuvaluan Taro in Coconut Milk is a Vegetarian dish from Tuvalu.",
+  "description_bn": "টুভালুয়ান নারকেল দুধে তারো রেসিপি — Tuvalu এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Tuvalu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8917,10 +9225,12 @@
    "lobon-chikon",
    "dhonepata"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Tuvaluan Chicken Curry is a Meat & Chicken dish from Tuvalu.",
+  "description_bn": "টুভালুয়ান চিকেন কারি রেসিপি — Tuvalu এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Tuvalu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9038,10 +9348,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Tuvalu Coconut Chicken is a Meat & Chicken dish from Tuvalu.",
+  "description_bn": "টুভালু কোকোনাট চিকেন রেসিপি — Tuvalu এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Tuvalu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9149,10 +9461,12 @@
    "banana-leaves"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Tuvaluan Pulaka Bread is a Bread & Roti dish from Tuvalu.",
+  "description_bn": "তুভালুয়ান পুলাকা ব্রেড রেসিপি — Tuvalu এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Tuvalu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9268,10 +9582,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Tuvalu Chop Suey is a Noodles & Pasta dish from Tuvalu.",
+  "description_bn": "টুভালু চপ সুই রেসিপি — Tuvalu এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Tuvalu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9386,10 +9702,12 @@
    "lime-juice",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Tuvaluan Pulaka in Coconut Cream is a Vegetarian dish from Tuvalu.",
+  "description_bn": "টুভালুর নারকেল দুধে পুলাকা রেসিপি — Tuvalu এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Tuvalu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9510,10 +9828,12 @@
    "peyaj-pata",
    "lime"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Tuvaluan Coconut Fish is a Fish & Seafood dish from Tuvalu.",
+  "description_bn": "তুভালুয়ান কোকোনাট ফিশ রেসিপি — Tuvalu এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Tuvalu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9632,7 +9952,11 @@
    "dhonepata"
   ],
   "description": "Tuvalu Tuna Curry — fresh tuna simmered in spiced coconut milk.",
-  "description_bn": "টুভালুর টুনা কারি — মসলাদার নারকেলের দুধে রান্না করা তাজা টুনা।"
+  "description_bn": "টুভালুর টুনা কারি — মসলাদার নারকেলের দুধে রান্না করা তাজা টুনা।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-pulaka-chips",
@@ -9730,10 +10054,12 @@
    "lime"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Tuvaluan Pulaka Chips is a Snacks & Street Food dish from Tuvalu.",
+  "description_bn": "টুভালুর পুলাকা চিপস রেসিপি — Tuvalu এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Tuvalu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9838,10 +10164,12 @@
    "peyaj-pata"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Tuvaluan Green Banana in Coconut Milk is a Vegetarian dish from Tuvalu.",
+  "description_bn": "টুভালুর কাঁচা কলা নারকেল দুধ রেসিপি — Tuvalu এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Tuvalu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9953,10 +10281,12 @@
   "optional": [
    "lime"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Tuvaluan Pulaka is a Vegetarian dish from Tuvalu.",
+  "description_bn": "টুভালুয়ান পুলাকা রেসিপি — Tuvalu এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Tuvalu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10026,30 +10356,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 6144,
-   "protein": 44,
-   "carbs": 292,
-   "fat": 544,
-   "fiber_g": 22.7,
-   "sugar_g": 105.0,
-   "sodium_mg": 9593,
-   "saturated_fat_g": 151.2,
-   "vitamin_a_mcg": 310.0,
-   "vitamin_c_mg": 20.9,
-   "vitamin_d_mcg": 2.5,
-   "vitamin_e_mg": 152.3,
-   "vitamin_k_mcg": 104.7,
-   "vitamin_b1_mg": 0.9,
-   "vitamin_b6_mg": 1.5,
-   "vitamin_b12_mcg": 2.1,
-   "folate_mcg": 269.6,
-   "iron_mg": 11.8,
-   "calcium_mg": 522.4,
-   "potassium_mg": 2120.9,
-   "magnesium_mg": 242.6,
-   "zinc_mg": 7.3
+   "kcal": 1798.4,
+   "protein": 45.9,
+   "carbs": 308.3,
+   "fat": 52.5,
+   "fiber_g": 11.3,
+   "sugar_g": 51.5,
+   "sodium_mg": 1308,
+   "saturated_fat_g": 11.1,
+   "vitamin_a_mcg": 155.0,
+   "vitamin_c_mg": 10.4,
+   "vitamin_d_mcg": 1.3,
+   "vitamin_e_mg": 8.7,
+   "vitamin_k_mcg": 7.3,
+   "vitamin_b1_mg": 0.4,
+   "vitamin_b6_mg": 0.7,
+   "vitamin_b12_mcg": 1.1,
+   "folate_mcg": 134.8,
+   "iron_mg": 5.5,
+   "calcium_mg": 259.1,
+   "potassium_mg": 1059.7,
+   "magnesium_mg": 121.2,
+   "zinc_mg": 3.6
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "plain-flour",
@@ -10064,10 +10394,12 @@
   "optional": [
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Tuvaluan Panikeke is a Bread & Roti dish from Tuvalu.",
+  "description_bn": "টুভালুয়ান পানিকেকে রেসিপি — Tuvalu এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Tuvalu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10175,10 +10507,12 @@
    "banana-leaves"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Tuvaluan Palusami is a Salad & Sides dish from Tuvalu.",
+  "description_bn": "তুভালুর পালুসামি রেসিপি — Tuvalu এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Tuvalu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10286,7 +10620,11 @@
    "cucumber"
   ],
   "description": "The morning catch grilled simply over coals and finished with lime and coconut.",
-  "description_bn": "সকালে ধরা মাছ কয়লায় গ্রিল করে লেবু ও নারকেল দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "সকালে ধরা মাছ কয়লায় গ্রিল করে লেবু ও নারকেল দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Tuvalu"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuvalu-tuna-coconut-cream",
@@ -10400,10 +10738,12 @@
    "lobon-chikon",
    "peyaj-pata"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Tuvalu Tuna Coconut Cream is a Fish & Seafood dish from Tuvalu.",
+  "description_bn": "টুভালু টুনা নারকেল ক্রিম রেসিপি — Tuvalu এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Tuvalu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10511,10 +10851,12 @@
    "banana-leaves"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Tuvalu Fekei is a Desserts & Sweets dish from Tuvalu.",
+  "description_bn": "টুভালুর ফেকেই রেসিপি — Tuvalu এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Tuvalu"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10569,7 +10911,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 309.3,
    "protein": 5.1,
@@ -10609,7 +10951,10 @@
   "description": "Coconut cream sauce with onion, lime and chilli, served with fish and taro.",
   "description_bn": "পেঁয়াজ, লেবু ও মরিচ দিয়ে তৈরি নারকেলের দুধের সস, মাছ ও তারোর সঙ্গে খাওয়া হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tuvalu-octopus-salad",
@@ -10665,7 +11010,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 495.8,
    "protein": 35.9,
@@ -10707,7 +11052,10 @@
   "description": "Tuvaluan octopus salad with lime, onion and coconut cream.",
   "description_bn": "লেবু, পেঁয়াজ ও নারকেলের দুধ দিয়ে তৈরি টুভালুর অক্টোপাস সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tuvalu-crab-rice",
@@ -10765,7 +11113,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1213.2,
    "protein": 55.8,
@@ -10807,7 +11155,10 @@
   "description": "Tuvaluan rice cooked with crab in coconut milk.",
   "description_bn": "নারকেলের দুধে কাঁকড়া দিয়ে রান্না টুভালুর ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tuvalu-fish-cakes",
@@ -10863,7 +11214,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 815.8,
    "protein": 71.2,
@@ -10905,7 +11256,10 @@
   "description": "Tuvaluan fish cakes made from tuna, potato and herbs.",
   "description_bn": "টুনা, আলু ও ভেষজ দিয়ে তৈরি টুভালুর মাছের কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tuvalu-breadfruit-salad",
@@ -10959,7 +11313,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 463.8,
    "protein": 6.7,
@@ -11000,7 +11354,10 @@
   "description": "Tuvaluan breadfruit salad with tomato, lime and coconut cream.",
   "description_bn": "টমেটো, লেবু ও নারকেলের দুধ দিয়ে তৈরি টুভালুর ব্রেডফ্রুট সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tuvalu-taro-leaf-tuna-bake",
@@ -11056,7 +11413,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 765.3,
    "protein": 53.9,
@@ -11098,7 +11455,10 @@
   "description": "Taro leaves and tuna baked together in coconut milk.",
   "description_bn": "তারো পাতা ও টুনা নারকেলের দুধে একসঙ্গে বেক করা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tuvalu-green-papaya-soup",
@@ -11156,7 +11516,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 714.7,
    "protein": 68.2,
@@ -11198,7 +11558,10 @@
   "description": "Tuvaluan soup of green papaya and chicken in coconut milk.",
   "description_bn": "কাঁচা পেঁপে ও মুরগি নারকেলের দুধে রান্না টুভালুর ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tuvalu-lobster-salad",
@@ -11254,7 +11617,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 729.3,
    "protein": 45.9,
@@ -11296,7 +11659,10 @@
   "description": "Tuvaluan lobster salad with lime, tomato and avocado.",
   "description_bn": "লেবু, টমেটো ও অ্যাভোকাডো দিয়ে তৈরি টুভালুর লবস্টার সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tuvalu-taro-coconut-cream",
@@ -11350,7 +11716,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 459.3,
    "protein": 6.4,
@@ -11390,7 +11756,10 @@
   "description": "Taro simmered in coconut cream with onion and lime.",
   "description_bn": "পেঁয়াজ ও লেবু দিয়ে নারকেলের দুধে রান্না তারো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tuvalu-reef-fish-stew",
@@ -11448,7 +11817,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 524.2,
    "protein": 46.7,
@@ -11490,7 +11859,10 @@
   "description": "Tuvaluan reef fish stewed in coconut milk with tomato.",
   "description_bn": "টমেটো দিয়ে নারকেলের দুধে রান্না টুভালুর রিফ ফিশ স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "pulaka-chips",
@@ -11526,7 +11898,7 @@
   "steps_en": [
    "Wash and prepare Taro and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
-   "Add Lobon Mota (Coarse Salt) and Black Pepper and stir until fragrant.",
+   "Add Coarse Salt and Black Pepper and stir until fragrant.",
    "Add Taro, Lemon and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum and Parsley near the end so they stay fresh.",
@@ -11546,7 +11918,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 451.1,
    "protein": 7.0,
@@ -11587,7 +11959,10 @@
   "description": "Tuvaluan crisp chips of swamp taro with coconut and lemon.",
   "description_bn": "নারকেল ও লেবু দিয়ে টুভালুর কড়কড়ে পুলাকা চিপস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "taro-leaves-coconut-tuvalu",
@@ -11647,7 +12022,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 524.0,
    "protein": 9.6,
@@ -11690,7 +12065,10 @@
   "description": "Tuvaluan taro leaves simmered in coconut cream with lemon.",
   "description_bn": "লেবু দিয়ে নারকেলের দুধে রান্না করা টুভালুর তারো পাতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "grilled-fish-coconut-cream-tuvalu",
@@ -11748,7 +12126,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 644.0,
    "protein": 53.9,
@@ -11791,7 +12169,10 @@
   "description": "Tuvaluan grilled fish served with coconut cream and lemon.",
   "description_bn": "নারকেলের দুধ ও লেবু দিয়ে পরিবেশিত টুভালুর গ্রিল করা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "flying-fish-soup-tuvalu",
@@ -11851,7 +12232,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 485.0,
    "protein": 38.8,
@@ -11894,7 +12275,10 @@
   "description": "Tuvaluan flying fish soup with tomato, lemon and peppers.",
   "description_bn": "টমেটো, লেবু ও ক্যাপসিকাম দিয়ে টুভালুর উড়ন্ত মাছের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "coconut-crab-soup-tuvalu",
@@ -11954,7 +12338,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 530.0,
    "protein": 43.5,
@@ -11997,7 +12381,10 @@
   "description": "Tuvaluan coconut crab soup with coconut milk and lemon.",
   "description_bn": "নারকেলের দুধ ও লেবু দিয়ে টুভালুর নারকেল কাঁকড়ার স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "pulaka-pudding-tuvalu",
@@ -12031,7 +12418,7 @@
    "নারকেলের ফ্লেকস"
   ],
   "steps_en": [
-   "Wash and prepare Taro, Sugar, Banana and Lemon.",
+   "Wash and prepare Taro, Banana and Lemon.",
    "Heat Coconut Milk in a pan over medium heat.",
    "Add Taro, Sugar, Banana, Lemon and Coconut Milk and cook gently, stirring often.",
    "Keep cooking gently until thickened and set.",
@@ -12040,7 +12427,7 @@
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "কচু, চিনি, কলা ও লেবু ধুয়ে প্রস্তুত করুন।",
+   "কচু, কলা ও লেবু ধুয়ে প্রস্তুত করুন।",
    "কড়াইয়ে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "কচু, চিনি, কলা, লেবু ও নারকেলের দুধ দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
    "ঘন ও জমাট বাঁধা পর্যন্ত হালকা আঁচে রান্না করতে থাকুন।",
@@ -12051,7 +12438,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 850.6,
    "protein": 9.5,
@@ -12092,7 +12479,10 @@
   "description": "Tuvaluan sweet pulaka pudding with coconut milk and banana.",
   "description_bn": "নারকেলের দুধ ও কলা দিয়ে টুভালুর মিষ্টি পুলাকা পুডিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "kumala-pudding-tuvalu",
@@ -12126,7 +12516,7 @@
    "নারকেলের ফ্লেকস"
   ],
   "steps_en": [
-   "Wash and prepare Sweet Potato, Sugar, Banana and Lemon.",
+   "Wash and prepare Sweet Potato, Banana and Lemon.",
    "Heat Coconut Milk in a pan over medium heat.",
    "Add Sweet Potato, Sugar, Banana, Lemon and Coconut Milk and cook gently, stirring often.",
    "Keep cooking gently until thickened and set.",
@@ -12135,7 +12525,7 @@
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "মিষ্টি আলু, চিনি, কলা ও লেবু ধুয়ে প্রস্তুত করুন।",
+   "মিষ্টি আলু, কলা ও লেবু ধুয়ে প্রস্তুত করুন।",
    "কড়াইয়ে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "মিষ্টি আলু, চিনি, কলা, লেবু ও নারকেলের দুধ দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
    "ঘন ও জমাট বাঁধা পর্যন্ত হালকা আঁচে রান্না করতে থাকুন।",
@@ -12146,7 +12536,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 811.6,
    "protein": 9.7,
@@ -12187,7 +12577,10 @@
   "description": "Tuvaluan sweet potato pudding with coconut milk and banana.",
   "description_bn": "নারকেলের দুধ ও কলা দিয়ে টুভালুর মিষ্টি আলুর পুডিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "sapasui-tuvalu",
@@ -12227,7 +12620,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Wheat Noodles, Chicken, Onion, Tomato, Capsicum and Carrot — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion, Tomato, Capsicum and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Wheat Noodles, Chicken, Tomato, Capsicum and Carrot and stir to mix everything together.",
@@ -12237,7 +12630,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গমের নুডলস, মুরগি, পেঁয়াজ, টমেটো, ক্যাপসিকাম ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ, টমেটো, ক্যাপসিকাম ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "গমের নুডলস, মুরগি, টমেটো, ক্যাপসিকাম ও গাজর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12249,7 +12642,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 878.4,
    "protein": 81.3,
@@ -12293,7 +12686,10 @@
   "description": "Tuvaluan chop suey with chicken, noodles and vegetables.",
   "description_bn": "মুরগি, নুডলস ও সবজি দিয়ে টুভালুর চপ সুই।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tuna-coconut-rice-tuvalu",
@@ -12353,7 +12749,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1369.0,
    "protein": 67.9,
@@ -12396,7 +12792,10 @@
   "description": "Tuvaluan tuna cooked with coconut rice and lemon.",
   "description_bn": "লেবু দিয়ে নারকেল ভাতের সঙ্গে রান্না করা টুভালুর টুনা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tapioca-pudding-tuvalu",
@@ -12430,7 +12829,7 @@
    "নারকেলের ফ্লেকস"
   ],
   "steps_en": [
-   "Wash and prepare Cassava, Sugar, Banana and Lemon.",
+   "Wash and prepare Cassava, Banana and Lemon.",
    "Heat Coconut Milk in a pan over medium heat.",
    "Add Cassava, Sugar, Banana, Lemon and Coconut Milk and cook gently, stirring often.",
    "Keep cooking gently until thickened and set.",
@@ -12439,7 +12838,7 @@
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "কাসাভা, চিনি, কলা ও লেবু ধুয়ে প্রস্তুত করুন।",
+   "কাসাভা, কলা ও লেবু ধুয়ে প্রস্তুত করুন।",
    "কড়াইয়ে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "কাসাভা, চিনি, কলা, লেবু ও নারকেলের দুধ দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
    "ঘন ও জমাট বাঁধা পর্যন্ত হালকা আঁচে রান্না করতে থাকুন।",
@@ -12450,7 +12849,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 922.6,
    "protein": 9.4,
@@ -12491,7 +12890,10 @@
   "description": "Tuvaluan tapioca pudding with coconut milk and banana.",
   "description_bn": "নারকেলের দুধ ও কলা দিয়ে টুভালুর ট্যাপিওকা পুডিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tuvalu-fish-head-soup",
@@ -12551,7 +12953,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 560.9,
    "protein": 48.0,
@@ -12594,7 +12996,10 @@
   "description": "Fish heads simmered in coconut milk with tomato, onion and lime.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে নারকেলের দুধে রান্না করা মাছের মাথার স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tuvalu-steamed-fish-coconut",
@@ -12632,25 +13037,29 @@
    "আদা"
   ],
   "steps_en": [
-   "Wash and prepare Tuna, Coconut Cream, Lime, Onion and Tomato.",
-   "Put Tuna, Coconut Cream, Lime and Tomato in a blender or jug and blend until smooth.",
-   "Stir in Garlic and Black Pepper.",
-   "Add Capsicum and Ginger and mix once more.",
-   "Stir in Lime just before serving.",
-   "Serve chilled."
+   "Wash and prepare Tuna, Lime, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Heat a large pot over medium heat.",
+   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
+   "Add Tuna, Coconut Cream, Lime and Tomato and stir to mix everything together.",
+   "Cover and cook on low heat until everything is tender and cooked through.",
+   "Stir in Capsicum and Ginger near the end so they stay fresh.",
+   "Squeeze over Lime just before serving.",
+   "Serve hot."
   ],
   "steps_bn": [
-   "টুনা মাছ, নারকেলের ক্রিম, কাগজি লেবু, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন।",
-   "ব্লেন্ডার বা জগে টুনা মাছ, নারকেলের ক্রিম, কাগজি লেবু ও টমেটো দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
-   "রসুন ও গোলমরিচ মিশিয়ে নিন।",
-   "ক্যাপসিকাম ও আদা যোগ করে আরও একবার মিশিয়ে নিন।",
-   "পরিবেশনের ঠিক আগে কাগজি লেবু মিশিয়ে নিন।",
-   "ঠান্ডা করে পরিবেশন করুন।"
+   "টুনা মাছ, কাগজি লেবু, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
+   "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
+   "টুনা মাছ, নারকেলের ক্রিম, কাগজি লেবু ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
+   "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
+   "শেষের দিকে ক্যাপসিকাম ও আদা মিশিয়ে নিন, যাতে তাজা থাকে।",
+   "পরিবেশনের ঠিক আগে কাগজি লেবু দিন।",
+   "গরম গরম পরিবেশন করুন।"
   ],
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 453.4,
    "protein": 51.7,
@@ -12693,7 +13102,10 @@
   "description": "Fish gently steamed in rich coconut cream with lime and onion.",
   "description_bn": "লেবু ও পেঁয়াজ দিয়ে ঘন নারকেলের ক্রিমে ভাপে রান্না করা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tuvalu-giant-clam-soup",
@@ -12755,7 +13167,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 639.9,
    "protein": 28.5,
@@ -12799,7 +13211,10 @@
   "description": "Giant clam meat simmered with taro in coconut milk.",
   "description_bn": "নারকেলের দুধে কচু দিয়ে রান্না করা বড় ঝিনুকের মাংসের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tuvalu-crab-taro-soup",
@@ -12859,7 +13274,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 672.9,
    "protein": 44.1,
@@ -12902,7 +13317,10 @@
   "description": "Crab and taro simmered together in coconut milk with lime.",
   "description_bn": "নারকেলের দুধে কচু ও কাঁকড়া একসঙ্গে লেবু দিয়ে রান্না করা স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tuvalu-chicken-taro-stew",
@@ -12962,7 +13380,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 850.9,
    "protein": 71.1,
@@ -13005,7 +13423,10 @@
   "description": "Chicken and taro stewed in coconut milk with tomato and onion.",
   "description_bn": "নারকেলের দুধে টমেটো ও পেঁয়াজ দিয়ে রান্না করা মুরগি ও কচুর স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tuvalu-fish-breadfruit-stew",
@@ -13065,7 +13486,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 685.4,
    "protein": 48.3,
@@ -13108,7 +13529,10 @@
   "description": "Fish and breadfruit stewed in coconut milk with tomato and onion.",
   "description_bn": "নারকেলের দুধে টমেটো ও পেঁয়াজ দিয়ে রান্না করা মাছ ও ব্রেডফ্রুটের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tuvalu-pumpkin-taro-soup",
@@ -13168,7 +13592,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 559.9,
    "protein": 10.6,
@@ -13196,7 +13620,7 @@
   "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "taro",
    "coconut-milk",
    "piyaj",
@@ -13211,7 +13635,10 @@
   "description": "Pumpkin and taro soup simmered in coconut milk with lime.",
   "description_bn": "নারকেলের দুধে লেবু দিয়ে রান্না করা মিষ্টি কুমড়া ও কচুর স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tuvalu-taro-leaf-chicken-soup",
@@ -13271,7 +13698,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 702.9,
    "protein": 72.7,
@@ -13314,7 +13741,10 @@
   "description": "Chicken soup with tender taro leaves in coconut milk.",
   "description_bn": "নারকেলের দুধে কচু পাতা দিয়ে রান্না করা মুরগির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tuvalu-grilled-reef-fish",
@@ -13372,7 +13802,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 509.3,
    "protein": 45.7,
@@ -13415,7 +13845,10 @@
   "description": "Reef fish grilled with lime, onion and a brush of coconut oil.",
   "description_bn": "লেবু, পেঁয়াজ ও নারকেল তেল মাখিয়ে গ্রিল করা রিফের মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tuvalu-boiled-pulaka",
@@ -13473,7 +13906,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 520.9,
    "protein": 9.1,
@@ -13515,7 +13948,10 @@
   "description": "Swamp taro boiled and served with coconut milk, the Tuvaluan staple.",
   "description_bn": "নারকেলের দুধের সঙ্গে পরিবেশিত সেদ্ধ পুলাকা, টুভালুর প্রধান খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "suupu-utanu-tuvalu",
@@ -13549,16 +13985,16 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Sprouted Coconut, Coconut Cream, Corn Flour, Water and Coconut — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sprouted Coconut and Coconut — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Sprouted Coconut, Coconut Cream, Corn Flour, Water and Coconut and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
-   "Stir in Lobon Chikon (Fine Salt) and Lime near the end so they stay fresh.",
+   "Stir in Fine Salt and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "অঙ্কুরিত নারকেল, নারকেলের ক্রিম, কর্ন ফ্লাওয়ার, পানি ও নারকেল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "অঙ্কুরিত নারকেল ও নারকেল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "অঙ্কুরিত নারকেল, নারকেলের ক্রিম, কর্ন ফ্লাওয়ার, পানি ও নারকেল দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে হালকা আঁচে সেদ্ধ করুন, যতক্ষণ না সবকিছু নরম হয় ও স্বাদ মিশে যায়।",
@@ -13569,7 +14005,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1118.5,
    "protein": 14.2,
@@ -13610,7 +14046,10 @@
   "description": "Germinating coconut chopped and simmered until soft, thickened with corn flour and finished with coconut cream.",
   "description_bn": "অঙ্কুরিত নারকেল কুচি করে সেদ্ধ করা হয়, ভুট্টার ময়দা দিয়ে ঘন করে নারকেলের ক্রিম মেশানো হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tuna-breadfruit-bake-tuvalu",
@@ -13647,7 +14086,7 @@
   ],
   "steps_en": [
    "Wash and prepare Breadfruit, Tuna and Lime — cut them into even pieces so they cook at the same speed.",
-   "Rub Breadfruit, Tuna and Lime all over with Lobon Chikon (Fine Salt) and Black Pepper.",
+   "Rub Breadfruit, Tuna and Lime all over with Fine Salt and Black Pepper.",
    "Brush the grill pan with Coconut Oil and heat it over medium-high heat.",
    "Grill Breadfruit, Tuna and Lime until cooked through and lightly charred at the edges, turning once.",
    "Serve with Onion and Garlic on the side.",
@@ -13666,7 +14105,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 695.8,
    "protein": 50.5,
@@ -13708,7 +14147,10 @@
   "description": "Breadfruit chunks and a whole tuna baked together in the oven until tender.",
   "description_bn": "ব্রেডফ্রুটের টুকরো ও আস্ত টুনা মাছ একসঙ্গে ওভেনে বেক করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "breadfruit-balls-tuvalu",
@@ -13742,29 +14184,29 @@
    "নারকেলের ফ্লেকস"
   ],
   "steps_en": [
-   "Mix Breadfruit, Coconut and Water and knead into a soft dough.",
-   "Rest the dough for a few minutes.",
-   "Heat Coconut Milk in a pan over medium heat.",
-   "Add Lobon Chikon (Fine Salt) and stir until fragrant.",
-   "Roll out portions of the dough and cook each one in the pan until golden spots appear on both sides.",
-   "Serve with Sugar and Coconut Flakes on the side.",
+   "Wash and prepare Breadfruit and Coconut — cut them into even pieces so they cook at the same speed.",
+   "Heat Coconut Milk in a large pot over medium heat.",
+   "Add Fine Salt and stir until fragrant.",
+   "Add Breadfruit, Coconut, Water and Coconut Milk and stir to mix everything together.",
+   "Cover and cook on low heat until everything is tender and cooked through.",
+   "Stir in Sugar and Coconut Flakes near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ব্রেডফ্রুট, নারকেল ও পানি মিশিয়ে নরম খামির তৈরি করুন।",
-   "খামিরটা কিছুক্ষণ রেখে দিন।",
-   "কড়াইয়ে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
+   "ব্রেডফ্রুট ও নারকেল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "চিকন লবণ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
-   "খামিরের ভাগ বেলে নিয়ে কড়াইয়ে দুই দিক সোনালি দাগ পড়া পর্যন্ত সেঁকুন।",
-   "চিনি ও নারকেলের ফ্লেকস পাশে দিয়ে পরিবেশন করুন।",
+   "ব্রেডফ্রুট, নারকেল, পানি ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
+   "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
+   "শেষের দিকে চিনি ও নারকেলের ফ্লেকস মিশিয়ে নিন, যাতে তাজা থাকে।",
    "শেষে হালকা করে একবার নেড়ে নিন।",
    "গরম গরম পরিবেশন করুন।"
   ],
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1073.2,
    "protein": 10.5,
@@ -13805,7 +14247,10 @@
   "description": "Boiled breadfruit mashed with grated coconut and rolled into small finger food balls.",
   "description_bn": "সেদ্ধ ব্রেডফ্রুট কোরানো নারকেলের সঙ্গে মেখে ছোট ছোট বল বানানো হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "pandanus-hit-tuvalu",
@@ -13839,7 +14284,7 @@
    "নারকেলের দুধ"
   ],
   "steps_en": [
-   "Wash and prepare Pandanus Fruit, Coconut, Coconut Cream, Sugar and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pandanus Fruit, Coconut and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Pandanus Fruit, Coconut, Coconut Cream, Sugar, Lime and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -13848,7 +14293,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "পানদানুস ফল, নারকেল, নারকেলের ক্রিম, চিনি ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পানদানুস ফল, নারকেল ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "পানদানুস ফল, নারকেল, নারকেলের ক্রিম, চিনি, কাগজি লেবু ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13859,7 +14304,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1063.2,
    "protein": 11.3,
@@ -13900,7 +14345,10 @@
   "description": "Over ripe pandanus fruit grated over fresh grated coconut and served as a simple sweet snack.",
   "description_bn": "পাকা পান্ডানাস ফল কোরানো নারকেলের ওপর ছড়িয়ে মিষ্টি নাশতা হিসেবে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "papanaki-puree-tuvalu",
@@ -13934,7 +14382,7 @@
    "নারকেলের ফ্লেকস"
   ],
   "steps_en": [
-   "Wash and prepare Coconut, Sprouted Coconut, Coconut Cream, Sugar and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Coconut and Sprouted Coconut — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Coconut, Sprouted Coconut, Coconut Cream, Sugar and Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -13943,7 +14391,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "নারকেল, অঙ্কুরিত নারকেল, নারকেলের ক্রিম, চিনি ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "নারকেল ও অঙ্কুরিত নারকেল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "নারকেল, অঙ্কুরিত নারকেল, নারকেলের ক্রিম, চিনি ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13954,7 +14402,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1092.2,
    "protein": 10.6,
@@ -13995,7 +14443,10 @@
   "description": "Green coconut meat and germinating coconut mashed together into a sweet soft puree.",
   "description_bn": "কচি নারকেলের শাঁস ও অঙ্কুরিত নারকেল একসঙ্গে মেখে মিষ্টি নরম ভর্তা বানানো হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "pisupo-mo-te-laise-tuvalu",
@@ -14053,7 +14504,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1227.9,
    "protein": 59.4,
@@ -14095,7 +14546,10 @@
   "description": "Corned beef fried with onion and garlic and spooned over steamed rice, a modern Tuvaluan weeknight meal.",
   "description_bn": "কর্নড বিফ পেঁয়াজ ও রসুন দিয়ে ভেজে ভাতের ওপর পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "pisupo-taro-tuvalu",
@@ -14153,7 +14607,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 653.2,
    "protein": 47.3,
@@ -14195,7 +14649,10 @@
   "description": "Corned beef stewed with onion and tomato and spooned over boiled taro.",
   "description_bn": "কর্নড বিফ পেঁয়াজ ও টমেটো দিয়ে রেঁধে সেদ্ধ তারোর ওপর দেওয়া হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tuvaluan-donuts",
@@ -14231,16 +14688,16 @@
    "নারকেলের ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Maida (Refined Flour), Sugar, Yeast and Coconut Flakes — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Coconut Flakes — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk and Butter in a large pot over medium heat.",
-   "Add Maida (Refined Flour), Sugar, Yeast, Coconut Flakes, Coconut Milk and Coconut Cream and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Yeast, Coconut Flakes, Coconut Milk and Coconut Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean and Coconut Cream near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চিনি, ইস্ট ও নারকেলের ফ্লেকস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "নারকেলের ফ্লেকস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ ও মাখন গরম করুন।",
    "ময়দা, চিনি, ইস্ট, নারকেলের ফ্লেকস, নারকেলের দুধ ও নারকেলের ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14251,7 +14708,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1101.4,
    "protein": 18.4,
@@ -14293,7 +14750,10 @@
   "description": "Deep fried dough balls coated in sugar and coconut flakes, served with tea or coffee.",
   "description_bn": "ময়দার গোলা ভেজে চিনি ও নারকেলের গুঁড়ো মাখানো মিষ্টি ডোনাট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "grilled-breadfruit-coconut-tuvalu",
@@ -14328,7 +14788,7 @@
   ],
   "steps_en": [
    "Wash and prepare Breadfruit, Desiccated Coconut and Coconut — cut them into even pieces so they cook at the same speed.",
-   "Rub Breadfruit, Desiccated Coconut and Coconut all over with Lobon Chikon (Fine Salt).",
+   "Rub Breadfruit, Desiccated Coconut and Coconut all over with Fine Salt.",
    "Brush the grill pan with Coconut Oil and heat it over medium-high heat.",
    "Grill Breadfruit, Desiccated Coconut and Coconut until cooked through and lightly charred at the edges, turning once.",
    "Serve with Coconut Cream and Sugar on the side.",
@@ -14347,7 +14807,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1090.1,
    "protein": 8.7,
@@ -14388,7 +14848,10 @@
   "description": "Breadfruit grilled over hot stones, mashed and blended with dried coconut.",
   "description_bn": "ব্রেডফ্রুট গরম পাথরে গ্রিল করে শুকনো নারকেলের সঙ্গে মেখে নেওয়া হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "nanumea-dried-flying-fish-tuvalu",
@@ -14422,9 +14885,9 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Flying Fish, Water and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Flying Fish and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Lobon Chikon (Fine Salt) and Black Pepper and stir until fragrant.",
+   "Add Fine Salt and Black Pepper and stir until fragrant.",
    "Add Flying Fish, Water and Lime and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Onion and Garlic near the end so they stay fresh.",
@@ -14432,7 +14895,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "উড়ন্ত মাছ, পানি ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "উড়ন্ত মাছ ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "চিকন লবণ ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "উড়ন্ত মাছ, পানি ও কাগজি লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14444,7 +14907,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 203.9,
    "protein": 33.8,
@@ -14485,7 +14948,10 @@
   "description": "Flying fish soaked in salt water, grilled and sun dried for keeping, a Nanumea tradition.",
   "description_bn": "উড়ন্ত মাছ নোনা পানিতে ভিজিয়ে গ্রিল করে রোদে শুকানো হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "pandanus-coconut-cream-tuvalu",
@@ -14519,7 +14985,7 @@
    "নারকেলের ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Coconut, Banana, Taro and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Coconut, Banana and Taro — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Coconut, Banana, Taro, Sugar, Coconut Milk and Coconut Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -14528,7 +14994,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "নারকেল, কলা, কচু ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "নারকেল, কলা ও কচু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "নারকেল, কলা, কচু, চিনি, নারকেলের দুধ ও নারকেলের ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14539,7 +15005,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 929.2,
    "protein": 9.6,
@@ -14580,7 +15046,10 @@
   "description": "Pandanus fruit cooked in coconut cream, a Tuvaluan dessert.",
   "description_bn": "নারকেলের দুধে রান্না পানদানুস ফল, টুভালুর মিষ্টি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "flying-fish-coconut-cream-tuvalu",
@@ -14638,7 +15107,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 477.7,
    "protein": 34.6,
@@ -14680,7 +15149,10 @@
   "description": "Flying fish simmered in coconut cream, a Tuvaluan dish.",
   "description_bn": "নারকেলের দুধে রান্না উড়ন্ত মাছ, টুভালুর খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "pisupo-breadfruit-tuvalu",
@@ -14716,29 +15188,29 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Mix Beef, Breadfruit and Tomato and knead into a soft dough.",
-   "Rest the dough for a few minutes.",
-   "Heat Coconut Milk in a pan over medium heat.",
+   "Wash and prepare Beef, Breadfruit, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Roll out portions of the dough and cook each one in the pan until golden spots appear on both sides.",
-   "Serve with Coriander Leaves and Capsicum on the side.",
+   "Add Beef, Breadfruit, Tomato and Coconut Milk and stir to mix everything together.",
+   "Cover and cook on low heat until everything is tender and cooked through.",
+   "Stir in Coriander Leaves and Capsicum near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, ব্রেডফ্রুট ও টমেটো মিশিয়ে নরম খামির তৈরি করুন।",
-   "খামিরটা কিছুক্ষণ রেখে দিন।",
-   "কড়াইয়ে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
+   "গরুর মাংস, ব্রেডফ্রুট, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
-   "খামিরের ভাগ বেলে নিয়ে কড়াইয়ে দুই দিক সোনালি দাগ পড়া পর্যন্ত সেঁকুন।",
-   "ধনেপাতা ও ক্যাপসিকাম পাশে দিয়ে পরিবেশন করুন।",
+   "গরুর মাংস, ব্রেডফ্রুট, টমেটো ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
+   "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
+   "শেষের দিকে ধনেপাতা ও ক্যাপসিকাম মিশিয়ে নিন, যাতে তাজা থাকে।",
    "শেষে হালকা করে একবার নেড়ে নিন।",
    "গরম গরম পরিবেশন করুন।"
   ],
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 989.7,
    "protein": 60.1,
@@ -14780,7 +15252,10 @@
   "description": "Canned corned beef cooked with breadfruit, a Tuvaluan meal.",
   "description_bn": "ব্রেডফ্রুট দিয়ে রান্না টিনজাত মাংস, টুভালুর খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "grilled-coconut-crab-tuvalu",
@@ -14834,7 +15309,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 506.2,
    "protein": 42.2,
@@ -14875,7 +15350,10 @@
   "description": "Grilled coconut crab with lime, a Tuvaluan dish.",
   "description_bn": "লেবু দিয়ে গ্রিল করা নারকেল কাঁকড়া, টুভালুর খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "pulaka-leaves-coconut-cream-tuvalu",
@@ -14933,7 +15411,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 518.2,
    "protein": 9.1,
@@ -14975,7 +15453,10 @@
   "description": "Pulaka leaves cooked in coconut cream, a Tuvaluan dish.",
   "description_bn": "নারকেলের দুধে রান্না পুলাকা পাতা, টুভালুর খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tuvalu-fish-banana-leaf",
@@ -15033,7 +15514,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 500.2,
    "protein": 37.6,
@@ -15075,7 +15556,10 @@
   "description": "Fish wrapped in banana leaf and grilled, a Tuvaluan dish.",
   "description_bn": "কলাপাতায় মুড়ে গ্রিল করা মাছ, টুভালুর খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "green-papaya-coconut-cream-tuvalu",
@@ -15133,7 +15617,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 414.7,
    "protein": 7.6,
@@ -15175,7 +15659,10 @@
   "description": "Green papaya cooked in coconut cream, a Tuvaluan dish.",
   "description_bn": "নারকেলের দুধে রান্না কাঁচা পেঁপে, টুভালুর খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "chicken-breadfruit-bake-tuvalu",
@@ -15233,7 +15720,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 834.7,
    "protein": 70.5,
@@ -15276,7 +15763,10 @@
   "description": "Chicken baked with breadfruit in coconut cream, a Tuvaluan dish.",
   "description_bn": "নারকেলের দুধে মুরগি ও ব্রেডফ্রুট বেক, টুভালুর খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "coconut-crab-breadfruit-tuvalu",
@@ -15312,29 +15802,29 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Mix Crab, Breadfruit and Lime and knead into a soft dough.",
-   "Rest the dough for a few minutes.",
-   "Heat Coconut Milk in a pan over medium heat.",
+   "Wash and prepare Crab, Breadfruit, Onion and Lime — cut them into even pieces so they cook at the same speed.",
+   "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Roll out portions of the dough and cook each one in the pan until golden spots appear on both sides.",
-   "Serve with Coriander Leaves and Tomato on the side.",
+   "Add Crab, Breadfruit, Lime and Coconut Milk and stir to mix everything together.",
+   "Cover and cook on low heat until everything is tender and cooked through.",
+   "Stir in Coriander Leaves and Tomato near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কাঁকড়া, ব্রেডফ্রুট ও কাগজি লেবু মিশিয়ে নরম খামির তৈরি করুন।",
-   "খামিরটা কিছুক্ষণ রেখে দিন।",
-   "কড়াইয়ে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
+   "কাঁকড়া, ব্রেডফ্রুট, পেঁয়াজ ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
-   "খামিরের ভাগ বেলে নিয়ে কড়াইয়ে দুই দিক সোনালি দাগ পড়া পর্যন্ত সেঁকুন।",
-   "ধনেপাতা ও টমেটো পাশে দিয়ে পরিবেশন করুন।",
+   "কাঁকড়া, ব্রেডফ্রুট, কাগজি লেবু ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
+   "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
+   "শেষের দিকে ধনেপাতা ও টমেটো মিশিয়ে নিন, যাতে তাজা থাকে।",
    "পরিবেশনের ঠিক আগে কাগজি লেবু দিন।",
    "গরম গরম পরিবেশন করুন।"
   ],
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 648.7,
    "protein": 43.4,
@@ -15376,7 +15866,10 @@
   "description": "Coconut crab cooked with breadfruit, a Tuvaluan dish.",
   "description_bn": "ব্রেডফ্রুট দিয়ে রান্না নারকেল কাঁকড়া, টুভালুর খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  },
  {
   "id": "tuvalu-giant-clam-curry",
@@ -15436,7 +15929,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 469.2,
    "protein": 26.2,
@@ -15479,6 +15972,9 @@
   "description": "Giant clam curry in coconut milk, a Tuvaluan dish.",
   "description_bn": "নারকেলের দুধে বিশাল ঝিনুকের তরকারি, টুভালুর খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Tuvalu"
+  ]
  }
 ]
