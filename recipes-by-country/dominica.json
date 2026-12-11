@@ -108,7 +108,11 @@
    "capsicum"
   ],
   "description": "Stewed Okra — Dominican okra stewed with tomato, onion and garlic.",
-  "description_bn": "স্টিউড ঢেঁড়স — টমেটো, পেঁয়াজ ও রসুন দিয়ে রান্না করা ডোমিনিকার ঢেঁড়সের তরকারি।"
+  "description_bn": "স্টিউড ঢেঁড়স — টমেটো, পেঁয়াজ ও রসুন দিয়ে রান্না করা ডোমিনিকার ঢেঁড়সের তরকারি।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lime-juice-dominica",
@@ -175,7 +179,7 @@
    "kcal": 61,
    "protein": 1,
    "carbs": 17,
-   "fat": 0,
+   "fat": 0.3,
    "fiber_g": 9.1,
    "sugar_g": 17.0,
    "sodium_mg": 85,
@@ -210,7 +214,11 @@
    "pineapple"
   ],
   "description": "Lime Juice — Dominican fresh limeade with sugar and mint.",
-  "description_bn": "লাইম জুস — চিনি ও পুদিনা দিয়ে তৈরি ডোমিনিকার তাজা লেবুর শরবত।"
+  "description_bn": "লাইম জুস — চিনি ও পুদিনা দিয়ে তৈরি ডোমিনিকার তাজা লেবুর শরবত।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mauby-dominica",
@@ -322,7 +330,11 @@
    "nutmeg"
   ],
   "description": "Mauby — Dominican bittersweet bark drink with cinnamon and ginger.",
-  "description_bn": "মবি — দারুচিনি ও আদা দিয়ে তৈরি ডোমিনিকার তেতো-মিষ্টি গাছের ছালের পানীয়।"
+  "description_bn": "মবি — দারুচিনি ও আদা দিয়ে তৈরি ডোমিনিকার তেতো-মিষ্টি গাছের ছালের পানীয়।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pumpkin-punch-dominica",
@@ -429,7 +441,11 @@
    "lime"
   ],
   "description": "Pumpkin Punch — Dominican creamy spiced pumpkin drink with nutmeg.",
-  "description_bn": "পাম্পকিন পাঞ্চ — জায়ফল দিয়ে তৈরি ডোমিনিকার ক্রিমি মসলাদার কুমড়োর পানীয়।"
+  "description_bn": "পাম্পকিন পাঞ্চ — জায়ফল দিয়ে তৈরি ডোমিনিকার ক্রিমি মসলাদার কুমড়োর পানীয়।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "breadfruit-chips-dominica",
@@ -537,7 +553,11 @@
    "scotch-bonnet"
   ],
   "description": "Breadfruit Chips — Dominican crisp fried breadfruit chips with garlic and paprika.",
-  "description_bn": "ব্রেডফ্রুট চিপস — রসুন ও প্যাপ্রিকা দিয়ে তৈরি ডোমিনিকার মচমচে ভাজা ব্রেডফ্রুট চিপস।"
+  "description_bn": "ব্রেডফ্রুট চিপস — রসুন ও প্যাপ্রিকা দিয়ে তৈরি ডোমিনিকার মচমচে ভাজা ব্রেডফ্রুট চিপস।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yam-soup-dominica",
@@ -650,7 +670,11 @@
    "black-pepper"
   ],
   "description": "Yam Soup — Dominican creamy yam soup with coconut milk and hot pepper.",
-  "description_bn": "ইয়াম স্যুপ — নারকেলের দুধ ও ঝাল মরিচ দিয়ে তৈরি ডোমিনিকার ক্রিমি ইয়ামের স্যুপ।"
+  "description_bn": "ইয়াম স্যুপ — নারকেলের দুধ ও ঝাল মরিচ দিয়ে তৈরি ডোমিনিকার ক্রিমি ইয়ামের স্যুপ।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "plantain-soup-dominica",
@@ -763,7 +787,11 @@
    "capsicum"
   ],
   "description": "Plantain Soup — Dominican creamy soup of green plantain and coconut milk.",
-  "description_bn": "প্ল্যান্টেইন স্যুপ — সবুজ প্ল্যান্টেইন ও নারকেলের দুধ দিয়ে তৈরি ডোমিনিকার ক্রিমি স্যুপ।"
+  "description_bn": "প্ল্যান্টেইন স্যুপ — সবুজ প্ল্যান্টেইন ও নারকেলের দুধ দিয়ে তৈরি ডোমিনিকার ক্রিমি স্যুপ।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "goat-water-dominica",
@@ -879,7 +907,11 @@
    "breadfruit"
   ],
   "description": "Goat Water — Dominican hearty goat stew with thyme and hot pepper.",
-  "description_bn": "গোট ওয়াটার — থাইম ও ঝাল মরিচ দিয়ে তৈরি ডোমিনিকার ছাগলের মাংসের স্ট্যু।"
+  "description_bn": "গোট ওয়াটার — থাইম ও ঝাল মরিচ দিয়ে তৈরি ডোমিনিকার ছাগলের মাংসের স্ট্যু।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "baked-chicken-dominica",
@@ -993,7 +1025,11 @@
    "scotch-bonnet"
   ],
   "description": "Baked Chicken — Dominican oven-baked chicken with thyme, lime and garlic.",
-  "description_bn": "বেকড চিকেন — থাইম, লেবু ও রসুন দিয়ে তৈরি ডোমিনিকার ওভেনে বেকড মুরগি।"
+  "description_bn": "বেকড চিকেন — থাইম, লেবু ও রসুন দিয়ে তৈরি ডোমিনিকার ওভেনে বেকড মুরগি।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "stewed-saltfish-dominica",
@@ -1105,7 +1141,11 @@
    "lime"
   ],
   "description": "Stewed Saltfish — Dominican salted fish stewed with tomato, onion and pepper.",
-  "description_bn": "স্টিউড সল্টফিশ — টমেটো, পেঁয়াজ ও মরিচ দিয়ে রান্না করা ডোমিনিকার লবণ মাছের তরকারি।"
+  "description_bn": "স্টিউড সল্টফিশ — টমেটো, পেঁয়াজ ও মরিচ দিয়ে রান্না করা ডোমিনিকার লবণ মাছের তরকারি।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shrimp-souse-dominica",
@@ -1214,7 +1254,11 @@
    "roshun"
   ],
   "description": "Shrimp Souse — Dominican shrimp pickled in lime with onion, pepper and thyme.",
-  "description_bn": "চিংড়ির সাউস — পেঁয়াজ, ক্যাপসিকাম ও থাইম দিয়ে লেবুর রসে ভেজানো ডোমিনিকার চিংড়ি।"
+  "description_bn": "চিংড়ির সাউস — পেঁয়াজ, ক্যাপসিকাম ও থাইম দিয়ে লেবুর রসে ভেজানো ডোমিনিকার চিংড়ি।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "grilled-lobster-dominica",
@@ -1323,7 +1367,11 @@
    "piyaj"
   ],
   "description": "Grilled Lobster — Dominican grilled lobster with garlic butter and lemon.",
-  "description_bn": "গ্রিলড লবস্টার — রসুন মাখন ও লেবু দিয়ে গ্রিল করা ডোমিনিকার লবস্টার।"
+  "description_bn": "গ্রিলড লবস্টার — রসুন মাখন ও লেবু দিয়ে গ্রিল করা ডোমিনিকার লবস্টার।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "papaya-salad-dominica",
@@ -1433,7 +1481,11 @@
    "roshun"
   ],
   "description": "Papaya Salad — Dominican fresh papaya salad with onion, pepper and lemon.",
-  "description_bn": "পেঁপের সালাদ — পেঁয়াজ, ক্যাপসিকাম ও লেবু দিয়ে তৈরি ডোমিনিকার তাজা পেঁপের সালাদ।"
+  "description_bn": "পেঁপের সালাদ — পেঁয়াজ, ক্যাপসিকাম ও লেবু দিয়ে তৈরি ডোমিনিকার তাজা পেঁপের সালাদ।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lentil-soup-dominica",
@@ -1551,7 +1603,11 @@
    "capsicum"
   ],
   "description": "Lentil Soup — Dominican lentil soup with onion, carrot, tomato and thyme.",
-  "description_bn": "মসুর ডালের স্যুপ — পেঁয়াজ, গাজর, টমেটো ও থাইম দিয়ে রান্না করা ডোমিনিকার ডালের স্যুপ।"
+  "description_bn": "মসুর ডালের স্যুপ — পেঁয়াজ, গাজর, টমেটো ও থাইম দিয়ে রান্না করা ডোমিনিকার ডালের স্যুপ।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "roasted-plantain-dominica",
@@ -1655,7 +1711,11 @@
    "coconut-milk"
   ],
   "description": "Roasted Plantain — Dominican ripe plantain roasted with butter, sugar and cinnamon.",
-  "description_bn": "ভাজা প্ল্যানটেইন — মাখন, চিনি ও দারুচিনি দিয়ে ভাজা ডোমিনিকার পাকা প্ল্যানটেইন।"
+  "description_bn": "ভাজা প্ল্যানটেইন — মাখন, চিনি ও দারুচিনি দিয়ে ভাজা ডোমিনিকার পাকা প্ল্যানটেইন।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "green-banana-salad-dominica",
@@ -1764,7 +1824,11 @@
    "cucumber"
   ],
   "description": "Green Banana Salad — Dominican boiled green banana salad with onion, tomato and lemon.",
-  "description_bn": "কাঁচা কলার সালাদ — পেঁয়াজ, টমেটো ও লেবু দিয়ে তৈরি ডোমিনিকার সেদ্ধ কাঁচা কলার সালাদ।"
+  "description_bn": "কাঁচা কলার সালাদ — পেঁয়াজ, টমেটো ও লেবু দিয়ে তৈরি ডোমিনিকার সেদ্ধ কাঁচা কলার সালাদ।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dasheen-soup-dominica",
@@ -1877,7 +1941,11 @@
    "lemon"
   ],
   "description": "Dasheen Soup — Dominican taro soup with coconut milk, onion and thyme.",
-  "description_bn": "দাশিন স্যুপ — নারকেলের দুধ, পেঁয়াজ ও থাইম দিয়ে রান্না করা ডোমিনিকার কচুর স্যুপ।"
+  "description_bn": "দাশিন স্যুপ — নারকেলের দুধ, পেঁয়াজ ও থাইম দিয়ে রান্না করা ডোমিনিকার কচুর স্যুপ।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "breadfruit-soup-dominica",
@@ -1988,7 +2056,11 @@
    "lemon"
   ],
   "description": "Breadfruit Soup — Dominican breadfruit soup with coconut milk, onion and thyme.",
-  "description_bn": "ব্রেডফ্রুট স্যুপ — নারকেলের দুধ, পেঁয়াজ ও থাইম দিয়ে রান্না করা ডোমিনিকার ব্রেডফ্রুটের স্যুপ।"
+  "description_bn": "ব্রেডফ্রুট স্যুপ — নারকেলের দুধ, পেঁয়াজ ও থাইম দিয়ে রান্না করা ডোমিনিকার ব্রেডফ্রুটের স্যুপ।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "coconut-fish-stew-dominica",
@@ -2100,7 +2172,11 @@
    "lemon"
   ],
   "description": "Coconut Fish Stew — Dominican red snapper stewed in coconut milk with tomato and pepper.",
-  "description_bn": "নারকেল মাছের ঝোল — টমেটো ও ক্যাপসিকাম দিয়ে নারকেলের দুধে রান্না করা ডোমিনিকার লাল স্ন্যাপার।"
+  "description_bn": "নারকেল মাছের ঝোল — টমেটো ও ক্যাপসিকাম দিয়ে নারকেলের দুধে রান্না করা ডোমিনিকার লাল স্ন্যাপার।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "grilled-mahi-mahi-dominica",
@@ -2209,7 +2285,11 @@
    "piyaj"
   ],
   "description": "Grilled Mahi-Mahi — Dominican grilled mahi-mahi with lemon, garlic and thyme.",
-  "description_bn": "গ্রিলড মাহি-মাহি — লেবু, রসুন ও থাইম দিয়ে গ্রিল করা ডোমিনিকার মাহি-মাহি।"
+  "description_bn": "গ্রিলড মাহি-মাহি — লেবু, রসুন ও থাইম দিয়ে গ্রিল করা ডোমিনিকার মাহি-মাহি।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pumpkin-soup-dominica",
@@ -2324,7 +2404,11 @@
    "celery"
   ],
   "description": "Pumpkin soup — pumpkin simmered with onion, garlic, thyme and Scotch bonnet in coconut milk and blended smooth, a warming Dominica soup.",
-  "description_bn": "মিষ্টি কুমড়ার স্যুপ — মিষ্টি কুমড়া পেঁয়াজ, রসুন, থাইম ও স্কচ বনেট মরিচ দিয়ে নারকেলের দুধে সেদ্ধ করে মসৃণ করে ব্লেন্ড করা হয়; ডোমিনিকার একটি উষ্ণ স্যুপ।"
+  "description_bn": "মিষ্টি কুমড়ার স্যুপ — মিষ্টি কুমড়া পেঁয়াজ, রসুন, থাইম ও স্কচ বনেট মরিচ দিয়ে নারকেলের দুধে সেদ্ধ করে মসৃণ করে ব্লেন্ড করা হয়; ডোমিনিকার একটি উষ্ণ স্যুপ।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "crab-callaloo-dominica",
@@ -2435,7 +2519,11 @@
    "dhonepata"
   ],
   "description": "Crab and callaloo — callaloo leaves simmered in coconut milk with crab meat, onion, tomato and hot pepper, a celebrated Dominica dish.",
-  "description_bn": "কাঁকড়া ও ক্যালালু — ক্যালালুর পাতা নারকেলের দুধে কাঁকড়ার মাংস, পেঁয়াজ, টমেটো ও কাঁচা মরিচ দিয়ে রান্না করা হয়; ডোমিনিকার একটি বিখ্যাত খাবার।"
+  "description_bn": "কাঁকড়া ও ক্যালালু — ক্যালালুর পাতা নারকেলের দুধে কাঁকড়ার মাংস, পেঁয়াজ, টমেটো ও কাঁচা মরিচ দিয়ে রান্না করা হয়; ডোমিনিকার একটি বিখ্যাত খাবার।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "conch-fritters-dominica",
@@ -2553,7 +2641,11 @@
    "celery"
   ],
   "description": "Conch fritters — tender chopped conch folded into a spiced flour batter and fried until golden, a popular Dominica seaside snack.",
-  "description_bn": "কঙ্ক ফ্রিটার — নরম করে কাটা শঙ্খ মশলাদার ময়দার গোলায় মিশিয়ে সোনালি হওয়া পর্যন্ত ভাজা হয়; ডোমিনিকার সমুদ্রতীরের একটি জনপ্রিয় নাস্তা।"
+  "description_bn": "কঙ্ক ফ্রিটার — নরম করে কাটা শঙ্খ মশলাদার ময়দার গোলায় মিশিয়ে সোনালি হওয়া পর্যন্ত ভাজা হয়; ডোমিনিকার সমুদ্রতীরের একটি জনপ্রিয় নাস্তা।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "coconut-rice-peas-dominica",
@@ -2664,7 +2756,11 @@
    "kacha-morich"
   ],
   "description": "Coconut rice and peas — rice steamed in coconut milk with pigeon peas, onion, garlic, thyme and Scotch bonnet, a fragrant Caribbean side dish.",
-  "description_bn": "নারকেলের ভাত ও মটর — নারকেলের দুধে ভাত রান্না করা হয় মটরশুঁটি, পেঁয়াজ, রসুন, থাইম ও স্কচ বনেট মরিচ দিয়ে; ক্যারিবীয় অঞ্চলের একটি সুগন্ধি পার্শ্বখাবার।"
+  "description_bn": "নারকেলের ভাত ও মটর — নারকেলের দুধে ভাত রান্না করা হয় মটরশুঁটি, পেঁয়াজ, রসুন, থাইম ও স্কচ বনেট মরিচ দিয়ে; ক্যারিবীয় অঞ্চলের একটি সুগন্ধি পার্শ্বখাবার।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banana-bread-dominica",
@@ -2779,7 +2875,11 @@
    "molasses"
   ],
   "description": "Banana bread — a moist loaf baked from ripe bananas, flour, sugar, egg and butter, spiced with nutmeg, a favourite Dominica home bake.",
-  "description_bn": "ব্যানানা ব্রেড — পাকা কলা, ময়দা, চিনি, ডিম ও মাখন দিয়ে বানানো নরম পাউরুটি, জায়ফলের মশলা যুক্ত; ডোমিনিকার ঘরে বানানো একটি প্রিয় খাবার।"
+  "description_bn": "ব্যানানা ব্রেড — পাকা কলা, ময়দা, চিনি, ডিম ও মাখন দিয়ে বানানো নরম পাউরুটি, জায়ফলের মশলা যুক্ত; ডোমিনিকার ঘরে বানানো একটি প্রিয় খাবার।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mango-chutney-dominica",
@@ -2883,7 +2983,11 @@
    "mustard"
   ],
   "description": "Mango chutney — ripe mangoes simmered with sugar, vinegar, ginger and hot pepper into a sweet-tangy chutney served with savoury dishes.",
-  "description_bn": "আমের চাটনি — পাকা আম চিনি, ভিনেগার, আদা ও কাঁচা মরিচ দিয়ে সেদ্ধ করে মিষ্টি-টক চাটনি বানানো হয়, ঝাল খাবারের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "আমের চাটনি — পাকা আম চিনি, ভিনেগার, আদা ও কাঁচা মরিচ দিয়ে সেদ্ধ করে মিষ্টি-টক চাটনি বানানো হয়, ঝাল খাবারের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "coconut-sugar-cake-dominica",
@@ -2986,7 +3090,11 @@
    "brown-sugar"
   ],
   "description": "Coconut sugar cake — grated coconut boiled with sugar and ginger into a sweet, chewy cake, scented with nutmeg, a beloved Dominica treat.",
-  "description_bn": "নারকেল চিনির কেক — কোরানো নারকেল চিনি ও আদা দিয়ে সেদ্ধ করে মিষ্টি, চিবিয়ে খাওয়ার মতো কেক বানানো হয়, জায়ফলের সুগন্ধ যুক্ত; ডোমিনিকার একটি প্রিয় মিষ্টি।"
+  "description_bn": "নারকেল চিনির কেক — কোরানো নারকেল চিনি ও আদা দিয়ে সেদ্ধ করে মিষ্টি, চিবিয়ে খাওয়ার মতো কেক বানানো হয়, জায়ফলের সুগন্ধ যুক্ত; ডোমিনিকার একটি প্রিয় মিষ্টি।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dasheen-saltfish-dominica",
@@ -3096,7 +3204,11 @@
    "scotch-bonnet"
   ],
   "description": "Dasheen and saltfish — boiled dasheen root served with flaked saltfish sauteed with onion, tomato and hot pepper, a hearty Dominica staple.",
-  "description_bn": "ডাশিন ও সল্টফিশ — সেদ্ধ ডাশিনের মূলের সঙ্গে পেঁয়াজ, টমেটো ও কাঁচা মরিচ দিয়ে ভাজা সল্টফিশ পরিবেশন করা হয়; ডোমিনিকার একটি পেট-ভরা প্রধান খাবার।"
+  "description_bn": "ডাশিন ও সল্টফিশ — সেদ্ধ ডাশিনের মূলের সঙ্গে পেঁয়াজ, টমেটো ও কাঁচা মরিচ দিয়ে ভাজা সল্টফিশ পরিবেশন করা হয়; ডোমিনিকার একটি পেট-ভরা প্রধান খাবার।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cocoa-tea-dominica",
@@ -3198,7 +3310,11 @@
    "condensed-milk"
   ],
   "description": "Cocoa tea — cocoa powder simmered in milk with sugar, cinnamon, nutmeg and cardamom, a warming Dominica breakfast drink.",
-  "description_bn": "কোকো চা — কোকো গুঁড়ো দুধে চিনি, দারুচিনি, জায়ফল ও এলাচ দিয়ে সেদ্ধ করা হয়; ডোমিনিকার একটি উষ্ণ সকালের পানীয়।"
+  "description_bn": "কোকো চা — কোকো গুঁড়ো দুধে চিনি, দারুচিনি, জায়ফল ও এলাচ দিয়ে সেদ্ধ করা হয়; ডোমিনিকার একটি উষ্ণ সকালের পানীয়।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "smoked-herring-bake",
@@ -3310,7 +3426,11 @@
    "dhonepata"
   ],
   "description": "Smoked herring and bake — flaked smoked herring sauteed with onion, tomato and hot pepper, served with a soft fried flour bake, a classic Dominica breakfast.",
-  "description_bn": "স্মোকড হেরিং ও বেক — পেঁয়াজ, টমেটো ও কাঁচা মরিচ দিয়ে ভাজা স্মোকড হেরিংয়ের টুকরো, নরম ভাজা ময়দার বেকের সঙ্গে পরিবেশন করা হয়; ডোমিনিকার একটি ক্লাসিক সকালের খাবার।"
+  "description_bn": "স্মোকড হেরিং ও বেক — পেঁয়াজ, টমেটো ও কাঁচা মরিচ দিয়ে ভাজা স্মোকড হেরিংয়ের টুকরো, নরম ভাজা ময়দার বেকের সঙ্গে পরিবেশন করা হয়; ডোমিনিকার একটি ক্লাসিক সকালের খাবার।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soursop-juice-dominica",
@@ -3413,7 +3533,11 @@
    "nutmeg"
   ],
   "description": "Soursop Juice — creamy blended soursop with milk, sugar, lime and vanilla, served ice cold.",
-  "description_bn": "সাওয়ারসপ জুস — দুধ, চিনি, লেবু ও ভ্যানিলা দিয়ে মেশানো ক্রিমি সাওয়ারসপ, বরফ ঠান্ডা করে পরিবেশন করা হয়।"
+  "description_bn": "সাওয়ারসপ জুস — দুধ, চিনি, লেবু ও ভ্যানিলা দিয়ে মেশানো ক্রিমি সাওয়ারসপ, বরফ ঠান্ডা করে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cassava-pone-dominica",
@@ -3521,7 +3645,11 @@
    "kishmish"
   ],
   "description": "Cassava Pone — dense, moist baked pudding of grated cassava, coconut milk, sugar and warm spices.",
-  "description_bn": "কাসাভা পোন — কোরা কাসাভা, নারকেলের দুধ, চিনি ও গরম মসলার ঘন, রসালো বেক করা পুডিং।"
+  "description_bn": "কাসাভা পোন — কোরা কাসাভা, নারকেলের দুধ, চিনি ও গরম মসলার ঘন, রসালো বেক করা পুডিং।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "guava-cheese-dominica",
@@ -3623,7 +3751,11 @@
    "lemon-zest"
   ],
   "description": "Guava Cheese — firm, chewy guava paste cut into squares, a sweet Dominican preserve.",
-  "description_bn": "পেয়ারা চিজ — শক্ত, চিবানো যায় এমন পেয়ারার পেস্ট, চৌকো করে কাটা, ডোমিনিকার মিষ্টি সংরক্ষিত খাবার।"
+  "description_bn": "পেয়ারা চিজ — শক্ত, চিবানো যায় এমন পেয়ারার পেস্ট, চৌকো করে কাটা, ডোমিনিকার মিষ্টি সংরক্ষিত খাবার।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "coconut-tart-dominica",
@@ -3730,7 +3862,11 @@
    "nutmeg"
   ],
   "description": "Coconut Tart — buttery pastry filled with sweet grated coconut, vanilla and sugar.",
-  "description_bn": "নারকেল টার্ট — মাখনের পেস্ট্রিতে মিষ্টি কোরা নারকেল, ভ্যানিলা ও চিনির ভরাট।"
+  "description_bn": "নারকেল টার্ট — মাখনের পেস্ট্রিতে মিষ্টি কোরা নারকেল, ভ্যানিলা ও চিনির ভরাট।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "johnny-cake-dominica",
@@ -3835,7 +3971,11 @@
    "nutmeg"
   ],
   "description": "Johnny Cake — golden fried bread, crisp outside and soft inside, eaten with saltfish, cheese or jam.",
-  "description_bn": "জনি কেক — সোনালি ভাজা রুটি, বাইরে মুচমুচে ও ভেতরে নরম, সল্টফিশ, চিজ বা জ্যামের সঙ্গে খাওয়া হয়।"
+  "description_bn": "জনি কেক — সোনালি ভাজা রুটি, বাইরে মুচমুচে ও ভেতরে নরম, সল্টফিশ, চিজ বা জ্যামের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "conch-soup-dominica",
@@ -3945,7 +4085,11 @@
    "lime"
   ],
   "description": "Conch Soup — tender conch simmered in coconut milk with yam, carrot and thyme, gently spiced with scotch bonnet.",
-  "description_bn": "কঙ্ক স্যুপ — নরম কঙ্ক নারকেলের দুধে ইয়াম, গাজর ও থাইম দিয়ে ধীরে রান্না করা হয়, স্কচ বনেটে হালকা ঝাল দেওয়া হয়।"
+  "description_bn": "কঙ্ক স্যুপ — নরম কঙ্ক নারকেলের দুধে ইয়াম, গাজর ও থাইম দিয়ে ধীরে রান্না করা হয়, স্কচ বনেটে হালকা ঝাল দেওয়া হয়।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "creole-lobster-dominica",
@@ -4055,7 +4199,11 @@
    "parsley"
   ],
   "description": "Creole Lobster — lobster cooked in a rich tomato, garlic and lime Creole sauce, a festive Dominican seafood dish.",
-  "description_bn": "ক্রিওল লবস্টার — টমেটো, রসুন ও লেবুর ঘন ক্রিওল সসে রান্না করা লবস্টার, ডোমিনিকার উৎসবের সামুদ্রিক খাবার।"
+  "description_bn": "ক্রিওল লবস্টার — টমেটো, রসুন ও লেবুর ঘন ক্রিওল সসে রান্না করা লবস্টার, ডোমিনিকার উৎসবের সামুদ্রিক খাবার।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "stewed-red-snapper-dominica",
@@ -4167,7 +4315,11 @@
    "scotch-bonnet"
   ],
   "description": "Stewed Red Snapper — fresh red snapper simmered in a tomato, lime and thyme Creole sauce.",
-  "description_bn": "স্টুড রেড স্ন্যাপার — টাটকা রেড স্ন্যাপার টমেটো, লেবু ও থাইমের ক্রিওল সসে ধীরে রান্না করা হয়।"
+  "description_bn": "স্টুড রেড স্ন্যাপার — টাটকা রেড স্ন্যাপার টমেটো, লেবু ও থাইমের ক্রিওল সসে ধীরে রান্না করা হয়।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "breadfruit-saltfish-dominica",
@@ -4274,7 +4426,11 @@
    "scotch-bonnet"
   ],
   "description": "Breadfruit and Saltfish — roasted breadfruit served with saltfish sautéed in tomato, onion and coconut milk.",
-  "description_bn": "ব্রেডফ্রুট ও সল্টফিশ — ঝলসানো ব্রেডফ্রুটের সঙ্গে টমেটো, পেঁয়াজ ও নারকেলের দুধে ভাজা সল্টফিশ পরিবেশন করা হয়।"
+  "description_bn": "ব্রেডফ্রুট ও সল্টফিশ — ঝলসানো ব্রেডফ্রুটের সঙ্গে টমেটো, পেঁয়াজ ও নারকেলের দুধে ভাজা সল্টফিশ পরিবেশন করা হয়।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tania-saltfish-dominica",
@@ -4381,7 +4537,11 @@
    "roshun"
   ],
   "description": "Tania and Saltfish — boiled tania root with flaked saltfish, onion, tomato and peppers, a classic Dominican provision plate.",
-  "description_bn": "তানিয়া ও সল্টফিশ — সেদ্ধ তানিয়া মূলের সঙ্গে সল্টফিশ, পেঁয়াজ, টমেটো ও মরিচ, ডোমিনিকার ক্লাসিক প্রভিশন প্লেট।"
+  "description_bn": "তানিয়া ও সল্টফিশ — সেদ্ধ তানিয়া মূলের সঙ্গে সল্টফিশ, পেঁয়াজ, টমেটো ও মরিচ, ডোমিনিকার ক্লাসিক প্রভিশন প্লেট।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "curry-chicken-dominica",
@@ -4498,7 +4658,11 @@
    "dhonepata"
   ],
   "description": "Chicken simmered in a golden Caribbean curry with coconut milk, served with rice and ground provisions.",
-  "description_bn": "নারকেলের দুধ দিয়ে সোনালি ক্যারিবিয়ান কারিতে সেদ্ধ মুরগি, ভাত ও মূলজাতীয় সবজির সঙ্গে খাওয়া হয়।"
+  "description_bn": "নারকেলের দুধ দিয়ে সোনালি ক্যারিবিয়ান কারিতে সেদ্ধ মুরগি, ভাত ও মূলজাতীয় সবজির সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "stewed-oxtail-dominica",
@@ -4613,7 +4777,11 @@
    "dhonepata"
   ],
   "description": "Oxtail slow-braised with beans, tomato and pepper until it falls off the bone, a Dominican Sunday dish.",
-  "description_bn": "শিম, টমেটো ও মরিচ দিয়ে ধীরে সেদ্ধ অক্সটেইল, হাড় থেকে মাংস খসে পড়ে — ডোমিনিকার রবিবারের পদ।"
+  "description_bn": "শিম, টমেটো ও মরিচ দিয়ে ধীরে সেদ্ধ অক্সটেইল, হাড় থেকে মাংস খসে পড়ে — ডোমিনিকার রবিবারের পদ।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "stewed-lentils-dominica",
@@ -4723,7 +4891,11 @@
    "capsicum"
   ],
   "description": "Brown lentils stewed with onion, tomato and carrot into a savoury pot, served with rice.",
-  "description_bn": "পেঁয়াজ, টমেটো ও গাজর দিয়ে রান্না করা বাদামি মসুর ডালের ঝোল, ভাতের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "পেঁয়াজ, টমেটো ও গাজর দিয়ে রান্না করা বাদামি মসুর ডালের ঝোল, ভাতের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "plantain-porridge-dominica",
@@ -4823,7 +4995,11 @@
    "butter"
   ],
   "description": "Green plantain cooked down with milk, cinnamon and nutmeg into a warm breakfast porridge.",
-  "description_bn": "কাঁচা প্ল্যান্টেন দুধ, দারচিনি ও জায়ফল দিয়ে রান্না করে তৈরি উষ্ণ সকালের পোরিজ।"
+  "description_bn": "কাঁচা প্ল্যান্টেন দুধ, দারচিনি ও জায়ফল দিয়ে রান্না করে তৈরি উষ্ণ সকালের পোরিজ।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sweet-potato-pone-dominica",
@@ -4929,7 +5105,11 @@
    "butter"
   ],
   "description": "Grated sweet potato baked with coconut milk, ginger and spices into a dense spiced pone.",
-  "description_bn": "কোরা মিষ্টি আলু নারকেলের দুধ, আদা ও মশলা দিয়ে বেক করে তৈরি ঘন মশলাদার পোনে।"
+  "description_bn": "কোরা মিষ্টি আলু নারকেলের দুধ, আদা ও মশলা দিয়ে বেক করে তৈরি ঘন মশলাদার পোনে।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "boiled-dumplings-dominica",
@@ -5025,7 +5205,11 @@
   ],
   "optional": [],
   "description": "Soft flour dumplings boiled and tossed in butter, the everyday starchy partner to Dominican stews.",
-  "description_bn": "নরম ময়দার ডাম্পলিং সেদ্ধ করে মাখনে মাখানো, ডোমিনিকার ঝোলের প্রতিদিনের সঙ্গী।"
+  "description_bn": "নরম ময়দার ডাম্পলিং সেদ্ধ করে মাখনে মাখানো, ডোমিনিকার ঝোলের প্রতিদিনের সঙ্গী।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tamarind-juice-dominica",
@@ -5090,7 +5274,7 @@
    "kcal": 173,
    "protein": 2,
    "carbs": 46,
-   "fat": 0,
+   "fat": 0.1,
    "fiber_g": 1.4,
    "sugar_g": 24.6,
    "sodium_mg": 0,
@@ -5121,7 +5305,11 @@
   ],
   "optional": [],
   "description": "Tart tamarind soaked and sweetened into a refreshing island juice, served ice cold.",
-  "description_bn": "টক তেঁতুল ভিজিয়ে চিনি দিয়ে তৈরি সতেজ দ্বীপের জুস, বরফ ঠান্ডা করে পরিবেশন করা হয়।"
+  "description_bn": "টক তেঁতুল ভিজিয়ে চিনি দিয়ে তৈরি সতেজ দ্বীপের জুস, বরফ ঠান্ডা করে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "coconut-ice-cream-dominica",
@@ -5221,7 +5409,11 @@
    "desiccated-coconut"
   ],
   "description": "Homemade coconut ice cream churned from coconut milk and nutmeg, a cool Dominican treat.",
-  "description_bn": "নারকেলের দুধ ও জায়ফল দিয়ে ঘরে তৈরি নারকেল আইসক্রিম, ডোমিনিকার ঠান্ডা মিষ্টি খাবার।"
+  "description_bn": "নারকেলের দুধ ও জায়ফল দিয়ে ঘরে তৈরি নারকেল আইসক্রিম, ডোমিনিকার ঠান্ডা মিষ্টি খাবার।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "guava-jam-dominica",
@@ -5317,7 +5509,11 @@
   ],
   "optional": [],
   "description": "Ripe guavas boiled down with sugar and lemon into a sweet pink jam, spread on bakes and bread.",
-  "description_bn": "পাকা পেয়ারা চিনি ও লেবু দিয়ে জ্বাল দিয়ে তৈরি মিষ্টি গোলাপি জ্যাম, বেকস ও রুটিতে মাখিয়ে খাওয়া হয়।"
+  "description_bn": "পাকা পেয়ারা চিনি ও লেবু দিয়ে জ্বাল দিয়ে তৈরি মিষ্টি গোলাপি জ্যাম, বেকস ও রুটিতে মাখিয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "crab-soup-dominica",
@@ -5427,7 +5623,11 @@
    "gajor"
   ],
   "description": "Crab simmered in coconut milk with tomato and hot pepper, a rich soup from Dominica shores.",
-  "description_bn": "টমেটো ও ঝাল মরিচ দিয়ে নারকেলের দুধে সেদ্ধ কাঁকড়ার সুপ, ডোমিনিকার উপকূলের পুষ্টিকর পদ।"
+  "description_bn": "টমেটো ও ঝাল মরিচ দিয়ে নারকেলের দুধে সেদ্ধ কাঁকড়ার সুপ, ডোমিনিকার উপকূলের পুষ্টিকর পদ।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "macaroni-pie-dominica",
@@ -5535,7 +5735,11 @@
    "piyaj"
   ],
   "description": "Baked macaroni and cheese pie, golden on top, a Dominican Sunday lunch staple.",
-  "description_bn": "বেক করা ম্যাকারনি ও পনিরের পাই, উপরে সোনালি, ডোমিনিকার রবিবারের দুপুরের প্রধান পদ।"
+  "description_bn": "বেক করা ম্যাকারনি ও পনিরের পাই, উপরে সোনালি, ডোমিনিকার রবিবারের দুপুরের প্রধান পদ।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "coconut-bake-dominica",
@@ -5643,7 +5847,11 @@
    "coconut-milk"
   ],
   "description": "Dense coconut bread, golden and fragrant, baked for Dominican breakfasts and fish broths.",
-  "description_bn": "ঘন নারকেলের রুটি, সোনালি ও সুগন্ধি, ডোমিনিকার সকালের নাশতা ও মাছের ঝোলের জন্য বেক করা হয়।"
+  "description_bn": "ঘন নারকেলের রুটি, সোনালি ও সুগন্ধি, ডোমিনিকার সকালের নাশতা ও মাছের ঝোলের জন্য বেক করা হয়।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "green-fig-saltfish-dominica",
@@ -5749,7 +5957,11 @@
    "lemon"
   ],
   "description": "Boiled green banana with salted cod, onion and tomato — a Dominican island classic.",
-  "description_bn": "সেদ্ধ কাঁচা কলা লবণাক্ত কড মাছ, পেঁয়াজ ও টমেটো দিয়ে — ডোমিনিকার দ্বীপের ক্লাসিক পদ।"
+  "description_bn": "সেদ্ধ কাঁচা কলা লবণাক্ত কড মাছ, পেঁয়াজ ও টমেটো দিয়ে — ডোমিনিকার দ্বীপের ক্লাসিক পদ।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pelau-dominica",
@@ -5862,7 +6074,11 @@
    "green-beans"
   ],
   "description": "Caramelised one-pot rice with chicken and coconut milk, a Dominican Sunday dish.",
-  "description_bn": "ক্যারামেল করা এক-হাঁড়ির ভাত মুরগি ও নারকেলের দুধ দিয়ে, ডোমিনিকার রবিবারের পদ।"
+  "description_bn": "ক্যারামেল করা এক-হাঁড়ির ভাত মুরগি ও নারকেলের দুধ দিয়ে, ডোমিনিকার রবিবারের পদ।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dominica-sorrel-drink",
@@ -5938,7 +6154,7 @@
    "kcal": 74,
    "protein": 1,
    "carbs": 20,
-   "fat": 0,
+   "fat": 3.3,
    "fiber_g": 20.0,
    "sugar_g": 20.0,
    "sodium_mg": 131,
@@ -5974,7 +6190,11 @@
    "elach"
   ],
   "description": "A festive Christmas brew of boiled sorrel calyces sweetened with sugar and spiced with ginger and cinnamon.",
-  "description_bn": "সরেলের পাপড়ি সেদ্ধ করে চিনি, আদা ও দারুচিনি দিয়ে তৈরি বড়দিনের উৎসবের পানীয়।"
+  "description_bn": "সরেলের পাপড়ি সেদ্ধ করে চিনি, আদা ও দারুচিনি দিয়ে তৈরি বড়দিনের উৎসবের পানীয়।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "curried-goat-dominica",
@@ -6090,7 +6310,11 @@
    "dhonepata"
   ],
   "description": "Goat meat simmered in a spiced curry sauce until tender, a popular Dominica plate with rice and peas.",
-  "description_bn": "মসলাদার কারি সসে নরম করে সেদ্ধ ছাগলের মাংস, ভাত ও মটরশুঁটির সঙ্গে ডোমিনিকার জনপ্রিয় খাবার।"
+  "description_bn": "মসলাদার কারি সসে নরম করে সেদ্ধ ছাগলের মাংস, ভাত ও মটরশুঁটির সঙ্গে ডোমিনিকার জনপ্রিয় খাবার।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "saltfish-accra-dominica",
@@ -6203,7 +6427,11 @@
    "capsicum"
   ],
   "description": "Salted cod folded into a seasoned batter and fried into golden fritters, sold hot from roadside trays.",
-  "description_bn": "লবণাক্ত কড মসলাদার ব্যাটারে মিশিয়ে ভেজে সোনালি ফ্রিটার বানানো হয়, রাস্তার ধারের দোকানে গরম বিক্রি হয়।"
+  "description_bn": "লবণাক্ত কড মসলাদার ব্যাটারে মিশিয়ে ভেজে সোনালি ফ্রিটার বানানো হয়, রাস্তার ধারের দোকানে গরম বিক্রি হয়।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "stewed-beef-dominica",
@@ -6322,7 +6550,11 @@
    "dhonepata"
   ],
   "description": "Beef browned and simmered slowly with onion, tomato, peppers and thyme until tender in a rich dark sauce.",
-  "description_bn": "পেঁয়াজ, টমেটো, ক্যাপসিকাম ও থাইমের সঙ্গে ধীরে সেদ্ধ নরম গরুর মাংস, ঘন গাঢ় সসে।"
+  "description_bn": "পেঁয়াজ, টমেটো, ক্যাপসিকাম ও থাইমের সঙ্গে ধীরে সেদ্ধ নরম গরুর মাংস, ঘন গাঢ় সসে।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dominican-chicken-souse",
@@ -6431,7 +6663,11 @@
    "dhonepata"
   ],
   "description": "Chicken pickled in a sharp lime, cucumber and hot-pepper broth, a Dominica snack and appetiser. The halal version uses chicken only.",
-  "description_bn": "তেতো লেবু, শসা ও ঝাল মরিচের ঝোলে আচার করা মুরগি, ডোমিনিকার জনপ্রিয় স্ন্যাকস। হালাল সংস্করণে শুধু মুরগি ব্যবহার করা হয়।"
+  "description_bn": "তেতো লেবু, শসা ও ঝাল মরিচের ঝোলে আচার করা মুরগি, ডোমিনিকার জনপ্রিয় স্ন্যাকস। হালাল সংস্করণে শুধু মুরগি ব্যবহার করা হয়।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ground-provisions-dominica",
@@ -6551,7 +6787,11 @@
    "tomato"
   ],
   "description": "Boiled dasheen, yam, tannia, sweet potato, green banana and breadfruit served with butter beside stewed meat or fish.",
-  "description_bn": "সেদ্ধ ডাশিন, ইয়াম, ট্যানিয়া, মিষ্টি আলু, সবুজ কলা ও ব্রেডফ্রুট মাখনের সঙ্গে, স্টু করা মাংস বা মাছের পাশে পরিবেশিত।"
+  "description_bn": "সেদ্ধ ডাশিন, ইয়াম, ট্যানিয়া, মিষ্টি আলু, সবুজ কলা ও ব্রেডফ্রুট মাখনের সঙ্গে, স্টু করা মাংস বা মাছের পাশে পরিবেশিত।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kalinago-cassava-bread",
@@ -6654,7 +6894,11 @@
    "coconut-flakes"
   ],
   "description": "Grated bitter cassava pressed dry and baked on a hot griddle into round flatbreads, sometimes with coconut.",
-  "description_bn": "তেতো কাসাভা কুচি করে চিপে শুকিয়ে গরম তাওয়ায় বেক করা গোল ফ্ল্যাটব্রেড, কখনো নারকেল মিশিয়ে।"
+  "description_bn": "তেতো কাসাভা কুচি করে চিপে শুকিয়ে গরম তাওয়ায় বেক করা গোল ফ্ল্যাটব্রেড, কখনো নারকেল মিশিয়ে।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "roasted-breadfruit-dominica",
@@ -6760,7 +7004,11 @@
    "dhonepata"
   ],
   "description": "Breadfruit roasted whole over open coals until the skin blackens, peeled and served with saltfish or butter.",
-  "description_bn": "খোলা কয়লায় পুরো ব্রেডফ্রুট ভেজে খোসা ছাড়িয়ে লবণাক্ত মাছ বা মাখনের সঙ্গে পরিবেশিত।"
+  "description_bn": "খোলা কয়লায় পুরো ব্রেডফ্রুট ভেজে খোসা ছাড়িয়ে লবণাক্ত মাছ বা মাখনের সঙ্গে পরিবেশিত।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sea-moss-drink",
@@ -6869,7 +7117,11 @@
    "elach"
   ],
   "description": "Sea moss boiled and blended with milk, vanilla, cinnamon and sugar into a thick, sweet drink.",
-  "description_bn": "সি মস সেদ্ধ করে দুধ, ভ্যানিলা, দারুচিনি ও চিনির সঙ্গে মিশিয়ে তৈরি ঘন মিষ্টি পানীয়।"
+  "description_bn": "সি মস সেদ্ধ করে দুধ, ভ্যানিলা, দারুচিনি ও চিনির সঙ্গে মিশিয়ে তৈরি ঘন মিষ্টি পানীয়।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tamarind-balls-dominica",
@@ -6897,16 +7149,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "তেঁতুলের পেস্ট - 2 tablespoons (30 g)",
-   "চিনি - 1 tablespoon (15 g)",
-   "কাঁচা মরিচ - 2-3, chopped (10 g)",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "জিরা - 1 teaspoon (5 g)",
-   "তেঁতুল - 100 g",
-   "ধনে গুঁড়া - 1 teaspoon (5 g) (ঐচ্ছিক)",
+   "তেঁতুলের পেস্ট - 2 টেবিল চামচ (30 গ্রাম)",
+   "চিনি - 1 টেবিল চামচ (15 গ্রাম)",
+   "কাঁচা মরিচ - 2-3, কুচি করা (10 গ্রাম)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "জিরা - 1 চা চামচ (5 গ্রাম)",
+   "তেঁতুল - 100 গ্রাম",
+   "ধনে গুঁড়া - 1 চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Gather all the ingredients for the Tamarind Balls and measure them carefully before you start. Sweet recipes are less forgiving than savoury ones, so a small mistake in sugar or flour changes the result.",
@@ -6978,7 +7230,11 @@
    "dhone-gura"
   ],
   "description": "Sweet-sour tamarind balls rolled with sugar and a pinch of chilli — a Dominican market sweet.",
-  "description_bn": "চিনি ও সামান্য মরিচ দিয়ে গোল করা টক-মিষ্টি তেঁতুলের বল — ডোমিনিকার বাজারের মিষ্টি।"
+  "description_bn": "চিনি ও সামান্য মরিচ দিয়ে গোল করা টক-মিষ্টি তেঁতুলের বল — ডোমিনিকার বাজারের মিষ্টি।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "stewed-chicken-dominica",
@@ -7007,17 +7263,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "আদা - 2 teaspoons (10 g)",
-   "কাঁচা মরিচ - 2-3, chopped (10 g)",
-   "ধনে গুঁড়া - 1 teaspoon (5 g) (ঐচ্ছিক)",
-   "লেবুর রস - 2 tablespoons (30 ml) (ঐচ্ছিক)",
+   "মুরগি - 500 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "আদা - 2 চা চামচ (10 গ্রাম)",
+   "কাঁচা মরিচ - 2-3, কুচি করা (10 গ্রাম)",
+   "ধনে গুঁড়া - 1 চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
+   "লেবুর রস - 2 টেবিল চামচ (30 মিলি) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the Chicken into even pieces about 4 cm across if it is not already cut, rinse briefly, and pat dry with a clean cloth. Even pieces cook at the same speed. Wash your hands well after touching raw meat or fish, and keep the raw Chicken away from ready-to-eat food.",
@@ -7090,7 +7346,11 @@
    "lebur-rosh"
   ],
   "description": "Chicken browned and slow-stewed in a rich tomato and onion sauce — a Dominican Sunday plate with rice and provisions.",
-  "description_bn": "টমেটো ও পেঁয়াজের ঘন ঝোলে বাদামি করে ধীরে সেদ্ধ মুরগি — ভাত ও সবজির সঙ্গে ডোমিনিকার রবিবারের থালা।"
+  "description_bn": "টমেটো ও পেঁয়াজের ঘন ঝোলে বাদামি করে ধীরে সেদ্ধ মুরগি — ভাত ও সবজির সঙ্গে ডোমিনিকার রবিবারের থালা।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "creole-fish-dominica",
@@ -7154,10 +7414,10 @@
    "তেলাপিয়া মাছ টুকরোগুলো প্যানে এক স্তরে সাজিয়ে প্রতিটি টুকরোর উপর একটু ঝোল তুলে দিন৤",
    "২৫০ মিলি গরম পানি ঢেলে ঢাকনা দিয়ে অল্প আঁচে ১২ থেকে ১৫ মিনিট রান্না করুন৤",
    "রান্নার সময় মাছ জোরে নাড়বেন না, কারণ টুকরো ভেঙে যাবে; প্রয়োজনে প্যানটি আলতো করে ঝাঁকিয়ে নিন৤",
-   "Creole Fish তৈরি, যখন মাছ ভেতর পর্যন্ত সাদা হয়ে কাঁটাচামচে সহজে খুলে আসে এবং ঝোলে টমেটো ও মরিচ স্বাদ থাকে৤",
+   "Creole মাছ তৈরি, যখন মাছ ভেতর পর্যন্ত সাদা হয়ে কাঁটাচামচে সহজে খুলে আসে এবং ঝোলে টমেটো ও মরিচ স্বাদ থাকে৤",
    "ঝোলের স্বাদ দেখে লবণ বা লেবুর রস দিয়ে ভারসাম্য ঠিক করুন, তারপর আঁচ বন্ধ করুন৤",
    "ঢাকনা দিয়ে ৩ মিনিট রেখে দিন, যাতে মাছ একটু শক্ত হয় এবং ঝোল ঘন হয়৤",
-   "Creole Fish গরম গরম ভাত বা সেদ্ধ সবজির সঙ্গে পরিবেশন করুন; মাছের বেঁচে যাওয়া খাবার একই দিনে ভালো করে গরম করে খেয়ে ফেলুন৤"
+   "Creole মাছ গরম গরম ভাত বা সেদ্ধ সবজির সঙ্গে পরিবেশন করুন; মাছের বেঁচে যাওয়া খাবার একই দিনে ভালো করে গরম করে খেয়ে ফেলুন৤"
   ],
   "photos": [],
   "video_url": "",
@@ -7202,7 +7462,11 @@
    "olive-oil"
   ],
   "description": "Fresh fish simmered in a tomato, onion and chilli Creole sauce — a Dominican home favourite.",
-  "description_bn": "টমেটো, পেঁয়াজ ও মরিচের ক্রেওল ঝোলে সেদ্ধ তাজা মাছ — ডোমিনিকার ঘরোয়া প্রিয় পদ।"
+  "description_bn": "টমেটো, পেঁয়াজ ও মরিচের ক্রেওল ঝোলে সেদ্ধ তাজা মাছ — ডোমিনিকার ঘরোয়া প্রিয় পদ।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "river-crayfish-dominica",
@@ -7317,7 +7581,11 @@
    "butter"
   ],
   "description": "Fresh river crayfish from Dominica's mountain streams, cooked in a spiced Creole sauce — a local staple.",
-  "description_bn": "ডোমিনিকার পাহাড়ি ঝরনার তাজা নদীর ক্রেফিশ, মশলাদার ক্রেওল ঝোলে রান্না — স্থানীয় প্রধান খাবার।"
+  "description_bn": "ডোমিনিকার পাহাড়ি ঝরনার তাজা নদীর ক্রেফিশ, মশলাদার ক্রেওল ঝোলে রান্না — স্থানীয় প্রধান খাবার।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chatou-water",
@@ -7349,17 +7617,17 @@
    "Water - 1 litre (as needed)"
   ],
   "ingredients_bn": [
-   "টমেটো - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "পেঁয়াজ - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "রসুন - ৪ কোয়া (10 g)",
-   "ক্যাপসিকাম - ৩০০ g (প্রায় ২টি বড়)",
-   "ধনেপাতা - ১ ছোট আঁটি (10 g)",
+   "টমেটো - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "পেঁয়াজ - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "রসুন - ৪ কোয়া (10 গ্রাম)",
+   "ক্যাপসিকাম - ৩০০ গ্রাম (প্রায় ২টি বড়)",
+   "ধনেপাতা - ১ ছোট আঁটি (10 গ্রাম)",
    "কাগজি লেবু - ২টি",
-   "কাঁচা মরিচ - ২-৩টি (10 g)",
-   "গোলমরিচ - ১ চা চামচ (2 g)",
-   "অক্টোপাস - ৬০০ g",
-   "কাসাভা - ৪০০ g (ঐচ্ছিক)",
-   "প্লান্টেন - ৪০০ g (প্রায় ৩টি) (ঐচ্ছিক)",
+   "কাঁচা মরিচ - ২-৩টি (10 গ্রাম)",
+   "গোলমরিচ - ১ চা চামচ (2 গ্রাম)",
+   "অক্টোপাস - ৬০০ গ্রাম",
+   "কাসাভা - ৪০০ গ্রাম (ঐচ্ছিক)",
+   "প্লান্টেন - ৪০০ গ্রাম (প্রায় ৩টি) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - ১ লিটার (প্রয়োজনমতো)"
@@ -7438,7 +7706,11 @@
    "plantain"
   ],
   "description": "A clear octopus soup from Dominica, cooked with tomato, onion and peppers. A traditional Dominican seafood soup.",
-  "description_bn": "ডোমিনিকার পরিষ্কার অক্টোপাসের স্যুপ, টমেটো, পেঁয়াজ ও মরিচ দিয়ে রান্না করা। ঐতিহ্যবাহী ডোমিনিকান সামুদ্রিক স্যুপ।"
+  "description_bn": "ডোমিনিকার পরিষ্কার অক্টোপাসের স্যুপ, টমেটো, পেঁয়াজ ও মরিচ দিয়ে রান্না করা। ঐতিহ্যবাহী ডোমিনিকান সামুদ্রিক স্যুপ।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "codfish-sancoche",
@@ -7469,19 +7741,19 @@
    "Water - 250 ml"
   ],
   "ingredients_bn": [
-   "লবণ কড - ২০০ g",
-   "নারকেলের দুধ - ৪০০ ml",
-   "কাসাভা - ৪০০ g",
-   "প্লান্টেন - ৪০০ g (প্রায় ৩টি)",
-   "পেঁয়াজ - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "রসুন - ৪ কোয়া (10 g)",
-   "টমেটো - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "ধনেপাতা - ১ ছোট আঁটি (10 g)",
+   "লবণ কড - ২০০ গ্রাম",
+   "নারকেলের দুধ - ৪০০ মিলি",
+   "কাসাভা - ৪০০ গ্রাম",
+   "প্লান্টেন - ৪০০ গ্রাম (প্রায় ৩টি)",
+   "পেঁয়াজ - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "রসুন - ৪ কোয়া (10 গ্রাম)",
+   "টমেটো - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "ধনেপাতা - ১ ছোট আঁটি (10 গ্রাম)",
    "কাগজি লেবু - ২টি (ঐচ্ছিক)",
-   "ক্যাপসিকাম - ৩০০ g (প্রায় ২টি বড়) (ঐচ্ছিক)",
+   "ক্যাপসিকাম - ৩০০ গ্রাম (প্রায় ২টি বড়) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - ২৫০ ml"
+   "পানি - ২৫০ মিলি"
   ],
   "steps_en": [
    "Soak the salt cod in cold water for 30 minutes, changing the water once, to remove excess salt. Drain, rinse and cut into even pieces.",
@@ -7503,7 +7775,7 @@
    "বড় ভারী পাত্রে মাঝারি-উচ্চ আঁচে ৩ টেবিল চামচ তেল গরম করুন৤ লবণ কড এক স্তরে দিয়ে ৪-৫ মিনিট ভাজুন, একবার উল্টে, যতক্ষণ না বাইরে বাদামি হয়৤ পাত্র বেশি ভরবেন না, তাহলে ভাপে সেদ্ধ হবে, ভাজা হবে না; প্রয়োজনে দুই বারে ভাজুন৤",
    "লবণ কড তুলে প্লেটে রাখুন৤ একই পাত্রে পেঁয়াজ ও রসুন দিয়ে মাঝারি আঁচে ৩-৪ মিনিট ভাজুন, যতক্ষণ না নরম ও সোনালি হয়৤",
    "টমেটো ও ক্যাপসিকাম দিয়ে ৪ মিনিট নেড়ে রান্না করুন, তলার বাদামি অংশ চেঁছে নিন, যতক্ষণ না টমেটো গলে ঘন সস হয়৤",
-   "লবণ কড আবার পাত্রে দিয়ে নাড়ুন, যাতে প্রতিটি টুকরো সসে মাখা হয়৤ প্রায় ২৫০ ml গরম পানি দিয়ে একবার নাড়ুন৤",
+   "লবণ কড আবার পাত্রে দিয়ে নাড়ুন, যাতে প্রতিটি টুকরো সসে মাখা হয়৤ প্রায় ২৫০ মিলি গরম পানি দিয়ে একবার নাড়ুন৤",
    "হালকা ফুটিয়ে আঁচ কমিয়ে ঢাকনা দিয়ে ঢেকে দিন৤ ২৫-৩০ মিনিট মৃদু আঁচে রান্না করুন, মাঝে একবার নাড়ুন, যতক্ষণ না ছুরি দিয়ে খোঁচালে লবণ কড নরম লাগে৤",
    "আলু বা সবজি থাকলে এখন দিয়ে আরও ১০-১৫ মিনিট রান্না করুন, যতক্ষণ না নরম হয় তবে আকৃতি ধরে রাখে৤",
    "ঢাকনা তুলে সস দেখুন: চামচে লেগে থাকার মতো ঘন হওয়া উচিত৤ বেশি পাতলা হলে ঢাকনা ছাড়া ৫ মিনিট রান্না করুন; বেশি ঘন হলে একটু গরম পানি দিন৤",
@@ -7556,7 +7828,11 @@
    "capsicum"
   ],
   "description": "Salt cod in a coconut milk sauce with cassava and plantain, a traditional dish of Dominica. A classic Dominican comfort food.",
-  "description_bn": "নারকেলের দুধের সসে নোনতা কড, কাসাভা ও কলার সঙ্গে, ডোমিনিকার ঐতিহ্যবাহী পদ। ক্লাসিক ডোমিনিকান সান্ত্বনাদায়ক খাবার।"
+  "description_bn": "নারকেলের দুধের সসে নোনতা কড, কাসাভা ও কলার সঙ্গে, ডোমিনিকার ঐতিহ্যবাহী পদ। ক্লাসিক ডোমিনিকান সান্ত্বনাদায়ক খাবার।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "titiwi-accra",
@@ -7587,19 +7863,19 @@
    "Water - 100 ml"
   ],
   "ingredients_bn": [
-   "ময়দা - ৪০০ g",
-   "পেঁয়াজ - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "রসুন - ৪ কোয়া (10 g)",
-   "কাঁচা মরিচ - ২-৩টি (10 g)",
+   "ময়দা - ৪০০ গ্রাম",
+   "পেঁয়াজ - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "রসুন - ৪ কোয়া (10 গ্রাম)",
+   "কাঁচা মরিচ - ২-৩টি (10 গ্রাম)",
    "কাগজি লেবু - ২টি",
-   "ধনেপাতা - ১ ছোট আঁটি (10 g)",
-   "গোলমরিচ - ১ চা চামচ (2 g)",
-   "হোয়াইটবেইট - ৩০০ g",
-   "ক্যাপসিকাম - ৩০০ g (প্রায় ২টি বড়) (ঐচ্ছিক)",
-   "টমেটো - ৩০০ g (প্রায় ৩টি মাঝারি) (ঐচ্ছিক)",
-   "রান্নার তেল - ৫০০ ml (ডুবো ভাজার জন্য)",
+   "ধনেপাতা - ১ ছোট আঁটি (10 গ্রাম)",
+   "গোলমরিচ - ১ চা চামচ (2 গ্রাম)",
+   "হোয়াইটবেইট - ৩০০ গ্রাম",
+   "ক্যাপসিকাম - ৩০০ গ্রাম (প্রায় ২টি বড়) (ঐচ্ছিক)",
+   "টমেটো - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি) (ঐচ্ছিক)",
+   "রান্নার তেল - ৫০০ মিলি (ডুবো ভাজার জন্য)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - ১০০ ml"
+   "পানি - ১০০ মিলি"
   ],
   "steps_en": [
    "Rinse the tiny titiwi fish in cold water and drain well. Chop the onion, mince the garlic and slice the green chillies.",
@@ -7620,7 +7896,7 @@
    "বড় বাটিতে ময়দা, ডিম, কাটা পেঁয়াজ, রসুন, মরিচ, ধনেপাতা, লেবুর রস, ১ চা চামচ লবণ ও এক চিমটি গোলমরিচ দিয়ে মিশিয়ে ঘন ব্যাটার বানান৤",
    "তিতিউই মাছ আলতো করে ব্যাটারে মিশিয়ে দিন, যাতে সমানভাবে ছড়িয়ে যায়৤ ব্যাটার এত ঘন হওয়া উচিত যাতে প্রতিটি চামচে মাছ থাকে৤",
    "ব্যাটার ১০ মিনিট রেখে দিন, যাতে ময়দা পানি শুষে নেয় ও স্বাদ মিশে যায়৤ এর মধ্যে প্লেটে কাগজের তোয়ালে বিছিয়ে নিন৤",
-   "গভীর প্যানে মাঝারি-উচ্চ আঁচে প্রায় ৫০০ ml তেল গরম করুন৤ একটু ব্যাটার ফেলে দেখুন: সঙ্গে সঙ্গে সিজল করে ভেসে উঠতে হবে৤ কয়েক সেকেন্ডে বাদামি হলে আঁচ কমিয়ে দিন৤",
+   "গভীর প্যানে মাঝারি-উচ্চ আঁচে প্রায় ৫০০ মিলি তেল গরম করুন৤ একটু ব্যাটার ফেলে দেখুন: সঙ্গে সঙ্গে সিজল করে ভেসে উঠতে হবে৤ কয়েক সেকেন্ডে বাদামি হলে আঁচ কমিয়ে দিন৤",
    "হাত হালকা ভিজিয়ে এক চামচ ব্যাটার নিয়ে প্রায় ৫ সেমি ছোট চ্যাপ্টা কেক আকারে গড়ুন৤ হাত গরম তেল থেকে দূরে রাখুন৤",
    "একবারে ৪-৫টি ফ্রিটার আলতো করে তেলে ছাড়ুন, নিজের থেকে দূরে, যাতে তেল আপনার দিকে না ছিটে৤ প্যান বেশি ভরবেন না৤",
    "৩-৪ মিনিট ভাজুন, চিমটা দিয়ে একবার উল্টে দিন, যতক্ষণ না দুই পাশে গাঢ় সোনালি ও মুচমুচে হয়৤ ভেতর পুরো সেদ্ধ ও ফুলে ওঠা হওয়া উচিত, ভেজা বা কাঁচা নয়৤",
@@ -7674,7 +7950,11 @@
    "tomato"
   ],
   "description": "Fritters of tiny titiwi fish from Dominica, mixed into a seasoned batter and fried until crisp. A beloved Dominican snack.",
-  "description_bn": "ডোমিনিকার ক্ষুদ্র তিতিউই মাছের ফ্রিটার, মসলা মাখা ব্যাটারে মিশিয়ে মুচমুচে করে ভাজা। প্রিয় ডোমিনিকান স্ন্যাকস।"
+  "description_bn": "ডোমিনিকার ক্ষুদ্র তিতিউই মাছের ফ্রিটার, মসলা মাখা ব্যাটারে মিশিয়ে মুচমুচে করে ভাজা। প্রিয় ডোমিনিকান স্ন্যাকস।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bouyon-dominica",
@@ -7706,17 +7986,17 @@
    "Water - 1 litre (as needed)"
   ],
   "ingredients_bn": [
-   "মুরগির বুকের মাংস - ৫০০ g",
-   "কাসাভা - ৪০০ g",
-   "প্লান্টেন - ৪০০ g (প্রায় ৩টি)",
-   "মিষ্টি আলু - ৪০০ g",
-   "পেঁয়াজ - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "রসুন - ৪ কোয়া (10 g)",
-   "টমেটো - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "ধনেপাতা - ১ ছোট আঁটি (10 g)",
-   "ক্যাপসিকাম - ৩০০ g (প্রায় ২টি বড়)",
+   "মুরগির বুকের মাংস - ৫০০ গ্রাম",
+   "কাসাভা - ৪০০ গ্রাম",
+   "প্লান্টেন - ৪০০ গ্রাম (প্রায় ৩টি)",
+   "মিষ্টি আলু - ৪০০ গ্রাম",
+   "পেঁয়াজ - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "রসুন - ৪ কোয়া (10 গ্রাম)",
+   "টমেটো - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "ধনেপাতা - ১ ছোট আঁটি (10 গ্রাম)",
+   "ক্যাপসিকাম - ৩০০ গ্রাম (প্রায় ২টি বড়)",
    "কাগজি লেবু - ২টি (ঐচ্ছিক)",
-   "কাঁচা মরিচ - ২-৩টি (10 g) (ঐচ্ছিক)",
+   "কাঁচা মরিচ - ২-৩টি (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - ১ লিটার (প্রয়োজনমতো)"
@@ -7795,7 +8075,11 @@
    "kacha-morich"
   ],
   "description": "A one-pot stew from Dominica, with chicken, ground provisions and dumplings in a rich broth. A traditional Dominican dish.",
-  "description_bn": "ডোমিনিকার এক পাত্রের ঝোল — মুরগি, মূল সবজি ও ডাম্পলিং ঘন ঝোলে। ঐতিহ্যবাহী ডোমিনিকান পদ।"
+  "description_bn": "ডোমিনিকার এক পাত্রের ঝোল — মুরগি, মূল সবজি ও ডাম্পলিং ঘন ঝোলে। ঐতিহ্যবাহী ডোমিনিকান পদ।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bakes-and-saltfish-dominica",
@@ -7826,19 +8110,19 @@
    "Water - 100 ml"
   ],
   "ingredients_bn": [
-   "ময়দা - ৪০০ g",
-   "লবণ মাছ - ২০০ g",
-   "টমেটো - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "পেঁয়াজ - ৩০০ g (প্রায় ৩টি মাঝারি)",
-   "রসুন - ৪ কোয়া (10 g)",
-   "ক্যাপসিকাম - ৩০০ g (প্রায় ২টি বড়)",
-   "বেকিং পাউডার - ২ চা চামচ (10 g)",
-   "কাঁচা মরিচ - ২-৩টি (10 g)",
-   "ধনেপাতা - ১ ছোট আঁটি (10 g) (ঐচ্ছিক)",
+   "ময়দা - ৪০০ গ্রাম",
+   "লবণ মাছ - ২০০ গ্রাম",
+   "টমেটো - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "পেঁয়াজ - ৩০০ গ্রাম (প্রায় ৩টি মাঝারি)",
+   "রসুন - ৪ কোয়া (10 গ্রাম)",
+   "ক্যাপসিকাম - ৩০০ গ্রাম (প্রায় ২টি বড়)",
+   "বেকিং পাউডার - ২ চা চামচ (10 গ্রাম)",
+   "কাঁচা মরিচ - ২-৩টি (10 গ্রাম)",
+   "ধনেপাতা - ১ ছোট আঁটি (10 গ্রাম) (ঐচ্ছিক)",
    "কাগজি লেবু - ২টি (ঐচ্ছিক)",
-   "রান্নার তেল - ৫০০ ml (ডুবো ভাজার জন্য)",
+   "রান্নার তেল - ৫০০ মিলি (ডুবো ভাজার জন্য)",
    "লবণ - ১/২ চা চামচ",
-   "পানি - ১০০ ml"
+   "পানি - ১০০ মিলি"
   ],
   "steps_en": [
    "Soak the saltfish in cold water for 30 minutes, changing the water once, to remove excess salt. Drain, rinse and shred it into small flakes with your fingers.",
@@ -7857,12 +8141,12 @@
   "steps_bn": [
    "লবণ মাছ ৩০ মিনিট ঠান্ডা পানিতে ভিজিয়ে রাখুন, মাঝে একবার পানি বদলে, যাতে অতিরিক্ত লবণ বেরিয়ে যায়৤ পানি ঝরিয়ে ধুয়ে আঙুল দিয়ে ছোট টুকরো করে ছিঁড়ে নিন৤",
    "ময়দা তৈরি করুন: বড় বাটিতে ময়দা, বেকিং পাউডার, চিনি ও ১/২ চা চামচ লবণ সমানভাবে মেশান৤",
-   "ডিম ও প্রায় ১০০ ml হালকা গরম পানি একটু একটু করে দিয়ে মেশান, যতক্ষণ না নরম ময়দা হয় যা একটু আঠালো কিন্তু একসঙ্গে লেগে থাকে৤",
+   "ডিম ও প্রায় ১০০ মিলি হালকা গরম পানি একটু একটু করে দিয়ে মেশান, যতক্ষণ না নরম ময়দা হয় যা একটু আঠালো কিন্তু একসঙ্গে লেগে থাকে৤",
    "হালকা ময়দা ছিটানো জায়গায় ৩-৪ মিনিট ময়দা মাখুন, যতক্ষণ না মসৃণ হয়, তারপর ভেজা কাপড় দিয়ে ঢেকে ২০ মিনিট রেখে দিন৤",
    "ময়দা ভিজতে থাকার সময় লবণ মাছের পুর তৈরি করুন: প্যানে মাঝারি আঁচে ২ টেবিল চামচ তেল গরম করে পেঁয়াজ, রসুন ও ক্যাপসিকাম ৩ মিনিট ভাজুন৤",
    "ছিঁড়ে নেওয়া লবণ মাছ ও টমেটো দিয়ে ৫ মিনিট নেড়ে রান্না করুন, যতক্ষণ না টমেটো নরম হয় ও মজাদার গন্ধ আসে৤ লেবুর রস ও কাঁচা মরিচ দিয়ে আলাদা রাখুন৤",
    "ময়দা ৮টি সমান টুকরো করে ভাগ করুন এবং প্রতিটি প্রায় ১০ সেমি চওড়া ও ১ সেমি পুরু গোল করে চ্যাপ্টা করুন৤ শুকিয়ে না যায়, তাই ঢেকে রাখুন৤",
-   "গভীর প্যানে মাঝারি-উচ্চ আঁচে প্রায় ৫০০ ml তেল গরম করুন৤ ছোট এক টুকরো ময়দা দিয়ে পরীক্ষা করুন: সঙ্গে সঙ্গে সিজল করে ফুলে ওঠা উচিত৤",
+   "গভীর প্যানে মাঝারি-উচ্চ আঁচে প্রায় ৫০০ মিলি তেল গরম করুন৤ ছোট এক টুকরো ময়দা দিয়ে পরীক্ষা করুন: সঙ্গে সঙ্গে সিজল করে ফুলে ওঠা উচিত৤",
    "বেক একবারে ২-৩টি করে প্রতি পাশে ২ মিনিট ভাজুন, যতক্ষণ না ফুলে ওঠে ও সোনালি বাদামি হয়৤ হাত তেল থেকে দূরে রাখুন ও চিমটা ব্যবহার করুন৤",
    "ছিদ্রযুক্ত চামচ দিয়ে তুলে কাগজের তোয়ালেতে তেল ঝরিয়ে নিন৤ বাইরে মুচমুচে ও ভেতরে নরম ও ফুলে ওঠা হওয়া উচিত৤",
    "লবণ মাছের পুর আবার ১ মিনিট গরম করুন৤ প্রতিটি গরম বেক ছুরি দিয়ে চিরে ভেতরে পর্যাপ্ত পুর ভরে দিন৤",
@@ -7913,7 +8197,11 @@
    "lime"
   ],
   "description": "Fried flour bakes from Dominica, served with sautéed saltfish, tomato, onion and peppers. A classic Dominican breakfast.",
-  "description_bn": "ডোমিনিকার ভাজা ময়দার বেক, সাঁতলানো নোনতা মাছ, টমেটো, পেঁয়াজ ও মরিচের সঙ্গে। ক্লাসিক ডোমিনিকান সকালের খাবার।"
+  "description_bn": "ডোমিনিকার ভাজা ময়দার বেক, সাঁতলানো নোনতা মাছ, টমেটো, পেঁয়াজ ও মরিচের সঙ্গে। ক্লাসিক ডোমিনিকান সকালের খাবার।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "crab-backs",
@@ -7941,14 +8229,14 @@
    "Salt 1 teaspoon"
   ],
   "ingredients_bn": [
-   "কাঁকড়া 500 g",
-   "ব্রেডক্রাম্ব 100 g",
-   "ক্যাপসিকাম 300 g",
-   "পেঁয়াজ 200 g",
-   "রসুন 2 teaspoons",
-   "হট সস 2 tablespoons",
-   "কাগজি লেবু 1 whole (optional)",
-   "মাখন 30 g (2 tablespoons) (optional)",
+   "কাঁকড়া 500 গ্রাম",
+   "ব্রেডক্রাম্ব 100 গ্রাম",
+   "ক্যাপসিকাম 300 গ্রাম",
+   "পেঁয়াজ 200 গ্রাম",
+   "রসুন 2 চা চামচ",
+   "হট সস 2 টেবিল চামচ",
+   "কাগজি লেবু 1 গোটা (ঐচ্ছিক)",
+   "মাখন 30 গ্রাম (2 টেবিল চামচ) (ঐচ্ছিক)",
    "রান্নার তেল 3 টেবিল চামচ",
    "লবণ 1 চা চামচ"
   ],
@@ -8026,7 +8314,11 @@
    "butter"
   ],
   "description": "Crab meat seasoned and baked in its shell, a Dominican Creole favourite.",
-  "description_bn": "মশলা মাখিয়ে খোলসে বেক করা কাঁকড়ার মাংস, ডোমিনিকার ক্রেওল প্রিয় খাবার।"
+  "description_bn": "মশলা মাখিয়ে খোলসে বেক করা কাঁকড়ার মাংস, ডোমিনিকার ক্রেওল প্রিয় খাবার।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fish-broth-dominica",
@@ -8135,7 +8427,11 @@
    "dhonepata"
   ],
   "description": "Light, lime-bright fish broth — a Dominica seaside favourite.",
-  "description_bn": "হালকা, লেবুর স্বাদের মাছের ঝোল — ডোমিনিকার সমুদ্রতীরের প্রিয় খাবার।"
+  "description_bn": "হালকা, লেবুর স্বাদের মাছের ঝোল — ডোমিনিকার সমুদ্রতীরের প্রিয় খাবার।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "callaloo-soup-dominica",
@@ -8244,7 +8540,11 @@
    "tomato"
   ],
   "description": "Dominica's green callaloo soup with coconut milk and saltfish.",
-  "description_bn": "ডোমিনিকার সবুজ কালালু স্যুপ নারকেলের দুধ ও নোনতা মাছ দিয়ে।"
+  "description_bn": "ডোমিনিকার সবুজ কালালু স্যুপ নারকেলের দুধ ও নোনতা মাছ দিয়ে।",
+  "cuisines": [
+   "Dominica"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "baked-fish-dominica",
@@ -8302,7 +8602,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 504.7,
    "protein": 45.9,
@@ -8345,7 +8645,10 @@
   "description": "Baked Fish — Dominican red snapper baked with lemon, garlic and thyme.",
   "description_bn": "বেকড ফিশ — লেবু, রসুন ও থাইম দিয়ে সেঁকা ডোমিনিকার রেড স্ন্যাপার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "stewed-fish-dominica",
@@ -8405,7 +8708,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 330.4,
    "protein": 45.8,
@@ -8448,7 +8751,10 @@
   "description": "Stewed Fish — Dominican snapper simmered in a tomato and herb sauce.",
   "description_bn": "স্টুড ফিশ — টমেটো ও ভেষজের ঝোলে রান্না ডোমিনিকার স্ন্যাপার মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "fried-fish-dominica",
@@ -8486,17 +8792,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Snapper, Moida (Refined Flour) and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Snapper and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Canola Oil in a pan over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Thyme and stir until fragrant.",
-   "Add Snapper, Moida (Refined Flour) and Lemon in a single layer and fry until golden on one side.",
+   "Add Snapper, Refined Flour and Lemon in a single layer and fry until golden on one side.",
    "Turn them over and fry the other side until golden and cooked through.",
    "Stir in Lime and Capsicum near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "স্ন্যাপার মাছ, ময়দা ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্ন্যাপার মাছ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "কড়াইয়ে মাঝারি আঁচে ক্যানোলা তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও থাইম দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "স্ন্যাপার মাছ, ময়দা ও লেবু এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
@@ -8508,7 +8814,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1145.5,
    "protein": 64.9,
@@ -8551,7 +8857,10 @@
   "description": "Fried Fish — crisp Dominican fried snapper with lemon and herbs.",
   "description_bn": "ফ্রাইড ফিশ — লেবু ও ভেষজ দিয়ে মুচমুচে ভাজা ডোমিনিকার স্ন্যাপার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "fish-cakes-dominica",
@@ -8589,9 +8898,9 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Measure out Saltfish (Salt Cod), Potato, Onion, Egg and Moida (Refined Flour) so everything is ready before you start.",
+   "Measure out Saltfish, Potato, Onion, Egg and Refined Flour so everything is ready before you start.",
    "Stir Black Pepper and Thyme into the mixture.",
-   "Mix Saltfish (Salt Cod), Potato, Egg and Moida (Refined Flour) together in a large bowl until well combined.",
+   "Mix Saltfish, Potato, Egg and Refined Flour together in a large bowl until well combined.",
    "Fold in Scotch Bonnet and Capsicum.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -8609,7 +8918,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1371.0,
    "protein": 102.3,
@@ -8652,7 +8961,10 @@
   "description": "Fish Cakes — Dominican saltfish and potato cakes, fried golden.",
   "description_bn": "ফিশ কেক — লবণ মাছ ও আলু দিয়ে তৈরি সোনালি ভাজা ডোমিনিকার কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "callaloo-saltfish-dominica",
@@ -8690,10 +9002,10 @@
    "থাইম"
   ],
   "steps_en": [
-   "Wash and prepare Callaloo, Saltfish (Salt Cod), Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Callaloo, Saltfish, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Canola Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Callaloo, Saltfish (Salt Cod), Tomato and Capsicum and stir to mix everything together.",
+   "Add Callaloo, Saltfish, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Scotch Bonnet and Thyme near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -8712,7 +9024,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 567.5,
    "protein": 70.8,
@@ -8755,7 +9067,10 @@
   "description": "Callaloo and Saltfish — Dominican leafy greens cooked with salted cod.",
   "description_bn": "ক্যালালু অ্যান্ড সল্টফিশ — লবণ কড মাছ দিয়ে রান্না ডোমিনিকার শাক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "yam-saltfish-dominica",
@@ -8793,10 +9108,10 @@
    "স্কচ বনেট"
   ],
   "steps_en": [
-   "Wash and prepare Yam, Saltfish (Salt Cod), Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Yam, Saltfish, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Canola Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Yam, Saltfish (Salt Cod), Tomato and Capsicum and stir to mix everything together.",
+   "Add Yam, Saltfish, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Thyme and Scotch Bonnet near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -8815,7 +9130,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 710.0,
    "protein": 69.3,
@@ -8858,7 +9173,10 @@
   "description": "Yam and Saltfish — Dominican yam with salted cod, onion and tomato.",
   "description_bn": "ইয়াম অ্যান্ড সল্টফিশ — লবণ কড, পেঁয়াজ ও টমেটো দিয়ে রান্না ডোমিনিকার ইয়াম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "tania-soup-dominica",
@@ -8896,17 +9214,17 @@
    "স্কচ বনেট"
   ],
   "steps_en": [
-   "Wash and prepare Cocoyam, Murgir Stock (Chicken Stock), Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cocoyam, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Thyme and Black Pepper and stir until fragrant.",
-   "Add Cocoyam, Murgir Stock (Chicken Stock), Capsicum and Coconut Milk and stir to mix everything together.",
+   "Add Cocoyam, Chicken Stock, Capsicum and Coconut Milk and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Coconut Milk and Scotch Bonnet near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কোকোইয়াম, মুরগির স্টক, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কোকোইয়াম, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর থাইম ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কোকোইয়াম, মুরগির স্টক, ক্যাপসিকাম ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -8918,7 +9236,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 507.4,
    "protein": 9.4,
@@ -8961,7 +9279,10 @@
   "description": "Tania Soup — Dominican soup of tania root with herbs and chicken stock.",
   "description_bn": "তানিয়া স্যুপ — ভেষজ ও মুরগির ঝোল দিয়ে রান্না ডোমিনিকার তানিয়া মূলের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "cassava-soup-dominica",
@@ -8999,17 +9320,17 @@
    "চিংড়ি"
   ],
   "steps_en": [
-   "Wash and prepare Cassava, Murgir Stock (Chicken Stock), Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cassava, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Thyme and Black Pepper and stir until fragrant.",
-   "Add Cassava, Murgir Stock (Chicken Stock), Capsicum and Coconut Milk and stir to mix everything together.",
+   "Add Cassava, Chicken Stock, Capsicum and Coconut Milk and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Coconut Milk and Prawn near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কাসাভা, মুরগির স্টক, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাসাভা, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর থাইম ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কাসাভা, মুরগির স্টক, ক্যাপসিকাম ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9021,7 +9342,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 725.9,
    "protein": 45.2,
@@ -9064,7 +9385,10 @@
   "description": "Cassava Soup — Dominican cassava soup with herbs and chicken stock.",
   "description_bn": "কাসাভা স্যুপ — ভেষজ ও মুরগির ঝোল দিয়ে রান্না ডোমিনিকার কাসাভা স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "split-pea-soup-dominica",
@@ -9102,17 +9426,17 @@
    "নারকেলের দুধ"
   ],
   "steps_en": [
-   "Wash and prepare Split Peas (Yellow), Murgir Stock (Chicken Stock), Onion and Carrot — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Split Peas, Onion and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Thyme and Black Pepper and stir until fragrant.",
-   "Add Split Peas (Yellow), Murgir Stock (Chicken Stock), Carrot and Coconut Milk and stir to mix everything together.",
+   "Add Split Peas, Chicken Stock, Carrot and Coconut Milk and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Capsicum and Coconut Milk near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ভাঙা মটর (হলুদ), মুরগির স্টক, পেঁয়াজ ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভাঙা মটর (হলুদ), পেঁয়াজ ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর থাইম ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভাঙা মটর (হলুদ), মুরগির স্টক, গাজর ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9124,7 +9448,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 889.9,
    "protein": 44.9,
@@ -9167,7 +9491,10 @@
   "description": "Split Pea Soup — Dominican split pea soup with carrot and herbs.",
   "description_bn": "স্প্লিট পি স্যুপ — গাজর ও ভেষজ দিয়ে রান্না ডোমিনিকার ভাঙা মটরের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "bbq-chicken-dominica",
@@ -9227,7 +9554,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 574.5,
    "protein": 66.1,
@@ -9270,7 +9597,10 @@
   "description": "BBQ Chicken — Dominican grilled chicken marinated in lime and herbs.",
   "description_bn": "বারবিকিউ চিকেন — লেবু ও ভেষজে মাখিয়ে গ্রিল করা ডোমিনিকার মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "fried-chicken-dominica",
@@ -9308,17 +9638,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Moida (Refined Flour) and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a pan over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Paprika and stir until fragrant.",
-   "Add Chicken, Moida (Refined Flour) and Lime in a single layer and fry until golden on one side.",
+   "Add Chicken, Refined Flour and Lime in a single layer and fry until golden on one side.",
    "Turn them over and fry the other side until golden and cooked through.",
    "Stir in Thyme, Green Chilli and Coriander Leaves near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, ময়দা ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "কড়াই মাঝারি আঁচে গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও পাপরিকা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, ময়দা ও কাগজি লেবু এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
@@ -9330,7 +9660,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1118.8,
    "protein": 85.1,
@@ -9373,7 +9703,10 @@
   "description": "Crispy fried chicken seasoned with garlic, pepper and lime.",
   "description_bn": "রসুন, গোলমরিচ ও লেবুর মসলায় খাস্তা ভাজা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "grilled-snapper-dominica",
@@ -9431,7 +9764,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 439.5,
    "protein": 34.8,
@@ -9474,7 +9807,10 @@
   "description": "Grilled red snapper with lime, garlic and thyme.",
   "description_bn": "লেবু, রসুন ও থাইমের সঙ্গে গ্রিল করা লাল স্ন্যাপার মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "creole-shrimp-dominica",
@@ -9512,10 +9848,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Thyme and stir until fragrant.",
-   "Add Shrimp (Prawns), Tomato and Capsicum and stir to mix everything together.",
+   "Add Shrimp, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli, Lime and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -9534,7 +9870,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 257.2,
    "protein": 35.1,
@@ -9577,7 +9913,10 @@
   "description": "Shrimp simmered in a Creole tomato and pepper sauce.",
   "description_bn": "ক্রিওল টমেটো ও মরিচের সসে রান্না করা চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "curried-crab-dominica",
@@ -9637,7 +9976,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 517.7,
    "protein": 42.6,
@@ -9680,7 +10019,10 @@
   "description": "Crab cooked in a spiced curry sauce with coconut milk.",
   "description_bn": "নারকেলের দুধে মসলাদার কারি সসে রান্না করা কাঁকড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "stewed-goat-dominica",
@@ -9740,7 +10082,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 415.7,
    "protein": 58.9,
@@ -9783,7 +10125,10 @@
   "description": "Slow-stewed goat with onion, tomato and thyme.",
   "description_bn": "পেঁয়াজ, টমেটো ও থাইমের সঙ্গে ধীরে রান্না করা ছাগলের মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "plantain-fritters-dominica",
@@ -9821,17 +10166,17 @@
    "নারকেল"
   ],
   "steps_en": [
-   "Wash and prepare Plantain, Moida (Refined Flour), Sugar, Baking Powder and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Plantain and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat a pan over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Plantain, Moida (Refined Flour), Sugar, Baking Powder and Egg in a single layer and fry until golden on one side.",
+   "Add Plantain, Refined Flour, Sugar, Baking Powder and Egg in a single layer and fry until golden on one side.",
    "Turn them over and fry the other side until golden and cooked through.",
    "Stir in Nutmeg, Vanilla Bean and Coconut near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "প্লান্টেন, ময়দা, চিনি, বেকিং পাউডার ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "প্লান্টেন ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "কড়াই মাঝারি আঁচে গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "প্লান্টেন, ময়দা, চিনি, বেকিং পাউডার ও ডিম এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
@@ -9843,7 +10188,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1491.2,
    "protein": 39.0,
@@ -9886,7 +10231,10 @@
   "description": "Sweet fried plantain fritters spiced with cinnamon.",
   "description_bn": "দারুচিনির মসলায় মিষ্টি ভাজা কলার ফ্রিটার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "breadfruit-salad-dominica",
@@ -9942,7 +10290,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 464.1,
    "protein": 6.8,
@@ -9985,7 +10333,10 @@
   "description": "Boiled breadfruit salad with onion, tomato and lime.",
   "description_bn": "পেঁয়াজ, টমেটো ও লেবুর সঙ্গে সেদ্ধ ব্রেডফ্রুটের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "callaloo-rice-dominica",
@@ -10045,7 +10396,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1109.9,
    "protein": 25.2,
@@ -10088,7 +10439,10 @@
   "description": "Rice cooked with callaloo greens and coconut milk.",
   "description_bn": "কালালু শাক ও নারকেলের দুধে রান্না করা ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "peanut-punch-dominica",
@@ -10124,10 +10478,10 @@
    "ওটস"
   ],
   "steps_en": [
-   "Get Peanuts (China Badam), Sugar and Vanilla Bean ready before you start.",
+   "Get Peanuts, Sugar and Vanilla Bean ready before you start.",
    "Heat Milk in a large pot over medium heat.",
    "Add Nutmeg and Cinnamon and stir until fragrant.",
-   "Add Peanuts (China Badam), Sugar, Vanilla Bean, Milk and Condensed Milk and stir to mix everything together.",
+   "Add Peanuts, Sugar, Vanilla Bean, Milk and Condensed Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Condensed Milk and Oats near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -10146,7 +10500,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 947.3,
    "protein": 38.1,
@@ -10188,7 +10542,10 @@
   "description": "Creamy peanut punch with milk, nutmeg and vanilla.",
   "description_bn": "দুধ, জায়ফল ও ভ্যানিলার সঙ্গে ঘন বাদামের পানীয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "passion-fruit-juice-dominica",
@@ -10218,15 +10575,15 @@
    "পুদিনা"
   ],
   "steps_en": [
-   "Wash and prepare Passion Fruit, Water, Sugar and Lime.",
-   "Put Passion Fruit, Water, Sugar and Lime in a blender or jug and blend until smooth.",
+   "Wash and prepare Passion Fruit and Lime.",
+   "Put Passion Fruit, Water, Sugar, Lime and Mint in a blender or jug and blend until smooth.",
    "Stir in Mint.",
    "Stir in Lime just before serving.",
    "Serve chilled."
   ],
   "steps_bn": [
-   "প্যাশন ফল, পানি, চিনি ও কাগজি লেবু ধুয়ে প্রস্তুত করুন।",
-   "ব্লেন্ডার বা জগে প্যাশন ফল, পানি, চিনি ও কাগজি লেবু দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
+   "প্যাশন ফল ও কাগজি লেবু ধুয়ে প্রস্তুত করুন।",
+   "ব্লেন্ডার বা জগে প্যাশন ফল, পানি, চিনি, কাগজি লেবু ও পুদিনা দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
    "পুদিনা মিশিয়ে নিন।",
    "পরিবেশনের ঠিক আগে কাগজি লেবু মিশিয়ে নিন।",
    "ঠান্ডা করে পরিবেশন করুন।"
@@ -10234,7 +10591,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 157.7,
    "protein": 2.9,
@@ -10272,7 +10629,10 @@
   "description": "Fresh passion fruit juice with lime and mint.",
   "description_bn": "লেবু ও পুদিনার সঙ্গে তাজা প্যাশন ফলের রস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "coconut-bread-dominica",
@@ -10306,11 +10666,11 @@
    "কিশমিশ"
   ],
   "steps_en": [
-   "Mix Moida (Refined Flour), Coconut, Sugar and Yeast and knead into a soft dough.",
+   "Mix Refined Flour, Coconut, Sugar and Yeast and knead into a soft dough.",
    "Rest the dough for a few minutes.",
    "Heat Milk and Butter in a pan over medium heat.",
    "Roll out portions of the dough and cook each one in the pan until golden spots appear on both sides.",
-   "Serve with Kishmish (Raisins) on the side.",
+   "Serve with Raisins on the side.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -10326,7 +10686,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1365.3,
    "protein": 29.9,
@@ -10367,7 +10727,10 @@
   "description": "Soft sweet bread baked with fresh coconut.",
   "description_bn": "তাজা নারকেল দিয়ে বেক করা নরম মিষ্টি রুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "saltfish-buljol-dominica",
@@ -10401,10 +10764,10 @@
    "ডিম"
   ],
   "steps_en": [
-   "Wash and prepare Saltfish (Salt Cod), Tomato, Onion, Capsicum and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Saltfish, Tomato, Onion, Capsicum and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Saltfish (Salt Cod), Tomato, Capsicum and Lemon and stir to mix everything together.",
+   "Add Saltfish, Tomato, Capsicum and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Egg near the end so it stays fresh.",
    "Squeeze over Lemon just before serving.",
@@ -10423,7 +10786,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 724.3,
    "protein": 79.7,
@@ -10464,7 +10827,10 @@
   "description": "Flaked saltfish salad with tomato, onion and peppers.",
   "description_bn": "টমেটো, পেঁয়াজ ও মরিচ দিয়ে লবণ মাছের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "baked-plantain-dominica",
@@ -10496,7 +10862,7 @@
    "নারকেল"
   ],
   "steps_en": [
-   "Wash and prepare Plantain, Sugar and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Plantain — cut them into even pieces so they cook at the same speed.",
    "Rub Plantain, Sugar and Vanilla Bean all over with Cinnamon.",
    "Brush the grill pan with Butter and heat it over medium-high heat.",
    "Grill Plantain, Sugar and Vanilla Bean until cooked through and lightly charred at the edges, turning once.",
@@ -10505,7 +10871,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "প্লান্টেন, চিনি ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "প্লান্টেন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "প্লান্টেন, চিনি ও ভ্যানিলা বিন-এর গায়ে দারুচিনি ভালো করে মাখুন।",
    "গ্রিল প্যানে মাখন মাখিয়ে মাঝারি-বেশি আঁচে গরম করুন।",
    "প্লান্টেন, চিনি ও ভ্যানিলা বিন গ্রিল করুন, একবার উল্টে, যতক্ষণ না ভালোভাবে রান্না হয় ও কিনারায় হালকা পোড়া দাগ পড়ে।",
@@ -10516,7 +10882,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 702.6,
    "protein": 5.5,
@@ -10556,7 +10922,10 @@
   "description": "Ripe plantain baked with butter, sugar and cinnamon.",
   "description_bn": "মাখন, চিনি ও দারুচিনি দিয়ে বেক করা পাকা কলা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "dasheen-pudding-dominica",
@@ -10588,7 +10957,7 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Wash and prepare Taro, Sugar and Ginger Paste.",
+   "Wash and prepare Taro.",
    "Heat Coconut Milk in a pan over medium heat.",
    "Add Ginger Paste and cook until soft and fragrant, stirring often, then add Cinnamon and stir until fragrant.",
    "Add Taro, Sugar and Coconut Milk and cook gently, stirring often.",
@@ -10598,7 +10967,7 @@
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "কচু, চিনি ও আদার পেস্ট ধুয়ে প্রস্তুত করুন।",
+   "কচু ধুয়ে প্রস্তুত করুন।",
    "কড়াইয়ে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "আদার পেস্ট দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কচু, চিনি ও নারকেলের দুধ দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
@@ -10610,7 +10979,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 468.0,
    "protein": 4.9,
@@ -10650,7 +11019,10 @@
   "description": "Sweet steamed pudding of grated dasheen and coconut milk.",
   "description_bn": "কোরানো দাশিন ও নারকেলের দুধ দিয়ে ভাপে তৈরি মিষ্টি পুডিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "tamarind-stew-dominica",
@@ -10686,13 +11058,13 @@
    "গাজর"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Tamarind (Tetul) and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Tamarind and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Turmeric and Black Pepper and stir until fragrant.",
-   "Add Chicken and Tamarind (Tetul) and stir to mix everything together.",
+   "Add Chicken and Tamarind and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and the stew has thickened a little.",
    "Stir in Sugar and Carrot near the end so they stay fresh.",
-   "Squeeze over Tamarind (Tetul) just before serving.",
+   "Squeeze over Tamarind just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
@@ -10708,7 +11080,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 606.8,
    "protein": 66.7,
@@ -10750,7 +11122,10 @@
   "description": "Chicken stewed in a tangy tamarind sauce.",
   "description_bn": "তেঁতুলের টক সসে রান্না করা মুরগির তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "coconut-curry-shrimp-dominica",
@@ -10808,7 +11183,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 517.8,
    "protein": 43.7,
@@ -10850,7 +11225,10 @@
   "description": "Shrimp simmered in coconut milk curry with spices.",
   "description_bn": "মশলা দিয়ে নারকেলের দুধের তরকারিতে রান্না করা চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "mango-salsa-dominica",
@@ -10904,7 +11282,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 200.4,
    "protein": 5.6,
@@ -10945,7 +11323,10 @@
   "description": "Fresh mango salsa with tomato, onion and lime.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে তাজা আমের সালসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "stewed-cabbage-dominica",
@@ -11001,7 +11382,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 333.2,
    "protein": 5.7,
@@ -11042,7 +11423,10 @@
   "description": "Cabbage slowly stewed with tomato, onion and garlic.",
   "description_bn": "টমেটো, পেঁয়াজ ও রসুন দিয়ে ধীরে রান্না করা বাঁধাকপি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "baked-breadfruit-dominica",
@@ -11074,7 +11458,7 @@
    "নারকেল"
   ],
   "steps_en": [
-   "Wash and prepare Breadfruit, Sugar and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Breadfruit — cut them into even pieces so they cook at the same speed.",
    "Rub Breadfruit, Sugar and Vanilla Bean all over with Cinnamon.",
    "Brush the grill pan with Butter and heat it over medium-high heat.",
    "Grill Breadfruit, Sugar and Vanilla Bean until cooked through and lightly charred at the edges, turning once.",
@@ -11083,7 +11467,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ব্রেডফ্রুট, চিনি ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ব্রেডফ্রুট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "ব্রেডফ্রুট, চিনি ও ভ্যানিলা বিন-এর গায়ে দারুচিনি ভালো করে মাখুন।",
    "গ্রিল প্যানে মাখন মাখিয়ে মাঝারি-বেশি আঁচে গরম করুন।",
    "ব্রেডফ্রুট, চিনি ও ভ্যানিলা বিন গ্রিল করুন, একবার উল্টে, যতক্ষণ না ভালোভাবে রান্না হয় ও কিনারায় হালকা পোড়া দাগ পড়ে।",
@@ -11094,7 +11478,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 674.1,
    "protein": 5.2,
@@ -11134,7 +11518,10 @@
   "description": "Breadfruit baked until soft, with butter and cinnamon.",
   "description_bn": "মাখন ও দারুচিনি দিয়ে নরম করে বেক করা ব্রেডফ্রুট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "plantain-tart-dominica",
@@ -11166,9 +11553,9 @@
    "নারকেল"
   ],
   "steps_en": [
-   "Measure out Plantain, Moida (Refined Flour) and Sugar so everything is ready before you start.",
+   "Measure out Plantain, Refined Flour and Sugar so everything is ready before you start.",
    "Melt Butter and stir in Cinnamon until fragrant, then mix into the bowl.",
-   "Mix Plantain, Moida (Refined Flour) and Sugar together in a large bowl until well combined.",
+   "Mix Plantain, Refined Flour and Sugar together in a large bowl until well combined.",
    "Fold in Coconut.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -11186,7 +11573,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1416.2,
    "protein": 26.1,
@@ -11226,7 +11613,10 @@
   "description": "Sweet plantain tart in a buttery pastry shell.",
   "description_bn": "মাখনের পেস্ট্রিতে মিষ্টি কলার টার্ট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "tannia-cake-dominica",
@@ -11266,10 +11656,10 @@
    "সোনালি কিশমিশ (সুলতানা)"
   ],
   "steps_en": [
-   "Measure out Tannia, Maida (Refined Flour), Chini Mota (Coarse Sugar), Egg and Vanilla Powder so everything is ready before you start.",
+   "Measure out Tannia, Refined Flour, Coarse Sugar, Egg and Vanilla Powder so everything is ready before you start.",
    "Melt Butter and stir in Cinnamon until fragrant, then mix into the bowl.",
-   "Mix Tannia, Maida (Refined Flour), Chini Mota (Coarse Sugar), Egg and Vanilla Powder together in a large bowl until well combined.",
-   "Fold in Coconut Flakes, Nutmeg and Golden Raisins (Sultanas).",
+   "Mix Tannia, Refined Flour, Coarse Sugar, Egg and Vanilla Powder together in a large bowl until well combined.",
+   "Fold in Coconut Flakes, Nutmeg and Golden Raisins.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
    "Let it cool slightly, then serve."
@@ -11286,7 +11676,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1306.5,
    "protein": 30.9,
@@ -11330,7 +11720,10 @@
   "description": "A moist Dominica cake made with grated tannia root, cinnamon and vanilla.",
   "description_bn": "কোরা তানিয়া মূল, দারুচিনি ও ভ্যানিলা দিয়ে তৈরি ডোমিনিকার নরম কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "guava-duff-dominica",
@@ -11370,16 +11763,16 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Guava, Maida (Refined Flour), Chini Mota (Coarse Sugar), Egg, Baking Powder and Vanilla Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Guava and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
-   "Add Guava, Maida (Refined Flour), Chini Mota (Coarse Sugar), Egg, Baking Powder, Vanilla Powder and Cream and stir to mix everything together.",
+   "Add Guava, Refined Flour, Coarse Sugar, Egg, Baking Powder, Vanilla Powder and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Nutmeg, Lemon Zest and Cream near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "পেয়ারা, ময়দা, মোটা চিনি, ডিম, বেকিং পাউডার ও ভ্যানিলা পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেয়ারা ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "পেয়ারা, ময়দা, মোটা চিনি, ডিম, বেকিং পাউডার, ভ্যানিলা পাউডার ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -11390,7 +11783,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 950.6,
    "protein": 27.6,
@@ -11434,7 +11827,10 @@
   "description": "A steamed Caribbean pudding with guava, a classic Dominica dessert.",
   "description_bn": "পেয়ারা দিয়ে তৈরি ভাপে রান্না করা ক্যারিবিয়ান পুডিং, ডোমিনিকার ক্লাসিক মিষ্টান্ন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "mango-chow-dominica",
@@ -11476,7 +11872,7 @@
   "steps_en": [
    "Wash and prepare Mango and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Garlic and cook until soft and fragrant, stirring often, then add Red Chilli Powder, Black Pepper, Lobon Mota (Coarse Salt) and Coriander Leaves and stir until fragrant.",
+   "Add Garlic and cook until soft and fragrant, stirring often, then add Red Chilli Powder, Black Pepper, Coarse Salt and Coriander Leaves and stir until fragrant.",
    "Add Mango and Lime and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum, Onion and Lemon near the end so they stay fresh.",
@@ -11496,7 +11892,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 217.4,
    "protein": 5.9,
@@ -11540,7 +11936,10 @@
   "description": "A spicy Dominica snack of raw mango tossed with lime, chilli, garlic and herbs.",
   "description_bn": "কাঁচা আম, লেবু, লঙ্কা, রসুন ও ভেষজ দিয়ে তৈরি ডোমিনিকার ঝাল নাস্তা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "cornmeal-porridge-dominica",
@@ -11580,12 +11979,12 @@
    "কাঠবাদাম"
   ],
   "steps_en": [
-   "Get Cornmeal, Chini Mota (Coarse Sugar) and Vanilla Powder ready before you start.",
+   "Get Cornmeal, Coarse Sugar and Vanilla Powder ready before you start.",
    "Heat Milk, Butter and Coconut Milk in a large pot over medium heat.",
    "Add Cinnamon and Nutmeg and stir until fragrant.",
-   "Add Cornmeal, Chini Mota (Coarse Sugar), Vanilla Powder, Milk and Coconut Milk and stir to mix everything together.",
+   "Add Cornmeal, Coarse Sugar, Vanilla Powder, Milk and Coconut Milk and stir to mix everything together.",
    "Simmer gently, stirring now and then, until thick and creamy.",
-   "Stir in Golden Raisins (Sultanas), Coconut Milk and Almond near the end so they stay fresh.",
+   "Stir in Golden Raisins, Coconut Milk and Almond near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -11602,7 +12001,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1171.2,
    "protein": 22.0,
@@ -11646,7 +12045,10 @@
   "description": "A warm Dominica cornmeal porridge with milk, cinnamon and nutmeg.",
   "description_bn": "দুধ, দারুচিনি ও জায়ফল দিয়ে তৈরি ডোমিনিকার উষ্ণ ভুট্টার ক্ষীর।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "soursop-ice-cream-dominica",
@@ -11686,27 +12088,25 @@
    "নারকেলের দুধ"
   ],
   "steps_en": [
-   "Wash and prepare Soursop, Chini Mota (Coarse Sugar), Vanilla Powder, Lemon and Condensed Milk — cut them into even pieces so they cook at the same speed.",
-   "Heat Milk, Cream and Coconut Milk in a large pot over medium heat.",
-   "Add Soursop, Chini Mota (Coarse Sugar), Vanilla Powder, Lemon, Condensed Milk, Milk, Cream and Coconut Milk and stir to mix everything together.",
-   "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Lime, Nutmeg and Coconut Milk near the end so they stay fresh.",
+   "Wash and prepare Soursop and Lemon.",
+   "Put Soursop, Milk, Cream, Coarse Sugar, Vanilla Powder, Lemon and Condensed Milk in a large bowl and mix until smooth.",
+   "Cover and chill in the freezer until set, stirring now and then.",
+   "Fold in Lime, Nutmeg and Coconut Milk.",
    "Squeeze over Lemon just before serving.",
-   "Serve hot."
+   "Serve chilled."
   ],
   "steps_bn": [
-   "সাওয়ারসপ, মোটা চিনি, ভ্যানিলা পাউডার, লেবু ও কনডেন্সড মিল্ক ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
-   "বড় হাঁড়িতে মাঝারি আঁচে দুধ, ক্রিম ও নারকেলের দুধ গরম করুন।",
-   "সাওয়ারসপ, মোটা চিনি, ভ্যানিলা পাউডার, লেবু, কনডেন্সড মিল্ক, দুধ, ক্রিম ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
-   "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
-   "শেষের দিকে কাগজি লেবু, জায়ফল ও নারকেলের দুধ মিশিয়ে নিন, যাতে তাজা থাকে।",
+   "সাওয়ারসপ ও লেবু ধুয়ে প্রস্তুত করুন।",
+   "বড় বাটিতে সাওয়ারসপ, দুধ, ক্রিম, মোটা চিনি, ভ্যানিলা পাউডার, লেবু ও কনডেন্সড মিল্ক ভালো করে মিশিয়ে মসৃণ করুন।",
+   "ঢাকনা দিয়ে ঢেকে জমে যাওয়া পর্যন্ত ফ্রিজে রাখুন, মাঝে মাঝে নেড়ে নিন।",
+   "কাগজি লেবু, জায়ফল ও নারকেলের দুধ আলতো করে মিশিয়ে নিন।",
    "পরিবেশনের ঠিক আগে লেবু দিন।",
-   "গরম গরম পরিবেশন করুন।"
+   "ঠান্ডা পরিবেশন করুন।"
   ],
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 701.8,
    "protein": 10.5,
@@ -11750,7 +12150,10 @@
   "description": "A creamy Dominica ice cream made with soursop, milk and condensed milk.",
   "description_bn": "সাওয়ারসপ, দুধ ও কনডেন্সড মিল্ক দিয়ে তৈরি ডোমিনিকার ক্রিমি আইসক্রিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "guava-juice-dominica",
@@ -11784,14 +12187,14 @@
    "পুদিনা"
   ],
   "steps_en": [
-   "Wash and prepare Guava, Chini Mota (Coarse Sugar), Water, Lemon and Lime.",
-   "Put Guava, Chini Mota (Coarse Sugar), Water, Lemon and Lime in a blender or jug and blend until smooth.",
+   "Wash and prepare Guava, Lemon and Lime.",
+   "Put Guava, Coarse Sugar, Water, Lemon and Lime in a blender or jug and blend until smooth.",
    "Add Ginger Paste and Mint and mix once more.",
    "Stir in Lemon and Lime just before serving.",
    "Serve chilled."
   ],
   "steps_bn": [
-   "পেয়ারা, মোটা চিনি, পানি, লেবু ও কাগজি লেবু ধুয়ে প্রস্তুত করুন।",
+   "পেয়ারা, লেবু ও কাগজি লেবু ধুয়ে প্রস্তুত করুন।",
    "ব্লেন্ডার বা জগে পেয়ারা, মোটা চিনি, পানি, লেবু ও কাগজি লেবু দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
    "আদার পেস্ট ও পুদিনা যোগ করে আরও একবার মিশিয়ে নিন।",
    "পরিবেশনের ঠিক আগে লেবু ও কাগজি লেবু মিশিয়ে নিন।",
@@ -11800,7 +12203,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 174.6,
    "protein": 4.2,
@@ -11841,7 +12244,10 @@
   "description": "A fresh Dominica guava juice with lemon and lime, served chilled.",
   "description_bn": "লেবু ও লাইম দিয়ে তৈরি ডোমিনিকার টাটকা পেয়ারার রস, ঠান্ডা পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "callaloo-fritters-dominica",
@@ -11881,17 +12287,17 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Callaloo, Maida (Refined Flour), Egg and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Callaloo, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a pan over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Red Chilli Powder and Black Pepper and stir until fragrant.",
-   "Add Callaloo, Maida (Refined Flour) and Egg in a single layer and fry until golden on one side.",
+   "Add Callaloo, Refined Flour and Egg in a single layer and fry until golden on one side.",
    "Turn them over and fry the other side until golden and cooked through.",
    "Stir in Scallions, Capsicum and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ক্যালালু, ময়দা, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ক্যালালু, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "কড়াই মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর লাল মরিচ গুঁড়া ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ক্যালালু, ময়দা ও ডিম এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
@@ -11903,7 +12309,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 680.1,
    "protein": 31.9,
@@ -11947,7 +12353,10 @@
   "description": "Crisp Dominica fritters made with callaloo greens, onion and chilli.",
   "description_bn": "ক্যালালু শাক, পেঁয়াজ ও লঙ্কা দিয়ে তৈরি ডোমিনিকার মচমচে ফ্রিটার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "pumpkin-fritters-dominica",
@@ -11987,17 +12396,17 @@
    "মাখন"
   ],
   "steps_en": [
-   "Wash and prepare Pumpkin, Maida (Refined Flour), Egg, Chini Mota (Coarse Sugar) and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a pan over medium heat.",
    "Add Cinnamon and Nutmeg and stir until fragrant.",
-   "Add Pumpkin, Maida (Refined Flour), Egg, Chini Mota (Coarse Sugar) and Baking Powder in a single layer and fry until golden on one side.",
+   "Add Pumpkin, Refined Flour, Egg, Coarse Sugar and Baking Powder in a single layer and fry until golden on one side.",
    "Turn them over and fry the other side until golden and cooked through.",
-   "Stir in Vanilla Powder, Golden Raisins (Sultanas) and Butter near the end so they stay fresh.",
+   "Stir in Vanilla Powder, Golden Raisins and Butter near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কুমড়া, ময়দা, ডিম, মোটা চিনি ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "কড়াইয়ে মাঝারি আঁচে মাখন গরম করুন।",
    "দারুচিনি ও জায়ফল দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুমড়া, ময়দা, ডিম, মোটা চিনি ও বেকিং পাউডার এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
@@ -12009,7 +12418,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 892.2,
    "protein": 26.3,
@@ -12053,7 +12462,10 @@
   "description": "Sweet Dominica pumpkin fritters with cinnamon and nutmeg, fried golden.",
   "description_bn": "দারুচিনি ও জায়ফল দিয়ে তৈরি ডোমিনিকার মিষ্টি কুমড়ার ফ্রিটার, সোনালি করে ভাজা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "stewed-conch-dominica",
@@ -12093,7 +12505,7 @@
    "লাল মরিচ গুঁড়া"
   ],
   "steps_en": [
-   "Wash and prepare Conch, Tomato, Onion, Capsicum and Tomato Paste — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Conch, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Conch, Tomato, Capsicum and Tomato Paste and stir to mix everything together.",
@@ -12103,7 +12515,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "শঙ্খ শামুক, টমেটো, পেঁয়াজ, ক্যাপসিকাম ও টমেটো পেস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "শঙ্খ শামুক, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "শঙ্খ শামুক, টমেটো, ক্যাপসিকাম ও টমেটো পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12115,7 +12527,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 275.2,
    "protein": 30.4,
@@ -12159,7 +12571,10 @@
   "description": "Tender conch stewed in a tomato sauce with onion, garlic and peppers in Dominica.",
   "description_bn": "পেঁয়াজ, রসুন ও ক্যাপসিকামসহ টমেটো সসে রান্না করা ডোমিনিকার নরম শঙ্খ মাংসের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "plantain-chips-dominica",
@@ -12199,7 +12614,7 @@
   "steps_en": [
    "Wash and prepare Plantain and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Sunflower Oil in a large pot over medium heat.",
-   "Add Garlic and cook until soft and fragrant, stirring often, then add Lobon Mota (Coarse Salt), Black Pepper and Red Chilli Powder and stir until fragrant.",
+   "Add Garlic and cook until soft and fragrant, stirring often, then add Coarse Salt, Black Pepper and Red Chilli Powder and stir until fragrant.",
    "Add Plantain and Lime and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Paprika and Garlic Powder near the end so they stay fresh.",
@@ -12219,7 +12634,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 421.1,
    "protein": 4.5,
@@ -12262,7 +12677,10 @@
   "description": "Thin crisp plantain chips from Dominica, seasoned with salt, chilli and lime.",
   "description_bn": "লবণ, লঙ্কা ও লেবুতে মশলাদার করা ডোমিনিকার পাতলা মচমচে কলার চিপস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "breadfruit-porridge-dominica",
@@ -12296,17 +12714,17 @@
    "মধু"
   ],
   "steps_en": [
-   "Wash and prepare Breadfruit and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Breadfruit — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Cinnamon and Nutmeg and stir until fragrant.",
    "Add Breadfruit, Sugar and Coconut Milk and stir to mix everything together.",
    "Simmer gently, stirring now and then, until thick and creamy.",
-   "Stir in Vanilla Bean and Honey (Modhu) near the end so they stay fresh.",
+   "Stir in Vanilla Bean and Honey near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ব্রেডফ্রুট ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ব্রেডফ্রুট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "দারুচিনি ও জায়ফল দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ব্রেডফ্রুট, চিনি ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12318,7 +12736,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 498.6,
    "protein": 4.2,
@@ -12359,7 +12777,10 @@
   "description": "Creamy breadfruit porridge with coconut milk, cinnamon and nutmeg.",
   "description_bn": "নারকেলের দুধ, দারুচিনি ও জায়ফল দিয়ে তৈরি ক্রিমি ব্রেডফ্রুট পোরিজ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "green-fig-pie-dominica",
@@ -12395,9 +12816,9 @@
    "দারুচিনি"
   ],
   "steps_en": [
-   "Measure out Banana, Moida (Refined Flour), Egg and Sugar so everything is ready before you start.",
+   "Measure out Banana, Refined Flour, Egg and Sugar so everything is ready before you start.",
    "Melt Butter and Mozzarella and mix into the bowl.",
-   "Mix Banana, Moida (Refined Flour), Egg and Sugar together in a large bowl until well combined.",
+   "Mix Banana, Refined Flour, Egg and Sugar together in a large bowl until well combined.",
    "Fold in Nutmeg and Cinnamon.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -12415,7 +12836,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1432.7,
    "protein": 57.2,
@@ -12457,7 +12878,10 @@
   "description": "Baked green banana pie with a cheesy, buttery crust.",
   "description_bn": "পনির ও মাখনের খাস্তা খোলসে বেক করা কাঁচকলার পাই।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "cassava-farine-dominica",
@@ -12511,7 +12935,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 926.5,
    "protein": 4.9,
@@ -12551,7 +12975,10 @@
   "description": "Toasted cassava meal, lightly sweetened with cinnamon.",
   "description_bn": "দারুচিনি দিয়ে হালকা মিষ্টি করা ভাজা কাসাভা গুঁড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "bush-tea-dominica",
@@ -12585,16 +13012,16 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Honey (Modhu) and Lemon.",
-   "Put Honey (Modhu) and Lemon in a blender or jug and blend until smooth.",
+   "Wash and prepare Lemon.",
+   "Put Lemongrass, Ginger, Mint, Honey and Lemon in a blender or jug and blend until smooth.",
    "Stir in Lemongrass, Ginger and Mint.",
    "Add Cinnamon and Lime and mix once more.",
    "Stir in Lemongrass and Lemon just before serving.",
    "Serve chilled."
   ],
   "steps_bn": [
-   "মধু ও লেবু ধুয়ে প্রস্তুত করুন।",
-   "ব্লেন্ডার বা জগে মধু ও লেবু দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
+   "লেবু ধুয়ে প্রস্তুত করুন।",
+   "ব্লেন্ডার বা জগে লেমনগ্রাস, আদা, পুদিনা, মধু ও লেবু দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
    "লেমনগ্রাস, আদা ও পুদিনা মিশিয়ে নিন।",
    "দারুচিনি ও কাগজি লেবু যোগ করে আরও একবার মিশিয়ে নিন।",
    "পরিবেশনের ঠিক আগে লেমনগ্রাস ও লেবু মিশিয়ে নিন।",
@@ -12603,7 +13030,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 104.9,
    "protein": 1.8,
@@ -12644,7 +13071,10 @@
   "description": "Soothing herbal tea brewed from lemongrass, ginger and mint.",
   "description_bn": "লেমনগ্রাস, আদা ও পুদিনা দিয়ে তৈরি প্রশান্তিদায়ক ভেষজ চা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "smoked-herring-plantain-dominica",
@@ -12700,7 +13130,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 500.6,
    "protein": 31.8,
@@ -12741,7 +13171,10 @@
   "description": "Smoked herring sauteed with onion and tomato beside boiled plantain.",
   "description_bn": "পেঁয়াজ ও টমেটোতে ভাজা ধোঁয়া দেওয়া হেরিং, সিদ্ধ কাঁচকলার সঙ্গে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "conch-salad-dominica",
@@ -12799,7 +13232,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 441.9,
    "protein": 30.0,
@@ -12842,7 +13275,10 @@
   "description": "Fresh conch marinated in lime with onion, tomato and sweet pepper.",
   "description_bn": "লেবুর রসে মাখানো তাজা কংক, পেঁয়াজ, টমেটো ও মিষ্টি মরিচের সঙ্গে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "chicken-dumplings-dominica",
@@ -12878,17 +13314,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Moida (Refined Flour), Potato, Carrot and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Potato, Carrot and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and cook until soft and fragrant, stirring often, then add Thyme and stir until fragrant.",
-   "Add Chicken, Moida (Refined Flour), Potato and Carrot and stir to mix everything together.",
+   "Add Chicken, Refined Flour, Potato and Carrot and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Peas and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, ময়দা, আলু, গাজর ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, আলু, গাজর ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর থাইম দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, ময়দা, আলু ও গাজর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12900,7 +13336,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1385.1,
    "protein": 96.2,
@@ -12942,7 +13378,10 @@
   "description": "Stewed chicken with soft flour dumplings and root vegetables.",
   "description_bn": "নরম ময়দার ডাম্পলিং ও মূলশাক দিয়ে রান্না মুরগির স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "beef-soup-dominica",
@@ -13002,7 +13441,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1201.0,
    "protein": 67.4,
@@ -13045,7 +13484,10 @@
   "description": "Hearty beef soup with yam, plantain and flour dumplings.",
   "description_bn": "ইয়াম, কাঁচকলা ও ময়দার ডাম্পলিং দিয়ে তৈরি ভরপুর গরুর মাংসের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "peanut-cake-dominica",
@@ -13077,9 +13519,9 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Measure out Peanuts (China Badam), Sugar and Vanilla Bean so everything is ready before you start.",
+   "Measure out Peanuts, Sugar and Vanilla Bean so everything is ready before you start.",
    "Stir Ginger and Cinnamon into the mixture.",
-   "Mix Peanuts (China Badam), Sugar and Vanilla Bean together in a large bowl until well combined.",
+   "Mix Peanuts, Sugar and Vanilla Bean together in a large bowl until well combined.",
    "Fold in Lime.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -13097,7 +13539,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 251.1,
    "protein": 8.4,
@@ -13137,7 +13579,10 @@
   "description": "Crunchy peanut brittle sweetened with ginger and vanilla.",
   "description_bn": "আদা ও ভ্যানিলায় মিষ্টি করা মুচমুচে বাদামের কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "mango-ice-cream-dominica",
@@ -13169,27 +13614,25 @@
    "মধু"
   ],
   "steps_en": [
-   "Wash and prepare Mango, Sugar, Lime and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
-   "Heat Cream in a large pot over medium heat.",
-   "Add Mango, Sugar, Lime, Vanilla Bean and Cream and stir to mix everything together.",
-   "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Honey (Modhu) near the end so it stays fresh.",
+   "Wash and prepare Mango and Lime.",
+   "Put Mango, Cream, Sugar, Lime and Vanilla Bean in a large bowl and mix until smooth.",
+   "Cover and chill in the freezer until set, stirring now and then.",
+   "Fold in Honey.",
    "Squeeze over Lime just before serving.",
-   "Serve hot."
+   "Serve chilled."
   ],
   "steps_bn": [
-   "আম, চিনি, কাগজি লেবু ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
-   "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
-   "আম, চিনি, কাগজি লেবু, ভ্যানিলা বিন ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
-   "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
-   "শেষের দিকে মধু মিশিয়ে নিন, যাতে তাজা থাকে।",
+   "আম ও কাগজি লেবু ধুয়ে প্রস্তুত করুন।",
+   "বড় বাটিতে আম, ক্রিম, চিনি, কাগজি লেবু ও ভ্যানিলা বিন ভালো করে মিশিয়ে মসৃণ করুন।",
+   "ঢাকনা দিয়ে ঢেকে জমে যাওয়া পর্যন্ত ফ্রিজে রাখুন, মাঝে মাঝে নেড়ে নিন।",
+   "মধু আলতো করে মিশিয়ে নিন।",
    "পরিবেশনের ঠিক আগে কাগজি লেবু দিন।",
-   "গরম গরম পরিবেশন করুন।"
+   "ঠান্ডা পরিবেশন করুন।"
   ],
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 373.7,
    "protein": 3.0,
@@ -13229,7 +13672,10 @@
   "description": "Smooth homemade mango ice cream with a squeeze of lime.",
   "description_bn": "লেবুর ছোঁয়ায় ঘরে তৈরি মসৃণ আমের আইসক্রিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "plantain-saltfish-dominica",
@@ -13271,10 +13717,10 @@
    "সূর্যমুখী তেল"
   ],
   "steps_en": [
-   "Wash and prepare Plantain, Saltfish (Salt Cod), Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Plantain, Saltfish, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk and Sunflower Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Plantain, Saltfish (Salt Cod), Tomato, Capsicum and Coconut Milk and stir to mix everything together.",
+   "Add Plantain, Saltfish, Tomato, Capsicum and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coconut Milk, Coriander Leaves, Lime and Sunflower Oil near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -13293,7 +13739,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1004.0,
    "protein": 71.8,
@@ -13338,7 +13784,10 @@
   "description": "Plantain cooked with saltfish, tomato, onion and peppers.",
   "description_bn": "প্লান্টেন কলার সঙ্গে রান্না করা লবণ মাছের ডোমিনিকা পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "cassava-saltfish-dominica",
@@ -13380,10 +13829,10 @@
    "সূর্যমুখী তেল"
   ],
   "steps_en": [
-   "Wash and prepare Cassava, Saltfish (Salt Cod), Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cassava, Saltfish, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk and Sunflower Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Cassava, Saltfish (Salt Cod), Tomato, Capsicum and Coconut Milk and stir to mix everything together.",
+   "Add Cassava, Saltfish, Tomato, Capsicum and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coconut Milk, Coriander Leaves, Lime and Sunflower Oil near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -13402,7 +13851,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1061.0,
    "protein": 71.9,
@@ -13447,7 +13896,10 @@
   "description": "Cassava cooked with saltfish, tomato, onion and peppers.",
   "description_bn": "কাসাভার সঙ্গে রান্না করা লবণ মাছের ডোমিনিকা পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "sweet-potato-saltfish-dominica",
@@ -13489,10 +13941,10 @@
    "সূর্যমুখী তেল"
   ],
   "steps_en": [
-   "Wash and prepare Sweet Potato, Saltfish (Salt Cod), Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sweet Potato, Saltfish, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk and Sunflower Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Sweet Potato, Saltfish (Salt Cod), Tomato, Capsicum and Coconut Milk and stir to mix everything together.",
+   "Add Sweet Potato, Saltfish, Tomato, Capsicum and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coconut Milk, Coriander Leaves, Lime and Sunflower Oil near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -13511,7 +13963,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 950.0,
    "protein": 72.2,
@@ -13556,7 +14008,10 @@
   "description": "Sweet potato cooked with saltfish, tomato, onion and peppers.",
   "description_bn": "মিষ্টি আলুর সঙ্গে রান্না করা লবণ মাছের ডোমিনিকা পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "chicken-sancoche-dominica",
@@ -13622,7 +14077,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1275.2,
    "protein": 75.3,
@@ -13668,7 +14123,10 @@
   "description": "Chicken simmered with cassava, plantain and taro into a hearty soup.",
   "description_bn": "মুরগি ও কন্দমূল দিয়ে রান্না করা ডোমিনিকা স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "beef-souse-dominica",
@@ -13710,9 +14168,9 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Lime, Onion, Cucumber and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Lime, Onion and Cucumber — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Onion and cook until soft and fragrant, stirring often, then add Green Chilli and Lobon Mota (Coarse Salt) and stir until fragrant.",
+   "Add Onion and cook until soft and fragrant, stirring often, then add Green Chilli and Coarse Salt and stir until fragrant.",
    "Add Beef, Lime, Cucumber and Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Garlic, Coriander Leaves, Capsicum and Tomato near the end so they stay fresh.",
@@ -13720,7 +14178,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, কাগজি লেবু, পেঁয়াজ, শসা ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, কাগজি লেবু, পেঁয়াজ ও শসা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ ও মোটা লবণ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর মাংস, কাগজি লেবু, শসা ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13732,7 +14190,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 646.7,
    "protein": 57.8,
@@ -13777,7 +14235,10 @@
   "description": "Beef marinated in lime juice with onion, cucumber and hot pepper.",
   "description_bn": "লেবুর রসে মেরিনেট করা গরুর মাংসের ডোমিনিকা পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "oxtail-souse-dominica",
@@ -13819,9 +14280,9 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Oxtail, Lime, Onion, Cucumber and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Oxtail, Lime, Onion and Cucumber — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Onion and cook until soft and fragrant, stirring often, then add Green Chilli and Lobon Mota (Coarse Salt) and stir until fragrant.",
+   "Add Onion and cook until soft and fragrant, stirring often, then add Green Chilli and Coarse Salt and stir until fragrant.",
    "Add Oxtail, Lime, Cucumber and Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Garlic, Coriander Leaves, Capsicum and Tomato near the end so they stay fresh.",
@@ -13829,7 +14290,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর লেজ, কাগজি লেবু, পেঁয়াজ, শসা ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর লেজ, কাগজি লেবু, পেঁয়াজ ও শসা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ ও মোটা লবণ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর লেজ, কাগজি লেবু, শসা ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13841,7 +14302,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 801.7,
    "protein": 65.8,
@@ -13886,7 +14347,10 @@
   "description": "Oxtail marinated in lime juice with onion, cucumber and hot pepper.",
   "description_bn": "লেবুর রসে মেরিনেট করা গরুর লেজের ডোমিনিকা পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "chicken-bouyon-dominica",
@@ -13952,7 +14416,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1086.2,
    "protein": 47.3,
@@ -13998,7 +14462,10 @@
   "description": "Chicken simmered with cassava, plantain and sweet potato into a hearty soup.",
   "description_bn": "মুরগি ও কন্দমূল দিয়ে রান্না করা ডোমিনিকা স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "saltfish-bouyon-dominica",
@@ -14042,10 +14509,10 @@
    "নারকেলের দুধ"
   ],
   "steps_en": [
-   "Wash and prepare Saltfish (Salt Cod), Cassava, Plantain, Sweet Potato, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Saltfish, Cassava, Plantain, Sweet Potato, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Saltfish (Salt Cod), Cassava, Plantain, Sweet Potato, Tomato and Coconut Milk and stir to mix everything together.",
+   "Add Saltfish, Cassava, Plantain, Sweet Potato, Tomato and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum, Green Chilli, Lime and Coconut Milk near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -14064,7 +14531,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1196.2,
    "protein": 76.3,
@@ -14110,7 +14577,10 @@
   "description": "Saltfish simmered with cassava, plantain and sweet potato into a hearty soup.",
   "description_bn": "লবণ মাছ ও কন্দমূল দিয়ে রান্না করা ডোমিনিকা স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "goat-pelau-dominica",
@@ -14154,7 +14624,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Goat Meat, Long-Grain White Rice, Onion, Tomato and Brown Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Goat Meat, Long-Grain White Rice, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
    "Add Goat Meat, Long-Grain White Rice, Tomato, Brown Sugar and Coconut Milk and stir to mix everything together.",
@@ -14164,7 +14634,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ছাগলের মাংস, লম্বা দানার সাদা চাল, পেঁয়াজ, টমেটো ও ব্রাউন সুগার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ছাগলের মাংস, লম্বা দানার সাদা চাল, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ছাগলের মাংস, লম্বা দানার সাদা চাল, টমেটো, ব্রাউন সুগার ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14176,7 +14646,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1432.2,
    "protein": 75.5,
@@ -14222,7 +14692,10 @@
   "description": "Goat and rice cooked with coconut milk, tomato and brown sugar.",
   "description_bn": "ছাগলের মাংস ও নারকেলের দুধে রান্না করা ভাতের ডোমিনিকা পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  },
  {
   "id": "crab-accra-dominica",
@@ -14264,17 +14737,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Crab, Moida (Refined Flour), Onion and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Crab and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Sunflower Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Green Chilli and Coriander Leaves and stir until fragrant.",
-   "Add Crab, Moida (Refined Flour) and Baking Powder and stir to mix everything together.",
+   "Add Crab, Refined Flour and Baking Powder and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Garlic, Lime, Black Pepper and Capsicum near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কাঁকড়া, ময়দা, পেঁয়াজ ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাঁকড়া ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে সূর্যমুখী তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ ও ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কাঁকড়া, ময়দা ও বেকিং পাউডার দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14286,7 +14759,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1192.7,
    "protein": 60.9,
@@ -14331,6 +14804,9 @@
   "description": "Crisp fried fritters made with crab, flour and hot pepper.",
   "description_bn": "কাঁকড়া দিয়ে তৈরি ভাজা বড়ার ডোমিনিকা পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Dominica"
+  ]
  }
 ]
