@@ -114,7 +114,11 @@
    "dhonepata"
   ],
   "description": "Micronesian Taro Curry — Micronesian taro curry in coconut milk with turmeric.",
-  "description_bn": "মাইক্রোনেশিয়ার তারোর তরকারি — নারকেলের দুধে হলুদ দিয়ে রান্না করা মাইক্রোনেশিয়ার তারো।"
+  "description_bn": "মাইক্রোনেশিয়ার তারোর তরকারি — নারকেলের দুধে হলুদ দিয়ে রান্না করা মাইক্রোনেশিয়ার তারো।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-pumpkin-curry",
@@ -229,7 +233,11 @@
    "dhonepata"
   ],
   "description": "Micronesian Pumpkin Curry — Micronesian pumpkin curry in coconut milk with turmeric.",
-  "description_bn": "মাইক্রোনেশিয়ার কুমড়ার তরকারি — নারকেলের দুধে হলুদ দিয়ে রান্না করা মাইক্রোনেশিয়ার কুমড়া।"
+  "description_bn": "মাইক্রোনেশিয়ার কুমড়ার তরকারি — নারকেলের দুধে হলুদ দিয়ে রান্না করা মাইক্রোনেশিয়ার কুমড়া।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-breadfruit-curry",
@@ -344,7 +352,11 @@
    "dhonepata"
   ],
   "description": "Micronesian Breadfruit Curry — Micronesian breadfruit curry in coconut milk with turmeric.",
-  "description_bn": "মাইক্রোনেশিয়ার ব্রেডফ্রুট তরকারি — নারকেলের দুধে হলুদ দিয়ে রান্না করা মাইক্রোনেশিয়ার ব্রেডফ্রুট।"
+  "description_bn": "মাইক্রোনেশিয়ার ব্রেডফ্রুট তরকারি — নারকেলের দুধে হলুদ দিয়ে রান্না করা মাইক্রোনেশিয়ার ব্রেডফ্রুট।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-mango-salad",
@@ -455,7 +467,11 @@
    "peanuts"
   ],
   "description": "Micronesian Mango Salad — Micronesian mango salad with cucumber, onion and lime.",
-  "description_bn": "মাইক্রোনেশিয়ার আমের সালাদ — শসা, পেঁয়াজ ও লেবু দিয়ে তৈরি মাইক্রোনেশিয়ার আমের সালাদ।"
+  "description_bn": "মাইক্রোনেশিয়ার আমের সালাদ — শসা, পেঁয়াজ ও লেবু দিয়ে তৈরি মাইক্রোনেশিয়ার আমের সালাদ।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-banana-coconut",
@@ -559,7 +575,11 @@
    "vanilla-bean"
   ],
   "description": "Micronesian Banana in Coconut Milk — Micronesian banana simmered in coconut milk.",
-  "description_bn": "নারকেলের দুধে মাইক্রোনেশিয়ার কলা — নারকেলের দুধে সিদ্ধ মাইক্রোনেশিয়ার কলা।"
+  "description_bn": "নারকেলের দুধে মাইক্রোনেশিয়ার কলা — নারকেলের দুধে সিদ্ধ মাইক্রোনেশিয়ার কলা।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-shrimp-curry",
@@ -674,7 +694,11 @@
    "dhonepata"
   ],
   "description": "Micronesian Shrimp Curry — Micronesian shrimp curry in coconut milk with turmeric.",
-  "description_bn": "মাইক্রোনেশিয়ার চিংড়ির তরকারি — নারকেলের দুধে হলুদ দিয়ে রান্না করা মাইক্রোনেশিয়ার চিংড়ি।"
+  "description_bn": "মাইক্রোনেশিয়ার চিংড়ির তরকারি — নারকেলের দুধে হলুদ দিয়ে রান্না করা মাইক্রোনেশিয়ার চিংড়ি।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesia-micronesian-chicken-curry",
@@ -794,10 +818,12 @@
    "soybean-oil",
    "capsicum"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Micronesian Chicken Curry is a Curry dish from Micronesia.",
+  "description_bn": "মাইক্রোনেশিয়ার মুরগির তরকারি রেসিপি — Micronesia এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Micronesia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -911,7 +937,11 @@
    "dhonepata"
   ],
   "description": "Micronesian Grilled Tuna — Micronesian tuna grilled with lemon, garlic and chilli.",
-  "description_bn": "মাইক্রোনেশিয়ার গ্রিল টুনা — লেবু, রসুন ও মরিচ দিয়ে গ্রিল করা মাইক্রোনেশিয়ার টুনা।"
+  "description_bn": "মাইক্রোনেশিয়ার গ্রিল টুনা — লেবু, রসুন ও মরিচ দিয়ে গ্রিল করা মাইক্রোনেশিয়ার টুনা।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-shrimp-soup",
@@ -1026,7 +1056,11 @@
    "lemon"
   ],
   "description": "Micronesian Shrimp Soup — Micronesian shrimp soup with tomato, chilli and herbs.",
-  "description_bn": "মাইক্রোনেশিয়ার চিংড়ির স্যুপ — টমেটো, মরিচ ও ভেষজ দিয়ে তৈরি মাইক্রোনেশিয়ার চিংড়ির স্যুপ।"
+  "description_bn": "মাইক্রোনেশিয়ার চিংড়ির স্যুপ — টমেটো, মরিচ ও ভেষজ দিয়ে তৈরি মাইক্রোনেশিয়ার চিংড়ির স্যুপ।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-tuna-soup",
@@ -1141,7 +1175,11 @@
    "lemon"
   ],
   "description": "Micronesian Tuna Soup — Micronesian tuna soup with tomato, onion and pepper.",
-  "description_bn": "মাইক্রোনেশিয়ার টুনা স্যুপ — টমেটো, পেঁয়াজ ও মরিচ দিয়ে তৈরি মাইক্রোনেশিয়ার টুনা স্যুপ।"
+  "description_bn": "মাইক্রোনেশিয়ার টুনা স্যুপ — টমেটো, পেঁয়াজ ও মরিচ দিয়ে তৈরি মাইক্রোনেশিয়ার টুনা স্যুপ।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-clam-coconut",
@@ -1256,7 +1294,11 @@
    "parsley"
   ],
   "description": "Micronesian Clams in Coconut Milk — clams simmered in coconut milk with ginger and onion.",
-  "description_bn": "মাইক্রোনেশিয়ান ক্ল্যামস ইন কোকোনাট মিল্ক — আদা ও পেঁয়াজ দিয়ে নারকেলের দুধে রান্না করা ঝিনুক।"
+  "description_bn": "মাইক্রোনেশিয়ান ক্ল্যামস ইন কোকোনাট মিল্ক — আদা ও পেঁয়াজ দিয়ে নারকেলের দুধে রান্না করা ঝিনুক।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-sweet-potato-pudding",
@@ -1366,7 +1408,11 @@
    "cream"
   ],
   "description": "Micronesian Sweet Potato Pudding — sweet potato pudding with coconut milk and cardamom.",
-  "description_bn": "মাইক্রোনেশিয়ান সুইট পটেটো পুডিং — নারকেলের দুধ ও এলাচ দিয়ে তৈরি মাইক্রোনেশিয়ার মিষ্টি আলুর পুডিং।"
+  "description_bn": "মাইক্রোনেশিয়ান সুইট পটেটো পুডিং — নারকেলের দুধ ও এলাচ দিয়ে তৈরি মাইক্রোনেশিয়ার মিষ্টি আলুর পুডিং।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-pumpkin-coconut",
@@ -1478,7 +1524,11 @@
    "parsley"
   ],
   "description": "Micronesian Pumpkin in Coconut Milk — pumpkin simmered in coconut milk with ginger and onion.",
-  "description_bn": "মাইক্রোনেশিয়ান পাম্পকিন ইন কোকোনাট মিল্ক — আদা ও পেঁয়াজ দিয়ে নারকেলের দুধে রান্না করা কুমড়া।"
+  "description_bn": "মাইক্রোনেশিয়ান পাম্পকিন ইন কোকোনাট মিল্ক — আদা ও পেঁয়াজ দিয়ে নারকেলের দুধে রান্না করা কুমড়া।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesia-micronesian-coconut-fish",
@@ -1595,10 +1645,12 @@
    "lobon-chikon",
    "cooking-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Micronesian Coconut Fish is a Fish & Seafood dish from Micronesia.",
+  "description_bn": "মাইক্রোনেশিয়া মাইক্রোনেশিয়ান কোকোনাট ফিশ রেসিপি — Micronesia এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Micronesia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -1704,7 +1756,11 @@
    "parsley"
   ],
   "description": "Micronesian Grilled Breadfruit — breadfruit grilled with coconut oil and lemon.",
-  "description_bn": "মাইক্রোনেশিয়ান গ্রিলড ব্রেডফ্রুট — নারকেলের তেল ও লেবু দিয়ে ঝলসানো মাইক্রোনেশিয়ার ব্রেডফ্রুট।"
+  "description_bn": "মাইক্রোনেশিয়ান গ্রিলড ব্রেডফ্রুট — নারকেলের তেল ও লেবু দিয়ে ঝলসানো মাইক্রোনেশিয়ার ব্রেডফ্রুট।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-taro-soup",
@@ -1818,7 +1874,11 @@
    "parsley"
   ],
   "description": "Micronesian Taro Soup — taro simmered in coconut milk with ginger and onion.",
-  "description_bn": "মাইক্রোনেশিয়ান তারো স্যুপ — আদা ও পেঁয়াজ দিয়ে নারকেলের দুধে রান্না করা তারোর স্যুপ।"
+  "description_bn": "মাইক্রোনেশিয়ান তারো স্যুপ — আদা ও পেঁয়াজ দিয়ে নারকেলের দুধে রান্না করা তারোর স্যুপ।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesia-micronesian-breadfruit-soup",
@@ -1935,10 +1995,12 @@
    "pani",
    "cooking-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Micronesian Breadfruit Soup is a Soup dish from Micronesia.",
+  "description_bn": "মাইক্রোনেশিয়া মাইক্রোনেশিয়ান ব্রেডফ্রুট স্যুপ রেসিপি — Micronesia এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Micronesia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -2047,7 +2109,11 @@
    "walnuts"
   ],
   "description": "Micronesian Banana Bread — soft banana loaf with coconut and cinnamon.",
-  "description_bn": "মাইক্রোনেশিয়ান ব্যানানা ব্রেড — নারকেল ও দারুচিনি দিয়ে তৈরি মাইক্রোনেশিয়ার নরম কলার রুটি।"
+  "description_bn": "মাইক্রোনেশিয়ান ব্যানানা ব্রেড — নারকেল ও দারুচিনি দিয়ে তৈরি মাইক্রোনেশিয়ার নরম কলার রুটি।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-chicken-soup",
@@ -2164,7 +2230,11 @@
    "parsley"
   ],
   "description": "Micronesian Chicken Soup — chicken simmered with taro, onion and ginger.",
-  "description_bn": "মাইক্রোনেশিয়ান চিকেন স্যুপ — তারো, পেঁয়াজ ও আদা দিয়ে রান্না করা মাইক্রোনেশিয়ার মুরগির স্যুপ।"
+  "description_bn": "মাইক্রোনেশিয়ান চিকেন স্যুপ — তারো, পেঁয়াজ ও আদা দিয়ে রান্না করা মাইক্রোনেশিয়ার মুরগির স্যুপ।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-fish-coconut-curry",
@@ -2277,7 +2347,11 @@
    "lemon"
   ],
   "description": "Micronesian Fish Coconut Curry — tuna simmered in coconut milk with turmeric and onion.",
-  "description_bn": "মাইক্রোনেশিয়ান ফিশ কোকোনাট কারি — হলুদ ও পেঁয়াজ দিয়ে নারকেলের দুধে রান্না করা টুনা মাছ।"
+  "description_bn": "মাইক্রোনেশিয়ান ফিশ কোকোনাট কারি — হলুদ ও পেঁয়াজ দিয়ে নারকেলের দুধে রান্না করা টুনা মাছ।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "taro-chips-micronesia",
@@ -2385,7 +2459,11 @@
    "parsley"
   ],
   "description": "Taro chips — fried taro slices served with salt and pepper, a Micronesian street snack.",
-  "description_bn": "টারো চিপস — লবণ ও গোলমরিচ দিয়ে ভাজা কচুর টুকরা, মাইক্রোনেশিয়ার রাস্তার একটি নাশতা।"
+  "description_bn": "টারো চিপস — লবণ ও গোলমরিচ দিয়ে ভাজা কচুর টুকরা, মাইক্রোনেশিয়ার রাস্তার একটি নাশতা।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "breadfruit-fries-micronesia",
@@ -2493,7 +2571,11 @@
    "parsley"
   ],
   "description": "Breadfruit fries — fried breadfruit slices served with salt and pepper, a Micronesian street snack.",
-  "description_bn": "ব্রেডফ্রুট ফ্রাইজ — লবণ ও গোলমরিচ দিয়ে ভাজা ব্রেডফ্রুটের টুকরা, মাইক্রোনেশিয়ার রাস্তার একটি নাশতা।"
+  "description_bn": "ব্রেডফ্রুট ফ্রাইজ — লবণ ও গোলমরিচ দিয়ে ভাজা ব্রেডফ্রুটের টুকরা, মাইক্রোনেশিয়ার রাস্তার একটি নাশতা।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "puluante",
@@ -2613,7 +2695,11 @@
    "lemon"
   ],
   "description": "Puluante — a Micronesian coconut cream curry with chicken, tomato, onion and ginger.",
-  "description_bn": "পুলুয়ান্তে — মুরগি, টমেটো, পেঁয়াজ ও আদা দিয়ে নারকেলের ক্রিমে রান্না করা মাইক্রোনেশিয়ার একটি তরকারি।"
+  "description_bn": "পুলুয়ান্তে — মুরগি, টমেটো, পেঁয়াজ ও আদা দিয়ে নারকেলের ক্রিমে রান্না করা মাইক্রোনেশিয়ার একটি তরকারি।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "konun-mai",
@@ -2726,7 +2812,11 @@
    "milk"
   ],
   "description": "Konun mai — pounded breadfruit mixed with coconut milk, a Micronesian staple starch.",
-  "description_bn": "কোনুন মাই — ব্রেডফ্রুট মেখে নারকেলের দুধ মেশানো হয়, মাইক্রোনেশিয়ার একটি প্রধান শর্করা খাবার।"
+  "description_bn": "কোনুন মাই — ব্রেডফ্রুট মেখে নারকেলের দুধ মেশানো হয়, মাইক্রোনেশিয়ার একটি প্রধান শর্করা খাবার।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "maare",
@@ -2839,7 +2929,11 @@
    "milk"
   ],
   "description": "Maare — fermented breadfruit from the outer islands of Yap, a traditional preserved food.",
-  "description_bn": "মারে — ইয়াপের বাইরের দ্বীপগুলোর গাঁজানো ব্রেডফ্রুট, একটি ঐতিহ্যবাহী সংরক্ষিত খাবার।"
+  "description_bn": "মারে — ইয়াপের বাইরের দ্বীপগুলোর গাঁজানো ব্রেডফ্রুট, একটি ঐতিহ্যবাহী সংরক্ষিত খাবার।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rotama",
@@ -2951,7 +3045,11 @@
    "milk"
   ],
   "description": "Rotama — hard taro cooked in the earth oven and pounded smooth, a Pohnpeian staple.",
-  "description_bn": "রোতামা — শক্ত কচু মাটির চুলায় রান্না করে মসৃণ করে মাখানো হয়, পোনপেইর একটি প্রধান খাবার।"
+  "description_bn": "রোতামা — শক্ত কচু মাটির চুলায় রান্না করে মসৃণ করে মাখানো হয়, পোনপেইর একটি প্রধান খাবার।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kuhlamihs",
@@ -3064,7 +3162,11 @@
    "milk"
   ],
   "description": "Kuhlamihs — hard taro pounded with coconut into balls, a Kosraean treat also called uter on Pohnpei.",
-  "description_bn": "কুহলামিহস — শক্ত কচু নারকেল দিয়ে মেখে বল বানানো হয়, কোসরায়ের একটি খাবার যা পোনপেইতে উতের নামে পরিচিত।"
+  "description_bn": "কুহলামিহস — শক্ত কচু নারকেল দিয়ে মেখে বল বানানো হয়, কোসরায়ের একটি খাবার যা পোনপেইতে উতের নামে পরিচিত।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mokmok",
@@ -3177,7 +3279,11 @@
    "milk"
   ],
   "description": "Mokmok — a Micronesian coconut cream dessert with sugar, egg and vanilla, sold in bakeries and cafes.",
-  "description_bn": "মোকমোক — চিনি, ডিম ও ভ্যানিলা দিয়ে বানানো মাইক্রোনেশিয়ার একটি নারকেলের ক্রিমের মিষ্টি, বেকারি ও ক্যাফেতে বিক্রি হয়।"
+  "description_bn": "মোকমোক — চিনি, ডিম ও ভ্যানিলা দিয়ে বানানো মাইক্রোনেশিয়ার একটি নারকেলের ক্রিমের মিষ্টি, বেকারি ও ক্যাফেতে বিক্রি হয়।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kilin",
@@ -3296,7 +3402,11 @@
    "parsley"
   ],
   "description": "Kilin — Chuukese barbecue of grilled fish, meat or seafood with coconut milk and spices.",
-  "description_bn": "কিলিন — নারকেলের দুধ ও মসলা দিয়ে সেঁকা মাছ, মাংস বা সামুদ্রিক খাবারের চুকিজ বারবিকিউ।"
+  "description_bn": "কিলিন — নারকেলের দুধ ও মসলা দিয়ে সেঁকা মাছ, মাংস বা সামুদ্রিক খাবারের চুকিজ বারবিকিউ।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pwaach",
@@ -3415,7 +3525,11 @@
    "roshun"
   ],
   "description": "Pwaach — the Yapese national dish of taro and breadfruit with coconut milk and fish or meat.",
-  "description_bn": "পোয়াচ — কচু ও ব্রেডফ্রুট নারকেলের দুধ ও মাছ বা মাংসের সঙ্গে রান্না করা ইয়াপের জাতীয় খাবার।"
+  "description_bn": "পোয়াচ — কচু ও ব্রেডফ্রুট নারকেলের দুধ ও মাছ বা মাংসের সঙ্গে রান্না করা ইয়াপের জাতীয় খাবার।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuna-soup-micronesia",
@@ -3533,7 +3647,11 @@
    "black-pepper"
   ],
   "description": "Tuna soup — chunks of fresh tuna simmered with tomato, onion and coconut milk, a light and warming island soup.",
-  "description_bn": "টুনা স্যুপ — টাটকা টুনা মাছের টুকরো টমেটো, পেঁয়াজ ও নারকেলের দুধে রান্না করা হয়, হালকা ও উষ্ণ দ্বীপের স্যুপ।"
+  "description_bn": "টুনা স্যুপ — টাটকা টুনা মাছের টুকরো টমেটো, পেঁয়াজ ও নারকেলের দুধে রান্না করা হয়, হালকা ও উষ্ণ দ্বীপের স্যুপ।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "taro-pudding-micronesia",
@@ -3643,7 +3761,11 @@
    "pink-salt"
   ],
   "description": "Taro pudding — mashed taro folded with coconut milk and sugar into a soft sweet pudding, served warm or chilled.",
-  "description_bn": "তারো পুডিং — সেদ্ধ তারো নারকেলের দুধ ও চিনি দিয়ে মেখে নরম মিষ্টি পুডিং বানানো হয়, গরম বা ঠান্ডা পরিবেশন করা হয়।"
+  "description_bn": "তারো পুডিং — সেদ্ধ তারো নারকেলের দুধ ও চিনি দিয়ে মেখে নরম মিষ্টি পুডিং বানানো হয়, গরম বা ঠান্ডা পরিবেশন করা হয়।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banana-fritters-micronesia",
@@ -3751,7 +3873,11 @@
    "vanilla-bean"
   ],
   "description": "Banana fritters — ripe banana in a sweet cinnamon batter, fried golden and dusted with sugar, a warm island treat.",
-  "description_bn": "বানানা ফ্রিটার্স — পাকা কলা মিষ্টি দারুচিনির ব্যাটারে ডুবিয়ে সোনালি করে ভাজা হয় ও চিনি ছিটানো হয়, দ্বীপের উষ্ণ মিষ্টি।"
+  "description_bn": "বানানা ফ্রিটার্স — পাকা কলা মিষ্টি দারুচিনির ব্যাটারে ডুবিয়ে সোনালি করে ভাজা হয় ও চিনি ছিটানো হয়, দ্বীপের উষ্ণ মিষ্টি।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "grilled-mahi-mahi-micronesia",
@@ -3862,7 +3988,11 @@
    "piyaj"
   ],
   "description": "Grilled mahi-mahi — fresh mahi-mahi grilled over coals with lemon, garlic and butter, served with rice and salad.",
-  "description_bn": "গ্রিলড মাহি-মাহি — টাটকা মাহি-মাহি মাছ কয়লার আগুনে লেবু, রসুন ও মাখন দিয়ে গ্রিল করা হয়, ভাত ও সালাদের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "গ্রিলড মাহি-মাহি — টাটকা মাহি-মাহি মাছ কয়লার আগুনে লেবু, রসুন ও মাখন দিয়ে গ্রিল করা হয়, ভাত ও সালাদের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "coconut-shrimp-micronesia",
@@ -3971,7 +4101,11 @@
    "black-pepper"
   ],
   "description": "Coconut shrimp — plump shrimp coated in shredded coconut and fried golden and crisp, a favourite island snack.",
-  "description_bn": "কোকোনাট শ্রিম্প — কোরা নারকেলে মোড়ানো চিংড়ি সোনালি ও মুচমুচে করে ভাজা হয়, দ্বীপের প্রিয় নাস্তা।"
+  "description_bn": "কোকোনাট শ্রিম্প — কোরা নারকেলে মোড়ানো চিংড়ি সোনালি ও মুচমুচে করে ভাজা হয়, দ্বীপের প্রিয় নাস্তা।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pohnpeian-sashimi",
@@ -4079,7 +4213,11 @@
    "black-pepper"
   ],
   "description": "Pohnpeian sashimi — slices of fresh-caught tuna dressed with lemon, lime, onion and chilli, eaten straight from the reef.",
-  "description_bn": "পোহনপেইয়ান সাশিমি — সদ্য ধরা টুনা মাছের টুকরো লেবু, লাইম, পেঁয়াজ ও মরিচ দিয়ে পরিবেশন করা হয়, সরাসরি প্রাচীর থেকে খাওয়া হয়।"
+  "description_bn": "পোহনপেইয়ান সাশিমি — সদ্য ধরা টুনা মাছের টুকরো লেবু, লাইম, পেঁয়াজ ও মরিচ দিয়ে পরিবেশন করা হয়, সরাসরি প্রাচীর থেকে খাওয়া হয়।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "uht-mwahm",
@@ -4186,7 +4324,11 @@
    "kacha-morich"
   ],
   "description": "Uht mwahm — ripe breadfruit simmered in coconut cream until soft and fragrant, a comforting Pohnpeian dish.",
-  "description_bn": "উহত মোয়াহম — পাকা ব্রেডফ্রুট নারকেলের ক্রিমে নরম ও সুগন্ধি হওয়া পর্যন্ত রান্না করা হয়, পোহনপেইয়ের আরামদায়ক খাবার।"
+  "description_bn": "উহত মোয়াহম — পাকা ব্রেডফ্রুট নারকেলের ক্রিমে নরম ও সুগন্ধি হওয়া পর্যন্ত রান্না করা হয়, পোহনপেইয়ের আরামদায়ক খাবার।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fafa-micronesia",
@@ -4299,7 +4441,11 @@
    "black-pepper"
   ],
   "description": "Fafa — young taro leaves simmered in coconut milk with onion and chilli until silky, a staple Pohnpeian side dish.",
-  "description_bn": "ফাফা — কচি তারো পাতা নারকেলের দুধে পেঁয়াজ ও মরিচ দিয়ে মসৃণ হওয়া পর্যন্ত রান্না করা হয়, পোহনপেইয়ের প্রধান পাশের খাবার।"
+  "description_bn": "ফাফা — কচি তারো পাতা নারকেলের দুধে পেঁয়াজ ও মরিচ দিয়ে মসৃণ হওয়া পর্যন্ত রান্না করা হয়, পোহনপেইয়ের প্রধান পাশের খাবার।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shrimp-kelaguen",
@@ -4407,7 +4553,11 @@
    "roshun"
   ],
   "description": "Shrimp kelaguen — cooked shrimp cured in lemon juice with grated coconut, onion and chilli, a bright island appetiser.",
-  "description_bn": "শ্রিম্প কেলাগুয়েন — রান্না করা চিংড়ি লেবুর রসে কোরা নারকেল, পেঁয়াজ ও মরিচ দিয়ে মাখানো হয়, দ্বীপের উজ্জ্বল স্টার্টার।"
+  "description_bn": "শ্রিম্প কেলাগুয়েন — রান্না করা চিংড়ি লেবুর রসে কোরা নারকেল, পেঁয়াজ ও মরিচ দিয়ে মাখানো হয়, দ্বীপের উজ্জ্বল স্টার্টার।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beef-kelaguen",
@@ -4518,7 +4668,11 @@
    "black-pepper"
   ],
   "description": "Beef kelaguen — finely chopped grilled beef tossed with lemon juice, grated coconut, onion and chilli, eaten with rice or taro.",
-  "description_bn": "বিফ কেলাগুয়েন — গ্রিল করা গরুর মাংস কুচি করে লেবুর রস, কোরা নারকেল, পেঁয়াজ ও মরিচ দিয়ে মাখানো হয়, ভাত বা তারোর সঙ্গে খাওয়া হয়।"
+  "description_bn": "বিফ কেলাগুয়েন — গ্রিল করা গরুর মাংস কুচি করে লেবুর রস, কোরা নারকেল, পেঁয়াজ ও মরিচ দিয়ে মাখানো হয়, ভাত বা তারোর সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-pumpkin-soup",
@@ -4630,7 +4784,11 @@
    "parsley"
   ],
   "description": "Micronesian pumpkin soup — creamy pumpkin blended with coconut milk, onion and lime, served warm.",
-  "description_bn": "মাইক্রোনেশিয়ান পাম্পকিন স্যুপ — নারকেলের দুধ, পেঁয়াজ ও লেবু দিয়ে মেশানো ক্রিমি কুমড়ার স্যুপ, গরম পরিবেশন করা হয়।"
+  "description_bn": "মাইক্রোনেশিয়ান পাম্পকিন স্যুপ — নারকেলের দুধ, পেঁয়াজ ও লেবু দিয়ে মেশানো ক্রিমি কুমড়ার স্যুপ, গরম পরিবেশন করা হয়।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-mahi-coconut",
@@ -4743,7 +4901,11 @@
    "parsley"
   ],
   "description": "Micronesian mahi-mahi simmered in coconut milk with onion, garlic and lime, a festive fish dish of the islands.",
-  "description_bn": "পেঁয়াজ, রসুন ও লেবু দিয়ে নারকেলের দুধে সেদ্ধ মাইক্রোনেশিয়ান মাহি-মাহি, দ্বীপপুঞ্জের উৎসবের মাছের পদ।"
+  "description_bn": "পেঁয়াজ, রসুন ও লেবু দিয়ে নারকেলের দুধে সেদ্ধ মাইক্রোনেশিয়ান মাহি-মাহি, দ্বীপপুঞ্জের উৎসবের মাছের পদ।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chuukese-chicken-soup",
@@ -4856,7 +5018,11 @@
    "tomato"
   ],
   "description": "Chuukese chicken soup — a clear comforting broth with chicken, carrot and onion, served hot across Chuuk.",
-  "description_bn": "চুকিজ চিকেন স্যুপ — মুরগি, গাজর ও পেঁয়াজ দিয়ে পরিষ্কার আরামদায়ক ঝোল, চুকজুড়ে গরম পরিবেশন করা হয়।"
+  "description_bn": "চুকিজ চিকেন স্যুপ — মুরগি, গাজর ও পেঁয়াজ দিয়ে পরিষ্কার আরামদায়ক ঝোল, চুকজুড়ে গরম পরিবেশন করা হয়।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yapese-coconut-candy",
@@ -4959,7 +5125,11 @@
    "banana"
   ],
   "description": "Yapese coconut candy — grated coconut cooked with palm sugar and lime into chewy golden sweets, a Yap island treat.",
-  "description_bn": "ইয়াপিজ কোকোনাট ক্যান্ডি — খেজুরের গুড় ও লেবু দিয়ে রান্না করা কোরানো নারকেলের চিবিয়ে খাওয়ার সোনালি মিষ্টি, ইয়াপ দ্বীপের পদ।"
+  "description_bn": "ইয়াপিজ কোকোনাট ক্যান্ডি — খেজুরের গুড় ও লেবু দিয়ে রান্না করা কোরানো নারকেলের চিবিয়ে খাওয়ার সোনালি মিষ্টি, ইয়াপ দ্বীপের পদ।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-pandanus-pudding",
@@ -5064,7 +5234,11 @@
    "banana"
   ],
   "description": "Micronesian pandanus pudding — a silky coconut pudding set with fragrant pandanus, chilled and served in slices.",
-  "description_bn": "মাইক্রোনেশিয়ান পানডানাস পুডিং — সুগন্ধি পানডানাস দিয়ে জমাট বাঁধা মসৃণ নারকেলের পুডিং, ঠান্ডা করে টুকরো করে পরিবেশন করা হয়।"
+  "description_bn": "মাইক্রোনেশিয়ান পানডানাস পুডিং — সুগন্ধি পানডানাস দিয়ে জমাট বাঁধা মসৃণ নারকেলের পুডিং, ঠান্ডা করে টুকরো করে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-chicken-coconut",
@@ -5177,7 +5351,11 @@
    "capsicum"
   ],
   "description": "Micronesian chicken simmered in coconut milk with onion, garlic and lime until tender and fragrant.",
-  "description_bn": "পেঁয়াজ, রসুন ও লেবু দিয়ে নারকেলের দুধে নরম ও সুগন্ধি না হওয়া পর্যন্ত সেদ্ধ মাইক্রোনেশিয়ান মুরগি।"
+  "description_bn": "পেঁয়াজ, রসুন ও লেবু দিয়ে নারকেলের দুধে নরম ও সুগন্ধি না হওয়া পর্যন্ত সেদ্ধ মাইক্রোনেশিয়ান মুরগি।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-crab-soup",
@@ -5292,7 +5470,11 @@
    "parsley"
   ],
   "description": "Micronesian crab soup — fresh crab simmered in coconut milk with tomato, onion and lime, rich and comforting.",
-  "description_bn": "মাইক্রোনেশিয়ান ক্র্যাব স্যুপ — টমেটো, পেঁয়াজ ও লেবু দিয়ে নারকেলের দুধে সেদ্ধ তাজা কাঁকড়া, ঘন ও আরামদায়ক।"
+  "description_bn": "মাইক্রোনেশিয়ান ক্র্যাব স্যুপ — টমেটো, পেঁয়াজ ও লেবু দিয়ে নারকেলের দুধে সেদ্ধ তাজা কাঁকড়া, ঘন ও আরামদায়ক।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-grilled-lobster",
@@ -5400,7 +5582,11 @@
    "parsley"
   ],
   "description": "Micronesian grilled lobster — fresh lobster brushed with coconut oil and lime, grilled over open coals.",
-  "description_bn": "মাইক্রোনেশিয়ান গ্রিলড লবস্টার — তাজা লবস্টার নারকেলের তেল ও লেবু মাখিয়ে খোলা কয়লায় ঝলসানো হয়।"
+  "description_bn": "মাইক্রোনেশিয়ান গ্রিলড লবস্টার — তাজা লবস্টার নারকেলের তেল ও লেবু মাখিয়ে খোলা কয়লায় ঝলসানো হয়।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-taro-coconut",
@@ -5513,7 +5699,11 @@
    "parsley"
   ],
   "description": "Micronesian taro simmered in coconut milk with onion, garlic and lime, a staple root dish of the islands.",
-  "description_bn": "মাইক্রোনেশিয়ান টারো ইন কোকোনাট মিল্ক — পেঁয়াজ, রসুন ও লেবু দিয়ে নারকেলের দুধে সেদ্ধ কচু, দ্বীপপুঞ্জের প্রধান কন্দের পদ।"
+  "description_bn": "মাইক্রোনেশিয়ান টারো ইন কোকোনাট মিল্ক — পেঁয়াজ, রসুন ও লেবু দিয়ে নারকেলের দুধে সেদ্ধ কচু, দ্বীপপুঞ্জের প্রধান কন্দের পদ।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesia-micronesian-coconut-rice",
@@ -5624,10 +5814,12 @@
   "optional": [
    "banana"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Micronesian Coconut Rice is a Rice & Biryani dish from Micronesia.",
+  "description_bn": "মাইক্রোনেশিয়া মাইক্রোনেশিয়ান কোকোনাট রাইস রেসিপি — Micronesia এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Micronesia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5734,7 +5926,11 @@
    "capsicum"
   ],
   "description": "Parrotfish fried crisp at Chuuk's lagoon-side stalls, so fresh the flesh still twitches when it hits the oil.",
-  "description_bn": "চুকের লেগুনের ধারের স্টলে মুচমুচে করে ভাজা তোতা মাছ, এত তাজা যে তেলে পড়লেই মাংস নড়ে।"
+  "description_bn": "চুকের লেগুনের ধারের স্টলে মুচমুচে করে ভাজা তোতা মাছ, এত তাজা যে তেলে পড়লেই মাংস নড়ে।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ul-hka-micronesia",
@@ -5829,7 +6025,11 @@
   ],
   "optional": [],
   "description": "Hand-pounded taro whipped into a sticky paste and served warm in a half-coconut shell with fresh coconut cream poured over.",
-  "description_bn": "হাতে পেটা কচুর আঠালো ভর্তা, আধা নারকেলের খোলে গরম পরিবেশিত, ওপরে তাজা নারকেলের ক্রিম ঢেলে।"
+  "description_bn": "হাতে পেটা কচুর আঠালো ভর্তা, আধা নারকেলের খোলে গরম পরিবেশিত, ওপরে তাজা নারকেলের ক্রিম ঢেলে।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "grilled-octopus-micronesia",
@@ -5935,7 +6135,11 @@
    "capsicum"
   ],
   "description": "Fresh octopus grilled at Weno market in Chuuk, a lagoon-side favourite.",
-  "description_bn": "চুকের ওয়েনো বাজারে গ্রিল করা তাজা অক্টোপাস, লেগুনের ধারের প্রিয় পদ।"
+  "description_bn": "চুকের ওয়েনো বাজারে গ্রিল করা তাজা অক্টোপাস, লেগুনের ধারের প্রিয় পদ।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "parrotfish-coconut-micronesia",
@@ -6043,7 +6247,11 @@
    "coconut-milk"
   ],
   "description": "Whole parrotfish stuffed with wild ginger and sea salt, wrapped in young coconut fronds and buried over hot volcanic stones.",
-  "description_bn": "বুনো আদা ও সামুদ্রিক লবণের পুর ভরা আস্ত তোতা মাছ, কচি নারকেল পাতায় মুড়ে গরম আগ্নেয় পাথরের ওপর চাপা দিয়ে রান্না।"
+  "description_bn": "বুনো আদা ও সামুদ্রিক লবণের পুর ভরা আস্ত তোতা মাছ, কচি নারকেল পাতায় মুড়ে গরম আগ্নেয় পাথরের ওপর চাপা দিয়ে রান্না।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fahfah-erah",
@@ -6141,7 +6349,11 @@
   ],
   "optional": [],
   "description": "The signature dish of Kosrae — taro, banana and coconut cooked together into a sweet, comforting mash.",
-  "description_bn": "কোসরায়ের স্বাক্ষর পদ — কচু, কলা ও নারকেল একসঙ্গে রান্না মিষ্টি নরম ভর্তা।"
+  "description_bn": "কোসরায়ের স্বাক্ষর পদ — কচু, কলা ও নারকেল একসঙ্গে রান্না মিষ্টি নরম ভর্তা।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ma-micronesia",
@@ -6236,7 +6448,11 @@
   ],
   "optional": [],
   "description": "Pohnpei's preserved breadfruit paste, fermented in pits for years and eaten in lean seasons and at celebrations.",
-  "description_bn": "পোনপেইয়ের সংরক্ষিত ব্রেডফ্রুটের পেস্ট, গর্তে গাঁজিয়ে বছরের পর বছর রাখা, অভাবের মৌসুমে ও উৎসবে খাওয়া হয়।"
+  "description_bn": "পোনপেইয়ের সংরক্ষিত ব্রেডফ্রুটের পেস্ট, গর্তে গাঁজিয়ে বছরের পর বছর রাখা, অভাবের মৌসুমে ও উৎসবে খাওয়া হয়।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lap-lap-micronesia",
@@ -6340,7 +6556,11 @@
    "banana"
   ],
   "description": "Grated taro or yam wrapped in banana leaves and cooked underground, served at feast days across the Micronesian islands.",
-  "description_bn": "কোরা কচু বা কচু কলা পাতায় মুড়ে মাটির নিচে রান্না, মাইক্রোনেশিয়ার দ্বীপগুলোর উৎসবের দিনে পরিবেশিত।"
+  "description_bn": "কোরা কচু বা কচু কলা পাতায় মুড়ে মাটির নিচে রান্না, মাইক্রোনেশিয়ার দ্বীপগুলোর উৎসবের দিনে পরিবেশিত।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mahi-ceviche-kosrae",
@@ -6446,7 +6666,11 @@
    "dhonepata"
   ],
   "description": "Fresh mahi-mahi cured in lime and coconut milk, the reef catch put front and centre on Kosrae.",
-  "description_bn": "লেবু ও নারকেল দুধে মাখানো তাজা মাহি-মাহি, কোসরায়ের প্রাচীরের মাছের প্রধান পদ।"
+  "description_bn": "লেবু ও নারকেল দুধে মাখানো তাজা মাহি-মাহি, কোসরায়ের প্রাচীরের মাছের প্রধান পদ।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "grilled-tuna-micronesia",
@@ -6558,7 +6782,11 @@
    "piyaj"
   ],
   "description": "Fresh yellowfin tuna grilled over an open fire, the everyday catch of Pohnpei and Chuuk.",
-  "description_bn": "খোলা আগুনে গ্রিল করা তাজা ইয়েলোফিন টুনা, পোনপেই ও চুকের প্রতিদিনের মাছ।"
+  "description_bn": "খোলা আগুনে গ্রিল করা তাজা ইয়েলোফিন টুনা, পোনপেই ও চুকের প্রতিদিনের মাছ।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "taro-fritters-yap",
@@ -6663,7 +6891,11 @@
    "vanilla-bean"
   ],
   "description": "Yap's signature dish — grated taro with coconut and sugar, fried golden.",
-  "description_bn": "ইয়াপের স্বাক্ষর পদ — কোরা কচু, নারকেল ও চিনি সোনালি করে ভাজা।"
+  "description_bn": "ইয়াপের স্বাক্ষর পদ — কোরা কচু, নারকেল ও চিনি সোনালি করে ভাজা।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "coconut-crab-micronesia",
@@ -6771,7 +7003,11 @@
    "ada"
   ],
   "description": "The world's largest land crab, a delicacy across the Federated States of Micronesia, its meat sweet from a coconut diet.",
-  "description_bn": "বিশ্বের সবচেয়ে বড় স্থল কাঁকড়া, মাইক্রোনেশিয়ার ফেডারেটেড স্টেটসের সুস্বাদু পদ, নারকেলের খাদ্যে মাংস মিষ্টি।"
+  "description_bn": "বিশ্বের সবচেয়ে বড় স্থল কাঁকড়া, মাইক্রোনেশিয়ার ফেডারেটেড স্টেটসের সুস্বাদু পদ, নারকেলের খাদ্যে মাংস মিষ্টি।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fish-kelaguen-micronesia",
@@ -6881,7 +7117,11 @@
    "dhonepata"
   ],
   "description": "Fresh fish cured in lemon juice and mixed with grated coconut, onion and chilli — the Micronesian kelaguen.",
-  "description_bn": "লেবুর রসে মাখানো তাজা মাছ, কোরা নারকেল, পেঁয়াজ ও মরিচের সঙ্গে — মাইক্রোনেশিয়ার কেলাগুয়েন।"
+  "description_bn": "লেবুর রসে মাখানো তাজা মাছ, কোরা নারকেল, পেঁয়াজ ও মরিচের সঙ্গে — মাইক্রোনেশিয়ার কেলাগুয়েন।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-micronesia",
@@ -6986,7 +7226,11 @@
    "lime"
   ],
   "description": "Marinated chicken baked with chunks of pineapple, grated coconut and onions.",
-  "description_bn": "মেরিনেট করা মুরগি আনারসের টুকরো, কোরানো নারকেল ও পেঁয়াজ দিয়ে বেক করা হয়।"
+  "description_bn": "মেরিনেট করা মুরগি আনারসের টুকরো, কোরানো নারকেল ও পেঁয়াজ দিয়ে বেক করা হয়।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pihlohlo-mwehng",
@@ -7091,7 +7335,11 @@
    "desiccated-coconut"
   ],
   "description": "Boiled and ground taro formed into pieces and coated in caramelised coconut sap syrup, a speciality of Mwoakilloa.",
-  "description_bn": "সিদ্ধ ও পেষা কচু টুকরো করে ক্যারামেল করা নারকেলের রসের সিরাপে মোড়ানো হয়, মোয়াকিলোয়ার বিশেষ খাবার।"
+  "description_bn": "সিদ্ধ ও পেষা কচু টুকরো করে ক্যারামেল করা নারকেলের রসের সিরাপে মোড়ানো হয়, মোয়াকিলোয়ার বিশেষ খাবার।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "uter-micronesia",
@@ -7191,7 +7439,11 @@
    "tender-coconut"
   ],
   "description": "Boiled taro mashed with grated coconut and rolled into balls, eaten across Micronesia.",
-  "description_bn": "সিদ্ধ কচু কোরানো নারকেলে মিশিয়ে বল বানানো হয়, মাইক্রোনেশিয়াজুড়ে খাওয়া হয়।"
+  "description_bn": "সিদ্ধ কচু কোরানো নারকেলে মিশিয়ে বল বানানো হয়, মাইক্রোনেশিয়াজুড়ে খাওয়া হয়।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ap-kosrae",
@@ -7291,7 +7543,11 @@
    "tender-coconut"
   ],
   "description": "Ground unripe banana sweetened with sugar, wrapped in hibiscus leaf and boiled, a Kosraean dish.",
-  "description_bn": "পেষা কাঁচা কলা চিনি দিয়ে মিষ্টি করে জবা পাতায় মুড়ে সিদ্ধ করা হয়, কোসরায়ের খাবার।"
+  "description_bn": "পেষা কাঁচা কলা চিনি দিয়ে মিষ্টি করে জবা পাতায় মুড়ে সিদ্ধ করা হয়, কোসরায়ের খাবার।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "uht-pirain",
@@ -7394,7 +7650,11 @@
    "lime"
   ],
   "description": "Fried slices of unripe banana, crisp like fries when hot.",
-  "description_bn": "কাঁচা কলার ভাজা টুকরো, গরম অবস্থায় ফ্রেঞ্চ ফ্রাইয়ের মতো মুচমুচে।"
+  "description_bn": "কাঁচা কলার ভাজা টুকরো, গরম অবস্থায় ফ্রেঞ্চ ফ্রাইয়ের মতো মুচমুচে।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kehp-neir",
@@ -7500,7 +7760,11 @@
    "desiccated-coconut"
   ],
   "description": "Golden yam fritters from Pohnpei, best eaten hot from the pan.",
-  "description_bn": "পোনপেইয়ের সোনালি ইয়ামের বড়া, কড়াই থেকে গরম গরম খেতে সবচেয়ে ভালো।"
+  "description_bn": "পোনপেইয়ের সোনালি ইয়ামের বড়া, কড়াই থেকে গরম গরম খেতে সবচেয়ে ভালো।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sup-usr",
@@ -7611,7 +7875,11 @@
    "kacha-morich"
   ],
   "description": "A Kosraean fish stew made with ground banana, reef fish and coconut milk, served on Sundays and at funerals.",
-  "description_bn": "কোসরায়ের মাছের ঝোল, পেষা কলা, রিফের মাছ ও নারকেলের দুধে রান্না, রবিবার ও অন্ত্যেষ্টিক্রিয়ায় পরিবেশন করা হয়।"
+  "description_bn": "কোসরায়ের মাছের ঝোল, পেষা কলা, রিফের মাছ ও নারকেলের দুধে রান্না, রবিবার ও অন্ত্যেষ্টিক্রিয়ায় পরিবেশন করা হয়।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kon-chuuk",
@@ -7714,7 +7982,11 @@
    "banana"
   ],
   "description": "Breadfruit pounded hot until creamy smooth, a ceremonial dish of Chuuk presented to chiefs.",
-  "description_bn": "ব্রেডফ্রুট গরম অবস্থায় ছেঁচে মসৃণ করা হয়, চুকের অনুষ্ঠানের খাবার যা প্রধানদের সামনে পরিবেশন করা হয়।"
+  "description_bn": "ব্রেডফ্রুট গরম অবস্থায় ছেঁচে মসৃণ করা হয়, চুকের অনুষ্ঠানের খাবার যা প্রধানদের সামনে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "koahpnoair-koakihr",
@@ -7817,7 +8089,11 @@
    "tender-coconut"
   ],
   "description": "Boiled yam, part mashed and part left in chunks, simmered in coconut milk.",
-  "description_bn": "সিদ্ধ ইয়াম আংশিক ম্যাশ করে আংশিক টুকরো রেখে নারকেলের দুধে রান্না করা হয়।"
+  "description_bn": "সিদ্ধ ইয়াম আংশিক ম্যাশ করে আংশিক টুকরো রেখে নারকেলের দুধে রান্না করা হয়।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "uht-sukusuk",
@@ -7919,7 +8195,11 @@
    "tender-coconut"
   ],
   "description": "Boiled bananas pounded hot and smothered in coconut milk, a favourite across Pohnpei.",
-  "description_bn": "সিদ্ধ কলা গরম অবস্থায় ছেঁচে নারকেলের দুধে ডুবিয়ে পরিবেশন করা হয়, পোনপেইজুড়ে প্রিয় খাবার।"
+  "description_bn": "সিদ্ধ কলা গরম অবস্থায় ছেঁচে নারকেলের দুধে ডুবিয়ে পরিবেশন করা হয়, পোনপেইজুড়ে প্রিয় খাবার।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mahi-umw",
@@ -8019,7 +8299,11 @@
    "tender-coconut"
   ],
   "description": "Breadfruit halves cooked over hot stones and coconut husks in the earth oven, one of the oldest foods of Pohnpei.",
-  "description_bn": "মাটির চুলায় গরম পাথর ও নারকেলের খোসার ওপর কাঁঠালের মতো ব্রেডফ্রুট রান্না করা হয়, পোনপেইয়ের প্রাচীনতম খাবারগুলোর একটি।"
+  "description_bn": "মাটির চুলায় গরম পাথর ও নারকেলের খোসার ওপর কাঁঠালের মতো ব্রেডফ্রুট রান্না করা হয়, পোনপেইয়ের প্রাচীনতম খাবারগুলোর একটি।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tinaktak",
@@ -8130,7 +8414,11 @@
    "black-pepper"
   ],
   "description": "Chamorro ground beef simmered in coconut milk with tomato and lemon.",
-  "description_bn": "চামোরো কিমা গরুর মাংস নারকেল দুধে, টমেটো ও লেবু দিয়ে সিদ্ধ করা হয়।"
+  "description_bn": "চামোরো কিমা গরুর মাংস নারকেল দুধে, টমেটো ও লেবু দিয়ে সিদ্ধ করা হয়।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-kelaguen",
@@ -8235,7 +8523,11 @@
    "chives"
   ],
   "description": "Micronesian kelaguen — grilled chicken tossed with lemon, grated coconut, onion and chilli; halal chicken version.",
-  "description_bn": "মাইক্রোনেশিয়ার কেলাগুয়েন — গ্রিলড মুরগি লেবু, কোরানো নারকেল, পেঁয়াজ ও মরিচ দিয়ে; হালাল মুরগির সংস্করণ।"
+  "description_bn": "মাইক্রোনেশিয়ার কেলাগুয়েন — গ্রিলড মুরগি লেবু, কোরানো নারকেল, পেঁয়াজ ও মরিচ দিয়ে; হালাল মুরগির সংস্করণ।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-chicken-curry",
@@ -8345,7 +8637,11 @@
    "dhonepata"
   ],
   "description": "Micronesian Chicken Curry — Micronesian chicken curry in coconut milk with turmeric.",
-  "description_bn": "মাইক্রোনেশিয়ার মুরগির তরকারি — নারকেলের দুধে হলুদ দিয়ে রান্না করা মাইক্রোনেশিয়ার মুরগি।"
+  "description_bn": "মাইক্রোনেশিয়ার মুরগির তরকারি — নারকেলের দুধে হলুদ দিয়ে রান্না করা মাইক্রোনেশিয়ার মুরগি।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-taro-coconut-stew",
@@ -8465,10 +8761,12 @@
    "lobon-chikon",
    "lime"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Micronesian Taro Coconut Stew is a Vegetarian dish from Micronesia.",
+  "description_bn": "মাইক্রোনেশিয়ান তারো কোকোনাট স্টু রেসিপি — Micronesia এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Micronesia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8582,10 +8880,12 @@
   "optional": [
    "lime-zest"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Micronesian Coconut Candy is a Desserts & Sweets dish from Micronesia.",
+  "description_bn": "মাইক্রোনেশিয়ান নারকেল ক্যান্ডি রেসিপি — Micronesia এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Micronesia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8704,7 +9004,11 @@
    "capsicum"
   ],
   "description": "Micronesian Coconut Fish — mahi-mahi simmered in coconut milk with onion and lemon.",
-  "description_bn": "মাইক্রোনেশিয়ান কোকোনাট ফিশ — পেঁয়াজ ও লেবু দিয়ে নারকেলের দুধে রান্না করা মাহি-মাহি মাছ।"
+  "description_bn": "মাইক্রোনেশিয়ান কোকোনাট ফিশ — পেঁয়াজ ও লেবু দিয়ে নারকেলের দুধে রান্না করা মাহি-মাহি মাছ।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-bbq-chicken",
@@ -8824,10 +9128,12 @@
    "vegetable-oil",
    "peyaj-pata"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Micronesian BBQ Chicken is a BBQ & Grill dish from Micronesia.",
+  "description_bn": "মাইক্রোনেশিয়ান বারবিকিউ চিকেন রেসিপি — Micronesia এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Micronesia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8945,10 +9251,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Micronesian Chicken Noodle Soup is a Noodles & Pasta dish from Micronesia.",
+  "description_bn": "মাইক্রোনেশিয়ান চিকেন নুডল স্যুপ রেসিপি — Micronesia এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Micronesia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9060,7 +9368,11 @@
    "parsley"
   ],
   "description": "Micronesian Breadfruit Soup — breadfruit simmered in coconut milk with ginger and onion.",
-  "description_bn": "মাইক্রোনেশিয়ান ব্রেডফ্রুট স্যুপ — আদা ও পেঁয়াজ দিয়ে নারকেলের দুধে রান্না করা ব্রেডফ্রুটের স্যুপ।"
+  "description_bn": "মাইক্রোনেশিয়ান ব্রেডফ্রুট স্যুপ — আদা ও পেঁয়াজ দিয়ে নারকেলের দুধে রান্না করা ব্রেডফ্রুটের স্যুপ।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-grilled-chicken",
@@ -9180,10 +9492,12 @@
    "lime",
    "bashmoti"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Micronesian Grilled Chicken is a Meat & Chicken dish from Micronesia.",
+  "description_bn": "মাইক্রোনেশিয়ান গ্রিলড চিকেন রেসিপি — Micronesia এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Micronesia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9302,10 +9616,12 @@
    "black-pepper",
    "lime-wedges"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Micronesian Grilled Reef Fish is a Fish & Seafood dish from Micronesia.",
+  "description_bn": "মাইক্রোনেশিয়ান গ্রিলড রিফ ফিশ রেসিপি — Micronesia এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Micronesia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9424,10 +9740,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Micronesian Chop Suey is a Noodles & Pasta dish from Micronesia.",
+  "description_bn": "মাইক্রোনেশিয়ান চপ সুই রেসিপি — Micronesia এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Micronesia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9539,10 +9857,12 @@
   "optional": [
    "ada"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Micronesian Roast Breadfruit with Coconut Cream is a Vegetarian dish from Micronesia.",
+  "description_bn": "মাইক্রোনেশিয়ার ভাজা ব্রেডফ্রুট নারকেল দুধ রেসিপি — Micronesia এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Micronesia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9647,10 +9967,12 @@
    "coconut-flesh"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Micronesian Coconut Cooler is a Drinks dish from Micronesia.",
+  "description_bn": "মাইক্রোনেশিয়ান নারকেল কুলার রেসিপি — Micronesia এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Micronesia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9764,7 +10086,11 @@
    "banana"
   ],
   "description": "Micronesian coconut rice — jasmine rice cooked in coconut milk with a hint of lime, served with grilled fish.",
-  "description_bn": "মাইক্রোনেশিয়ান কোকোনাট রাইস — লেবুর হালকা সুগন্ধে নারকেলের দুধে রান্না করা জুঁই চাল, গ্রিল করা মাছের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "মাইক্রোনেশিয়ান কোকোনাট রাইস — লেবুর হালকা সুগন্ধে নারকেলের দুধে রান্না করা জুঁই চাল, গ্রিল করা মাছের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Micronesia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "micronesian-grilled-reef-fish",
@@ -9878,10 +10204,12 @@
    "peyaj-pata",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Micronesian Grilled Reef Fish is a Fish & Seafood dish from Micronesia.",
+  "description_bn": "মাইক্রোনেশিয়ান গ্রিলড রিফ ফিশ রেসিপি — Micronesia এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Micronesia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9996,10 +10324,12 @@
    "dim",
    "vanilla-powder"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Micronesian Coconut Bread is a Bread & Roti dish from Micronesia.",
+  "description_bn": "মাইক্রোনেশিয়ান নারকেল রুটি রেসিপি — Micronesia এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Micronesia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10081,7 +10411,7 @@
    "fat": 44,
    "fiber_g": 16.6,
    "sugar_g": 84.5,
-   "sodium_mg": 10565,
+   "sodium_mg": 685,
    "saturated_fat_g": 6.7,
    "vitamin_a_mcg": 137.5,
    "vitamin_c_mg": 35.7,
@@ -10098,7 +10428,7 @@
    "magnesium_mg": 175.3,
    "zinc_mg": 3.2
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "ripe-bananas",
@@ -10114,10 +10444,12 @@
    "vanilla-powder",
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Micronesian Banana Fritters is a Snacks & Street Food dish from Micronesia.",
+  "description_bn": "মাইক্রোনেশিয়ান ব্যানানা ফ্রিটার্স রেসিপি — Micronesia এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Micronesia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10225,10 +10557,12 @@
   "optional": [
    "desiccated-coconut"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Micronesian Breadfruit Flatbread is a Bread & Roti dish from Micronesia.",
+  "description_bn": "মাইক্রোনেশিয়ান ব্রেডফ্রুট ফ্ল্যাটব্রেড রেসিপি — Micronesia এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Micronesia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10333,10 +10667,12 @@
    "lime-juice"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Yapese Kelep is a Salad & Sides dish from Micronesia.",
+  "description_bn": "ইয়াপের কেলেপ রেসিপি — Micronesia এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Micronesia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10444,10 +10780,12 @@
    "soy-sauce-light"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Micronesian Chicken Kelaguen is a BBQ & Grill dish from Micronesia.",
+  "description_bn": "মাইক্রোনেশিয়ান চিকেন কেলাগুয়েন রেসিপি — Micronesia এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Micronesia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10559,10 +10897,12 @@
   "optional": [
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Micronesian Fish in Coconut Milk is a Fish & Seafood dish from Micronesia.",
+  "description_bn": "মাইক্রোনেশিয়া মাছ নারকেলের দুধ রেসিপি — Micronesia এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Micronesia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10680,10 +11020,12 @@
    "cooking-oil",
    "peyaj-pata"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Micronesian Tinaktak is a Meat & Chicken dish from Micronesia.",
+  "description_bn": "মাইক্রোনেশিয়ান টিনাকটাক রেসিপি — Micronesia এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Micronesia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10744,7 +11086,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 766.8,
    "protein": 54.6,
@@ -10787,7 +11129,10 @@
   "description": "Tuna Kelaguen — fresh tuna mixed with lemon, coconut and onion.",
   "description_bn": "টুনা কেলাগুয়েন — লেবু, নারকেল ও পেঁয়াজ দিয়ে মাখা তাজা টুনা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "crab-kelaguen",
@@ -10847,7 +11192,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 652.8,
    "protein": 44.2,
@@ -10890,7 +11235,10 @@
   "description": "Crab Kelaguen — fresh crab mixed with lemon, coconut and onion.",
   "description_bn": "ক্র্যাব কেলাগুয়েন — লেবু, নারকেল ও পেঁয়াজ দিয়ে মাখা তাজা কাঁকড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-ceviche",
@@ -10948,7 +11296,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 420.8,
    "protein": 51.8,
@@ -10990,7 +11338,10 @@
   "description": "Micronesian Ceviche — fresh tuna cured in lime with tomato and onion.",
   "description_bn": "মাইক্রোনেশিয়ান সেভিচে — টমেটো ও পেঁয়াজ দিয়ে লেবুর রসে মাখা তাজা টুনা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-fish-stew",
@@ -11050,7 +11401,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 613.2,
    "protein": 59.1,
@@ -11093,7 +11444,10 @@
   "description": "Micronesian Fish Stew — fish stewed in coconut milk with tomato and lime.",
   "description_bn": "মাইক্রোনেশিয়ান মাছের স্টু — টমেটো ও লেবু দিয়ে নারকেলের দুধে রান্না করা মাছের তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-chicken-rice",
@@ -11153,7 +11507,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1410.2,
    "protein": 83.0,
@@ -11196,7 +11550,10 @@
   "description": "Micronesian Chicken and Rice — chicken and rice cooked in coconut milk.",
   "description_bn": "মাইক্রোনেশিয়ান মুরগি ও ভাত — নারকেলের দুধে রান্না করা মুরগি ও ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-beef-stew",
@@ -11256,7 +11613,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 855.2,
    "protein": 59.1,
@@ -11299,7 +11656,10 @@
   "description": "Micronesian Beef Stew — beef stewed with tomato, pepper and coconut milk.",
   "description_bn": "মাইক্রোনেশিয়ান গরুর স্টু — টমেটো, ক্যাপসিকাম ও নারকেলের দুধে রান্না করা গরুর মাংসের তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-shrimp-rice",
@@ -11337,10 +11697,10 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Long-Grain White Rice, Shrimp (Prawns), Onion, Tomato and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Long-Grain White Rice, Shrimp, Onion, Tomato and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Long-Grain White Rice, Shrimp (Prawns), Tomato, Lime and Coconut Milk and stir to mix everything together.",
+   "Add Long-Grain White Rice, Shrimp, Tomato, Lime and Coconut Milk and stir to mix everything together.",
    "Cover, lower the heat, and cook until the rice is tender.",
    "Stir in Capsicum and Black Pepper near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves and squeeze over Lime just before serving.",
@@ -11359,7 +11719,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1197.8,
    "protein": 50.8,
@@ -11402,7 +11762,10 @@
   "description": "Micronesian Shrimp and Rice — shrimp and rice cooked in coconut milk.",
   "description_bn": "মাইক্রোনেশিয়ান চিংড়ি ও ভাত — নারকেলের দুধে রান্না করা চিংড়ি ও ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-crab-curry",
@@ -11462,7 +11825,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 534.9,
    "protein": 43.4,
@@ -11505,7 +11868,10 @@
   "description": "Micronesian Crab Curry — crab curry with tomato, ginger and coconut milk.",
   "description_bn": "মাইক্রোনেশিয়ান কাঁকড়ার তরকারি — টমেটো, আদা ও নারকেলের দুধ দিয়ে রান্না করা কাঁকড়ার তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-grilled-shrimp",
@@ -11541,10 +11907,10 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns) and Lemon — cut them into even pieces so they cook at the same speed.",
-   "Rub Shrimp (Prawns) and Lemon all over with Garlic, Black Pepper and Coriander Leaves.",
+   "Wash and prepare Shrimp and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Rub Shrimp and Lemon all over with Garlic, Black Pepper and Coriander Leaves.",
    "Brush the grill pan with Olive Oil and heat it over medium-high heat.",
-   "Grill Shrimp (Prawns) and Lemon until cooked through and lightly charred at the edges, turning once.",
+   "Grill Shrimp and Lemon until cooked through and lightly charred at the edges, turning once.",
    "Serve with Capsicum and Tomato on the side.",
    "Sprinkle over Coriander Leaves and squeeze over Lemon just before serving.",
    "Serve hot."
@@ -11561,7 +11927,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 389.0,
    "protein": 34.0,
@@ -11603,7 +11969,10 @@
   "description": "Micronesian Grilled Shrimp — shrimp grilled with lemon, garlic and herbs.",
   "description_bn": "মাইক্রোনেশিয়ান গ্রিলড চিংড়ি — লেবু, রসুন ও ভেষজ দিয়ে গ্রিল করা চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-tuna-salad",
@@ -11661,7 +12030,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 597.6,
    "protein": 51.8,
@@ -11704,7 +12073,10 @@
   "description": "Micronesian Tuna Salad — fresh tuna salad with tomato, lime and herbs.",
   "description_bn": "মাইক্রোনেশিয়ান টুনা সালাদ — টমেটো, লেবু ও ভেষজ দিয়ে তৈরি তাজা টুনা মাছের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-fish-rice",
@@ -11764,7 +12136,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1184.5,
    "protein": 47.6,
@@ -11807,7 +12179,10 @@
   "description": "Fish cooked with coconut rice, onion and tomato.",
   "description_bn": "নারকেল ভাত, পেঁয়াজ ও টমেটো দিয়ে রান্না করা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-tuna-rice",
@@ -11867,7 +12242,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1349.5,
    "protein": 67.4,
@@ -11910,7 +12285,10 @@
   "description": "Fresh tuna with coconut rice, onion and tomato.",
   "description_bn": "নারকেল ভাত, পেঁয়াজ ও টমেটো দিয়ে তাজা টুনা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-octopus-curry",
@@ -11970,7 +12348,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 546.5,
    "protein": 37.5,
@@ -12013,7 +12391,10 @@
   "description": "Tender octopus in a rich coconut milk curry with tomato.",
   "description_bn": "টমেটো দিয়ে ঘন নারকেল দুধের কারিতে নরম অক্টোপাস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-squid-curry",
@@ -12073,7 +12454,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 566.5,
    "protein": 38.9,
@@ -12116,7 +12497,10 @@
   "description": "Squid simmered in coconut milk curry with tomato.",
   "description_bn": "নারকেল দুধের কারিতে টমেটো দিয়ে রান্না করা স্কুইড।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-grilled-crab",
@@ -12174,7 +12558,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 476.8,
    "protein": 41.2,
@@ -12217,7 +12601,10 @@
   "description": "Char-grilled crab with lemon, garlic and hot pepper.",
   "description_bn": "লেবু, রসুন ও ঝাল মরিচ দিয়ে কয়লায় গ্রিল করা কাঁকড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-fried-chicken",
@@ -12255,17 +12642,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Moida (Refined Flour) and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat a pan over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Paprika and stir until fragrant.",
-   "Add Chicken, Moida (Refined Flour) and Egg in a single layer and fry until golden on one side.",
+   "Add Chicken, Refined Flour and Egg in a single layer and fry until golden on one side.",
    "Turn them over and fry the other side until golden and cooked through.",
    "Stir in Capsicum, Onion and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, ময়দা ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "কড়াই মাঝারি আঁচে গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও পাপরিকা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, ময়দা ও ডিম এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
@@ -12277,7 +12664,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1320.6,
    "protein": 99.9,
@@ -12320,7 +12707,10 @@
   "description": "Crisp fried chicken coated in seasoned flour.",
   "description_bn": "মসলাদার ময়দায় মাখিয়ে মচমচে ভাজা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-octopus-soup",
@@ -12380,7 +12770,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 331.0,
    "protein": 35.7,
@@ -12423,7 +12813,10 @@
   "description": "Fragrant octopus soup with tomato, onion and lemon.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে সুগন্ধি অক্টোপাসের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-cucumber-salad",
@@ -12479,7 +12872,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 317.4,
    "protein": 5.8,
@@ -12522,7 +12915,10 @@
   "description": "Cool cucumber and tomato salad with lemon dressing.",
   "description_bn": "লেবুর ড্রেসিংয়ে ঠান্ডা শসা ও টমেটোর সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-coconut-cake",
@@ -12560,9 +12956,9 @@
    "লেবু"
   ],
   "steps_en": [
-   "Measure out Coconut, Moida (Refined Flour), Sugar and Egg so everything is ready before you start.",
+   "Measure out Coconut, Refined Flour, Sugar and Egg so everything is ready before you start.",
    "Melt Butter and Coconut Milk and mix into the bowl.",
-   "Mix Coconut, Moida (Refined Flour), Sugar, Egg and Coconut Milk together in a large bowl until well combined.",
+   "Mix Coconut, Refined Flour, Sugar, Egg and Coconut Milk together in a large bowl until well combined.",
    "Fold in Vanilla Bean, Cinnamon and Lemon.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -12580,7 +12976,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1647.1,
    "protein": 40.0,
@@ -12623,7 +13019,10 @@
   "description": "Moist coconut cake with coconut milk, baked golden.",
   "description_bn": "নারকেল দুধে নরম নারকেলের কেক, সোনালি বেক করা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-taro-cake",
@@ -12681,7 +13080,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1087.1,
    "protein": 21.6,
@@ -12724,7 +13123,10 @@
   "description": "Soft taro cake with coconut milk, baked golden.",
   "description_bn": "নারকেল দুধে নরম তারোর কেক, সোনালি বেক করা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-beef-curry",
@@ -12786,7 +13188,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 850.9,
    "protein": 58.4,
@@ -12830,7 +13232,10 @@
   "description": "Beef curry in coconut milk with ginger, turmeric and tomato.",
   "description_bn": "আদা, হলুদ ও টমেটো দিয়ে নারকেল দুধে রান্না করা গরুর মাংসের তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-lobster-curry",
@@ -12892,7 +13297,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 530.9,
    "protein": 44.2,
@@ -12936,7 +13341,10 @@
   "description": "Lobster curry in coconut milk with ginger, turmeric and tomato.",
   "description_bn": "আদা, হলুদ ও টমেটো দিয়ে নারকেল দুধে রান্না করা গলদা চিংড়ির তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-chicken-stew",
@@ -12998,7 +13406,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 819.0,
    "protein": 69.6,
@@ -13042,7 +13450,10 @@
   "description": "Chicken stewed with breadfruit, tomato and coconut milk.",
   "description_bn": "টমেটো ও নারকেল দুধ দিয়ে ব্রেডফ্রুটের সঙ্গে সিদ্ধ করা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-shrimp-stew",
@@ -13082,10 +13493,10 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Tomato, Onion and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Tomato, Onion and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Shrimp (Prawns), Tomato, Lime and Coconut Milk and stir to mix everything together.",
+   "Add Shrimp, Tomato, Lime and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and the stew has thickened a little.",
    "Stir in Parsley and Capsicum near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
@@ -13104,7 +13515,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 492.0,
    "protein": 37.5,
@@ -13148,7 +13559,10 @@
   "description": "Shrimp stewed with tomato, ginger and coconut milk, with lime.",
   "description_bn": "টমেটো, আদা ও নারকেল দুধ দিয়ে সিদ্ধ করা চিংড়ি, লেবু মেশানো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-beef-soup",
@@ -13188,7 +13602,7 @@
    "সেলারি"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Potato, Carrot, Onion, Tomato and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Potato, Carrot, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Beef, Potato, Carrot, Tomato and Water and stir to mix everything together.",
@@ -13198,7 +13612,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, আলু, গাজর, পেঁয়াজ, টমেটো ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, আলু, গাজর, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর মাংস, আলু, গাজর, টমেটো ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13210,7 +13624,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 752.0,
    "protein": 59.7,
@@ -13254,7 +13668,10 @@
   "description": "Beef soup with potato, carrot and tomato, slow cooked in water.",
   "description_bn": "আলু, গাজর ও টমেটো দিয়ে ধীরে রান্না করা গরুর মাংসের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-tomato-soup",
@@ -13294,7 +13711,7 @@
    "চিনি"
   ],
   "steps_en": [
-   "Wash and prepare Tomato, Onion, Carrot and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato, Onion and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Basil and Black Pepper and stir until fragrant.",
    "Add Tomato, Carrot, Water and Cream and stir to mix everything together.",
@@ -13304,7 +13721,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "টমেটো, পেঁয়াজ, গাজর ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো, পেঁয়াজ ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর বেসিল ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "টমেটো, গাজর, পানি ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13316,7 +13733,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 335.9,
    "protein": 5.9,
@@ -13360,7 +13777,10 @@
   "description": "Ripe tomato soup with basil, onion and carrot, finished with cream.",
   "description_bn": "তুলসী, পেঁয়াজ ও গাজর দিয়ে তৈরি পাকা টমেটোর স্যুপ, ক্রিম দিয়ে শেষ করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-roast-chicken",
@@ -13420,7 +13840,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 638.0,
    "protein": 66.0,
@@ -13464,7 +13884,10 @@
   "description": "Whole chicken roasted with lemon, garlic, thyme and vegetables.",
   "description_bn": "লেবু, রসুন, থাইম ও সবজি দিয়ে ভাজা আস্ত মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-fried-fish",
@@ -13502,17 +13925,17 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Tilapia Fish, Moida (Refined Flour) and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tilapia Fish and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Sunflower Oil in a pan over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Paprika and stir until fragrant.",
-   "Add Tilapia Fish, Moida (Refined Flour) and Lemon in a single layer and fry until golden on one side.",
+   "Add Tilapia Fish, Refined Flour and Lemon in a single layer and fry until golden on one side.",
    "Turn them over and fry the other side until golden and cooked through.",
    "Stir in Parsley and Tomato near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "তেলাপিয়া মাছ, ময়দা ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "তেলাপিয়া মাছ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "কড়াইয়ে মাঝারি আঁচে সূর্যমুখী তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও পাপরিকা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "তেলাপিয়া মাছ, ময়দা ও লেবু এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
@@ -13524,7 +13947,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1232.9,
    "protein": 75.9,
@@ -13567,7 +13990,10 @@
   "description": "Tilapia coated in seasoned flour and fried crisp, served with lemon.",
   "description_bn": "মসলা মাখানো ময়দায় মুড়িয়ে মুচমুচে করে ভাজা তেলাপিয়া, লেবু দিয়ে পরিবেশন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-banana-cake",
@@ -13605,9 +14031,9 @@
    "আখরোট"
   ],
   "steps_en": [
-   "Measure out Banana, Moida (Refined Flour), Egg, Sugar, Baking Powder and Vanilla Bean so everything is ready before you start.",
+   "Measure out Banana, Refined Flour, Egg, Sugar, Baking Powder and Vanilla Bean so everything is ready before you start.",
    "Melt Butter and mix into the bowl.",
-   "Mix Banana, Moida (Refined Flour), Egg, Sugar, Baking Powder and Vanilla Bean together in a large bowl until well combined.",
+   "Mix Banana, Refined Flour, Egg, Sugar, Baking Powder and Vanilla Bean together in a large bowl until well combined.",
    "Fold in Coconut and Walnut.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -13625,7 +14051,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1685.5,
    "protein": 42.7,
@@ -13668,7 +14094,10 @@
   "description": "Soft banana cake with vanilla, golden and moist.",
   "description_bn": "ভ্যানিলা দিয়ে তৈরি নরম কলার কেক, সোনালি ও ভেজা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-coconut-cookies",
@@ -13706,9 +14135,9 @@
    "লেবু"
   ],
   "steps_en": [
-   "Measure out Coconut, Moida (Refined Flour), Egg, Sugar, Baking Powder and Vanilla Bean so everything is ready before you start.",
+   "Measure out Coconut, Refined Flour, Egg, Sugar, Baking Powder and Vanilla Bean so everything is ready before you start.",
    "Melt Butter and mix into the bowl.",
-   "Mix Coconut, Moida (Refined Flour), Egg, Sugar, Baking Powder and Vanilla Bean together in a large bowl until well combined.",
+   "Mix Coconut, Refined Flour, Egg, Sugar, Baking Powder and Vanilla Bean together in a large bowl until well combined.",
    "Fold in Almond and Lemon.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -13726,7 +14155,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1588.5,
    "protein": 43.9,
@@ -13769,7 +14198,10 @@
   "description": "Crisp coconut cookies with vanilla, golden at the edges.",
   "description_bn": "ভ্যানিলা দিয়ে তৈরি মুচমুচে নারকেলের বিস্কুট, কিনারা সোনালি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "pohnpei-pepper-chicken",
@@ -13807,7 +14239,7 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Onion and Light Soy Sauce — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Ginger and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Chicken and Light Soy Sauce and stir to mix everything together.",
@@ -13817,7 +14249,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, পেঁয়াজ ও হালকা সয়া সস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ, আদা ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি ও হালকা সয়া সস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13829,7 +14261,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 468.9,
    "protein": 67.9,
@@ -13872,7 +14304,10 @@
   "description": "Chicken thighs marinated and sauteed with crushed Pohnpei pepper, caramelised onion and soy sauce.",
   "description_bn": "পোনপেই মরিচ, ক্যারামেল করা পেঁয়াজ ও সয়া সস দিয়ে ম্যারিনেট করে ভাজা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "eneksa-agaga",
@@ -13910,7 +14345,7 @@
   "steps_en": [
    "Wash and prepare Long-Grain White Rice and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
-   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Achiote (Annatto) and Black Pepper and stir until fragrant.",
+   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Achiote and Black Pepper and stir until fragrant.",
    "Add Long-Grain White Rice and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tomato and Capsicum near the end so they stay fresh.",
@@ -13930,7 +14365,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1073.6,
    "protein": 21.0,
@@ -13972,7 +14407,10 @@
   "description": "Long grain rice cooked with achiote seed, onion and garlic until bright red and earthy.",
   "description_bn": "আচিওট বীজ, পেঁয়াজ ও রসুন দিয়ে রান্না করা উজ্জ্বল লাল ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "banana-lumpia-micronesia",
@@ -14006,7 +14444,7 @@
    "শুকনো নারকেলের গুঁড়ো"
   ],
   "steps_en": [
-   "Wash and prepare Banana, Bread Flour, Egg and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Banana and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Oil in a large pot over medium heat.",
    "Add Banana, Bread Flour, Egg and Sugar and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -14015,7 +14453,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কলা, ব্রেডের আটা, ডিম ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কলা ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেল তেল গরম করুন।",
    "কলা, ব্রেডের আটা, ডিম ও চিনি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14026,7 +14464,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1157.0,
    "protein": 30.2,
@@ -14067,7 +14505,10 @@
   "description": "Ripe banana wrapped in thin pastry and fried crisp in coconut oil.",
   "description_bn": "পাকা কলা পাতলা পেস্ট্রিতে মুড়ে নারকেল তেলে মুচমুচে করে ভাজা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "wahoo-sashimi-micronesia",
@@ -14103,7 +14544,7 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Light Soy Sauce, Lime and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lime and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Ginger and cook until soft and fragrant, stirring often, then add Coriander Leaves and Green Chilli and stir until fragrant.",
    "Add Light Soy Sauce and Lime and stir to mix everything together.",
@@ -14113,7 +14554,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "হালকা সয়া সস, কাগজি লেবু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাগজি লেবু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা ও কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "হালকা সয়া সস ও কাগজি লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14125,7 +14566,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 100.3,
    "protein": 4.4,
@@ -14167,7 +14608,10 @@
   "description": "Thin slices of raw wahoo served with soy sauce, lime, onion and chilli.",
   "description_bn": "কাঁচা ওয়াহু মাছের পাতলা টুকরো সয়া সস, লেবু, পেঁয়াজ ও মরিচের সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "domar-micronesia",
@@ -14201,7 +14645,7 @@
    "কলা"
   ],
   "steps_en": [
-   "Wash and prepare Coconut, Sugar, Water and Coconut Cream — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Coconut — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Coconut, Sugar, Water, Coconut Cream and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -14210,7 +14654,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "নারকেল, চিনি, পানি ও নারকেলের ক্রিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "নারকেল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "নারকেল, চিনি, পানি, নারকেলের ক্রিম ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14221,7 +14665,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 761.2,
    "protein": 7.4,
@@ -14262,7 +14706,10 @@
   "description": "Young coconut flesh served in sweetened coconut juice as a light Yapese refreshment.",
   "description_bn": "মিষ্টি নারকেলের রসে পরিবেশিত কচি নারকেলের শাঁস, ইয়াপের হালকা খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "ror-micronesia",
@@ -14296,7 +14743,7 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Taro, Coconut Cream, Water and Desiccated Coconut — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Taro and Desiccated Coconut — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Taro, Coconut Cream, Water, Desiccated Coconut and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -14305,7 +14752,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কচু, নারকেলের ক্রিম, পানি ও শুকনো নারকেলের গুঁড়ো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কচু ও শুকনো নারকেলের গুঁড়ো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "কচু, নারকেলের ক্রিম, পানি, শুকনো নারকেলের গুঁড়ো ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14316,7 +14763,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 866.5,
    "protein": 9.8,
@@ -14357,7 +14804,10 @@
   "description": "Hard taro pounded firm and served with coconut milk in Chuuk.",
   "description_bn": "শক্ত তারো পিষে নারকেলের দুধের সঙ্গে পরিবেশন করা হয় চুকে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "chuukese-flying-fish-soup",
@@ -14417,7 +14867,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 501.9,
    "protein": 42.2,
@@ -14460,7 +14910,10 @@
   "description": "Flying fish simmered with taro leaves and coconut milk in a gentle Chuukese soup.",
   "description_bn": "উড়ন্ত মাছ, তারো পাতা ও নারকেলের দুধ দিয়ে রান্না করা চুকিজ স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-pandanus-cake",
@@ -14516,7 +14969,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1036.2,
    "protein": 30.6,
@@ -14558,7 +15011,10 @@
   "description": "Sweet cake made with pandanus fruit, coconut milk and flour, baked until golden.",
   "description_bn": "পান্ডানাস ফল, নারকেলের দুধ ও ময়দা দিয়ে তৈরি সোনালি মিষ্টি কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-mangrove-crab",
@@ -14616,7 +15072,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 516.9,
    "protein": 42.3,
@@ -14658,7 +15114,10 @@
   "description": "Mangrove crab cooked in coconut milk with lime, onion and garlic.",
   "description_bn": "ম্যানগ্রোভ কাঁকড়া নারকেলের দুধ, লেবু, পেঁয়াজ ও রসুন দিয়ে রান্না করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "micronesian-papaya-salad",
@@ -14714,7 +15173,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 600.8,
    "protein": 8.5,
@@ -14756,7 +15215,10 @@
   "description": "Shredded papaya tossed with mango, lime, coconut and fresh herbs.",
   "description_bn": "কাটা পেঁপে আম, লেবু, নারকেল ও তাজা ভেষজের সঙ্গে মেশানো সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "kadon-pika-micronesia",
@@ -14792,7 +15254,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Chicken Thigh, Vinegar, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken Thigh, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
    "Add Chicken Thigh, Vinegar, Lemon and Coconut Milk and stir to mix everything together.",
@@ -14802,7 +15264,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগির রানের মাংস, ভিনেগার, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগির রানের মাংস, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগির রানের মাংস, ভিনেগার, লেবু ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14814,7 +15276,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 513.7,
    "protein": 35.7,
@@ -14856,7 +15318,10 @@
   "description": "Chamorro spicy chicken stew simmered with vinegar, onion, garlic, lemon and hot chilli.",
   "description_bn": "ভিনেগার, পেঁয়াজ, রসুন, লেবু ও কাঁচা মরিচ দিয়ে রান্না ঝাল চামোরো মুরগির স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "estufao-micronesia",
@@ -14896,7 +15361,7 @@
    "তেজপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Beef Sirloin, Tomato, Tomato Paste, Onion, Potato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Sirloin, Tomato, Onion, Potato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Beef Sirloin, Tomato, Tomato Paste, Potato and Capsicum and stir to mix everything together.",
@@ -14906,7 +15371,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর সারলয়েন, টমেটো, টমেটো পেস্ট, পেঁয়াজ, আলু ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর সারলয়েন, টমেটো, পেঁয়াজ, আলু ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "গরুর সারলয়েন, টমেটো, টমেটো পেস্ট, আলু ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14918,7 +15383,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 520.2,
    "protein": 41.7,
@@ -14962,7 +15427,10 @@
   "description": "Chamorro beef stew simmered with tomato, onion, garlic and potato until tender.",
   "description_bn": "টমেটো, পেঁয়াজ, রসুন ও আলু দিয়ে নরম করে রান্না চামোরো গরুর মাংসের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "chamorro-red-rice-micronesia",
@@ -15000,7 +15468,7 @@
   "steps_en": [
    "Wash and prepare Long-Grain White Rice, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Oil in a large pot over medium heat.",
-   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Achiote (Annatto) and stir until fragrant.",
+   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Achiote and stir until fragrant.",
    "Add Long-Grain White Rice and Capsicum and stir to mix everything together.",
    "Cover, lower the heat, and cook until the rice is tender.",
    "Stir in Green Peas and Black Pepper near the end so they stay fresh.",
@@ -15020,7 +15488,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1125.5,
    "protein": 25.9,
@@ -15062,7 +15530,10 @@
   "description": "Achiote tinted rice cooked with onion, garlic and sweet pepper.",
   "description_bn": "আচিওতে রাঙানো ভাত, পেঁয়াজ, রসুন ও ক্যাপসিকাম দিয়ে রান্না।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "latiya-micronesia",
@@ -15098,17 +15569,17 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Egg and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Milk, Butter and Cream in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Moida (Refined Flour), Egg, Sugar, Milk and Cream and stir to mix everything together.",
+   "Add Refined Flour, Egg, Sugar, Milk and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean and Cream near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, ডিম ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ, মাখন ও ক্রিম গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, ডিম, চিনি, দুধ ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15120,7 +15591,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1279.6,
    "protein": 38.4,
@@ -15162,7 +15633,10 @@
   "description": "Chamorro sponge cake layered with sweet custard and dusted with cinnamon.",
   "description_bn": "মিষ্টি কাস্টার্ডের স্তর ও দারুচিনি ছড়ানো চামোরো স্পঞ্জ কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "rosketti-micronesia",
@@ -15198,16 +15672,16 @@
    "লেবুর খোসা"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Sugar, Egg and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Milk in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Sugar, Egg, Baking Powder and Milk and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Egg, Baking Powder and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean and Lemon Zest near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চিনি, ডিম ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও দুধ গরম করুন।",
    "ময়দা, চিনি, ডিম, বেকিং পাউডার ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15218,7 +15692,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1109.7,
    "protein": 37.0,
@@ -15260,7 +15734,10 @@
   "description": "Crisp Chamorro sweet cookies made with butter, sugar, egg and milk.",
   "description_bn": "মাখন, চিনি, ডিম ও দুধ দিয়ে তৈরি মুচমুচে চামোরো মিষ্টি কুকিজ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "bunelos-aga-micronesia",
@@ -15296,17 +15773,17 @@
    "নারকেল তেল"
   ],
   "steps_en": [
-   "Wash and prepare Banana, Moida (Refined Flour), Sugar, Egg and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Banana and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Coconut Oil in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Banana, Moida (Refined Flour), Sugar, Egg, Baking Powder and Milk and stir to mix everything together.",
+   "Add Banana, Refined Flour, Sugar, Egg, Baking Powder and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Milk and Coconut Oil near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কলা, ময়দা, চিনি, ডিম ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কলা ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও নারকেল তেল গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কলা, ময়দা, চিনি, ডিম, বেকিং পাউডার ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15318,7 +15795,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1257.7,
    "protein": 38.0,
@@ -15360,7 +15837,10 @@
   "description": "Golden Chamorro banana fritters flavoured with cinnamon and fried until crisp.",
   "description_bn": "দারুচিনির স্বাদে মুচমুচে করে ভাজা সোনালি চামোরো কলার ফ্রিটার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "fina-denne-micronesia",
@@ -15394,7 +15874,7 @@
    "নারকেলের দুধ"
   ],
   "steps_en": [
-   "Wash and prepare Vinegar, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
    "Add Vinegar, Lemon and Coconut Milk and stir to mix everything together.",
@@ -15404,7 +15884,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভিনেগার, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভিনেগার, লেবু ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15416,7 +15896,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 323.2,
    "protein": 5.7,
@@ -15457,7 +15937,10 @@
   "description": "Chamorro dipping sauce of vinegar, onion, lemon, garlic and hot chilli.",
   "description_bn": "ভিনেগার, পেঁয়াজ, লেবু, রসুন ও কাঁচা মরিচের চামোরো ডিপিং সস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "titiyas-micronesia",
@@ -15491,9 +15974,9 @@
    "নারকেল তেল"
   ],
   "steps_en": [
-   "Get Moida (Refined Flour), Sugar and Baking Powder ready before you start.",
+   "Get Refined Flour, Sugar and Baking Powder ready before you start.",
    "Heat Coconut Milk, Butter and Coconut Oil in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Sugar, Baking Powder and Coconut Milk and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Baking Powder and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean and Coconut Oil near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -15511,7 +15994,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1299.7,
    "protein": 23.0,
@@ -15552,7 +16035,10 @@
   "description": "Soft Chamorro coconut flatbreads made with flour, coconut milk and sugar.",
   "description_bn": "ময়দা, নারকেলের দুধ ও চিনি দিয়ে তৈরি নরম চামোরো নারকেলের রুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "bunelos-uhang-micronesia",
@@ -15588,17 +16074,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Moida (Refined Flour), Egg, Onion, Baking Powder and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Egg, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Shrimp (Prawns), Moida (Refined Flour), Egg, Baking Powder and Capsicum and stir to mix everything together.",
+   "Add Shrimp, Refined Flour, Egg, Baking Powder and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিংড়ি, ময়দা, ডিম, পেঁয়াজ, বেকিং পাউডার ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, ডিম, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "চিংড়ি, ময়দা, ডিম, বেকিং পাউডার ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15610,7 +16096,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1092.2,
    "protein": 66.6,
@@ -15652,7 +16138,10 @@
   "description": "Crisp Chamorro shrimp fritters with onion, sweet pepper and egg batter.",
   "description_bn": "পেঁয়াজ, ক্যাপসিকাম ও ডিমের ব্যাটারে মুচমুচে করে ভাজা চামোরো চিংড়ির ফ্রিটার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  },
  {
   "id": "chamorro-empanada-micronesia",
@@ -15690,9 +16179,9 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Measure out Moida (Refined Flour), Chicken Breast, Potato, Onion and Capsicum so everything is ready before you start.",
-   "Stir Garlic and Achiote (Annatto) into the mixture.",
-   "Mix Moida (Refined Flour), Chicken Breast, Potato and Capsicum together in a large bowl until well combined.",
+   "Measure out Refined Flour, Chicken Breast, Potato, Onion and Capsicum so everything is ready before you start.",
+   "Stir Garlic and Achiote into the mixture.",
+   "Mix Refined Flour, Chicken Breast, Potato and Capsicum together in a large bowl until well combined.",
    "Fold in Black Pepper and Green Chilli.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -15710,7 +16199,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1123.1,
    "protein": 61.1,
@@ -15753,6 +16242,9 @@
   "description": "Crisp fried pastry filled with chicken, potato, onion and achiote.",
   "description_bn": "মুরগি, আলু, পেঁয়াজ ও আচিওতে ভরা মুচমুচে ভাজা চামোরো পেস্ট্রি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Micronesia"
+  ]
  }
 ]

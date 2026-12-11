@@ -108,7 +108,11 @@
    "cream"
   ],
   "description": "Kyrgyz Potato Pie — Kyrgyz baked pie filled with potato and onion.",
-  "description_bn": "কিরগিজ আলুর পাই — আলু ও পেঁয়াজ ভরা কিরগিজ বেকড পাই।"
+  "description_bn": "কিরগিজ আলুর পাই — আলু ও পেঁয়াজ ভরা কিরগিজ বেকড পাই।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shorpo-barley",
@@ -217,7 +221,11 @@
    "tomato"
   ],
   "description": "Shorpo with Barley — Kyrgyz lamb soup with barley, potato and carrot.",
-  "description_bn": "বার্লি দিয়ে শোরপো — বার্লি, আলু ও গাজর দিয়ে রান্না করা কিরগিজ ভেড়ার স্যুপ।"
+  "description_bn": "বার্লি দিয়ে শোরপো — বার্লি, আলু ও গাজর দিয়ে রান্না করা কিরগিজ ভেড়ার স্যুপ।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kyrgyzstan-kyrgyz-milk-tea",
@@ -317,10 +325,12 @@
    "cinnamon-stick"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Kyrgyz Milk Tea is a Drinks dish from Kyrgyzstan.",
+  "description_bn": "কিরগিজ দুধ চা রেসিপি — Kyrgyzstan এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -425,7 +435,11 @@
    "lemon"
   ],
   "description": "Kyrgyz Beet Salad — boiled beetroot salad with onion, garlic and walnut.",
-  "description_bn": "কিরগিজ বিটের সালাদ — পেঁয়াজ, রসুন ও আখরোট দিয়ে সিদ্ধ বিটের সালাদ।"
+  "description_bn": "কিরগিজ বিটের সালাদ — পেঁয়াজ, রসুন ও আখরোট দিয়ে সিদ্ধ বিটের সালাদ।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kyrgyz-carrot-salad",
@@ -529,7 +543,11 @@
    "capsicum"
   ],
   "description": "Kyrgyz Carrot Salad — spiced shredded carrot salad of the Koryo-Saram tradition.",
-  "description_bn": "কিরগিজ গাজরের সালাদ — মসলাদার কুচানো গাজরের সালাদ।"
+  "description_bn": "কিরগিজ গাজরের সালাদ — মসলাদার কুচানো গাজরের সালাদ।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kyrgyz-pumpkin-soup",
@@ -638,7 +656,11 @@
    "gajor"
   ],
   "description": "Kyrgyz Pumpkin Soup — creamy Kyrgyz soup of pumpkin, potato and cream.",
-  "description_bn": "কিরগিজ কুমড়ার স্যুপ — কুমড়া, আলু ও ক্রিম দিয়ে তৈরি কিরগিজ ক্রিমি স্যুপ।"
+  "description_bn": "কিরগিজ কুমড়ার স্যুপ — কুমড়া, আলু ও ক্রিম দিয়ে তৈরি কিরগিজ ক্রিমি স্যুপ।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "manti-cottage-cheese",
@@ -741,7 +763,11 @@
    "cream"
   ],
   "description": "Manti with Cottage Cheese — Kyrgyz steamed dumplings filled with soft cheese.",
-  "description_bn": "ছানার মান্তি — নরম ছানা ভরা কিরগিজ ভাপানো ডাম্পলিং।"
+  "description_bn": "ছানার মান্তি — নরম ছানা ভরা কিরগিজ ভাপানো ডাম্পলিং।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "oromo-spinach",
@@ -847,7 +873,11 @@
    "cream"
   ],
   "description": "Oromo with Spinach — Kyrgyz steamed layered dough roll with spinach.",
-  "description_bn": "পালং শাকের ওরোমো — পালং শাক ভরা কিরগিজ ভাপানো স্তরযুক্ত রোল।"
+  "description_bn": "পালং শাকের ওরোমো — পালং শাক ভরা কিরগিজ ভাপানো স্তরযুক্ত রোল।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samsa-spinach",
@@ -955,7 +985,11 @@
    "cottage-cheese"
   ],
   "description": "Samsa with Spinach — Kyrgyz baked pastry filled with spinach and onion.",
-  "description_bn": "পালং শাকের সামসা — পালং শাক ও পেঁয়াজ ভরা কিরগিজ বেকড পিঠা।"
+  "description_bn": "পালং শাকের সামসা — পালং শাক ও পেঁয়াজ ভরা কিরগিজ বেকড পিঠা।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samsa-kartoshka",
@@ -1063,7 +1097,11 @@
    "capsicum"
   ],
   "description": "Samsa Kartoshka — Kyrgyz baked pastry filled with potato and onion.",
-  "description_bn": "সামসা কারতোশকা — আলু ও পেঁয়াজ ভরা কিরগিজ বেকড পিঠা।"
+  "description_bn": "সামসা কারতোশকা — আলু ও পেঁয়াজ ভরা কিরগিজ বেকড পিঠা।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "plov-kozu-kyrgyz",
@@ -1181,7 +1219,11 @@
    "capsicum"
   ],
   "description": "Plov Kozu — Kyrgyz lamb pilaf with carrot, onion and cumin.",
-  "description_bn": "প্লভ কোজু — গাজর, পেঁয়াজ ও জিরা দিয়ে রান্না করা কিরগিজ খাসির মাংসের পোলাও।"
+  "description_bn": "প্লভ কোজু — গাজর, পেঁয়াজ ও জিরা দিয়ে রান্না করা কিরগিজ খাসির মাংসের পোলাও।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shashlik-kozu-kyrgyz",
@@ -1295,7 +1337,11 @@
    "roshun"
   ],
   "description": "Shashlik Kozu — Kyrgyz grilled lamb skewers with onion, lemon and peppers.",
-  "description_bn": "শাশলিক কোজু — পেঁয়াজ, লেবু ও ক্যাপসিকাম দিয়ে গ্রিল করা কিরগিজ খাসির মাংসের শিক কাবাব।"
+  "description_bn": "শাশলিক কোজু — পেঁয়াজ, লেবু ও ক্যাপসিকাম দিয়ে গ্রিল করা কিরগিজ খাসির মাংসের শিক কাবাব।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kuurdak-kozu-kyrgyz",
@@ -1413,7 +1459,11 @@
    "capsicum"
   ],
   "description": "Kuurdak Kozu — Kyrgyz fried lamb with potato, carrot and onion.",
-  "description_bn": "কুরদাক কোজু — আলু, গাজর ও পেঁয়াজ দিয়ে ভাজা কিরগিজ খাসির মাংস।"
+  "description_bn": "কুরদাক কোজু — আলু, গাজর ও পেঁয়াজ দিয়ে ভাজা কিরগিজ খাসির মাংস।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chuchvara-shorpo-kyrgyz",
@@ -1531,7 +1581,11 @@
    "capsicum"
   ],
   "description": "Chuchvara Shorpo — Kyrgyz small meat dumplings served in a clear broth.",
-  "description_bn": "চুচভারা শোরপো — পরিষ্কার ঝোলে পরিবেশিত কিরগিজ ছোট মাংসের ডাম্পলিং।"
+  "description_bn": "চুচভারা শোরপো — পরিষ্কার ঝোলে পরিবেশিত কিরগিজ ছোট মাংসের ডাম্পলিং।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lagman-uyghur-kyrgyz",
@@ -1649,7 +1703,11 @@
    "parsley"
   ],
   "description": "Lagman Uyghur — Kyrgyz hand-pulled noodles with beef, peppers and tomato.",
-  "description_bn": "লাগমান উইঘুর — গরুর মাংস, ক্যাপসিকাম ও টমেটো দিয়ে রান্না করা কিরগিজ হাতে টানা নুডলস।"
+  "description_bn": "লাগমান উইঘুর — গরুর মাংস, ক্যাপসিকাম ও টমেটো দিয়ে রান্না করা কিরগিজ হাতে টানা নুডলস।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "oromo-kartoshka-kyrgyz",
@@ -1764,7 +1822,11 @@
    "roshun"
   ],
   "description": "Oromo Kartoshka — Kyrgyz layered steamed roll filled with potato and carrot.",
-  "description_bn": "ওরোমো কারতোশকা — আলু ও গাজরের পুর ভরা কিরগিজ স্তরযুক্ত ভাপানো রোল।"
+  "description_bn": "ওরোমো কারতোশকা — আলু ও গাজরের পুর ভরা কিরগিজ স্তরযুক্ত ভাপানো রোল।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "manti-kartoshka-kyrgyz",
@@ -1879,7 +1941,11 @@
    "parsley"
   ],
   "description": "Manti Kartoshka — Kyrgyz steamed dumplings filled with potato and onion.",
-  "description_bn": "মান্তি কারতোশকা — আলু ও পেঁয়াজের পুর ভরা কিরগিজ ভাপানো ডাম্পলিং।"
+  "description_bn": "মান্তি কারতোশকা — আলু ও পেঁয়াজের পুর ভরা কিরগিজ ভাপানো ডাম্পলিং।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kulchetay-kyrgyz",
@@ -1997,7 +2063,11 @@
    "capsicum"
   ],
   "description": "Kulchetay — Kyrgyz noodle soup with beef, carrot and onion.",
-  "description_bn": "কুলচেতাই — গরুর মাংস, গাজর ও পেঁয়াজ দিয়ে রান্না করা কিরগিজ নুডলসের স্যুপ।"
+  "description_bn": "কুলচেতাই — গরুর মাংস, গাজর ও পেঁয়াজ দিয়ে রান্না করা কিরগিজ নুডলসের স্যুপ।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shilpik-kyrgyz",
@@ -2108,7 +2178,11 @@
    "lemon"
   ],
   "description": "Shilpik — Kyrgyz fried flatbread, soft inside and crisp at the edges.",
-  "description_bn": "শিলপিক — ভেতরে নরম ও কিনারায় মুচমুচে কিরগিজ ভাজা রুটি।"
+  "description_bn": "শিলপিক — ভেতরে নরম ও কিনারায় মুচমুচে কিরগিজ ভাজা রুটি।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lepeshka-kyrgyz",
@@ -2216,12 +2290,16 @@
    "sesame-seeds"
   ],
   "optional": [
-   "nigella-seeds",
+   "kalojira",
    "dim",
    "sunflower-oil"
   ],
   "description": "Lepeshka — Kyrgyz round flatbread baked golden with sesame seeds.",
-  "description_bn": "লেপেশকা — তিল ছড়িয়ে সোনালি করে সেঁকা কিরগিজ গোল রুটি।"
+  "description_bn": "লেপেশকা — তিল ছড়িয়ে সোনালি করে সেঁকা কিরগিজ গোল রুটি।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shashlik-mach-kyrgyz",
@@ -2335,7 +2413,11 @@
    "dhonepata"
   ],
   "description": "Fish shashlik — trout marinated in lemon and onion, grilled on skewers over coals, a lakeshore Kyrgyz take on the classic shashlik.",
-  "description_bn": "মাছের শাশলিক — লেবু ও পেঁয়াজে মাখানো ট্রাউট মাছ শিকে গেঁথে কয়লার আগুনে ভাজা হয়, ক্লাসিক শাশলিকের একটি হ্রদতীরের কিরগিজ সংস্করণ।"
+  "description_bn": "মাছের শাশলিক — লেবু ও পেঁয়াজে মাখানো ট্রাউট মাছ শিকে গেঁথে কয়লার আগুনে ভাজা হয়, ক্লাসিক শাশলিকের একটি হ্রদতীরের কিরগিজ সংস্করণ।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shashlik-goru",
@@ -2451,7 +2533,11 @@
    "parsley"
   ],
   "description": "Beef shashlik — marinated beef skewered and grilled over coals with onion, a smoky Kyrgyz street and celebration favourite.",
-  "description_bn": "গরুর শাশলিক — মাখানো গরুর মাংস শিকে গেঁথে পেঁয়াজ দিয়ে কয়লার আগুনে ভাজা হয়, কিরগিজ রাস্তা ও উৎসবের একটি ধোঁয়াটে প্রিয় খাবার।"
+  "description_bn": "গরুর শাশলিক — মাখানো গরুর মাংস শিকে গেঁথে পেঁয়াজ দিয়ে কয়লার আগুনে ভাজা হয়, কিরগিজ রাস্তা ও উৎসবের একটি ধোঁয়াটে প্রিয় খাবার।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samsa-cheese-kyrgyz",
@@ -2564,7 +2650,11 @@
    "dhonepata"
   ],
   "description": "Cheese samsa — flaky pastry baked golden around a salty cheese and onion filling, a favourite Kyrgyz bazaar snack with tea.",
-  "description_bn": "পনির সামসা — নোনতা পনির ও পেঁয়াজের পুর ভরা মচমচে পেস্ট্রি সোনালি করে সেঁকা হয়, চায়ের সঙ্গে কিরগিজ বাজারের একটি প্রিয় নাশতা।"
+  "description_bn": "পনির সামসা — নোনতা পনির ও পেঁয়াজের পুর ভরা মচমচে পেস্ট্রি সোনালি করে সেঁকা হয়, চায়ের সঙ্গে কিরগিজ বাজারের একটি প্রিয় নাশতা।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "oromo-kumra",
@@ -2682,7 +2772,11 @@
    "parsley"
   ],
   "description": "Pumpkin oromo — a large rolled steamed dumpling filled with spiced pumpkin and onion, sliced and shared at Kyrgyz family meals.",
-  "description_bn": "কুমড়ার ওরোমো — মসলাদার কুমড়া ও পেঁয়াজ ভরা একটি বড় গোলানো ভাপের ডাম্পলিং, কেটে কিরগিজ পরিবারের খাবারে ভাগ করে খাওয়া হয়।"
+  "description_bn": "কুমড়ার ওরোমো — মসলাদার কুমড়া ও পেঁয়াজ ভরা একটি বড় গোলানো ভাপের ডাম্পলিং, কেটে কিরগিজ পরিবারের খাবারে ভাগ করে খাওয়া হয়।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "paloo-murgi",
@@ -2798,7 +2892,11 @@
    "elach"
   ],
   "description": "Chicken paloo — rice cooked in a kazan with chicken, carrot and onion, a lighter Kyrgyz take on the Central Asian plov.",
-  "description_bn": "মুরগির পালাও — কাজানে মুরগি, গাজর ও পেঁয়াজ দিয়ে রান্না করা ভাত, মধ্য এশিয়ার প্লভের একটি হালকা কিরগিজ সংস্করণ।"
+  "description_bn": "মুরগির পালাও — কাজানে মুরগি, গাজর ও পেঁয়াজ দিয়ে রান্না করা ভাত, মধ্য এশিয়ার প্লভের একটি হালকা কিরগিজ সংস্করণ।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "roasted-liver-kyrgyz",
@@ -2909,7 +3007,11 @@
    "capsicum"
   ],
   "description": "Roasted sheep liver — tender liver roasted with onion, garlic and black pepper, a traditional Kyrgyz herders dish served with bread.",
-  "description_bn": "ভাজা ভেড়ার কলিজা — পেঁয়াজ, রসুন ও গোলমরিচ দিয়ে ভাজা নরম কলিজা, রুটির সঙ্গে পরিবেশন করা কিরগিজ রাখালদের একটি ঐতিহ্যবাহী খাবার।"
+  "description_bn": "ভাজা ভেড়ার কলিজা — পেঁয়াজ, রসুন ও গোলমরিচ দিয়ে ভাজা নরম কলিজা, রুটির সঙ্গে পরিবেশন করা কিরগিজ রাখালদের একটি ঐতিহ্যবাহী খাবার।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "issyk-kul-trout",
@@ -3023,7 +3125,11 @@
    "tomato"
   ],
   "description": "Issyk-Kul trout — fresh trout from Lake Issyk-Kul fried in butter with lemon and garlic, the prized fish dish of the Kyrgyz lakeshore.",
-  "description_bn": "ইসিক-কুল ট্রাউট — ইসিক-কুল হ্রদের তাজা ট্রাউট মাছ লেবু ও রসুন দিয়ে মাখনে ভাজা হয়, কিরগিজ হ্রদতীরের একটি প্রিয় মাছের খাবার।"
+  "description_bn": "ইসিক-কুল ট্রাউট — ইসিক-কুল হ্রদের তাজা ট্রাউট মাছ লেবু ও রসুন দিয়ে মাখনে ভাজা হয়, কিরগিজ হ্রদতীরের একটি প্রিয় মাছের খাবার।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tolma-kyrgyz",
@@ -3139,7 +3245,11 @@
    "pudina"
   ],
   "description": "Tolma — vine leaves wrapped around spiced minced beef and rice, simmered gently and served with yogurt, a Kyrgyz festive favourite.",
-  "description_bn": "তোলমা — আঙুর পাতায় মসলাদার কিমা গরুর মাংস ও ভাত মুড়ে ধীরে ধীরে রান্না করা হয়, দইয়ের সঙ্গে পরিবেশন করা কিরগিজদের একটি উৎসবের প্রিয় খাবার।"
+  "description_bn": "তোলমা — আঙুর পাতায় মসলাদার কিমা গরুর মাংস ও ভাত মুড়ে ধীরে ধীরে রান্না করা হয়, দইয়ের সঙ্গে পরিবেশন করা কিরগিজদের একটি উৎসবের প্রিয় খাবার।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mai-tokoch",
@@ -3244,7 +3354,11 @@
    "sesame-seeds"
   ],
   "description": "Mai tokoch — a soft butter bread baked golden in the tandyr, torn apart and eaten warm with tea at Kyrgyz family tables.",
-  "description_bn": "মাই তোকোচ — তান্দুরে সোনালি করে সেঁকা একটি নরম মাখনের রুটি, গরম গরম ছিঁড়ে চায়ের সঙ্গে কিরগিজ পরিবারের টেবিলে খাওয়া হয়।"
+  "description_bn": "মাই তোকোচ — তান্দুরে সোনালি করে সেঁকা একটি নরম মাখনের রুটি, গরম গরম ছিঁড়ে চায়ের সঙ্গে কিরগিজ পরিবারের টেবিলে খাওয়া হয়।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kaymak-kyrgyz",
@@ -3346,7 +3460,11 @@
    "kishmish"
   ],
   "description": "Kaymak — thick clotted cream skimmed from boiled milk, spread on warm bread with honey, a rich Kyrgyz breakfast and tea-table treat.",
-  "description_bn": "কায়মাক — ফোটানো দুধের উপর জমা ঘন সর, গরম রুটির উপর মধু দিয়ে মাখিয়ে খাওয়া হয়, কিরগিজদের একটি সমৃদ্ধ সকালের নাশতা ও চায়ের আড্ডার খাবার।"
+  "description_bn": "কায়মাক — ফোটানো দুধের উপর জমা ঘন সর, গরম রুটির উপর মধু দিয়ে মাখিয়ে খাওয়া হয়, কিরগিজদের একটি সমৃদ্ধ সকালের নাশতা ও চায়ের আড্ডার খাবার।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pirozhki-kyrgyz",
@@ -3458,7 +3576,11 @@
    "black-pepper"
   ],
   "description": "Pirozhki — Kyrgyz baked buns stuffed with potato and onion, a warm snack sold at bazaars and tea houses.",
-  "description_bn": "পিরোঝকি — আলু ও পেঁয়াজ দিয়ে ভরা কিরগিজ বেক করা বান, বাজার ও চায়ের দোকানের উষ্ণ নাস্তা।"
+  "description_bn": "পিরোঝকি — আলু ও পেঁয়াজ দিয়ে ভরা কিরগিজ বেক করা বান, বাজার ও চায়ের দোকানের উষ্ণ নাস্তা।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "oladyi-kyrgyz",
@@ -3570,7 +3692,11 @@
    "cream"
   ],
   "description": "Oladyi — small fluffy Kyrgyz pancakes, golden and soft, served with honey, jam or fresh fruit.",
-  "description_bn": "ওলাদি — ছোট ফুলে ওঠা নরম কিরগিজ প্যানকেক, সোনালি ও তুলতুলে, মধু, জ্যাম বা তাজা ফল দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "ওলাদি — ছোট ফুলে ওঠা নরম কিরগিজ প্যানকেক, সোনালি ও তুলতুলে, মধু, জ্যাম বা তাজা ফল দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pelmeni-kyrgyz",
@@ -3683,7 +3809,11 @@
    "tok-doi"
   ],
   "description": "Pelmeni — Kyrgyz dumplings filled with spiced beef mince, boiled and served with butter or sour cream.",
-  "description_bn": "পেলমেনি — মশলাদার কিমা গরুর মাংস দিয়ে ভরা কিরগিজ ডাম্পলিং, সেদ্ধ করে মাখন বা টক ক্রিম দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "পেলমেনি — মশলাদার কিমা গরুর মাংস দিয়ে ভরা কিরগিজ ডাম্পলিং, সেদ্ধ করে মাখন বা টক ক্রিম দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "borscht-kyrgyz",
@@ -3803,7 +3933,11 @@
    "dill"
   ],
   "description": "Borscht — Kyrgyz beet soup with beef, potato and cabbage, served hot with a spoonful of sour cream.",
-  "description_bn": "বোরশ্ত — গরুর মাংস, আলু ও বাঁধাকপি দিয়ে কিরগিজ বিটের স্যুপ, গরম গরম টক ক্রিম দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "বোরশ্ত — গরুর মাংস, আলু ও বাঁধাকপি দিয়ে কিরগিজ বিটের স্যুপ, গরম গরম টক ক্রিম দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "grechka-kyrgyz",
@@ -3913,7 +4047,11 @@
    "roshun"
   ],
   "description": "Grechka with beef — Kyrgyz buckwheat porridge cooked with beef, onion and carrot, a hearty everyday meal.",
-  "description_bn": "গরুর মাংস দিয়ে গ্রেচকা — গরুর মাংস, পেঁয়াজ ও গাজর দিয়ে রান্না করা কিরগিজ বাকহুইটের খিচুড়ি, পেট ভরা প্রতিদিনের খাবার।"
+  "description_bn": "গরুর মাংস দিয়ে গ্রেচকা — গরুর মাংস, পেঁয়াজ ও গাজর দিয়ে রান্না করা কিরগিজ বাকহুইটের খিচুড়ি, পেট ভরা প্রতিদিনের খাবার।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samsa-kumra-kyrgyz",
@@ -4013,7 +4151,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "piyaj",
    "moida",
    "butter",
@@ -4025,7 +4163,11 @@
    "sesame-seeds"
   ],
   "description": "Pumpkin samsa — Kyrgyz baked pastry filled with sweet pumpkin and onion, crisp outside and soft inside.",
-  "description_bn": "কুমড়ার সামসা — মিষ্টি কুমড়া ও পেঁয়াজ দিয়ে ভরা কিরগিজ বেক করা পেস্ট্রি, বাইরে মুচমুচে ও ভেতরে নরম।"
+  "description_bn": "কুমড়ার সামসা — মিষ্টি কুমড়া ও পেঁয়াজ দিয়ে ভরা কিরগিজ বেক করা পেস্ট্রি, বাইরে মুচমুচে ও ভেতরে নরম।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shashlik-murgi-kyrgyz",
@@ -4138,7 +4280,11 @@
    "dill"
   ],
   "description": "Chicken shashlik — Kyrgyz skewers of marinated chicken grilled over coals, served with onion and tomato.",
-  "description_bn": "মুরগির শাশলিক — ম্যারিনেট করা মুরগির কিরগিজ শিক কাবাব, কয়লার আগুনে ঝলসে পেঁয়াজ ও টমেটোর সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "মুরগির শাশলিক — ম্যারিনেট করা মুরগির কিরগিজ শিক কাবাব, কয়লার আগুনে ঝলসে পেঁয়াজ ও টমেটোর সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuzduk-kyrgyz",
@@ -4248,7 +4394,11 @@
    "dill"
   ],
   "description": "Tuzduk — Kyrgyz salad of boiled beef and onions in a sharp vinegar dressing, a classic dish of the nomad table.",
-  "description_bn": "তুজদুক — ভিনেগারের ঝাঁঝালো ড্রেসিংয়ে সেদ্ধ গরুর মাংস ও পেঁয়াজের কিরগিজ সালাদ, যাযাবর টেবিলের ধ্রুপদী খাবার।"
+  "description_bn": "তুজদুক — ভিনেগারের ঝাঁঝালো ড্রেসিংয়ে সেদ্ধ গরুর মাংস ও পেঁয়াজের কিরগিজ সালাদ, যাযাবর টেবিলের ধ্রুপদী খাবার।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jupka-kyrgyz",
@@ -4355,7 +4505,11 @@
    "black-pepper"
   ],
   "description": "Jupka — Kyrgyz layered flatbread filled with onion and butter, cooked on a griddle and served with tea.",
-  "description_bn": "জুপকা — পেঁয়াজ ও মাখন দিয়ে ভরা কিরগিজ স্তরযুক্ত রুটি, তাওয়ায় ভেজে চায়ের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "জুপকা — পেঁয়াজ ও মাখন দিয়ে ভরা কিরগিজ স্তরযুক্ত রুটি, তাওয়ায় ভেজে চায়ের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ayran-kyrgyz",
@@ -4462,7 +4616,11 @@
    "black-pepper"
   ],
   "description": "Ayran — chilled Kyrgyz fermented milk drink with cucumber and mint, served with bread and hot dishes.",
-  "description_bn": "আয়রান — শসা ও পুদিনা দিয়ে ঠান্ডা কিরগিজ গাঁজানো দুধের পানীয়, রুটি ও গরম খাবারের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "আয়রান — শসা ও পুদিনা দিয়ে ঠান্ডা কিরগিজ গাঁজানো দুধের পানীয়, রুটি ও গরম খাবারের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tandyr-kebab-kyrgyz",
@@ -4578,7 +4736,11 @@
    "dill"
   ],
   "description": "Lamb marinated with onion and garlic, baked slowly in a clay tandyr oven until juicy and tender.",
-  "description_bn": "পেঁয়াজ ও রসুন মাখানো ভেড়ার মাংস মাটির তান্দুর ওভেনে ধীরে বেক করে রসালো ও নরম করা হয়।"
+  "description_bn": "পেঁয়াজ ও রসুন মাখানো ভেড়ার মাংস মাটির তান্দুর ওভেনে ধীরে বেক করে রসালো ও নরম করা হয়।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "suzmo",
@@ -4689,7 +4851,11 @@
    "piyaj"
   ],
   "description": "Thick strained yoghurt, tangy and creamy, eaten with bread or as a cool dip with cucumber and herbs.",
-  "description_bn": "ঘন ছাঁকা দই, টক ও ক্রিমি, রুটির সঙ্গে বা শসা ও ভেষজ দিয়ে ঠান্ডা ডিপ হিসেবে খাওয়া হয়।"
+  "description_bn": "ঘন ছাঁকা দই, টক ও ক্রিমি, রুটির সঙ্গে বা শসা ও ভেষজ দিয়ে ঠান্ডা ডিপ হিসেবে খাওয়া হয়।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fried-lagman-kyrgyz",
@@ -4807,7 +4973,11 @@
    "green-beans"
   ],
   "description": "Hand-pulled noodles stir-fried with meat, peppers and tomato in a tangy vinegary sauce.",
-  "description_bn": "হাতে টানা নুডলস মাংস, ক্যাপসিকাম ও টমেটোর সঙ্গে টক ভিনেগার সসে ভাজা হয়।"
+  "description_bn": "হাতে টানা নুডলস মাংস, ক্যাপসিকাম ও টমেটোর সঙ্গে টক ভিনেগার সসে ভাজা হয়।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shurugan",
@@ -4914,7 +5084,11 @@
    "parsley"
   ],
   "description": "A gentle Kyrgyz milk soup with noodles, butter and dill, warm and comforting on cold days.",
-  "description_bn": "নুডলস, মাখন ও ডিল দিয়ে তৈরি কিরগিজদের একটি মৃদু দুধের স্যুপ, ঠান্ডা দিনে উষ্ণ ও আরামদায়ক।"
+  "description_bn": "নুডলস, মাখন ও ডিল দিয়ে তৈরি কিরগিজদের একটি মৃদু দুধের স্যুপ, ঠান্ডা দিনে উষ্ণ ও আরামদায়ক।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kerchoo",
@@ -5024,7 +5198,11 @@
    "bay-leaf"
   ],
   "description": "Lamb brisket cooked over charcoal until smoky and tender, a traditional Kyrgyz open-fire dish.",
-  "description_bn": "কাঠকয়লার আগুনে ভেড়ার বুকের মাংস ধোঁয়াটে ও নরম করে রান্না করা হয়, এটি কিরগিজদের একটি ঐতিহ্যবাহী খোলা আগুনের পদ।"
+  "description_bn": "কাঠকয়লার আগুনে ভেড়ার বুকের মাংস ধোঁয়াটে ও নরম করে রান্না করা হয়, এটি কিরগিজদের একটি ঐতিহ্যবাহী খোলা আগুনের পদ।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pumpkin-manti-kyrgyz",
@@ -5137,7 +5315,11 @@
    "dill"
   ],
   "description": "Large steamed dumplings filled with sweet soft pumpkin and onion, served with sour cream.",
-  "description_bn": "মিষ্টি নরম কুমড়ো ও পেঁয়াজ ভরা বড় বাষ্পে সেদ্ধ ডাম্পলিং, টক দইয়ের ক্রিমের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "মিষ্টি নরম কুমড়ো ও পেঁয়াজ ভরা বড় বাষ্পে সেদ্ধ ডাম্পলিং, টক দইয়ের ক্রিমের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hoshany",
@@ -5252,7 +5434,11 @@
    "sunflower-oil"
   ],
   "description": "Doughy pies filled with seasoned minced meat, fried in oil until crisp and golden.",
-  "description_bn": "মশলা দেওয়া কিমা ভরা ময়দার পিঠা তেলে ভেজে মচমচে ও সোনালি করা হয়।"
+  "description_bn": "মশলা দেওয়া কিমা ভরা ময়দার পিঠা তেলে ভেজে মচমচে ও সোনালি করা হয়।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tash-kordo",
@@ -5368,7 +5554,11 @@
    "bay-leaf"
   ],
   "description": "Marinated meat baked slowly in the oven, a festive Kyrgyz dish whose name means \"stone food\".",
-  "description_bn": "মশলা মাখানো মাংস ধীরে ধীরে ওভেনে বেক করা হয়, এটি কিরগিজদের একটি উৎসবের পদ, যার নামের অর্থ \"পাথরের খাবার\"।"
+  "description_bn": "মশলা মাখানো মাংস ধীরে ধীরে ওভেনে বেক করা হয়, এটি কিরগিজদের একটি উৎসবের পদ, যার নামের অর্থ \"পাথরের খাবার\"।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "naryn-kyrgyz",
@@ -5478,7 +5668,11 @@
    "bay-leaf"
   ],
   "description": "Very thin noodles tossed with finely cut boiled meat and onion, a simple and filling Kyrgyz mountain dish.",
-  "description_bn": "অতি পাতলা নুডলসের সঙ্গে মিহি করে কাটা সেদ্ধ মাংস ও পেঁয়াজ মেশানো হয়, এটি কিরগিজদের একটি সরল ও পেটভরা পাহাড়ি পদ।"
+  "description_bn": "অতি পাতলা নুডলসের সঙ্গে মিহি করে কাটা সেদ্ধ মাংস ও পেঁয়াজ মেশানো হয়, এটি কিরগিজদের একটি সরল ও পেটভরা পাহাড়ি পদ।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gulchatay",
@@ -5594,7 +5788,11 @@
    "tomato"
   ],
   "description": "Wide sheets of dough served with boiled lamb and hot broth poured separately, a hearty Kyrgyz feast dish.",
-  "description_bn": "সেদ্ধ ভেড়ার মাংসের সঙ্গে চওড়া ময়দার পাতলা রুটি ও আলাদা করে ঢালা গরম ঝোল পরিবেশন করা হয়, এটি কিরগিজদের একটি হৃদয়গ্রাহী ভোজের পদ।"
+  "description_bn": "সেদ্ধ ভেড়ার মাংসের সঙ্গে চওড়া ময়দার পাতলা রুটি ও আলাদা করে ঢালা গরম ঝোল পরিবেশন করা হয়, এটি কিরগিজদের একটি হৃদয়গ্রাহী ভোজের পদ।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "uzgen-paloo",
@@ -5709,7 +5907,11 @@
    "black-pepper"
   ],
   "description": "Rice dish of the southern Uzgen district, made with local Uzgen rice, mutton, carrot and garlic.",
-  "description_bn": "দক্ষিণের উজগেন জেলার ভাতের পদ, স্থানীয় উজগেন চাল, ভেড়ার মাংস, গাজর ও রসুন দিয়ে বানানো হয়।"
+  "description_bn": "দক্ষিণের উজগেন জেলার ভাতের পদ, স্থানীয় উজগেন চাল, ভেড়ার মাংস, গাজর ও রসুন দিয়ে বানানো হয়।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shirin-paloo",
@@ -5827,7 +6029,11 @@
    "daruchini"
   ],
   "description": "Sweet vegetarian paloo of rice, carrot and dried fruits — prunes, apricots and raisins — a festive Kyrgyz dish.",
-  "description_bn": "ভাত, গাজর ও শুকনো ফল — আলুবোখারা, এপ্রিকট ও কিশমিশ — দিয়ে মিষ্টি নিরামিষ পালো, কিরগিজস্তানের উৎসবের পদ।"
+  "description_bn": "ভাত, গাজর ও শুকনো ফল — আলুবোখারা, এপ্রিকট ও কিশমিশ — দিয়ে মিষ্টি নিরামিষ পালো, কিরগিজস্তানের উৎসবের পদ।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chalap",
@@ -5929,7 +6135,11 @@
    "cucumber"
   ],
   "description": "Cool yoghurt drink thinned with water and salted, with fresh herbs — a refreshing Kyrgyz summer drink.",
-  "description_bn": "পানি মিশিয়ে পাতলা করা ঠান্ডা দইয়ের পানীয়, লবণ ও তাজা ভেষজ দিয়ে — কিরগিজস্তানের গ্রীষ্মের সতেজ পানীয়।"
+  "description_bn": "পানি মিশিয়ে পাতলা করা ঠান্ডা দইয়ের পানীয়, লবণ ও তাজা ভেষজ দিয়ে — কিরগিজস্তানের গ্রীষ্মের সতেজ পানীয়।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shashlik-kyrgyz",
@@ -6036,7 +6246,11 @@
    "tomato"
   ],
   "description": "Skewered mutton marinated with onion and grilled over coals, served with raw onion — Kyrgyzstan’s street barbecue.",
-  "description_bn": "পেঁয়াজে মেরিনেট করা ভেড়ার মাংস শিকে গেঁথে কয়লায় গ্রিল করা হয়, কাঁচা পেঁয়াজের সঙ্গে পরিবেশন করা হয় — কিরগিজস্তানের রাস্তার বারবিকিউ।"
+  "description_bn": "পেঁয়াজে মেরিনেট করা ভেড়ার মাংস শিকে গেঁথে কয়লায় গ্রিল করা হয়, কাঁচা পেঁয়াজের সঙ্গে পরিবেশন করা হয় — কিরগিজস্তানের রাস্তার বারবিকিউ।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "funchoza-kyrgyz",
@@ -6150,7 +6364,11 @@
    "sesame-seeds"
   ],
   "description": "Glass noodle salad with stir-fried beef, peppers and carrots in a tangy vinegar dressing, a Dungan table staple.",
-  "description_bn": "ভাজা গরুর মাংস, মরিচ ও গাজর দিয়ে কাঁচের নুডলসের সালাদ, টক ভিনেগারের ড্রেসিংয়ে — দুঙ্গান টেবিলের প্রধান পদ।"
+  "description_bn": "ভাজা গরুর মাংস, মরিচ ও গাজর দিয়ে কাঁচের নুডলসের সালাদ, টক ভিনেগারের ড্রেসিংয়ে — দুঙ্গান টেবিলের প্রধান পদ।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mampar-kyrgyz",
@@ -6266,7 +6484,11 @@
    "dhonepata"
   ],
   "description": "Dungan noodle soup of hand-torn dough squares in a rich beef, tomato and pepper broth.",
-  "description_bn": "হাতে ছেঁড়া ময়দার টুকরো দিয়ে দুঙ্গান নুডল স্যুপ, গরুর মাংস, টমেটো ও মরিচের ঘন ঝোলে।"
+  "description_bn": "হাতে ছেঁড়া ময়দার টুকরো দিয়ে দুঙ্গান নুডল স্যুপ, গরুর মাংস, টমেটো ও মরিচের ঘন ঝোলে।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ganfan-kyrgyz",
@@ -6385,7 +6607,11 @@
    "dim"
   ],
   "description": "Dungan rice plate: steamed rice topped with a stir-fry of beef, peppers, tomato and ginger.",
-  "description_bn": "দুঙ্গান ভাতের থালা: ভাপে রান্না ভাতের উপর গরুর মাংস, মরিচ, টমেটো ও আদার ভাজি।"
+  "description_bn": "দুঙ্গান ভাতের থালা: ভাপে রান্না ভাতের উপর গরুর মাংস, মরিচ, টমেটো ও আদার ভাজি।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tandyr-nan-kyrgyz",
@@ -6494,7 +6720,11 @@
    "dim"
   ],
   "description": "Round leavened flatbread slapped onto the walls of a clay tandyr oven, stamped in the middle and baked golden.",
-  "description_bn": "মাটির তান্দির চুলার দেয়ালে লাগানো গোল খামিরের ফ্ল্যাটব্রেড, মাঝখানে ছাপ দিয়ে সোনালি করে বেক করা।"
+  "description_bn": "মাটির তান্দির চুলার দেয়ালে লাগানো গোল খামিরের ফ্ল্যাটব্রেড, মাঝখানে ছাপ দিয়ে সোনালি করে বেক করা।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chuchvara-kyrgyz",
@@ -6605,7 +6835,11 @@
    "tomato"
   ],
   "description": "Small beef dumplings folded by hand and simmered in a clear broth, served with herbs and a spoonful of yoghurt.",
-  "description_bn": "হাতে মোড়ানো ছোট গরুর মাংসের ডাম্পলিং পরিষ্কার ঝোলে রান্না, ভেষজ ও এক চামচ দইয়ের সঙ্গে পরিবেশিত।"
+  "description_bn": "হাতে মোড়ানো ছোট গরুর মাংসের ডাম্পলিং পরিষ্কার ঝোলে রান্না, ভেষজ ও এক চামচ দইয়ের সঙ্গে পরিবেশিত।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beshbarmak-kyrgyz",
@@ -6721,7 +6955,11 @@
    "dhonepata"
   ],
   "description": "Boiled mutton served over wide hand-cut noodles with onion broth, eaten by hand from a shared platter.",
-  "description_bn": "পেঁয়াজের ঝোল সহ হাতে কাটা চওড়া নুডলসের উপর সেদ্ধ ভেড়ার মাংস, ভাগ করা থালা থেকে হাতে খাওয়া হয়।"
+  "description_bn": "পেঁয়াজের ঝোল সহ হাতে কাটা চওড়া নুডলসের উপর সেদ্ধ ভেড়ার মাংস, ভাগ করা থালা থেকে হাতে খাওয়া হয়।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chak-chak-kyrgyz",
@@ -6748,14 +6986,14 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "ময়দা - ৪০০ g",
+   "ময়দা - ৪০০ গ্রাম",
    "ডিম - ৪টি ডিম",
-   "মধু - ২ টেবিল চামচ (30 g)",
-   "মাখন - ৩০ g",
-   "ক্যাস্টার সুগার - ১০০ g",
-   "পানি - ৫০০ ml (প্রয়োজনমতো)",
-   "কাঠবাদাম - ৬০ g (ঐচ্ছিক)",
-   "কিশমিশ - ৪০ g (ঐচ্ছিক)",
+   "মধু - ২ টেবিল চামচ (30 গ্রাম)",
+   "মাখন - ৩০ গ্রাম",
+   "ক্যাস্টার সুগার - ১০০ গ্রাম",
+   "পানি - ৫০০ মিলি (প্রয়োজনমতো)",
+   "কাঠবাদাম - ৬০ গ্রাম (ঐচ্ছিক)",
+   "কিশমিশ - ৪০ গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -6829,7 +7067,11 @@
    "kishmish"
   ],
   "description": "Crisp fried dough pieces bound together with honey into a sweet mound for celebrations.",
-  "description_bn": "মধু দিয়ে জোড়া লাগানো মচমচে ভাজা ময়দার টুকরো, উৎসবের মিষ্টি।"
+  "description_bn": "মধু দিয়ে জোড়া লাগানো মচমচে ভাজা ময়দার টুকরো, উৎসবের মিষ্টি।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samsa-kyrgyz",
@@ -6857,16 +7099,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ময়দা - ৪০০ g",
-   "বয়স্ক ভেড়ার মাংস - ৫০০ g",
-   "পেঁয়াজ - ২০০ g (২টি মাঝারি পেঁয়াজ)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "মাখন - ৩০ g",
-   "ইস্ট - ২ চা চামচ (7 g)",
-   "কুমড়া - ৪০০ g (ঐচ্ছিক)",
-   "জিরা - ১ চা চামচ (5 g) (ঐচ্ছিক)",
+   "ময়দা - ৪০০ গ্রাম",
+   "বয়স্ক ভেড়ার মাংস - ৫০০ গ্রাম",
+   "পেঁয়াজ - ২০০ গ্রাম (২টি মাঝারি পেঁয়াজ)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "মাখন - ৩০ গ্রাম",
+   "ইস্ট - ২ চা চামচ (7 গ্রাম)",
+   "কুমড়া - ৪০০ গ্রাম (ঐচ্ছিক)",
+   "জিরা - ১ চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Put 400 g refined flour, 2 teaspoons yeast and 1 teaspoon salt in a large bowl and mix. Add about 200 ml lukewarm water a little at a time and mix into a soft dough that does not stick to your hands.",
@@ -6939,7 +7181,11 @@
    "jira"
   ],
   "description": "Crisp oven-baked pastries filled with meat and onion, sold hot from tandyr ovens and bazaars.",
-  "description_bn": "মাংস ও পেঁয়াজ ভরা মচমচে ওভেন-বেকড পেস্ট্রি, তন্দুর ও বাজার থেকে গরম গরম বিক্রি হয়।"
+  "description_bn": "মাংস ও পেঁয়াজ ভরা মচমচে ওভেন-বেকড পেস্ট্রি, তন্দুর ও বাজার থেকে গরম গরম বিক্রি হয়।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kuurdak-kyrgyz",
@@ -6967,16 +7213,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "বয়স্ক ভেড়ার মাংস - ৫০০ g",
-   "পেঁয়াজ - ২০০ g (২টি মাঝারি পেঁয়াজ)",
-   "আলু - ৪০০ g",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "মাখন - ৩০ g",
-   "ক্যাপসিকাম - ৪০০ g",
-   "টমেটো - ২০০ g (২টি মাঝারি টমেটো) (ঐচ্ছিক)",
-   "পার্সলে - ৩০ g (১ ছোট আঁটি) (ঐচ্ছিক)",
+   "বয়স্ক ভেড়ার মাংস - ৫০০ গ্রাম",
+   "পেঁয়াজ - ২০০ গ্রাম (২টি মাঝারি পেঁয়াজ)",
+   "আলু - ৪০০ গ্রাম",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "মাখন - ৩০ গ্রাম",
+   "ক্যাপসিকাম - ৪০০ গ্রাম",
+   "টমেটো - ২০০ গ্রাম (২টি মাঝারি টমেটো) (ঐচ্ছিক)",
+   "পার্সলে - ৩০ গ্রাম (১ ছোট আঁটি) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut 500 g mutton into bite-size pieces about 3 cm across and pat them dry with a clean cloth. Dry meat browns properly; wet meat only steams. Wash your hands after touching raw meat.",
@@ -7049,7 +7295,11 @@
    "parsley"
   ],
   "description": "Hearty pan-fried meat with onions and potatoes, a mountain favourite after a long day.",
-  "description_bn": "পেঁয়াজ ও আলু দিয়ে ভাজা মাংস, পাহাড়ি অঞ্চলের প্রিয় খাবার।"
+  "description_bn": "পেঁয়াজ ও আলু দিয়ে ভাজা মাংস, পাহাড়ি অঞ্চলের প্রিয় খাবার।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "manti-kyrgyz",
@@ -7076,14 +7326,14 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "ময়দা - ৪০০ g",
-   "বয়স্ক ভেড়ার মাংস - ৫০০ g",
-   "পেঁয়াজ - ২০০ g (২টি মাঝারি পেঁয়াজ)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "মাখন - ৩০ g",
-   "পানি - ৫০০ ml (প্রয়োজনমতো)",
-   "টক ক্রিম - ১০০ g (ঐচ্ছিক)",
-   "ডিল - ৩০ g (১ ছোট আঁটি) (ঐচ্ছিক)",
+   "ময়দা - ৪০০ গ্রাম",
+   "বয়স্ক ভেড়ার মাংস - ৫০০ গ্রাম",
+   "পেঁয়াজ - ২০০ গ্রাম (২টি মাঝারি পেঁয়াজ)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "মাখন - ৩০ গ্রাম",
+   "পানি - ৫০০ মিলি (প্রয়োজনমতো)",
+   "টক ক্রিম - ১০০ গ্রাম (ঐচ্ছিক)",
+   "ডিল - ৩০ গ্রাম (১ ছোট আঁটি) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -7157,7 +7407,11 @@
    "dill"
   ],
   "description": "Juicy steamed dumplings filled with minced mutton and onion, dressed with sour cream.",
-  "description_bn": "কিমা করা খাসির মাংস ও পেঁয়াজ ভরা রসালো ভাপা ডাম্পলিং, টক ক্রিম দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "কিমা করা খাসির মাংস ও পেঁয়াজ ভরা রসালো ভাপা ডাম্পলিং, টক ক্রিম দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jarkop",
@@ -7186,17 +7440,17 @@
    "Water - 600 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ভেড়ার মাংস - 500 g",
-   "লাগমান নুডলস - 200 g",
-   "ক্যাপসিকাম - 2টি (200 g)",
-   "পেঁয়াজ - 2টি মাঝারি (200 g)",
-   "টমেটো - 2টি মাঝারি (200 g)",
-   "রসুন - 4 কোয়া (15 g)",
-   "গোলমরিচ - 1/2 চা চামচ (2 g)",
-   "চাইভস - 2 টেবিল চামচ, কুচানো (10 g) (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons",
+   "ভেড়ার মাংস - 500 গ্রাম",
+   "লাগমান নুডলস - 200 গ্রাম",
+   "ক্যাপসিকাম - 2টি (200 গ্রাম)",
+   "পেঁয়াজ - 2টি মাঝারি (200 গ্রাম)",
+   "টমেটো - 2টি মাঝারি (200 গ্রাম)",
+   "রসুন - 4 কোয়া (15 গ্রাম)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "চাইভস - 2 টেবিল চামচ, কুচানো (10 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ",
    "লবণ - 1 চা চামচ (স্বাদমতো)",
-   "পানি - 600 ml (প্রয়োজনমতো)"
+   "পানি - 600 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash your hands and lay out all the ingredients. Cut the Mutton into even bite-sized pieces and chop the onion and garlic finely. Keeping everything cut and ready before you start cooking makes the whole dish much easier.",
@@ -7267,7 +7521,11 @@
    "chives"
   ],
   "description": "Kyrgyz fried mutton with noodles, peppers and tomato in a savoury sauce.",
-  "description_bn": "কিরগিজ ভাজা মাটন, নুডলস, ক্যাপসিকাম ও টমেটোসহ ঝাল সসে।"
+  "description_bn": "কিরগিজ ভাজা মাটন, নুডলস, ক্যাপসিকাম ও টমেটোসহ ঝাল সসে।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kurut",
@@ -7291,12 +7549,12 @@
    "Chives - 2 tablespoons, chopped (10 g) (optional)"
   ],
   "ingredients_bn": [
-   "কটেজ পনির - 300 g",
-   "দই - 400 g",
-   "দুধ - 250 ml",
-   "পিংক সল্ট - 1 চা চামচ (5 g)",
-   "ক্রিম - 100 ml",
-   "চাইভস - 2 টেবিল চামচ, কুচানো (10 g) (ঐচ্ছিক)"
+   "কটেজ পনির - 300 গ্রাম",
+   "দই - 400 গ্রাম",
+   "দুধ - 250 মিলি",
+   "পিংক সল্ট - 1 চা চামচ (5 গ্রাম)",
+   "ক্রিম - 100 মিলি",
+   "চাইভস - 2 টেবিল চামচ, কুচানো (10 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Wash your hands and lay out all the ingredients. Use fresh, plain yogurt and cottage cheese with no added flavour; sweetened or flavoured yogurt will not dry properly and will taste wrong.",
@@ -7365,7 +7623,11 @@
    "chives"
   ],
   "description": "Hard, salty dried cheese balls, the Kyrgyz nomad snack.",
-  "description_bn": "শক্ত, লবণাক্ত শুকনো পনিরের বল, কিরগিজ যাযাবরদের জলখাবার।"
+  "description_bn": "শক্ত, লবণাক্ত শুকনো পনিরের বল, কিরগিজ যাযাবরদের জলখাবার।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dimlama",
@@ -7394,17 +7656,17 @@
    "Water - 250 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ভেড়ার মাংস - 500 g",
-   "আলু - 400 g",
-   "বাঁধাকপি - 400 g",
-   "গাজর - 200 g",
-   "টমেটো - 2টি মাঝারি (200 g)",
-   "পেঁয়াজ - 2টি মাঝারি (200 g)",
-   "গোলমরিচ - 1/2 চা চামচ (2 g)",
-   "ক্যাপসিকাম - 2টি (200 g) (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons",
+   "ভেড়ার মাংস - 500 গ্রাম",
+   "আলু - 400 গ্রাম",
+   "বাঁধাকপি - 400 গ্রাম",
+   "গাজর - 200 গ্রাম",
+   "টমেটো - 2টি মাঝারি (200 গ্রাম)",
+   "পেঁয়াজ - 2টি মাঝারি (200 গ্রাম)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "ক্যাপসিকাম - 2টি (200 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ",
    "লবণ - 1 চা চামচ (স্বাদমতো)",
-   "পানি - 250 ml (প্রয়োজনমতো)"
+   "পানি - 250 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash your hands and lay out all the ingredients. Rinse the Mutton under cold water, pat it dry, and cut it into even chunks about 4 cm across so it cooks evenly. Wash your hands again after touching raw meat.",
@@ -7475,7 +7737,11 @@
    "capsicum"
   ],
   "description": "Mutton and vegetables steamed together in their own juices, a Central Asian classic.",
-  "description_bn": "মাটন ও সবজি নিজের রসে একসঙ্গে ভাপা, মধ্য এশিয়ার ক্লাসিক।"
+  "description_bn": "মাটন ও সবজি নিজের রসে একসঙ্গে ভাপা, মধ্য এশিয়ার ক্লাসিক।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shorpo",
@@ -7504,17 +7770,17 @@
    "Water - 1 litre (as needed)"
   ],
   "ingredients_bn": [
-   "ভেড়ার মাংস - 500 g",
-   "আলু - 400 g",
-   "গাজর - 200 g",
-   "পেঁয়াজ - 2টি মাঝারি (200 g)",
-   "গরুর স্টক - 500 ml",
-   "গোলমরিচ - 1/2 চা চামচ (2 g)",
-   "টমেটো - 2টি মাঝারি (200 g)",
-   "চাইভস - 2 টেবিল চামচ, কুচানো (10 g) (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons",
+   "ভেড়ার মাংস - 500 গ্রাম",
+   "আলু - 400 গ্রাম",
+   "গাজর - 200 গ্রাম",
+   "পেঁয়াজ - 2টি মাঝারি (200 গ্রাম)",
+   "গরুর স্টক - 500 মিলি",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "টমেটো - 2টি মাঝারি (200 গ্রাম)",
+   "চাইভস - 2 টেবিল চামচ, কুচানো (10 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ",
    "লবণ - 1 চা চামচ (স্বাদমতো)",
-   "পানি - 1 litre (প্রয়োজনমতো)"
+   "পানি - 1 লিটার (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash your hands and lay out all the ingredients. Rinse the Mutton under cold water, pat it dry, and cut it into even pieces so it cooks at the same speed. Wash your hands again after touching raw meat or fish.",
@@ -7585,7 +7851,11 @@
    "chives"
   ],
   "description": "A hearty Kyrgyz soup of mutton, potato and carrot, cooked slowly in broth.",
-  "description_bn": "হৃদয়গ্রাহী কিরগিজ স্যুপ: মাটন, আলু ও গাজর, ঝোলে ধীরে রান্না।"
+  "description_bn": "হৃদয়গ্রাহী কিরগিজ স্যুপ: মাটন, আলু ও গাজর, ঝোলে ধীরে রান্না।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kesme",
@@ -7613,16 +7883,16 @@
    "Water - 1 litre (as needed)"
   ],
   "ingredients_bn": [
-   "লাগমান নুডলস - 200 g",
-   "ভেড়ার মাংস - 500 g",
-   "গাজর - 200 g",
-   "পেঁয়াজ - 2টি মাঝারি (200 g)",
-   "গরুর স্টক - 500 ml",
-   "গোলমরিচ - 1/2 চা চামচ (2 g)",
-   "চাইভস - 2 টেবিল চামচ, কুচানো (10 g) (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons",
+   "লাগমান নুডলস - 200 গ্রাম",
+   "ভেড়ার মাংস - 500 গ্রাম",
+   "গাজর - 200 গ্রাম",
+   "পেঁয়াজ - 2টি মাঝারি (200 গ্রাম)",
+   "গরুর স্টক - 500 মিলি",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "চাইভস - 2 টেবিল চামচ, কুচানো (10 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ",
    "লবণ - 1 চা চামচ (স্বাদমতো)",
-   "পানি - 1 litre (প্রয়োজনমতো)"
+   "পানি - 1 লিটার (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash your hands and lay out all the ingredients. Rinse the Mutton under cold water, pat it dry, and cut it into even pieces so it cooks at the same speed. Wash your hands again after touching raw meat or fish.",
@@ -7692,7 +7962,11 @@
    "chives"
   ],
   "description": "A Kyrgyz noodle soup with mutton, carrot and onion in a clear broth.",
-  "description_bn": "কিরগিজ নুডলস স্যুপ, মাটন, গাজর ও পেঁয়াজ পরিষ্কার ঝোলে।"
+  "description_bn": "কিরগিজ নুডলস স্যুপ, মাটন, গাজর ও পেঁয়াজ পরিষ্কার ঝোলে।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kattama",
@@ -7719,15 +7993,15 @@
    "Water - 150 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ময়দা - 250 g",
-   "পেঁয়াজ - 2টি মাঝারি (200 g)",
-   "মাখন - 30 g",
-   "পিংক সল্ট - 1 চা চামচ (5 g)",
-   "চাইভস - 2 টেবিল চামচ, কুচানো (10 g)",
-   "দুধ - 250 ml",
-   "তিল - 1 টেবিল চামচ (10 g) (ঐচ্ছিক)",
-   "রান্নার তেল - 2 tablespoons",
-   "পানি - 150 ml (প্রয়োজনমতো)"
+   "ময়দা - 250 গ্রাম",
+   "পেঁয়াজ - 2টি মাঝারি (200 গ্রাম)",
+   "মাখন - 30 গ্রাম",
+   "পিংক সল্ট - 1 চা চামচ (5 গ্রাম)",
+   "চাইভস - 2 টেবিল চামচ, কুচানো (10 গ্রাম)",
+   "দুধ - 250 মিলি",
+   "তিল - 1 টেবিল চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - 2 টেবিল চামচ",
+   "পানি - 150 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash your hands and lay out all the ingredients. Finely chop the onion and chives if you are adding onion or herbs to the dough, and keep the butter soft at room temperature so it mixes in easily.",
@@ -7797,7 +8071,11 @@
    "sesame-seeds"
   ],
   "description": "A flaky Kyrgyz flatbread layered with onion and butter.",
-  "description_bn": "পেঁয়াজ ও মাখনের স্তরসহ খাস্তা কিরগিজ ফ্ল্যাটব্রেড।"
+  "description_bn": "পেঁয়াজ ও মাখনের স্তরসহ খাস্তা কিরগিজ ফ্ল্যাটব্রেড।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "boorsok",
@@ -7823,14 +8101,14 @@
    "Cooking oil - 2 tablespoons"
   ],
   "ingredients_bn": [
-   "ময়দা - 250 g",
-   "দুধ - 250 ml",
-   "ব্রাউন সুগার - 60 g",
-   "মাখন - 30 g",
-   "পিংক সল্ট - 1 চা চামচ (5 g)",
-   "ইস্ট - 1 চা চামচ (5 g)",
-   "তিল - 1 টেবিল চামচ (10 g) (ঐচ্ছিক)",
-   "রান্নার তেল - 2 tablespoons"
+   "ময়দা - 250 গ্রাম",
+   "দুধ - 250 মিলি",
+   "ব্রাউন সুগার - 60 গ্রাম",
+   "মাখন - 30 গ্রাম",
+   "পিংক সল্ট - 1 চা চামচ (5 গ্রাম)",
+   "ইস্ট - 1 চা চামচ (5 গ্রাম)",
+   "তিল - 1 টেবিল চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - 2 টেবিল চামচ"
   ],
   "steps_en": [
    "Wash your hands and lay out all the ingredients. Finely chop the  and, if the snack has a filling, mix the Maida (Refined Flour) with the chopped aromatics and the salt in a bowl.",
@@ -7900,7 +8178,11 @@
    "sesame-seeds"
   ],
   "description": "Golden Kyrgyz fried dough, served with tea, jam and kaymak.",
-  "description_bn": "সোনালি কিরগিজ ভাজা ময়দা, চা, জ্যাম ও কায়মাকসহ পরিবেশন করা হয়।"
+  "description_bn": "সোনালি কিরগিজ ভাজা ময়দা, চা, জ্যাম ও কায়মাকসহ পরিবেশন করা হয়।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "oromo",
@@ -8003,7 +8285,7 @@
    "moida",
    "beef-mince",
    "piyaj",
-   "kumra",
+   "pumpkin",
    "black-pepper",
    "ghee"
   ],
@@ -8013,7 +8295,11 @@
    "dhonepata"
   ],
   "description": "Steamed layered roll of dough filled with minced meat, onion and pumpkin.",
-  "description_bn": "কিমা মাংস, পেঁয়াজ ও কুমড়া ভরা স্তরে স্তরে ভাপের রোল।"
+  "description_bn": "কিমা মাংস, পেঁয়াজ ও কুমড়া ভরা স্তরে স্তরে ভাপের রোল।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ashlyan-fu",
@@ -8124,7 +8410,11 @@
    "soy-sauce-light"
   ],
   "description": "Cold, spicy noodle dish with starch jelly and a fried egg, from the Dungan people.",
-  "description_bn": "ঠান্ডা ঝাল নুডলস, স্টার্চের জেলি ও ভাজা ডিম দিয়ে, দুঙ্গানদের খাবার।"
+  "description_bn": "ঠান্ডা ঝাল নুডলস, স্টার্চের জেলি ও ভাজা ডিম দিয়ে, দুঙ্গানদের খাবার।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kyrgyzstan-kyrgyz-plov",
@@ -8241,10 +8531,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kyrgyz Plov is a Rice & Biryani dish from Kyrgyzstan.",
+  "description_bn": "কিরগিজ প্লোভ রেসিপি — Kyrgyzstan এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8361,7 +8653,11 @@
    "kacha-morich"
   ],
   "description": "Hand-pulled noodles in a rich beef and vegetable soup — Kyrgyzstan's Silk Road bowl.",
-  "description_bn": "হাতে টানা নুডলস গরুর মাংস ও সবজির ঝোলে — কিরগিজস্তানের সিল্ক রোডের বাটি।"
+  "description_bn": "হাতে টানা নুডলস গরুর মাংস ও সবজির ঝোলে — কিরগিজস্তানের সিল্ক রোডের বাটি।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kyrgyz-fried-carp",
@@ -8468,10 +8764,12 @@
    "dill"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Kyrgyz Fried Carp is a Fish & Seafood dish from Kyrgyzstan.",
+  "description_bn": "কিরগিজ ফ্রাইড কার্প রেসিপি — Kyrgyzstan এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8576,10 +8874,12 @@
    "black-pepper"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Kyrgyz Shakarap Salad is a Salad & Sides dish from Kyrgyzstan.",
+  "description_bn": "কিরগিজ শাকারাপ সালাদ রেসিপি — Kyrgyzstan এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8687,10 +8987,12 @@
    "sesame-seeds"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Kyrgyzstan Kattama is a Breakfast dish from Kyrgyzstan.",
+  "description_bn": "কিরগিজস্তান কাত্তামা রেসিপি — Kyrgyzstan এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8810,10 +9112,12 @@
    "kishmish",
    "poppy-seeds"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kyrgyz Chak-Chak is a Desserts & Sweets dish from Kyrgyzstan.",
+  "description_bn": "কিরগিজ চাক-চাক রেসিপি — Kyrgyzstan এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8934,10 +9238,12 @@
    "head-of-garlic",
    "murgi-stock"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kyrgyz Chicken Plov is a Rice & Biryani dish from Kyrgyzstan.",
+  "description_bn": "কিরগিজ চিকেন প্লভ রেসিপি — Kyrgyzstan এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9058,10 +9364,12 @@
    "alu",
    "butter"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kyrgyz Grilled Trout is a Fish & Seafood dish from Kyrgyzstan.",
+  "description_bn": "কিরগিজ গ্রিলড ট্রাউট রেসিপি — Kyrgyzstan এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9179,14 +9487,16 @@
    "dhone-gura"
   ],
   "optional": [
-   "tejpata",
+   "bay-leaf",
    "tomato",
    "flatbreads"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kyrgyzstan Shashlik is a BBQ & Grill dish from Kyrgyzstan.",
+  "description_bn": "কিরগিজস্তান শাশলিক রেসিপি — Kyrgyzstan এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9294,10 +9604,12 @@
    "cream"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Kyrgyz Kattama is a Breakfast dish from Kyrgyzstan.",
+  "description_bn": "কিরগিজ কাত্তামা রেসিপি — Kyrgyzstan এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9408,10 +9720,12 @@
    "modhu",
    "butterfly-pea"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kyrgyz Baursak is a Breakfast dish from Kyrgyzstan.",
+  "description_bn": "কিরগিজ বাউরসাক রেসিপি — Kyrgyzstan এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9524,7 +9838,7 @@
    "capsicum",
    "tomato",
    "jira",
-   "tejpata"
+   "bay-leaf"
   ],
   "optional": [
    "pani",
@@ -9533,10 +9847,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kyrgyz Shorpo is a Soup dish from Kyrgyzstan.",
+  "description_bn": "কিরগিজ শরপো রেসিপি — Kyrgyzstan এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9578,17 +9894,12 @@
    "Stir the yeast and sugar into the warm water and leave it for 10 minutes until it turns foamy. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
    "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Mix the flour and salt in a large bowl, then add the yeast water, warm milk and vegetable oil. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
-   "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Knead for about 10 minutes until the dough is smooth and soft. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
-   "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Cover the bowl and leave the dough to rise for 1 hour until it doubles in size. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
-   "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Divide the dough into 2 pieces and shape each one into a thick round loaf. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
-   "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Press the centre of each loaf flat with your fingertips, leaving a thicker rim around the edge. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
    "Look, smell and taste as you go: the food should look golden or soft, smell warm and fresh, and if it smells sharp or burnt, turn the heat down to low at once.",
    "Brush the tops with the beaten egg and sprinkle the sesame seeds over them. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
-   "Look, smell and taste as you go: the food should look golden or soft, smell warm and fresh, and if it smells sharp or burnt, turn the heat down to low at once.",
    "Bake on a lined tray in a hot oven at 220°C for 18 to 20 minutes until deep golden. Use oven gloves when you handle the hot tray, and place it on a heatproof surface so it does not burn the worktop.",
    "Oven safety: always use oven gloves, keep the oven door closed while it bakes, and check the colour through the oven window before opening the door."
   ],
@@ -9596,17 +9907,12 @@
    "ইস্ট ও চিনি কুসুম গরম পানিতে মিশিয়ে ১০ মিনিট রেখে দিন, যতক্ষণ না ফেনা ওঠে৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
    "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "একটি বড় বাটিতে ময়দা ও লবণ মিশিয়ে ইস্টের পানি, কুসুম গরম দুধ ও উদ্ভিজ্জ তেল যোগ করুন৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
-   "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "প্রায় ১০ মিনিট মথুন, যতক্ষণ না ডো মসৃণ ও নরম হয়৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
-   "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "বাটিটি ঢেকে ১ ঘণ্টা রেখে দিন, যতক্ষণ না ডো ফুলে দ্বিগুণ হয়৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
-   "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "ডো ২ ভাগে ভাগ করে প্রতিটি মোটা গোল রুটির আকার দিন৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
-   "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "প্রতিটি রুটির মাঝখান আঙুল দিয়ে চেপে চ্যাপ্টা করুন, কিনারা মোটা রেখে৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
    "দেখুন, গন্ধ শুঁকুন ও স্বাদ দেখে এগিয়ে যান: খাবারটি সোনালি বা নরম দেখাতে হবে, গন্ধ উষ্ণ ও তাজা হতে হবে, এবং তীব্র বা পোড়া গন্ধ পেলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤",
    "উপরে ফেটানো ডিম মাখিয়ে তিল ছিটিয়ে দিন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
-   "দেখুন, গন্ধ শুঁকুন ও স্বাদ দেখে এগিয়ে যান: খাবারটি সোনালি বা নরম দেখাতে হবে, গন্ধ উষ্ণ ও তাজা হতে হবে, এবং তীব্র বা পোড়া গন্ধ পেলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤",
    "লাইন দেওয়া ট্রেতে ২২০° সেলসিয়াস গরম ওভেনে ১৮ থেকে ২০ মিনিট বেক করুন, যতক্ষণ না গাঢ় সোনালি হয়৤ গরম ট্রে ধরার সময় ওভেনের গ্লাভস ব্যবহার করুন এবং তাপ সহ্য করতে পারে এমন জায়গায় রাখুন, যাতে টেবিল পুড়ে না যায়৤",
    "ওভেনের নিরাপত্তা: সবসময় ওভেনের গ্লাভস ব্যবহার করুন, বেক করার সময় ওভেনের দরজা বন্ধ রাখুন, এবং দরজা খোলার আগে জানালা দিয়ে রং দেখে নিন৤"
   ],
@@ -9656,10 +9962,12 @@
   "optional": [
    "sesame-seeds"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kyrgyz Lepyoshka is a Bread & Roti dish from Kyrgyzstan.",
+  "description_bn": "কিরগিজ লেপিওশকা রেসিপি — Kyrgyzstan এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9719,7 +10027,6 @@
    "Pour in the beef stock, bring to a boil, then lower the heat. Keep the pot handle turned inward and use a cloth when you lift the hot lid, because steam from a boiling pot can burn your hands.",
    "Simmer for 20 minutes until the beef is tender. Serve the noodles at once while they are hot, because they cool quickly and start to stick together on the plate.",
    "Meanwhile, boil the noodles in a separate pot of salted water for 3 minutes, then drain them well. Boil the noodles in plenty of boiling water in a large pot, so they have room to move and do not stick together in a clump.",
-   "Stir the noodles once or twice in the first minute, because that is when they stick together most.",
    "Divide the noodles between bowls, ladle the hot beef and vegetable broth over them, and sprinkle with chopped fresh coriander and spring onions before serving. Taste a strand 1 minute before the time is up: it should be tender but still firm in the middle, not soft and mushy.",
    "Drain the noodles at once and toss them with a little of the sauce, so they do not sit and stick while the sauce finishes."
   ],
@@ -9735,7 +10042,6 @@
    "গরুর স্টক ঢেলে ফুটিয়ে নিন৤ পাত্রের হাতল ভেতরের দিকে ঘুরিয়ে রাখুন আর গরম ঢাকনা তুলতে কাপড় ব্যবহার করুন, কারণ ফুটন্ত পাত্রের বাষ্পে হাত পুড়ে যেতে পারে৤",
    "আঁচ কমিয়ে ২০ মিনিট সেদ্ধ করুন, যতক্ষণ না মাংস নরম হয়৤ নুডলস গরম থাকতেই সঙ্গে সঙ্গে পরিবেশন করুন, কারণ ঠান্ডা হলে দ্রুত জমাট বেঁধে যায় আর প্লেটে লেগে যায়৤",
    "এদিকে নুডলস আলাদা পাত্রে লবণ দেওয়া পানিতে ৩ মিনিট সেদ্ধ করে ভালোভাবে পানি ঝরিয়ে নিন৤ বড় পাত্রে প্রচুর ফুটন্ত পানিতে নুডলস সেদ্ধ করুন, যাতে সেগুলো নাড়াচাড়ার জায়গা পায় আর একসঙ্গে জমাট বেঁধে না যায়৤",
-   "প্রথম ১ মিনিটে নুডলস এক-দুবার নাড়ুন, কারণ তখনই সেগুলো সবচেয়ে বেশি একসঙ্গে লেগে যায়৤",
    "নুডলস বাটিতে ভাগ করে ওপরে গরম গরুর মাংস ও সবজির ঝোল ঢেলে কুচি করা তাজা ধনেপাতা ও পেঁয়াজকলি ছিটিয়ে পরিবেশন করুন৤ সময় শেষ হওয়ার ১ মিনিট আগে একটি নুডলস খেয়ে দেখুন: নরম হবে কিন্তু মাঝখানটা একটু শক্ত থাকবে, একেবারে নরম ও গলে যাওয়া হবে না৤",
    "নুডলস সঙ্গে সঙ্গে ঝরিয়ে অল্প সস মাখিয়ে নিন, যাতে সস তৈরি হওয়ার সময় সেগুলো বসে থেকে লেগে না যায়৤"
   ],
@@ -9747,30 +10053,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 5488,
-   "protein": 380,
-   "carbs": 284,
-   "fat": 300,
-   "fiber_g": 85.6,
-   "sugar_g": 47.0,
-   "sodium_mg": 8366,
-   "saturated_fat_g": 164.5,
-   "vitamin_a_mcg": 998.6,
-   "vitamin_c_mg": 211.9,
-   "vitamin_d_mcg": 14.3,
-   "vitamin_e_mg": 26.5,
-   "vitamin_k_mcg": 876.7,
-   "vitamin_b1_mg": 4.3,
-   "vitamin_b6_mg": 12.6,
-   "vitamin_b12_mcg": 148.9,
-   "folate_mcg": 728.2,
-   "iron_mg": 106.3,
-   "calcium_mg": 1707.0,
-   "potassium_mg": 14945.2,
-   "magnesium_mg": 1339.3,
-   "zinc_mg": 159.5
+   "kcal": 3113.2,
+   "protein": 145.2,
+   "carbs": 364.7,
+   "fat": 133.2,
+   "fiber_g": 25.6,
+   "sugar_g": 27.6,
+   "sodium_mg": 4666,
+   "saturated_fat_g": 31.5,
+   "vitamin_a_mcg": 566.5,
+   "vitamin_c_mg": 125.2,
+   "vitamin_d_mcg": 8.1,
+   "vitamin_e_mg": 13.3,
+   "vitamin_k_mcg": 447.4,
+   "vitamin_b1_mg": 2.2,
+   "vitamin_b6_mg": 6.7,
+   "vitamin_b12_mcg": 84.5,
+   "folate_mcg": 383.1,
+   "iron_mg": 45.8,
+   "calcium_mg": 598.3,
+   "potassium_mg": 7528.0,
+   "magnesium_mg": 524.8,
+   "zinc_mg": 88.7
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "plain-flour",
@@ -9790,10 +10096,12 @@
    "garlic-cloves",
    "jira"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kyrgyz Lagman Noodles is a Noodles & Pasta dish from Kyrgyzstan.",
+  "description_bn": "কিরগিজ লাগমান নুডলস রেসিপি — Kyrgyzstan এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9906,17 +10214,19 @@
    "piyaj",
    "lobon-chikon",
    "black-pepper",
-   "tejpata"
+   "bay-leaf"
   ],
   "optional": [
    "dill",
    "parsley",
    "butter"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kyrgyz Beshbarmak is a Meat & Chicken dish from Kyrgyzstan.",
+  "description_bn": "কিরগিজ বেশবারমাক রেসিপি — Kyrgyzstan এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9990,7 +10300,7 @@
    "fat": 28,
    "fiber_g": 1.1,
    "sugar_g": 27.6,
-   "sodium_mg": 4703,
+   "sodium_mg": 1376,
    "saturated_fat_g": 15.9,
    "vitamin_a_mcg": 308.2,
    "vitamin_c_mg": 0.4,
@@ -10007,7 +10317,7 @@
    "magnesium_mg": 58.0,
    "zinc_mg": 2.0
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "darjeeling-cha",
@@ -10020,7 +10330,11 @@
    "daruchini"
   ],
   "description": "Kyrgyz Milk Tea — Kyrgyz tea brewed with milk and a little butter.",
-  "description_bn": "কিরগিজ দুধ চা — দুধ ও সামান্য মাখন দিয়ে তৈরি কিরগিজ চা।"
+  "description_bn": "কিরগিজ দুধ চা — দুধ ও সামান্য মাখন দিয়ে তৈরি কিরগিজ চা।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kyrgyzstan-lagman",
@@ -10097,30 +10411,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 6060,
-   "protein": 416,
-   "carbs": 336,
-   "fat": 336,
-   "fiber_g": 63.8,
-   "sugar_g": 39.7,
-   "sodium_mg": 2218,
-   "saturated_fat_g": 165.8,
-   "vitamin_a_mcg": 889.8,
-   "vitamin_c_mg": 183.8,
-   "vitamin_d_mcg": 14.6,
-   "vitamin_e_mg": 24.1,
-   "vitamin_k_mcg": 729.7,
-   "vitamin_b1_mg": 4.1,
-   "vitamin_b6_mg": 12.2,
-   "vitamin_b12_mcg": 153.1,
-   "folate_mcg": 696.5,
-   "iron_mg": 94.9,
-   "calcium_mg": 1311.1,
-   "potassium_mg": 13708.1,
-   "magnesium_mg": 1114.7,
-   "zinc_mg": 162.3
+   "kcal": 3466.6,
+   "protein": 171.7,
+   "carbs": 349.0,
+   "fat": 162.5,
+   "fiber_g": 26.3,
+   "sugar_g": 22.6,
+   "sodium_mg": 1300,
+   "saturated_fat_g": 37.7,
+   "vitamin_a_mcg": 735.3,
+   "vitamin_c_mg": 117.6,
+   "vitamin_d_mcg": 8.6,
+   "vitamin_e_mg": 14.3,
+   "vitamin_k_mcg": 622.7,
+   "vitamin_b1_mg": 2.3,
+   "vitamin_b6_mg": 7.1,
+   "vitamin_b12_mcg": 90.5,
+   "folate_mcg": 483.6,
+   "iron_mg": 49.9,
+   "calcium_mg": 624.2,
+   "potassium_mg": 7778.5,
+   "magnesium_mg": 573.1,
+   "zinc_mg": 95.1
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "whole-wheat-flour",
@@ -10138,10 +10452,12 @@
    "vegetable-oil",
    "goru-stock"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kyrgyzstan Lagman is a Noodles & Pasta dish from Kyrgyzstan.",
+  "description_bn": "কিরগিজস্তান লাগমান রেসিপি — Kyrgyzstan এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10254,10 +10570,12 @@
    "red-onion",
    "flatbreads"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kyrgyz Lamb Shashlik is a BBQ & Grill dish from Kyrgyzstan.",
+  "description_bn": "কিরগিজ ল্যাম্ব শাশলিক রেসিপি — Kyrgyzstan এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10331,30 +10649,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 4496,
-   "protein": 148,
-   "carbs": 444,
-   "fat": 228,
-   "fiber_g": 32.8,
-   "sugar_g": 117.1,
-   "sodium_mg": 679,
-   "saturated_fat_g": 42.8,
-   "vitamin_a_mcg": 430.2,
-   "vitamin_c_mg": 301.0,
-   "vitamin_d_mcg": 3.4,
-   "vitamin_e_mg": 7.4,
-   "vitamin_k_mcg": 336.3,
-   "vitamin_b1_mg": 2.5,
-   "vitamin_b6_mg": 5.1,
-   "vitamin_b12_mcg": 40.3,
-   "folate_mcg": 783.3,
-   "iron_mg": 33.9,
-   "calcium_mg": 650.3,
-   "potassium_mg": 6899.1,
-   "magnesium_mg": 593.1,
-   "zinc_mg": 51.4
+   "kcal": 4019.2,
+   "protein": 216.3,
+   "carbs": 600.4,
+   "fat": 106.0,
+   "fiber_g": 29.3,
+   "sugar_g": 104.6,
+   "sodium_mg": 607,
+   "saturated_fat_g": 37.5,
+   "vitamin_a_mcg": 384.6,
+   "vitamin_c_mg": 269.1,
+   "vitamin_d_mcg": 3.0,
+   "vitamin_e_mg": 6.6,
+   "vitamin_k_mcg": 300.7,
+   "vitamin_b1_mg": 2.2,
+   "vitamin_b6_mg": 4.5,
+   "vitamin_b12_mcg": 36.0,
+   "folate_mcg": 700.2,
+   "iron_mg": 30.3,
+   "calcium_mg": 581.4,
+   "potassium_mg": 6167.5,
+   "magnesium_mg": 530.2,
+   "zinc_mg": 46.0
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "atap",
@@ -10370,7 +10688,11 @@
    "capsicum"
   ],
   "description": "Fragrant rice pilaf with carrots, meat and chickpeas — Kyrgyzstan's celebration dish.",
-  "description_bn": "গাজর, মাংস ও ছোলা দিয়ে সুগন্ধি পোলাও — কিরগিজস্তানের উৎসবের খাবার।"
+  "description_bn": "গাজর, মাংস ও ছোলা দিয়ে সুগন্ধি পোলাও — কিরগিজস্তানের উৎসবের খাবার।",
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kyrgyz-chalap",
@@ -10437,7 +10759,7 @@
    "fat": 16,
    "fiber_g": 1.9,
    "sugar_g": 28.0,
-   "sodium_mg": 4938,
+   "sodium_mg": 1420,
    "saturated_fat_g": 10.6,
    "vitamin_a_mcg": 284.2,
    "vitamin_c_mg": 133.9,
@@ -10454,7 +10776,7 @@
    "magnesium_mg": 125.9,
    "zinc_mg": 3.7
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "plain-yogurt",
@@ -10464,10 +10786,12 @@
    "ice"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Kyrgyz Chalap is a Drinks dish from Kyrgyzstan.",
+  "description_bn": "কিরগিজ চালাপ রেসিপি — Kyrgyzstan এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10551,30 +10875,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 4944,
-   "protein": 400,
-   "carbs": 264,
-   "fat": 240,
-   "fiber_g": 60.4,
-   "sugar_g": 25.4,
-   "sodium_mg": 4818,
-   "saturated_fat_g": 89.3,
-   "vitamin_a_mcg": 419.3,
-   "vitamin_c_mg": 99.2,
-   "vitamin_d_mcg": 6.8,
-   "vitamin_e_mg": 15.0,
-   "vitamin_k_mcg": 415.1,
-   "vitamin_b1_mg": 3.2,
-   "vitamin_b6_mg": 7.5,
-   "vitamin_b12_mcg": 82.1,
-   "folate_mcg": 398.2,
-   "iron_mg": 58.4,
-   "calcium_mg": 807.4,
-   "potassium_mg": 8311.1,
-   "magnesium_mg": 900.4,
-   "zinc_mg": 91.5
+   "kcal": 4607.4,
+   "protein": 371.9,
+   "carbs": 329.1,
+   "fat": 192.4,
+   "fiber_g": 56.3,
+   "sugar_g": 23.6,
+   "sodium_mg": 4490,
+   "saturated_fat_g": 78.0,
+   "vitamin_a_mcg": 390.8,
+   "vitamin_c_mg": 92.5,
+   "vitamin_d_mcg": 6.4,
+   "vitamin_e_mg": 14.0,
+   "vitamin_k_mcg": 386.8,
+   "vitamin_b1_mg": 3.0,
+   "vitamin_b6_mg": 7.0,
+   "vitamin_b12_mcg": 76.5,
+   "folate_mcg": 371.1,
+   "iron_mg": 54.4,
+   "calcium_mg": 752.4,
+   "potassium_mg": 7745.2,
+   "magnesium_mg": 839.1,
+   "zinc_mg": 85.2
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "wheat-noodles",
@@ -10595,10 +10919,12 @@
    "black-pepper",
    "dill"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kyrgyz Lagman is a Noodles & Pasta dish from Kyrgyzstan.",
+  "description_bn": "কিরগিজ লাগমান রেসিপি — Kyrgyzstan এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10715,10 +11041,12 @@
    "capsicum",
    "lavash-bread"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kyrgyz Shashlik is a BBQ & Grill dish from Kyrgyzstan.",
+  "description_bn": "কিরগিজ শাশলিক রেসিপি — Kyrgyzstan এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10826,10 +11154,12 @@
    "mint-leaves"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Kyrgyz Sea Buckthorn Tea is a Drinks dish from Kyrgyzstan.",
+  "description_bn": "কিরগিজ সি বাকথর্ন চা রেসিপি — Kyrgyzstan এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10944,10 +11274,12 @@
    "modhu",
    "moida"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kyrgyz Boorsok is a Bread & Roti dish from Kyrgyzstan.",
+  "description_bn": "কিরগিজ বুরসক রেসিপি — Kyrgyzstan এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kyrgyzstan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11006,7 +11338,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 741.5,
    "protein": 45.4,
@@ -11049,7 +11381,10 @@
   "description": "Kazan Kebab — lamb and potatoes slow-cooked in a kazan pot with onion and carrot.",
   "description_bn": "কাজান কাবাব — কাজান পাত্রে পেঁয়াজ ও গাজর দিয়ে ধীরে রান্না করা ভেড়ার মাংস ও আলু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-olivier-salad",
@@ -11089,15 +11424,15 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash Potato, Carrot, Egg, Cucumber, Green Peas, Mayonnaise, Dill and Chicken Breast and cut into even pieces.",
+   "Wash Potato, Carrot, Egg, Cucumber, Green Peas and Chicken Breast and cut into even pieces.",
    "Put Potato, Carrot, Egg, Cucumber, Green Peas, Mayonnaise and Chicken Breast in a large bowl.",
-   "Drizzle over Mayonnaise and Mustard (Prepared) and toss gently.",
-   "Add Mustard (Prepared) and Black Pepper and mix once more.",
+   "Drizzle over Mayonnaise and Mustard and toss gently.",
+   "Add Mustard and Black Pepper and mix once more.",
    "Sprinkle over Dill just before serving.",
    "Serve fresh."
   ],
   "steps_bn": [
-   "আলু, গাজর, ডিম, শসা, সবুজ মটর, মেয়োনিজ, ডিল ও মুরগির বুকের মাংস ধুয়ে সমান টুকরো করে কাটুন।",
+   "আলু, গাজর, ডিম, শসা, সবুজ মটর ও মুরগির বুকের মাংস ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে আলু, গাজর, ডিম, শসা, সবুজ মটর, মেয়োনিজ ও মুরগির বুকের মাংস রাখুন।",
    "উপরে মেয়োনিজ ও সরষে সস ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "সরষে সস ও গোলমরিচ যোগ করে আরও একবার মিশিয়ে নিন।",
@@ -11107,7 +11442,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 753.4,
    "protein": 60.8,
@@ -11151,7 +11486,10 @@
   "description": "Kyrgyz Olivier Salad — diced potato, carrot, egg and chicken in mayonnaise.",
   "description_bn": "কিরগিজ অলিভিয়ে সালাদ — আলু, গাজর, ডিম ও মুরগি দিয়ে মেয়োনেজে মাখা সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "herring-under-fur-coat-kg",
@@ -11189,7 +11527,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Herring, Potato, Beetroot, Carrot, Egg, Onion and Mayonnaise — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Herring, Potato, Beetroot, Carrot, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
    "Add Herring, Potato, Beetroot, Carrot, Egg and Mayonnaise and stir to mix everything together.",
@@ -11199,7 +11537,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "হেরিং মাছ, আলু, বিটরুট, গাজর, ডিম, পেঁয়াজ ও মেয়োনিজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "হেরিং মাছ, আলু, বিটরুট, গাজর, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "হেরিং মাছ, আলু, বিটরুট, গাজর, ডিম ও মেয়োনিজ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11211,7 +11549,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 764.3,
    "protein": 48.0,
@@ -11254,7 +11592,10 @@
   "description": "Herring under Fur Coat — layered herring salad with beetroot, potato and egg.",
   "description_bn": "হেরিং আন্ডার ফার কোট — বিট, আলু ও ডিমের স্তর দিয়ে তৈরি হেরিং মাছের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "medovik-kg",
@@ -11290,16 +11631,16 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Egg and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Milk and Cream in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Egg, Sugar, Milk and Cream and stir to mix everything together.",
+   "Add Refined Flour, Egg, Sugar, Milk and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Walnut and Vanilla Bean near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, ডিম ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, দুধ ও ক্রিম গরম করুন।",
    "ময়দা, ডিম, চিনি, দুধ ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -11310,7 +11651,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1470.9,
    "protein": 42.9,
@@ -11352,7 +11693,10 @@
   "description": "Medovik — layered honey cake with buttercream and soft sponge layers.",
   "description_bn": "মেদোভিক — মাখনের ক্রিম ও নরম স্পঞ্জের স্তর দিয়ে তৈরি মধুর কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "sharlotka-kg",
@@ -11388,16 +11732,16 @@
    "দুধ"
   ],
   "steps_en": [
-   "Wash and prepare Apple, Moida (Refined Flour), Egg, Sugar and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Apple and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Milk in a large pot over medium heat.",
-   "Add Apple, Moida (Refined Flour), Egg, Sugar, Vanilla Bean and Milk and stir to mix everything together.",
+   "Add Apple, Refined Flour, Egg, Sugar, Vanilla Bean and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cinnamon and Milk near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "আপেল, ময়দা, ডিম, চিনি ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আপেল ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও দুধ গরম করুন।",
    "আপেল, ময়দা, ডিম, চিনি, ভ্যানিলা বিন ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -11408,7 +11752,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1161.6,
    "protein": 37.3,
@@ -11450,7 +11794,10 @@
   "description": "Sharlotka — light apple sponge cake baked with butter and vanilla.",
   "description_bn": "শার্লটকা — মাখন ও ভ্যানিলা দিয়ে সেঁকা হালকা আপেলের স্পঞ্জ কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "blini-kg",
@@ -11486,16 +11833,16 @@
    "কিশমিশ"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Egg, Sugar and Yeast — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Milk, Butter and Cream in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Egg, Sugar, Yeast, Milk and Cream and stir to mix everything together.",
+   "Add Refined Flour, Egg, Sugar, Yeast, Milk and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Cream and Kishmish (Raisins) near the end so they stay fresh.",
+   "Stir in Cream and Raisins near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, ডিম, চিনি ও ইস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ, মাখন ও ক্রিম গরম করুন।",
    "ময়দা, ডিম, চিনি, ইস্ট, দুধ ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -11506,7 +11853,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1336.3,
    "protein": 41.0,
@@ -11548,7 +11895,10 @@
   "description": "Blini — thin golden pancakes served with cream and sweet toppings.",
   "description_bn": "ব্লিনি — ক্রিম ও মিষ্টি টপিং দিয়ে পরিবেশিত পাতলা সোনালি প্যানকেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "syrniki-kg",
@@ -11584,16 +11934,16 @@
    "কিশমিশ"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Egg, Sugar and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Cheese Curds, Butter and Cream in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Egg, Sugar, Vanilla Bean and Cream and stir to mix everything together.",
+   "Add Refined Flour, Egg, Sugar, Vanilla Bean and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Cream and Kishmish (Raisins) near the end so they stay fresh.",
+   "Stir in Cream and Raisins near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, ডিম, চিনি ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে চিজ কার্ড, মাখন ও ক্রিম গরম করুন।",
    "ময়দা, ডিম, চিনি, ভ্যানিলা বিন ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -11604,7 +11954,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1676.5,
    "protein": 58.7,
@@ -11646,7 +11996,10 @@
   "description": "Syrniki — soft cottage cheese pancakes fried golden and served warm.",
   "description_bn": "সিরনিকি — সোনালি করে ভাজা নরম ছানার প্যানকেক, গরম গরম পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kompot-kg",
@@ -11680,7 +12033,7 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Wash and prepare Apple, Cherry, Sugar, Lemon and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Apple, Cherry and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
    "Add Apple, Cherry, Sugar, Lemon and Water and stir to mix everything together.",
@@ -11690,7 +12043,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আপেল, চেরি, চিনি, লেবু ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আপেল, চেরি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আপেল, চেরি, চিনি, লেবু ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11702,7 +12055,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 174.5,
    "protein": 1.9,
@@ -11743,7 +12096,10 @@
   "description": "Kompot — gently simmered fruit drink made from apple, cherry and cinnamon.",
   "description_bn": "কমপট — আপেল, চেরি ও দারুচিনি দিয়ে ধীরে সেদ্ধ করা ফলের পানীয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-vinegret",
@@ -11803,7 +12159,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 587.9,
    "protein": 17.0,
@@ -11846,7 +12202,10 @@
   "description": "Kyrgyz Vinegret — beetroot and potato salad with pickles and peas.",
   "description_bn": "কিরগিজ ভিনেগ্রেত — বিট, আলু, আচার ও মটর দিয়ে তৈরি সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "ferghana-plov-kg",
@@ -11889,7 +12248,7 @@
    "Add Onion and cook until soft and fragrant, stirring often, then add Cumin and Black Pepper and stir until fragrant.",
    "Add Long-Grain White Rice, Lamb, Carrot and Canned Chickpeas and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Kishmish (Raisins) and Garlic near the end so they stay fresh.",
+   "Stir in Raisins and Garlic near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -11906,7 +12265,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1534.5,
    "protein": 63.2,
@@ -11949,7 +12308,10 @@
   "description": "Ferghana Plov — fragrant rice pilaf with lamb, carrot and chickpeas.",
   "description_bn": "ফেরগানা প্লভ — ভেড়ার মাংস, গাজর ও ছোলা দিয়ে সুগন্ধি ভাতের পোলাও।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "balyk-shorpo-kyrgyz",
@@ -12009,7 +12371,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 480.2,
    "protein": 49.1,
@@ -12052,7 +12414,10 @@
   "description": "Clear trout soup with potato, onion and pepper from Issyk-Kul waters.",
   "description_bn": "আলু, পেঁয়াজ ও ক্যাপসিকাম দিয়ে পরিষ্কার ট্রাউট মাছের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "took-shorpo-kyrgyz",
@@ -12090,7 +12455,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Potato, Onion, Carrot and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Potato, Onion and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Chicken, Potato and Carrot and stir to mix everything together.",
@@ -12100,7 +12465,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, আলু, পেঁয়াজ, গাজর ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, আলু, পেঁয়াজ ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মুরগি, আলু ও গাজর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12112,7 +12477,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 584.3,
    "protein": 69.8,
@@ -12155,7 +12520,10 @@
   "description": "Homely chicken soup with potato, carrot and fresh dill.",
   "description_bn": "আলু, গাজর ও তাজা ডিল দিয়ে ঘরোয়া মুরগির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "grechka-mushroom-kyrgyz",
@@ -12191,7 +12559,7 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Buckwheat, Mushroom and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mushroom and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Buckwheat, Mushroom and Cream and stir to mix everything together.",
@@ -12201,7 +12569,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "বাকউইট, মাশরুম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মাশরুম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "বাকউইট, মাশরুম ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12213,7 +12581,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1060.1,
    "protein": 35.0,
@@ -12255,7 +12623,10 @@
   "description": "Toasted buckwheat pan-fried with mushrooms, onion and butter.",
   "description_bn": "মাশরুম, পেঁয়াজ ও মাখনে ভাজা ভাজা বাকহুইট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "tary-botko-kyrgyz",
@@ -12289,16 +12660,16 @@
    "দারুচিনি"
   ],
   "steps_en": [
-   "Wash and prepare Millet (Proso Millet), Sugar and Dates — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Dates — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Butter in a large pot over medium heat.",
-   "Add Millet (Proso Millet), Sugar, Dates and Milk and stir to mix everything together.",
+   "Add Millet, Sugar, Dates and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Almond and Cinnamon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মিলেট (চিনা), চিনি ও খেজুর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "খেজুর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "মিলেট (চিনা), চিনি, খেজুর ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -12309,7 +12680,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1229.9,
    "protein": 28.1,
@@ -12350,7 +12721,10 @@
   "description": "Creamy millet porridge cooked in milk with dates and butter.",
   "description_bn": "খেজুর ও মাখন দিয়ে দুধে রান্না করা ক্রিমি বাজরার পায়েস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "arpa-botko-kyrgyz",
@@ -12404,7 +12778,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1108.3,
    "protein": 34.8,
@@ -12445,7 +12819,10 @@
   "description": "Slow-cooked barley porridge in milk with almond and butter.",
   "description_bn": "বাদাম ও মাখন দিয়ে দুধে ধীরে রান্না করা যবের পায়েস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-cucumber-salad",
@@ -12481,15 +12858,15 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash Cucumber, Tomato, Onion and Dill and cut into even pieces.",
+   "Wash Cucumber, Tomato and Onion and cut into even pieces.",
    "Put Cucumber and Tomato in a large bowl.",
-   "Drizzle over Yogurt (Doi) and Olive Oil and toss gently.",
+   "Drizzle over Yogurt and Olive Oil and toss gently.",
    "Add Black Pepper and Lemon and mix once more.",
    "Sprinkle over Dill just before serving.",
    "Serve fresh."
   ],
   "steps_bn": [
-   "শসা, টমেটো, পেঁয়াজ ও ডিল ধুয়ে সমান টুকরো করে কাটুন।",
+   "শসা, টমেটো ও পেঁয়াজ ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে শসা ও টমেটো রাখুন।",
    "উপরে দই ও জলপাই তেল ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "গোলমরিচ ও লেবু যোগ করে আরও একবার মিশিয়ে নিন।",
@@ -12499,7 +12876,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 342.1,
    "protein": 7.7,
@@ -12541,7 +12918,10 @@
   "description": "Crisp cucumber and tomato salad with dill yoghurt dressing.",
   "description_bn": "ডিল-দইয়ের ড্রেসিংয়ে মচমচে শসা ও টমেটোর সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-radish-salad",
@@ -12575,7 +12955,7 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash Radish, Onion, Dill and Lemon and cut into even pieces.",
+   "Wash Radish, Onion and Lemon and cut into even pieces.",
    "Put Radish and Lemon in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Add Black Pepper and Tomato and mix once more.",
@@ -12583,7 +12963,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "মুলা, পেঁয়াজ, ডিল ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
+   "মুলা, পেঁয়াজ ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে মুলা ও লেবু রাখুন।",
    "উপরে জলপাই তেল ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "গোলমরিচ ও টমেটো যোগ করে আরও একবার মিশিয়ে নিন।",
@@ -12593,7 +12973,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 282.6,
    "protein": 4.2,
@@ -12634,7 +13014,10 @@
   "description": "Sharp radish salad with onion, dill and lemon dressing.",
   "description_bn": "পেঁয়াজ, ডিল ও লেবুর ড্রেসিংয়ে ঝাঁঝালো মূলার সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-cabbage-soup",
@@ -12694,7 +13077,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 306.2,
    "protein": 10.4,
@@ -12737,7 +13120,10 @@
   "description": "Hearty cabbage soup with potato, carrot and tomato.",
   "description_bn": "আলু, গাজর ও টমেটো দিয়ে ঘন বাঁধাকপির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-fried-eggplant",
@@ -12775,17 +13161,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Tomato, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a pan over medium heat.",
    "Add Garlic and Onion and cook until soft and fragrant, stirring often.",
-   "Add Eggplant (Brinjal) and Tomato in a single layer and fry until golden on one side.",
+   "Add Eggplant and Tomato in a single layer and fry until golden on one side.",
    "Turn them over and fry the other side until golden and cooked through.",
    "Stir in Black Pepper, Capsicum and Lemon near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেগুন, টমেটো, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বেগুন, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "কড়াইয়ে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "বেগুন ও টমেটো এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
@@ -12797,7 +13183,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 340.3,
    "protein": 6.5,
@@ -12840,7 +13226,10 @@
   "description": "Pan-fried eggplant slices with tomato, garlic and fresh parsley.",
   "description_bn": "টমেটো, রসুন ও তাজা পার্সলে দিয়ে ভাজা বেগুনের টুকরো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-stewed-cabbage",
@@ -12900,7 +13289,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 690.7,
    "protein": 59.4,
@@ -12943,7 +13332,10 @@
   "description": "Cabbage slowly stewed with beef, tomato and carrot.",
   "description_bn": "গরুর মাংস, টমেটো ও গাজরের সঙ্গে ধীরে রান্না করা বাঁধাকপি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-tomato-salad",
@@ -12981,7 +13373,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash Tomato, Cucumber, Onion, Dill and Lemon and cut into even pieces.",
+   "Wash Tomato, Cucumber, Onion and Lemon and cut into even pieces.",
    "Put Tomato, Cucumber and Lemon in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Sprinkle over Black Pepper and toss once more.",
@@ -12990,7 +13382,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "টমেটো, শসা, পেঁয়াজ, ডিল ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
+   "টমেটো, শসা, পেঁয়াজ ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে টমেটো, শসা ও লেবু রাখুন।",
    "উপরে জলপাই তেল ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে গোলমরিচ ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -13001,7 +13393,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 314.7,
    "protein": 5.8,
@@ -13044,7 +13436,10 @@
   "description": "Simple tomato and cucumber salad with onion, dill and lemon dressing.",
   "description_bn": "পেঁয়াজ, ডিল ও লেবুর ড্রেসিংয়ে টমেটো ও শসার সাধারণ সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-green-bean-salad",
@@ -13082,7 +13477,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash Green Beans, Tomato, Onion, Vinegar and Parsley and cut into even pieces.",
+   "Wash Green Beans, Tomato and Onion and cut into even pieces.",
    "Put Green Beans, Tomato and Vinegar in a large bowl.",
    "Drizzle over Olive Oil and Vinegar and toss gently.",
    "Sprinkle over Garlic and toss once more.",
@@ -13091,7 +13486,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "সবুজ শিম, টমেটো, পেঁয়াজ, ভিনেগার ও পার্সলে ধুয়ে সমান টুকরো করে কাটুন।",
+   "সবুজ শিম, টমেটো ও পেঁয়াজ ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে সবুজ শিম, টমেটো ও ভিনেগার রাখুন।",
    "উপরে জলপাই তেল ও ভিনেগার ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে রসুন ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -13102,7 +13497,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 461.6,
    "protein": 18.8,
@@ -13145,7 +13540,10 @@
   "description": "Green beans cooked with tomato and onion, dressed with oil and vinegar.",
   "description_bn": "টমেটো ও পেঁয়াজ দিয়ে রান্না করা সবুজ শিম, তেল ও ভিনেগারে মাখানো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-mushroom-soup",
@@ -13185,7 +13583,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Mushroom, Potato, Carrot, Onion and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mushroom, Potato, Carrot and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Mushroom, Potato, Carrot, Water and Cream and stir to mix everything together.",
@@ -13195,7 +13593,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মাশরুম, আলু, গাজর, পেঁয়াজ ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মাশরুম, আলু, গাজর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মাশরুম, আলু, গাজর, পানি ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13207,7 +13605,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 427.3,
    "protein": 12.5,
@@ -13251,7 +13649,10 @@
   "description": "Creamy mushroom soup with potato, carrot and onion.",
   "description_bn": "আলু, গাজর ও পেঁয়াজ দিয়ে তৈরি মাশরুমের ক্রিম স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-lentil-soup",
@@ -13291,7 +13692,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Green Lentil, Carrot, Potato, Onion, Tomato and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Green Lentil, Carrot, Potato, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Green Lentil, Carrot, Potato, Tomato and Water and stir to mix everything together.",
@@ -13301,7 +13702,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "সবুজ মসুর ডাল, গাজর, আলু, পেঁয়াজ, টমেটো ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সবুজ মসুর ডাল, গাজর, আলু, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "সবুজ মসুর ডাল, গাজর, আলু, টমেটো ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13313,7 +13714,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 780.5,
    "protein": 44.5,
@@ -13357,7 +13758,10 @@
   "description": "Filling lentil soup with carrot, potato and tomato, cooked slowly.",
   "description_bn": "গাজর, আলু ও টমেটো দিয়ে ধীরে রান্না করা ভরপুর মসুর ডালের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-pea-soup",
@@ -13397,7 +13801,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Green Peas, Potato, Carrot, Onion and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Green Peas, Potato, Carrot and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Green Peas, Potato, Carrot, Water and Cream and stir to mix everything together.",
@@ -13407,7 +13811,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "সবুজ মটর, আলু, গাজর, পেঁয়াজ ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সবুজ মটর, আলু, গাজর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "সবুজ মটর, আলু, গাজর, পানি ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13419,7 +13823,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 515.8,
    "protein": 16.0,
@@ -13463,7 +13867,10 @@
   "description": "Gentle pea soup with potato and carrot, finished with a swirl of cream.",
   "description_bn": "আলু ও গাজর দিয়ে তৈরি নরম মটরশুঁটির স্যুপ, ক্রিম দিয়ে শেষ করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-oat-porridge",
@@ -13519,7 +13926,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 946.1,
    "protein": 30.1,
@@ -13561,7 +13968,10 @@
   "description": "Warm oat porridge cooked in milk with butter, sugar and vanilla.",
   "description_bn": "দুধে রান্না করা গরম ওটসের পোরিজ, মাখন, চিনি ও ভ্যানিলা মেশানো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-stuffed-peppers",
@@ -13599,10 +14009,10 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Capsicum, Long-Grain White Rice, Beef Mince (Keema), Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Capsicum, Long-Grain White Rice, Beef Mince, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Sour Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Capsicum, Long-Grain White Rice, Beef Mince (Keema), Tomato and Sour Cream and stir to mix everything together.",
+   "Add Capsicum, Long-Grain White Rice, Beef Mince, Tomato and Sour Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Sour Cream and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -13621,7 +14031,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1357.0,
    "protein": 49.0,
@@ -13664,7 +14074,10 @@
   "description": "Sweet peppers stuffed with seasoned minced beef and rice, baked in tomato.",
   "description_bn": "মসলা মাখানো কিমা ও ভাতের পুর ভরা মিষ্টি মরিচ, টমেটোতে বেক করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-cabbage-rolls",
@@ -13702,10 +14115,10 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Cabbage, Long-Grain White Rice, Beef Mince (Keema), Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cabbage, Long-Grain White Rice, Beef Mince, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Sour Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Cabbage, Long-Grain White Rice, Beef Mince (Keema), Tomato and Sour Cream and stir to mix everything together.",
+   "Add Cabbage, Long-Grain White Rice, Beef Mince, Tomato and Sour Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Sour Cream and Dill near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -13724,7 +14137,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1365.2,
    "protein": 49.6,
@@ -13767,7 +14180,10 @@
   "description": "Cabbage leaves rolled around minced beef and rice, simmered in tomato sauce.",
   "description_bn": "কিমা ও ভাতের পুরে মোড়ানো বাঁধাকপির পাতা, টমেটো সসে সিদ্ধ করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-milk-soup",
@@ -13803,7 +14219,7 @@
    "স্ট্রবেরি"
   ],
   "steps_en": [
-   "Get Water, Rice Vermicelli, Sugar and Vanilla Bean ready before you start.",
+   "Wash and prepare Rice Vermicelli — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Butter in a large pot over medium heat.",
    "Add Water, Rice Vermicelli, Sugar, Vanilla Bean and Milk and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
@@ -13812,7 +14228,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "পানি, চালের সেমাই, চিনি ও ভ্যানিলা বিন প্রস্তুত রাখুন।",
+   "চালের সেমাই ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "পানি, চালের সেমাই, চিনি, ভ্যানিলা বিন ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে হালকা আঁচে সেদ্ধ করুন, যতক্ষণ না সবকিছু নরম হয় ও স্বাদ মিশে যায়।",
@@ -13823,7 +14239,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 706.6,
    "protein": 10.9,
@@ -13865,7 +14281,10 @@
   "description": "Sweet milk soup with fine vermicelli, butter and vanilla, served warm.",
   "description_bn": "সরু সেমাই, মাখন ও ভ্যানিলা দিয়ে তৈরি মিষ্টি দুধের স্যুপ, গরম পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-fried-eggs-tomato",
@@ -13903,7 +14322,7 @@
    "ফেটা পনির"
   ],
   "steps_en": [
-   "Wash and prepare Egg, Tomato, Onion, Capsicum and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Feta Cheese in a pan over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Egg, Tomato and Capsicum in a single layer and fry until golden on one side.",
@@ -13913,7 +14332,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ডিম, টমেটো, পেঁয়াজ, ক্যাপসিকাম ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "কড়াইয়ে মাঝারি আঁচে মাখন ও ফেটা পনির গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ডিম, টমেটো ও ক্যাপসিকাম এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
@@ -13925,7 +14344,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 627.5,
    "protein": 31.5,
@@ -13968,7 +14387,10 @@
   "description": "Eggs fried with tomato, onion and sweet pepper, a quick home breakfast.",
   "description_bn": "টমেটো, পেঁয়াজ ও মিষ্টি মরিচ দিয়ে ভাজা ডিম, দ্রুত ঘরের নাশতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "sut-botko-kyrgyz",
@@ -14002,16 +14424,16 @@
    "বাদাম"
   ],
   "steps_en": [
-   "Get Long-Grain White Rice, Sugar and Vanilla Bean ready before you start.",
+   "Wash and prepare Long-Grain White Rice — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Butter in a large pot over medium heat.",
    "Add Long-Grain White Rice, Sugar, Vanilla Bean and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Golden Raisins (Sultanas) and Almonds (Badam) near the end so they stay fresh.",
+   "Stir in Golden Raisins and Almonds near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "লম্বা দানার সাদা চাল, চিনি ও ভ্যানিলা বিন প্রস্তুত রাখুন।",
+   "লম্বা দানার সাদা চাল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "লম্বা দানার সাদা চাল, চিনি, ভ্যানিলা বিন ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14022,7 +14444,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1276.4,
    "protein": 25.6,
@@ -14063,7 +14485,10 @@
   "description": "A creamy milk rice porridge served warm for breakfast.",
   "description_bn": "ক্রিমি দুধের ভাতের পায়েস গরম গরম সকালের নাস্তায় পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kumra-botko-kyrgyz",
@@ -14097,16 +14522,16 @@
    "সোনালি কিশমিশ (সুলতানা)"
   ],
   "steps_en": [
-   "Wash and prepare Pumpkin, Long-Grain White Rice and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin and Long-Grain White Rice — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Butter in a large pot over medium heat.",
    "Add Pumpkin, Long-Grain White Rice, Sugar and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Vanilla Bean and Golden Raisins (Sultanas) near the end so they stay fresh.",
+   "Stir in Vanilla Bean and Golden Raisins near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কুমড়া, লম্বা দানার সাদা চাল ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া ও লম্বা দানার সাদা চাল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "কুমড়া, লম্বা দানার সাদা চাল, চিনি ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14117,7 +14542,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1141.7,
    "protein": 20.7,
@@ -14145,7 +14570,7 @@
   "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "milk",
    "white-rice-long-grain",
    "butter",
@@ -14158,7 +14583,10 @@
   "description": "A sweet pumpkin and rice porridge cooked in milk until soft and creamy.",
   "description_bn": "মিষ্টি কুমড়া ও ভাতের পায়েস দুধে সেদ্ধ করে নরম ও ক্রিমি করে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "manka-botko-kyrgyz",
@@ -14192,11 +14620,11 @@
    "বাদাম"
   ],
   "steps_en": [
-   "Get Semolina (Suji), Sugar and Vanilla Bean ready before you start.",
+   "Get Semolina, Sugar and Vanilla Bean ready before you start.",
    "Heat Milk and Butter in a large pot over medium heat.",
-   "Add Semolina (Suji), Sugar, Vanilla Bean and Milk and stir to mix everything together.",
+   "Add Semolina, Sugar, Vanilla Bean and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Golden Raisins (Sultanas) and Almonds (Badam) near the end so they stay fresh.",
+   "Stir in Golden Raisins and Almonds near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -14212,7 +14640,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 906.3,
    "protein": 24.1,
@@ -14253,7 +14681,10 @@
   "description": "A smooth semolina porridge cooked in milk and served warm with butter.",
   "description_bn": "দুধে রান্না করা মসৃণ সুজির পায়েস মাখন দিয়ে গরম গরম পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-fried-fish",
@@ -14291,17 +14722,17 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Carp Fish, Moida (Refined Flour), Onion and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Carp Fish, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Sunflower Oil in a pan over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Carp Fish, Moida (Refined Flour) and Lemon in a single layer and fry until golden on one side.",
+   "Add Carp Fish, Refined Flour and Lemon in a single layer and fry until golden on one side.",
    "Turn them over and fry the other side until golden and cooked through.",
    "Stir in Dill, Tomato and Garlic near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কার্প মাছ, ময়দা, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কার্প মাছ, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "কড়াইয়ে মাঝারি আঁচে সূর্যমুখী তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কার্প মাছ, ময়দা ও লেবু এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
@@ -14313,7 +14744,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1255.5,
    "protein": 59.9,
@@ -14356,7 +14787,10 @@
   "description": "Freshwater fish coated in flour and fried crisp, served with onion and lemon.",
   "description_bn": "মিঠা পানির মাছ আটায় মাখিয়ে মচমচে করে ভেজে পেঁয়াজ ও লেবু দিয়ে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "tandyr-took-kyrgyz",
@@ -14418,7 +14852,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 622.4,
    "protein": 66.6,
@@ -14462,7 +14896,10 @@
   "description": "Chicken marinated with onion and spices, roasted in a clay tandyr oven.",
   "description_bn": "পেঁয়াজ ও মশলায় মাখানো মুরগি মাটির তান্দির চুলায় রোস্ট করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-eggplant-caviar",
@@ -14502,10 +14939,10 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Tomato, Onion and Carrot — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant, Tomato, Onion and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat Sunflower Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Eggplant (Brinjal), Tomato and Carrot and stir to mix everything together.",
+   "Add Eggplant, Tomato and Carrot and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley, Capsicum and Dill near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -14524,7 +14961,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 371.1,
    "protein": 7.2,
@@ -14568,7 +15005,10 @@
   "description": "A savoury spread of cooked eggplant, tomato and carrot, served cool with bread.",
   "description_bn": "বেগুন, টমেটো ও গাজর রান্না করে তৈরি সুস্বাদু স্প্রেড ঠান্ডা করে রুটির সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-zucchini-fritters",
@@ -14608,17 +15048,17 @@
    "বেকিং পাউডার"
   ],
   "steps_en": [
-   "Wash and prepare Zucchini, Egg, Moida (Refined Flour) and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Zucchini and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Sour Cream in a pan over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Zucchini, Egg and Moida (Refined Flour) in a single layer and fry until golden on one side.",
+   "Add Zucchini, Egg and Refined Flour in a single layer and fry until golden on one side.",
    "Turn them over and fry the other side until golden and cooked through.",
    "Stir in Onion, Parsley and Baking Powder near the end so they stay fresh.",
    "Sprinkle over Dill just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "জুকিনি, ডিম, ময়দা ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "জুকিনি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "কড়াইয়ে মাঝারি আঁচে টক ক্রিম গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "জুকিনি, ডিম ও ময়দা এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
@@ -14630,7 +15070,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1172.0,
    "protein": 40.4,
@@ -14674,7 +15114,10 @@
   "description": "Golden fritters of grated zucchini and egg, served with sour cream.",
   "description_bn": "কোরা জুকিনি ও ডিমের সোনালি ফ্রিটার টক ক্রিম দিয়ে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-carrot-cake",
@@ -14714,10 +15157,10 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Measure out Carrot, Moida (Refined Flour), Egg, Sugar, Walnuts (Akhrot) and Baking Powder so everything is ready before you start.",
+   "Measure out Carrot, Refined Flour, Egg, Sugar, Walnuts and Baking Powder so everything is ready before you start.",
    "Melt Butter and stir in Cinnamon until fragrant, then mix into the bowl.",
-   "Mix Carrot, Moida (Refined Flour), Egg, Sugar, Walnuts (Akhrot) and Baking Powder together in a large bowl until well combined.",
-   "Fold in Golden Raisins (Sultanas), Butter and Vanilla Bean.",
+   "Mix Carrot, Refined Flour, Egg, Sugar, Walnuts and Baking Powder together in a large bowl until well combined.",
+   "Fold in Golden Raisins, Butter and Vanilla Bean.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
    "Let it cool slightly, then serve."
@@ -14734,7 +15177,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1439.4,
    "protein": 41.0,
@@ -14778,7 +15221,10 @@
   "description": "A moist spiced cake of grated carrot and walnuts, baked until golden.",
   "description_bn": "কোরা গাজর ও আখরোটের মশলা দেওয়া নরম কেক সোনালি করে বেক করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-cherry-pie",
@@ -14816,9 +15262,9 @@
    "দুধ"
   ],
   "steps_en": [
-   "Measure out Cherry, Moida (Refined Flour), Sugar, Egg and Baking Powder so everything is ready before you start.",
+   "Measure out Cherry, Refined Flour, Sugar, Egg and Baking Powder so everything is ready before you start.",
    "Melt Butter and Milk and mix into the bowl.",
-   "Mix Cherry, Moida (Refined Flour), Sugar, Egg, Baking Powder and Milk together in a large bowl until well combined.",
+   "Mix Cherry, Refined Flour, Sugar, Egg, Baking Powder and Milk together in a large bowl until well combined.",
    "Fold in Vanilla Bean, Lemon Zest and Milk.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -14836,7 +15282,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1159.7,
    "protein": 38.0,
@@ -14879,7 +15325,10 @@
   "description": "A buttery pie filled with tart cherries, served warm or cool.",
   "description_bn": "টক চেরি ভরা মাখনের পাই গরম বা ঠান্ডা পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-potato-soup",
@@ -14919,7 +15368,7 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Carrot, Onion and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Carrot and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Potato, Carrot and Cream and stir to mix everything together.",
@@ -14929,7 +15378,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, গাজর, পেঁয়াজ ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, গাজর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, গাজর ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14941,7 +15390,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 519.9,
    "protein": 8.9,
@@ -14985,7 +15434,10 @@
   "description": "A hearty soup of potato, carrot and onion with dill, served hot with bread.",
   "description_bn": "আলু, গাজর ও পেঁয়াজের ঝোল স্যুপ ধনেপাতা দিয়ে গরম গরম রুটির সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "mastava-kyrgyz",
@@ -15045,7 +15497,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1386.4,
    "protein": 71.8,
@@ -15088,7 +15540,10 @@
   "description": "Hearty Central Asian rice soup with beef, carrot and cumin.",
   "description_bn": "গরুর মাংস, গাজর ও জিরা দিয়ে রান্না পুষ্টিকর মধ্য এশীয় চালের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "tandyr-samsa-kyrgyz",
@@ -15126,17 +15581,17 @@
    "তিল"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Lamb Mince (Keema) and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lamb Mince and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Cumin and Black Pepper and stir until fragrant.",
-   "Add Moida (Refined Flour) and Lamb Mince (Keema) and stir to mix everything together.",
+   "Add Refined Flour and Lamb Mince and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum, Parsley and Sesame Seeds near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, ভেড়ার কিমা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার কিমা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর জিরা ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা ও ভেড়ার কিমা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15148,7 +15603,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1305.1,
    "protein": 52.5,
@@ -15191,7 +15646,10 @@
   "description": "Flaky pastry baked in a clay oven with spiced lamb and onion.",
   "description_bn": "মশলাদার ভেড়ার মাংস ও পেঁয়াজ ভরা মাটির চুলায় বেক করা খাস্তা পেস্ট্রি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-beef-stroganoff",
@@ -15234,7 +15692,7 @@
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Beef Sirloin, Mushroom and Sour Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Mustard (Prepared), Parsley and Tomato Paste near the end so they stay fresh.",
+   "Stir in Mustard, Parsley and Tomato Paste near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -15251,7 +15709,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 668.1,
    "protein": 43.3,
@@ -15294,7 +15752,10 @@
   "description": "Tender beef strips in a creamy mushroom and sour cream sauce.",
   "description_bn": "ক্রিমি মাশরুম ও টক ক্রিমের সসে নরম গরুর মাংসের টুকরো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "draniki-kyrgyz",
@@ -15332,17 +15793,17 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Egg, Onion and Moida (Refined Flour) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Sunflower Oil and Sour Cream in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Potato, Egg, Moida (Refined Flour) and Sour Cream and stir to mix everything together.",
+   "Add Potato, Egg, Refined Flour and Sour Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Sour Cream, Parsley and Garlic near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, ডিম, পেঁয়াজ ও ময়দা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে সূর্যমুখী তেল ও টক ক্রিম গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, ডিম, ময়দা ও টক ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15354,7 +15815,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1431.8,
    "protein": 41.2,
@@ -15397,7 +15858,10 @@
   "description": "Crisp grated potato pancakes fried golden and served with sour cream.",
   "description_bn": "সোনালি করে ভাজা মুচমুচে কুচানো আলুর প্যানকেক, টক ক্রিম দিয়ে পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-smoked-trout",
@@ -15435,17 +15899,17 @@
    "সরষে সস"
   ],
   "steps_en": [
-   "Wash and prepare Rainbow Trout, Lemon, Dill and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Rainbow Trout, Lemon and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Rainbow Trout and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Parsley, Bay Leaf and Mustard (Prepared) near the end so they stay fresh.",
+   "Stir in Parsley, Bay Leaf and Mustard near the end so they stay fresh.",
    "Sprinkle over Dill and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "রেইনবো ট্রাউট, লেবু, ডিল ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "রেইনবো ট্রাউট, লেবু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "রেইনবো ট্রাউট ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15457,7 +15921,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 445.0,
    "protein": 34.0,
@@ -15500,7 +15964,10 @@
   "description": "Delicately smoked Issyk-Kul trout with lemon, dill and onion.",
   "description_bn": "লেবু, ডিল ও পেঁয়াজ দিয়ে ধোঁয়া দেওয়া ইসিক-কুল ট্রাউট মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-bean-soup",
@@ -15560,7 +16027,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 458.5,
    "protein": 21.7,
@@ -15603,7 +16070,10 @@
   "description": "Hearty bean soup with potato, carrot and tomato.",
   "description_bn": "আলু, গাজর ও টমেটো দিয়ে রান্না পুষ্টিকর শিমের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-carrot-soup",
@@ -15663,7 +16133,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 505.9,
    "protein": 7.8,
@@ -15706,7 +16176,10 @@
   "description": "Smooth carrot soup with potato, ginger and butter.",
   "description_bn": "আলু, আদা ও মাখন দিয়ে রান্না মসৃণ গাজরের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-eggplant-salad",
@@ -15744,8 +16217,8 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash Eggplant (Brinjal), Tomato, Capsicum and Onion and cut into even pieces.",
-   "Put Eggplant (Brinjal), Tomato and Capsicum in a large bowl.",
+   "Wash Eggplant, Tomato, Capsicum and Onion and cut into even pieces.",
+   "Put Eggplant, Tomato and Capsicum in a large bowl.",
    "Drizzle over Olive Oil and toss gently.",
    "Sprinkle over Garlic and toss once more.",
    "Add Parsley, Lemon and Black Pepper and mix once more.",
@@ -15764,7 +16237,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 340.3,
    "protein": 6.5,
@@ -15807,7 +16280,10 @@
   "description": "Roasted eggplant salad with tomato, pepper and garlic.",
   "description_bn": "টমেটো, ক্যাপসিকাম ও রসুন দিয়ে রোস্ট করা বেগুনের সালাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-pumpkin-pie",
@@ -15845,9 +16321,9 @@
    "আইসিং সুগার"
   ],
   "steps_en": [
-   "Measure out Moida (Refined Flour), Pumpkin, Egg and Sugar so everything is ready before you start.",
+   "Measure out Refined Flour, Pumpkin, Egg and Sugar so everything is ready before you start.",
    "Melt Butter and stir in Cinnamon until fragrant, then mix into the bowl.",
-   "Mix Moida (Refined Flour), Pumpkin, Egg and Sugar together in a large bowl until well combined.",
+   "Mix Refined Flour, Pumpkin, Egg and Sugar together in a large bowl until well combined.",
    "Fold in Walnut, Vanilla Bean and Icing Sugar.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -15865,7 +16341,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1329.1,
    "protein": 39.4,
@@ -15908,7 +16384,10 @@
   "description": "Sweet baked pie filled with spiced pumpkin.",
   "description_bn": "মশলাদার কুমড়ো ভরা মিষ্টি বেক করা পাই।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  },
  {
   "id": "kyrgyz-walnut-halva",
@@ -15946,12 +16425,12 @@
    "গোলাপ জল"
   ],
   "steps_en": [
-   "Get Walnut, Honey (Modhu), Moida (Refined Flour) and Vanilla Bean ready before you start.",
+   "Get Walnut, Honey, Refined Flour and Vanilla Bean ready before you start.",
    "Heat Butter in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Walnut, Honey (Modhu), Moida (Refined Flour), Vanilla Bean and Rose Water and stir to mix everything together.",
+   "Add Walnut, Honey, Refined Flour, Vanilla Bean and Rose Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Pistachio (Pesta Badam), Sesame Seeds and Rose Water near the end so they stay fresh.",
+   "Stir in Pistachio, Sesame Seeds and Rose Water near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -15968,7 +16447,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1293.3,
    "protein": 32.4,
@@ -16011,6 +16490,9 @@
   "description": "Crumbly sweet halva made with walnuts, honey and cinnamon.",
   "description_bn": "আখরোট, মধু ও দারুচিনি দিয়ে তৈরি ঝুরঝুরে মিষ্টি হালুয়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kyrgyzstan"
+  ]
  }
 ]
