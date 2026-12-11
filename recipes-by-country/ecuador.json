@@ -115,7 +115,11 @@
    "plantain"
   ],
   "description": "Caldo de Pescado — Ecuadorian fish soup with cassava, tomato and lime.",
-  "description_bn": "কালদো দে পেসকাদো — কাসাভা, টমেটো ও লেবু দিয়ে তৈরি ইকুয়েডরের মাছের স্যুপ।"
+  "description_bn": "কালদো দে পেসকাদো — কাসাভা, টমেটো ও লেবু দিয়ে তৈরি ইকুয়েডরের মাছের স্যুপ।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cazuela-de-pollo-ec",
@@ -233,7 +237,11 @@
    "corn"
   ],
   "description": "Cazuela de Pollo — Ecuadorian chicken stew with plantain and peanut sauce.",
-  "description_bn": "কাজুয়েলা দে পোলো — প্ল্যান্টেইন ও চিনাবাদামের সস দিয়ে তৈরি ইকুয়েডরের মুরগির স্ট্যু।"
+  "description_bn": "কাজুয়েলা দে পোলো — প্ল্যান্টেইন ও চিনাবাদামের সস দিয়ে তৈরি ইকুয়েডরের মুরগির স্ট্যু।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "colada-de-avena-ec",
@@ -338,7 +346,11 @@
    "nutmeg"
   ],
   "description": "Colada de Avena — Ecuadorian warm oat drink with cinnamon and milk.",
-  "description_bn": "কোলাদা দে আভেনা — দারুচিনি ও দুধ দিয়ে তৈরি ইকুয়েডরের গরম ওটের পানীয়।"
+  "description_bn": "কোলাদা দে আভেনা — দারুচিনি ও দুধ দিয়ে তৈরি ইকুয়েডরের গরম ওটের পানীয়।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jugo-de-mora-ec",
@@ -440,7 +452,11 @@
    "mango"
   ],
   "description": "Jugo de Mora — Ecuadorian fresh blackberry juice with lemon and ice.",
-  "description_bn": "হুগো দে মোরা — লেবু ও বরফ দিয়ে তৈরি ইকুয়েডরের তাজা ব্ল্যাকবেরির জুস।"
+  "description_bn": "হুগো দে মোরা — লেবু ও বরফ দিয়ে তৈরি ইকুয়েডরের তাজা ব্ল্যাকবেরির জুস।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "helado-de-coco-ec",
@@ -546,7 +562,11 @@
    "pineapple"
   ],
   "description": "Helado de Coco — Ecuadorian coconut ice cream with vanilla.",
-  "description_bn": "হেলাদো দে কোকো — ভ্যানিলা দিয়ে তৈরি ইকুয়েডরের নারকেলের আইসক্রিম।"
+  "description_bn": "হেলাদো দে কোকো — ভ্যানিলা দিয়ে তৈরি ইকুয়েডরের নারকেলের আইসক্রিম।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dulce-de-membrillo-ec",
@@ -619,7 +639,7 @@
    "kcal": 130,
    "protein": 1,
    "carbs": 32,
-   "fat": 0,
+   "fat": 1.3,
    "fiber_g": 18.5,
    "sugar_g": 32.0,
    "sodium_mg": 33,
@@ -654,7 +674,11 @@
    "apple"
   ],
   "description": "Dulce de Membrillo — Ecuadorian sweet quince paste with cinnamon and lemon.",
-  "description_bn": "দুলসে দে মেমব্রিয়ো — দারুচিনি ও লেবু দিয়ে তৈরি ইকুয়েডরের মিষ্টি কুইন্সের মিষ্টি।"
+  "description_bn": "দুলসে দে মেমব্রিয়ো — দারুচিনি ও লেবু দিয়ে তৈরি ইকুয়েডরের মিষ্টি কুইন্সের মিষ্টি।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "empanada-de-queso-ec",
@@ -767,7 +791,11 @@
    "tomato"
   ],
   "description": "Empanada de Queso — Ecuadorian fried pastry filled with melted cheese.",
-  "description_bn": "এমপানাদা দে কেসো — গলানো পনির ভরা ইকুয়েডরের ভাজা পেস্ট্রি।"
+  "description_bn": "এমপানাদা দে কেসো — গলানো পনির ভরা ইকুয়েডরের ভাজা পেস্ট্রি।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tortilla-de-verde-ec",
@@ -880,7 +908,11 @@
    "capsicum"
   ],
   "description": "Tortilla de Verde — Ecuadorian green plantain cakes stuffed with cheese.",
-  "description_bn": "তোর্তিয়া দে ভের্দে — পনির ভরা ইকুয়েডরের সবুজ প্ল্যান্টেইনের কেক।"
+  "description_bn": "তোর্তিয়া দে ভের্দে — পনির ভরা ইকুয়েডরের সবুজ প্ল্যান্টেইনের কেক।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "menestra-de-frejol-ec",
@@ -996,7 +1028,11 @@
    "gajor"
   ],
   "description": "Menestra de Fréjol — Ecuadorian stewed beans with tomato, onion and pepper.",
-  "description_bn": "মেনেস্ত্রা দে ফ্রেহোল — টমেটো, পেঁয়াজ ও মরিচ দিয়ে রান্না করা ইকুয়েডরের শিমের তরকারি।"
+  "description_bn": "মেনেস্ত্রা দে ফ্রেহোল — টমেটো, পেঁয়াজ ও মরিচ দিয়ে রান্না করা ইকুয়েডরের শিমের তরকারি।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-verduras-ec",
@@ -1114,7 +1150,11 @@
    "cream"
   ],
   "description": "Sopa de Verduras — Ecuadorian mixed vegetable soup with garlic and herbs.",
-  "description_bn": "সোপা দে ভের্দুরাস — রসুন ও ভেষজ দিয়ে তৈরি ইকুয়েডরের মিশ্র সবজির স্যুপ।"
+  "description_bn": "সোপা দে ভের্দুরাস — রসুন ও ভেষজ দিয়ে তৈরি ইকুয়েডরের মিশ্র সবজির স্যুপ।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "maito-de-pollo",
@@ -1225,7 +1265,11 @@
    "gajor"
   ],
   "description": "Maito de Pollo — Ecuadorian chicken steamed in leaves with tomato and onion.",
-  "description_bn": "মাইতো দে পোয়ো — টমেটো ও পেঁয়াজ দিয়ে পাতায় ভাপে রান্না করা ইকুয়েডরের মুরগি।"
+  "description_bn": "মাইতো দে পোয়ো — টমেটো ও পেঁয়াজ দিয়ে পাতায় ভাপে রান্না করা ইকুয়েডরের মুরগি।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-queso-y-papa",
@@ -1338,7 +1382,11 @@
    "capsicum"
   ],
   "description": "Sopa de Queso y Papa — Ecuadorian cheese and potato soup with onion and milk.",
-  "description_bn": "সোপা দে কেসো ই পাপা — পেঁয়াজ ও দুধ দিয়ে রান্না করা ইকুয়েডরের পনির ও আলুর স্যুপ।"
+  "description_bn": "সোপা দে কেসো ই পাপা — পেঁয়াজ ও দুধ দিয়ে রান্না করা ইকুয়েডরের পনির ও আলুর স্যুপ।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dulce-de-zapallo",
@@ -1409,7 +1457,7 @@
    "kcal": 132,
    "protein": 1,
    "carbs": 34,
-   "fat": 0,
+   "fat": 7.9,
    "fiber_g": 9.8,
    "sugar_g": 34.0,
    "sodium_mg": 147,
@@ -1444,7 +1492,11 @@
    "butter"
   ],
   "description": "Dulce de Zapallo — Ecuadorian pumpkin sweet with sugar, cinnamon and clove.",
-  "description_bn": "দুলসে দে সাপায়ো — চিনি, দারুচিনি ও লবঙ্গ দিয়ে তৈরি ইকুয়েডরের কুমড়ার মিষ্টি।"
+  "description_bn": "দুলসে দে সাপায়ো — চিনি, দারুচিনি ও লবঙ্গ দিয়ে তৈরি ইকুয়েডরের কুমড়ার মিষ্টি।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-con-leche-ecuador",
@@ -1553,7 +1605,11 @@
    "pistachio"
   ],
   "description": "Arroz con Leche — Ecuadorian rice pudding with milk, cinnamon and raisins.",
-  "description_bn": "আরোস কন লেচে — দুধ, দারুচিনি ও কিশমিশ দিয়ে রান্না করা ইকুয়েডরের চালের পুডিং।"
+  "description_bn": "আরোস কন লেচে — দুধ, দারুচিনি ও কিশমিশ দিয়ে রান্না করা ইকুয়েডরের চালের পুডিং।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "locro-de-zapallo",
@@ -1666,7 +1722,11 @@
    "capsicum"
   ],
   "description": "Locro de Zapallo — Ecuadorian pumpkin soup with milk, cheese and onion.",
-  "description_bn": "লোকরো দে সাপায়ো — দুধ, পনির ও পেঁয়াজ দিয়ে রান্না করা ইকুয়েডরের কুমড়ার স্যুপ।"
+  "description_bn": "লোকরো দে সাপায়ো — দুধ, পনির ও পেঁয়াজ দিয়ে রান্না করা ইকুয়েডরের কুমড়ার স্যুপ।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "empanada-de-morocho",
@@ -1779,7 +1839,11 @@
    "lemon"
   ],
   "description": "Empanada de Morocho — Ecuadorian corn empanada filled with seasoned ground beef.",
-  "description_bn": "এমপানাদা দে মোরোচো — মসলাদার কিমা ভরা ইকুয়েডরের ভুট্টার এমপানাদা।"
+  "description_bn": "এমপানাদা দে মোরোচো — মসলাদার কিমা ভরা ইকুয়েডরের ভুট্টার এমপানাদা।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "torta-de-choclo",
@@ -1888,7 +1952,11 @@
    "mozzarella"
   ],
   "description": "Torta de Choclo — Ecuadorian sweet corn cake with egg, milk and butter.",
-  "description_bn": "তোর্তা দে চোকলো — ডিম, দুধ ও মাখন দিয়ে তৈরি ইকুয়েডরের মিষ্টি ভুট্টার কেক।"
+  "description_bn": "তোর্তা দে চোকলো — ডিম, দুধ ও মাখন দিয়ে তৈরি ইকুয়েডরের মিষ্টি ভুট্টার কেক।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pollo-encocado",
@@ -2000,7 +2068,11 @@
    "thyme"
   ],
   "description": "Pollo Encocado — Ecuadorian chicken stewed in coconut milk with onion and pepper.",
-  "description_bn": "পোয়ো এনকোকাদো — পেঁয়াজ ও ক্যাপসিকাম দিয়ে নারকেলের দুধে রান্না করা ইকুয়েডরের মুরগি।"
+  "description_bn": "পোয়ো এনকোকাদো — পেঁয়াজ ও ক্যাপসিকাম দিয়ে নারকেলের দুধে রান্না করা ইকুয়েডরের মুরগি।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-camaron",
@@ -2114,7 +2186,11 @@
    "alu"
   ],
   "description": "Sopa de Camarón — Ecuadorian shrimp soup with tomato, onion and lemon.",
-  "description_bn": "সোপা দে কামারোন — টমেটো, পেঁয়াজ ও লেবু দিয়ে রান্না করা ইকুয়েডরের চিংড়ির স্যুপ।"
+  "description_bn": "সোপা দে কামারোন — টমেটো, পেঁয়াজ ও লেবু দিয়ে রান্না করা ইকুয়েডরের চিংড়ির স্যুপ।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "menestra-de-lenteja",
@@ -2228,7 +2304,11 @@
    "alu"
   ],
   "description": "Menestra de Lenteja — Ecuadorian lentil stew with onion, tomato and pepper.",
-  "description_bn": "মেনেস্ত্রা দে লেন্তেহা — পেঁয়াজ, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা ইকুয়েডরের ডালের ঝোল।"
+  "description_bn": "মেনেস্ত্রা দে লেন্তেহা — পেঁয়াজ, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা ইকুয়েডরের ডালের ঝোল।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "flan-de-coco-ec",
@@ -2280,7 +2360,7 @@
    "Keep covered in the fridge and eat within 2 days."
   ],
   "steps_bn": [
-   "ওভেন 170°C-এ গরম করুন৤ একটি গভীর বেকিং ট্রে ওভেনে রেখে 2 সেমি গভীরতায় গরম পানি ঢালুন — এই পানির স্নান কাস্টার্ড জমাট বাঁধা থেকে রক্ষা করবে৤",
+   "ওভেন 170°সে-এ গরম করুন৤ একটি গভীর বেকিং ট্রে ওভেনে রেখে 2 সেমি গভীরতায় গরম পানি ঢালুন — এই পানির স্নান কাস্টার্ড জমাট বাঁধা থেকে রক্ষা করবে৤",
    "প্রথমে ক্যারামেল বানান: শুকনো কড়াইয়ে 100 গ্রাম চিনি মাঝারি আঁচে দিন৤ নাড়বেন না৤ প্রায় 5-6 মিনিটে গলে অ্যাম্বার রঙ ধরবে৤ গরম ক্যারামেল ত্বক ভীষণ পোড়ায়, তাই শিশুদের দূরে রাখুন ও কখনো ছুঁবেন না৤",
    "গাঢ় অ্যাম্বার রঙ ধরার সঙ্গে সঙ্গে গোল বেকিং ছাঁচে ঢেলে কাত করে নিন যাতে ক্যারামেল তলা ঢেকে যায়৤ দ্রুত কাজ করুন — কয়েক সেকেন্ডেই জমে যায়৤",
    "বাটিতে ডিম, 3 টেবিল চামচ চিনি, ভ্যানিলা এসেন্স ও দারুচিনি একসঙ্গে মসৃণ করে ফেটান৤",
@@ -2336,7 +2416,11 @@
    "cream"
   ],
   "description": "Flan de coco — a silky coconut custard baked over golden caramel, a cool creamy dessert that closes many Ecuadorian meals.",
-  "description_bn": "ফ্লান দে কোকো — সোনালি ক্যারামেলের উপর বেক করা মসৃণ নারকেলের কাস্টার্ড; ইকুয়েডরের অনেক খাবারের শেষে পরিবেশন করা একটি ঠান্ডা ক্রিমি মিষ্টি।"
+  "description_bn": "ফ্লান দে কোকো — সোনালি ক্যারামেলের উপর বেক করা মসৃণ নারকেলের কাস্টার্ড; ইকুয়েডরের অনেক খাবারের শেষে পরিবেশন করা একটি ঠান্ডা ক্রিমি মিষ্টি।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "torta-de-maduro-ec",
@@ -2390,7 +2474,7 @@
    "Any leftover keeps covered in the fridge for 2 days; warm gently before serving."
   ],
   "steps_bn": [
-   "ওভেন 180°C-এ গরম করুন৤ ছোট বেকিং ছাঁচে সামান্য গলানো মাখন মাখিয়ে নিন৤",
+   "ওভেন 180°সে-এ গরম করুন৤ ছোট বেকিং ছাঁচে সামান্য গলানো মাখন মাখিয়ে নিন৤",
    "বড় বাটিতে খুব পাকা প্লান্টেন মসৃণ করে ম্যাশ করুন৤ কালো ছোপ ধরা খুব পাকা প্লান্টেন সবচেয়ে মিষ্টি ও সহজে ম্যাশ হয় — সবুজ বা শক্ত প্লান্টেন এখানে চলবে না৤",
    "ডিম একটা একটা করে ফেটিয়ে মেশান, তারপর চিনি, দারুচিনি, লবণ ও বাকি গলানো মাখন মেশান৤",
    "ময়দা অল্প অল্প করে মেশান যতক্ষণ না ঘন, চামচে তোলার মতো ব্যাটার হয়৤ ব্যাটার খুব শক্ত হলে দুধ (ব্যবহার করলে) এক চামচ করে মেশান৤",
@@ -2447,7 +2531,11 @@
    "nutmeg"
   ],
   "description": "Torta de maduro — a moist cake of ripe plantain layered with fresh cheese, scented with cinnamon, served warm as an afternoon snack or dessert.",
-  "description_bn": "তোর্তা দে মাদুরো — পাকা কলার নরম কেকে তাজা পনিরের স্তর, দারচিনির সুগন্ধ যুক্ত; বিকেলের নাশতা বা মিষ্টি হিসেবে গরম গরম পরিবেশন করা হয়।"
+  "description_bn": "তোর্তা দে মাদুরো — পাকা কলার নরম কেকে তাজা পনিরের স্তর, দারচিনির সুগন্ধ যুক্ত; বিকেলের নাশতা বা মিষ্টি হিসেবে গরম গরম পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "camarones-al-ajillo-ec",
@@ -2558,7 +2646,11 @@
    "white-rice-long-grain"
   ],
   "description": "Camarones al ajillo — shrimp quickly sautéed in garlic butter with chilli and parsley, a sizzling Spanish-rooted starter on Ecuadorian coastal menus.",
-  "description_bn": "কামারোনেস আল আহিয়ো — চিংড়ি রসুনের মাখন, মরিচ ও পার্সলে দিয়ে দ্রুত ভাজা হয়; ইকুয়েডরের উপকূলীয় মেনুতে স্প্যানিশ ধাঁচের একটি জনপ্রিয় স্টার্টার।"
+  "description_bn": "কামারোনেস আল আহিয়ো — চিংড়ি রসুনের মাখন, মরিচ ও পার্সলে দিয়ে দ্রুত ভাজা হয়; ইকুয়েডরের উপকূলীয় মেনুতে স্প্যানিশ ধাঁচের একটি জনপ্রিয় স্টার্টার।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sancocho-de-pescado-ec",
@@ -2677,7 +2769,11 @@
    "capsicum"
   ],
   "description": "Sancocho de pescado — a hearty coastal fish soup with cassava, green plantain and corn on the cob, finished with lime and fresh coriander.",
-  "description_bn": "সানকোচো দে পেসকাদো — কাসাভা, কাঁচা কলা ও ভুট্টা দিয়ে রান্না করা উপকূলীয় মাছের পেট-ভরা স্যুপ, লেবু ও তাজা ধনেপাতা দিয়ে শেষ করা হয়।"
+  "description_bn": "সানকোচো দে পেসকাদো — কাসাভা, কাঁচা কলা ও ভুট্টা দিয়ে রান্না করা উপকূলীয় মাছের পেট-ভরা স্যুপ, লেবু ও তাজা ধনেপাতা দিয়ে শেষ করা হয়।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-lentejas-ec",
@@ -2798,7 +2894,11 @@
    "lime"
   ],
   "description": "Sopa de lentejas — lentils simmered with potato, carrot and tomato in a cumin-scented broth, a humble everyday soup found across Ecuador.",
-  "description_bn": "সোপা দে লেনতেহাস — মসুর ডাল আলু, গাজর ও টমেটোর সঙ্গে জিরার সুগন্ধি ঝোলে রান্না করা হয়; ইকুয়েডরজুড়ে প্রতিদিনের একটি সাধারণ স্যুপ।"
+  "description_bn": "সোপা দে লেনতেহাস — মসুর ডাল আলু, গাজর ও টমেটোর সঙ্গে জিরার সুগন্ধি ঝোলে রান্না করা হয়; ইকুয়েডরজুড়ে প্রতিদিনের একটি সাধারণ স্যুপ।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-con-camaron-ec",
@@ -2916,7 +3016,11 @@
    "kacha-morich"
   ],
   "description": "Arroz con camarón — shrimp folded through golden achiote rice with peppers and coriander, a bright coastal rice dish from Ecuador's Pacific shore.",
-  "description_bn": "আরোস কন কামারোন — আচিওতের সোনালি ভাতে চিংড়ি, ক্যাপসিকাম ও ধনেপাতা মেশানো হয়; ইকুয়েডরের প্রশান্ত মহাসাগরীয় উপকূলের একটি উজ্জ্বল ভাতের পদ।"
+  "description_bn": "আরোস কন কামারোন — আচিওতের সোনালি ভাতে চিংড়ি, ক্যাপসিকাম ও ধনেপাতা মেশানো হয়; ইকুয়েডরের প্রশান্ত মহাসাগরীয় উপকূলের একটি উজ্জ্বল ভাতের পদ।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "encocado-de-camaron-ec",
@@ -3032,7 +3136,11 @@
    "achiote"
   ],
   "description": "Encocado de camarón — shrimp simmered in creamy coconut milk with tomato, pepper and coriander, a coastal Esmeraldas favourite served with white rice.",
-  "description_bn": "এনকোকাদো দে কামারোন — নারকেলের দুধে চিংড়ি টমেটো, ক্যাপসিকাম ও ধনেপাতা দিয়ে রান্না করা হয়; উপকূলীয় এসমেরালদাসের একটি প্রিয় পদ, সাদা ভাতের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "এনকোকাদো দে কামারোন — নারকেলের দুধে চিংড়ি টমেটো, ক্যাপসিকাম ও ধনেপাতা দিয়ে রান্না করা হয়; উপকূলীয় এসমেরালদাসের একটি প্রিয় পদ, সাদা ভাতের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "caldo-de-gallina-ec",
@@ -3151,7 +3259,11 @@
    "white-rice-long-grain"
   ],
   "description": "Caldo de gallina criolla — a clear, comforting broth of free-range hen with potato, cassava, carrot and herbs, Ecuador's home remedy for a cold day.",
-  "description_bn": "কালদো দে গাইয়িনা ক্রিওইয়া — দেশি মুরগি, আলু, কাসাভা, গাজর ও ভেষজ দিয়ে রান্না করা হালকা ঝোল; ঠান্ডা দিনে ইকুয়েডরের ঘরোয়া আরামের স্যুপ।"
+  "description_bn": "কালদো দে গাইয়িনা ক্রিওইয়া — দেশি মুরগি, আলু, কাসাভা, গাজর ও ভেষজ দিয়ে রান্না করা হালকা ঝোল; ঠান্ডা দিনে ইকুয়েডরের ঘরোয়া আরামের স্যুপ।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-con-pollo-ec",
@@ -3278,7 +3390,11 @@
    "lime"
   ],
   "description": "Arroz con pollo — chicken cooked with golden achiote rice, carrots, peas and peppers, the yellow rice pot that anchors Ecuadorian family lunches.",
-  "description_bn": "আরোস কন পোইয়ো — আচিওতে রঙিন সোনালি ভাতের সঙ্গে মুরগি, গাজর, মটরশুঁটি ও ক্যাপসিকাম রান্না করা হয়; ইকুয়েডরের পারিবারিক দুপুরের খাবারের একটি প্রধান পদ।"
+  "description_bn": "আরোস কন পোইয়ো — আচিওতে রঙিন সোনালি ভাতের সঙ্গে মুরগি, গাজর, মটরশুঁটি ও ক্যাপসিকাম রান্না করা হয়; ইকুয়েডরের পারিবারিক দুপুরের খাবারের একটি প্রধান পদ।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "seco-de-carne-ec",
@@ -3399,7 +3515,11 @@
    "ghee"
   ],
   "description": "Seco de carne — beef slow-braised in a tomato, onion and cumin sauce until tender, served with rice and fried plantain, a classic Ecuadorian Sunday stew.",
-  "description_bn": "সেকো দে কার্নে — টমেটো, পেঁয়াজ ও জিরার ঝোলে গরুর মাংস ধীরে ধীরে সেদ্ধ করা হয় যতক্ষণ না নরম হয়; ভাত ও ভাজা কলার সঙ্গে পরিবেশন করা ইকুয়েডরের একটি ক্লাসিক রবিবারের স্ট্যু।"
+  "description_bn": "সেকো দে কার্নে — টমেটো, পেঁয়াজ ও জিরার ঝোলে গরুর মাংস ধীরে ধীরে সেদ্ধ করা হয় যতক্ষণ না নরম হয়; ভাত ও ভাজা কলার সঙ্গে পরিবেশন করা ইকুয়েডরের একটি ক্লাসিক রবিবারের স্ট্যু।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bollo-de-pescado-ec",
@@ -3516,7 +3636,11 @@
    "dhonepata"
   ],
   "description": "Bollo de pescado — a steamed dumpling of fish, green plantain and cassava coloured with achiote, from coastal Ecuador.",
-  "description_bn": "বোয়ো দে পেসকাদো — উপকূলের খাবার, মাছ, সবুজ কলা ও কাসাভার ভাপা ডাম্পলিং, আচিওতে দিয়ে রঙ করা হয়।"
+  "description_bn": "বোয়ো দে পেসকাদো — উপকূলের খাবার, মাছ, সবুজ কলা ও কাসাভার ভাপা ডাম্পলিং, আচিওতে দিয়ে রঙ করা হয়।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-quinua-ec",
@@ -3631,7 +3755,11 @@
    "corn"
   ],
   "description": "Sopa de quinua — a nourishing Andean soup of quinoa, potato and carrot, often finished with cheese.",
-  "description_bn": "সোপা দে কিনুয়া — কিনুয়া, আলু ও গাজরের পুষ্টিকর আন্দিয়ান স্যুপ, প্রায়ই পনির দিয়ে শেষ করা হয়।"
+  "description_bn": "সোপা দে কিনুয়া — কিনুয়া, আলু ও গাজরের পুষ্টিকর আন্দিয়ান স্যুপ, প্রায়ই পনির দিয়ে শেষ করা হয়।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "empanada-de-viento-ec",
@@ -3735,7 +3863,11 @@
   ],
   "optional": [],
   "description": "Empanada de viento — airy fried empanadas filled with cheese and dusted with sugar, a popular Ecuadorian snack.",
-  "description_bn": "এমপানাদা দে ভিয়েন্তো — পনির ভরা হালকা ভাজা এমপানাদা, উপরে চিনি ছিটানো হয়, ইকুয়েডরের জনপ্রিয় নাশতা।"
+  "description_bn": "এমপানাদা দে ভিয়েন্তো — পনির ভরা হালকা ভাজা এমপানাদা, উপরে চিনি ছিটানো হয়, ইকুয়েডরের জনপ্রিয় নাশতা।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "patacones-ec",
@@ -3840,7 +3972,11 @@
    "avocado"
   ],
   "description": "Patacones — green plantain slices flattened and fried twice until crisp, a classic Ecuadorian side dish.",
-  "description_bn": "পাতাকোনেস — সবুজ কলার টুকরো চাপা দিয়ে দুবার ভেজে মুচমুচে করা হয়, ইকুয়েডরের ক্লাসিক সাইড ডিশ।"
+  "description_bn": "পাতাকোনেস — সবুজ কলার টুকরো চাপা দিয়ে দুবার ভেজে মুচমুচে করা হয়, ইকুয়েডরের ক্লাসিক সাইড ডিশ।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "maito-de-pescado-ec",
@@ -3951,7 +4087,11 @@
    "kacha-morich"
   ],
   "description": "Maito de pescado — fish with cassava and plantain wrapped in bijao leaves and cooked over fire.",
-  "description_bn": "মাইতো দে পেসকাদো — বিজাও পাতায় মোড়ানো মাছ কাসাভা ও কলার সঙ্গে আগুনে রান্না করা হয়।"
+  "description_bn": "মাইতো দে পেসকাদো — বিজাও পাতায় মোড়ানো মাছ কাসাভা ও কলার সঙ্গে আগুনে রান্না করা হয়।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "quimbolitos-ec",
@@ -4058,7 +4198,11 @@
    "daruchini"
   ],
   "description": "Quimbolitos — light steamed sponge cakes, a sweet Ecuadorian treat wrapped in leaves and served with coffee.",
-  "description_bn": "কিমবোলিতোস — হালকা ভাপা স্পঞ্জ কেক, ইকুয়েডরের মিষ্টি খাবার, পাতায় মোড়ানো হয় এবং কফির সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "কিমবোলিতোস — হালকা ভাপা স্পঞ্জ কেক, ইকুয়েডরের মিষ্টি খাবার, পাতায় মোড়ানো হয় এবং কফির সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "humitas-ec",
@@ -4165,7 +4309,11 @@
    "caster-sugar"
   ],
   "description": "Humitas — soft steamed cakes of fresh ground corn and cheese, wrapped in corn husks.",
-  "description_bn": "উমিতাস — তাজা ভুট্টা ও পনিরের নরম ভাপা কেক, ভুট্টার খোসায় মোড়ানো হয়।"
+  "description_bn": "উমিতাস — তাজা ভুট্টা ও পনিরের নরম ভাপা কেক, ভুট্টার খোসায় মোড়ানো হয়।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ceviche-de-concha-ec",
@@ -4275,7 +4423,11 @@
    "corn"
   ],
   "description": "Ceviche de concha — black clams cured in lime juice with onion, tomato, coriander and chilli, a coastal Ecuadorian ceviche.",
-  "description_bn": "সেভিচে দে কনচা — উপকূলের খাবার, লেবুর রসে ভেজানো কালো ঝিনুক পেঁয়াজ, টমেটো, ধনেপাতা ও মরিচ দিয়ে তৈরি করা হয়।"
+  "description_bn": "সেভিচে দে কনচা — উপকূলের খাবার, লেবুর রসে ভেজানো কালো ঝিনুক পেঁয়াজ, টমেটো, ধনেপাতা ও মরিচ দিয়ে তৈরি করা হয়।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ayampaco-ec",
@@ -4389,7 +4541,11 @@
    "dhonepata"
   ],
   "description": "Ayampaco — chicken with cassava and plantain wrapped in bijao leaves and steamed, an Amazonian dish of Ecuador.",
-  "description_bn": "আয়ামপাকো — আমাজনের খাবার, বিজাও পাতায় মোড়ানো মুরগি কাসাভা ও কলার সঙ্গে ভাপে রান্না করা হয়।"
+  "description_bn": "আয়ামপাকো — আমাজনের খাবার, বিজাও পাতায় মোড়ানো মুরগি কাসাভা ও কলার সঙ্গে ভাপে রান্না করা হয়।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "churrasco-ecuatoriano",
@@ -4504,7 +4660,11 @@
    "lime"
   ],
   "description": "Churrasco ecuatoriano — grilled beef served with rice, a fried egg, fried plantain, tomato, onion and avocado.",
-  "description_bn": "চুরাসকো একুয়াতোরিয়ানো — গ্রিল করা গরুর মাংস ভাত, ভাজা ডিম, ভাজা কলা, টমেটো, পেঁয়াজ ও অ্যাভোকাডোর সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "চুরাসকো একুয়াতোরিয়ানো — গ্রিল করা গরুর মাংস ভাত, ভাজা ডিম, ভাজা কলা, টমেটো, পেঁয়াজ ও অ্যাভোকাডোর সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pristinos-ec",
@@ -4609,7 +4769,11 @@
    "panela"
   ],
   "description": "Crisp fried dough fritters drizzled with honey syrup, an Ecuadorian festive sweet.",
-  "description_bn": "মুচমুচে ভাজা ময়দার ফ্রিটার, মধুর সিরাপ ঢেলে দেওয়া ইকুয়েডরের উৎসবের মিষ্টি।"
+  "description_bn": "মুচমুচে ভাজা ময়দার ফ্রিটার, মধুর সিরাপ ঢেলে দেওয়া ইকুয়েডরের উৎসবের মিষ্টি।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "espumilla-ec",
@@ -4705,7 +4869,11 @@
   ],
   "optional": [],
   "description": "Airy meringue cream whipped with guava pulp and sugar, a light Ecuadorian sweet.",
-  "description_bn": "পেয়ারার শাঁস ও চিনি দিয়ে ফেটানো হালকা মেরাং ক্রিম, ইকুয়েডরের হালকা মিষ্টি।"
+  "description_bn": "পেয়ারার শাঁস ও চিনি দিয়ে ফেটানো হালকা মেরাং ক্রিম, ইকুয়েডরের হালকা মিষ্টি।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "helado-de-paila-ec",
@@ -4805,7 +4973,11 @@
    "blackberry"
   ],
   "description": "Hand-churned ice cream made in a bronze paila pan, a traditional Ecuadorian dessert.",
-  "description_bn": "ব্রোঞ্জের পাইলা পাত্রে হাতে ঘুরিয়ে তৈরি আইসক্রিম, ইকুয়েডরের ঐতিহ্যবাহী মিষ্টি।"
+  "description_bn": "ব্রোঞ্জের পাইলা পাত্রে হাতে ঘুরিয়ে তৈরি আইসক্রিম, ইকুয়েডরের ঐতিহ্যবাহী মিষ্টি।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "repe-lojano-ec",
@@ -4911,7 +5083,11 @@
    "capsicum"
   ],
   "description": "Creamy green plantain soup from Loja, thickened with cheese and milk.",
-  "description_bn": "লোহা অঞ্চলের ক্রিমযুক্ত কাঁচা প্ল্যান্টেনের সুপ, পনির ও দুধ দিয়ে ঘন করা হয়।"
+  "description_bn": "লোহা অঞ্চলের ক্রিমযুক্ত কাঁচা প্ল্যান্টেনের সুপ, পনির ও দুধ দিয়ে ঘন করা হয়।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chaulafan-ec",
@@ -5023,7 +5199,11 @@
    "dhonepata"
   ],
   "description": "Ecuadorian fried rice with chicken, shrimp and egg, tossed with soy sauce.",
-  "description_bn": "মুরগি, চিংড়ি ও ডিম দিয়ে সয়া সসে ভাজা ইকুয়েডরের ভাত।"
+  "description_bn": "মুরগি, চিংড়ি ও ডিম দিয়ে সয়া সসে ভাজা ইকুয়েডরের ভাত।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ceviche-camaron-ec",
@@ -5129,7 +5309,11 @@
    "lime"
   ],
   "description": "Shrimp cured in lime juice with onion, tomato and chilli, Ecuadorian ceviche with a tomato touch.",
-  "description_bn": "লেবুর রসে ভেজানো চিংড়ি, পেঁয়াজ, টমেটো ও মরিচ দিয়ে তৈরি ইকুয়েডরের সেভিচে।"
+  "description_bn": "লেবুর রসে ভেজানো চিংড়ি, পেঁয়াজ, টমেটো ও মরিচ দিয়ে তৈরি ইকুয়েডরের সেভিচে।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "camarones-apanados-ec",
@@ -5237,7 +5421,11 @@
    "dhonepata"
   ],
   "description": "Breaded shrimp fried golden and crisp, served with lemon on the Ecuadorian coast.",
-  "description_bn": "ব্রেডক্রাম্ব মাখিয়ে সোনালি মুচমুচে ভাজা চিংড়ি, ইকুয়েডরের উপকূলে লেবুর সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "ব্রেডক্রাম্ব মাখিয়ে সোনালি মুচমুচে ভাজা চিংড়ি, ইকুয়েডরের উপকূলে লেবুর সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "caldo-de-pata-ec",
@@ -5352,7 +5540,11 @@
    "lemon"
   ],
   "description": "Rich broth of cow feet simmered with vegetables and cumin, a traditional Ecuadorian soup.",
-  "description_bn": "সবজি ও জিরা দিয়ে সেদ্ধ গরুর পায়ের ঘন ঝোল, ইকুয়েডরের ঐতিহ্যবাহী সুপ।"
+  "description_bn": "সবজি ও জিরা দিয়ে সেদ্ধ গরুর পায়ের ঘন ঝোল, ইকুয়েডরের ঐতিহ্যবাহী সুপ।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chupe-de-pescado-ec",
@@ -5464,7 +5656,11 @@
    "black-pepper"
   ],
   "description": "Ecuadorian fish chowder with potato, milk and melted cheese, a warming coastal soup.",
-  "description_bn": "আলু, দুধ ও গলানো পনির দিয়ে ইকুয়েডরের মাছের চাউডার, উপকূলের উষ্ণ সুপ।"
+  "description_bn": "আলু, দুধ ও গলানো পনির দিয়ে ইকুয়েডরের মাছের চাউডার, উপকূলের উষ্ণ সুপ।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tamales-lojanos-ec",
@@ -5575,7 +5771,11 @@
    "capsicum"
   ],
   "description": "Loja-style tamales of maize dough filled with chicken, raisins and olives, steamed in banana leaves.",
-  "description_bn": "মুরগি, কিশমিশ ও জলপাই ভরা ভুট্টার আটার লোহা ধাঁচের তামালে, কলাপাতায় ভাপে রান্না করা হয়।"
+  "description_bn": "মুরগি, কিশমিশ ও জলপাই ভরা ভুট্টার আটার লোহা ধাঁচের তামালে, কলাপাতায় ভাপে রান্না করা হয়।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-marinero-ec",
@@ -5693,7 +5893,11 @@
    "dhonepata"
   ],
   "description": "Ecuadorian seafood rice — rice cooked with shrimp, mussels and vegetables in a tomato sofrito.",
-  "description_bn": "ইকুয়েডরের সামুদ্রিক ভাত — চিংড়ি, ঝিনুক ও সবজি টমেটোর সফ্রিতোতে ভাতের সঙ্গে রান্না।"
+  "description_bn": "ইকুয়েডরের সামুদ্রিক ভাত — চিংড়ি, ঝিনুক ও সবজি টমেটোর সফ্রিতোতে ভাতের সঙ্গে রান্না।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cazuela-de-mariscos-ec",
@@ -5811,7 +6015,11 @@
    "capsicum"
   ],
   "description": "A hearty coastal seafood stew of shrimp and mussels thickened with plantain and peanuts.",
-  "description_bn": "চিংড়ি ও ঝিনুকের ঘন উপকূলীয় সামুদ্রিক ঝোল, কলা ও বাদামে ঘন করা।"
+  "description_bn": "চিংড়ি ও ঝিনুকের ঘন উপকূলীয় সামুদ্রিক ঝোল, কলা ও বাদামে ঘন করা।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dulce-de-higos-ec",
@@ -5914,7 +6122,11 @@
    "lobongo"
   ],
   "description": "Figs preserved in a spiced sugar syrup, a traditional Ecuadorian sweet.",
-  "description_bn": "মশলাদার চিনির সিরায় সংরক্ষিত ডুমুর, ইকুয়েডরের ঐতিহ্যবাহী মিষ্টি।"
+  "description_bn": "মশলাদার চিনির সিরায় সংরক্ষিত ডুমুর, ইকুয়েডরের ঐতিহ্যবাহী মিষ্টি।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "colada-morada-ec",
@@ -6023,7 +6235,11 @@
    "lemon"
   ],
   "description": "A thick purple drink of black corn flour and fruits, served on the Day of the Dead.",
-  "description_bn": "কালো ভুট্টার আটা ও ফলের ঘন বেগুনি পানীয়, মৃতদের দিবসে পরিবেশিত হয়।"
+  "description_bn": "কালো ভুট্টার আটা ও ফলের ঘন বেগুনি পানীয়, মৃতদের দিবসে পরিবেশিত হয়।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "morocho-ec",
@@ -6124,7 +6340,11 @@
   ],
   "optional": [],
   "description": "A thick, sweet corn drink made with cracked white corn, milk and cinnamon — an Ecuadorian breakfast favourite.",
-  "description_bn": "ভাঙা সাদা ভুট্টা, দুধ ও দারুচিনিতে তৈরি ঘন মিষ্টি পানীয় — ইকুয়েডরের নাশতার প্রিয়।"
+  "description_bn": "ভাঙা সাদা ভুট্টা, দুধ ও দারুচিনিতে তৈরি ঘন মিষ্টি পানীয় — ইকুয়েডরের নাশতার প্রিয়।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pan-de-yuca-ec",
@@ -6226,7 +6446,11 @@
   ],
   "optional": [],
   "description": "Warm cheese bread made from yuca starch, a fluffy, lightly crunchy Ecuadorian classic.",
-  "description_bn": "কাসাভার ময়দায় তৈরি গরম পনিরের রুটি, নরম ও হালকা মুচমুচে ইকুয়েডরের ক্লাসিক।"
+  "description_bn": "কাসাভার ময়দায় তৈরি গরম পনিরের রুটি, নরম ও হালকা মুচমুচে ইকুয়েডরের ক্লাসিক।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "muchines-de-yuca-ec",
@@ -6331,7 +6555,11 @@
    "capsicum"
   ],
   "description": "Crispy fried cassava croquettes filled with cheese, creamy inside and crunchy outside.",
-  "description_bn": "পনিরের পুর ভরা মুচমুচে ভাজা কাসাভা ক্রোকেট, ভেতরে নরম বাইরে কুরকুরে।"
+  "description_bn": "পনিরের পুর ভরা মুচমুচে ভাজা কাসাভা ক্রোকেট, ভেতরে নরম বাইরে কুরকুরে।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "empanadas-de-verde-ec",
@@ -6439,7 +6667,11 @@
    "capsicum"
   ],
   "description": "Crispy green-plantain dough turnovers stuffed with cheese, served warm on the Ecuadorian coast.",
-  "description_bn": "সবুজ কলার মণ্ডের মুচমুচে এমপানাদা, পনিরের পুরসহ গরম পরিবেশিত হয়।"
+  "description_bn": "সবুজ কলার মণ্ডের মুচমুচে এমপানাদা, পনিরের পুরসহ গরম পরিবেশিত হয়।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "caldo-de-bola-ec",
@@ -6554,7 +6786,11 @@
    "dhonepata"
   ],
   "description": "A rich beef soup from coastal Ecuador featuring giant green-plantain dumplings stuffed with meat and vegetables.",
-  "description_bn": "ইকুয়েডর উপকূলের ঘন গরুর ঝোল, মাংস ও সবজির পুর ভরা বিশাল সবুজ কলার ডাম্পলিংসহ।"
+  "description_bn": "ইকুয়েডর উপকূলের ঘন গরুর ঝোল, মাংস ও সবজির পুর ভরা বিশাল সবুজ কলার ডাম্পলিংসহ।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tigrillo-ec",
@@ -6667,7 +6903,11 @@
    "tomato"
   ],
   "description": "A popular Zaruma breakfast of mashed green plantains scrambled with eggs and cheese.",
-  "description_bn": "সবুজ কলা ভর্তা, ডিম ও পনির মিশিয়ে তৈরি জারুমার জনপ্রিয় নাশতা।"
+  "description_bn": "সবুজ কলা ভর্তা, ডিম ও পনির মিশিয়ে তৈরি জারুমার জনপ্রিয় নাশতা।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "corviche-ec",
@@ -6785,7 +7025,11 @@
    "tomato"
   ],
   "description": "Oval fritters of mashed green plantain and peanut dough stuffed with fish or shrimp, a Manabí coast speciality.",
-  "description_bn": "সবুজ কলা ও বাদামের মণ্ডের ডিম্বাকৃতি বড়া, মাছ বা চিংড়ির পুরসহ — মানাবি উপকূলের বিশেষ পদ।"
+  "description_bn": "সবুজ কলা ও বাদামের মণ্ডের ডিম্বাকৃতি বড়া, মাছ বা চিংড়ির পুরসহ — মানাবি উপকূলের বিশেষ পদ।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "seco-de-pollo-ec",
@@ -6903,7 +7147,11 @@
    "dhonepata"
   ],
   "description": "Chicken braised in a cumin-and-coriander tomato sauce, the chicken cousin of Ecuador's famous seco de chivo.",
-  "description_bn": "জিরা-ধনের টমেটো ঝোলে রান্না মুরগি, ইকুয়েডরের বিখ্যাত সেকো দে চিভোর মুরগির সংস্করণ।"
+  "description_bn": "জিরা-ধনের টমেটো ঝোলে রান্না মুরগি, ইকুয়েডরের বিখ্যাত সেকো দে চিভোর মুরগির সংস্করণ।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "viche",
@@ -7022,7 +7270,11 @@
    "lime"
   ],
   "description": "A fish and peanut soup from Manabí province, with plantain, cassava and corn, seasoned with herbs. A traditional soup of the Ecuadorian coast.",
-  "description_bn": "মানাবি প্রদেশের মাছ ও চিনাবাদামের স্যুপ, কলা, কাসাভা ও ভুট্টা দিয়ে, ভেষজে মসলা দেওয়া। ইকুয়েডরের উপকূলের ঐতিহ্যবাহী স্যুপ।"
+  "description_bn": "মানাবি প্রদেশের মাছ ও চিনাবাদামের স্যুপ, কলা, কাসাভা ও ভুট্টা দিয়ে, ভেষজে মসলা দেওয়া। ইকুয়েডরের উপকূলের ঐতিহ্যবাহী স্যুপ।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-con-menestra",
@@ -7143,7 +7395,11 @@
    "lime"
   ],
   "description": "White rice served with a stew of lentils or beans and grilled beef. The classic everyday lunch of Guayaquil.",
-  "description_bn": "সাদা ভাতের সঙ্গে ডাল বা শিমের ঝোল ও গ্রিল করা গরু। গুয়ায়াকিলের ক্লাসিক প্রতিদিনের দুপুরের খাবার।"
+  "description_bn": "সাদা ভাতের সঙ্গে ডাল বা শিমের ঝোল ও গ্রিল করা গরু। গুয়ায়াকিলের ক্লাসিক প্রতিদিনের দুপুরের খাবার।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "guatita",
@@ -7261,7 +7517,11 @@
    "lime"
   ],
   "description": "Tripe stewed in a peanut sauce with potato, onion and tomato, served with rice. A classic dish of the Ecuadorian coast.",
-  "description_bn": "চিনাবাদামের সসে আলু, পেঁয়াজ ও টমেটো দিয়ে রান্না করা ট্রাইপ, ভাতের সঙ্গে খাওয়া হয়। ইকুয়েডরের উপকূলের ক্লাসিক পদ।"
+  "description_bn": "চিনাবাদামের সসে আলু, পেঁয়াজ ও টমেটো দিয়ে রান্না করা ট্রাইপ, ভাতের সঙ্গে খাওয়া হয়। ইকুয়েডরের উপকূলের ক্লাসিক পদ।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chugchucaras",
@@ -7379,7 +7639,11 @@
    "lime"
   ],
   "description": "A festival plate from Latacunga of fried pork-free chicken and potatoes, hominy, plantain and corn, served with cheese and empanadas. A beloved highland feast dish.",
-  "description_bn": "লাতাকুঙ্গার উৎসবের প্লেট — ভাজা মুরগি ও আলু, হোমিনি, কলা ও ভুট্টা, পনির ও এমপানাদাসের সঙ্গে। উচ্চভূমির প্রিয় ভোজের পদ।"
+  "description_bn": "লাতাকুঙ্গার উৎসবের প্লেট — ভাজা মুরগি ও আলু, হোমিনি, কলা ও ভুট্টা, পনির ও এমপানাদাসের সঙ্গে। উচ্চভূমির প্রিয় ভোজের পদ।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mote-pillo",
@@ -7490,7 +7754,11 @@
    "chives"
   ],
   "description": "Cooked hominy corn mixed with scrambled egg, onion and milk. A comforting breakfast and side dish from the Ecuadorian highlands.",
-  "description_bn": "সিদ্ধ হোমিনি ভুট্টা ভাজা ডিম, পেঁয়াজ ও দুধের সঙ্গে মেশানো। ইকুয়েডরের উচ্চভূমির সান্ত্বনাদায়ক সকালের খাবার ও সাইড ডিশ।"
+  "description_bn": "সিদ্ধ হোমিনি ভুট্টা ভাজা ডিম, পেঁয়াজ ও দুধের সঙ্গে মেশানো। ইকুয়েডরের উচ্চভূমির সান্ত্বনাদায়ক সকালের খাবার ও সাইড ডিশ।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "encocado-de-pescado",
@@ -7606,7 +7874,11 @@
    "achiote"
   ],
   "description": "Fish simmered in a coconut milk sauce with onion, tomato and peppers. The Afro-Ecuadorian speciality of Esmeraldas province, served with rice.",
-  "description_bn": "নারকেলের দুধের সসে পেঁয়াজ, টমেটো ও মরিচ দিয়ে সিদ্ধ করা মাছ। এস্মেরালদাস প্রদেশের আফ্রো-ইকুয়েডরীয় বিশেষ পদ, ভাতের সঙ্গে খাওয়া হয়।"
+  "description_bn": "নারকেলের দুধের সসে পেঁয়াজ, টমেটো ও মরিচ দিয়ে সিদ্ধ করা মাছ। এস্মেরালদাস প্রদেশের আফ্রো-ইকুয়েডরীয় বিশেষ পদ, ভাতের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fanesca",
@@ -7709,7 +7981,7 @@
   "nutrition_full_estimated": true,
   "core": [
    "salt-cod",
-   "kumra",
+   "pumpkin",
    "alu",
    "milk",
    "broad-beans",
@@ -7722,7 +7994,11 @@
    "dhonepata"
   ],
   "description": "A thick Holy Week soup of salt cod, squash, potato, milk and twelve grains and beans, topped with cheese and fried plantain. The traditional Good Friday dish of Ecuador.",
-  "description_bn": "নোনতা কড, কুমড়া, আলু, দুধ ও বারো রকমের শস্য ও ডালের ঘন পবিত্র সপ্তাহের স্যুপ, উপরে পনির ও ভাজা কলা। ইকুয়েডরের ঐতিহ্যবাহী গুড ফ্রাইডের পদ।"
+  "description_bn": "নোনতা কড, কুমড়া, আলু, দুধ ও বারো রকমের শস্য ও ডালের ঘন পবিত্র সপ্তাহের স্যুপ, উপরে পনির ও ভাজা কলা। ইকুয়েডরের ঐতিহ্যবাহী গুড ফ্রাইডের পদ।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolon-de-verde",
@@ -7834,7 +8110,11 @@
    "kacha-morich"
   ],
   "description": "Mashed green plantain balls mixed with cheese and butter, fried until golden. A beloved breakfast from the Ecuadorian coast, served with fried egg and coffee.",
-  "description_bn": "পনির ও মাখন মিশিয়ে মাখা সবুজ কলার বল, সোনালি করে ভাজা। ইকুয়েডরের উপকূলের প্রিয় সকালের খাবার, ভাজা ডিম ও কফির সঙ্গে খাওয়া হয়।"
+  "description_bn": "পনির ও মাখন মিশিয়ে মাখা সবুজ কলার বল, সোনালি করে ভাজা। ইকুয়েডরের উপকূলের প্রিয় সকালের খাবার, ভাজা ডিম ও কফির সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ceviche-ecuatoriano",
@@ -7945,7 +8225,11 @@
    "plantain"
   ],
   "description": "Ecuadorian ceviche, a soupy lime-cured shrimp dish served in a bowl with tomato sauce, red onion and coriander, and eaten with popcorn or plantain chips.",
-  "description_bn": "ইকুয়েডরের সেভিচে, লেবুতে ম্যারিনেট করা চিংড়ির ঝোলালো পদ, টমেটোর সস, লাল পেঁয়াজ ও ধনেপাতা দিয়ে বাটিতে পরিবেশন করা হয়, সঙ্গে পপকর্ন বা কলার চিপস।"
+  "description_bn": "ইকুয়েডরের সেভিচে, লেবুতে ম্যারিনেট করা চিংড়ির ঝোলালো পদ, টমেটোর সস, লাল পেঁয়াজ ও ধনেপাতা দিয়ে বাটিতে পরিবেশন করা হয়, সঙ্গে পপকর্ন বা কলার চিপস।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "seco-de-chivo",
@@ -8062,7 +8346,11 @@
    "bashmoti"
   ],
   "description": "Goat stewed in a tangy tomato and herb sauce — halal version, no beer.",
-  "description_bn": "টক টমেটো ও ভেষজের সসে রান্না করা ছাগলের মাংস — হালাল সংস্করণ, বিয়ার নেই।"
+  "description_bn": "টক টমেটো ও ভেষজের সসে রান্না করা ছাগলের মাংস — হালাল সংস্করণ, বিয়ার নেই।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "locro-de-papa",
@@ -8176,7 +8464,11 @@
    "kacha-morich"
   ],
   "description": "A thick Andean potato soup with cheese, served with avocado.",
-  "description_bn": "পনির দিয়ে ঘন আন্দিয়ান আলুর স্যুপ, অ্যাভোকাডোর সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "পনির দিয়ে ঘন আন্দিয়ান আলুর স্যুপ, অ্যাভোকাডোর সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ecuador-llapingachos",
@@ -8290,10 +8582,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ecuadorian Llapingachos is a Vegetarian dish from Ecuador.",
+  "description_bn": "ইকুয়েডর ইয়াপিঙ্গাচোস রেসিপি — Ecuador এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ecuador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8408,10 +8702,12 @@
    "black-pepper",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ecuadorian Encebollado is a Soup dish from Ecuador.",
+  "description_bn": "ইকুয়েডর এনসেবোয়াদো রেসিপি — Ecuador এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ecuador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8523,14 +8819,15 @@
    "lobon-chikon"
   ],
   "optional": [
-   "dhone-gura"
+   "dhone-gura",
+   "mixed-seafood"
   ],
-  "description": "",
-  "description_bn": "",
-  "unmatched_ingredients": [
-   "300 g mixed seafood (prawns, squid, clams)"
+  "description": "Ecuadorian Arroz Marinero is a Rice & Biryani dish from Ecuador.",
+  "description_bn": "ইকুয়েডরিয়ান আরোজ মারিনেরো রেসিপি — Ecuador এর একটি Rice & Biryani খাবার।",
+  "unmatched_ingredients": [],
+  "cuisines": [
+   "Ecuador"
   ],
-  "cuisines": [],
   "unified_from": "blog"
  },
  {
@@ -8660,10 +8957,12 @@
    "lime",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ecuadorian Arroz con Camarones is a Rice & Biryani dish from Ecuador.",
+  "description_bn": "ইকুয়েডরিয়ান আরোস কন কামারোনেস রেসিপি — Ecuador এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ecuador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8793,10 +9092,12 @@
    "peyaj-pata",
    "lime"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ecuadorian Chicken Noodles is a Noodles & Pasta dish from Ecuador.",
+  "description_bn": "ইকুয়েডরিয়ান চিকেন নুডলস রেসিপি — Ecuador এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ecuador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8923,10 +9224,12 @@
    "lobon-chikon",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ecuadorian Encocado de Pescado is a Curry dish from Ecuador.",
+  "description_bn": "ইকুয়েডরিয়ান এনকোকাডো দে পেসকাডো রেসিপি — Ecuador এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ecuador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9047,10 +9350,12 @@
    "vegetable-oil",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ecuadorian Quinoa Soup is a Vegetarian dish from Ecuador.",
+  "description_bn": "ইকুয়েডরিয়ান কুইনোয়া স্যুপ রেসিপি — Ecuador এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ecuador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9171,10 +9476,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ecuadorian Chicken Hornado is a Meat & Chicken dish from Ecuador.",
+  "description_bn": "ইকুয়েডরিয়ান চিকেন হর্নাডো রেসিপি — Ecuador এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ecuador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9286,10 +9593,12 @@
   "optional": [
    "chini-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ecuadorian Pan de Yuca is a Bread & Roti dish from Ecuador.",
+  "description_bn": "ইকুয়েডরিয়ান পান দে ইউকা রেসিপি — Ecuador এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ecuador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9405,10 +9714,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ecuadorian Chicken Tallarines is a Noodles & Pasta dish from Ecuador.",
+  "description_bn": "ইকুয়েডরিয়ান চিকেন তাল্লারিনেস রেসিপি — Ecuador এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ecuador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9528,10 +9839,12 @@
    "vegetable-oil",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ecuadorian Locro de Papa is a Soup dish from Ecuador.",
+  "description_bn": "ইকুয়েডরিয়ান লোক্রো দে পাপা রেসিপি — Ecuador এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ecuador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9636,10 +9949,12 @@
    "milk"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Ecuadorian Pan de Yuca is a Bread & Roti dish from Ecuador.",
+  "description_bn": "ইকুয়েডরিয়ান পান দে ইউকা রেসিপি — Ecuador এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ecuador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9755,10 +10070,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ecuadorian Grilled Chicken is a BBQ & Grill dish from Ecuador.",
+  "description_bn": "ইকুয়েডরের গ্রিলড চিকেন রেসিপি — Ecuador এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ecuador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9877,10 +10194,12 @@
    "avocado",
    "halal-beef-sausage"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ecuadorian Llapingachos is a Breakfast dish from Ecuador.",
+  "description_bn": "ইকুয়েডরিয়ান ইয়াপিঙ্গাচোস রেসিপি — Ecuador এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ecuador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10001,10 +10320,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ecuadorian Seco de Carne is a Meat & Chicken dish from Ecuador.",
+  "description_bn": "ইকুয়েডরিয়ান সেকো দে কার্নে রেসিপি — Ecuador এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ecuador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10123,10 +10444,12 @@
    "avocado",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ecuadorian Locro de Papa is a Soup dish from Ecuador.",
+  "description_bn": "ইকুয়েডরীয় লোক্রো দে পাপা রেসিপি — Ecuador এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ecuador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10204,7 +10527,7 @@
    "fat": 36,
    "fiber_g": 6.1,
    "sugar_g": 256.0,
-   "sodium_mg": 10960,
+   "sodium_mg": 1074,
    "saturated_fat_g": 15.3,
    "vitamin_a_mcg": 383.7,
    "vitamin_c_mg": 76.0,
@@ -10221,7 +10544,7 @@
    "magnesium_mg": 69.3,
    "zinc_mg": 0.7
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "egg-whites",
@@ -10234,10 +10557,12 @@
    "ice-cream-cones"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Espumillas is a Desserts & Sweets dish from Ecuador.",
+  "description_bn": "এসপুমিয়াস রেসিপি — Ecuador এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ecuador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10352,10 +10677,12 @@
    "lobon-chikon",
    "avocado"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ecuadorian Locro de Papa is a Vegetarian dish from Ecuador.",
+  "description_bn": "ইকুয়েডরিয়ান লোকরো দে পাপা রেসিপি — Ecuador এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ecuador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10470,10 +10797,12 @@
    "jira",
    "milk"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ecuadorian Tigrillo is a Breakfast dish from Ecuador.",
+  "description_bn": "ইকুয়েডরিয়ান টিগ্রিয়ো রেসিপি — Ecuador এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ecuador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10547,30 +10876,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 5732,
-   "protein": 56,
-   "carbs": 76,
-   "fat": 592,
-   "fiber_g": 17.2,
-   "sugar_g": 75.1,
-   "sodium_mg": 6605,
-   "saturated_fat_g": 220.8,
-   "vitamin_a_mcg": 844.0,
-   "vitamin_c_mg": 153.7,
-   "vitamin_d_mcg": 2.6,
-   "vitamin_e_mg": 153.0,
-   "vitamin_k_mcg": 125.0,
-   "vitamin_b1_mg": 0.6,
-   "vitamin_b6_mg": 2.7,
-   "vitamin_b12_mcg": 15.7,
-   "folate_mcg": 212.7,
-   "iron_mg": 9.0,
-   "calcium_mg": 2277.2,
-   "potassium_mg": 2895.7,
-   "magnesium_mg": 264.0,
-   "zinc_mg": 22.2
+   "kcal": 1412.7,
+   "protein": 70.0,
+   "carbs": 95.8,
+   "fat": 88.5,
+   "fiber_g": 8.6,
+   "sugar_g": 37.5,
+   "sodium_mg": 3303,
+   "saturated_fat_g": 45.9,
+   "vitamin_a_mcg": 422.0,
+   "vitamin_c_mg": 76.9,
+   "vitamin_d_mcg": 1.3,
+   "vitamin_e_mg": 9.0,
+   "vitamin_k_mcg": 17.5,
+   "vitamin_b1_mg": 0.3,
+   "vitamin_b6_mg": 1.3,
+   "vitamin_b12_mcg": 7.8,
+   "folate_mcg": 106.4,
+   "iron_mg": 4.1,
+   "calcium_mg": 1138.6,
+   "potassium_mg": 1447.8,
+   "magnesium_mg": 132.0,
+   "zinc_mg": 11.1
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "green-plantains",
@@ -10585,10 +10914,12 @@
   "optional": [
    "lime"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ecuadorian Bolón de Verde is a Snacks & Street Food dish from Ecuador.",
+  "description_bn": "ইকুয়েডরিয়ান বোলোন দে ভের্দে রেসিপি — Ecuador এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ecuador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10704,10 +11035,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ecuadorian Seco de Pollo is a Curry dish from Ecuador.",
+  "description_bn": "ইকুয়েডরিয়ান সেকো দে পোলো রেসিপি — Ecuador এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ecuador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10820,10 +11153,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Ecuadorian Arroz con Menestra is a Rice & Biryani dish from Ecuador.",
+  "description_bn": "ইকুয়েডরিয়ান আরোজ কন মেনেস্ত্রা রেসিপি — Ecuador এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Ecuador"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10936,7 +11271,11 @@
    "dhonepata"
   ],
   "description": "Ecuador's famous tuna soup with cassava and onion — a coastal classic.",
-  "description_bn": "ইকুয়েডরের বিখ্যাত টুনা মাছের স্যুপ কাসাভা ও পেঁয়াজ দিয়ে — উপকূলের আসল খাবার।"
+  "description_bn": "ইকুয়েডরের বিখ্যাত টুনা মাছের স্যুপ কাসাভা ও পেঁয়াজ দিয়ে — উপকূলের আসল খাবার।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "llapingachos",
@@ -11042,7 +11381,11 @@
    "dhonepata"
   ],
   "description": "Ecuadorian potato and cheese patties served with egg and avocado.",
-  "description_bn": "ইকুয়েডরের আলু ও পনিরের টিকিয়া ডিম ও অ্যাভোকাডো দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "ইকুয়েডরের আলু ও পনিরের টিকিয়া ডিম ও অ্যাভোকাডো দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Ecuador"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ceviche-de-pescado-ec",
@@ -11100,7 +11443,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 387.8,
    "protein": 39.2,
@@ -11142,7 +11485,10 @@
   "description": "Ceviche de Pescado — Ecuadorian raw fish cured in lime with onion and tomato.",
   "description_bn": "সেভিচে দে পেসকাদো — লেবু, পেঁয়াজ ও টমেটো দিয়ে তৈরি ইকুয়েডরের কাঁচা মাছের সেভিচে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "ceviche-de-pulpo-ec",
@@ -11200,7 +11546,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 401.8,
    "protein": 38.2,
@@ -11242,7 +11588,10 @@
   "description": "Ceviche de Pulpo — Ecuadorian octopus cured in lime with onion and tomato.",
   "description_bn": "সেভিচে দে পুলপো — লেবু, পেঁয়াজ ও টমেটো দিয়ে তৈরি ইকুয়েডরের অক্টোপাসের সেভিচে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "seco-de-pescado-ec",
@@ -11302,7 +11651,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1187.0,
    "protein": 52.0,
@@ -11345,7 +11694,10 @@
   "description": "Seco de Pescado — Ecuadorian fish stewed in a tomato and cumin sauce.",
   "description_bn": "সেকো দে পেসকাদো — টমেটো ও জিরার ঝোলে রান্না ইকুয়েডরের মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "sopa-de-mariscos-ec",
@@ -11405,7 +11757,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 695.7,
    "protein": 93.3,
@@ -11448,7 +11800,10 @@
   "description": "Sopa de Mariscos — Ecuadorian seafood soup with prawns, mussels and squid.",
   "description_bn": "সোপা দে মারিসকোস — চিংড়ি, ঝিনুক ও স্কুইড দিয়ে রান্না ইকুয়েডরের সামুদ্রিক স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "locro-de-queso-ec",
@@ -11508,7 +11863,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 851.7,
    "protein": 37.1,
@@ -11551,7 +11906,10 @@
   "description": "Locro de Queso — Ecuadorian potato and cheese soup with milk and cream.",
   "description_bn": "লোক্রো দে কেসো — দুধ ও ক্রিম দিয়ে রান্না ইকুয়েডরের আলু ও পনিরের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "sopa-de-choclo-ec",
@@ -11611,7 +11969,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 851.7,
    "protein": 37.1,
@@ -11654,7 +12012,10 @@
   "description": "Sopa de Choclo — Ecuadorian corn soup with potato, milk and herbs.",
   "description_bn": "সোপা দে চোকলো — আলু, দুধ ও ভেষজ দিয়ে রান্না ইকুয়েডরের ভুট্টার স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "jugo-de-maracuya-ec",
@@ -11686,17 +12047,17 @@
    "আম"
   ],
   "steps_en": [
-   "Wash and prepare Passion Fruit, Chini Chikon (Fine Sugar), Water and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Passion Fruit and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Mint and stir until fragrant.",
-   "Add Passion Fruit, Chini Chikon (Fine Sugar), Water and Lemon and stir to mix everything together.",
+   "Add Passion Fruit, Fine Sugar, Water and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Mango near the end so it stays fresh.",
    "Sprinkle over Mint and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "প্যাশন ফল, চিকন চিনি, পানি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "প্যাশন ফল ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পুদিনা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "প্যাশন ফল, চিকন চিনি, পানি ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11708,7 +12069,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 266.6,
    "protein": 4.3,
@@ -11748,7 +12109,10 @@
   "description": "Jugo de Maracuyá — fresh Ecuadorian passion fruit juice with lemon and mint.",
   "description_bn": "হুগো দে মারাকুইয়া — লেবু ও পুদিনা দিয়ে তৈরি তাজা ইকুয়েডরের প্যাশন ফলের জুস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "empanada-de-pollo-ec",
@@ -11786,9 +12150,9 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Measure out Moida (Refined Flour), Chicken, Onion and Capsicum so everything is ready before you start.",
+   "Measure out Refined Flour, Chicken, Onion and Capsicum so everything is ready before you start.",
    "Melt Canola Oil and stir in Garlic and Black Pepper until fragrant, then mix into the bowl.",
-   "Mix Moida (Refined Flour), Chicken and Capsicum together in a large bowl until well combined.",
+   "Mix Refined Flour, Chicken and Capsicum together in a large bowl until well combined.",
    "Fold in Egg and Coriander Leaves.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -11806,7 +12170,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1437.8,
    "protein": 99.1,
@@ -11849,7 +12213,10 @@
   "description": "Empanada de Pollo — Ecuadorian baked pastry filled with chicken and peppers.",
   "description_bn": "এমপানাদা দে পোয়ো — মুরগি ও মরিচের পুর ভরা ইকুয়েডরের সেঁকা পিঠা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "bolon-de-queso-ec",
@@ -11907,7 +12274,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 784.4,
    "protein": 26.4,
@@ -11949,7 +12316,10 @@
   "description": "Bolón de Queso — Ecuadorian green plantain ball stuffed with cheese.",
   "description_bn": "বোলোন দে কেসো — পনির ভরা ইকুয়েডরের সবুজ কলার বল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "chifles-ec",
@@ -11983,7 +12353,7 @@
   "steps_en": [
    "Wash and prepare Plantain and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Canola Oil in a large pot over medium heat.",
-   "Add Lobon Chikon (Fine Salt) and Black Pepper and stir until fragrant.",
+   "Add Fine Salt and Black Pepper and stir until fragrant.",
    "Add Plantain and Lime and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli near the end so it stays fresh.",
@@ -12003,7 +12373,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 339.6,
    "protein": 2.7,
@@ -12043,7 +12413,10 @@
   "description": "Chifles — thin Ecuadorian fried green plantain chips with lime and salt.",
   "description_bn": "চিফলেস — লেবু ও লবণ দিয়ে ভাজা ইকুয়েডরের পাতলা সবুজ কলার চিপস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "seco-de-gallina-ec",
@@ -12086,7 +12459,7 @@
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
    "Add Chicken, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Achiote (Annatto), Lime and Green Chilli near the end so they stay fresh.",
+   "Stir in Achiote, Lime and Green Chilli near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
@@ -12103,7 +12476,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 459.8,
    "protein": 67.0,
@@ -12146,7 +12519,10 @@
   "description": "Hen stewed in tomato and pepper sauce, served with rice.",
   "description_bn": "টমেটো ও মরিচের সসে রান্না করা মুরগি, ভাতের সঙ্গে পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "locro-de-gallina-ec",
@@ -12204,7 +12580,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1102.7,
    "protein": 91.8,
@@ -12246,7 +12622,10 @@
   "description": "Creamy potato soup with hen, milk and fresh cheese.",
   "description_bn": "মুরগি, দুধ ও তাজা পনিরে রান্না করা ক্রিমি আলুর স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "sopa-de-bolas-de-verde-ec",
@@ -12306,7 +12685,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 807.2,
    "protein": 58.7,
@@ -12349,7 +12728,10 @@
   "description": "Green plantain dumplings stuffed with beef in a light broth.",
   "description_bn": "হালকা ঝোলে গরুর মাংস ভরা সবুজ কলার ডাম্পলিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "ceviche-de-mejillones-ec",
@@ -12407,7 +12789,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 382.3,
    "protein": 27.1,
@@ -12449,7 +12831,10 @@
   "description": "Mussels cured in lime juice with onion, tomato and chilli.",
   "description_bn": "পেঁয়াজ, টমেটো ও মরিচের সঙ্গে লেবুর রসে ভেজানো ঝিনুক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "encocado-de-pollo-ec",
@@ -12492,7 +12877,7 @@
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
    "Add Chicken, Tomato and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Achiote (Annatto), Capsicum and Lime near the end so they stay fresh.",
+   "Stir in Achiote, Capsicum and Lime near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
@@ -12509,7 +12894,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 685.8,
    "protein": 69.1,
@@ -12552,7 +12937,10 @@
   "description": "Chicken simmered in coconut milk with tomato and onion.",
   "description_bn": "টমেটো ও পেঁয়াজের সঙ্গে নারকেলের দুধে রান্না করা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "arroz-con-menestra-de-lenteja-ec",
@@ -12612,7 +13000,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1561.2,
    "protein": 57.6,
@@ -12655,7 +13043,10 @@
   "description": "Rice served with a hearty lentil stew and fried plantain.",
   "description_bn": "ভাজা কলা ও ঘন মসুর ডালের ঝোলের সঙ্গে ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "menestra-de-garbanzo-ec",
@@ -12715,7 +13106,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 446.2,
    "protein": 13.7,
@@ -12758,7 +13149,10 @@
   "description": "Chickpea stew with tomato, onion and peppers.",
   "description_bn": "টমেটো, পেঁয়াজ ও মরিচের সঙ্গে ছোলার ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "tortilla-de-yuca-ec",
@@ -12814,7 +13208,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 756.2,
    "protein": 36.0,
@@ -12855,7 +13249,10 @@
   "description": "Grated cassava tortilla with fresh cheese and onion.",
   "description_bn": "তাজা পনির ও পেঁয়াজের সঙ্গে কুচানো কাসাভার রুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "muchines-de-verde-ec",
@@ -12889,16 +13286,16 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Plantain, Moida (Refined Flour), Egg and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Plantain and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Queso Fresco in a large pot over medium heat.",
-   "Add Plantain, Moida (Refined Flour), Egg and Sugar and stir to mix everything together.",
+   "Add Plantain, Refined Flour, Egg and Sugar and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "প্লান্টেন, ময়দা, ডিম ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "প্লান্টেন ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে কেসো ফ্রেস্কো গরম করুন।",
    "প্লান্টেন, ময়দা, ডিম ও চিনি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -12909,7 +13306,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1411.0,
    "protein": 54.7,
@@ -12950,7 +13347,10 @@
   "description": "Green plantain fritters stuffed with fresh cheese.",
   "description_bn": "তাজা পনির ভরা সবুজ কলার ফ্রিটার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "dulce-de-guayaba-ec",
@@ -12984,7 +13384,7 @@
    "নারকেল"
   ],
   "steps_en": [
-   "Wash and prepare Guava, Sugar, Lime and Water.",
+   "Wash and prepare Guava and Lime.",
    "Heat a pan over medium heat.",
    "Add Cinnamon and stir until fragrant.",
    "Add Guava, Sugar, Lime and Water and cook gently, stirring often.",
@@ -12994,7 +13394,7 @@
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "পেয়ারা, চিনি, কাগজি লেবু ও পানি ধুয়ে প্রস্তুত করুন।",
+   "পেয়ারা ও কাগজি লেবু ধুয়ে প্রস্তুত করুন।",
    "কড়াই মাঝারি আঁচে গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "পেয়ারা, চিনি, কাগজি লেবু ও পানি দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
@@ -13006,7 +13406,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 495.0,
    "protein": 6.3,
@@ -13047,7 +13447,10 @@
   "description": "Sweet guava preserve with cinnamon and lime.",
   "description_bn": "দারুচিনি ও লেবুর সঙ্গে মিষ্টি পেয়ারার সংরক্ষণ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "ceviche-de-camaron-con-mango-ec",
@@ -13105,7 +13508,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 526.3,
    "protein": 43.3,
@@ -13147,7 +13550,10 @@
   "description": "Shrimp ceviche with sweet mango, onion and lime.",
   "description_bn": "মিষ্টি আম, পেঁয়াজ ও লেবু দিয়ে চিংড়ির সেভিচে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "encebollado-de-camaron-ec",
@@ -13205,7 +13611,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 498.9,
    "protein": 42.5,
@@ -13247,7 +13653,10 @@
   "description": "Shrimp and cassava soup with onion, tomato and lime.",
   "description_bn": "পেঁয়াজ, টমেটো ও লেবু দিয়ে চিংড়ি ও কাসাভার স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "cazuela-de-verde-ec",
@@ -13283,17 +13692,17 @@
    "চিংড়ি"
   ],
   "steps_en": [
-   "Wash and prepare Plantain, Peanuts (China Badam), Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Plantain, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Plantain, Peanuts (China Badam), Tomato and Capsicum and stir to mix everything together.",
+   "Add Plantain, Peanuts, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Prawn near the end so it stays fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "প্লান্টেন, চিনা বাদাম, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "প্লান্টেন, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "প্লান্টেন, চিনা বাদাম, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13305,7 +13714,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 606.8,
    "protein": 49.9,
@@ -13347,7 +13756,10 @@
   "description": "Green plantain casserole with peanut sauce and vegetables.",
   "description_bn": "চিনাবাদামের সস ও সবজি দিয়ে সবুজ কলার ক্যাসেরোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "tortilla-de-choclo-ec",
@@ -13381,16 +13793,16 @@
    "চেডার পনির"
   ],
   "steps_en": [
-   "Wash and prepare Corn, Egg, Moida (Refined Flour) and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Corn and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Milk and Cheddar Cheese in a large pot over medium heat.",
-   "Add Corn, Egg, Moida (Refined Flour), Sugar and Milk and stir to mix everything together.",
+   "Add Corn, Egg, Refined Flour, Sugar and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cheddar Cheese near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টা, ডিম, ময়দা ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভুট্টা ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, দুধ ও চেডার পনির গরম করুন।",
    "ভুট্টা, ডিম, ময়দা, চিনি ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13401,7 +13813,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1637.2,
    "protein": 64.9,
@@ -13442,7 +13854,10 @@
   "description": "Sweet corn cakes griddled until golden.",
   "description_bn": "সোনালি করে ভাজা মিষ্টি ভুট্টার পিঠা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "choclo-con-queso-ec",
@@ -13496,7 +13911,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 600.1,
    "protein": 29.5,
@@ -13536,7 +13951,10 @@
   "description": "Boiled corn served with melted cheese and butter.",
   "description_bn": "গলানো পনির ও মাখন দিয়ে সেদ্ধ ভুট্টা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "mote-con-queso-ec",
@@ -13592,7 +14010,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 538.3,
    "protein": 31.1,
@@ -13633,7 +14051,10 @@
   "description": "Hominy corn with cheese, onion and tomato.",
   "description_bn": "পনির, পেঁয়াজ ও টমেটো দিয়ে ভুট্টা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "locro-de-choclo-ec",
@@ -13691,7 +14112,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1020.7,
    "protein": 39.2,
@@ -13733,7 +14154,10 @@
   "description": "Thick corn and potato soup with cheese.",
   "description_bn": "পনির দিয়ে ঘন ভুট্টা ও আলুর স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "arroz-con-menestra-de-garbanzo-ec",
@@ -13769,10 +14193,10 @@
    "প্লান্টেন"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Chhola, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Chickpeas, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Basmati Rice (General), Chhola, Tomato and Capsicum and stir to mix everything together.",
+   "Add Basmati Rice, Chickpeas, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Plantain near the end so it stays fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -13791,7 +14215,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1554.2,
    "protein": 49.1,
@@ -13833,7 +14257,10 @@
   "description": "Rice with chickpea menestra stew and vegetables.",
   "description_bn": "ছোলার তরকারি ও সবজি দিয়ে ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "pan-de-maduro-ec",
@@ -13867,17 +14294,17 @@
    "চেডার পনির"
   ],
   "steps_en": [
-   "Wash and prepare Plantain, Moida (Refined Flour), Sugar and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Plantain and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cheddar Cheese in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Plantain, Moida (Refined Flour), Sugar and Egg and stir to mix everything together.",
+   "Add Plantain, Refined Flour, Sugar and Egg and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cheddar Cheese near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "প্লান্টেন, ময়দা, চিনি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "প্লান্টেন ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও চেডার পনির গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "প্লান্টেন, ময়দা, চিনি ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13889,7 +14316,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1620.2,
    "protein": 58.7,
@@ -13930,7 +14357,10 @@
   "description": "Sweet bread made with ripe plantain.",
   "description_bn": "পাকা কলা দিয়ে তৈরি মিষ্টি রুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "tigrillo-de-camaron-ec",
@@ -13984,7 +14414,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 961.8,
    "protein": 76.5,
@@ -14025,7 +14455,10 @@
   "description": "Mashed plantain with shrimp, egg and cheese.",
   "description_bn": "চিংড়ি, ডিম ও পনির দিয়ে মাখানো কলা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "ceviche-de-chocho-ec",
@@ -14085,7 +14518,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 498.3,
    "protein": 12.4,
@@ -14128,7 +14561,10 @@
   "description": "Andean lupin beans cured in lime juice with onion, tomato and chilli.",
   "description_bn": "লেবুর রসে ভেজানো আন্দিয়ান লুপিন শিম, পেঁয়াজ, টমেটো ও মরিচ দিয়ে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "chiguiles-ec",
@@ -14164,7 +14600,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Egg and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Queso Fresco, Milk and Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
    "Add Cornmeal, Egg and Milk and stir to mix everything together.",
@@ -14174,7 +14610,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে কেসো ফ্রেস্কো, দুধ ও মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ভুট্টার গুঁড়া, ডিম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14186,7 +14622,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1056.8,
    "protein": 45.8,
@@ -14228,7 +14664,10 @@
   "description": "Soft cornmeal dumplings filled with cheese, steamed and served warm.",
   "description_bn": "পনির ভরা নরম ভুট্টার খামিরের পিঠা, ভাপে রান্না করে গরম পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "empanada-de-camaron-ec",
@@ -14266,9 +14705,9 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Measure out Maida (Refined Flour), Shrimp (Prawns), Onion, Tomato, Capsicum and Egg so everything is ready before you start.",
+   "Measure out Refined Flour, Shrimp, Onion, Tomato, Capsicum and Egg so everything is ready before you start.",
    "Stir Coriander Leaves into the mixture.",
-   "Mix Maida (Refined Flour), Shrimp (Prawns), Tomato, Capsicum and Egg together in a large bowl until well combined.",
+   "Mix Refined Flour, Shrimp, Tomato, Capsicum and Egg together in a large bowl until well combined.",
    "Fold in Garlic and Lime.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -14286,7 +14725,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 766.7,
    "protein": 58.0,
@@ -14329,7 +14768,10 @@
   "description": "Crisp pastry turnover filled with shrimp, onion and tomato.",
   "description_bn": "চিংড়ি, পেঁয়াজ ও টমেটো ভরা মচমচে পিঠা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "arroz-con-concha-ec",
@@ -14369,7 +14811,7 @@
   "steps_en": [
    "Wash and prepare Long-Grain White Rice, Clams, Onion, Capsicum and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Onion and cook until soft and fragrant, stirring often, then add Achiote (Annatto) and Coriander Leaves and stir until fragrant.",
+   "Add Onion and cook until soft and fragrant, stirring often, then add Achiote and Coriander Leaves and stir until fragrant.",
    "Add Long-Grain White Rice, Clams, Capsicum and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lime and Garlic near the end so they stay fresh.",
@@ -14389,7 +14831,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 966.8,
    "protein": 38.2,
@@ -14432,7 +14874,10 @@
   "description": "Coastal rice cooked with black clams, achiote and sweet pepper.",
   "description_bn": "কালো ঝিনুক, আচিওতে ও মিষ্টি মরিচ দিয়ে রান্না করা উপকূলীয় ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "aguado-de-pollo-ec",
@@ -14494,7 +14939,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1051.5,
    "protein": 49.4,
@@ -14538,7 +14983,10 @@
   "description": "Comforting chicken and rice soup with cumin, onion and sweet pepper.",
   "description_bn": "জিরা, পেঁয়াজ ও মিষ্টি মরিচ দিয়ে রান্না করা মুরগি ও ভাতের সুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "corvina-al-ajillo-ec",
@@ -14576,7 +15024,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Yellow Croaker, Lemon, Parsley, Onion and Long-Grain White Rice — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Yellow Croaker, Lemon, Onion and Long-Grain White Rice — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Garlic and Onion and cook until soft and fragrant, stirring often.",
    "Add Yellow Croaker, Lemon and Long-Grain White Rice and stir to mix everything together.",
@@ -14586,7 +15034,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "হলুদ ক্রোকার মাছ, লেবু, পার্সলে, পেঁয়াজ ও লম্বা দানার সাদা চাল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "হলুদ ক্রোকার মাছ, লেবু, পেঁয়াজ ও লম্বা দানার সাদা চাল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "রসুন ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "হলুদ ক্রোকার মাছ, লেবু ও লম্বা দানার সাদা চাল দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14598,7 +15046,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1101.6,
    "protein": 45.2,
@@ -14641,7 +15089,10 @@
   "description": "Croaker fried in garlic butter and finished with lemon.",
   "description_bn": "রসুনের মাখনে ভাজা কোরভিনা মাছ, লেবু দিয়ে পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "sopa-de-cangrejo-ec",
@@ -14701,7 +15152,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 610.3,
    "protein": 47.4,
@@ -14744,7 +15195,10 @@
   "description": "Hearty crab soup with plantain and corn from the Ecuadorian coast.",
   "description_bn": "কলা ও ভুট্টাসহ হৃদয়গ্রাহী কাঁকড়ার সুপ, ইকুয়েডরের উপকূল থেকে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "manjar-de-leche-ec",
@@ -14800,7 +15254,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 323.5,
    "protein": 11.9,
@@ -14841,7 +15295,10 @@
   "description": "Slow cooked milk sweet with cinnamon, spread on bread or eaten by the spoon.",
   "description_bn": "দারুচিনি দিয়ে ধীরে রান্না করা দুধের মিষ্টি, রুটির সঙ্গে খাওয়া হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "tonga-ec",
@@ -14881,17 +15338,17 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Chicken Thigh, Long-Grain White Rice, Peanuts (China Badam), Plantain, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken Thigh, Long-Grain White Rice, Plantain, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Achiote (Annatto) and stir until fragrant.",
-   "Add Chicken Thigh, Long-Grain White Rice, Peanuts (China Badam), Plantain and Tomato and stir to mix everything together.",
+   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Achiote and stir until fragrant.",
+   "Add Chicken Thigh, Long-Grain White Rice, Peanuts, Plantain and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগির রানের মাংস, লম্বা দানার সাদা চাল, চিনা বাদাম, প্লান্টেন, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগির রানের মাংস, লম্বা দানার সাদা চাল, প্লান্টেন, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর আচিওটে (অ্যানাটো) দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগির রানের মাংস, লম্বা দানার সাদা চাল, চিনা বাদাম, প্লান্টেন ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14903,7 +15360,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1385.1,
    "protein": 58.1,
@@ -14947,7 +15404,10 @@
   "description": "Manabi chicken, rice and peanut sauce wrapped in leaves and steamed.",
   "description_bn": "মানাবির মুরগি, ভাত ও বাদামের সস পাতায় মুড়ে ভাপানো খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "sango-de-camaron-ec",
@@ -14987,17 +15447,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Shrimp (Prawns), Peanuts (China Badam), Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Milk in a large pot over medium heat.",
-   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Achiote (Annatto) and stir until fragrant.",
-   "Add Cornmeal, Shrimp (Prawns), Peanuts (China Badam), Tomato and Milk and stir to mix everything together.",
+   "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Achiote and stir until fragrant.",
+   "Add Cornmeal, Shrimp, Peanuts, Tomato and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, চিংড়ি, চিনা বাদাম, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর আচিওটে (অ্যানাটো) দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভুট্টার গুঁড়া, চিংড়ি, চিনা বাদাম, টমেটো ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15009,7 +15469,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 831.4,
    "protein": 53.7,
@@ -15053,7 +15513,10 @@
   "description": "Thick corn and peanut stew with shrimp, a classic of Manabi cooking.",
   "description_bn": "চিংড়িসহ ঘন ভুট্টা ও বাদামের স্টু, মানাবি রান্নার জনপ্রিয় খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "locro-de-camaron-ec",
@@ -15089,10 +15552,10 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Shrimp (Prawns) and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Shrimp and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Mozzarella in a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Potato, Shrimp (Prawns) and Milk and stir to mix everything together.",
+   "Add Potato, Shrimp and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Avocado and Green Chilli near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -15111,7 +15574,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 901.9,
    "protein": 63.5,
@@ -15153,7 +15616,10 @@
   "description": "Creamy potato and cheese soup with shrimp and onion.",
   "description_bn": "চিংড়ি ও পেঁয়াজ দিয়ে তৈরি ক্রিমি আলু ও পনিরের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "seco-de-camaron-ec",
@@ -15191,10 +15657,10 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Tomato, Spanish Yellow Onion and Long-Grain White Rice — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Tomato, Spanish Yellow Onion and Long-Grain White Rice — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often, then add Cumin and Coriander Powder and stir until fragrant.",
-   "Add Shrimp (Prawns), Tomato and Long-Grain White Rice and stir to mix everything together.",
+   "Add Shrimp, Tomato and Long-Grain White Rice and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Plantain and Green Chilli near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -15213,7 +15679,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1151.0,
    "protein": 50.7,
@@ -15256,7 +15722,10 @@
   "description": "Shrimp stewed in tomato and cumin, served with rice and plantain.",
   "description_bn": "টমেটো ও জিরায় রান্না চিংড়ি, ভাত ও কাঁচকলার সঙ্গে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "maito-de-camaron-ec",
@@ -15292,10 +15761,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Plantain, Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Plantain, Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often, then add Cumin and stir until fragrant.",
-   "Add Shrimp (Prawns), Plantain and Tomato and stir to mix everything together.",
+   "Add Shrimp, Plantain and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -15314,7 +15783,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 421.1,
    "protein": 36.2,
@@ -15356,7 +15825,10 @@
   "description": "Shrimp and plantain wrapped in leaves and steamed with tomato.",
   "description_bn": "পাতায় মুড়ে টমেটো দিয়ে ভাপানো চিংড়ি ও কাঁচকলা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "bollo-de-camaron-ec",
@@ -15392,17 +15864,17 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Plantain, Shrimp (Prawns), Peanuts (China Badam) and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Plantain, Shrimp and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often, then add Cumin and stir until fragrant.",
-   "Add Plantain, Shrimp (Prawns) and Peanuts (China Badam) and stir to mix everything together.",
+   "Add Plantain, Shrimp and Peanuts and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "প্লান্টেন, চিংড়ি, চিনা বাদাম ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "প্লান্টেন, চিংড়ি ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর জিরা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "প্লান্টেন, চিংড়ি ও চিনা বাদাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15414,7 +15886,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 573.2,
    "protein": 43.0,
@@ -15456,7 +15928,10 @@
   "description": "Steamed green plantain dough stuffed with shrimp and peanut sauce.",
   "description_bn": "চিংড়ি ও বাদামের ঝোল ভরা সবুজ কাঁচকলার ডো, ভাপে রান্না।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "muchines-de-maduro-ec",
@@ -15490,16 +15965,16 @@
    "নারকেল"
   ],
   "steps_en": [
-   "Wash and prepare Plantain, Moida (Refined Flour), Egg and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Plantain and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Mozzarella in a large pot over medium heat.",
-   "Add Plantain, Moida (Refined Flour), Egg and Sugar and stir to mix everything together.",
+   "Add Plantain, Refined Flour, Egg and Sugar and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cinnamon and Coconut near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "প্লান্টেন, ময়দা, ডিম ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "প্লান্টেন ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মোজারেলা গরম করুন।",
    "প্লান্টেন, ময়দা, ডিম ও চিনি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15510,7 +15985,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1762.6,
    "protein": 61.1,
@@ -15551,7 +16026,10 @@
   "description": "Sweet fried ripe plantain fritters stuffed with cheese.",
   "description_bn": "পনির ভরা মিষ্টি পাকা কাঁচকলার ভাজা ফ্রিটার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "empanada-de-carne-ec",
@@ -15587,8 +16065,8 @@
    "পাপরিকা"
   ],
   "steps_en": [
-   "Measure out Moida (Refined Flour), Beef, Spanish Yellow Onion, Egg, Kishmish (Raisins) and Green Olives so everything is ready before you start.",
-   "Mix Moida (Refined Flour), Beef, Egg, Kishmish (Raisins) and Green Olives together in a large bowl until well combined.",
+   "Measure out Refined Flour, Beef, Spanish Yellow Onion, Egg, Raisins and Green Olives so everything is ready before you start.",
+   "Mix Refined Flour, Beef, Egg, Raisins and Green Olives together in a large bowl until well combined.",
    "Fold in Cumin and Paprika.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -15605,7 +16083,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1661.6,
    "protein": 89.9,
@@ -15647,7 +16125,10 @@
   "description": "Crisp pastry empanada filled with seasoned beef, egg and raisins.",
   "description_bn": "মশলাদার গরুর মাংস, ডিম ও কিশমিশ ভরা মুচমুচে এম্পানাদা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "tortilla-de-papa-ec",
@@ -15681,7 +16162,7 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Egg, Spanish Yellow Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Egg and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Mozzarella in a large pot over medium heat.",
    "Add Spanish Yellow Onion and cook until soft and fragrant, stirring often.",
    "Add Potato and Egg and stir to mix everything together.",
@@ -15691,7 +16172,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, ডিম, স্প্যানিশ হলুদ পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, ডিম ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মোজারেলা গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "আলু ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15703,7 +16184,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 622.1,
    "protein": 40.0,
@@ -15744,7 +16225,10 @@
   "description": "Golden potato tortilla with egg, onion and melted cheese.",
   "description_bn": "ডিম, পেঁয়াজ ও গলানো পনির দিয়ে তৈরি সোনালি আলুর টর্টিলা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "pan-de-maiz-ec",
@@ -15780,16 +16264,16 @@
    "দুধ"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Moida (Refined Flour), Sugar, Egg and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Milk in a large pot over medium heat.",
-   "Add Cornmeal, Moida (Refined Flour), Sugar, Egg, Baking Powder and Milk and stir to mix everything together.",
+   "Add Cornmeal, Refined Flour, Sugar, Egg, Baking Powder and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Anise Seeds (Mouri) and Milk near the end so they stay fresh.",
+   "Stir in Anise Seeds and Milk near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, ময়দা, চিনি, ডিম ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও দুধ গরম করুন।",
    "ভুট্টার গুঁড়া, ময়দা, চিনি, ডিম, বেকিং পাউডার ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15800,7 +16284,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1488.6,
    "protein": 46.8,
@@ -15842,7 +16326,10 @@
   "description": "Soft sweet corn bread with a hint of anise.",
   "description_bn": "মৌরির হালকা সুবাসে তৈরি নরম মিষ্টি ভুট্টার রুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "jugo-de-tomate-de-arbol-ec",
@@ -15874,16 +16361,16 @@
    "মধু"
   ],
   "steps_en": [
-   "Wash and prepare Tamarillo, Sugar, Lime, Water and Ice Cubes — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tamarillo and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Tamarillo, Sugar, Lime, Water and Ice Cubes and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Honey (Modhu) near the end so it stays fresh.",
+   "Stir in Honey near the end so it stays fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "তামারিলো, চিনি, কাগজি লেবু, পানি ও বরফ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "তামারিলো ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "তামারিলো, চিনি, কাগজি লেবু, পানি ও বরফ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15894,7 +16381,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 130.3,
    "protein": 1.9,
@@ -15934,7 +16421,10 @@
   "description": "Chilled tree tomato juice with lime and sugar.",
   "description_bn": "লেবু ও চিনি দিয়ে তৈরি ঠান্ডা টমেটো দে আরবলের জুস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "ensalada-de-frutas-ec",
@@ -15972,15 +16462,15 @@
    "স্ট্রবেরি"
   ],
   "steps_en": [
-   "Wash Papaya, Pineapple, Banana, Mango, Mandarin Orange, Lime and Honey (Modhu) and cut into even pieces.",
-   "Put Papaya, Pineapple, Banana, Mango, Mandarin Orange, Lime and Honey (Modhu) in a large bowl.",
+   "Wash Papaya, Pineapple, Banana, Mango, Mandarin Orange and Lime and cut into even pieces.",
+   "Put Papaya, Pineapple, Banana, Mango, Mandarin Orange, Lime and Honey in a large bowl.",
    "Drizzle over Lime and toss gently.",
    "Add Coconut and Strawberry and mix once more.",
    "Squeeze over Lime just before serving.",
    "Serve fresh."
   ],
   "steps_bn": [
-   "পেঁপে, আনারস, কলা, আম, কমলা, কাগজি লেবু ও মধু ধুয়ে সমান টুকরো করে কাটুন।",
+   "পেঁপে, আনারস, কলা, আম, কমলা ও কাগজি লেবু ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে পেঁপে, আনারস, কলা, আম, কমলা, কাগজি লেবু ও মধু রাখুন।",
    "উপরে কাগজি লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "নারকেল ও স্ট্রবেরি যোগ করে আরও একবার মিশিয়ে নিন।",
@@ -15990,7 +16480,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 793.1,
    "protein": 8.7,
@@ -16033,7 +16523,10 @@
   "description": "Colourful mixed fruit salad with lime and honey.",
   "description_bn": "লেবু ও মধু দিয়ে তৈরি রঙিন মিশ্র ফলের সালাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "ceviche-de-atun-ecuador",
@@ -16095,7 +16588,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 656.8,
    "protein": 54.5,
@@ -16139,7 +16632,10 @@
   "description": "Fresh tuna cured in lime juice with onion, tomato, chilli and coriander.",
   "description_bn": "লেবুর রসে কাঁচা টুনা মাছ পেঁয়াজ, টমেটো, মরিচ ও ধনেপাতা দিয়ে মাখানো হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "seco-de-pato-ecuador",
@@ -16201,7 +16697,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1322.0,
    "protein": 58.2,
@@ -16245,7 +16741,10 @@
   "description": "Duck slow cooked in a tomato and cumin sauce with onion, garlic and coriander.",
   "description_bn": "টমেটো ও জিরার সসে পেঁয়াজ, রসুন ও ধনেপাতা দিয়ে ধীরে রান্না করা হাঁসের মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "locro-de-habas-ecuador",
@@ -16307,7 +16806,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 939.7,
    "protein": 43.4,
@@ -16351,7 +16850,10 @@
   "description": "A creamy potato soup with broad beans, milk and fresh cheese, topped with coriander.",
   "description_bn": "শিম, দুধ ও তাজা পনির দিয়ে রান্না করা ক্রিমি আলুর স্যুপ, উপরে ধনেপাতা দেওয়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "encocado-de-cangrejo-ecuador",
@@ -16413,7 +16915,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1437.2,
    "protein": 59.2,
@@ -16457,7 +16959,10 @@
   "description": "Crab simmered in coconut milk with onion, tomato, peppers and coriander.",
   "description_bn": "নারকেলের দুধে পেঁয়াজ, টমেটো, মরিচ ও ধনেপাতা দিয়ে রান্না করা কাঁকড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "chupe-de-camaron-ecuador",
@@ -16497,10 +17002,10 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Potato, Corn and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Potato, Corn and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Queso Fresco in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Shrimp (Prawns), Potato, Corn and Milk and stir to mix everything together.",
+   "Add Shrimp, Potato, Corn and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum, Coriander Leaves and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -16519,7 +17024,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 839.2,
    "protein": 63.7,
@@ -16563,7 +17068,10 @@
   "description": "A thick shrimp chowder with potato, corn, milk and melted fresh cheese.",
   "description_bn": "আলু, ভুট্টা, দুধ ও গলানো তাজা পনির দিয়ে রান্না করা ঘন চিংড়ির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "sancocho-de-gallina-ecuatoriano-ecuador",
@@ -16625,7 +17133,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1040.2,
    "protein": 75.7,
@@ -16669,7 +17177,10 @@
   "description": "A hearty hen stew with plantain, cassava and corn in a savoury onion broth.",
   "description_bn": "কলা, কাসাভা ও ভুট্টা দিয়ে পেঁয়াজের ঝোলে রান্না করা মুরগির ঘন স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "jugo-de-guanabana-ecuador",
@@ -16705,7 +17216,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Soursop, Sugar, Water, Lime and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Soursop and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Milk in a large pot over medium heat.",
    "Add Soursop, Sugar, Water, Lime, Vanilla Bean, Milk and Condensed Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -16714,7 +17225,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "সাওয়ারসপ, চিনি, পানি, কাগজি লেবু ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সাওয়ারসপ ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ গরম করুন।",
    "সাওয়ারসপ, চিনি, পানি, কাগজি লেবু, ভ্যানিলা বিন, দুধ ও কনডেন্সড মিল্ক দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -16725,7 +17236,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 273.8,
    "protein": 6.7,
@@ -16767,7 +17278,10 @@
   "description": "A creamy soursop juice blended with milk, sugar and vanilla.",
   "description_bn": "দুধ, চিনি ও ভ্যানিলা দিয়ে ব্লেন্ড করা ক্রিমি সাওয়ারসপের জুস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "colada-de-maiz-ecuador",
@@ -16825,7 +17339,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 506.0,
    "protein": 12.0,
@@ -16867,7 +17381,10 @@
   "description": "A warm thick corn drink cooked with milk, sugar and cinnamon.",
   "description_bn": "দুধ, চিনি ও দারুচিনি দিয়ে রান্না করা গরম ঘন ভুট্টার পানীয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "corvina-frita-con-patacones-ecuador",
@@ -16907,17 +17424,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Yellow Croaker, Plantain, Lime, Onion and Moida (Refined Flour) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Yellow Croaker, Plantain, Lime and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Garlic and Onion and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Yellow Croaker, Plantain, Lime and Moida (Refined Flour) and stir to mix everything together.",
+   "Add Yellow Croaker, Plantain, Lime and Refined Flour and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tomato, Black Pepper and Coriander Leaves near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "হলুদ ক্রোকার মাছ, প্লান্টেন, কাগজি লেবু, পেঁয়াজ ও ময়দা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "হলুদ ক্রোকার মাছ, প্লান্টেন, কাগজি লেবু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "রসুন ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "হলুদ ক্রোকার মাছ, প্লান্টেন, কাগজি লেবু ও ময়দা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16929,7 +17446,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1166.2,
    "protein": 52.9,
@@ -16973,7 +17490,10 @@
   "description": "Crisp fried corvina fish served with fried green plantain, lime and onion.",
   "description_bn": "মচমচে ভাজা করভিনা মাছ, ভাজা কাঁচা কলা, লেবু ও পেঁয়াজের সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  },
  {
   "id": "empanada-de-yuca-con-queso-ecuador",
@@ -17013,9 +17533,9 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Measure out Cassava, Moida (Refined Flour), Egg and Onion so everything is ready before you start.",
+   "Measure out Cassava, Refined Flour, Egg and Onion so everything is ready before you start.",
    "Melt Queso Fresco and stir in Garlic and Black Pepper until fragrant, then mix into the bowl.",
-   "Mix Cassava, Moida (Refined Flour) and Egg together in a large bowl until well combined.",
+   "Mix Cassava, Refined Flour and Egg together in a large bowl until well combined.",
    "Fold in Capsicum, Coriander Leaves and Tomato.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -17033,7 +17553,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1532.2,
    "protein": 58.8,
@@ -17077,6 +17597,9 @@
   "description": "A fried cassava pastry filled with melted fresh cheese, onion and garlic.",
   "description_bn": "গলানো তাজা পনির, পেঁয়াজ ও রসুন ভরা ভাজা কাসাভার পেস্ট্রি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Ecuador"
+  ]
  }
 ]

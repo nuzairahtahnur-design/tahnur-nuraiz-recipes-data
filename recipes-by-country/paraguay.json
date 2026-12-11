@@ -102,7 +102,11 @@
    "black-pepper"
   ],
   "description": "Chipa Mestizo — Paraguayan cheese bread made with cassava starch and corn flour.",
-  "description_bn": "চিপা মেস্তিসো — কাসাভা ও ভুট্টার আটা দিয়ে তৈরি প্যারাগুয়ের পনিরের রুটি।"
+  "description_bn": "চিপা মেস্তিসো — কাসাভা ও ভুট্টার আটা দিয়ে তৈরি প্যারাগুয়ের পনিরের রুটি।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "empanada-de-pollo-paraguaya",
@@ -215,7 +219,11 @@
    "dhonepata"
   ],
   "description": "Empanada de Pollo — Paraguayan baked pastry filled with seasoned chicken and onion.",
-  "description_bn": "এমপানাদা দে পোইয়ো — মসলাদার মুরগি ও পেঁয়াজের পুর ভরা প্যারাগুয়ের বেকড পিঠা।"
+  "description_bn": "এমপানাদা দে পোইয়ো — মসলাদার মুরগি ও পেঁয়াজের পুর ভরা প্যারাগুয়ের বেকড পিঠা।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-fideo-con-pollo",
@@ -330,7 +338,11 @@
    "lemon"
   ],
   "description": "Sopa de Fideo con Pollo — Paraguayan chicken noodle soup with carrot, onion and tomato.",
-  "description_bn": "সোপা দে ফিদেও কন পোইয়ো — গাজর, পেঁয়াজ ও টমেটো দিয়ে রান্না করা প্যারাগুয়ের মুরগির নুডলস স্যুপ।"
+  "description_bn": "সোপা দে ফিদেও কন পোইয়ো — গাজর, পেঁয়াজ ও টমেটো দিয়ে রান্না করা প্যারাগুয়ের মুরগির নুডলস স্যুপ।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "milanesa-napolitana-paraguaya",
@@ -440,7 +452,11 @@
    "capsicum"
   ],
   "description": "Milanesa a la Napolitana — Paraguayan breaded beef cutlet topped with tomato sauce and cheese.",
-  "description_bn": "মিলানেসা আ লা নাপোলিতানা — টমেটো সস ও পনির দিয়ে পরিবেশিত প্যারাগুয়ের কোট করা গরুর কাটলেট।"
+  "description_bn": "মিলানেসা আ লা নাপোলিতানা — টমেটো সস ও পনির দিয়ে পরিবেশিত প্যারাগুয়ের কোট করা গরুর কাটলেট।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-con-pollo-paraguayo",
@@ -555,7 +571,11 @@
    "green-peas"
   ],
   "description": "Arroz con Pollo Paraguayo — Paraguayan chicken cooked with rice, tomato and capsicum.",
-  "description_bn": "আরোস কন পোইয়ো প্যারাগুয়ায়ো — টমেটো ও ক্যাপসিকাম দিয়ে ভাতের সঙ্গে রান্না করা প্যারাগুয়ের মুরগি।"
+  "description_bn": "আরোস কন পোইয়ো প্যারাগুয়ায়ো — টমেটো ও ক্যাপসিকাম দিয়ে ভাতের সঙ্গে রান্না করা প্যারাগুয়ের মুরগি।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dulce-de-mango",
@@ -651,11 +671,13 @@
    "lemon",
    "elach"
   ],
-  "optional": [
-   "elach"
-  ],
+  "optional": [],
   "description": "Dulce de Mango — Paraguayan mango sweet simmered in sugar syrup with cinnamon.",
-  "description_bn": "দুলসে দে মাঙ্গো — চিনির সিরায় দারুচিনিসহ রান্না করা প্যারাগুয়ের আমের মিষ্টি।"
+  "description_bn": "দুলসে দে মাঙ্গো — চিনির সিরায় দারুচিনিসহ রান্না করা প্যারাগুয়ের আমের মিষ্টি।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ensalada-de-repollo",
@@ -766,7 +788,11 @@
    "capsicum"
   ],
   "description": "Ensalada de Repollo — Paraguayan cabbage salad with carrot, tomato and lemon dressing.",
-  "description_bn": "এনসালাদা দে রেপোইয়ো — গাজর, টমেটো ও লেবুর ড্রেসিংয়ে তৈরি প্যারাগুয়ের বাঁধাকপির সালাদ।"
+  "description_bn": "এনসালাদা দে রেপোইয়ো — গাজর, টমেটো ও লেবুর ড্রেসিংয়ে তৈরি প্যারাগুয়ের বাঁধাকপির সালাদ।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "guiso-de-mondongo",
@@ -881,7 +907,11 @@
    "capsicum"
   ],
   "description": "Guiso de Mondongo — Paraguayan beef tripe stew with potato and tomato, slow and hearty.",
-  "description_bn": "গুইসো দে মন্দোঙ্গো — আলু ও টমেটো দিয়ে ধীরে রান্না করা প্যারাগুয়ের গরুর ভুঁড়ির ঝোল।"
+  "description_bn": "গুইসো দে মন্দোঙ্গো — আলু ও টমেটো দিয়ে ধীরে রান্না করা প্যারাগুয়ের গরুর ভুঁড়ির ঝোল।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tortilla-de-choclo",
@@ -989,7 +1019,11 @@
    "capsicum"
   ],
   "description": "Tortilla de Choclo — Paraguayan corn and cheese omelette with onion, golden and soft.",
-  "description_bn": "তোর্তিয়া দে চোকলো — ভুট্টা, পনির ও পেঁয়াজ দিয়ে তৈরি প্যারাগুয়ের নরম অমলেট।"
+  "description_bn": "তোর্তিয়া দে চোকলো — ভুট্টা, পনির ও পেঁয়াজ দিয়ে তৈরি প্যারাগুয়ের নরম অমলেট।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-surubi",
@@ -1104,7 +1138,11 @@
    "lemon"
   ],
   "description": "Sopa de Surubí — Paraguayan catfish soup with potato, tomato and onion from the river catch.",
-  "description_bn": "সোপা দে সুরুবি — আলু, টমেটো ও পেঁয়াজ দিয়ে রান্না করা প্যারাগুয়ের নদীর মাছের স্যুপ।"
+  "description_bn": "সোপা দে সুরুবি — আলু, টমেটো ও পেঁয়াজ দিয়ে রান্না করা প্যারাগুয়ের নদীর মাছের স্যুপ।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pira-al-horno-py",
@@ -1218,7 +1256,11 @@
    "gajor"
   ],
   "description": "Pira al Horno — Paraguayan oven-baked river fish with tomato, onion and lemon.",
-  "description_bn": "পিরা আল ওর্নো — টমেটো, পেঁয়াজ ও লেবু দিয়ে ওভেনে বেক করা প্যারাগুয়ের নদীর মাছ।"
+  "description_bn": "পিরা আল ওর্নো — টমেটো, পেঁয়াজ ও লেবু দিয়ে ওভেনে বেক করা প্যারাগুয়ের নদীর মাছ।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "guiso-de-pollo-py",
@@ -1336,7 +1378,11 @@
    "parsley"
   ],
   "description": "Guiso de Pollo — Paraguayan chicken and rice stew with onion, tomato and carrot.",
-  "description_bn": "গুইসো দে পোলো — পেঁয়াজ, টমেটো ও গাজর দিয়ে তৈরি প্যারাগুয়ের মুরগি ও ভাতের ঝোল।"
+  "description_bn": "গুইসো দে পোলো — পেঁয়াজ, টমেটো ও গাজর দিয়ে তৈরি প্যারাগুয়ের মুরগি ও ভাতের ঝোল।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-verduras-py",
@@ -1454,7 +1500,11 @@
    "lemon"
   ],
   "description": "Sopa de Verduras — Paraguayan vegetable soup with carrot, potato and celery.",
-  "description_bn": "সোপা দে ভের্দুরাস — গাজর, আলু ও সেলারি দিয়ে তৈরি প্যারাগুয়ের সবজির স্যুপ।"
+  "description_bn": "সোপা দে ভের্দুরাস — গাজর, আলু ও সেলারি দিয়ে তৈরি প্যারাগুয়ের সবজির স্যুপ।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "milanesa-de-pollo-py",
@@ -1573,7 +1623,11 @@
    "tomato"
   ],
   "description": "Milanesa de Pollo — Paraguayan breaded fried chicken cutlet with garlic and lemon.",
-  "description_bn": "মিলানেসা দে পোলো — রসুন ও লেবু দিয়ে ভাজা প্যারাগুয়ের ব্রেডক্রাম্বে মোড়ানো মুরগির কাটলেট।"
+  "description_bn": "মিলানেসা দে পোলো — রসুন ও লেবু দিয়ে ভাজা প্যারাগুয়ের ব্রেডক্রাম্বে মোড়ানো মুরগির কাটলেট।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dulce-de-coco-py",
@@ -1681,7 +1735,11 @@
    "maida"
   ],
   "description": "Dulce de Coco — Paraguayan sweet coconut confection with milk, sugar and lemon.",
-  "description_bn": "দুলসে দে কোকো — দুধ, চিনি ও লেবু দিয়ে তৈরি প্যারাগুয়ের মিষ্টি নারকেলের মিষ্টান্ন।"
+  "description_bn": "দুলসে দে কোকো — দুধ, চিনি ও লেবু দিয়ে তৈরি প্যারাগুয়ের মিষ্টি নারকেলের মিষ্টান্ন।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-con-leche-py",
@@ -1792,7 +1850,11 @@
    "cream"
   ],
   "description": "Arroz con Leche — Paraguayan creamy rice pudding with milk, sugar and cinnamon.",
-  "description_bn": "আররোজ কন লেচে — দুধ, চিনি ও দারুচিনি দিয়ে তৈরি প্যারাগুয়ের ক্রিমযুক্ত ভাতের পুডিং।"
+  "description_bn": "আররোজ কন লেচে — দুধ, চিনি ও দারুচিনি দিয়ে তৈরি প্যারাগুয়ের ক্রিমযুক্ত ভাতের পুডিং।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ensalada-de-mandioca-py",
@@ -1909,7 +1971,11 @@
    "olives"
   ],
   "description": "Ensalada de Mandioca — Paraguayan cassava salad with tomato, pepper and lemon.",
-  "description_bn": "এনসালাদা দে মান্দিওকা — টমেটো, ক্যাপসিকাম ও লেবু দিয়ে তৈরি প্যারাগুয়ের কাসাভার সালাদ।"
+  "description_bn": "এনসালাদা দে মান্দিওকা — টমেটো, ক্যাপসিকাম ও লেবু দিয়ে তৈরি প্যারাগুয়ের কাসাভার সালাদ।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pollo-a-la-parrilla-py",
@@ -2020,7 +2086,11 @@
    "parsley"
   ],
   "description": "Pollo a la Parrilla — Paraguayan grilled chicken with garlic, onion and lemon.",
-  "description_bn": "পোলো আ লা পার্রিয়া — রসুন, পেঁয়াজ ও লেবু দিয়ে গ্রিল করা প্যারাগুয়ের মুরগি।"
+  "description_bn": "পোলো আ লা পার্রিয়া — রসুন, পেঁয়াজ ও লেবু দিয়ে গ্রিল করা প্যারাগুয়ের মুরগি।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "empanada-de-carne-py",
@@ -2138,7 +2208,11 @@
    "lemon"
   ],
   "description": "Empanada de Carne — Paraguayan baked pastry filled with seasoned minced beef and egg.",
-  "description_bn": "এমপানাদা দে কার্নে — মসলাযুক্ত কিমা গরুর মাংস ও ডিমের পুর ভরা প্যারাগুয়ের পেস্ট্রি।"
+  "description_bn": "এমপানাদা দে কার্নে — মসলাযুক্ত কিমা গরুর মাংস ও ডিমের পুর ভরা প্যারাগুয়ের পেস্ট্রি।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "asado-de-tira-py",
@@ -2249,7 +2323,11 @@
    "parsley"
   ],
   "description": "Asado de Tira — Paraguayan grilled beef short ribs with onion, garlic and lemon.",
-  "description_bn": "আসাদো দে তিরা — পেঁয়াজ, রসুন ও লেবু দিয়ে গ্রিল করা প্যারাগুয়ের গরুর পাঁজরের মাংস।"
+  "description_bn": "আসাদো দে তিরা — পেঁয়াজ, রসুন ও লেবু দিয়ে গ্রিল করা প্যারাগুয়ের গরুর পাঁজরের মাংস।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pollo-al-ajillo-paraguayo",
@@ -2279,18 +2357,18 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মুরগির রানের মাংস - ৫০০ g",
-   "রসুন - ২০ g",
-   "লেবু - ১টি লেবু (50 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "ক্যাপসিকাম - ১৫০ g",
-   "পেঁয়াজ - ১০০ g",
-   "জলপাই তেল - ১ টেবিল চামচ (20 ml)",
-   "টমেটো - ১০০ g (ঐচ্ছিক)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "পার্সলে - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "মুরগির রানের মাংস - ৫০০ গ্রাম",
+   "রসুন - ২০ গ্রাম",
+   "লেবু - ১টি লেবু (50 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "ক্যাপসিকাম - ১৫০ গ্রাম",
+   "পেঁয়াজ - ১০০ গ্রাম",
+   "জলপাই তেল - ১ টেবিল চামচ (20 মিলি)",
+   "টমেটো - ১০০ গ্রাম (ঐচ্ছিক)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the chicken thigh into even 3 cm pieces and pat them dry. Finely chop the garlic and the onion and slice the capsicum thinly.",
@@ -2363,7 +2441,11 @@
    "parsley"
   ],
   "description": "Pollo al ajillo Paraguayo — chicken cooked in garlic, lemon and olive oil with peppers.",
-  "description_bn": "পোয়ো আল আহিয়ো পারাগুয়ায়ো — রসুন, লেবু ও জলপাই তেলে ক্যাপসিকাম দিয়ে রান্না করা মুরগি।"
+  "description_bn": "পোয়ো আল আহিয়ো পারাগুয়ায়ো — রসুন, লেবু ও জলপাই তেলে ক্যাপসিকাম দিয়ে রান্না করা মুরগি।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "guiso-de-mandioca",
@@ -2394,19 +2476,19 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "কাসাভা - ৪০০ g",
-   "গরুর কিমা - ৫০০ g",
-   "টমেটো - ১০০ g",
-   "পেঁয়াজ - ১০০ g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "ক্যাপসিকাম - ১৫০ g",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "লেবু - ১টি লেবু (50 g) (ঐচ্ছিক)",
-   "পার্সলে - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "রান্নার তেল - ৩ টেবিল চামচ (45 ml)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "কাসাভা - ৪০০ গ্রাম",
+   "গরুর কিমা - ৫০০ গ্রাম",
+   "টমেটো - ১০০ গ্রাম",
+   "পেঁয়াজ - ১০০ গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "ক্যাপসিকাম - ১৫০ গ্রাম",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "লেবু - ১টি লেবু (50 গ্রাম) (ঐচ্ছিক)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Peel the cassava and cut it into even 3 cm cubes. Wash the cubes under cold water and drain them well. Finely chop the onion, garlic and tomato.",
@@ -2429,7 +2511,7 @@
    "গোলমরিচ দিয়ে ১ মিনিট ভাজুন যতক্ষণ না সুগন্ধ আসে৤ অনবরত নাড়ুন, যাতে মসলা প্যানের তলায় লেগে পুড়ে না যায়৤",
    "টমেটো ও ক্যাপসিকাম দিয়ে মাঝারি আঁচে ৩ থেকে ৪ মিনিট রান্না করুন, যতক্ষণ না টুকরোগুলোর কিনারা নরম হয় ও কাঁচা গন্ধ চলে যায়৤",
    "কাসাভা দিয়ে ভালো করে নাড়ুন, যাতে প্রতিটি টুকরো মসলায় মাখা হয়৤ ৩ মিনিট রান্না করুন, একবার উল্টে দিন, যাতে দুই পাশে হালকা রং ধরে৤",
-   "৪০০ ml পানি ঢেলে আলতো করে নাড়ুন, তারপর মাঝারি-বেশি আঁচে হালকা ফুটতে দিন৤ প্যানের তলা একবার চেঁছে দিন, যাতে কিছু লেগে না যায়৤",
+   "৪০০ মিলি পানি ঢেলে আলতো করে নাড়ুন, তারপর মাঝারি-বেশি আঁচে হালকা ফুটতে দিন৤ প্যানের তলা একবার চেঁছে দিন, যাতে কিছু লেগে না যায়৤",
    "আঁচ কমিয়ে ঢাকনা দিয়ে ঢেকে 25 মিনিট অল্প আঁচে সিদ্ধ করুন, যতক্ষণ না কাসাভা পুরোপুরি নরম হয়৤ মাঝখানে একবার ঢাকনা তুলে নাড়ুন, যাতে তলা না লাগে৤",
    "প্যানের মাঝখান থেকে একটি টুকরো চেখে দেখুন: ভেতর পর্যন্ত নরম হওয়া চাই, শক্ত মাঝখান থাকা চলবে না৤ এখনো শক্ত থাকলে অল্প আঁচে আরও ৫ মিনিট রান্না করে আবার দেখুন৤",
    "লবণ দিয়ে নাড়ুন, চেখে দেখুন, অল্প অল্প করে ঠিক করুন৤ গরুর কিমা কাসাভার সঙ্গেই দেওয়া হয়, যাতে একই ঝোলে রান্না হয় ও পুরো স্টুতে স্বাদ যায়৤ কাসাভা পুরোপুরি নরম হওয়া পর্যন্ত রান্না করুন, কারণ আধা রান্না কাসাভা শক্ত ও খেতে খারাপ লাগে৤",
@@ -2481,7 +2563,11 @@
    "parsley"
   ],
   "description": "Guiso de mandioca — cassava stewed with beef mince, tomato, onion and peppers.",
-  "description_bn": "গিসো দে মান্দিওকা — গরুর কিমা, টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে রান্না করা কাসাভার স্টু।"
+  "description_bn": "গিসো দে মান্দিওকা — গরুর কিমা, টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে রান্না করা কাসাভার স্টু।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tortilla-de-mandioca",
@@ -2510,17 +2596,17 @@
    "Salt - 1 teaspoon (5 g) (or to taste)"
   ],
   "ingredients_bn": [
-   "কাসাভা - ৫০০ g",
-   "ডিম - ৪টি ডিম (200 g)",
-   "পেঁয়াজ - ১০০ g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "ক্যাপসিকাম - ১৫০ g",
-   "টমেটো - ১০০ g (ঐচ্ছিক)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "পার্সলে - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "রান্নার তেল - ৩ টেবিল চামচ (45 ml)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)"
+   "কাসাভা - ৫০০ গ্রাম",
+   "ডিম - ৪টি ডিম (200 গ্রাম)",
+   "পেঁয়াজ - ১০০ গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "ক্যাপসিকাম - ১৫০ গ্রাম",
+   "টমেটো - ১০০ গ্রাম (ঐচ্ছিক)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)"
   ],
   "steps_en": [
    "Peel the cassava and grate it finely into a large bowl. Finely chop the onion, garlic and capsicum and set them aside.",
@@ -2594,7 +2680,11 @@
    "parsley"
   ],
   "description": "Tortilla de mandioca — a cassava and egg cake fried with onion, garlic and peppers.",
-  "description_bn": "তর্তিয়া দে মান্দিওকা — পেঁয়াজ, রসুন ও ক্যাপসিকাম দিয়ে ভাজা কাসাভা ও ডিমের কেক।"
+  "description_bn": "তর্তিয়া দে মান্দিওকা — পেঁয়াজ, রসুন ও ক্যাপসিকাম দিয়ে ভাজা কাসাভা ও ডিমের কেক।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dulce-de-leche-con-queso",
@@ -2622,16 +2712,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "কনডেন্সড মিল্ক - ৪০০ g",
-   "মোজারেলা - ২০০ g",
-   "চিনি - ৬০ g",
-   "দুধ - ২০০ ml",
-   "ভ্যানিলা বিন - ১ চা চামচ (5 g)",
-   "মাখন - ৩০ g",
-   "দারুচিনি - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
-   "পারমেজান পনির - ১০০ g (ঐচ্ছিক)",
-   "ব্রাউন সুগার - ১ টেবিল চামচ (15 g) (ঐচ্ছিক)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "কনডেন্সড মিল্ক - ৪০০ গ্রাম",
+   "মোজারেলা - ২০০ গ্রাম",
+   "চিনি - ৬০ গ্রাম",
+   "দুধ - ২০০ মিলি",
+   "ভ্যানিলা বিন - ১ চা চামচ (5 গ্রাম)",
+   "মাখন - ৩০ গ্রাম",
+   "দারুচিনি - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "পারমেজান পনির - ১০০ গ্রাম (ঐচ্ছিক)",
+   "ব্রাউন সুগার - ১ টেবিল চামচ (15 গ্রাম) (ঐচ্ছিক)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Pour the condensed milk and the milk into a heavy pot and set the mozzarella ready on the counter. Grate the mozzarella finely so it melts smoothly.",
@@ -2648,7 +2738,7 @@
   ],
   "steps_bn": [
    "কনডেন্সড মিল্ক ও দুধ একটি ভারী পাত্রে ঢেলে মোজারেলা কাউন্টারে প্রস্তুত রাখুন৤ মোজারেলা মিহি করে কুরুন, যাতে মসৃণভাবে গলে৤",
-   "একটি ভারী পাত্রে কনডেন্সড মিল্ক ও দুধ ও ২০০ ml পানি নিন৤ ভারী পাত্রে তাপ সমানভাবে ছড়ায় ও দুধ তলায় লাগে না৤",
+   "একটি ভারী পাত্রে কনডেন্সড মিল্ক ও দুধ ও ২০০ মিলি পানি নিন৤ ভারী পাত্রে তাপ সমানভাবে ছড়ায় ও দুধ তলায় লাগে না৤",
    "মাঝারি আঁচে পাত্রটি হালকা ফুটতে দিন, মাঝে মাঝে নাড়ুন৤ দুধ দ্রুত উপচে পড়ে, তাই পাত্রের কাছেই থাকুন ও ফুটতে শুরু করলেই আঁচ কমান৤",
    "আঁচ কমিয়ে 15 মিনিট অল্প আঁচে সিদ্ধ করুন, প্রতি ২ থেকে ৩ মিনিটে নাড়ুন, যাতে কিছু না লাগে৤ মিশ্রণ আলতো করে ফুটবে ও ধীরে ধীরে ঘন হবে৤",
    "চিনি ও দারুচিনি দিয়ে আরও ৫ মিনিট রান্না করুন, যতক্ষণ না চিনি পুরোপুরি গলে যায় ও পুডিং চামচের পেছনে লেগে থাকে৤",
@@ -2656,7 +2746,7 @@
    "এক চামচ চেখে দেখুন: মূল উপকরণ ভেতর পর্যন্ত নরম ও পুডিং মিষ্টি হওয়া চাই, তবে অতিরিক্ত মিষ্টি নয়৤ সত্যিই দরকার হলে আরেকটু চিনি দিন৤",
    "কোরা মোজারেলা একদম শেষে, আঁচ বন্ধ করে মেশান, যাতে নরম ফিতার মতো গলে, রাবারের মতো শক্ত না হয়৤ ক্যারামেল গরম গরম উপরে পনির দিয়ে পরিবেশন করুন, যাতে প্রতিটি চামচে মিষ্টি ও নোনতা স্বাদ মেশে৤",
    "আঁচ বন্ধ করে পুডিং ১০ মিনিট রেখে দিন৤ ঠান্ডা হলে এটি ঘন হয়, তাই পাত্রে ঘন দেখা পর্যন্ত রান্না করবেন না৤",
-   "ছোট বাটিতে তুলে উপরটা সমান করুন৤ গরম পরিবেশন করুন, অথবা ফ্রিজে ১ ঘণ্টা ঠান্ডা করে উপরে আরেকটু দুধ ও ২০০ ml পানি ঢেলে ঠান্ডা পরিবেশন করুন৤",
+   "ছোট বাটিতে তুলে উপরটা সমান করুন৤ গরম পরিবেশন করুন, অথবা ফ্রিজে ১ ঘণ্টা ঠান্ডা করে উপরে আরেকটু দুধ ও ২০০ মিলি পানি ঢেলে ঠান্ডা পরিবেশন করুন৤",
    "বাড়তি খাবার ঢেকে ফ্রিজে ২ দিন পর্যন্ত রাখা যায়৤ আবার পরিবেশনের আগে ভালো করে নাড়ুন, কারণ ঠান্ডা হলে উপরে সর পড়ে৤"
   ],
   "photos": [],
@@ -2702,7 +2792,11 @@
    "brown-sugar"
   ],
   "description": "Dulce de leche con queso — sweet milk caramel served with fresh cheese, a Paraguayan dessert.",
-  "description_bn": "দুলসে দে লেচে কন কেসো — তাজা পনিরের সঙ্গে পরিবেশিত মিষ্টি দুধের ক্যারামেল, পারাগুয়ের মিষ্টি।"
+  "description_bn": "দুলসে দে লেচে কন কেসো — তাজা পনিরের সঙ্গে পরিবেশিত মিষ্টি দুধের ক্যারামেল, পারাগুয়ের মিষ্টি।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ensalada-de-tomate-paraguaya",
@@ -2730,16 +2824,16 @@
    "Salt - 1 teaspoon (5 g) (or to taste)"
   ],
   "ingredients_bn": [
-   "টমেটো - ৪০০ g",
-   "পেঁয়াজ - ১০০ g",
-   "ক্যাপসিকাম - ২০০ g",
-   "লেবু - ১টি লেবু (50 g)",
-   "জলপাই তেল - ১ টেবিল চামচ (20 ml)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "শসা - ১৫০ g (ঐচ্ছিক)",
-   "পার্সলে - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)"
+   "টমেটো - ৪০০ গ্রাম",
+   "পেঁয়াজ - ১০০ গ্রাম",
+   "ক্যাপসিকাম - ২০০ গ্রাম",
+   "লেবু - ১টি লেবু (50 গ্রাম)",
+   "জলপাই তেল - ১ টেবিল চামচ (20 মিলি)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "শসা - ১৫০ গ্রাম (ঐচ্ছিক)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)"
   ],
   "steps_en": [
    "Wash the tomatoes and the capsicum under the cold tap and dry them well. Finely chop the onion and set it aside.",
@@ -2809,7 +2903,11 @@
    "parsley"
   ],
   "description": "Ensalada de tomate Paraguaya — fresh tomato, onion and pepper salad with lemon and olive oil.",
-  "description_bn": "এনসালাদা দে তোমাতে পারাগুয়ায়া — লেবু ও জলপাই তেল দিয়ে টমেটো, পেঁয়াজ ও ক্যাপসিকামের তাজা সালাদ।"
+  "description_bn": "এনসালাদা দে তোমাতে পারাগুয়ায়া — লেবু ও জলপাই তেল দিয়ে টমেটো, পেঁয়াজ ও ক্যাপসিকামের তাজা সালাদ।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bife-a-caballo-paraguayo",
@@ -2838,17 +2936,17 @@
    "Salt - 1 teaspoon (5 g) (or to taste)"
   ],
   "ingredients_bn": [
-   "গরুর সারলয়েন - ৫০০ g",
-   "ডিম - ৪টি ডিম (200 g)",
-   "পেঁয়াজ - ১০০ g",
-   "টমেটো - ১০০ g",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "রসুন - ২ চা চামচ (10 g)",
-   "ক্যাপসিকাম - ১৫০ g (ঐচ্ছিক)",
-   "লেবু - ১টি লেবু (50 g) (ঐচ্ছিক)",
-   "পার্সলে - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "রান্নার তেল - ৩ টেবিল চামচ (45 ml)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)"
+   "গরুর সারলয়েন - ৫০০ গ্রাম",
+   "ডিম - ৪টি ডিম (200 গ্রাম)",
+   "পেঁয়াজ - ১০০ গ্রাম",
+   "টমেটো - ১০০ গ্রাম",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "ক্যাপসিকাম - ১৫০ গ্রাম (ঐচ্ছিক)",
+   "লেবু - ১টি লেবু (50 গ্রাম) (ঐচ্ছিক)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)"
   ],
   "steps_en": [
    "Cut the beef sirloin into 4 even steaks about 2 cm thick and pat them dry. Finely chop the onion, garlic and tomato and set them aside.",
@@ -2922,7 +3020,11 @@
    "parsley"
   ],
   "description": "Bife a caballo Paraguayo — beef steak topped with a fried egg, served with onion and tomato.",
-  "description_bn": "বিফে আ কাবায়ো পারাগুয়ায়ো — ভাজা ডিম দিয়ে পরিবেশিত গরুর স্টেক, পেঁয়াজ ও টমেটো সহ।"
+  "description_bn": "বিফে আ কাবায়ো পারাগুয়ায়ো — ভাজা ডিম দিয়ে পরিবেশিত গরুর স্টেক, পেঁয়াজ ও টমেটো সহ।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "surubi-al-horno",
@@ -2952,18 +3054,18 @@
    "Salt - 1 teaspoon (5 g) (or to taste)"
   ],
   "ingredients_bn": [
-   "তেলাপিয়া মাছ - ৫০০ g",
-   "লেবু - ১টি লেবু (50 g)",
-   "পেঁয়াজ - ১০০ g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "টমেটো - ১০০ g",
-   "ক্যাপসিকাম - ১৫০ g",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "জলপাই তেল - ১ টেবিল চামচ (20 ml)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "পার্সলে - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "ভুট্টা - ১৫০ g (ঐচ্ছিক)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)"
+   "তেলাপিয়া মাছ - ৫০০ গ্রাম",
+   "লেবু - ১টি লেবু (50 গ্রাম)",
+   "পেঁয়াজ - ১০০ গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "টমেটো - ১০০ গ্রাম",
+   "ক্যাপসিকাম - ১৫০ গ্রাম",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "জলপাই তেল - ১ টেবিল চামচ (20 মিলি)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "ভুট্টা - ১৫০ গ্রাম (ঐচ্ছিক)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)"
   ],
   "steps_en": [
    "Pat the tilapia fillets dry with paper and cut them into even portions. Finely chop the onion, garlic and tomato and slice the capsicum thinly.",
@@ -3037,7 +3139,11 @@
    "corn"
   ],
   "description": "Surubí al horno — river surubí baked with lemon, garlic, tomato and peppers.",
-  "description_bn": "সুরুবি আল ওর্নো — লেবু, রসুন, টমেটো ও ক্যাপসিকাম দিয়ে বেক করা নদীর সুরুবি মাছ।"
+  "description_bn": "সুরুবি আল ওর্নো — লেবু, রসুন, টমেটো ও ক্যাপসিকাম দিয়ে বেক করা নদীর সুরুবি মাছ।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vori-vori-de-pollo",
@@ -3068,19 +3174,19 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মুরগির রানের মাংস - ৫০০ g",
-   "ভুট্টার গুঁড়া - ১৫০ g",
-   "পেঁয়াজ - ১০০ g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "টমেটো - ১০০ g",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "ধনেপাতা - ২ চা চামচ (10 g)",
-   "ক্যাপসিকাম - ১৫০ g (ঐচ্ছিক)",
-   "লেবু - ১টি লেবু (50 g) (ঐচ্ছিক)",
-   "পার্সলে - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "রান্নার তেল - ৩ টেবিল চামচ (45 ml)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "মুরগির রানের মাংস - ৫০০ গ্রাম",
+   "ভুট্টার গুঁড়া - ১৫০ গ্রাম",
+   "পেঁয়াজ - ১০০ গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "টমেটো - ১০০ গ্রাম",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম)",
+   "ক্যাপসিকাম - ১৫০ গ্রাম (ঐচ্ছিক)",
+   "লেবু - ১টি লেবু (50 গ্রাম) (ঐচ্ছিক)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the chicken thigh into even 3 cm pieces and pat them dry. Finely chop the onion, garlic and tomato and set them aside.",
@@ -3155,7 +3261,11 @@
    "parsley"
   ],
   "description": "Vori vori de pollo — chicken soup with cornmeal dumplings, onion and tomato.",
-  "description_bn": "ভোরি ভোরি দে পোয়ো — ভুট্টার আটার ডাম্পলিং, পেঁয়াজ ও টমেটো দিয়ে রান্না করা মুরগির স্যুপ।"
+  "description_bn": "ভোরি ভোরি দে পোয়ো — ভুট্টার আটার ডাম্পলিং, পেঁয়াজ ও টমেটো দিয়ে রান্না করা মুরগির স্যুপ।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chipa-almidon",
@@ -3184,17 +3294,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ট্যাপিওকা স্টার্চ - ৩০০ g",
-   "দুধ - ১২০ ml",
-   "মাখন - ৬০ g",
-   "ডিম - ২টি ডিম (100 g)",
-   "মোজারেলা - ২০০ g",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "পারমেজান পনির - ১০০ g (ঐচ্ছিক)",
-   "ভুট্টার গুঁড়া - ১০০ g (ঐচ্ছিক)",
-   "চিনি - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "ট্যাপিওকা স্টার্চ - ৩০০ গ্রাম",
+   "দুধ - ১২০ মিলি",
+   "মাখন - ৬০ গ্রাম",
+   "ডিম - ২টি ডিম (100 গ্রাম)",
+   "মোজারেলা - ২০০ গ্রাম",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "পারমেজান পনির - ১০০ গ্রাম (ঐচ্ছিক)",
+   "ভুট্টার গুঁড়া - ১০০ গ্রাম (ঐচ্ছিক)",
+   "চিনি - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Measure out the tapioca starch, the milk and the mozzarella and set the egg ready on the counter. Grate the mozzarella finely so it melts evenly into the dough.",
@@ -3266,7 +3376,11 @@
    "sugar"
   ],
   "description": "Chipa almidón — cheesy cassava-starch rings, the crisp Paraguayan chipa made with manioc starch.",
-  "description_bn": "চিপা আলমিদোন — কাসাভার মাড় দিয়ে তৈরি মচমচে পনিরের চিপা, পারাগুয়ের ঐতিহ্যবাহী নাস্তা।"
+  "description_bn": "চিপা আলমিদোন — কাসাভার মাড় দিয়ে তৈরি মচমচে পনিরের চিপা, পারাগুয়ের ঐতিহ্যবাহী নাস্তা।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-gallina-paraguaya",
@@ -3297,19 +3411,19 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মুরগির রানের মাংস - ৫০০ g",
-   "ভুট্টা - ২০০ g",
-   "পেঁয়াজ - ১০০ g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "টমেটো - ১০০ g",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "ধনেপাতা - ২ চা চামচ (10 g)",
-   "ক্যাপসিকাম - ১৫০ g (ঐচ্ছিক)",
-   "লেবু - ১টি লেবু (50 g) (ঐচ্ছিক)",
-   "পার্সলে - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "রান্নার তেল - ৩ টেবিল চামচ (45 ml)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "মুরগির রানের মাংস - ৫০০ গ্রাম",
+   "ভুট্টা - ২০০ গ্রাম",
+   "পেঁয়াজ - ১০০ গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "টমেটো - ১০০ গ্রাম",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম)",
+   "ক্যাপসিকাম - ১৫০ গ্রাম (ঐচ্ছিক)",
+   "লেবু - ১টি লেবু (50 গ্রাম) (ঐচ্ছিক)",
+   "পার্সলে - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the chicken thigh into even 3 cm pieces and pat them dry. Strip the corn kernels from the cob with a sharp knife, working over a bowl to catch them all.",
@@ -3384,7 +3498,11 @@
    "parsley"
   ],
   "description": "Sopa de gallina Paraguaya — hen soup with corn, onion and tomato, a Paraguayan home soup.",
-  "description_bn": "সোপা দে গায়িনা পারাগুয়ায়া — ভুট্টা, পেঁয়াজ ও টমেটো দিয়ে রান্না করা মুরগির স্যুপ, পারাগুয়ের ঘরোয়া স্যুপ।"
+  "description_bn": "সোপা দে গায়িনা পারাগুয়ায়া — ভুট্টা, পেঁয়াজ ও টমেটো দিয়ে রান্না করা মুরগির স্যুপ, পারাগুয়ের ঘরোয়া স্যুপ।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "puchero-paraguayo",
@@ -3496,7 +3614,11 @@
    "tomato"
   ],
   "description": "Puchero paraguayo — Paraguayan beef stew with corn, sweet potato, cabbage and carrot, a hearty one-pot family meal.",
-  "description_bn": "পুচেরো প্যারাগুয়ায়ো — ভুট্টা, মিষ্টি আলু, বাঁধাকপি ও গাজর দিয়ে প্যারাগুয়ের গরুর মাংসের ঝোল, একটি ভরপেট পারিবারিক খাবার।"
+  "description_bn": "পুচেরো প্যারাগুয়ায়ো — ভুট্টা, মিষ্টি আলু, বাঁধাকপি ও গাজর দিয়ে প্যারাগুয়ের গরুর মাংসের ঝোল, একটি ভরপেট পারিবারিক খাবার।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "empanada-mandioca-py",
@@ -3608,7 +3730,11 @@
    "kacha-morich"
   ],
   "description": "Empanada de mandioca — Paraguayan empanada with a cassava-flour pastry filled with seasoned beef, onion and egg, baked or fried.",
-  "description_bn": "এমপানাদা দে মান্দিওকা — কাসাভার আটার খামিরে মশলাদার গরুর মাংস, পেঁয়াজ ও ডিমের পুর ভরা প্যারাগুয়ের এমপানাদা, বেক বা ভেজে পরিবেশন করা হয়।"
+  "description_bn": "এমপানাদা দে মান্দিওকা — কাসাভার আটার খামিরে মশলাদার গরুর মাংস, পেঁয়াজ ও ডিমের পুর ভরা প্যারাগুয়ের এমপানাদা, বেক বা ভেজে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ensalada-poroto-py",
@@ -3718,7 +3844,11 @@
    "capsicum"
   ],
   "description": "Ensalada de poroto — Paraguayan bean salad with tomato, onion, lemon, olive oil and parsley, a fresh side with grilled meat.",
-  "description_bn": "এনসালাদা দে পোরোতো — টমেটো, পেঁয়াজ, লেবু, জলপাই তেল ও পার্সলে দিয়ে প্যারাগুয়ের শিমের সালাদ, গ্রিল করা মাংসের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "এনসালাদা দে পোরোতো — টমেটো, পেঁয়াজ, লেবু, জলপাই তেল ও পার্সলে দিয়ে প্যারাগুয়ের শিমের সালাদ, গ্রিল করা মাংসের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-choclo-py",
@@ -3830,7 +3960,11 @@
    "parsley"
   ],
   "description": "Sopa de choclo — Paraguayan sweetcorn soup with milk, onion, garlic and cheese, creamy and gently sweet.",
-  "description_bn": "সোপা দে চোকলো — দুধ, পেঁয়াজ, রসুন ও পনির দিয়ে প্যারাগুয়ের মিষ্টি ভুট্টার স্যুপ, ক্রিমি ও হালকা মিষ্টি।"
+  "description_bn": "সোপা দে চোকলো — দুধ, পেঁয়াজ, রসুন ও পনির দিয়ে প্যারাগুয়ের মিষ্টি ভুট্টার স্যুপ, ক্রিমি ও হালকা মিষ্টি।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pollo-al-spiedo-py",
@@ -3936,7 +4070,11 @@
    "tomato"
   ],
   "description": "Pollo al spiedo — Paraguayan spit-roasted chicken rubbed with garlic, lemon, paprika and black pepper, crisp-skinned and juicy.",
-  "description_bn": "পোয়ো আল স্পিয়েদো — রসুন, লেবু, পাপরিকা ও গোলমরিচ মাখানো শিকে ঘুরিয়ে রোস্ট করা মুরগি, চামড়া মুচমুচে ও ভেতরে রসালো।"
+  "description_bn": "পোয়ো আল স্পিয়েদো — রসুন, লেবু, পাপরিকা ও গোলমরিচ মাখানো শিকে ঘুরিয়ে রোস্ট করা মুরগি, চামড়া মুচমুচে ও ভেতরে রসালো।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "asado-a-la-olla-py",
@@ -4044,7 +4182,11 @@
    "capsicum"
   ],
   "description": "Asado a la olla — Paraguayan pot-roast beef slowly braised with onion, garlic, tomato and bay leaf until tender, served with vegetables.",
-  "description_bn": "আসাদো আ লা ওয়া — পেঁয়াজ, রসুন, টমেটো ও তেজপাতা দিয়ে ধীরে রান্না করা নরম গরুর মাংস, সবজির সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "আসাদো আ লা ওয়া — পেঁয়াজ, রসুন, টমেটো ও তেজপাতা দিয়ে ধীরে রান্না করা নরম গরুর মাংস, সবজির সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dulce-de-leche-py",
@@ -4140,7 +4282,11 @@
    "daruchini"
   ],
   "description": "Dulce de leche — Paraguayan slow-cooked milk caramel, thick and golden, spread on bread or used to fill cakes and pastries.",
-  "description_bn": "দুলসে দে লেচে — ধীরে রান্না করা ঘন সোনালি দুধের ক্যারামেল, রুটির ওপর মাখিয়ে বা কেক ও পেস্ট্রির পুর হিসেবে ব্যবহার করা হয়।"
+  "description_bn": "দুলসে দে লেচে — ধীরে রান্না করা ঘন সোনালি দুধের ক্যারামেল, রুটির ওপর মাখিয়ে বা কেক ও পেস্ট্রির পুর হিসেবে ব্যবহার করা হয়।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mandioca-frita-py",
@@ -4243,7 +4389,11 @@
    "piyaj"
   ],
   "description": "Mandioca frita — Paraguayan fried cassava, crisp outside and soft inside, served with lemon as a staple side with grilled meat.",
-  "description_bn": "মান্দিওকা ফ্রিতা — প্যারাগুয়ের ভাজা কাসাভা, বাইরে মুচমুচে ও ভেতরে নরম, লেবুর সঙ্গে গ্রিল করা মাংসের পাশে পরিবেশন করা হয়।"
+  "description_bn": "মান্দিওকা ফ্রিতা — প্যারাগুয়ের ভাজা কাসাভা, বাইরে মুচমুচে ও ভেতরে নরম, লেবুর সঙ্গে গ্রিল করা মাংসের পাশে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-mani-py",
@@ -4349,7 +4499,11 @@
    "black-pepper"
   ],
   "description": "Sopa de maní — Paraguayan peanut soup with chicken and rice, thick, nutty and comforting, a classic of Paraguayan home cooking.",
-  "description_bn": "সোপা দে মানি — মুরগি ও ভাত দিয়ে বাদামের ঘন স্যুপ, প্যারাগুয়ের ঘরোয়া রান্নার একটি ক্লাসিক খাবার।"
+  "description_bn": "সোপা দে মানি — মুরগি ও ভাত দিয়ে বাদামের ঘন স্যুপ, প্যারাগুয়ের ঘরোয়া রান্নার একটি ক্লাসিক খাবার।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "milanesa-paraguaya",
@@ -4455,7 +4609,11 @@
    "tomato"
   ],
   "description": "Milanesa paraguaya — Paraguayan breaded beef cutlet fried until golden and crisp, served with lemon and often topped with cheese and tomato.",
-  "description_bn": "মিলানেসা প্যারাগুয়ায়া — ব্রেডক্রাম্ব মাখানো গরুর মাংসের টুকরো সোনালি ও মুচমুচে করে ভাজা, লেবুর সঙ্গে এবং প্রায়ই পনির ও টমেটো দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "মিলানেসা প্যারাগুয়ায়া — ব্রেডক্রাম্ব মাখানো গরুর মাংসের টুকরো সোনালি ও মুচমুচে করে ভাজা, লেবুর সঙ্গে এবং প্রায়ই পনির ও টমেটো দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dulce-de-zapallo-py",
@@ -4560,7 +4718,11 @@
    "coconut"
   ],
   "description": "Paraguayan pumpkin dessert — pumpkin slowly simmered in panela syrup until tender and amber-sweet.",
-  "description_bn": "পানেলার সিরাপে ধীরে সেদ্ধ করা কুমড়োর প্যারাগুয়ের ডেজার্ট, নরম ও সোনালি মিষ্টি স্বাদের।"
+  "description_bn": "পানেলার সিরাপে ধীরে সেদ্ধ করা কুমড়োর প্যারাগুয়ের ডেজার্ট, নরম ও সোনালি মিষ্টি স্বাদের।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dulce-de-guayaba-py",
@@ -4665,7 +4827,11 @@
    "nutmeg"
   ],
   "description": "Paraguayan guava sweet — ripe guavas cooked with sugar and panela into a fragrant, ruby-red dessert.",
-  "description_bn": "পাকা পেয়ারা চিনি ও পানেলা দিয়ে রান্না করা প্যারাগুয়ের সুগন্ধি লাল মিষ্টান্ন।"
+  "description_bn": "পাকা পেয়ারা চিনি ও পানেলা দিয়ে রান্না করা প্যারাগুয়ের সুগন্ধি লাল মিষ্টান্ন।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dulce-de-batata-py",
@@ -4768,7 +4934,11 @@
    "coconut"
   ],
   "description": "Sweet Paraguayan dessert of sweet potato cooked down with sugar and coconut milk into a soft, golden sweet.",
-  "description_bn": "মিষ্টি আলু চিনি ও নারকেল দুধে ঘন করে রান্না করা প্যারাগুয়ের নরম সোনালি মিষ্টান্ন।"
+  "description_bn": "মিষ্টি আলু চিনি ও নারকেল দুধে ঘন করে রান্না করা প্যারাগুয়ের নরম সোনালি মিষ্টান্ন।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tortilla-paraguaya",
@@ -4878,7 +5048,11 @@
    "parsley"
   ],
   "description": "Paraguayan egg and corn tortilla, pan-fried until golden and served as a snack or light meal.",
-  "description_bn": "ডিম ও ভুট্টার আটা দিয়ে তৈরি প্যারাগুয়ের তোর্তিয়া, সোনালি করে ভেজে নাশতা বা হালকা খাবার হিসেবে পরিবেশন করা হয়।"
+  "description_bn": "ডিম ও ভুট্টার আটা দিয়ে তৈরি প্যারাগুয়ের তোর্তিয়া, সোনালি করে ভেজে নাশতা বা হালকা খাবার হিসেবে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "caldo-ava-py",
@@ -4996,7 +5170,11 @@
    "lime"
   ],
   "description": "Traditional Guaraní soup of beef and cornmeal with cassava and vegetables, long cooked in Paraguay.",
-  "description_bn": "গরুর মাংস, ভুট্টার আটা, কাসাভা ও সবজি দিয়ে রান্না করা গুয়ারানি ঐতিহ্যের স্যুপ, প্যারাগুয়েতে বহুকাল ধরে তৈরি হয়।"
+  "description_bn": "গরুর মাংস, ভুট্টার আটা, কাসাভা ও সবজি দিয়ে রান্না করা গুয়ারানি ঐতিহ্যের স্যুপ, প্যারাগুয়েতে বহুকাল ধরে তৈরি হয়।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "guiso-de-fideo-py",
@@ -5114,7 +5292,11 @@
    "parsley"
   ],
   "description": "Paraguayan noodle stew with beef and tomato, slow-cooked until the pasta drinks up the rich broth.",
-  "description_bn": "গরুর মাংস ও টমেটো দিয়ে ধীরে রান্না করা প্যারাগুয়ের নুডলসের স্টু, ঝোল শুষে নেয় নুডলস।"
+  "description_bn": "গরুর মাংস ও টমেটো দিয়ে ধীরে রান্না করা প্যারাগুয়ের নুডলসের স্টু, ঝোল শুষে নেয় নুডলস।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "guiso-de-arroz-py",
@@ -5235,7 +5417,11 @@
    "parsley"
   ],
   "description": "Hearty Paraguayan rice stew with beef, tomato and peppers — a filling one-pot family meal.",
-  "description_bn": "গরুর মাংস, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা প্যারাগুয়ের ভরপুর ভাতের স্টু — পরিবারের পেটভরা এক পাত্রের খাবার।"
+  "description_bn": "গরুর মাংস, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা প্যারাগুয়ের ভরপুর ভাতের স্টু — পরিবারের পেটভরা এক পাত্রের খাবার।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "churrasco-paraguayo",
@@ -5346,7 +5532,11 @@
    "oregano"
   ],
   "description": "Paraguayan grilled beef steak, simply seasoned with salt, pepper and garlic and cooked over open coals.",
-  "description_bn": "লবণ, গোলমরিচ ও রসুন দিয়ে মাখানো প্যারাগুয়ের গ্রিল করা গরুর স্টেক, খোলা কয়লার আগুনে রান্না করা হয়।"
+  "description_bn": "লবণ, গোলমরিচ ও রসুন দিয়ে মাখানো প্যারাগুয়ের গ্রিল করা গরুর স্টেক, খোলা কয়লার আগুনে রান্না করা হয়।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "empanada-paraguaya",
@@ -5470,7 +5660,11 @@
    "oregano"
   ],
   "description": "Paraguayan beef empanada — crisp corn-flour pastry filled with seasoned beef, egg and peppers, baked or fried.",
-  "description_bn": "মশলা দেওয়া গরুর মাংস, ডিম ও ক্যাপসিকাম ভরা মুচমুচে প্যারাগুয়ের এমপানাদা, বেক বা ভেজে পরিবেশন করা হয়।"
+  "description_bn": "মশলা দেওয়া গরুর মাংস, ডিম ও ক্যাপসিকাম ভরা মুচমুচে প্যারাগুয়ের এমপানাদা, বেক বা ভেজে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "suprema-de-pollo-py",
@@ -5586,7 +5780,11 @@
    "mayonnaise"
   ],
   "description": "Paraguayan breaded chicken supreme — a golden, crisp fillet served with rice, salad or chips.",
-  "description_bn": "সোনালি মুচমুচে ব্রেডক্রাম্বে মোড়ানো প্যারাগুয়ের মুরগির সুপ্রেমা, ভাত, সালাদ বা চিপসের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "সোনালি মুচমুচে ব্রেডক্রাম্বে মোড়ানো প্যারাগুয়ের মুরগির সুপ্রেমা, ভাত, সালাদ বা চিপসের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cocido-leche-py",
@@ -5686,7 +5884,11 @@
    "vanilla-bean"
   ],
   "description": "Toasted yerba mate brewed with hot milk and sugar, Paraguay’s comforting morning drink.",
-  "description_bn": "ভাজা ইয়েরবা মাতে গরম দুধ ও চিনি দিয়ে বানানো হয়, প্যারাগুয়ের সান্ত্বনাদায়ক সকালের পানীয়।"
+  "description_bn": "ভাজা ইয়েরবা মাতে গরম দুধ ও চিনি দিয়ে বানানো হয়, প্যারাগুয়ের সান্ত্বনাদায়ক সকালের পানীয়।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "terere-py",
@@ -5792,7 +5994,11 @@
    "ginger-paste"
   ],
   "description": "Paraguay’s national drink — yerba mate steeped in ice-cold water with lemon and mint, shared from a guampa.",
-  "description_bn": "প্যারাগুয়ের জাতীয় পানীয় — লেবু ও পুদিনা দিয়ে বরফ-ঠান্ডা পানিতে ভেজানো ইয়েরবা মাতে, গুয়াম্পা থেকে ভাগ করে খাওয়া হয়।"
+  "description_bn": "প্যারাগুয়ের জাতীয় পানীয় — লেবু ও পুদিনা দিয়ে বরফ-ঠান্ডা পানিতে ভেজানো ইয়েরবা মাতে, গুয়াম্পা থেকে ভাগ করে খাওয়া হয়।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "reviro-py",
@@ -5895,7 +6101,11 @@
    "butter"
   ],
   "description": "Rustic dough of flour, egg and milk, fried and broken into crumbles — the classic companion to Paraguayan mate.",
-  "description_bn": "ময়দা, ডিম ও দুধের গ্রাম্য ময়দার তাল ভেজে টুকরো করা হয় — প্যারাগুয়ের মাতের চিরায়ত সঙ্গী।"
+  "description_bn": "ময়দা, ডিম ও দুধের গ্রাম্য ময়দার তাল ভেজে টুকরো করা হয় — প্যারাগুয়ের মাতের চিরায়ত সঙ্গী।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-zapallo-py",
@@ -6003,7 +6213,11 @@
    "nutmeg"
   ],
   "description": "Smooth pumpkin soup enriched with cream, a warm starter on Paraguayan tables.",
-  "description_bn": "ক্রিম দিয়ে সমৃদ্ধ মসৃণ কুমড়ার স্যুপ, প্যারাগুয়ের টেবিলের উষ্ণ শুরু।"
+  "description_bn": "ক্রিম দিয়ে সমৃদ্ধ মসৃণ কুমড়ার স্যুপ, প্যারাগুয়ের টেবিলের উষ্ণ শুরু।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pajagua-mascada",
@@ -6058,7 +6272,7 @@
   ],
   "steps_bn": [
    "হাত ধুয়ে সব উপকরণ এক জায়গায় সাজিয়ে নিন৤ কাসাভা মিহি করে কোরান, বাড়তি পানি চেপে ফেলে দিন, আর গরুর কিমা, কাটা পেঁয়াজ, ডিম, রসুন ও গোলমরিচের সঙ্গে মিশিয়ে নিন৤ মিশ্রণটি ছোট চ্যাপ্টা প্যাটি আকারে বানান৤",
-   "ওভেন 200°C (400°F) তাপে গরম করুন এবং বেকিং ট্রেতে বেকিং কাগজ বা ফয়েল বিছিয়ে নিন৤",
+   "ওভেন 200°সে (400°ফা) তাপে গরম করুন এবং বেকিং ট্রেতে বেকিং কাগজ বা ফয়েল বিছিয়ে নিন৤",
    "বাটিতে গরুর মাংস ও কাসাভার প্যাটি সঙ্গে রান্নার তেল, লবণ ও গোলমরিচ মিশিয়ে নিন, যাতে প্রতিটি টুকরো হালকা করে মাখে৤",
    "ট্রেতে এক স্তরে ছড়িয়ে দিন, টুকরোগুলোর মাঝে একটু ফাঁকা রাখুন৤ গাদাগাদি করে রাখলে ভাপে নরম হয়ে থাকবে, রোস্ট হবে না৤",
    "গরম ওভেনের মাঝখানে ট্রে রেখে 20 মিনিট রোস্ট করুন, মাঝপথে একবার উল্টে দিন, যাতে দুই দিক সমান বাদামি হয়৤",
@@ -6111,7 +6325,11 @@
    "capsicum"
   ],
   "description": "Fried patties of mashed cassava mixed with ground beef, crisp outside and soft inside.",
-  "description_bn": "মাখানো কাসাভা ও কিমা দিয়ে ভাজা প্যাটি, বাইরে মচমচে ভেতরে নরম।"
+  "description_bn": "মাখানো কাসাভা ও কিমা দিয়ে ভাজা প্যাটি, বাইরে মচমচে ভেতরে নরম।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "surubi-parrilla",
@@ -6164,7 +6382,7 @@
   ],
   "steps_bn": [
    "হাত ধুয়ে সব উপকরণ এক জায়গায় সাজিয়ে নিন৤ ক্যাটফিশ ফিলে ধুয়ে মুছে শুকনো করুন৤ বাড়ির এই সংস্করণে খোলা গ্রিলের আগুনের বদলে ওভেনে রোস্ট করা হয়৤",
-   "ওভেন 200°C (400°F) তাপে গরম করুন এবং বেকিং ট্রেতে বেকিং কাগজ বা ফয়েল বিছিয়ে নিন৤",
+   "ওভেন 200°সে (400°ফা) তাপে গরম করুন এবং বেকিং ট্রেতে বেকিং কাগজ বা ফয়েল বিছিয়ে নিন৤",
    "বাটিতে সুরুবি ক্যাটফিশ ফিলে সঙ্গে জলপাই তেল, লবণ ও গোলমরিচ মিশিয়ে নিন, যাতে প্রতিটি টুকরো হালকা করে মাখে৤",
    "ট্রেতে এক স্তরে ছড়িয়ে দিন, টুকরোগুলোর মাঝে একটু ফাঁকা রাখুন৤ গাদাগাদি করে রাখলে ভাপে নরম হয়ে থাকবে, রোস্ট হবে না৤",
    "গরম ওভেনের মাঝখানে ট্রে রেখে 12 থেকে 15 মিনিট রোস্ট করুন, মাঝপথে একবার উল্টে দিন, যাতে দুই দিক সমান বাদামি হয়৤",
@@ -6218,7 +6436,11 @@
    "piyaj"
   ],
   "description": "River surubi catfish grilled over coals with lemon and garlic, the catch of the Parana.",
-  "description_bn": "পারানা নদীর সুরুবি ক্যাটফিশ কয়লায় লেবু ও রসুন দিয়ে গ্রিল করা।"
+  "description_bn": "পারানা নদীর সুরুবি ক্যাটফিশ কয়লায় লেবু ও রসুন দিয়ে গ্রিল করা।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "guiso-popo",
@@ -6335,7 +6557,11 @@
    "dhonepata"
   ],
   "description": "Chicken and rice stewed with sweet pepper and garlic, a traditional home pot.",
-  "description_bn": "মিষ্টি মরিচ ও রসুন দিয়ে মুরগি ও ভাতের স্টু, ঐতিহ্যবাহী ঘরোয়া খাবার।"
+  "description_bn": "মিষ্টি মরিচ ও রসুন দিয়ে মুরগি ও ভাতের স্টু, ঐতিহ্যবাহী ঘরোয়া খাবার।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bife-koygua",
@@ -6447,7 +6673,11 @@
    "roshun"
   ],
   "description": "Grilled steak topped with fried onions and a fried egg, the hearty lunch plate.",
-  "description_bn": "ভাজা পেঁয়াজ ও ভাজা ডিম দিয়ে ঢাকা গ্রিল করা স্টেক, ভারী দুপুরের খাবার।"
+  "description_bn": "ভাজা পেঁয়াজ ও ভাজা ডিম দিয়ে ঢাকা গ্রিল করা স্টেক, ভারী দুপুরের খাবার।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "asado-paraguayo",
@@ -6498,7 +6728,7 @@
   ],
   "steps_bn": [
    "হাত ধুয়ে সব উপকরণ এক জায়গায় সাজিয়ে নিন৤ গরুর মাংস মোটা স্টেক করে কেটে রান্নার 20 মিনিট আগে ঘরের তাপমাত্রায় রেখে দিন৤ বাড়ির এই সংস্করণে খোলা আগুনের বদলে ওভেনে রোস্ট করা হয়৤",
-   "ওভেন 200°C (400°F) তাপে গরম করুন এবং বেকিং ট্রেতে বেকিং কাগজ বা ফয়েল বিছিয়ে নিন৤",
+   "ওভেন 200°সে (400°ফা) তাপে গরম করুন এবং বেকিং ট্রেতে বেকিং কাগজ বা ফয়েল বিছিয়ে নিন৤",
    "বাটিতে গরুর মাংস সঙ্গে জলপাই তেল, লবণ ও গোলমরিচ মিশিয়ে নিন, যাতে প্রতিটি টুকরো হালকা করে মাখে৤",
    "ট্রেতে এক স্তরে ছড়িয়ে দিন, টুকরোগুলোর মাঝে একটু ফাঁকা রাখুন৤ গাদাগাদি করে রাখলে ভাপে নরম হয়ে থাকবে, রোস্ট হবে না৤",
    "গরম ওভেনের মাঝখানে ট্রে রেখে 25 থেকে 30 মিনিট রোস্ট করুন, মাঝপথে একবার উল্টে দিন, যাতে দুই দিক সমান বাদামি হয়৤",
@@ -6554,7 +6784,11 @@
    "olive-oil"
   ],
   "description": "Beef grilled over coals in the Paraguayan asado, served with mandioca and sopa paraguaya.",
-  "description_bn": "প্যারাগুয়ের আসাদোতে কয়লায় গ্রিল করা গরুর মাংস, মান্দিওকা ও সোপা প্যারাগুয়ার সঙ্গে।"
+  "description_bn": "প্যারাগুয়ের আসাদোতে কয়লায় গ্রিল করা গরুর মাংস, মান্দিওকা ও সোপা প্যারাগুয়ার সঙ্গে।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mbaipy-soo",
@@ -6665,7 +6899,11 @@
    "capsicum"
   ],
   "description": "Thick cornmeal porridge cooked with beef and cheese, a filling Guarani pot.",
-  "description_bn": "গরুর মাংস ও পনির দিয়ে রান্না ঘন ভুট্টার পোরিজ, ভরপেট গুয়ারানি খাবার।"
+  "description_bn": "গরুর মাংস ও পনির দিয়ে রান্না ঘন ভুট্টার পোরিজ, ভরপেট গুয়ারানি খাবার।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-quesu",
@@ -6719,7 +6957,7 @@
   ],
   "steps_bn": [
    "হাত ধুয়ে সব উপকরণ এক জায়গায় সাজিয়ে নিন৤ চাল ফুটন্ত পানিতে সেদ্ধ করুন যতক্ষণ না প্রায় নরম হয়, তারপর ভালো করে পানি ঝরিয়ে দুধ, মোজারেলা ও পেঁয়াজের সঙ্গে মিশিয়ে নিন৤",
-   "ওভেন 180°C (350°F) তাপে গরম করুন এবং বেকিং পাত্রে তেল মাখিয়ে নিন অথবা বেকিং কাগজ বিছিয়ে নিন৤",
+   "ওভেন 180°সে (350°ফা) তাপে গরম করুন এবং বেকিং পাত্রে তেল মাখিয়ে নিন অথবা বেকিং কাগজ বিছিয়ে নিন৤",
    "বড় বাটিতে শুকনো উপকরণ মিশিয়ে নিন, তারপর ভেজা উপকরণ দিয়ে শুধু মেশা পর্যন্ত নাড়ুন৤ বেশি নাড়লে বেক শক্ত হয়ে যাবে, নরম হবে না৤",
    "পনির ব্যবহার করলে শেষে আস্তে করে মিশিয়ে দিন, যাতে নরম পনিরের টুকরো থাকে, ময়দায় মিলিয়ে না যায়৤",
    "মিশ্রণটি তৈরি পাত্রে ঢেলে চামচের পেছন দিয়ে উপরটা সমান করে নিন৤",
@@ -6773,7 +7011,11 @@
    "capsicum"
   ],
   "description": "Creamy rice cooked with fresh Paraguayan cheese and milk, like a cheese risotto.",
-  "description_bn": "তাজা প্যারাগুয়ে পনির ও দুধ দিয়ে রান্না ক্রিমি ভাত, পনিরের রিসোতোর মতো।"
+  "description_bn": "তাজা প্যারাগুয়ে পনির ও দুধ দিয়ে রান্না ক্রিমি ভাত, পনিরের রিসোতোর মতো।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "paraguay-kiveve",
@@ -6870,7 +7112,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "cornmeal",
    "mozzarella",
    "milk",
@@ -6882,10 +7124,12 @@
   "optional": [
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Paraguayan Kivevé is a Vegetarian dish from Paraguay.",
+  "description_bn": "প্যারাগুয়ে কিভেভে রেসিপি — Paraguay এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Paraguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -6942,7 +7186,7 @@
   ],
   "steps_bn": [
    "হাত ধুয়ে সব উপকরণ এক জায়গায় সাজিয়ে নিন৤ পুরের জন্য গরুর কিমা সঙ্গে কাটা পেঁয়াজ, টমেটো ও গোলমরিচ মিশিয়ে নিন, আর ময়দার তালের জন্য কাসাভার আটা সঙ্গে ডিম ও দুধ মিশিয়ে নিন৤",
-   "ওভেন 180°C (350°F) তাপে গরম করুন এবং বেকিং পাত্রে তেল মাখিয়ে নিন অথবা বেকিং কাগজ বিছিয়ে নিন৤",
+   "ওভেন 180°সে (350°ফা) তাপে গরম করুন এবং বেকিং পাত্রে তেল মাখিয়ে নিন অথবা বেকিং কাগজ বিছিয়ে নিন৤",
    "বড় বাটিতে শুকনো উপকরণ মিশিয়ে নিন, তারপর ভেজা উপকরণ দিয়ে শুধু মেশা পর্যন্ত নাড়ুন৤ বেশি নাড়লে বেক শক্ত হয়ে যাবে, নরম হবে না৤",
    "পনির ব্যবহার করলে শেষে আস্তে করে মিশিয়ে দিন, যাতে নরম পনিরের টুকরো থাকে, ময়দায় মিলিয়ে না যায়৤",
    "মিশ্রণটি তৈরি পাত্রে ঢেলে চামচের পেছন দিয়ে উপরটা সমান করে নিন৤",
@@ -6997,7 +7241,11 @@
    "butter"
   ],
   "description": "Cassava-flour bun stuffed with seasoned ground beef and cheese, baked in a clay oven.",
-  "description_bn": "মসলাদার কিমা ও পনির ভরা কাসাভা আটার বান, মাটির চুলায় বেক করা।"
+  "description_bn": "মসলাদার কিমা ও পনির ভরা কাসাভা আটার বান, মাটির চুলায় বেক করা।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pastel-mandio",
@@ -7026,17 +7274,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "গরুর কিমা - 400 g",
-   "ডিম - 2 eggs",
-   "পেঁয়াজ - 200 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "টমেটো - 200 g",
-   "কাঁচা মরিচ - 2-3, chopped (10 g)",
-   "ধনে গুঁড়া - 1 teaspoon (5 g) (ঐচ্ছিক)",
-   "লেবুর রস - 2 tablespoons (30 ml) (ঐচ্ছিক)",
+   "গরুর কিমা - 400 গ্রাম",
+   "ডিম - 2 ডিম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "টমেটো - 200 গ্রাম",
+   "কাঁচা মরিচ - 2-3, কুচি করা (10 গ্রাম)",
+   "ধনে গুঁড়া - 1 চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
+   "লেবুর রস - 2 টেবিল চামচ (30 মিলি) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the Egg into even pieces or strips, rinse briefly, and pat completely dry with a clean cloth or paper towel. A dry surface fries crisp and golden, while a wet surface makes the hot oil spit and splatter.",
@@ -7109,7 +7357,11 @@
    "lebur-rosh"
   ],
   "description": "Paraguayan cassava pastry filled with seasoned minced meat — a fried, handheld favourite.",
-  "description_bn": "মশলাদার কিমা মাংসের পুর ভরা প্যারাগুয়ের কাসাভা পেস্ট্রি — ভাজা, হাতে ধরে খাওয়ার প্রিয় খাবার।"
+  "description_bn": "মশলাদার কিমা মাংসের পুর ভরা প্যারাগুয়ের কাসাভা পেস্ট্রি — ভাজা, হাতে ধরে খাওয়ার প্রিয় খাবার।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kaguyjy",
@@ -7215,7 +7467,11 @@
    "vanilla-bean"
   ],
   "description": "A sweet corn pudding from Paraguay, cooked with milk and sugar until thick and creamy, flavoured with cinnamon. A traditional Guaraní dessert.",
-  "description_bn": "প্যারাগুয়ের মিষ্টি ভুট্টার পুডিং, দুধ ও চিনি দিয়ে ঘন ও ক্রিমযুক্ত করে রান্না করা, দারুচিনির গন্ধে। ঐতিহ্যবাহী গুয়ারানি মিষ্টি।"
+  "description_bn": "প্যারাগুয়ের মিষ্টি ভুট্টার পুডিং, দুধ ও চিনি দিয়ে ঘন ও ক্রিমযুক্ত করে রান্না করা, দারুচিনির গন্ধে। ঐতিহ্যবাহী গুয়ারানি মিষ্টি।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dulce-de-mamon",
@@ -7286,7 +7542,7 @@
    "kcal": 292,
    "protein": 1,
    "carbs": 74,
-   "fat": 0,
+   "fat": 0.3,
    "fiber_g": 7.0,
    "sugar_g": 74.0,
    "sodium_mg": 4,
@@ -7320,7 +7576,11 @@
    "brown-sugar"
   ],
   "description": "Green papaya cooked slowly in a spiced sugar syrup until golden and tender. A classic Paraguayan dessert, served with cheese.",
-  "description_bn": "কাঁচা পেঁপে মসলাদার চিনির সিরায় ধীরে সোনালি ও নরম না হওয়া পর্যন্ত রান্না করা। প্যারাগুয়ের ক্লাসিক মিষ্টি, পনিরের সঙ্গে খাওয়া হয়।"
+  "description_bn": "কাঁচা পেঁপে মসলাদার চিনির সিরায় ধীরে সোনালি ও নরম না হওয়া পর্যন্ত রান্না করা। প্যারাগুয়ের ক্লাসিক মিষ্টি, পনিরের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jopara",
@@ -7436,7 +7696,11 @@
    "lime"
   ],
   "description": "A stew of beans, corn and potato from Paraguay, eaten on the first of October to bring abundance. A traditional Guaraní dish.",
-  "description_bn": "প্যারাগুয়ের শিম, ভুট্টা ও আলুর ঝোল, অক্টোবরের প্রথম দিনে সমৃদ্ধির জন্য খাওয়া হয়। ঐতিহ্যবাহী গুয়ারানি পদ।"
+  "description_bn": "প্যারাগুয়ের শিম, ভুট্টা ও আলুর ঝোল, অক্টোবরের প্রথম দিনে সমৃদ্ধির জন্য খাওয়া হয়। ঐতিহ্যবাহী গুয়ারানি পদ।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "locro-paraguayo",
@@ -7557,7 +7821,11 @@
    "lime"
   ],
   "description": "A hearty corn and beef stew from Paraguay, slow-cooked with potato and vegetables. Declared part of Paraguay's culinary heritage.",
-  "description_bn": "ভুট্টা ও গরুর হৃদয়গ্রাহী ঝোল, আলু ও সবজি দিয়ে ধীরে রান্না করা। প্যারাগুয়ের রন্ধন ঐতিহ্যের অংশ হিসেবে ঘোষিত।"
+  "description_bn": "ভুট্টা ও গরুর হৃদয়গ্রাহী ঝোল, আলু ও সবজি দিয়ে ধীরে রান্না করা। প্যারাগুয়ের রন্ধন ঐতিহ্যের অংশ হিসেবে ঘোষিত।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soyo",
@@ -7675,7 +7943,11 @@
    "lime"
   ],
   "description": "A thick soup of ground beef, potato and vegetables from Paraguay, cooked until hearty and rich. A traditional everyday soup.",
-  "description_bn": "প্যারাগুয়ের কিমা গরু, আলু ও সবজির ঘন স্যুপ, হৃদয়গ্রাহী ও সমৃদ্ধ করে রান্না করা। ঐতিহ্যবাহী প্রতিদিনের স্যুপ।"
+  "description_bn": "প্যারাগুয়ের কিমা গরু, আলু ও সবজির ঘন স্যুপ, হৃদয়গ্রাহী ও সমৃদ্ধ করে রান্না করা। ঐতিহ্যবাহী প্রতিদিনের স্যুপ।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pira-caldo",
@@ -7791,7 +8063,11 @@
    "kacha-morich"
   ],
   "description": "A river fish soup from Paraguay, cooked with tomato, onion and peppers in a milky broth, served with rice. A classic of the Paraguay River.",
-  "description_bn": "প্যারাগুয়ের নদীর মাছের স্যুপ, টমেটো, পেঁয়াজ ও মরিচ দিয়ে দুধের ঝোলে রান্না করা, ভাতের সঙ্গে খাওয়া হয়। প্যারাগুয়ে নদীর ক্লাসিক পদ।"
+  "description_bn": "প্যারাগুয়ের নদীর মাছের স্যুপ, টমেটো, পেঁয়াজ ও মরিচ দিয়ে দুধের ঝোলে রান্না করা, ভাতের সঙ্গে খাওয়া হয়। প্যারাগুয়ে নদীর ক্লাসিক পদ।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chipa-guasu",
@@ -7902,7 +8178,11 @@
    "dhonepata"
   ],
   "description": "A savoury corn and cheese casserole, baked until golden, made with fresh corn kernels, eggs and lots of cheese. A national dish of Paraguay.",
-  "description_bn": "তাজা ভুট্টা, ডিম ও প্রচুর পনির দিয়ে বেক করা লবণাক্ত ভুট্টা-পনিরের ক্যাসারোল, সোনালি করে বেক করা। প্যারাগুয়ের জাতীয় পদ।"
+  "description_bn": "তাজা ভুট্টা, ডিম ও প্রচুর পনির দিয়ে বেক করা লবণাক্ত ভুট্টা-পনিরের ক্যাসারোল, সোনালি করে বেক করা। প্যারাগুয়ের জাতীয় পদ।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vori-vori",
@@ -8017,7 +8297,11 @@
    "roshun"
   ],
   "description": "Chicken soup with small cornmeal and cheese dumplings.",
-  "description_bn": "ভুট্টার ময়দা ও পনিরের ছোট ডাম্পলিং দেওয়া মুরগির স্যুপ।"
+  "description_bn": "ভুট্টার ময়দা ও পনিরের ছোট ডাম্পলিং দেওয়া মুরগির স্যুপ।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mbeju",
@@ -8044,7 +8328,7 @@
   "ingredients_bn": [
    "কাসাভার আটা 300 গ্রাম",
    "কেসো ফ্রেস্কো 200 গ্রাম",
-   "ডিম 4 টি বড় eগ্রামগ্রামs",
+   "ডিম 4 টি বড়",
    "দুধ 250 মিলি",
    "মাখন 50 গ্রাম",
    "লবণ ১ চা চামচ",
@@ -8119,7 +8403,11 @@
    "cornmeal"
   ],
   "description": "A chewy cassava starch and cheese pancake, cooked on a griddle.",
-  "description_bn": "কাসাভা স্টার্চ ও পনিরের চিবিয়ে খাওয়ার মতো প্যানকেক, তাওয়ায় রান্না করা হয়।"
+  "description_bn": "কাসাভা স্টার্চ ও পনিরের চিবিয়ে খাওয়ার মতো প্যানকেক, তাওয়ায় রান্না করা হয়।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "paraguay-chipa",
@@ -8230,10 +8518,12 @@
   "optional": [
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Paraguayan Chipa is a Bread & Roti dish from Paraguay.",
+  "description_bn": "প্যারাগুয়ে চিপা রেসিপি — Paraguay এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Paraguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8348,10 +8638,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Paraguayan Sopa Paraguaya is a Bread & Roti dish from Paraguay.",
+  "description_bn": "প্যারাগুয়ে সোপা প্যারাগুয়ায়া রেসিপি — Paraguay এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Paraguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8452,10 +8744,12 @@
    "chipa"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Paraguayan Cocido is a Breakfast dish from Paraguay.",
+  "description_bn": "প্যারাগুয়ান কসিদো রেসিপি — Paraguay এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Paraguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8567,10 +8861,12 @@
   "optional": [
    "lime-zest"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Paraguayan Dulce de Mamon is a Desserts & Sweets dish from Paraguay.",
+  "description_bn": "প্যারাগুয়ান দুলসে দে মামোন রেসিপি — Paraguay এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Paraguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8693,14 +8989,16 @@
    "murgi-stock",
    "jira",
    "sweet-paprika",
-   "tejpata",
+   "bay-leaf",
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Paraguayan Chicken Stew is a Meat & Chicken dish from Paraguay.",
+  "description_bn": "প্যারাগুয়ান চিকেন স্ট্যু রেসিপি — Paraguay এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Paraguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8812,10 +9110,12 @@
   "optional": [
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Paraguayan Chipa Guazu is a Bread & Roti dish from Paraguay.",
+  "description_bn": "প্যারাগুয়ান চিপা গুয়াসু রেসিপি — Paraguay এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Paraguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8936,10 +9236,12 @@
    "parsley",
    "lemon-wedges"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Paraguayan Grilled Chicken is a BBQ & Grill dish from Paraguay.",
+  "description_bn": "প্যারাগুয়ান গ্রিলড চিকেন রেসিপি — Paraguay এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Paraguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9049,10 +9351,12 @@
   "optional": [
    "kacha-morich"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Paraguayan Tomato and Onion Salad is a Salad & Sides dish from Paraguay.",
+  "description_bn": "প্যারাগুয়ান টমেটো অ্যান্ড অনিয়ন সালাদ রেসিপি — Paraguay এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Paraguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9154,7 +9458,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "cornmeal",
    "mozzarella",
    "milk",
@@ -9166,7 +9470,11 @@
    "lobon-mota"
   ],
   "description": "Thick porridge of pureed pumpkin cooked with cornmeal, fresh cheese and sugar.",
-  "description_bn": "কুমড়া বেটে ভুট্টার গুঁড়ো, তাজা পনির ও চিনি দিয়ে রান্না ঘন পোরিজ।"
+  "description_bn": "কুমড়া বেটে ভুট্টার গুঁড়ো, তাজা পনির ও চিনি দিয়ে রান্না ঘন পোরিজ।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "paraguay-bori-bori",
@@ -9286,10 +9594,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Paraguayan Bori Bori is a Soup dish from Paraguay.",
+  "description_bn": "প্যারাগুয়ের বোরি বোরি রেসিপি — Paraguay এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Paraguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9397,10 +9707,12 @@
    "lobon-chikon"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Paraguayan Chipa Guasu is a Bread & Roti dish from Paraguay.",
+  "description_bn": "প্যারাগুয়ের চিপা গুয়াসু রেসিপি — Paraguay এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Paraguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9516,10 +9828,12 @@
    "shukna-morich",
    "cassava"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Paraguayan Asado is a BBQ & Grill dish from Paraguay.",
+  "description_bn": "প্যারাগুয়ের আসাদো রেসিপি — Paraguay এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Paraguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9619,7 +9933,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "cornmeal",
    "milk",
    "chini-chikon",
@@ -9631,10 +9945,12 @@
   "optional": [
    "daruchini"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Paraguayan Kiveve is a Breakfast dish from Paraguay.",
+  "description_bn": "প্যারাগুয়ের কিভেভে রেসিপি — Paraguay এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Paraguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9755,10 +10071,12 @@
    "cooking-oil",
    "extra-grated-halal-cheese"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Paraguayan Cheese Chipa is a Snacks & Street Food dish from Paraguay.",
+  "description_bn": "প্যারাগুয়ের চিজ চিপা রেসিপি — Paraguay এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Paraguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9866,10 +10184,12 @@
    "parsley"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Paraguayan Tomato and Onion Salad is a Salad & Sides dish from Paraguay.",
+  "description_bn": "প্যারাগুয়ের টমেটো পেঁয়াজের সালাদ রেসিপি — Paraguay এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Paraguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9984,10 +10304,12 @@
    "dim",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Paraguayan Bori Bori is a Soup dish from Paraguay.",
+  "description_bn": "প্যারাগুয়ান বোরি বোরি রেসিপি — Paraguay এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Paraguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10099,10 +10421,12 @@
   "optional": [
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Paraguayan Mbaipy is a Desserts & Sweets dish from Paraguay.",
+  "description_bn": "প্যারাগুয়ান এমবাইপি রেসিপি — Paraguay এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Paraguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10214,10 +10538,12 @@
   "optional": [
    "corn-kernels"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Paraguayan Sopa Paraguaya is a Vegetarian dish from Paraguay.",
+  "description_bn": "প্যারাগুয়ান সোপা প্যারাগুয়া রেসিপি — Paraguay এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Paraguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10325,10 +10651,12 @@
    "soybean-oil"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Paraguayan Mbeju is a Breakfast dish from Paraguay.",
+  "description_bn": "প্যারাগুয়ান মবেহু রেসিপি — Paraguay এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Paraguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10440,10 +10768,12 @@
   "optional": [
    "anise-seeds"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Paraguayan Chipa is a Breakfast dish from Paraguay.",
+  "description_bn": "প্যারাগুয়ান চিপা রেসিপি — Paraguay এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Paraguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10556,10 +10886,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Paraguayan Arroz Quesu is a Rice & Biryani dish from Paraguay.",
+  "description_bn": "প্যারাগুয়ান আরোজ কেসু রেসিপি — Paraguay এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Paraguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10668,7 +11000,11 @@
    "capsicum"
   ],
   "description": "Paraguay's national dish — a solid cornmeal and cheese \"soup\" baked like bread.",
-  "description_bn": "প্যারাগুয়ের জাতীয় খাবার — ভুট্টার আটা ও পনিরের শক্ত \"স্যুপ\", রুটির মতো বেক করা।"
+  "description_bn": "প্যারাগুয়ের জাতীয় খাবার — ভুট্টার আটা ও পনিরের শক্ত \"স্যুপ\", রুটির মতো বেক করা।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chipa",
@@ -10774,7 +11110,11 @@
    "capsicum"
   ],
   "description": "Paraguayan cheesy corn-flour bread rings, eaten warm with tea.",
-  "description_bn": "প্যারাগুয়ের পনির দেওয়া ভুট্টার আটার রুটি, গরম চায়ের সাথে খাওয়া হয়।"
+  "description_bn": "প্যারাগুয়ের পনির দেওয়া ভুট্টার আটার রুটি, গরম চায়ের সাথে খাওয়া হয়।",
+  "cuisines": [
+   "Paraguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ensalada-de-choclo",
@@ -10826,7 +11166,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 426.1,
    "protein": 9.0,
@@ -10867,7 +11207,10 @@
   "description": "Fresh corn salad with tomato, onion and lime.",
   "description_bn": "ভুট্টা, টমেটো, পেঁয়াজ ও লেবু দিয়ে তৈরি তাজা সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "tortilla-de-zapallo",
@@ -10901,7 +11244,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Pumpkin, Egg, Onion and Corn Flour — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Mozzarella in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Pumpkin, Egg and Corn Flour and stir to mix everything together.",
@@ -10911,7 +11254,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কুমড়া, ডিম, পেঁয়াজ ও কর্ন ফ্লাওয়ার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মোজারেলা গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুমড়া, ডিম ও কর্ন ফ্লাওয়ার দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10923,7 +11266,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 901.3,
    "protein": 45.1,
@@ -10951,7 +11294,7 @@
   "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "dim",
    "piyaj",
    "corn-flour",
@@ -10964,7 +11307,10 @@
   "description": "Golden pumpkin omelette with onion.",
   "description_bn": "মিষ্টি কুমড়া ও পেঁয়াজ দিয়ে তৈরি সোনালি অমলেট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "empanada-de-choclo",
@@ -10998,9 +11344,9 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Measure out Corn, Onion and Maida (Refined Flour) so everything is ready before you start.",
+   "Measure out Corn, Onion and Refined Flour so everything is ready before you start.",
    "Melt Mozzarella and Butter and mix into the bowl.",
-   "Mix Corn and Maida (Refined Flour) together in a large bowl until well combined.",
+   "Mix Corn and Refined Flour together in a large bowl until well combined.",
    "Fold in Black Pepper and Coriander Leaves.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -11018,7 +11364,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 961.9,
    "protein": 39.3,
@@ -11059,7 +11405,10 @@
   "description": "Corn and cheese empanada in crisp pastry.",
   "description_bn": "ভুট্টা ও পনির ভরা মচমচে এমপানাদা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "milanesa-de-pescado-py",
@@ -11093,16 +11442,16 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Surubí Catfish, Breadcrumbs, Egg, Maida (Refined Flour) and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Surubí Catfish, Egg and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Surubí Catfish, Breadcrumbs, Egg, Maida (Refined Flour) and Lemon and stir to mix everything together.",
+   "Add Surubí Catfish, Breadcrumbs, Egg, Refined Flour and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper and Parsley near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "সুরুবি ক্যাটফিশ, ব্রেডক্রাম্ব, ডিম, ময়দা ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সুরুবি ক্যাটফিশ, ডিম ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "সুরুবি ক্যাটফিশ, ব্রেডক্রাম্ব, ডিম, ময়দা ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -11113,7 +11462,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 880.6,
    "protein": 55.7,
@@ -11154,7 +11503,10 @@
   "description": "Breaded fried surubí fillet with lemon.",
   "description_bn": "লেবু দিয়ে ভাজা সুরুবি মাছের ব্রেড করা ফিলে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "surubi-con-salsa-de-limon",
@@ -11210,7 +11562,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 328.1,
    "protein": 27.5,
@@ -11251,7 +11603,10 @@
   "description": "Grilled surubí in lemon butter sauce with garlic.",
   "description_bn": "লেবু মাখনের সসে রসুন দিয়ে গ্রিল করা সুরুবি মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "guiso-de-fideo-con-pollo",
@@ -11287,7 +11642,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Egg Noodles, Chicken, Tomato, Onion, Capsicum and Carrot — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Tomato, Onion, Capsicum and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
    "Add Egg Noodles, Chicken, Tomato, Capsicum and Carrot and stir to mix everything together.",
@@ -11297,7 +11652,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ডিমের নুডলস, মুরগি, টমেটো, পেঁয়াজ, ক্যাপসিকাম ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, টমেটো, পেঁয়াজ, ক্যাপসিকাম ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ডিমের নুডলস, মুরগি, টমেটো, ক্যাপসিকাম ও গাজর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11309,7 +11664,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 850.3,
    "protein": 80.9,
@@ -11351,7 +11706,10 @@
   "description": "Hearty noodle stew with chicken and vegetables.",
   "description_bn": "মুরগি ও সবজি দিয়ে তৈরি ভারী নুডলসের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "empanada-de-verdura",
@@ -11387,9 +11745,9 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Measure out Capsicum, Onion, Tomato, Corn and Maida (Refined Flour) so everything is ready before you start.",
+   "Measure out Capsicum, Onion, Tomato, Corn and Refined Flour so everything is ready before you start.",
    "Melt Mozzarella and mix into the bowl.",
-   "Mix Capsicum, Tomato, Corn and Maida (Refined Flour) together in a large bowl until well combined.",
+   "Mix Capsicum, Tomato, Corn and Refined Flour together in a large bowl until well combined.",
    "Fold in Black Pepper and Coriander Leaves.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -11407,7 +11765,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 902.3,
    "protein": 41.4,
@@ -11449,7 +11807,10 @@
   "description": "Vegetable and cheese empanada in crisp pastry.",
   "description_bn": "সবজি ও পনির ভরা মচমচে এমপানাদা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "sopa-de-zapallo-con-choclo",
@@ -11505,7 +11866,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 398.9,
    "protein": 11.5,
@@ -11533,7 +11894,7 @@
   "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "corn",
    "piyaj",
    "milk",
@@ -11546,7 +11907,10 @@
   "description": "Pumpkin and corn soup with milk and butter.",
   "description_bn": "মিষ্টি কুমড়া ও ভুট্টা দুধ ও মাখন দিয়ে তৈরি সুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "tortilla-de-espinaca",
@@ -11578,17 +11942,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Spinach, Egg, Onion and Maida (Refined Flour) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Spinach, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Mozzarella in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Spinach, Egg and Maida (Refined Flour) and stir to mix everything together.",
+   "Add Spinach, Egg and Refined Flour and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "পালং শাক, ডিম, পেঁয়াজ ও ময়দা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পালং শাক, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মোজারেলা গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "পালং শাক, ডিম ও ময়দা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11600,7 +11964,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 886.0,
    "protein": 49.7,
@@ -11640,7 +12004,10 @@
   "description": "Spinach omelette with onion and cheese.",
   "description_bn": "পালং শাক, পেঁয়াজ ও পনির দিয়ে তৈরি অমলেট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "mbaipy-de-pollo",
@@ -11676,7 +12043,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Chicken, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Milk in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
    "Add Cornmeal, Chicken, Tomato, Capsicum and Milk and stir to mix everything together.",
@@ -11686,7 +12053,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, মুরগি, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ভুট্টার গুঁড়া, মুরগি, টমেটো, ক্যাপসিকাম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11698,7 +12065,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 848.3,
    "protein": 77.1,
@@ -11740,7 +12107,10 @@
   "description": "Chicken and cornmeal porridge with tomato and pepper.",
   "description_bn": "মুরগি ও ভুট্টার গুঁড়া টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "sopa-de-poroto-py",
@@ -11776,10 +12146,10 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Black Beans (Cooked), Onion, Tomato and Corn — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Black Beans, Onion, Tomato and Corn — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Black Beans (Cooked), Tomato and Corn and stir to mix everything together.",
+   "Add Black Beans, Tomato and Corn and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum and Green Chilli near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -11798,7 +12168,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 517.2,
    "protein": 27.3,
@@ -11840,7 +12210,10 @@
   "description": "Hearty bean soup with corn, tomato and onion, an everyday Paraguayan table soup.",
   "description_bn": "ভুট্টা, টমেটো ও পেঁয়াজ দিয়ে রান্না করা পুষ্টিকর শিমের স্যুপ, প্যারাগুয়ের প্রতিদিনের খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "caldo-de-mandioca-py",
@@ -11898,7 +12271,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 690.2,
    "protein": 68.6,
@@ -11940,7 +12313,10 @@
   "description": "Comforting cassava and chicken broth with onion, garlic and tomato.",
   "description_bn": "কাসাভা ও মুরগির ঝোল, পেঁয়াজ, রসুন ও টমেটো দিয়ে রান্না করা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "empanada-de-queso-py",
@@ -11974,9 +12350,9 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Measure out Moida (Refined Flour) and Egg so everything is ready before you start.",
+   "Measure out Refined Flour and Egg so everything is ready before you start.",
    "Melt Mozzarella, Milk and Butter and mix into the bowl.",
-   "Mix Moida (Refined Flour), Egg and Milk together in a large bowl until well combined.",
+   "Mix Refined Flour, Egg and Milk together in a large bowl until well combined.",
    "Fold in Onion and Coriander Leaves.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -11994,7 +12370,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1392.8,
    "protein": 60.4,
@@ -12035,7 +12411,10 @@
   "description": "Crisp baked pastry filled with melting cheese, a Paraguayan snack favourite.",
   "description_bn": "গলানো পনির ভরা মুচমুচে বেক করা পেস্ট্রি, প্যারাগুয়ের প্রিয় নাশতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "empanada-de-pescado-py",
@@ -12071,9 +12450,9 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Measure out Moida (Refined Flour), Surubí Catfish, Onion, Tomato and Egg so everything is ready before you start.",
+   "Measure out Refined Flour, Surubí Catfish, Onion, Tomato and Egg so everything is ready before you start.",
    "Melt Butter and mix into the bowl.",
-   "Mix Moida (Refined Flour), Surubí Catfish, Tomato and Egg together in a large bowl until well combined.",
+   "Mix Refined Flour, Surubí Catfish, Tomato and Egg together in a large bowl until well combined.",
    "Fold in Coriander Leaves and Green Chilli.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -12091,7 +12470,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1197.3,
    "protein": 60.7,
@@ -12133,7 +12512,10 @@
   "description": "Golden pastry filled with river fish, onion and tomato, baked crisp.",
   "description_bn": "নদীর মাছ, পেঁয়াজ ও টমেটো ভরা সোনালি মুচমুচে পেস্ট্রি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "mazamorra-paraguaya",
@@ -12165,7 +12547,7 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Wash and prepare Corn and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Corn — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Coconut Milk in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
    "Add Corn, Sugar, Milk and Coconut Milk and stir to mix everything together.",
@@ -12175,7 +12557,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টা ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভুট্টা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও নারকেলের দুধ গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভুট্টা, চিনি, দুধ ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12187,7 +12569,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 493.0,
    "protein": 10.7,
@@ -12227,7 +12609,10 @@
   "description": "Sweet corn and milk porridge with cinnamon, a traditional Paraguayan dessert.",
   "description_bn": "ভুট্টা ও দুধের মিষ্টি পায়েস, দারুচিনি মেশানো, প্যারাগুয়ের ঐতিহ্যবাহী মিষ্টি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "tortilla-de-papa-py",
@@ -12259,7 +12644,7 @@
    "মোজারেলা"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Egg, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Mozzarella in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
    "Add Potato and Egg and stir to mix everything together.",
@@ -12269,7 +12654,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, ডিম, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও মোজারেলা গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "আলু ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12281,7 +12666,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 720.7,
    "protein": 39.7,
@@ -12321,7 +12706,10 @@
   "description": "Golden potato and egg tortilla with onion and parsley, served hot.",
   "description_bn": "আলু ও ডিমের সোনালি তোর্তিয়া, পেঁয়াজ ও পার্সলে মেশানো, গরম পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "ensalada-de-papa-py",
@@ -12353,7 +12741,7 @@
    "গাজর"
   ],
   "steps_en": [
-   "Wash Potato, Egg, Onion, Mayonnaise and Parsley and cut into even pieces.",
+   "Wash Potato, Egg and Onion and cut into even pieces.",
    "Put Potato, Egg and Mayonnaise in a large bowl.",
    "Drizzle over Mayonnaise and toss gently.",
    "Add Carrot and mix once more.",
@@ -12361,7 +12749,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "আলু, ডিম, পেঁয়াজ, মেয়োনিজ ও পার্সলে ধুয়ে সমান টুকরো করে কাটুন।",
+   "আলু, ডিম ও পেঁয়াজ ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে আলু, ডিম ও মেয়োনিজ রাখুন।",
    "উপরে মেয়োনিজ ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "গাজর যোগ করে আরও একবার মিশিয়ে নিন।",
@@ -12371,7 +12759,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 457.1,
    "protein": 18.4,
@@ -12411,7 +12799,10 @@
   "description": "Creamy potato salad with egg, onion and mayonnaise, a barbecue side.",
   "description_bn": "ডিম, পেঁয়াজ ও মেয়োনেজ দিয়ে বানানো মাখনের মতো আলুর সালাদ, বারবিকিউর সঙ্গী।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "costilla-parrilla-py",
@@ -12467,7 +12858,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 572.3,
    "protein": 29.3,
@@ -12508,7 +12899,10 @@
   "description": "Beef ribs grilled over coals with onion, tomato and peppers.",
   "description_bn": "কয়লার আগুনে পেঁয়াজ, টমেটো ও ক্যাপসিকাম দিয়ে ভাজা গরুর পাঁজর।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "mandioca-con-queso-py",
@@ -12562,7 +12956,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 749.8,
    "protein": 28.9,
@@ -12602,7 +12996,10 @@
   "description": "Soft boiled cassava served with melting cheese and butter.",
   "description_bn": "নরম সেদ্ধ কাসাভার সঙ্গে গলানো পনির ও মাখন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "guiso-de-choclo-py",
@@ -12658,7 +13055,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 594.3,
    "protein": 34.1,
@@ -12699,7 +13096,10 @@
   "description": "Creamy corn stew with cheese, onion and herbs, a comforting Paraguayan pot.",
   "description_bn": "পনির, পেঁয়াজ ও ভেষজ দিয়ে রান্না করা মসৃণ ভুট্টার ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "sopa-de-pescado-paraguaya",
@@ -12759,7 +13159,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 499.5,
    "protein": 60.0,
@@ -12802,7 +13202,10 @@
   "description": "River fish soup with tomato, onion, peppers and potato, served hot.",
   "description_bn": "টমেটো, পেঁয়াজ, মরিচ ও আলু দিয়ে রান্না করা নদীর মাছের গরম স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "guiso-de-lentejas-paraguayo",
@@ -12862,7 +13265,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 796.0,
    "protein": 45.3,
@@ -12905,7 +13308,10 @@
   "description": "Thick lentil stew with tomato, onion, peppers and carrot.",
   "description_bn": "টমেটো, পেঁয়াজ, মরিচ ও গাজর দিয়ে রান্না করা ঘন মসুর ডালের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "pollo-con-salsa-de-mani-paraguay",
@@ -12943,17 +13349,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Chicken Breast, Peanuts (China Badam), Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken Breast, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Chicken Breast, Peanuts (China Badam), Tomato, Capsicum and Milk and stir to mix everything together.",
+   "Add Chicken Breast, Peanuts, Tomato, Capsicum and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Milk and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগির বুকের মাংস, চিনা বাদাম, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগির বুকের মাংস, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগির বুকের মাংস, চিনা বাদাম, টমেটো, ক্যাপসিকাম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12965,7 +13371,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 533.5,
    "protein": 49.4,
@@ -13008,7 +13414,10 @@
   "description": "Chicken in a rich peanut sauce with tomato, onion and peppers.",
   "description_bn": "টমেটো, পেঁয়াজ ও মরিচ দিয়ে রান্না করা ঘন বাদামের সসে মুরগির মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "dulce-de-naranja-paraguay",
@@ -13040,7 +13449,7 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Wash and prepare Sugar, Lemon and Water.",
+   "Wash and prepare Lemon.",
    "Heat a pan over medium heat.",
    "Add Cinnamon and Cloves and stir until fragrant.",
    "Add Sugar, Lemon and Water and cook gently, stirring often.",
@@ -13050,7 +13459,7 @@
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "চিনি, লেবু ও পানি ধুয়ে প্রস্তুত করুন।",
+   "লেবু ধুয়ে প্রস্তুত করুন।",
    "কড়াই মাঝারি আঁচে গরম করুন।",
    "দারুচিনি ও লবঙ্গ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "চিনি, লেবু ও পানি দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
@@ -13062,7 +13471,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 78.0,
    "protein": 0.8,
@@ -13102,7 +13511,10 @@
   "description": "Orange peel slowly candied in syrup with cinnamon and clove.",
   "description_bn": "দারুচিনি ও লবঙ্গ দিয়ে সিরায় ধীরে ধীরে মিষ্টি করা কমলার খোসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "dulce-de-higo-paraguay",
@@ -13138,7 +13550,7 @@
    "আখরোট"
   ],
   "steps_en": [
-   "Wash and prepare Fig, Sugar, Lemon and Water.",
+   "Wash and prepare Fig and Lemon.",
    "Heat a pan over medium heat.",
    "Add Cinnamon and Cloves and stir until fragrant.",
    "Add Fig, Sugar, Lemon and Water and cook gently, stirring often.",
@@ -13148,7 +13560,7 @@
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "ডুমুর, চিনি, লেবু ও পানি ধুয়ে প্রস্তুত করুন।",
+   "ডুমুর ও লেবু ধুয়ে প্রস্তুত করুন।",
    "কড়াই মাঝারি আঁচে গরম করুন।",
    "দারুচিনি ও লবঙ্গ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ডুমুর, চিনি, লেবু ও পানি দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
@@ -13160,7 +13572,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 348.2,
    "protein": 6.1,
@@ -13202,7 +13614,10 @@
   "description": "Whole figs poached in sweet syrup with cinnamon and clove.",
   "description_bn": "দারুচিনি ও লবঙ্গ দিয়ে মিষ্টি সিরায় সিদ্ধ করা আস্ত ডুমুর।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "sopa-de-arroz-con-pollo-paraguay",
@@ -13262,7 +13677,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1061.0,
    "protein": 49.1,
@@ -13305,7 +13720,10 @@
   "description": "Comforting rice soup with chicken, carrot, onion and tomato.",
   "description_bn": "মুরগির মাংস, গাজর, পেঁয়াজ ও টমেটো দিয়ে রান্না করা আরামের চালের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "tortilla-de-poroto-paraguay",
@@ -13341,10 +13759,10 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Black Beans (Cooked), Egg, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Black Beans, Egg, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Black Beans (Cooked), Egg and Capsicum and stir to mix everything together.",
+   "Add Black Beans, Egg and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tomato and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -13363,7 +13781,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 530.5,
    "protein": 35.3,
@@ -13405,7 +13823,10 @@
   "description": "Golden bean and egg omelette with onion, garlic and peppers.",
   "description_bn": "পেঁয়াজ, রসুন ও মরিচ দিয়ে রান্না করা সোনালি শিম ও ডিমের অমলেট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "ensalada-de-lechuga-paraguaya",
@@ -13461,7 +13882,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 339.3,
    "protein": 5.9,
@@ -13503,7 +13924,10 @@
   "description": "Crisp lettuce salad with tomato, onion, lemon and olive oil.",
   "description_bn": "টমেটো, পেঁয়াজ, লেবু ও জলপাই তেল দিয়ে মাখানো মুচমুচে লেটুস সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "pollo-al-horno-con-papas-paraguay",
@@ -13541,7 +13965,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Chicken Thigh, Potato, Lemon and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken Thigh, Potato and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Chicken Thigh, Potato and Lemon and stir to mix everything together.",
@@ -13551,7 +13975,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগির রানের মাংস, আলু, লেবু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগির রানের মাংস, আলু ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগির রানের মাংস, আলু ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13563,7 +13987,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 556.8,
    "protein": 36.5,
@@ -13606,7 +14030,10 @@
   "description": "Oven roast chicken with potatoes, garlic, lemon and parsley.",
   "description_bn": "আলু, রসুন, লেবু ও পার্সলে দিয়ে ওভেনে রোস্ট করা মুরগির মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "guiso-de-poroto-paraguay",
@@ -13644,10 +14071,10 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Black Beans (Cooked), Tomato, Onion, Capsicum and Carrot — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Black Beans, Tomato, Onion, Capsicum and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Black Beans (Cooked), Tomato, Capsicum and Carrot and stir to mix everything together.",
+   "Add Black Beans, Tomato, Capsicum and Carrot and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Potato and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -13666,7 +14093,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 532.0,
    "protein": 26.2,
@@ -13709,7 +14136,10 @@
   "description": "Hearty bean stew with tomato, onion, peppers and carrot.",
   "description_bn": "টমেটো, পেঁয়াজ, মরিচ ও গাজর দিয়ে রান্না করা ঘন শিমের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "asado-de-pollo-paraguay",
@@ -13767,7 +14197,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 625.3,
    "protein": 66.6,
@@ -13809,7 +14239,10 @@
   "description": "Paraguayan grilled chicken marinated in lemon and garlic, cooked over embers.",
   "description_bn": "লেবু ও রসুনে ম্যারিনেট করা প্যারাগুয়ের গ্রিল করা মুরগি, কয়লার আগুনে রান্না।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "sopa-mandioca-pollo-paraguay",
@@ -13869,7 +14302,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 721.2,
    "protein": 69.4,
@@ -13912,7 +14345,10 @@
   "description": "Chicken and cassava soup with tomato and onion, a warming Paraguayan bowl.",
   "description_bn": "টমেটো ও পেঁয়াজ দিয়ে মুরগি ও কাসাভার স্যুপ, প্যারাগুয়ের উষ্ণ পাত্র।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "pira-parrilla-paraguay",
@@ -13948,7 +14384,7 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Tilapia Fish, Lemon and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tilapia Fish and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Tilapia Fish and Lemon and stir to mix everything together.",
@@ -13958,7 +14394,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "তেলাপিয়া মাছ, লেবু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "তেলাপিয়া মাছ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "তেলাপিয়া মাছ ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13970,7 +14406,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 520.8,
    "protein": 55.9,
@@ -14012,7 +14448,10 @@
   "description": "Grilled river fish with lemon and garlic, served with fresh salad.",
   "description_bn": "লেবু ও রসুন দিয়ে গ্রিল করা নদীর মাছ, তাজা সালাদের সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "empanada-mandioca-pollo-paraguay",
@@ -14070,7 +14509,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 997.9,
    "protein": 80.9,
@@ -14113,7 +14552,10 @@
   "description": "Cassava-dough empanadas filled with spiced chicken, fried golden.",
   "description_bn": "মশলাদার মুরগির পুর ভরা কাসাভার ময়দার এমপানাদা, সোনালি করে ভাজা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "mbeju-queso-paraguay",
@@ -14151,7 +14593,7 @@
   "steps_en": [
    "Wash and prepare Cassava and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Feta Cheese, Milk and Butter in a large pot over medium heat.",
-   "Add Lobon Chikon (Fine Salt) and stir until fragrant.",
+   "Add Fine Salt and stir until fragrant.",
    "Add Cassava, Egg and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Black Pepper near the end so they stay fresh.",
@@ -14171,7 +14613,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 836.2,
    "protein": 33.1,
@@ -14213,7 +14655,10 @@
   "description": "Cheesy cassava flatbread cooked on a griddle, crisp outside and soft inside.",
   "description_bn": "তাওয়ায় রান্না করা পনির মেশানো কাসাভার রুটি, বাইরে মচমচে ভেতরে নরম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "kiveve-queso-paraguay",
@@ -14249,16 +14694,16 @@
    "এলাচ"
   ],
   "steps_en": [
-   "Wash and prepare Pumpkin, Sugar and Moida (Refined Flour) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin — cut them into even pieces so they cook at the same speed.",
    "Heat Feta Cheese, Milk and Butter in a large pot over medium heat.",
-   "Add Pumpkin, Sugar, Moida (Refined Flour) and Milk and stir to mix everything together.",
+   "Add Pumpkin, Sugar, Refined Flour and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cinnamon and Cardamom near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কুমড়া, চিনি ও ময়দা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ফেটা পনির, দুধ ও মাখন গরম করুন।",
    "কুমড়া, চিনি, ময়দা ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14269,7 +14714,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1236.4,
    "protein": 39.4,
@@ -14311,7 +14756,10 @@
   "description": "Sweet pumpkin and cheese puree, a creamy Paraguayan side dish.",
   "description_bn": "মিষ্টি কুমড়া ও পনিরের মসৃণ মিশ্রণ, প্যারাগুয়ের মাখনের মতো পাশের খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "mazamorra-leche-paraguay",
@@ -14347,17 +14795,17 @@
    "কিশমিশ"
   ],
   "steps_en": [
-   "Wash and prepare Corn, Sugar and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Corn — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Butter in a large pot over medium heat.",
    "Add Cinnamon and Cardamom and stir until fragrant.",
    "Add Corn, Sugar, Water and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Butter and Kishmish (Raisins) near the end so they stay fresh.",
+   "Stir in Butter and Raisins near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টা, চিনি ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভুট্টা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "দারুচিনি ও এলাচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভুট্টা, চিনি, পানি ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14369,7 +14817,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 422.2,
    "protein": 9.4,
@@ -14411,7 +14859,10 @@
   "description": "Sweet corn porridge cooked in milk with cinnamon, served warm or chilled.",
   "description_bn": "দারুচিনি দিয়ে দুধে রান্না করা মিষ্টি ভুট্টার পোরিজ, গরম বা ঠান্ডা পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "dulce-batata-queso-paraguay",
@@ -14447,17 +14898,17 @@
    "কিশমিশ"
   ],
   "steps_en": [
-   "Wash and prepare Sweet Potato, Sugar, Lemon and Water.",
+   "Wash and prepare Sweet Potato and Lemon.",
    "Heat Feta Cheese in a pan over medium heat.",
    "Add Cinnamon and stir until fragrant.",
    "Add Sweet Potato, Sugar, Lemon and Water and cook gently, stirring often.",
    "Keep cooking gently until thickened and set.",
-   "Stir in Cardamom and Kishmish (Raisins) near the end so they stay fresh.",
+   "Stir in Cardamom and Raisins near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "মিষ্টি আলু, চিনি, লেবু ও পানি ধুয়ে প্রস্তুত করুন।",
+   "মিষ্টি আলু ও লেবু ধুয়ে প্রস্তুত করুন।",
    "কড়াইয়ে মাঝারি আঁচে ফেটা পনির গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মিষ্টি আলু, চিনি, লেবু ও পানি দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
@@ -14469,7 +14920,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 517.2,
    "protein": 18.1,
@@ -14511,7 +14962,10 @@
   "description": "Sweet potato preserve served with fresh cheese, a classic Paraguayan dessert.",
   "description_bn": "তাজা পনিরের সঙ্গে পরিবেশিত মিষ্টি আলুর মোরব্বা, প্যারাগুয়ের ক্লাসিক মিষ্টি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "caldo-gallina-fideo-paraguay",
@@ -14549,7 +15003,7 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Spaghetti, Carrot and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Carrot and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and Black Pepper and stir until fragrant.",
    "Add Chicken, Spaghetti and Carrot and stir to mix everything together.",
@@ -14559,7 +15013,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, স্প্যাগেটি, গাজর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, গাজর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, স্প্যাগেটি ও গাজর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14571,7 +15025,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 852.2,
    "protein": 80.3,
@@ -14614,7 +15068,10 @@
   "description": "Hen broth with noodles, carrot and onion, a gentle Paraguayan family soup.",
   "description_bn": "নুডলস, গাজর ও পেঁয়াজ দিয়ে মুরগির ঝোল, প্যারাগুয়ের পারিবারিক স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "ensalada-poroto-tomate-paraguay",
@@ -14650,8 +15107,8 @@
    "ডিম"
   ],
   "steps_en": [
-   "Wash Black Beans (Cooked), Tomato, Onion and Lemon and cut into even pieces.",
-   "Put Black Beans (Cooked), Tomato and Lemon in a large bowl.",
+   "Wash Black Beans, Tomato, Onion and Lemon and cut into even pieces.",
+   "Put Black Beans, Tomato and Lemon in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Sprinkle over Coriander Leaves and toss once more.",
    "Add Capsicum and Egg and mix once more.",
@@ -14670,7 +15127,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 700.6,
    "protein": 34.9,
@@ -14712,7 +15169,10 @@
   "description": "Black bean salad with tomato, onion and lemon dressing.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবুর ড্রেসিং দিয়ে কালো শিমের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "chipa-con-queso-paraguay",
@@ -14748,7 +15208,7 @@
    "চিনি"
   ],
   "steps_en": [
-   "Wash and prepare Cassava Flour and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Queso Fresco, Milk and Butter in a large pot over medium heat.",
    "Add Cassava Flour, Egg and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -14757,7 +15217,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কাসাভার আটা ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে কেসো ফ্রেস্কো, দুধ ও মাখন গরম করুন।",
    "কাসাভার আটা, ডিম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14768,7 +15228,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1365.9,
    "protein": 44.5,
@@ -14810,7 +15270,10 @@
   "description": "Cheesy cassava flour buns, warm and soft from the oven.",
   "description_bn": "পনির দিয়ে কাসাভার আটার নরম গরম বান।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "sopa-de-mandioca-con-queso-paraguay",
@@ -14870,7 +15333,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 710.2,
    "protein": 28.4,
@@ -14913,7 +15376,10 @@
   "description": "Creamy cassava soup with fresh cheese, onion and tomato.",
   "description_bn": "তাজা পনির, পেঁয়াজ ও টমেটো দিয়ে ক্রিমি কাসাভার স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "milanesa-de-carne-paraguaya-paraguay",
@@ -14949,7 +15415,7 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Beef Sirloin, Egg and Breadcrumbs — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Sirloin and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Beef Sirloin, Egg and Breadcrumbs and stir to mix everything together.",
@@ -14959,7 +15425,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর সারলয়েন, ডিম ও ব্রেডক্রাম্ব ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর সারলয়েন ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর সারলয়েন, ডিম ও ব্রেডক্রাম্ব দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14971,7 +15437,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 674.0,
    "protein": 55.7,
@@ -15013,7 +15479,10 @@
   "description": "Crisp breaded beef cutlets fried golden, a Paraguayan favourite.",
   "description_bn": "মচমচে ব্রেডক্রাম্বে মোড়া সোনালি ভাজা গরুর কাটলেট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "pollo-a-la-mostaza-paraguay",
@@ -15051,17 +15520,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Chicken Breast, Mustard (Prepared), Onion and Long-Grain White Rice — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken Breast, Onion and Long-Grain White Rice — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Chicken Breast, Mustard (Prepared), Long-Grain White Rice and Cream and stir to mix everything together.",
+   "Add Chicken Breast, Mustard, Long-Grain White Rice and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon, Parsley and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগির বুকের মাংস, সরষে সস, পেঁয়াজ ও লম্বা দানার সাদা চাল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগির বুকের মাংস, পেঁয়াজ ও লম্বা দানার সাদা চাল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মুরগির বুকের মাংস, সরষে সস, লম্বা দানার সাদা চাল ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15073,7 +15542,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1164.6,
    "protein": 52.5,
@@ -15116,7 +15585,10 @@
   "description": "Chicken in a creamy mustard sauce served with rice.",
   "description_bn": "ক্রিমি সরিষার সসে রান্না মুরগি, ভাতের সাথে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "ensalada-de-mandioca-con-tomate-paraguay",
@@ -15174,7 +15646,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 549.6,
    "protein": 7.3,
@@ -15217,7 +15689,10 @@
   "description": "Boiled cassava salad with tomato, onion and lime dressing.",
   "description_bn": "সেদ্ধ কাসাভার সালাদ, টমেটো, পেঁয়াজ ও লেবুর ড্রেসিং দিয়ে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "tortilla-de-batata-paraguay",
@@ -15253,7 +15728,7 @@
    "কেসো ফ্রেস্কো"
   ],
   "steps_en": [
-   "Wash and prepare Sweet Potato, Egg, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sweet Potato, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Queso Fresco in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Sweet Potato and Egg and stir to mix everything together.",
@@ -15263,7 +15738,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মিষ্টি আলু, ডিম, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মিষ্টি আলু, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে কেসো ফ্রেস্কো গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মিষ্টি আলু ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15275,7 +15750,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 676.5,
    "protein": 37.7,
@@ -15317,7 +15792,10 @@
   "description": "Golden sweet potato omelette with onion and parsley.",
   "description_bn": "পেঁয়াজ ও পার্সলে দিয়ে সোনালি মিষ্টি আলুর অমলেট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "guiso-de-arroz-con-pollo-paraguay",
@@ -15377,7 +15855,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1327.7,
    "protein": 89.4,
@@ -15420,7 +15898,10 @@
   "description": "Chicken and rice stewed together with tomato, onion and pepper.",
   "description_bn": "মুরগি ও ভাত টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে একসাথে রান্না।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "dulce-de-batata-con-coco-paraguay",
@@ -15456,7 +15937,7 @@
    "কনডেন্সড মিল্ক"
   ],
   "steps_en": [
-   "Wash and prepare Sweet Potato, Coconut, Sugar and Vanilla Bean.",
+   "Wash and prepare Sweet Potato and Coconut.",
    "Heat Milk in a pan over medium heat.",
    "Add Sweet Potato, Coconut, Sugar, Vanilla Bean, Milk and Condensed Milk and cook gently, stirring often.",
    "Keep cooking gently until thickened and set.",
@@ -15465,7 +15946,7 @@
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "মিষ্টি আলু, নারকেল, চিনি ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন।",
+   "মিষ্টি আলু ও নারকেল ধুয়ে প্রস্তুত করুন।",
    "কড়াইয়ে মাঝারি আঁচে দুধ গরম করুন।",
    "মিষ্টি আলু, নারকেল, চিনি, ভ্যানিলা বিন, দুধ ও কনডেন্সড মিল্ক দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
    "ঘন ও জমাট বাঁধা পর্যন্ত হালকা আঁচে রান্না করতে থাকুন।",
@@ -15476,7 +15957,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 668.6,
    "protein": 10.6,
@@ -15518,7 +15999,10 @@
   "description": "Sweet potato and coconut dessert cooked in milk with vanilla.",
   "description_bn": "মিষ্টি আলু ও নারকেল দুধে ভ্যানিলা দিয়ে রান্না মিষ্টি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "sopa-de-pollo-con-fideo-paraguay",
@@ -15556,7 +16040,7 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Spaghetti, Carrot, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Carrot, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Chicken, Spaghetti, Carrot and Tomato and stir to mix everything together.",
@@ -15566,7 +16050,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, স্প্যাগেটি, গাজর, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, গাজর, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মুরগি, স্প্যাগেটি, গাজর ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15578,7 +16062,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 862.2,
    "protein": 80.4,
@@ -15621,7 +16105,10 @@
   "description": "Chicken noodle soup with carrot, onion and tomato.",
   "description_bn": "গাজর, পেঁয়াজ ও টমেটো দিয়ে মুরগির নুডলস স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  },
  {
   "id": "surubi-con-salsa-de-mostaza-paraguay",
@@ -15659,17 +16146,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Tilapia Fish, Mustard (Prepared), Lemon and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tilapia Fish, Lemon and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Tilapia Fish, Mustard (Prepared), Lemon and Cream and stir to mix everything together.",
+   "Add Tilapia Fish, Mustard, Lemon and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley, Black Pepper and Capsicum near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "তেলাপিয়া মাছ, সরষে সস, লেবু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "তেলাপিয়া মাছ, লেবু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "তেলাপিয়া মাছ, সরষে সস, লেবু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15681,7 +16168,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 542.6,
    "protein": 57.9,
@@ -15724,6 +16211,9 @@
   "description": "River fish in a creamy mustard sauce with lemon and garlic.",
   "description_bn": "নদীর মাছ ক্রিমি সরিষার সসে, লেবু ও রসুন দিয়ে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Paraguay"
+  ]
  }
 ]
