@@ -116,7 +116,11 @@
    "capsicum"
   ],
   "description": "Kiribati Pumpkin Curry — Kiribati pumpkin curry with coconut milk and turmeric.",
-  "description_bn": "কিরিবাতি পাম্পকিন কারি — নারকেলের দুধ ও হলুদ দিয়ে তৈরি কিরিবাতির কুমড়োর কারি।"
+  "description_bn": "কিরিবাতি পাম্পকিন কারি — নারকেলের দুধ ও হলুদ দিয়ে তৈরি কিরিবাতির কুমড়োর কারি।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kiribati-taro-curry",
@@ -237,7 +241,11 @@
    "capsicum"
   ],
   "description": "Kiribati Taro Curry — Kiribati taro curry with coconut milk and turmeric.",
-  "description_bn": "কিরিবাতি তারো কারি — নারকেলের দুধ ও হলুদ দিয়ে তৈরি কিরিবাতির তারোর কারি।"
+  "description_bn": "কিরিবাতি তারো কারি — নারকেলের দুধ ও হলুদ দিয়ে তৈরি কিরিবাতির তারোর কারি।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kiribati-grilled-crab",
@@ -353,7 +361,11 @@
    "taro"
   ],
   "description": "Kiribati Grilled Crab — Kiribati grilled crab with coconut milk and lime.",
-  "description_bn": "কিরিবাতি গ্রিলড ক্র্যাব — নারকেলের দুধ ও লেবু দিয়ে তৈরি কিরিবাতির গ্রিলড কাঁকড়া।"
+  "description_bn": "কিরিবাতি গ্রিলড ক্র্যাব — নারকেলের দুধ ও লেবু দিয়ে তৈরি কিরিবাতির গ্রিলড কাঁকড়া।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kiribati-kiribati-coconut-fish",
@@ -475,10 +487,12 @@
    "dhonepata",
    "capsicum"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kiribati Coconut Fish is a Fish & Seafood dish from Kiribati.",
+  "description_bn": "কিরিবাতি কোকোনাট ফিশ রেসিপি — Kiribati এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kiribati"
+  ],
   "unified_from": "blog"
  },
  {
@@ -601,10 +615,12 @@
    "dhonepata",
    "capsicum"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kiribati Coconut Chicken is a Meat & Chicken dish from Kiribati.",
+  "description_bn": "কিরিবাতি কোকোনাট চিকেন রেসিপি — Kiribati এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kiribati"
+  ],
   "unified_from": "blog"
  },
  {
@@ -725,7 +741,11 @@
    "lime"
   ],
   "description": "Kiribati Vegetable Soup — Kiribati vegetable soup with taro and coconut milk.",
-  "description_bn": "কিরিবাতি ভেজিটেবল স্যুপ — তারো ও নারকেলের দুধ দিয়ে তৈরি কিরিবাতির সবজির স্যুপ।"
+  "description_bn": "কিরিবাতি ভেজিটেবল স্যুপ — তারো ও নারকেলের দুধ দিয়ে তৈরি কিরিবাতির সবজির স্যুপ।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kiribati-beef-soup",
@@ -845,7 +865,11 @@
    "coconut-milk"
   ],
   "description": "Kiribati Beef Soup — Kiribati beef soup with taro and tomato.",
-  "description_bn": "কিরিবাতি বিফ স্যুপ — তারো ও টমেটো দিয়ে তৈরি কিরিবাতির গরুর মাংসের স্যুপ।"
+  "description_bn": "কিরিবাতি বিফ স্যুপ — তারো ও টমেটো দিয়ে তৈরি কিরিবাতির গরুর মাংসের স্যুপ।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kiribati-chicken-soup",
@@ -965,7 +989,11 @@
    "coconut-milk"
   ],
   "description": "Kiribati Chicken Soup — Kiribati chicken soup with taro and tomato.",
-  "description_bn": "কিরিবাতি চিকেন স্যুপ — তারো ও টমেটো দিয়ে তৈরি কিরিবাতির মুরগির স্যুপ।"
+  "description_bn": "কিরিবাতি চিকেন স্যুপ — তারো ও টমেটো দিয়ে তৈরি কিরিবাতির মুরগির স্যুপ।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-bua-toro-ni-ika-kiribati",
@@ -1081,7 +1109,11 @@
    "taro"
   ],
   "description": "Te Bua Toro ni Ika — Kiribati fish in coconut sap cake with lime.",
-  "description_bn": "তে বুয়া তোরো নি ইকা — লেবু দিয়ে নারকেলের রসের কেকের সঙ্গে রান্না করা কিরিবাতির মাছ।"
+  "description_bn": "তে বুয়া তোরো নি ইকা — লেবু দিয়ে নারকেলের রসের কেকের সঙ্গে রান্না করা কিরিবাতির মাছ।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-ika-ni-bwabwai-kiribati",
@@ -1199,7 +1231,11 @@
    "capsicum"
   ],
   "description": "Te Ika ni Bwabwai — Kiribati fish cooked with giant taro in coconut milk.",
-  "description_bn": "তে ইকা নি বোয়াবোয়াই — দৈত্যাকার তারো দিয়ে নারকেলের দুধে রান্না করা কিরিবাতির মাছ।"
+  "description_bn": "তে ইকা নি বোয়াবোয়াই — দৈত্যাকার তারো দিয়ে নারকেলের দুধে রান্না করা কিরিবাতির মাছ।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fish-soup-kiribati",
@@ -1317,7 +1353,11 @@
    "coconut-milk"
   ],
   "description": "Fish Soup — Kiribati fish soup with tomato, onion, pepper and herbs.",
-  "description_bn": "ফিশ স্যুপ — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও ভেষজ দিয়ে রান্না করা কিরিবাতির মাছের স্যুপ।"
+  "description_bn": "ফিশ স্যুপ — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও ভেষজ দিয়ে রান্না করা কিরিবাতির মাছের স্যুপ।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "taro-soup-kiribati",
@@ -1432,7 +1472,11 @@
    "tomato"
   ],
   "description": "Taro Soup — Kiribati taro soup with coconut milk, onion and garlic.",
-  "description_bn": "তারো স্যুপ — নারকেলের দুধ, পেঁয়াজ ও রসুন দিয়ে রান্না করা কিরিবাতির কচুর স্যুপ।"
+  "description_bn": "তারো স্যুপ — নারকেলের দুধ, পেঁয়াজ ও রসুন দিয়ে রান্না করা কিরিবাতির কচুর স্যুপ।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "crab-curry-kiribati",
@@ -1550,7 +1594,11 @@
    "gajor"
   ],
   "description": "Crab Curry — Kiribati crab curry with coconut milk, tomato and onion.",
-  "description_bn": "ক্র্যাব কারি — নারকেলের দুধ, টমেটো ও পেঁয়াজ দিয়ে রান্না করা কিরিবাতির কাঁকড়ার কারি।"
+  "description_bn": "ক্র্যাব কারি — নারকেলের দুধ, টমেটো ও পেঁয়াজ দিয়ে রান্না করা কিরিবাতির কাঁকড়ার কারি।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-curry-kiribati",
@@ -1668,7 +1716,11 @@
    "gajor"
   ],
   "description": "Chicken Curry — Kiribati chicken curry with coconut milk, tomato and onion.",
-  "description_bn": "চিকেন কারি — নারকেলের দুধ, টমেটো ও পেঁয়াজ দিয়ে রান্না করা কিরিবাতির মুরগির কারি।"
+  "description_bn": "চিকেন কারি — নারকেলের দুধ, টমেটো ও পেঁয়াজ দিয়ে রান্না করা কিরিবাতির মুরগির কারি।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mahi-mahi-curry-kiribati",
@@ -1784,7 +1836,11 @@
    "gajor"
   ],
   "description": "Mahi-Mahi Curry — Kiribati mahi-mahi curry with coconut milk, tomato and onion.",
-  "description_bn": "মাহি-মাহি কারি — নারকেলের দুধ, টমেটো ও পেঁয়াজ দিয়ে রান্না করা কিরিবাতির মাহি-মাহি কারি।"
+  "description_bn": "মাহি-মাহি কারি — নারকেলের দুধ, টমেটো ও পেঁয়াজ দিয়ে রান্না করা কিরিবাতির মাহি-মাহি কারি।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuna-curry-kiribati",
@@ -1900,7 +1956,11 @@
    "gajor"
   ],
   "description": "Tuna Curry — Kiribati tuna curry with coconut milk, tomato and onion.",
-  "description_bn": "টুনা কারি — নারকেলের দুধ, টমেটো ও পেঁয়াজ দিয়ে রান্না করা কিরিবাতির টুনা কারি।"
+  "description_bn": "টুনা কারি — নারকেলের দুধ, টমেটো ও পেঁয়াজ দিয়ে রান্না করা কিরিবাতির টুনা কারি।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "grilled-marlin-kiribati",
@@ -2013,7 +2073,11 @@
    "tomato"
   ],
   "description": "Grilled Marlin — Kiribati grilled marlin with lemon, garlic and black pepper.",
-  "description_bn": "গ্রিলড মারলিন — লেবু, রসুন ও গোলমরিচ দিয়ে গ্রিল করা কিরিবাতির মারলিন।"
+  "description_bn": "গ্রিলড মারলিন — লেবু, রসুন ও গোলমরিচ দিয়ে গ্রিল করা কিরিবাতির মারলিন।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "grilled-mahi-mahi-kiribati",
@@ -2126,7 +2190,11 @@
    "tomato"
   ],
   "description": "Grilled Mahi-Mahi — Kiribati grilled mahi-mahi with lemon, garlic and black pepper.",
-  "description_bn": "গ্রিলড মাহি-মাহি — লেবু, রসুন ও গোলমরিচ দিয়ে গ্রিল করা কিরিবাতির মাহি-মাহি।"
+  "description_bn": "গ্রিলড মাহি-মাহি — লেবু, রসুন ও গোলমরিচ দিয়ে গ্রিল করা কিরিবাতির মাহি-মাহি।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "grilled-tuna-kiribati",
@@ -2239,7 +2307,11 @@
    "tomato"
   ],
   "description": "Grilled Tuna — Kiribati grilled tuna with lemon, garlic and black pepper.",
-  "description_bn": "গ্রিলড টুনা — লেবু, রসুন ও গোলমরিচ দিয়ে গ্রিল করা কিরিবাতির টুনা।"
+  "description_bn": "গ্রিলড টুনা — লেবু, রসুন ও গোলমরিচ দিয়ে গ্রিল করা কিরিবাতির টুনা।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-ika-ni-ben",
@@ -2353,7 +2425,11 @@
    "gajor"
   ],
   "description": "Te Ika ni Ben — Kiribati fish in coconut cream with onion, tomato and lemon.",
-  "description_bn": "তে ইকা নি বেন — পেঁয়াজ, টমেটো ও লেবু দিয়ে নারকেলের ক্রিমে রান্না করা কিরিবাতির মাছ।"
+  "description_bn": "তে ইকা নি বেন — পেঁয়াজ, টমেটো ও লেবু দিয়ে নারকেলের ক্রিমে রান্না করা কিরিবাতির মাছ।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kiribati-seaweed-salad",
@@ -2461,7 +2537,11 @@
    "dhonepata"
   ],
   "description": "Kiribati seaweed salad — fresh seaweed gathered at low tide, tossed with coconut milk, lemon, onion, tomato and cucumber, a bright lagoon salad.",
-  "description_bn": "কিরিবাতির সামুদ্রিক শৈবালের সালাদ — ভাটার সময় সংগ্রহ করা তাজা সামুদ্রিক শৈবাল নারকেলের দুধ, লেবু, পেঁয়াজ, টমেটো ও শসা দিয়ে মেশানো হয়; উপহ্রদের একটি তাজা সালাদ।"
+  "description_bn": "কিরিবাতির সামুদ্রিক শৈবালের সালাদ — ভাটার সময় সংগ্রহ করা তাজা সামুদ্রিক শৈবাল নারকেলের দুধ, লেবু, পেঁয়াজ, টমেটো ও শসা দিয়ে মেশানো হয়; উপহ্রদের একটি তাজা সালাদ।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kiribati-kiribati-fish-curry",
@@ -2584,10 +2664,12 @@
    "lemon",
    "cooking-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kiribati Fish Curry is a Curry dish from Kiribati.",
+  "description_bn": "কিরিবাতির মাছের কারি রেসিপি — Kiribati এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kiribati"
+  ],
   "unified_from": "blog"
  },
  {
@@ -2696,7 +2778,11 @@
    "milk"
   ],
   "description": "Kiribati coconut bread — a soft loaf baked with coconut milk and grated coconut, a bakery staple of South Tarawa eaten with fish or on its own.",
-  "description_bn": "কিরিবাতির নারকেলের রুটি — নারকেলের দুধ ও কোরানো নারকেল দিয়ে বেক করা নরম রুটি; দক্ষিণ তারাওয়ার বেকারির একটি পরিচিত খাবার, মাছের সঙ্গে বা এমনিতেই খাওয়া হয়।"
+  "description_bn": "কিরিবাতির নারকেলের রুটি — নারকেলের দুধ ও কোরানো নারকেল দিয়ে বেক করা নরম রুটি; দক্ষিণ তারাওয়ার বেকারির একটি পরিচিত খাবার, মাছের সঙ্গে বা এমনিতেই খাওয়া হয়।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "grilled-wahoo-kiribati",
@@ -2810,7 +2896,11 @@
    "lime"
   ],
   "description": "Grilled wahoo — the fast ocean fish of Kiribati waters, grilled whole or in steaks and finished with lemon, onion and coconut milk.",
-  "description_bn": "গ্রিলড ওয়াহু — কিরিবাতির সাগরের দ্রুতগতির মাছ, গোটা বা স্টেক করে গ্রিল করে লেবু, পেঁয়াজ ও নারকেলের দুধ দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "গ্রিলড ওয়াহু — কিরিবাতির সাগরের দ্রুতগতির মাছ, গোটা বা স্টেক করে গ্রিল করে লেবু, পেঁয়াজ ও নারকেলের দুধ দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-kai-kai-kiribati",
@@ -2926,7 +3016,11 @@
    "lime"
   ],
   "description": "Te kai kai — a savoury coconut cream soup with fish and taro, served with breadfruit, often described as a national dish of Kiribati.",
-  "description_bn": "তে কাই কাই — মাছ ও কচু দিয়ে নারকেলের ক্রিমের ঝোল, রুটি ফলের সঙ্গে পরিবেশন করা হয়; প্রায়ই কিরিবাতির জাতীয় খাবার হিসেবে বর্ণনা করা হয়।"
+  "description_bn": "তে কাই কাই — মাছ ও কচু দিয়ে নারকেলের ক্রিমের ঝোল, রুটি ফলের সঙ্গে পরিবেশন করা হয়; প্রায়ই কিরিবাতির জাতীয় খাবার হিসেবে বর্ণনা করা হয়।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-baneawa-kiribati",
@@ -3041,7 +3135,11 @@
    "dhonepata"
   ],
   "description": "Te baneawa — milkfish, the lagoon fish of Kiribati, grilled or fried and served with lemon, onion and a touch of turmeric.",
-  "description_bn": "তে বানেয়াওয়া — কিরিবাতির উপহ্রদের মাছ মিল্কফিশ, গ্রিল বা ভেজে লেবু, পেঁয়াজ ও সামান্য হলুদ দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "তে বানেয়াওয়া — কিরিবাতির উপহ্রদের মাছ মিল্কফিশ, গ্রিল বা ভেজে লেবু, পেঁয়াজ ও সামান্য হলুদ দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kiribati-poke-bowl",
@@ -3156,7 +3254,11 @@
    "dhonepata"
   ],
   "description": "Kiribati poke bowl — cubes of raw tuna over rice with seaweed, onion and cucumber, dressed with sesame oil and lemon, the atoll take on the Pacific raw-fish bowl.",
-  "description_bn": "কিরিবাতির পোকে বোল — ভাতের ওপর কাঁচা টুনার টুকরো, সামুদ্রিক শৈবাল, পেঁয়াজ ও শসা, তিলের তেল ও লেবুর রস দিয়ে সাজানো; প্রশান্ত মহাসাগরীয় কাঁচা মাছের বোলের দ্বীপীয় রূপ।"
+  "description_bn": "কিরিবাতির পোকে বোল — ভাতের ওপর কাঁচা টুনার টুকরো, সামুদ্রিক শৈবাল, পেঁয়াজ ও শসা, তিলের তেল ও লেবুর রস দিয়ে সাজানো; প্রশান্ত মহাসাগরীয় কাঁচা মাছের বোলের দ্বীপীয় রূপ।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kiribati-fried-rice",
@@ -3277,7 +3379,11 @@
    "tomato"
   ],
   "description": "Kiribati fried rice — stir-fried rice with chicken, egg and vegetables, a fusion plate that grew out of the atolls’ Chinese restaurants and kai bars.",
-  "description_bn": "কিরিবাতির ফ্রায়েড রাইস — মুরগি, ডিম ও সবজি দিয়ে ভাজা ভাত; দ্বীপপুঞ্জের চীনা রেস্তোরাঁ ও কাই বার থেকে গড়ে ওঠা একটি ফিউশন খাবার।"
+  "description_bn": "কিরিবাতির ফ্রায়েড রাইস — মুরগি, ডিম ও সবজি দিয়ে ভাজা ভাত; দ্বীপপুঞ্জের চীনা রেস্তোরাঁ ও কাই বার থেকে গড়ে ওঠা একটি ফিউশন খাবার।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tomato-coconut-noodles-kiribati",
@@ -3392,7 +3498,11 @@
    "lemon"
   ],
   "description": "Tomato coconut noodle dish — noodles tossed in a creamy tomato and coconut milk sauce with onion, garlic and green chilli, a popular modern Kiribati plate.",
-  "description_bn": "টমেটো নারকেল নুডলস — নুডলস টমেটো ও নারকেলের দুধের মাখনের মতো ঝোলে পেঁয়াজ, রসুন ও কাঁচা মরিচ দিয়ে মেশানো হয়; কিরিবাতির একটি জনপ্রিয় আধুনিক খাবার।"
+  "description_bn": "টমেটো নারকেল নুডলস — নুডলস টমেটো ও নারকেলের দুধের মাখনের মতো ঝোলে পেঁয়াজ, রসুন ও কাঁচা মরিচ দিয়ে মেশানো হয়; কিরিবাতির একটি জনপ্রিয় আধুনিক খাবার।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mushroom-chicken-kiribati",
@@ -3507,7 +3617,11 @@
    "dhonepata"
   ],
   "description": "Mushroom chicken — chicken wings simmered with chopped mushrooms, black pepper and chicken stock, a homely dish served at kai bars and family tables across Kiribati.",
-  "description_bn": "মাশরুম চিকেন — কাটা মাশরুম, গোলমরিচ ও চিকেন স্টকের সঙ্গে মুরগির ডানা রান্না করা হয়; কিরিবাতির কাই বার ও পারিবারিক টেবিলে পরিবেশিত একটি ঘরোয়া খাবার।"
+  "description_bn": "মাশরুম চিকেন — কাটা মাশরুম, গোলমরিচ ও চিকেন স্টকের সঙ্গে মুরগির ডানা রান্না করা হয়; কিরিবাতির কাই বার ও পারিবারিক টেবিলে পরিবেশিত একটি ঘরোয়া খাবার।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-noni-kiribati",
@@ -3531,12 +3645,12 @@
    "Desiccated coconut - 50 g (optional)"
   ],
   "ingredients_bn": [
-   "পাকা কলা - 4 (about 400 g)",
-   "নারকেলের দুধ - 400 ml",
-   "নারকেলের ক্রিম - 100 ml",
-   "চিনি - 60 g",
-   "কাগজি লেবুর রস - 1 tablespoon",
-   "শুকনো নারকেলের গুঁড়ো - 50 g (ঐচ্ছিক)"
+   "পাকা কলা - 4 (প্রায় 400 গ্রাম)",
+   "নারকেলের দুধ - 400 মিলি",
+   "নারকেলের ক্রিম - 100 মিলি",
+   "চিনি - 60 গ্রাম",
+   "কাগজি লেবুর রস - 1 টেবিল চামচ",
+   "শুকনো নারকেলের গুঁড়ো - 50 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Peel the ripe bananas and cut them into thick rounds about 3 cm across. Very ripe bananas with brown spots give the sweetest flavour.",
@@ -3603,7 +3717,11 @@
    "desiccated-coconut"
   ],
   "description": "Te Noni — ripe noni fruit served with banana and coconut milk, a traditional island food of Kiribati.",
-  "description_bn": "তে নোনি — পাকা নোনি ফল কলা ও নারকেলের দুধের সঙ্গে পরিবেশন করা হয়, কিরিবাতির ঐতিহ্যবাহী দ্বীপের খাবার।"
+  "description_bn": "তে নোনি — পাকা নোনি ফল কলা ও নারকেলের দুধের সঙ্গে পরিবেশন করা হয়, কিরিবাতির ঐতিহ্যবাহী দ্বীপের খাবার।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-kumara-kiribati",
@@ -3628,13 +3746,13 @@
    "Desiccated coconut - 50 g (optional)"
   ],
   "ingredients_bn": [
-   "কুমারা (মিষ্টি আলু) - 500 g",
-   "নারকেলের দুধ - 400 ml",
-   "নারকেলের ক্রিম - 100 ml",
-   "চিকন লবণ - 1 teaspoon (5 g)",
-   "কাগজি লেবুর রস - 1 tablespoon",
-   "পানি - 300 ml",
-   "শুকনো নারকেলের গুঁড়ো - 50 g (ঐচ্ছিক)"
+   "কুমারা (মিষ্টি আলু) - 500 গ্রাম",
+   "নারকেলের দুধ - 400 মিলি",
+   "নারকেলের ক্রিম - 100 মিলি",
+   "চিকন লবণ - 1 চা চামচ (5 গ্রাম)",
+   "কাগজি লেবুর রস - 1 টেবিল চামচ",
+   "পানি - 300 মিলি",
+   "শুকনো নারকেলের গুঁড়ো - 50 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Peel the kumara and cut it into even chunks about 4 cm across. Even pieces cook at the same speed and stay in neat shapes.",
@@ -3702,7 +3820,11 @@
    "desiccated-coconut"
   ],
   "description": "Te Kumara — sweet potato roasted whole and served with coconut milk, a simple island side dish.",
-  "description_bn": "তে কুমারা — আস্ত মিষ্টি আলু ভেজে নারকেলের দুধের সঙ্গে পরিবেশন করা হয়, দ্বীপের সহজ পাশের খাবার।"
+  "description_bn": "তে কুমারা — আস্ত মিষ্টি আলু ভেজে নারকেলের দুধের সঙ্গে পরিবেশন করা হয়, দ্বীপের সহজ পাশের খাবার।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-uto-kiribati",
@@ -3726,12 +3848,12 @@
    "Lime juice - 1 tablespoon (optional)"
   ],
   "ingredients_bn": [
-   "অঙ্কুরিত নারকেল - 2 (about 400 g flesh)",
-   "কোরানো নারকেল - 200 g",
-   "নারকেলের দুধ - 200 ml",
-   "চিনি - 2 tablespoons",
-   "চিকন লবণ - 1 pinch",
-   "কাগজি লেবুর রস - 1 tablespoon (ঐচ্ছিক)"
+   "অঙ্কুরিত নারকেল - 2 (প্রায় 400 গ্রাম শাঁস)",
+   "কোরানো নারকেল - 200 গ্রাম",
+   "নারকেলের দুধ - 200 মিলি",
+   "চিনি - 2 টেবিল চামচ",
+   "চিকন লবণ - 1 চিমটি",
+   "কাগজি লেবুর রস - 1 টেবিল চামচ (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Crack the sprouted coconuts open and scoop out the soft, spongy heart inside. This pale, sweet centre is the te uto; it should feel light and springy, like a soft sponge.",
@@ -3798,7 +3920,11 @@
    "lime"
   ],
   "description": "Te Uto — sprouted coconut eaten fresh, its soft spongy heart a sweet island snack.",
-  "description_bn": "তে উতো — অঙ্কুরিত নারকেল তাজা খাওয়া হয়, এর নরম স্পঞ্জের মতো ভেতরের অংশ মিষ্টি দ্বীপের নাস্তা।"
+  "description_bn": "তে উতো — অঙ্কুরিত নারকেল তাজা খাওয়া হয়, এর নরম স্পঞ্জের মতো ভেতরের অংশ মিষ্টি দ্বীপের নাস্তা।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-mai-kiribati",
@@ -3823,13 +3949,13 @@
    "Desiccated coconut - 50 g (optional)"
   ],
   "ingredients_bn": [
-   "ব্রেডফ্রুট - 600 g",
-   "নারকেলের দুধ - 400 ml",
-   "নারকেলের ক্রিম - 100 ml",
-   "চিকন লবণ - 1 teaspoon (5 g)",
-   "কাগজি লেবুর রস - 1 tablespoon",
-   "পানি - 300 ml",
-   "শুকনো নারকেলের গুঁড়ো - 50 g (ঐচ্ছিক)"
+   "ব্রেডফ্রুট - 600 গ্রাম",
+   "নারকেলের দুধ - 400 মিলি",
+   "নারকেলের ক্রিম - 100 মিলি",
+   "চিকন লবণ - 1 চা চামচ (5 গ্রাম)",
+   "কাগজি লেবুর রস - 1 টেবিল চামচ",
+   "পানি - 300 মিলি",
+   "শুকনো নারকেলের গুঁড়ো - 50 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Peel the breadfruit thickly, cut it in half and remove the spongy core, then cut the flesh into chunks about 4 cm across. Rinse the pieces under cold water.",
@@ -3897,7 +4023,11 @@
    "desiccated-coconut"
   ],
   "description": "Te Mai — breadfruit roasted, boiled or fried until soft, the starchy staple of the Kiribati atolls.",
-  "description_bn": "তে মাই — নরম হওয়া পর্যন্ত ভাজা, সেদ্ধ বা ভাজা ব্রেডফ্রুট, কিরিবাতি দ্বীপপুঞ্জের শর্করাযুক্ত প্রধান খাবার।"
+  "description_bn": "তে মাই — নরম হওয়া পর্যন্ত ভাজা, সেদ্ধ বা ভাজা ব্রেডফ্রুট, কিরিবাতি দ্বীপপুঞ্জের শর্করাযুক্ত প্রধান খাবার।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bwabwa-kiribati",
@@ -3925,16 +4055,16 @@
    "Cooking oil - 1 tablespoon"
   ],
   "ingredients_bn": [
-   "কাঁকড়া - 600 g, cleaned and cut",
-   "নারকেলের দুধ - 400 ml",
-   "নারকেলের ক্রিম - 100 ml",
-   "পেঁয়াজ - 1 (about 100 g)",
-   "রসুন - 3 cloves (about 15 g)",
-   "কাগজি লেবুর রস - 2 tablespoons",
-   "লবণ - 1 teaspoon",
+   "কাঁকড়া - 600 গ্রাম, পরিষ্কার করা ও কাটা",
+   "নারকেলের দুধ - 400 মিলি",
+   "নারকেলের ক্রিম - 100 মিলি",
+   "পেঁয়াজ - 1 (প্রায় 100 গ্রাম)",
+   "রসুন - 3 কোয়া (প্রায় 15 গ্রাম)",
+   "কাগজি লেবুর রস - 2 টেবিল চামচ",
+   "লবণ - 1 চা চামচ",
    "কাঁচা মরিচ - 1 (ঐচ্ছিক)",
-   "টমেটো - 1 (about 100 g) (ঐচ্ছিক)",
-   "রান্নার তেল - 1 tablespoon"
+   "টমেটো - 1 (প্রায় 100 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - 1 টেবিল চামচ"
   ],
   "steps_en": [
    "Rinse the cleaned crab pieces under cold water and pat them dry. Crack the claws lightly with the back of a heavy knife so the sauce can get inside the shell.",
@@ -4003,7 +4133,11 @@
    "tomato"
   ],
   "description": "Bwabwa — coconut crab cooked in coconut milk, a prized delicacy of Kiribati served with rice or breadfruit.",
-  "description_bn": "বোয়াবোয়া — নারকেলের দুধে রান্না করা নারকেল কাঁকড়া, কিরিবাতির মূল্যবান সুস্বাদু খাবার, ভাত বা ব্রেডফ্রুটের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "বোয়াবোয়া — নারকেলের দুধে রান্না করা নারকেল কাঁকড়া, কিরিবাতির মূল্যবান সুস্বাদু খাবার, ভাত বা ব্রেডফ্রুটের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-kipaku-kiribati",
@@ -4028,12 +4162,12 @@
    "Green chilli - 1 (optional)"
   ],
   "ingredients_bn": [
-   "ধোঁয়ায় শুকানো মাছ - 400 g",
-   "চিকন লবণ - 1 teaspoon (5 g)",
-   "কাগজি লেবুর রস - 2 tablespoons",
-   "পেঁয়াজ - 1 (about 100 g)",
-   "রসুন - 3 cloves (about 15 g)",
-   "নারকেলের দুধ - 400 ml",
+   "ধোঁয়ায় শুকানো মাছ - 400 গ্রাম",
+   "চিকন লবণ - 1 চা চামচ (5 গ্রাম)",
+   "কাগজি লেবুর রস - 2 টেবিল চামচ",
+   "পেঁয়াজ - 1 (প্রায় 100 গ্রাম)",
+   "রসুন - 3 কোয়া (প্রায় 15 গ্রাম)",
+   "নারকেলের দুধ - 400 মিলি",
    "কাঁচা মরিচ - 1 (ঐচ্ছিক)"
   ],
   "steps_en": [
@@ -4102,7 +4236,11 @@
    "kacha-morich"
   ],
   "description": "Te Kipaku — smoked fish served with lime, onion and coconut milk, a way islanders keep the catch for days.",
-  "description_bn": "তে কিপাকু — লেবু, পেঁয়াজ ও নারকেলের দুধের সঙ্গে পরিবেশিত ধোঁয়া দেওয়া মাছ, দ্বীপবাসীদের মাছ সংরক্ষণের উপায়।"
+  "description_bn": "তে কিপাকু — লেবু, পেঁয়াজ ও নারকেলের দুধের সঙ্গে পরিবেশিত ধোঁয়া দেওয়া মাছ, দ্বীপবাসীদের মাছ সংরক্ষণের উপায়।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-taro-kiribati",
@@ -4127,13 +4265,13 @@
    "Desiccated coconut - 50 g (optional)"
   ],
   "ingredients_bn": [
-   "কচু - 500 g",
-   "নারকেলের দুধ - 400 ml",
-   "নারকেলের ক্রিম - 100 ml",
-   "চিকন লবণ - 1 teaspoon (5 g)",
-   "কাগজি লেবুর রস - 1 tablespoon",
-   "পানি - 500 ml",
-   "শুকনো নারকেলের গুঁড়ো - 50 g (ঐচ্ছিক)"
+   "কচু - 500 গ্রাম",
+   "নারকেলের দুধ - 400 মিলি",
+   "নারকেলের ক্রিম - 100 মিলি",
+   "চিকন লবণ - 1 চা চামচ (5 গ্রাম)",
+   "কাগজি লেবুর রস - 1 টেবিল চামচ",
+   "পানি - 500 মিলি",
+   "শুকনো নারকেলের গুঁড়ো - 50 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Peel the taro root thickly, cutting away all the skin and any brown spots, and cut it into chunks about 4 cm across. Wash the pieces well under cold water.",
@@ -4201,7 +4339,11 @@
    "desiccated-coconut"
   ],
   "description": "Te Taro — taro boiled or roasted and served with coconut milk, a staple root of the Kiribati atolls.",
-  "description_bn": "তে তারো — সেদ্ধ বা ভাজা তারো নারকেলের দুধের সঙ্গে পরিবেশন করা হয়, কিরিবাতি দ্বীপপুঞ্জের প্রধান মূলজ খাবার।"
+  "description_bn": "তে তারো — সেদ্ধ বা ভাজা তারো নারকেলের দুধের সঙ্গে পরিবেশন করা হয়, কিরিবাতি দ্বীপপুঞ্জের প্রধান মূলজ খাবার।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "roro-pancakes-kiribati",
@@ -4227,14 +4369,14 @@
    "Desiccated coconut - 50 g (optional)"
   ],
   "ingredients_bn": [
-   "পাকা কলা - 3 (about 300 g)",
-   "ময়দা - 300 g",
-   "নারকেলের দুধ - 200 ml",
-   "চিনি - 60 g",
+   "পাকা কলা - 3 (প্রায় 300 গ্রাম)",
+   "ময়দা - 300 গ্রাম",
+   "নারকেলের দুধ - 200 মিলি",
+   "চিনি - 60 গ্রাম",
    "ডিম - 2",
-   "নারকেল তেল - 3 tablespoons",
-   "বেকিং পাউডার - 1 teaspoon (5 g)",
-   "শুকনো নারকেলের গুঁড়ো - 50 g (ঐচ্ছিক)"
+   "নারকেল তেল - 3 টেবিল চামচ",
+   "বেকিং পাউডার - 1 চা চামচ (5 গ্রাম)",
+   "শুকনো নারকেলের গুঁড়ো - 50 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Mash the ripe bananas in a large bowl with a fork until almost smooth. Very ripe bananas with brown spots give the sweetest flavour.",
@@ -4304,7 +4446,11 @@
    "desiccated-coconut"
   ],
   "description": "Roro Pancakes — golden pancakes of mashed ripe banana, flour and coconut milk, fried and eaten as a snack or dessert.",
-  "description_bn": "রোরো প্যানকেক — পাকা কলা, আটা ও নারকেলের দুধ দিয়ে ভাজা সোনালি প্যানকেক, নাস্তা বা মিষ্টি হিসেবে খাওয়া হয়।"
+  "description_bn": "রোরো প্যানকেক — পাকা কলা, আটা ও নারকেলের দুধ দিয়ে ভাজা সোনালি প্যানকেক, নাস্তা বা মিষ্টি হিসেবে খাওয়া হয়।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-mao-kiribati",
@@ -4330,14 +4476,14 @@
    "Cooking oil - 1 tablespoon"
   ],
   "ingredients_bn": [
-   "টুনা মাছ - 500 g, sashimi-grade",
-   "কাগজি লেবুর রস - 2 limes",
-   "লেবুর রস - 1 lemon",
-   "চিকন লবণ - 1 teaspoon (5 g)",
-   "পেঁয়াজ - 1 (about 100 g)",
+   "টুনা মাছ - 500 গ্রাম, sashimi-grade",
+   "কাগজি লেবুর রস - 2",
+   "লেবুর রস - 1 লেবু",
+   "চিকন লবণ - 1 চা চামচ (5 গ্রাম)",
+   "পেঁয়াজ - 1 (প্রায় 100 গ্রাম)",
    "কাঁচা মরিচ - 1",
-   "টমেটো - 1 (about 100 g) (ঐচ্ছিক)",
-   "রান্নার তেল - 1 tablespoon"
+   "টমেটো - 1 (প্রায় 100 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - 1 টেবিল চামচ"
   ],
   "steps_en": [
    "Buy the tuna on the same day you plan to eat it, from a trusted fish seller, and keep it cold on ice until you use it. The fish must smell fresh like the sea, never fishy or sour. This dish is served raw, so freshness is everything.",
@@ -4407,7 +4553,11 @@
    "tomato"
   ],
   "description": "Te Mao — fresh raw fish sliced thin and dressed with lime and soy sauce, Kiribati's sashimi-style dish.",
-  "description_bn": "তে মাও — লেবু ও সয়া সস দিয়ে সাজানো পাতলা করে কাটা তাজা কাঁচা মাছ, কিরিবাতির সাশিমি ধাঁচের খাবার।"
+  "description_bn": "তে মাও — লেবু ও সয়া সস দিয়ে সাজানো পাতলা করে কাটা তাজা কাঁচা মাছ, কিরিবাতির সাশিমি ধাঁচের খাবার।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-ika-kiribati",
@@ -4434,15 +4584,15 @@
    "Cooking oil - 1 tablespoon"
   ],
   "ingredients_bn": [
-   "টুনা মাছ - 500 g, sashimi-grade",
-   "কাগজি লেবুর রস - 3 limes",
-   "নারকেলের দুধ - 200 ml",
-   "চিকন লবণ - 1 teaspoon (5 g)",
-   "পেঁয়াজ - 1 (about 100 g)",
-   "রসুন - 2 cloves (about 10 g)",
+   "টুনা মাছ - 500 গ্রাম, sashimi-grade",
+   "কাগজি লেবুর রস - 3",
+   "নারকেলের দুধ - 200 মিলি",
+   "চিকন লবণ - 1 চা চামচ (5 গ্রাম)",
+   "পেঁয়াজ - 1 (প্রায় 100 গ্রাম)",
+   "রসুন - 2 কোয়া (প্রায় 10 গ্রাম)",
    "কাঁচা মরিচ - 1 (ঐচ্ছিক)",
-   "টমেটো - 1 (about 100 g) (ঐচ্ছিক)",
-   "রান্নার তেল - 1 tablespoon"
+   "টমেটো - 1 (প্রায় 100 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - 1 টেবিল চামচ"
   ],
   "steps_en": [
    "Buy the tuna on the same day you plan to eat it, from a trusted fish seller, and keep it cold on ice until you use it. The fish must smell fresh like the sea, never fishy or sour. This dish is served raw, so freshness is everything.",
@@ -4513,7 +4663,11 @@
    "tomato"
   ],
   "description": "Te Ika — fresh fish grilled or baked after a marinade of lime, salt and coconut milk, the everyday fish of Kiribati.",
-  "description_bn": "তে ইকা — লেবু, লবণ ও নারকেলের দুধে মাখিয়ে গ্রিল বা বেক করা তাজা মাছ, কিরিবাতির প্রতিদিনের মাছের খাবার।"
+  "description_bn": "তে ইকা — লেবু, লবণ ও নারকেলের দুধে মাখিয়ে গ্রিল বা বেক করা তাজা মাছ, কিরিবাতির প্রতিদিনের মাছের খাবার।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pandanus-cake-kiribati",
@@ -4624,7 +4778,11 @@
    "desiccated-coconut"
   ],
   "description": "Traditional Kiribati dessert cake made with pandanus fruit, coconut milk and sugar.",
-  "description_bn": "পান্ডানাস ফল, নারকেলের দুধ ও চিনি দিয়ে তৈরি কিরিবাতির ঐতিহ্যবাহী মিষ্টি কেক।"
+  "description_bn": "পান্ডানাস ফল, নারকেলের দুধ ও চিনি দিয়ে তৈরি কিরিবাতির ঐতিহ্যবাহী মিষ্টি কেক।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-kakamora",
@@ -4735,7 +4893,11 @@
    "breadfruit"
   ],
   "description": "Fish cooked in coconut milk and served in a coconut shell, a traditional Kiribati presentation.",
-  "description_bn": "নারকেলের দুধে রান্না করা মাছ, নারকেলের খোলসে পরিবেশন করা হয় — কিরিবাতির ঐতিহ্যবাহী পরিবেশনা।"
+  "description_bn": "নারকেলের দুধে রান্না করা মাছ, নারকেলের খোলসে পরিবেশন করা হয় — কিরিবাতির ঐতিহ্যবাহী পরিবেশনা।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-eto",
@@ -4837,7 +4999,11 @@
    "desiccated-coconut"
   ],
   "description": "Grated banana folded into sweet coconut cream, a light Kiribati dessert.",
-  "description_bn": "মিষ্টি নারকেলের ক্রিমে মেশানো কুচানো কলা, কিরিবাতির হালকা মিষ্টান্ন।"
+  "description_bn": "মিষ্টি নারকেলের ক্রিমে মেশানো কুচানো কলা, কিরিবাতির হালকা মিষ্টান্ন।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-eke",
@@ -4947,7 +5113,11 @@
    "lemon-zest"
   ],
   "description": "Fried doughnuts made with coconut milk and sugar, a popular Kiribati street snack.",
-  "description_bn": "নারকেলের দুধ ও চিনি দিয়ে তৈরি ভাজা ডোনাট, কিরিবাতির জনপ্রিয় রাস্তার নাস্তা।"
+  "description_bn": "নারকেলের দুধ ও চিনি দিয়ে তৈরি ভাজা ডোনাট, কিরিবাতির জনপ্রিয় রাস্তার নাস্তা।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-abai",
@@ -5058,7 +5228,11 @@
    "dhonepata"
   ],
   "description": "Grilled reef fish served with a rich coconut milk sauce, a Kiribati beachside favourite.",
-  "description_bn": "গ্রিল করা রিফ মাছ, ঘন নারকেলের দুধের সসের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "গ্রিল করা রিফ মাছ, ঘন নারকেলের দুধের সসের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-kate",
@@ -5166,7 +5340,11 @@
    "lemon-zest"
   ],
   "description": "Sweet coconut cream cake, a favourite Kiribati bakery treat.",
-  "description_bn": "নারকেলের ক্রিম ও চিনি দিয়ে তৈরি মিষ্টি কেক, কিরিবাতির প্রিয় বেকারির মিষ্টি।"
+  "description_bn": "নারকেলের ক্রিম ও চিনি দিয়ে তৈরি মিষ্টি কেক, কিরিবাতির প্রিয় বেকারির মিষ্টি।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-utou",
@@ -5272,7 +5450,11 @@
    "breadfruit"
   ],
   "description": "Boiled taro gently simmered in coconut milk, a simple staple of I-Kiribati family meals.",
-  "description_bn": "নারকেলের দুধে ধীরে সেদ্ধ করা তারো, কিরিবাতির পরিবারের খাবারের সরল প্রধান উপাদান।"
+  "description_bn": "নারকেলের দুধে ধীরে সেদ্ধ করা তারো, কিরিবাতির পরিবারের খাবারের সরল প্রধান উপাদান।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-buakonikai",
@@ -5384,7 +5566,11 @@
    "dhonepata"
   ],
   "description": "Boiled fish and coconut milk soup with breadfruit, a comforting Kiribati home dish.",
-  "description_bn": "নারকেলের দুধে সেদ্ধ মাছের স্যুপ, সঙ্গে রুটি ফল — কিরিবাতির আরামদায়ক ঘরোয়া পদ।"
+  "description_bn": "নারকেলের দুধে সেদ্ধ মাছের স্যুপ, সঙ্গে রুটি ফল — কিরিবাতির আরামদায়ক ঘরোয়া পদ।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-tekateka",
@@ -5498,7 +5684,11 @@
    "parsley"
   ],
   "description": "Fried fish cakes made with tuna, taro and coconut, a popular Kiribati market snack.",
-  "description_bn": "টুনা, তারো ও নারকেল দিয়ে তৈরি ভাজা মাছের কেক, কিরিবাতির জনপ্রিয় বাজারের নাস্তা।"
+  "description_bn": "টুনা, তারো ও নারকেল দিয়ে তৈরি ভাজা মাছের কেক, কিরিবাতির জনপ্রিয় বাজারের নাস্তা।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-buaka-ni-bora",
@@ -5610,7 +5800,11 @@
    "dhonepata"
   ],
   "description": "Boiled reef fish simmered in coconut milk with taro, a classic I-Kiribati main course.",
-  "description_bn": "নারকেলের দুধে তারো দিয়ে সেদ্ধ করা রিফ মাছ, কিরিবাতির ক্লাসিক প্রধান পদ।"
+  "description_bn": "নারকেলের দুধে তারো দিয়ে সেদ্ধ করা রিফ মাছ, কিরিবাতির ক্লাসিক প্রধান পদ।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-bua-toro-ni-bai",
@@ -5715,7 +5909,11 @@
    "piyaj"
   ],
   "description": "Breadfruit fermented in pits and served with coconut cream, a traditional preserved food of Kiribati.",
-  "description_bn": "গর্তে গাঁজিয়ে সংরক্ষিত ব্রেডফ্রুট, নারকেলের দুধ দিয়ে পরিবেশন করা হয় — কিরিবাতির ঐতিহ্যবাহী সংরক্ষিত খাবার।"
+  "description_bn": "গর্তে গাঁজিয়ে সংরক্ষিত ব্রেডফ্রুট, নারকেলের দুধ দিয়ে পরিবেশন করা হয় — কিরিবাতির ঐতিহ্যবাহী সংরক্ষিত খাবার।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-ika-baibai",
@@ -5823,7 +6021,11 @@
    "cucumber"
   ],
   "description": "Sun-dried fish kept for months, eaten with coconut cream — Kiribati’s old way of keeping the catch.",
-  "description_bn": "রোদে শুকানো মাছ মাসের পর মাস সংরক্ষণ করা হয়, নারকেলের দুধ দিয়ে খাওয়া হয় — কিরিবাতির প্রাচীন সংরক্ষণ পদ্ধতি।"
+  "description_bn": "রোদে শুকানো মাছ মাসের পর মাস সংরক্ষণ করা হয়, নারকেলের দুধ দিয়ে খাওয়া হয় — কিরিবাতির প্রাচীন সংরক্ষণ পদ্ধতি।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "palusami-kiribati",
@@ -5928,7 +6130,11 @@
    "kacha-morich"
   ],
   "description": "Taro leaves wrapped around coconut cream and baked in the earth oven, a feast dish of Kiribati.",
-  "description_bn": "কচু পাতায় নারকেলের দুধ মুড়িয়ে মাটির চুলায় বেক করা হয়, কিরিবাতির উৎসবের পদ।"
+  "description_bn": "কচু পাতায় নারকেলের দুধ মুড়িয়ে মাটির চুলায় বেক করা হয়, কিরিবাতির উৎসবের পদ।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-bwebwe-kiribati",
@@ -6028,7 +6234,11 @@
    "vanilla-bean"
   ],
   "description": "Mashed banana pudding with coconut cream and grated pandanus leaf, a Kiribati staple served to welcome guests.",
-  "description_bn": "কলা, নারকেলের দুধ ও পান্ডানাস পাতা দিয়ে বানানো মিষ্টি পুডিং, কিরিবাতিতে অতিথি আপ্যায়নের ঐতিহ্যবাহী পদ।"
+  "description_bn": "কলা, নারকেলের দুধ ও পান্ডানাস পাতা দিয়ে বানানো মিষ্টি পুডিং, কিরিবাতিতে অতিথি আপ্যায়নের ঐতিহ্যবাহী পদ।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "octopus-coconut-kiribati",
@@ -6057,17 +6267,17 @@
    "Water - 250 ml"
   ],
   "ingredients_bn": [
-   "অক্টোপাস - 500 g, পরিষ্কার করা",
-   "নারকেলের দুধ - 400 ml",
-   "পেঁয়াজ - 250 g, কুচি করা",
-   "টমেটো - 400 g, কুচি করা",
-   "কাগজি লেবুর রস - 2 tablespoon (30 ml)",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "লবণ - 1 teaspoon (5 g)",
-   "রান্নার তেল - 2 tablespoon (30 ml)",
-   "ক্যাপসিকাম - 150 g, কুচি করা (ঐচ্ছিক)",
-   "ধনেপাতা - 2 tablespoon, কুচি করা (ঐচ্ছিক)",
-   "পানি - 250 ml"
+   "অক্টোপাস - 500 গ্রাম, পরিষ্কার করা",
+   "নারকেলের দুধ - 400 মিলি",
+   "পেঁয়াজ - 250 গ্রাম, কুচি করা",
+   "টমেটো - 400 গ্রাম, কুচি করা",
+   "কাগজি লেবুর রস - 2 টেবিল চামচ (30 মিলি)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "লবণ - 1 চা চামচ (5 গ্রাম)",
+   "রান্নার তেল - 2 টেবিল চামচ (30 মিলি)",
+   "ক্যাপসিকাম - 150 গ্রাম, কুচি করা (ঐচ্ছিক)",
+   "ধনেপাতা - 2 টেবিল চামচ, কুচি করা (ঐচ্ছিক)",
+   "পানি - 250 মিলি"
   ],
   "steps_en": [
    "Rinse the cleaned octopus under cold running water and pat it dry. Cut the tentacles into pieces about 5 cm long so they cook evenly.",
@@ -6141,7 +6351,11 @@
    "dhonepata"
   ],
   "description": "Octopus cooked slowly in coconut cream with tomato and lime.",
-  "description_bn": "টমেটো ও লাইম দিয়ে নারকেল ক্রিমে ধীরে রান্না অক্টোপাস।"
+  "description_bn": "টমেটো ও লাইম দিয়ে নারকেল ক্রিমে ধীরে রান্না অক্টোপাস।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "batata-coconut-kiribati",
@@ -6168,15 +6382,15 @@
    "Water - 250 ml"
   ],
   "ingredients_bn": [
-   "মিষ্টি আলু - 400 g, খোসা ছাড়িয়ে কাটা",
-   "নারকেলের দুধ - 400 ml",
-   "চিনি - 3 tablespoon (45 g)",
-   "ভ্যানিলা বিন - 1টি, চেরা (5 g)",
-   "দারুচিনি - 1/2 teaspoon (2 g)",
-   "লবণ - 1/2 teaspoon (2 g)",
-   "কোরানো নারকেল - 100 g (ঐচ্ছিক)",
-   "লেবুর রস - 1 tablespoon (15 ml) (ঐচ্ছিক)",
-   "পানি - 250 ml"
+   "মিষ্টি আলু - 400 গ্রাম, খোসা ছাড়িয়ে কাটা",
+   "নারকেলের দুধ - 400 মিলি",
+   "চিনি - 3 টেবিল চামচ (45 গ্রাম)",
+   "ভ্যানিলা বিন - 1টি, চেরা (5 গ্রাম)",
+   "দারুচিনি - 1/2 চা চামচ (2 গ্রাম)",
+   "লবণ - 1/2 চা চামচ (2 গ্রাম)",
+   "কোরানো নারকেল - 100 গ্রাম (ঐচ্ছিক)",
+   "লেবুর রস - 1 টেবিল চামচ (15 মিলি) (ঐচ্ছিক)",
+   "পানি - 250 মিলি"
   ],
   "steps_en": [
    "Peel the sweet potatoes and cut them into even slices about 1 cm thick. Even slices cook at the same speed, so the thin ones do not turn to mush while the thick ones stay hard.",
@@ -6249,7 +6463,11 @@
    "lemon"
   ],
   "description": "Sweet potato simmered in sweetened coconut cream.",
-  "description_bn": "মিষ্টি নারকেল ক্রিমে মিষ্টি আলু রান্না।"
+  "description_bn": "মিষ্টি নারকেল ক্রিমে মিষ্টি আলু রান্না।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "crab-coconut-kiribati",
@@ -6279,18 +6497,18 @@
    "Water - 250 ml"
   ],
   "ingredients_bn": [
-   "কাঁকড়া - 500 g, পরিষ্কার করে টুকরো করা",
-   "নারকেলের দুধ - 400 ml",
-   "পেঁয়াজ - 250 g, কুচি করা",
-   "টমেটো - 400 g, কুচি করা",
-   "কাগজি লেবুর রস - 2 tablespoon (30 ml)",
-   "কাঁচা মরিচ - 2টি, কুচি করা (10 g)",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "লবণ - 1 teaspoon (5 g)",
-   "রান্নার তেল - 2 tablespoon (30 ml)",
-   "ধনেপাতা - 2 tablespoon, কুচি করা (ঐচ্ছিক)",
-   "ক্যাপসিকাম - 150 g, কুচি করা (ঐচ্ছিক)",
-   "পানি - 250 ml"
+   "কাঁকড়া - 500 গ্রাম, পরিষ্কার করে টুকরো করা",
+   "নারকেলের দুধ - 400 মিলি",
+   "পেঁয়াজ - 250 গ্রাম, কুচি করা",
+   "টমেটো - 400 গ্রাম, কুচি করা",
+   "কাগজি লেবুর রস - 2 টেবিল চামচ (30 মিলি)",
+   "কাঁচা মরিচ - 2টি, কুচি করা (10 গ্রাম)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "লবণ - 1 চা চামচ (5 গ্রাম)",
+   "রান্নার তেল - 2 টেবিল চামচ (30 মিলি)",
+   "ধনেপাতা - 2 টেবিল চামচ, কুচি করা (ঐচ্ছিক)",
+   "ক্যাপসিকাম - 150 গ্রাম, কুচি করা (ঐচ্ছিক)",
+   "পানি - 250 মিলি"
   ],
   "steps_en": [
    "Rinse the crab pieces under cold running water and drain well. Check that the shell pieces are clean and free of grit; wash your hands well after handling raw crab.",
@@ -6364,7 +6582,11 @@
    "capsicum"
   ],
   "description": "Crab cooked in coconut cream with tomato and chilli.",
-  "description_bn": "টমেটো ও মরিচ দিয়ে নারকেল ক্রিমে কাঁকড়া রান্না।"
+  "description_bn": "টমেটো ও মরিচ দিয়ে নারকেল ক্রিমে কাঁকড়া রান্না।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banana-coconut-kiribati",
@@ -6391,15 +6613,15 @@
    "Water - 250 ml"
   ],
   "ingredients_bn": [
-   "পাকা কলা - 500 g",
-   "নারকেলের দুধ - 400 ml",
-   "চিনি - 3 tablespoon (45 g)",
-   "ভ্যানিলা বিন - 1টি, চেরা (5 g)",
-   "দারুচিনি - 1/2 teaspoon (2 g)",
-   "লবণ - 1/2 teaspoon (2 g)",
-   "কোরানো নারকেল - 100 g (ঐচ্ছিক)",
-   "লেবুর রস - 1 tablespoon (15 ml) (ঐচ্ছিক)",
-   "পানি - 250 ml"
+   "পাকা কলা - 500 গ্রাম",
+   "নারকেলের দুধ - 400 মিলি",
+   "চিনি - 3 টেবিল চামচ (45 গ্রাম)",
+   "ভ্যানিলা বিন - 1টি, চেরা (5 গ্রাম)",
+   "দারুচিনি - 1/2 চা চামচ (2 গ্রাম)",
+   "লবণ - 1/2 চা চামচ (2 গ্রাম)",
+   "কোরানো নারকেল - 100 গ্রাম (ঐচ্ছিক)",
+   "লেবুর রস - 1 টেবিল চামচ (15 মিলি) (ঐচ্ছিক)",
+   "পানি - 250 মিলি"
   ],
   "steps_en": [
    "Peel 4 to 5 ripe bananas and slice them into thick rounds about 2 cm across. Ripe bananas should be yellow with a few brown spots and smell sweet; green bananas will stay hard and starchy.",
@@ -6472,7 +6694,11 @@
    "lemon"
   ],
   "description": "Ripe banana poached in sweetened coconut cream.",
-  "description_bn": "মিষ্টি নারকেল ক্রিমে পাকা কলা সেদ্ধ।"
+  "description_bn": "মিষ্টি নারকেল ক্রিমে পাকা কলা সেদ্ধ।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "breadfruit-curry-kiribati",
@@ -6588,7 +6814,11 @@
    "lime"
   ],
   "description": "Breadfruit simmered in a mild coconut curry.",
-  "description_bn": "হালকা নারকেল কারিতে ব্রেডফ্রুট রান্না।"
+  "description_bn": "হালকা নারকেল কারিতে ব্রেডফ্রুট রান্না।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-kima-kiribati",
@@ -6702,7 +6932,11 @@
    "dhonepata"
   ],
   "description": "Giant clams cooked in coconut cream with chilli and lime.",
-  "description_bn": "মরিচ ও লাইম দিয়ে নারকেল ক্রিমে বড় ঝিনুক রান্না।"
+  "description_bn": "মরিচ ও লাইম দিয়ে নারকেল ক্রিমে বড় ঝিনুক রান্না।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-ika-karea",
@@ -6816,7 +7050,11 @@
    "dhonepata"
   ],
   "description": "Fresh tuna simmered in coconut cream with tomato and lime.",
-  "description_bn": "টমেটো ও লাইম দিয়ে নারকেল ক্রিমে টুনা মাছের ঝোল।"
+  "description_bn": "টমেটো ও লাইম দিয়ে নারকেল ক্রিমে টুনা মাছের ঝোল।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-tuae",
@@ -6922,7 +7160,11 @@
    "coconut-milk"
   ],
   "description": "Dried pandanus fruit cake, a preserved voyaging food that keeps for long periods.",
-  "description_bn": "শুকনো প্যান্ডানাস ফলের কেক, দীর্ঘদিন সংরক্ষণ করা যায় এমন ঐতিহ্যবাহী ভ্রমণের খাবার।"
+  "description_bn": "শুকনো প্যান্ডানাস ফলের কেক, দীর্ঘদিন সংরক্ষণ করা যায় এমন ঐতিহ্যবাহী ভ্রমণের খাবার।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-kamaimai",
@@ -7025,7 +7267,11 @@
    "banana"
   ],
   "description": "Coconut toddy boiled for hours down to a dark reddish syrup, the islands' traditional sweetener.",
-  "description_bn": "নারকেলের তালের রস ঘণ্টার পর ঘণ্টা জ্বাল দিয়ে গাঢ় লালচে সিরাপ বানানো হয়, দ্বীপের ঐতিহ্যবাহী মিষ্টি।"
+  "description_bn": "নারকেলের তালের রস ঘণ্টার পর ঘণ্টা জ্বাল দিয়ে গাঢ় লালচে সিরাপ বানানো হয়, দ্বীপের ঐতিহ্যবাহী মিষ্টি।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kiribati-roasted-lobster-coconut-curry",
@@ -7130,7 +7376,11 @@
    "kacha-morich"
   ],
   "description": "Roasted lobster tails served with a rich coconut curry dipping sauce.",
-  "description_bn": "ভাজা লবস্টারের লেজ ঘন নারকেল কারির সসে ডুবিয়ে খাওয়া হয়।"
+  "description_bn": "ভাজা লবস্টারের লেজ ঘন নারকেল কারির সসে ডুবিয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kiribati-milk-rice",
@@ -7230,7 +7480,11 @@
    "tender-coconut"
   ],
   "description": "Aromatic short-grain rice cooked in coconut milk, a popular dish across the atolls.",
-  "description_bn": "সুগন্ধি ছোট দানার চাল নারকেলের দুধে রান্না করা হয়, পুরো দ্বীপপুঞ্জে জনপ্রিয় খাবার।"
+  "description_bn": "সুগন্ধি ছোট দানার চাল নারকেলের দুধে রান্না করা হয়, পুরো দ্বীপপুঞ্জে জনপ্রিয় খাবার।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tikokaula",
@@ -7338,7 +7592,11 @@
    "kacha-morich"
   ],
   "description": "Beef slow-cooked with ginger, garlic and spices, then wrapped in banana leaves and steamed until tender.",
-  "description_bn": "গরুর মাংস আদা, রসুন ও মশলায় ধীরে রান্না করে কলাপাতায় মুড়ে ভাপে নরম করা হয়।"
+  "description_bn": "গরুর মাংস আদা, রসুন ও মশলায় ধীরে রান্না করে কলাপাতায় মুড়ে ভাপে নরম করা হয়।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kakau-kiribati",
@@ -7440,7 +7698,11 @@
    "banana"
   ],
   "description": "Grated cassava root mixed with sugar and coconut milk into a soft sweet dish.",
-  "description_bn": "কোরানো কাসাভা চিনি ও নারকেলের দুধে মিশিয়ে নরম মিষ্টি খাবার বানানো হয়।"
+  "description_bn": "কোরানো কাসাভা চিনি ও নারকেলের দুধে মিশিয়ে নরম মিষ্টি খাবার বানানো হয়।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-inai",
@@ -7551,7 +7813,11 @@
    "tomato"
   ],
   "description": "Fried parrotfish, marinated with lime and garlic and fried crisp in coconut oil.",
-  "description_bn": "তোতা মাছ লেবু ও রসুনে মাখিয়ে নারকেল তেলে ভেজে মুচমুচে করে পরিবেশন করা হয়।"
+  "description_bn": "তোতা মাছ লেবু ও রসুনে মাখিয়ে নারকেল তেলে ভেজে মুচমুচে করে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kiribati-pumpkin-coconut-soup",
@@ -7659,7 +7925,11 @@
    "kacha-morich"
   ],
   "description": "A smooth soup of pumpkin simmered in coconut milk with onion, garlic and ginger.",
-  "description_bn": "কুমড়া নারকেলের দুধে পেঁয়াজ, রসুন ও আদা দিয়ে সিদ্ধ করে মসৃণ স্যুপ বানানো হয়।"
+  "description_bn": "কুমড়া নারকেলের দুধে পেঁয়াজ, রসুন ও আদা দিয়ে সিদ্ধ করে মসৃণ স্যুপ বানানো হয়।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "batata-mash-kiribati",
@@ -7761,7 +8031,11 @@
    "piyaj"
   ],
   "description": "A dense mash of sweet potatoes boiled in coconut milk until soft and creamy.",
-  "description_bn": "মিষ্টি আলু নারকেলের দুধে সিদ্ধ করে ঘন ও মসৃণ করে ম্যাশ করা হয়।"
+  "description_bn": "মিষ্টি আলু নারকেলের দুধে সিদ্ধ করে ঘন ও মসৃণ করে ম্যাশ করা হয়।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "babai-coconut-cream",
@@ -7867,7 +8141,11 @@
    "desiccated-coconut"
   ],
   "description": "Giant swamp taro grown in pits, boiled or pounded and served with coconut cream.",
-  "description_bn": "গর্তে চাষ করা বড় জলাভূমির কচু সিদ্ধ বা ছেঁচে নারকেলের দুধ দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "গর্তে চাষ করা বড় জলাভূমির কচু সিদ্ধ বা ছেঁচে নারকেলের দুধ দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-bua-toro",
@@ -7975,7 +8253,11 @@
    "banana"
   ],
   "description": "Grated swamp taro mixed with coconut cream and toddy syrup, wrapped in leaves and baked in an earth oven.",
-  "description_bn": "কোরানো জলাভূমির কচু নারকেলের দুধ ও তালের রসের সিরাপে মিশিয়ে পাতায় মুড়ে মাটির চুলায় বেক করা হয়।"
+  "description_bn": "কোরানো জলাভূমির কচু নারকেলের দুধ ও তালের রসের সিরাপে মিশিয়ে পাতায় মুড়ে মাটির চুলায় বেক করা হয়।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-ika-mata-kiribati",
@@ -8083,7 +8365,11 @@
    "jasmine-rice"
   ],
   "description": "Raw reef fish cured in lime juice and folded into thick coconut cream with onion, tomato and chilli.",
-  "description_bn": "লেবুর রসে ভেজানো কাঁচা মাছ ঘন নারকেলের দুধে মিশিয়ে পেঁয়াজ, টমেটো ও কাঁচা মরিচ দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "লেবুর রসে ভেজানো কাঁচা মাছ ঘন নারকেলের দুধে মিশিয়ে পেঁয়াজ, টমেটো ও কাঁচা মরিচ দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-kabubu",
@@ -8194,7 +8480,11 @@
    "pandan-pani"
   ],
   "description": "Kiribati coconut and pumpkin cakes, fried golden.",
-  "description_bn": "কিরিবাতির নারকেল ও কুমড়ার পিঠা, সোনালি করে ভাজা হয়।"
+  "description_bn": "কিরিবাতির নারকেল ও কুমড়ার পিঠা, সোনালি করে ভাজা হয়।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "te-bua-toro-ni-baukin",
@@ -8292,7 +8582,11 @@
   ],
   "optional": [],
   "description": "Kiribati pumpkin simmered in coconut milk — simple, sweet and comforting.",
-  "description_bn": "কিরিবাতির কুমড়া নারকেলের দুধে সেদ্ধ — সরল, মিষ্টি ও আরামদায়ক।"
+  "description_bn": "কিরিবাতির কুমড়া নারকেলের দুধে সেদ্ধ — সরল, মিষ্টি ও আরামদায়ক।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kiribati-coconut-salad",
@@ -8396,10 +8690,12 @@
    "lobon-chikon"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Kiribati Coconut Salad is a Salad & Sides dish from Kiribati.",
+  "description_bn": "কিরিবাতি নারকেল সালাদ রেসিপি — Kiribati এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kiribati"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8511,10 +8807,12 @@
   "optional": [
    "butter"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kiribati Banana Pancakes is a Breakfast dish from Kiribati.",
+  "description_bn": "কিরিবাটি ব্যানানা প্যানকেক রেসিপি — Kiribati এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kiribati"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8625,7 +8923,7 @@
    "piyaj",
    "garlic-cloves",
    "ada",
-   "kumra",
+   "pumpkin",
    "green-beans",
    "shukna-morich"
   ],
@@ -8635,10 +8933,12 @@
    "lobon-chikon",
    "peyaj-pata"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kiribati Taro Coconut Stew is a Vegetarian dish from Kiribati.",
+  "description_bn": "কিরিবাতি কচু নারকেল স্টু রেসিপি — Kiribati এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kiribati"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8753,10 +9053,12 @@
    "vegetable-oil",
    "vanilla-powder"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kiribati Te Bua Coconut Bread is a Bread & Roti dish from Kiribati.",
+  "description_bn": "কিরিবাতি তে বুয়া নারকেলের রুটি রেসিপি — Kiribati এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kiribati"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8877,10 +9179,12 @@
    "peyaj-pata",
    "lime-wedges"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kiribati Coconut Grilled Fish is a BBQ & Grill dish from Kiribati.",
+  "description_bn": "কিরিবাতি নারকেল গ্রিলড ফিশ রেসিপি — Kiribati এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kiribati"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9001,10 +9305,12 @@
    "dhone-gura",
    "steamed-rice"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kiribati Grilled Tuna is a BBQ & Grill dish from Kiribati.",
+  "description_bn": "কিরিবাতি গ্রিলড টুনা রেসিপি — Kiribati এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kiribati"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9119,10 +9425,12 @@
    "lime",
    "peyaj-pata"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kiribati Chicken Curry is a Curry dish from Kiribati.",
+  "description_bn": "কিরিবাতি চিকেন কারি রেসিপি — Kiribati এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kiribati"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9229,7 +9537,7 @@
   "nutrition_full_estimated": true,
   "core": [
    "chicken-pieces",
-   "kumra",
+   "pumpkin",
    "piyaj",
    "roshun",
    "ada",
@@ -9244,10 +9552,12 @@
    "black-pepper",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kiribati Chicken Stew is a Meat & Chicken dish from Kiribati.",
+  "description_bn": "কিরিবাতি চিকেন স্টু রেসিপি — Kiribati এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kiribati"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9352,10 +9662,12 @@
    "melted-butter"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Kiribati Breadfruit Bread is a Bread & Roti dish from Kiribati.",
+  "description_bn": "কিরিবাতি ব্রেডফ্রুট ব্রেড রেসিপি — Kiribati এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kiribati"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9473,10 +9785,12 @@
    "vegetable-oil",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kiribati Fish Noodle Soup is a Noodles & Pasta dish from Kiribati.",
+  "description_bn": "কিরিবাতি মাছের নুডল স্যুপ রেসিপি — Kiribati এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kiribati"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9591,10 +9905,12 @@
    "pani",
    "lime-wedges"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kiribati Breadfruit in Coconut Cream is a Vegetarian dish from Kiribati.",
+  "description_bn": "কিরিবাতির নারকেল দুধে ব্রেডফ্রুট রেসিপি — Kiribati এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kiribati"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9714,7 +10030,11 @@
    "capsicum"
   ],
   "description": "Kiribati Coconut Chicken — Kiribati chicken simmered with taro in coconut milk.",
-  "description_bn": "কিরিবাতি কোকোনাট চিকেন — তারো দিয়ে নারকেলের দুধে রান্না করা কিরিবাতির মুরগি।"
+  "description_bn": "কিরিবাতি কোকোনাট চিকেন — তারো দিয়ে নারকেলের দুধে রান্না করা কিরিবাতির মুরগি।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kiribati-fish-curry",
@@ -9834,7 +10154,11 @@
    "lemon"
   ],
   "description": "Kiribati fish curry — firm fish simmered briefly in coconut milk with curry powder, onion, ginger and tomato, served with coconut rice.",
-  "description_bn": "কিরিবাতির মাছের কারি — শক্ত মাছ নারকেলের দুধে কারি গুঁড়ো, পেঁয়াজ, আদা ও টমেটো দিয়ে অল্পক্ষণ রান্না করা হয়, নারকেলের ভাতের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "কিরিবাতির মাছের কারি — শক্ত মাছ নারকেলের দুধে কারি গুঁড়ো, পেঁয়াজ, আদা ও টমেটো দিয়ে অল্পক্ষণ রান্না করা হয়, নারকেলের ভাতের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kiribati-te-bua-toro-snack",
@@ -9938,10 +10262,12 @@
    "vegetable-oil"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Kiribati Te Bua Toro Snack is a Snacks & Street Food dish from Kiribati.",
+  "description_bn": "কিরিবাতির তে বুয়া তোরো স্ন্যাক রেসিপি — Kiribati এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kiribati"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10046,10 +10372,12 @@
    "black-pepper"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Kiribati Breadfruit in Coconut Cream is a Vegetarian dish from Kiribati.",
+  "description_bn": "কিরিবাতির ব্রেডফ্রুট নারকেল ক্রিম রেসিপি — Kiribati এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kiribati"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10159,7 +10487,11 @@
    "capsicum"
   ],
   "description": "Kiribati Coconut Fish — Kiribati fish simmered with taro in coconut milk.",
-  "description_bn": "কিরিবাতি কোকোনাট ফিশ — তারো দিয়ে নারকেলের দুধে রান্না করা কিরিবাতির মাছ।"
+  "description_bn": "কিরিবাতি কোকোনাট ফিশ — তারো দিয়ে নারকেলের দুধে রান্না করা কিরিবাতির মাছ।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kiribati-te-bua-toro",
@@ -10257,7 +10589,7 @@
   "nutrition_full_estimated": true,
   "core": [
    "taro",
-   "kumra",
+   "pumpkin",
    "coconut-cream",
    "piyaj",
    "peyaj-pata",
@@ -10266,10 +10598,12 @@
    "coconut-oil"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Kiribati Te Bua Toro is a Salad & Sides dish from Kiribati.",
+  "description_bn": "কিরিবাতি তে বুয়া তোরো রেসিপি — Kiribati এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kiribati"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10377,10 +10711,12 @@
    "coconut-oil"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Kiribati Grilled Reef Fish is a BBQ & Grill dish from Kiribati.",
+  "description_bn": "কিরিবাতি গ্রিলড রিফ ফিশ রেসিপি — Kiribati এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kiribati"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10489,7 +10825,11 @@
    "capsicum"
   ],
   "description": "Rice cooked in coconut milk with pandan leaf, the everyday Kiribati accompaniment to fish.",
-  "description_bn": "ভাত নারকেলের দুধে পান্ডান পাতাসহ রান্না করা, মাছের সঙ্গে কিরিবাতির প্রতিদিনের সঙ্গী।"
+  "description_bn": "ভাত নারকেলের দুধে পান্ডান পাতাসহ রান্না করা, মাছের সঙ্গে কিরিবাতির প্রতিদিনের সঙ্গী।",
+  "cuisines": [
+   "Kiribati"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kiribati-ikamato",
@@ -10596,10 +10936,12 @@
    "lobon-chikon"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Kiribati Ikamato is a Fish & Seafood dish from Kiribati.",
+  "description_bn": "কিরিবাতি ইকামাতো রেসিপি — Kiribati এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kiribati"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10699,7 +11041,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "coconut-cream",
    "piyaj",
    "lobon-chikon",
@@ -10711,10 +11053,12 @@
   "optional": [
    "cooking-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kiribati Te Kabuoki is a Vegetarian dish from Kiribati.",
+  "description_bn": "কিরিবাতির তে কাবুওকি রেসিপি — Kiribati এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Kiribati"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10749,7 +11093,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Taro, Coconut Cream and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Taro and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Taro, Coconut Cream and Coconut Milk and stir to mix everything together.",
@@ -10759,7 +11103,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কচু, নারকেলের ক্রিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কচু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "কচু, নারকেলের ক্রিম ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10771,7 +11115,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 506.9,
    "protein": 7.4,
@@ -10812,7 +11156,10 @@
   "description": "Kiribati taro in coconut cream, soft taro simmered with coconut cream, onion and garlic.",
   "description_bn": "তারো, নারকেলের দুধ, পেঁয়াজ ও রসুন দিয়ে রান্না কিরিবাতির পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "coconut-crab-kiribati",
@@ -10848,7 +11195,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Crab, Coconut Cream, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Crab, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Crab, Coconut Cream, Lemon and Coconut Milk and stir to mix everything together.",
@@ -10858,7 +11205,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কাঁকড়া, নারকেলের ক্রিম, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাঁকড়া, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "কাঁকড়া, নারকেলের ক্রিম, লেবু ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10870,7 +11217,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 542.9,
    "protein": 42.7,
@@ -10912,7 +11259,10 @@
   "description": "Kiribati coconut crab in coconut cream, sweet crab meat simmered with coconut cream, onion and lemon.",
   "description_bn": "কাঁকড়া, নারকেলের দুধ, পেঁয়াজ ও লেবু দিয়ে রান্না কিরিবাতির কোকোনাট ক্র্যাব।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "clam-soup-kiribati",
@@ -10970,7 +11320,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 463.4,
    "protein": 26.2,
@@ -11012,7 +11362,10 @@
   "description": "Kiribati clam soup, fresh clams simmered in coconut milk with onion, tomato and capsicum.",
   "description_bn": "ক্ল্যাম, নারকেলের দুধ, পেঁয়াজ, টমেটো ও ক্যাপসিকাম দিয়ে রান্না কিরিবাতির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "te-bakoa-kiribati",
@@ -11048,7 +11401,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Shark, Coconut Cream, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shark, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Shark, Coconut Cream, Tomato and Coconut Milk and stir to mix everything together.",
@@ -11058,7 +11411,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "হাঙর, নারকেলের ক্রিম, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "হাঙর, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "হাঙর, নারকেলের ক্রিম, টমেটো ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11070,7 +11423,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 551.9,
    "protein": 37.5,
@@ -11112,7 +11465,10 @@
   "description": "Kiribati te bakoa, shark simmered in coconut cream with onion, garlic and tomato.",
   "description_bn": "হাঙর, নারকেলের দুধ, পেঁয়াজ, রসুন ও টমেটো দিয়ে রান্না কিরিবাতির তে বাকোয়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "fried-breadfruit-kiribati",
@@ -11146,7 +11502,7 @@
    "জায়ফল"
   ],
   "steps_en": [
-   "Wash and prepare Breadfruit, Brown Sugar, Lemon and Coconut — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Breadfruit, Lemon and Coconut — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Oil in a pan over medium heat.",
    "Add Breadfruit, Brown Sugar, Lemon and Coconut in a single layer and fry until golden on one side.",
    "Turn them over and fry the other side until golden and cooked through.",
@@ -11155,7 +11511,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ব্রেডফ্রুট, ব্রাউন সুগার, লেবু ও নারকেল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ব্রেডফ্রুট, লেবু ও নারকেল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "কড়াইয়ে মাঝারি আঁচে নারকেল তেল গরম করুন।",
    "ব্রেডফ্রুট, ব্রাউন সুগার, লেবু ও নারকেল এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
    "উল্টে অন্য দিকটাও সোনালি ও ভালোভাবে ভাজা হওয়া পর্যন্ত ভাজুন।",
@@ -11166,7 +11522,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 773.9,
    "protein": 5.8,
@@ -11207,7 +11563,10 @@
   "description": "Kiribati fried breadfruit, slices of breadfruit fried golden in coconut oil with a touch of sugar.",
   "description_bn": "ব্রেডফ্রুটের টুকরো নারকেল তেলে সোনালি করে ভাজা, সঙ্গে অল্প চিনি — কিরিবাতির পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-beef-coconut",
@@ -11243,7 +11602,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Coconut Cream, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Beef, Coconut Cream, Tomato and Coconut Milk and stir to mix everything together.",
@@ -11253,7 +11612,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, নারকেলের ক্রিম, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "গরুর মাংস, নারকেলের ক্রিম, টমেটো ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11265,7 +11624,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 872.4,
    "protein": 58.8,
@@ -11307,7 +11666,10 @@
   "description": "Kiribati beef in coconut cream, beef simmered with coconut cream, onion, garlic and tomato.",
   "description_bn": "গরুর মাংস, নারকেলের দুধ, পেঁয়াজ, রসুন ও টমেটো দিয়ে রান্না কিরিবাতির পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-grilled-chicken",
@@ -11365,7 +11727,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 685.2,
    "protein": 69.1,
@@ -11408,7 +11770,10 @@
   "description": "Kiribati grilled chicken, chicken marinated in coconut milk and lime, grilled with onion and capsicum.",
   "description_bn": "নারকেলের দুধ ও লেবুতে মেরিনেট করা মুরগি পেঁয়াজ ও ক্যাপসিকাম দিয়ে সেঁকা — কিরিবাতির গ্রিলড চিকেন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-coconut-rice-pudding",
@@ -11442,17 +11807,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Sugar and Coconut — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice and Coconut — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Cardamom and stir until fragrant.",
-   "Add Basmati Rice (General), Sugar, Coconut and Coconut Milk and stir to mix everything together.",
+   "Add Basmati Rice, Sugar, Coconut and Coconut Milk and stir to mix everything together.",
    "Cover, lower the heat, and cook until the rice is tender.",
    "Stir in Cinnamon and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বাসমতি চাল (সাধারণ), চিনি ও নারকেল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বাসমতি চাল (সাধারণ) ও নারকেল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "এলাচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বাসমতি চাল (সাধারণ), চিনি, নারকেল ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11464,7 +11829,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1368.4,
    "protein": 20.4,
@@ -11505,7 +11870,10 @@
   "description": "Kiribati coconut rice pudding, rice simmered in coconut milk with sugar, coconut and cardamom.",
   "description_bn": "চাল, নারকেলের দুধ, চিনি, নারকেল ও এলাচ দিয়ে রান্না কিরিবাতির পুডিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-banana-pudding",
@@ -11539,16 +11907,16 @@
    "এলাচ"
   ],
   "steps_en": [
-   "Wash and prepare Banana, Sugar and Maida (Refined Flour).",
+   "Wash and prepare Banana.",
    "Heat Coconut Milk and Butter in a pan over medium heat.",
-   "Add Banana, Sugar, Maida (Refined Flour) and Coconut Milk and cook gently, stirring often.",
+   "Add Banana, Sugar, Refined Flour and Coconut Milk and cook gently, stirring often.",
    "Keep cooking gently until thickened and set.",
    "Stir in Cinnamon and Cardamom near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "কলা, চিনি ও ময়দা ধুয়ে প্রস্তুত করুন।",
+   "কলা ধুয়ে প্রস্তুত করুন।",
    "কড়াইয়ে মাঝারি আঁচে নারকেলের দুধ ও মাখন গরম করুন।",
    "কলা, চিনি, ময়দা ও নারকেলের দুধ দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
    "ঘন ও জমাট বাঁধা পর্যন্ত হালকা আঁচে রান্না করতে থাকুন।",
@@ -11559,7 +11927,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 840.4,
    "protein": 14.1,
@@ -11600,7 +11968,10 @@
   "description": "Kiribati banana pudding, ripe bananas baked with coconut milk, sugar and flour into a soft pudding.",
   "description_bn": "পাকা কলা, নারকেলের দুধ, চিনি ও ময়দা দিয়ে বেক করা নরম পুডিং — কিরিবাতির ব্যানানা পুডিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-cassava-coconut",
@@ -11634,7 +12005,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Cassava, Coconut Cream and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cassava and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Cassava, Coconut Cream and Coconut Milk and stir to mix everything together.",
@@ -11644,7 +12015,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কাসাভা, নারকেলের ক্রিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাসাভা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "কাসাভা, নারকেলের ক্রিম ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11656,7 +12027,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 578.9,
    "protein": 7.2,
@@ -11697,7 +12068,10 @@
   "description": "Kiribati cassava in coconut cream, soft cassava simmered with coconut cream, onion and garlic.",
   "description_bn": "কাসাভা, নারকেলের দুধ, পেঁয়াজ ও রসুন দিয়ে রান্না কিরিবাতির পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "te-ika-ni-marlin-kiribati",
@@ -11757,7 +12131,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 672.3,
    "protein": 38.8,
@@ -11800,7 +12174,10 @@
   "description": "Marlin in coconut milk with tomato, onion and lime.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবুর সঙ্গে নারকেলের দুধে মার্লিন মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "te-ika-ni-lobster-kiribati",
@@ -11860,7 +12237,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 687.3,
    "protein": 46.5,
@@ -11903,7 +12280,10 @@
   "description": "Lobster in coconut milk with tomato, onion and lime.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবুর সঙ্গে নারকেলের দুধে লবস্টার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "te-ika-ni-mahi-mahi-kiribati",
@@ -11963,7 +12343,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 634.8,
    "protein": 36.4,
@@ -12006,7 +12386,10 @@
   "description": "Mahi-mahi in coconut milk with tomato, onion and lime.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবুর সঙ্গে নারকেলের দুধে মাহি-মাহি মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "te-bua-toro-ni-tuna-kiribati",
@@ -12066,7 +12449,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 795.3,
    "protein": 55.3,
@@ -12109,7 +12492,10 @@
   "description": "Tuna in coconut milk with tomato, onion and lime, te bua toro style.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবুর সঙ্গে নারকেলের দুধে টুনা মাছ, তে বুয়া তোরো ধাঁচে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "te-bua-toro-ni-mahi-mahi-kiribati",
@@ -12169,7 +12555,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 634.8,
    "protein": 36.4,
@@ -12212,7 +12598,10 @@
   "description": "Mahi-mahi in coconut milk with tomato, onion and lime, te bua toro style.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবুর সঙ্গে নারকেলের দুধে মাহি-মাহি মাছ, তে বুয়া তোরো ধাঁচে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-coconut-lobster",
@@ -12272,7 +12661,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 687.3,
    "protein": 46.5,
@@ -12315,7 +12704,10 @@
   "description": "Lobster steamed in coconut milk with tomato and onion.",
   "description_bn": "টমেটো ও পেঁয়াজের সঙ্গে নারকেলের দুধে ভাপে রান্না করা লবস্টার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-coconut-shrimp",
@@ -12353,10 +12745,10 @@
    "কচু"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Onion, Tomato and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Onion, Tomato and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Shrimp (Prawns), Tomato, Lime and Coconut Milk and stir to mix everything together.",
+   "Add Shrimp, Tomato, Lime and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum, Green Chilli and Taro near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves and squeeze over Lime just before serving.",
@@ -12375,7 +12767,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 634.8,
    "protein": 38.8,
@@ -12418,7 +12810,10 @@
   "description": "Shrimp steamed in coconut milk with tomato and onion.",
   "description_bn": "টমেটো ও পেঁয়াজের সঙ্গে নারকেলের দুধে ভাপে রান্না করা চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-coconut-octopus",
@@ -12478,7 +12873,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 671.3,
    "protein": 38.5,
@@ -12521,7 +12916,10 @@
   "description": "Octopus steamed in coconut milk with tomato and onion.",
   "description_bn": "টমেটো ও পেঁয়াজের সঙ্গে নারকেলের দুধে ভাপে রান্না করা অক্টোপাস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-coconut-mussel",
@@ -12581,7 +12979,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 636.3,
    "protein": 26.5,
@@ -12624,7 +13022,10 @@
   "description": "Mussels steamed in coconut milk with tomato and onion.",
   "description_bn": "টমেটো ও পেঁয়াজের সঙ্গে নারকেলের দুধে ভাপে রান্না করা ঝিনুক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-grilled-octopus",
@@ -12682,7 +13083,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 455.1,
    "protein": 34.1,
@@ -12725,7 +13126,10 @@
   "description": "Grilled octopus with lime, onion and herbs.",
   "description_bn": "লেবু, পেঁয়াজ ও ভেষজের সঙ্গে গ্রিল করা অক্টোপাস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "te-ika-ni-tuna-kiribati",
@@ -12781,7 +13185,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 622.8,
    "protein": 53.0,
@@ -12822,7 +13226,10 @@
   "description": "Raw tuna in coconut milk with tomato and lime.",
   "description_bn": "টমেটো ও লেবু দিয়ে নারকেলের দুধে কাঁচা টুনা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "te-ika-ni-clam-kiribati",
@@ -12878,7 +13285,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 445.8,
    "protein": 25.6,
@@ -12919,7 +13326,10 @@
   "description": "Raw clams in coconut milk with tomato and lime.",
   "description_bn": "টমেটো ও লেবু দিয়ে নারকেলের দুধে কাঁচা ঝিনুক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "te-ika-ni-octopus-kiribati",
@@ -12975,7 +13385,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 498.8,
    "protein": 36.2,
@@ -13016,7 +13426,10 @@
   "description": "Raw octopus in coconut milk with tomato and lime.",
   "description_bn": "টমেটো ও লেবু দিয়ে নারকেলের দুধে কাঁচা অক্টোপাস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "te-bua-toro-ni-clam-kiribati",
@@ -13048,7 +13461,7 @@
    "কলা"
   ],
   "steps_en": [
-   "Wash and prepare Clams, Taro, Sugar and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Clams and Taro — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Clams, Taro, Sugar, Vanilla Bean and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -13057,7 +13470,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ক্ল্যাম, কচু, চিনি ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ক্ল্যাম ও কচু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "ক্ল্যাম, কচু, চিনি, ভ্যানিলা বিন ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13068,7 +13481,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 651.1,
    "protein": 24.9,
@@ -13108,7 +13521,10 @@
   "description": "Clams baked with taro and coconut cream.",
   "description_bn": "কচু ও নারকেলের ক্রিম দিয়ে বেক করা ঝিনুক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-coconut-tuna",
@@ -13164,7 +13580,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 623.2,
    "protein": 53.1,
@@ -13205,7 +13621,10 @@
   "description": "Tuna cooked in coconut milk with tomato.",
   "description_bn": "টমেটো দিয়ে নারকেলের দুধে রান্না করা টুনা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-coconut-clam",
@@ -13261,7 +13680,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 446.2,
    "protein": 25.7,
@@ -13302,7 +13721,10 @@
   "description": "Clams cooked in coconut milk with tomato.",
   "description_bn": "টমেটো দিয়ে নারকেলের দুধে রান্না করা ঝিনুক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-grilled-tuna-coconut",
@@ -13356,7 +13778,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 622.8,
    "protein": 53.0,
@@ -13397,7 +13819,10 @@
   "description": "Grilled tuna with coconut milk and lime.",
   "description_bn": "নারকেলের দুধ ও লেবু দিয়ে ভাজা টুনা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-fish-curry-with-coconut",
@@ -13455,7 +13880,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 599.6,
    "protein": 58.5,
@@ -13497,7 +13922,10 @@
   "description": "Fish curry with coconut milk and spices.",
   "description_bn": "নারকেলের দুধ ও মশলা দিয়ে মাছের তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-chicken-curry-with-coconut",
@@ -13555,7 +13983,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 671.6,
    "protein": 68.5,
@@ -13597,7 +14025,10 @@
   "description": "Chicken curry with coconut milk and spices.",
   "description_bn": "নারকেলের দুধ ও মশলা দিয়ে মুরগির তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-taro-soup-with-coconut",
@@ -13653,7 +14084,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 478.2,
    "protein": 7.6,
@@ -13694,7 +14125,10 @@
   "description": "Taro soup with coconut milk and tomato.",
   "description_bn": "নারকেলের দুধ ও টমেটো দিয়ে কচুর স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-sea-grapes",
@@ -13730,10 +14164,10 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Sea Grapes (Nama), Lime, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sea Grapes, Lime, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Red Chilli Powder and stir until fragrant.",
-   "Add Sea Grapes (Nama), Lime, Tomato and Coconut Milk and stir to mix everything together.",
+   "Add Sea Grapes, Lime, Tomato and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum and Black Pepper near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
@@ -13752,7 +14186,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 365.2,
    "protein": 7.3,
@@ -13794,7 +14228,10 @@
   "description": "Fresh sea grapes tossed with lime, onion and tomato in coconut milk, a Kiribati island salad.",
   "description_bn": "তাজা সি গ্রেপস লেবু, পেঁয়াজ ও টমেটোসহ নারকেলের দুধে মাখানো কিরিবাতির দ্বীপ সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-flying-fish",
@@ -13854,7 +14291,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 487.6,
    "protein": 38.6,
@@ -13897,7 +14334,10 @@
   "description": "Flying fish simmered in coconut milk with lime, onion and sweet pepper, a Kiribati catch of the day.",
   "description_bn": "উড়ন্ত মাছ নারকেলের দুধে লেবু, পেঁয়াজ ও মিষ্টি মরিচ দিয়ে সিদ্ধ করা কিরিবাতির দৈনিক মাছের পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-lobster-soup",
@@ -13957,7 +14397,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 558.9,
    "protein": 45.6,
@@ -14000,7 +14440,10 @@
   "description": "Lobster simmered with pumpkin and onion in coconut milk into a rich Kiribati island soup.",
   "description_bn": "লবস্টার কুমড়া ও পেঁয়াজসহ নারকেলের দুধে সিদ্ধ করে তৈরি কিরিবাতির সমৃদ্ধ দ্বীপ স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-crab-soup",
@@ -14060,7 +14503,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 694.9,
    "protein": 45.3,
@@ -14103,7 +14546,10 @@
   "description": "Crab simmered with taro and onion in coconut milk, a comforting Kiribati island soup.",
   "description_bn": "কাঁকড়া তারো ও পেঁয়াজসহ নারকেলের দুধে সিদ্ধ করে তৈরি কিরিবাতির আরামদায়ক দ্বীপ স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-banana-chips",
@@ -14139,10 +14585,10 @@
   "steps_en": [
    "Wash and prepare Banana and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Oil in a large pot over medium heat.",
-   "Add Lobon Mota (Coarse Salt) and Black Pepper and stir until fragrant.",
+   "Add Coarse Salt and Black Pepper and stir until fragrant.",
    "Add Banana and Lime and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Red Chilli Powder and Chini Chikon (Fine Sugar) near the end so they stay fresh.",
+   "Stir in Red Chilli Powder and Fine Sugar near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
@@ -14159,7 +14605,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 351.1,
    "protein": 1.9,
@@ -14200,7 +14646,10 @@
   "description": "Thin banana slices fried crisp in coconut oil with salt and lime, a Kiribati island snack.",
   "description_bn": "কলার পাতলা টুকরো নারকেল তেলে মচমচে করে ভেজে লবণ ও লেবু দিয়ে তৈরি কিরিবাতির দ্বীপ নাস্তা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-breadfruit-pudding",
@@ -14236,17 +14685,17 @@
    "দুধ"
   ],
   "steps_en": [
-   "Wash and prepare Breadfruit, Chini Chikon (Fine Sugar) and Vanilla Bean.",
+   "Wash and prepare Breadfruit.",
    "Heat Coconut Milk and Milk in a pan over medium heat.",
    "Add Pandan Leaf and stir until fragrant.",
-   "Add Breadfruit, Chini Chikon (Fine Sugar), Vanilla Bean, Coconut Milk and Milk and cook gently, stirring often.",
+   "Add Breadfruit, Fine Sugar, Vanilla Bean, Coconut Milk and Milk and cook gently, stirring often.",
    "Keep cooking gently until thickened and set.",
    "Stir in Cinnamon, Coconut and Milk near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "ব্রেডফ্রুট, চিকন চিনি ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন।",
+   "ব্রেডফ্রুট ধুয়ে প্রস্তুত করুন।",
    "কড়াইয়ে মাঝারি আঁচে নারকেলের দুধ ও দুধ গরম করুন।",
    "পানদান পাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ব্রেডফ্রুট, চিকন চিনি, ভ্যানিলা বিন, নারকেলের দুধ ও দুধ দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
@@ -14258,7 +14707,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 886.8,
    "protein": 10.7,
@@ -14300,7 +14749,10 @@
   "description": "Mashed breadfruit baked with coconut milk, sugar and vanilla into a soft Kiribati pudding.",
   "description_bn": "ম্যাশ করা ব্রেডফ্রুট নারকেলের দুধ, চিনি ও ভ্যানিলা দিয়ে বেক করে তৈরি নরম কিরিবাতি পুডিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-pandanus-juice",
@@ -14334,14 +14786,14 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Pandanus Fruit, Chini Chikon (Fine Sugar), Water, Lime and Ice Cubes.",
-   "Put Pandanus Fruit, Chini Chikon (Fine Sugar), Water, Lime and Ice Cubes in a blender or jug and blend until smooth.",
+   "Wash and prepare Pandanus Fruit and Lime.",
+   "Put Pandanus Fruit, Fine Sugar, Water, Lime and Ice Cubes in a blender or jug and blend until smooth.",
    "Add Coconut and Lemon and mix once more.",
    "Stir in Lime just before serving.",
    "Serve chilled."
   ],
   "steps_bn": [
-   "পানদানুস ফল, চিকন চিনি, পানি, কাগজি লেবু ও বরফ ধুয়ে প্রস্তুত করুন।",
+   "পানদানুস ফল ও কাগজি লেবু ধুয়ে প্রস্তুত করুন।",
    "ব্লেন্ডার বা জগে পানদানুস ফল, চিকন চিনি, পানি, কাগজি লেবু ও বরফ দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
    "নারকেল ও লেবু যোগ করে আরও একবার মিশিয়ে নিন।",
    "পরিবেশনের ঠিক আগে কাগজি লেবু মিশিয়ে নিন।",
@@ -14350,7 +14802,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 536.5,
    "protein": 5.9,
@@ -14391,7 +14843,10 @@
   "description": "Sweet pandanus fruit pressed with water, sugar and lime into a fragrant Kiribati juice.",
   "description_bn": "মিষ্টি পান্ডানাস ফল পানি, চিনি ও লেবু দিয়ে চিপে তৈরি সুগন্ধি কিরিবাতি জুস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-milkfish-soup",
@@ -14429,17 +14884,17 @@
    "লাল মরিচ গুঁড়া"
   ],
   "steps_en": [
-   "Wash and prepare Milkfish (Bangus), Tomato, Onion, Lime and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato, Onion, Lime and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Milkfish (Bangus), Tomato, Lime, Capsicum and Coconut Milk and stir to mix everything together.",
+   "Add Milkfish, Tomato, Lime, Capsicum and Coconut Milk and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Coconut Milk, Black Pepper and Red Chilli Powder near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বাঙ্গুস মাছ, টমেটো, পেঁয়াজ, কাগজি লেবু ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো, পেঁয়াজ, কাগজি লেবু ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "বাঙ্গুস মাছ, টমেটো, কাগজি লেবু, ক্যাপসিকাম ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14451,7 +14906,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 580.6,
    "protein": 37.4,
@@ -14494,7 +14949,10 @@
   "description": "Milkfish simmered with tomato, onion and lime in a clear Kiribati lagoon fish soup.",
   "description_bn": "মিল্কফিশ টমেটো, পেঁয়াজ ও লেবু দিয়ে সিদ্ধ করে তৈরি কিরিবাতির স্বচ্ছ উপহ্রদ মাছের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-cassava-cake",
@@ -14530,9 +14988,9 @@
    "দুধ"
   ],
   "steps_en": [
-   "Measure out Cassava, Chini Chikon (Fine Sugar) and Vanilla Bean so everything is ready before you start.",
+   "Measure out Cassava, Fine Sugar and Vanilla Bean so everything is ready before you start.",
    "Melt Coconut Milk, Butter and Milk and mix into the bowl.",
-   "Mix Cassava, Chini Chikon (Fine Sugar), Vanilla Bean, Coconut Milk and Milk together in a large bowl until well combined.",
+   "Mix Cassava, Fine Sugar, Vanilla Bean, Coconut Milk and Milk together in a large bowl until well combined.",
    "Fold in Desiccated Coconut, Cinnamon and Milk.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -14550,7 +15008,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1045.9,
    "protein": 11.3,
@@ -14592,7 +15050,10 @@
   "description": "Grated cassava baked with coconut milk, sugar and vanilla into a moist Kiribati cake.",
   "description_bn": "কোরানো কাসাভা নারকেলের দুধ, চিনি ও ভ্যানিলা দিয়ে বেক করে তৈরি আর্দ্র কিরিবাতি কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "te-ika-ni-snapper-kiribati",
@@ -14650,7 +15111,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 526.0,
    "protein": 47.0,
@@ -14692,7 +15153,10 @@
   "description": "Te ika ni snapper: raw snapper cured in lime and coconut milk.",
   "description_bn": "লেবু ও নারকেলের দুধে ভেজানো কাঁচা স্ন্যাপার — তে ইকা নি স্ন্যাপার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "te-bua-toro-ni-barracuda-kiribati",
@@ -14750,7 +15214,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 494.0,
    "protein": 35.2,
@@ -14792,7 +15256,10 @@
   "description": "Te bua toro ni barracuda: barracuda in coconut cream.",
   "description_bn": "নারকেলের ক্রিমে বারাকুডা — তে বুয়া তোরো নি বারাকুডা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "te-bua-toro-ni-snapper-kiribati",
@@ -14850,7 +15317,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 526.0,
    "protein": 47.0,
@@ -14892,7 +15359,10 @@
   "description": "Te bua toro ni snapper: snapper in coconut cream.",
   "description_bn": "নারকেলের ক্রিমে স্ন্যাপার — তে বুয়া তোরো নি স্ন্যাপার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "te-bua-toro-ni-grouper-kiribati",
@@ -14950,7 +15420,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 464.0,
    "protein": 35.1,
@@ -14992,7 +15462,10 @@
   "description": "Te bua toro ni grouper: grouper in coconut cream.",
   "description_bn": "নারকেলের ক্রিমে গ্রুপার — তে বুয়া তোরো নি গ্রুপার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "te-bua-toro-ni-taro-kiribati",
@@ -15050,7 +15523,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 494.0,
    "protein": 8.2,
@@ -15092,7 +15565,10 @@
   "description": "Te bua toro ni taro: taro in coconut cream.",
   "description_bn": "নারকেলের ক্রিমে তারো — তে বুয়া তোরো নি তারো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "te-bua-toro-ni-breadfruit-kiribati",
@@ -15128,29 +15604,29 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Mix Breadfruit and Lemon and knead into a soft dough.",
-   "Rest the dough for a few minutes.",
-   "Heat Coconut Milk in a pan over medium heat.",
+   "Wash and prepare Breadfruit, Lemon and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Heat Coconut Milk in a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Roll out portions of the dough and cook each one in the pan until golden spots appear on both sides.",
-   "Serve with Parsley and Tomato on the side.",
+   "Add Breadfruit, Lemon and Coconut Milk and stir to mix everything together.",
+   "Cover and cook on low heat until everything is tender and cooked through.",
+   "Stir in Parsley and Tomato near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ব্রেডফ্রুট ও লেবু মিশিয়ে নরম খামির তৈরি করুন।",
-   "খামিরটা কিছুক্ষণ রেখে দিন।",
-   "কড়াইয়ে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
+   "ব্রেডফ্রুট, লেবু ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
-   "খামিরের ভাগ বেলে নিয়ে কড়াইয়ে দুই দিক সোনালি দাগ পড়া পর্যন্ত সেঁকুন।",
-   "পার্সলে ও টমেটো পাশে দিয়ে পরিবেশন করুন।",
+   "ব্রেডফ্রুট, লেবু ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
+   "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
+   "শেষের দিকে পার্সলে ও টমেটো মিশিয়ে নিন, যাতে তাজা থাকে।",
    "পরিবেশনের ঠিক আগে লেবু দিন।",
    "গরম গরম পরিবেশন করুন।"
   ],
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 480.5,
    "protein": 7.6,
@@ -15192,7 +15668,10 @@
   "description": "Te bua toro ni breadfruit: breadfruit in coconut cream.",
   "description_bn": "নারকেলের ক্রিমে ব্রেডফ্রুট — তে বুয়া তোরো নি ব্রেডফ্রুট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "te-bua-toro-ni-pumpkin-kiribati",
@@ -15250,7 +15729,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 352.0,
    "protein": 7.0,
@@ -15292,7 +15771,10 @@
   "description": "Te bua toro ni pumpkin: pumpkin in coconut cream.",
   "description_bn": "নারকেলের ক্রিমে কুমড়া — তে বুয়া তোরো নি পাম্পকিন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "te-bua-toro-ni-sweet-potato-kiribati",
@@ -15350,7 +15832,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 455.0,
    "protein": 8.4,
@@ -15392,7 +15874,10 @@
   "description": "Te bua toro ni sweet potato: sweet potato in coconut cream.",
   "description_bn": "নারকেলের ক্রিমে মিষ্টি আলু — তে বুয়া তোরো নি সুইট পটেটো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "te-bua-toro-ni-cassava-kiribati",
@@ -15450,7 +15935,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 566.0,
    "protein": 8.1,
@@ -15492,7 +15977,10 @@
   "description": "Te bua toro ni cassava: cassava in coconut cream.",
   "description_bn": "নারকেলের ক্রিমে কাসাভা — তে বুয়া তোরো নি কাসাভা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "te-bua-toro-ni-yam-kiribati",
@@ -15550,7 +16038,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 503.0,
    "protein": 8.2,
@@ -15592,7 +16080,10 @@
   "description": "Te bua toro ni yam: yam in coconut cream.",
   "description_bn": "নারকেলের ক্রিমে ইয়াম — তে বুয়া তোরো নি ইয়াম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-grilled-flying-fish-kiribati",
@@ -15648,7 +16139,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 404.3,
    "protein": 34.9,
@@ -15690,7 +16181,10 @@
   "description": "Fresh flying fish seasoned with lime and garlic and grilled over charcoal.",
   "description_bn": "তাজা উড়ন্ত মাছ লেবু ও রসুন মাখিয়ে কয়লায় গ্রিল করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-fried-tuna-kiribati",
@@ -15726,17 +16220,17 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Tuna, Moida (Refined Flour) and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tuna and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Sunflower Oil in a pan over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Tuna, Moida (Refined Flour) and Lime in a single layer and fry until golden on one side.",
+   "Add Tuna, Refined Flour and Lime in a single layer and fry until golden on one side.",
    "Turn them over and fry the other side until golden and cooked through.",
    "Stir in Onion and Tomato near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "টুনা মাছ, ময়দা ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টুনা মাছ ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "কড়াইয়ে মাঝারি আঁচে সূর্যমুখী তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "টুনা মাছ, ময়দা ও কাগজি লেবু এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
@@ -15748,7 +16242,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1285.7,
    "protein": 70.4,
@@ -15790,7 +16284,10 @@
   "description": "Tuna steaks coated in seasoned flour and fried until golden outside and tender inside.",
   "description_bn": "টুনা মাছের টুকরো মসলাদার ময়দায় মাখিয়ে বাইরে সোনালি ও ভেতরে নরম করে ভাজা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-grilled-shrimp-kiribati",
@@ -15826,10 +16323,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Lime and Onion — cut them into even pieces so they cook at the same speed.",
-   "Rub Shrimp (Prawns) and Lime all over with Garlic and Black Pepper.",
+   "Wash and prepare Shrimp, Lime and Onion — cut them into even pieces so they cook at the same speed.",
+   "Rub Shrimp and Lime all over with Garlic and Black Pepper.",
    "Brush the grill pan with Coconut Oil and heat it over medium-high heat.",
-   "Grill Shrimp (Prawns) and Lime until cooked through and lightly charred at the edges, turning once.",
+   "Grill Shrimp and Lime until cooked through and lightly charred at the edges, turning once.",
    "Serve with Tomato and Coriander Leaves on the side.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
@@ -15846,7 +16343,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 401.1,
    "protein": 33.6,
@@ -15888,7 +16385,10 @@
   "description": "Shrimp brushed with coconut oil, lime and garlic and grilled until pink and tender.",
   "description_bn": "চিংড়ি নারকেল তেল, লেবু ও রসুন মাখিয়ে গোলাপি নরম করে গ্রিল করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-seaweed-soup-kiribati",
@@ -15946,7 +16446,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 623.4,
    "protein": 53.0,
@@ -15988,7 +16488,10 @@
   "description": "Seaweed simmered in coconut milk with tomato, onion and lime into a light island soup.",
   "description_bn": "সামুদ্রিক শৈবাল নারকেলের দুধে টমেটো, পেঁয়াজ ও লেবু দিয়ে হালকা দ্বীপের স্যুপ রান্না করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-breadfruit-chips-kiribati",
@@ -16020,29 +16523,29 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Mix Breadfruit and knead into a soft dough.",
-   "Rest the dough for a few minutes.",
-   "Heat Coconut Oil and Sunflower Oil in a pan over medium heat.",
+   "Wash and prepare Breadfruit — cut them into even pieces so they cook at the same speed.",
+   "Heat Coconut Oil and Sunflower Oil in a large pot over medium heat.",
    "Add Pink Salt and Black Pepper and stir until fragrant.",
-   "Roll out portions of the dough and cook each one in the pan until golden spots appear on both sides.",
-   "Serve with Lime on the side.",
+   "Add Breadfruit and stir to mix everything together.",
+   "Cover and cook on low heat until everything is tender and cooked through.",
+   "Stir in Lime near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ব্রেডফ্রুট মিশিয়ে নরম খামির তৈরি করুন।",
-   "খামিরটা কিছুক্ষণ রেখে দিন।",
-   "কড়াইয়ে মাঝারি আঁচে নারকেল তেল ও সূর্যমুখী তেল গরম করুন।",
+   "ব্রেডফ্রুট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বড় হাঁড়িতে মাঝারি আঁচে নারকেল তেল ও সূর্যমুখী তেল গরম করুন।",
    "পিংক সল্ট ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
-   "খামিরের ভাগ বেলে নিয়ে কড়াইয়ে দুই দিক সোনালি দাগ পড়া পর্যন্ত সেঁকুন।",
-   "কাগজি লেবু পাশে দিয়ে পরিবেশন করুন।",
+   "ব্রেডফ্রুট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
+   "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
+   "শেষের দিকে কাগজি লেবু মিশিয়ে নিন, যাতে তাজা থাকে।",
    "শেষে হালকা করে একবার নেড়ে নিন।",
    "গরম গরম পরিবেশন করুন।"
   ],
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 529.7,
    "protein": 2.2,
@@ -16082,7 +16585,10 @@
   "description": "Thin breadfruit slices fried in coconut oil until crisp and lightly salted.",
   "description_bn": "পাতলা ব্রেডফ্রুটের ফালি নারকেল তেলে মুচমুচে করে ভেজে হালকা লবণ দেওয়া হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-taro-chips-kiribati",
@@ -16136,7 +16642,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 543.2,
    "protein": 2.8,
@@ -16176,7 +16682,10 @@
   "description": "Thin taro slices fried in coconut oil until crisp and lightly salted.",
   "description_bn": "পাতলা তারোর ফালি নারকেল তেলে মুচমুচে করে ভেজে হালকা লবণ দেওয়া হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-coconut-pudding-kiribati",
@@ -16208,7 +16717,7 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Wash and prepare Coconut, Sugar, Cassava Flour and Tapioca Flour.",
+   "Wash and prepare Coconut.",
    "Heat Coconut Milk in a pan over medium heat.",
    "Add Coconut, Sugar, Cassava Flour, Tapioca Flour and Coconut Milk and cook gently, stirring often.",
    "Keep cooking gently until thickened and set.",
@@ -16217,7 +16726,7 @@
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "নারকেল, চিনি, কাসাভার আটা ও ট্যাপিওকা আটা ধুয়ে প্রস্তুত করুন।",
+   "নারকেল ধুয়ে প্রস্তুত করুন।",
    "কড়াইয়ে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "নারকেল, চিনি, কাসাভার আটা, ট্যাপিওকা আটা ও নারকেলের দুধ দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
    "ঘন ও জমাট বাঁধা পর্যন্ত হালকা আঁচে রান্না করতে থাকুন।",
@@ -16228,7 +16737,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1335.1,
    "protein": 7.2,
@@ -16268,7 +16777,10 @@
   "description": "Coconut milk and grated coconut set with cassava flour into a soft sweet pudding.",
   "description_bn": "নারকেলের দুধ ও কোরানো নারকেল কাসাভা ময়দা দিয়ে জমিয়ে নরম মিষ্টি পুডিং তৈরি করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-pandanus-pudding-kiribati",
@@ -16300,16 +16812,16 @@
    "ট্যাপিওকা আটা"
   ],
   "steps_en": [
-   "Wash and prepare Sugar, Cassava, Coconut and Moida (Refined Flour).",
+   "Wash and prepare Cassava and Coconut.",
    "Heat Coconut Milk in a pan over medium heat.",
-   "Add Sugar, Cassava, Coconut, Moida (Refined Flour) and Coconut Milk and cook gently, stirring often.",
+   "Add Sugar, Cassava, Coconut, Refined Flour and Coconut Milk and cook gently, stirring often.",
    "Keep cooking gently until thickened and set.",
    "Stir in Tapioca Flour near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "চিনি, কাসাভা, নারকেল ও ময়দা ধুয়ে প্রস্তুত করুন।",
+   "কাসাভা ও নারকেল ধুয়ে প্রস্তুত করুন।",
    "কড়াইয়ে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "চিনি, কাসাভা, নারকেল, ময়দা ও নারকেলের দুধ দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
    "ঘন ও জমাট বাঁধা পর্যন্ত হালকা আঁচে রান্না করতে থাকুন।",
@@ -16320,7 +16832,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1948.7,
    "protein": 28.5,
@@ -16360,7 +16872,10 @@
   "description": "Sweet cassava and coconut pudding flavoured with pandanus, a traditional Kiribati dessert.",
   "description_bn": "মিষ্টি কাসাভা ও নারকেলের পুডিং পান্ডানাসের সুগন্ধে তৈরি, কিরিবাতির ঐতিহ্যবাহী মিষ্টি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-papaya-salad-kiribati",
@@ -16416,7 +16931,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 520.3,
    "protein": 7.9,
@@ -16458,7 +16973,10 @@
   "description": "Ripe papaya tossed with lime, chilli, onion and grated coconut into a fresh salad.",
   "description_bn": "পাকা পেঁপে লেবু, মরিচ, পেঁয়াজ ও কোরানো নারকেল দিয়ে মাখানো তাজা সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  },
  {
   "id": "kiribati-cucumber-salad-kiribati",
@@ -16512,7 +17030,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 346.3,
    "protein": 6.7,
@@ -16554,6 +17072,9 @@
   "description": "Sliced cucumber and tomato dressed with lemon, lime and a little coconut milk.",
   "description_bn": "কাটা শসা ও টমেটো লেবু, লাইম ও অল্প নারকেলের দুধ দিয়ে মাখানো হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Kiribati"
+  ]
  }
 ]
