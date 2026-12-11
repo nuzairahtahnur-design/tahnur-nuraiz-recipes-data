@@ -19,8 +19,8 @@ No ZIP download, no GitHub source files, no old exports were used.
 
 | File | Contents |
 |---|---|
-| `recipes-by-country/<country-slug>.json` (214 files) | Full unified records, one file per country |
-| `recipes-index.json` | Lightweight index: one row per record (`id, slug, game_id, title_en, title_bn, country, country_slug, category, source, nutrition_estimated, has_nutrition`) |
+| `recipes-by-country/<country-slug>.json` (215 files: 214 country slugs; China is sharded as `china-1.json`/`china-2.json`) | Full unified records, one file per country (China is sharded, see below) |
+| `recipes-index-1.json`, `-2.json`, `-3.json` | Lightweight index, sharded: one row per record (`id, slug, game_id, title_en, title_bn, country, country_slug, category, source, nutrition_estimated, has_nutrition`) — 29,240 rows total |
 | `ingredients.json` | All 2,238 game ingredients with nutrition per 100g, taste, vitamins (tags only) |
 | `drawers.json` | The 17 ingredient drawers |
 | `manifest.json` | Exact machine-readable counts |
@@ -56,3 +56,11 @@ the Bangladesh country file, and lazy-loads any other country file from:
 ```
 https://raw.githubusercontent.com/nuzairahtahnur-design/tahnur-nuraiz-recipes-data/main/recipes-by-country/<country-slug>.json
 ```
+
+## Sharding note (2026-12-10)
+Two files exceed the ~5 MB per-file push limit of the GitHub connector, so
+they are stored as shards and must be concatenated in order to recover the
+original array:
+- `recipes-index.json` → `recipes-index-1.json` + `recipes-index-2.json` + `recipes-index-3.json` (29,240 rows total)
+- `recipes-by-country/china.json` → `recipes-by-country/china-1.json` + `recipes-by-country/china-2.json` (758 records total)
+No records were dropped; shard row counts were verified against the manifest.

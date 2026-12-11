@@ -1,56 +1,142 @@
 {
-  "generated": "2026-12-10",
-  "source": "LIVE https://tahnur-nuraiz.vercel.app only (api/menu, api/recipes, api/recipes-community 202 pages, api/settings, api/fact-cards, live JS chunks of /recipes and /ranna-khela pages). No ZIP, no GitHub files, no old exports.",
-  "blog": {
-    "total": 20173,
-    "unique_slugs": 20173,
-    "with_nutrition": 20171,
-    "missing_nutrition": [
-      "morich-khola",
-      "icelandic-malt-og-appelsin"
-    ]
+ "generated": "2026-12-10",
+ "source": "LIVE https://tahnur-nuraiz.vercel.app only (api/menu, api/recipes, api/recipes-community 202 pages, api/settings, api/fact-cards, live JS chunks of /recipes and /ranna-khela pages). No ZIP, no GitHub files, no old exports.",
+ "blog": {
+  "total": 29240,
+  "unique_slugs": 29240,
+  "with_nutrition": 29239,
+  "missing_nutrition": [
+   "icelandic-malt-og-appelsin"
+  ]
+ },
+ "game": {
+  "total": 29240,
+  "unique_ids": 29240,
+  "countries": 212
+ },
+ "ingredients": {
+  "total": 4416,
+  "original": 2238,
+  "added_from_recipes": 2178,
+  "added_nut_missing": 474,
+  "added_nameBn_missing": 2178,
+  "drawers": [
+   "beans",
+   "chal",
+   "dal",
+   "fol-tok",
+   "herbs",
+   "mach",
+   "mangsho",
+   "mishti",
+   "moshla",
+   "mushroom",
+   "noodles",
+   "nuts",
+   "other",
+   "sauces",
+   "sobji",
+   "tea-coffee",
+   "tel-ghee",
+   "torol"
+  ],
+  "drawer_count": 18,
+  "note": "New ingredients: nameBn left empty (never invented); nut null + flagged when no same-kind sibling had real nutrition. 18th drawer \"other\" added so every new ingredient is browsable."
+ },
+ "union": {
+  "both": 29240,
+  "blog_only": 0,
+  "game_only": 0,
+  "total": 29240
+ },
+ "nutrition": {
+  "derived_for_game_only": 9067,
+  "with_nutrition": 29239,
+  "without_nutrition": 1,
+  "derivation": "game-only nutrition: sum over core+optional ingredients of nut-per-100g x def grams, nutrition_estimated=true. Blog nutrition kept original. Rows without source data are listed in unification.nutrition.without (see why)."
+ },
+ "menu": {
+  "items": 235
+ },
+ "unification": {
+  "date": "2026-12-10",
+  "before": {
+   "blog": 20173,
+   "game": 25974,
+   "both": 16907,
+   "blog_only": 3266,
+   "game_only": 9067,
+   "union": 29240
   },
-  "game": {
-    "total": 25974,
-    "unique_ids": 25974,
-    "countries": 212
+  "after": {
+   "blog": 29240,
+   "game": 29240,
+   "both": 29240,
+   "blog_only": 0,
+   "game_only": 0,
+   "union": 29240
   },
-  "ingredients": {
-    "total": 2238,
-    "drawers": [
-      "beans",
-      "chal",
-      "dal",
-      "fol-tok",
-      "herbs",
-      "mach",
-      "mangsho",
-      "mishti",
-      "moshla",
-      "mushroom",
-      "noodles",
-      "nuts",
-      "sauces",
-      "sobji",
-      "tea-coffee",
-      "tel-ghee",
-      "torol"
-    ],
-    "drawer_count": 17
-  },
-  "union": {
-    "both": 16907,
-    "blog_only": 3266,
-    "game_only": 9067,
-    "total": 29240
+  "game_to_blog": 9067,
+  "blog_to_game": 3266,
+  "game_to_blog_method": "ingredients_en/bn = real ingredient names from game core+optional ids; steps left empty with steps_status=not_written (no steps invented); category=Mixed (cuisine->category mapping rejected: best agreement 21%; title-keyword guessing rejected: 77% correct on 28% coverage); nutrition already derived (est.) for all 9,067; servings 4 (game default).",
+  "blog_to_game_method": "core = first 8 ingredient ids matched from blog ingredients_en against the EXPANDED ingredient list (2,238 original + 2178 added from recipes = 4416); optional = remaining matched ids; unmatched strings kept verbatim in unmatched_ingredients (69 left: only non-food items like bamboo skewers and stopword fragments, never real food); cuisines=[] (category->cuisine mapping rejected: best agreement <25%); nutrition = original blog values, never re-estimated.",
+  "ingredient_match_rate": "99.8%",
+  "ingredient_match": {
+   "matched_strings": 33286,
+   "unmatched_strings": 69,
+   "core_size_distribution": {
+    "2": 4,
+    "3": 4,
+    "4": 11,
+    "5": 41,
+    "6": 112,
+    "7": 169,
+    "8": 2925
+   },
+   "dishes_zero_matched": 0,
+   "dishes_fully_matched": 3200
   },
   "nutrition": {
-    "derived_for_game_only": 9067,
-    "with_nutrition": 29238,
-    "without_nutrition": 2,
-    "derivation": "sum over core+optional ingredients of nut-per-100g x (suggested_g ?? def) grams; nutrition_estimated=true. Iron/B12 tags only on ingredients, no mg/ug invented. No steps invented for game-only dishes."
+   "with_nutrition": 29239,
+   "without_nutrition": 1,
+   "without": [
+    "icelandic-malt-og-appelsin"
+   ],
+   "derived_for_exceptions": [
+    "morich-khola"
+   ],
+   "why": "Derivation rule: only derive when the first (main) ingredient matched WITH real nutrition data. morich-khola derived via river-fish (real fish ingredient) + chilli/garlic/mustard oil, flagged estimated. icelandic-malt-og-appelsin stays blank: its main ingredients (malt drink, orange soda) matched only NEW ingredients whose nutrition is unknown (sibling rule rejected malt-syrup/baking-soda as wrong-kind matches), so no value was guessed."
   },
-  "menu": {
-    "items": 235
-  }
+  "not_invented": [
+   "no recipe steps for the 9,067 game-derived blog entries",
+   "no ingredient ids for unmatched blog ingredients",
+   "no false categories (all game-derived = Mixed)",
+   "no cuisines for blog-derived game entries",
+   "no nutrition values where no source data exists",
+   "no mg/ug amounts for Iron/B12 (tags only)"
+  ]
+ },
+ "steps_generation": {
+  "date": "2026-12-10",
+  "generated": 9067,
+  "method": "Deterministic templates by dish title type, filled only with the dish's real game core+optional ingredients. No times, temperatures or quantities; no ingredient not in the dish (no salt anywhere — salt is in none of the 9,067 dishes). steps_status=generated_from_game; app shows an auto-generated warning. 0 steps were human-written.",
+  "by_type": {
+   "generic": 5347,
+   "bread": 75,
+   "sauce": 64,
+   "stew": 499,
+   "rice": 194,
+   "dessert": 105,
+   "soup": 876,
+   "bake": 474,
+   "salad": 403,
+   "grill": 303,
+   "fry": 176,
+   "porridge": 64,
+   "curry": 351,
+   "drink": 75,
+   "noodle": 61
+  },
+  "not_written_remaining": 0
+ }
 }
