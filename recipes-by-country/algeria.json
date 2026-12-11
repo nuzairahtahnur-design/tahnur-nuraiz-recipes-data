@@ -107,7 +107,11 @@
    "dhonepata"
   ],
   "description": "Algerian Beet Salad — boiled beetroot salad with lemon and olive oil.",
-  "description_bn": "আলজেরিয়ান বিটের সালাদ — লেবু ও অলিভ অয়েল দিয়ে সেদ্ধ বিটের সালাদ।"
+  "description_bn": "আলজেরিয়ান বিটের সালাদ — লেবু ও অলিভ অয়েল দিয়ে সেদ্ধ বিটের সালাদ।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "baghrir-algeria",
@@ -215,7 +219,11 @@
    "rose-water"
   ],
   "description": "Baghrir — Algerian spongy semolina pancakes served with butter.",
-  "description_bn": "বাগরির — মাখন দিয়ে পরিবেশিত আলজেরিয়ান নরম সুজির প্যানকেক।"
+  "description_bn": "বাগরির — মাখন দিয়ে পরিবেশিত আলজেরিয়ান নরম সুজির প্যানকেক।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "aghroum",
@@ -317,10 +325,14 @@
   ],
   "optional": [
    "yeast",
-   "nigella-seeds"
+   "kalojira"
   ],
   "description": "Aghroum — traditional Kabyle flatbread from Algeria.",
-  "description_bn": "আগরুম — আলজেরিয়ার কাবাইল অঞ্চলের ঐতিহ্যবাহী রুটি।"
+  "description_bn": "আগরুম — আলজেরিয়ার কাবাইল অঞ্চলের ঐতিহ্যবাহী রুটি।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "matlouh",
@@ -425,7 +437,11 @@
    "sesame-seeds"
   ],
   "description": "Matlouh — soft Algerian semolina flatbread baked on a griddle.",
-  "description_bn": "মাতলুহ — তাওয়ায় সেঁকা নরম আলজেরিয়ান সুজির রুটি।"
+  "description_bn": "মাতলুহ — তাওয়ায় সেঁকা নরম আলজেরিয়ান সুজির রুটি।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "brik-aux-oeufs",
@@ -535,7 +551,11 @@
    "parsley"
   ],
   "description": "Brik aux Oeufs — crisp Algerian pastry filled with egg and tuna.",
-  "description_bn": "ব্রিক ও জ়োফ — ডিম ও টুনা ভরা কুড়মুড়ে আলজেরিয়ান পেস্ট্রি।"
+  "description_bn": "ব্রিক ও জ়োফ — ডিম ও টুনা ভরা কুড়মুড়ে আলজেরিয়ান পেস্ট্রি।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tajine-de-poulet-aux-olives",
@@ -648,7 +668,11 @@
    "dhonepata"
   ],
   "description": "Tajine de Poulet aux Olives — Algerian chicken tajine with green olives and lemon.",
-  "description_bn": "তাজিন দে পুলে ও অলিভ — সবুজ অলিভ ও লেবু দিয়ে আলজেরিয়ান মুরগির তাজিন।"
+  "description_bn": "তাজিন দে পুলে ও অলিভ — সবুজ অলিভ ও লেবু দিয়ে আলজেরিয়ান মুরগির তাজিন।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tajine-de-poisson",
@@ -761,7 +785,11 @@
    "chilli-powder"
   ],
   "description": "Tajine de Poisson — Algerian fish tajine in tomato sauce with peppers.",
-  "description_bn": "তাজিন দে পোয়াসোঁ — টমেটোর ঝোলে ক্যাপসিকাম দিয়ে আলজেরিয়ান মাছের তাজিন।"
+  "description_bn": "তাজিন দে পোয়াসোঁ — টমেটোর ঝোলে ক্যাপসিকাম দিয়ে আলজেরিয়ান মাছের তাজিন।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tajine-de-legumes",
@@ -874,7 +902,11 @@
    "lemon"
   ],
   "description": "Tajine de Légumes — Algerian vegetable tajine with chickpeas and olive oil.",
-  "description_bn": "তাজিন দে লেগ্যুম — ছোলা ও অলিভ অয়েল দিয়ে আলজেরিয়ান সবজির তাজিন।"
+  "description_bn": "তাজিন দে লেগ্যুম — ছোলা ও অলিভ অয়েল দিয়ে আলজেরিয়ান সবজির তাজিন।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chorba-au-poulet",
@@ -987,7 +1019,11 @@
    "lemon"
   ],
   "description": "Chorba au Poulet — Algerian chicken soup with tomato, vermicelli and onion.",
-  "description_bn": "শোরবা ও পুলে — টমেটো, ভার্মিসেলি ও পেঁয়াজ দিয়ে আলজেরিয়ান মুরগির স্যুপ।"
+  "description_bn": "শোরবা ও পুলে — টমেটো, ভার্মিসেলি ও পেঁয়াজ দিয়ে আলজেরিয়ান মুরগির স্যুপ।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "couscous-aux-raisins",
@@ -1102,7 +1138,11 @@
    "dhonepata"
   ],
   "description": "Couscous aux Raisins — Algerian couscous with raisins, chickpeas and vegetables.",
-  "description_bn": "কুসকুস ও রেজ়াঁ — কিশমিশ, ছোলা ও সবজি দিয়ে আলজেরিয়ান কুসকুস।"
+  "description_bn": "কুসকুস ও রেজ়াঁ — কিশমিশ, ছোলা ও সবজি দিয়ে আলজেরিয়ান কুসকুস।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "algerian-grilled-sardines",
@@ -1216,7 +1256,11 @@
    "vinegar"
   ],
   "description": "Algerian Grilled Sardines — Algerian fresh sardines grilled with lemon, garlic and cumin.",
-  "description_bn": "আলজেরীয় ঝলসানো সার্ডিন — লেবু, রসুন ও জিরা দিয়ে তৈরি আলজেরীয় ঝলসানো তাজা সার্ডিন।"
+  "description_bn": "আলজেরীয় ঝলসানো সার্ডিন — লেবু, রসুন ও জিরা দিয়ে তৈরি আলজেরীয় ঝলসানো তাজা সার্ডিন।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "algerian-spinach-chickpeas",
@@ -1334,7 +1378,11 @@
    "capsicum"
   ],
   "description": "Algerian Spinach with Chickpeas — Algerian spinach simmered with chickpeas, tomato and cumin.",
-  "description_bn": "আলজেরীয় পালং শাক ও ছোলা — টমেটো ও জিরা দিয়ে রান্না করা আলজেরীয় পালং শাক ও ছোলা।"
+  "description_bn": "আলজেরীয় পালং শাক ও ছোলা — টমেটো ও জিরা দিয়ে রান্না করা আলজেরীয় পালং শাক ও ছোলা।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "algerian-fava-salad",
@@ -1450,7 +1498,11 @@
    "capsicum"
   ],
   "description": "Algerian Fava Bean Salad — Algerian fava beans dressed with garlic, lemon, cumin and olive oil.",
-  "description_bn": "আলজেরীয় শিমের সালাদ — রসুন, লেবু, জিরা ও জলপাই তেল দিয়ে তৈরি আলজেরীয় শিমের সালাদ।"
+  "description_bn": "আলজেরীয় শিমের সালাদ — রসুন, লেবু, জিরা ও জলপাই তেল দিয়ে তৈরি আলজেরীয় শিমের সালাদ।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "algerian-chicken-tagine",
@@ -1568,7 +1620,11 @@
    "dhonepata"
   ],
   "description": "Algerian Chicken Tagine — Algerian slow-cooked chicken tagine with ginger, saffron and lemon.",
-  "description_bn": "আলজেরীয় মুরগির তাজিন — আদা, জাফরান ও লেবু দিয়ে ধীরে রান্না করা আলজেরীয় মুরগির তাজিন।"
+  "description_bn": "আলজেরীয় মুরগির তাজিন — আদা, জাফরান ও লেবু দিয়ে ধীরে রান্না করা আলজেরীয় মুরগির তাজিন।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "algeria-algerian-carrot-salad",
@@ -1685,10 +1741,12 @@
    "capsicum",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Algerian Carrot Salad is a Salad & Sides dish from Algeria.",
+  "description_bn": "আলজেরীয় গাজরের সালাদ রেসিপি — Algeria এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Algeria"
+  ],
   "unified_from": "blog"
  },
  {
@@ -1805,7 +1863,11 @@
    "dim"
   ],
   "description": "Algerian Potato Salad — Algerian simple potato salad with onion, oil and vinegar.",
-  "description_bn": "আলজেরীয় আলুর সালাদ — পেঁয়াজ, তেল ও ভিনেগার দিয়ে তৈরি আলজেরীয় আলুর সালাদ।"
+  "description_bn": "আলজেরীয় আলুর সালাদ — পেঁয়াজ, তেল ও ভিনেগার দিয়ে তৈরি আলজেরীয় আলুর সালাদ।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "algerian-eggplant-salad",
@@ -1919,7 +1981,11 @@
    "lemon"
   ],
   "description": "Algerian Eggplant Salad — Algerian grilled eggplant salad with tomato, onion and garlic.",
-  "description_bn": "আলজেরীয় বেগুনের সালাদ — টমেটো, পেঁয়াজ ও রসুন দিয়ে তৈরি আলজেরীয় ঝলসানো বেগুনের সালাদ।"
+  "description_bn": "আলজেরীয় বেগুনের সালাদ — টমেটো, পেঁয়াজ ও রসুন দিয়ে তৈরি আলজেরীয় ঝলসানো বেগুনের সালাদ।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "algerian-walnut-cake",
@@ -2033,7 +2099,11 @@
    "icing-sugar"
   ],
   "description": "Algerian Walnut Cake — Algerian rich baked cake studded with walnuts.",
-  "description_bn": "আলজেরীয় আখরোটের কেক — আখরোট দিয়ে তৈরি আলজেরীয় সমৃদ্ধ কেক।"
+  "description_bn": "আলজেরীয় আখরোটের কেক — আখরোট দিয়ে তৈরি আলজেরীয় সমৃদ্ধ কেক।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "algerian-grilled-chicken",
@@ -2147,7 +2217,11 @@
    "dhonepata"
   ],
   "description": "Algerian Grilled Chicken — Algerian chicken grilled with garlic, lemon, cumin and paprika.",
-  "description_bn": "আলজেরীয় ঝলসানো মুরগি — রসুন, লেবু, জিরা ও পাপরিকা দিয়ে তৈরি আলজেরীয় ঝলসানো মুরগি।"
+  "description_bn": "আলজেরীয় ঝলসানো মুরগি — রসুন, লেবু, জিরা ও পাপরিকা দিয়ে তৈরি আলজেরীয় ঝলসানো মুরগি।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "algerian-vegetable-soup",
@@ -2265,7 +2339,11 @@
    "capsicum"
   ],
   "description": "Algerian Vegetable Soup — Algerian light soup of garden vegetables with tomato and celery.",
-  "description_bn": "আলজেরীয় সবজির স্যুপ — টমেটো ও সেলারি দিয়ে তৈরি আলজেরীয় হালকা সবজির স্যুপ।"
+  "description_bn": "আলজেরীয় সবজির স্যুপ — টমেটো ও সেলারি দিয়ে তৈরি আলজেরীয় হালকা সবজির স্যুপ।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tajine-amandes-dz",
@@ -2381,7 +2459,11 @@
    "dhonepata"
   ],
   "description": "Tajine de Poulet aux Amandes — Algerian chicken tajine with almonds, saffron and cardamom.",
-  "description_bn": "তাজিন দ্য পুলে ও আমঁদ — বাদাম, জাফরান ও এলাচ দিয়ে রান্না করা আলজেরীয় মুরগির তাজিন।"
+  "description_bn": "তাজিন দ্য পুলে ও আমঁদ — বাদাম, জাফরান ও এলাচ দিয়ে রান্না করা আলজেরীয় মুরগির তাজিন।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chorba-vermicelle-dz",
@@ -2497,7 +2579,11 @@
    "lemon"
   ],
   "description": "Chorba Vermicelle — Algerian vermicelli soup with chicken, tomato and turmeric.",
-  "description_bn": "চোরবা ভারমিসেল — মুরগি, টমেটো ও হলুদ দিয়ে রান্না করা আলজেরীয় সেমাইয়ের স্যুপ।"
+  "description_bn": "চোরবা ভারমিসেল — মুরগি, টমেটো ও হলুদ দিয়ে রান্না করা আলজেরীয় সেমাইয়ের স্যুপ।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tajine-sardines-dz",
@@ -2615,7 +2701,11 @@
    "olives"
   ],
   "description": "Tajine de Sardines — Algerian sardines baked in tomato, pepper and lemon.",
-  "description_bn": "তাজিন দ্য সারদিন — টমেটো, ক্যাপসিকাম ও লেবু দিয়ে বেক করা আলজেরীয় সার্ডিন।"
+  "description_bn": "তাজিন দ্য সারদিন — টমেটো, ক্যাপসিকাম ও লেবু দিয়ে বেক করা আলজেরীয় সার্ডিন।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "salade-pois-chiches-dz",
@@ -2725,7 +2815,11 @@
    "harissa-paste"
   ],
   "description": "Salade de Pois Chiches — Algerian chickpea salad with tomato, pepper and lemon.",
-  "description_bn": "সালাদ দ্য পোয়া শিশ — টমেটো, ক্যাপসিকাম ও লেবু দিয়ে তৈরি আলজেরীয় ছোলার সালাদ।"
+  "description_bn": "সালাদ দ্য পোয়া শিশ — টমেটো, ক্যাপসিকাম ও লেবু দিয়ে তৈরি আলজেরীয় ছোলার সালাদ।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mloukhia-dz",
@@ -2841,7 +2935,11 @@
    "harissa-paste"
   ],
   "description": "Mloukhia — Algerian molokhia leaf stew with lamb, tomato and lemon.",
-  "description_bn": "মলুখিয়া — ভেড়ার মাংস, টমেটো ও লেবু দিয়ে রান্না করা আলজেরীয় মলুখিয়া পাতার ঝোল।"
+  "description_bn": "মলুখিয়া — ভেড়ার মাংস, টমেটো ও লেবু দিয়ে রান্না করা আলজেরীয় মলুখিয়া পাতার ঝোল।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "couscous-poisson-dz",
@@ -2955,7 +3053,11 @@
    "harissa-paste"
   ],
   "description": "Couscous au Poisson — Algerian coastal couscous with sea bream, tomato and carrot.",
-  "description_bn": "কুসকুস ও পোয়াসঁ — সামুদ্রিক মাছ, টমেটো ও গাজর দিয়ে তৈরি আলজেরীয় উপকূলীয় কুসকুস।"
+  "description_bn": "কুসকুস ও পোয়াসঁ — সামুদ্রিক মাছ, টমেটো ও গাজর দিয়ে তৈরি আলজেরীয় উপকূলীয় কুসকুস।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "couscous-legumes-dz",
@@ -3073,7 +3175,11 @@
    "harissa-paste"
   ],
   "description": "Couscous aux Légumes — Algerian couscous with carrots, potato, pumpkin and chickpeas.",
-  "description_bn": "কুসকুস ও লেগ্যুম — গাজর, আলু, কুমড়া ও ছোলা দিয়ে তৈরি আলজেরীয় কুসকুস।"
+  "description_bn": "কুসকুস ও লেগ্যুম — গাজর, আলু, কুমড়া ও ছোলা দিয়ে তৈরি আলজেরীয় কুসকুস।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "harira-dz",
@@ -3189,7 +3295,11 @@
    "harissa-paste"
   ],
   "description": "Harira — Algerian chickpea and lentil soup with tomato, onion and coriander.",
-  "description_bn": "হারিরা — টমেটো, পেঁয়াজ ও ধনেপাতা দিয়ে রান্না করা আলজেরীয় ছোলা ও মসুর ডালের স্যুপ।"
+  "description_bn": "হারিরা — টমেটো, পেঁয়াজ ও ধনেপাতা দিয়ে রান্না করা আলজেরীয় ছোলা ও মসুর ডালের স্যুপ।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chorba-mkatfa-dz",
@@ -3305,7 +3415,11 @@
    "lemon"
   ],
   "description": "Chorba Mkatfa — Algerian lamb soup with small pasta, tomato and turmeric.",
-  "description_bn": "চোরবা মকাতফা — ছোট পাস্তা, টমেটো ও হলুদ দিয়ে রান্না করা আলজেরীয় ভেড়ার মাংসের স্যুপ।"
+  "description_bn": "চোরবা মকাতফা — ছোট পাস্তা, টমেটো ও হলুদ দিয়ে রান্না করা আলজেরীয় ভেড়ার মাংসের স্যুপ।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tajine-kefta-dz",
@@ -3424,7 +3538,11 @@
    "lemon"
   ],
   "description": "Tajine Kefta — Algerian meatballs simmered in spiced tomato sauce with egg.",
-  "description_bn": "তাজিন কেফতা — মশলাদার টমেটো সসে ডিমসহ রান্না করা আলজেরীয় মাংসের বল।"
+  "description_bn": "তাজিন কেফতা — মশলাদার টমেটো সসে ডিমসহ রান্না করা আলজেরীয় মাংসের বল।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chtitha-lhem-dz",
@@ -3542,7 +3660,11 @@
    "harissa-paste"
   ],
   "description": "Chtitha Lhem — lamb stewed in a rich garlic, tomato and cumin sauce with chickpeas, one of the classic chtitha stews of Algerian home cooking.",
-  "description_bn": "ছতিথা লহেম — রসুন, টমেটো ও জিরার ঘন সসে ছোলা দিয়ে রান্না করা ভেড়ার মাংস, আলজেরীয় ঘরোয়া রান্নার ক্লাসিক ছতিথা ঝোলের একটি।"
+  "description_bn": "ছতিথা লহেম — রসুন, টমেটো ও জিরার ঘন সসে ছোলা দিয়ে রান্না করা ভেড়ার মাংস, আলজেরীয় ঘরোয়া রান্নার ক্লাসিক ছতিথা ঝোলের একটি।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "brik-algeria",
@@ -3657,7 +3779,11 @@
    "harissa-paste"
   ],
   "description": "Brik — a crisp filo parcel of tuna, egg, parsley and onion, fried until golden and eaten hot with lemon; Algeria's Ramadan favourite.",
-  "description_bn": "ব্রিক — টুনা, ডিম, ধনেপাতা ও পেঁয়াজের মুচমুচে ফিলো পেস্ট্রির পুর, সোনালি করে ভেজে লেবু দিয়ে গরম গরম খাওয়া হয়; আলজেরিয়ার রমজানের প্রিয় খাবার।"
+  "description_bn": "ব্রিক — টুনা, ডিম, ধনেপাতা ও পেঁয়াজের মুচমুচে ফিলো পেস্ট্রির পুর, সোনালি করে ভেজে লেবু দিয়ে গরম গরম খাওয়া হয়; আলজেরিয়ার রমজানের প্রিয় খাবার।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tajine-el-khodra-dz",
@@ -3778,7 +3904,11 @@
    "lemon"
   ],
   "description": "Tajine el Khodra — lamb simmered with carrots, zucchini, potatoes and peas in a light herb sauce, the vegetable tajine of Algerian home cooking.",
-  "description_bn": "তাজিন এল খোদরা — গাজর, জুকিনি, আলু ও মটরশুঁটির সঙ্গে হালকা ভেষজ ঝোলে রান্না করা ভেড়ার মাংস, আলজেরীয় ঘরোয়া রান্নার সবজির তাজিন।"
+  "description_bn": "তাজিন এল খোদরা — গাজর, জুকিনি, আলু ও মটরশুঁটির সঙ্গে হালকা ভেষজ ঝোলে রান্না করা ভেড়ার মাংস, আলজেরীয় ঘরোয়া রান্নার সবজির তাজিন।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tajine-el-jbane-dz",
@@ -3893,7 +4023,11 @@
    "jira"
   ],
   "description": "Tajine el Jbane — a baked Algerian cheese tajine of eggs, chicken and melting cheese with parsley and garlic, sliced and served warm.",
-  "description_bn": "তাজিন এল জবান — ডিম, মুরগি ও গলানো পনির, ধনেপাতা ও রসুন দিয়ে সেঁকা আলজেরীয় পনিরের তাজিন, গরম গরম কেটে পরিবেশন করা হয়।"
+  "description_bn": "তাজিন এল জবান — ডিম, মুরগি ও গলানো পনির, ধনেপাতা ও রসুন দিয়ে সেঁকা আলজেরীয় পনিরের তাজিন, গরম গরম কেটে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bouzelouf-dz",
@@ -4014,7 +4148,11 @@
    "kacha-morich"
   ],
   "description": "Bouzelouf — sheep's head slow-cooked with chickpeas, garlic, cumin and paprika until the meat falls from the bone; a hearty Algerian feast dish.",
-  "description_bn": "বুজেলুফ — ভেড়ার মাথা ছোলা, রসুন, জিরা ও পাপরিকার সঙ্গে ধীরে রান্না করা হয়, যতক্ষণ না মাংস হাড় থেকে খুলে আসে; আলজেরিয়ার ভরপুর উৎসবের খাবার।"
+  "description_bn": "বুজেলুফ — ভেড়ার মাথা ছোলা, রসুন, জিরা ও পাপরিকার সঙ্গে ধীরে রান্না করা হয়, যতক্ষণ না মাংস হাড় থেকে খুলে আসে; আলজেরিয়ার ভরপুর উৎসবের খাবার।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "osbane-dz",
@@ -4132,7 +4270,11 @@
    "harissa-paste"
   ],
   "description": "Osbane — lamb tripe stuffed with rice, chickpeas and herbs, sewn shut and simmered in a spiced sauce; a festive Algerian dish that uses the whole animal.",
-  "description_bn": "ওসবান — ভাত, ছোলা ও ভেষজ দিয়ে ভরা ভেড়ার ভুঁড়ি, সেলাই করে মসলাদার ঝোলে সেদ্ধ করা হয়; পুরো পশু ব্যবহারের আলজেরীয় উৎসবের খাবার।"
+  "description_bn": "ওসবান — ভাত, ছোলা ও ভেষজ দিয়ে ভরা ভেড়ার ভুঁড়ি, সেলাই করে মসলাদার ঝোলে সেদ্ধ করা হয়; পুরো পশু ব্যবহারের আলজেরীয় উৎসবের খাবার।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samsa-dz",
@@ -4250,7 +4392,11 @@
    "orange-zest"
   ],
   "description": "Samsa — crisp golden triangles of thin pastry filled with sweet almond paste scented with cinnamon, a classic Algerian sweet for Eid and weddings.",
-  "description_bn": "সামসা — দারুচিনির সুগন্ধে ভরা মিষ্টি বাদামের পুর দেওয়া পাতলা পেস্ট্রির সোনালি মুচমুচে ত্রিভুজ, ঈদ ও বিয়ের আলজেরীয় ক্লাসিক মিষ্টি।"
+  "description_bn": "সামসা — দারুচিনির সুগন্ধে ভরা মিষ্টি বাদামের পুর দেওয়া পাতলা পেস্ট্রির সোনালি মুচমুচে ত্রিভুজ, ঈদ ও বিয়ের আলজেরীয় ক্লাসিক মিষ্টি।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mouskoutchou-dz",
@@ -4362,7 +4508,11 @@
    "almond"
   ],
   "description": "Mouskoutchou — Algeria's light orange sponge cake, scented with orange zest and baked tall in a fluted mould, served with tea.",
-  "description_bn": "মুসকুচু — আলজেরিয়ার হালকা কমলার স্পঞ্জ কেক, কমলার খোসার সুগন্ধে ভরা ও ঢেউ-খেলানো ছাঁচে উঁচু করে সেঁকা হয়, চায়ের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "মুসকুচু — আলজেরিয়ার হালকা কমলার স্পঞ্জ কেক, কমলার খোসার সুগন্ধে ভরা ও ঢেউ-খেলানো ছাঁচে উঁচু করে সেঁকা হয়, চায়ের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "maaqouda-dz",
@@ -4474,7 +4624,11 @@
    "kacha-morich"
   ],
   "description": "Maaqouda — golden potato fritters bound with egg, garlic, parsley and cumin, crisp outside and soft inside; a Ramadan favourite and street snack across Algeria.",
-  "description_bn": "মাকুদা — ডিম, রসুন, ধনেপাতা ও জিরা দিয়ে মাখা আলুর বড়া, বাইরে মুচমুচে ও ভেতরে নরম; রমজানের প্রিয় খাবার ও আলজেরিয়া জুড়ে রাস্তার নাশতা।"
+  "description_bn": "মাকুদা — ডিম, রসুন, ধনেপাতা ও জিরা দিয়ে মাখা আলুর বড়া, বাইরে মুচমুচে ও ভেতরে নরম; রমজানের প্রিয় খাবার ও আলজেরিয়া জুড়ে রাস্তার নাশতা।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chakchouka-algeria",
@@ -4587,7 +4741,11 @@
    "kacha-morich"
   ],
   "description": "Chakchouka — peppers and tomatoes stewed soft in oil, with eggs poached right in the sauce, scooped up with bread; Algeria's beloved breakfast and supper dish.",
-  "description_bn": "চাকচুকা — তেলে নরম করে রান্না করা মরিচ ও টমেটোর সসে ডিম পোচ করা হয়, রুটি দিয়ে তুলে খাওয়া হয়; আলজেরিয়ার প্রিয় নাশতা ও রাতের খাবার।"
+  "description_bn": "চাকচুকা — তেলে নরম করে রান্না করা মরিচ ও টমেটোর সসে ডিম পোচ করা হয়, রুটি দিয়ে তুলে খাওয়া হয়; আলজেরিয়ার প্রিয় নাশতা ও রাতের খাবার।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rfiss-dz",
@@ -4646,7 +4804,7 @@
    "ভেজা মিশ্রণ শুকনো মিশ্রণে ঢেলে স্প্যাটুলা দিয়ে আলতো করে মেশান৤ শুকনো ময়দা আর দেখা না গেলেই থামুন; বেশি মেশালে শক্ত হয়ে যাবে৤",
    "শেষে খেজুর ও সুজির মিষ্টি ও বাদাম বা ফল মেশান, যাতে সমানভাবে ছড়িয়ে থাকে আর তলায় জমে না যায়৤",
    "মিশ্রণ টিনে ঢেলে উপরটা সমান করুন৤ টিন একবার টেবিলে ঠুকে বড় বাতাসের বুদবুদ বের করে দিন৤",
-   "মাঝের তাকে 30 minutes বেক করুন৤ প্রথম ১৫ মিনিট ওভেনের দরজা খুলবেন না, নইলে বসে যেতে পারে৤",
+   "মাঝের তাকে 30 মিনিট বেক করুন৤ প্রথম ১৫ মিনিট ওভেনের দরজা খুলবেন না, নইলে বসে যেতে পারে৤",
    "তৈরি হয়েছে যখন উপরটা সোনালি হবে, কিনারা টিন থেকে সরে আসবে, আর মাঝখানে কাঠি ঢুকিয়ে বের করলে পরিষ্কার আসবে৤",
    "ওভেনের গ্লাভস পরে বের করে টিনে ১০ মিনিট ঠান্ডা করুন, তারপর র‍্যাকে তুলে পুরো ঠান্ডা হতে দিন৤",
    "গরম থাকতে কাটা একটি সাধারণ ভুল, এতে ভেঙে যায়৤ কাটার আগে হালকা গরম হওয়া পর্যন্ত অপেক্ষা করুন৤",
@@ -4696,7 +4854,11 @@
    "modhu"
   ],
   "description": "Rfiss — crumbled semolina cake with dates, butter and cinnamon, a sweet Algerian celebration dish.",
-  "description_bn": "রফিস — খেজুর, মাখন ও দারুচিনি দিয়ে গুঁড়ো করা সুজির কেক, আলজেরিয়ার উৎসবের মিষ্টি খাবার।"
+  "description_bn": "রফিস — খেজুর, মাখন ও দারুচিনি দিয়ে গুঁড়ো করা সুজির কেক, আলজেরিয়ার উৎসবের মিষ্টি খাবার।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "baklawa-dz",
@@ -4757,7 +4919,7 @@
    "ভেজা মিশ্রণ শুকনো মিশ্রণে ঢেলে স্প্যাটুলা দিয়ে আলতো করে মেশান৤ শুকনো ময়দা আর দেখা না গেলেই থামুন; বেশি মেশালে শক্ত হয়ে যাবে৤",
    "শেষে বাদামের বাকলাওয়া ও বাদাম বা ফল মেশান, যাতে সমানভাবে ছড়িয়ে থাকে আর তলায় জমে না যায়৤",
    "মিশ্রণ টিনে ঢেলে উপরটা সমান করুন৤ টিন একবার টেবিলে ঠুকে বড় বাতাসের বুদবুদ বের করে দিন৤",
-   "মাঝের তাকে 40 minutes বেক করুন৤ প্রথম ১৫ মিনিট ওভেনের দরজা খুলবেন না, নইলে বসে যেতে পারে৤",
+   "মাঝের তাকে 40 মিনিট বেক করুন৤ প্রথম ১৫ মিনিট ওভেনের দরজা খুলবেন না, নইলে বসে যেতে পারে৤",
    "তৈরি হয়েছে যখন উপরটা সোনালি হবে, কিনারা টিন থেকে সরে আসবে, আর মাঝখানে কাঠি ঢুকিয়ে বের করলে পরিষ্কার আসবে৤",
    "ওভেনের গ্লাভস পরে বের করে টিনে ১০ মিনিট ঠান্ডা করুন, তারপর র‍্যাকে তুলে পুরো ঠান্ডা হতে দিন৤",
    "গরম থাকতে কাটা একটি সাধারণ ভুল, এতে ভেঙে যায়৤ কাটার আগে হালকা গরম হওয়া পর্যন্ত অপেক্ষা করুন৤",
@@ -4807,7 +4969,11 @@
    "daruchini"
   ],
   "description": "Baklawa — crisp layers of pastry filled with almond and walnut, soaked in sweet rose-water syrup.",
-  "description_bn": "বাকলাওয়া — বাদাম ও আখরোট ভরা মুচমুচে পেস্ট্রির স্তর, গোলাপজলের মিষ্টি সিরায় ভেজানো।"
+  "description_bn": "বাকলাওয়া — বাদাম ও আখরোট ভরা মুচমুচে পেস্ট্রির স্তর, গোলাপজলের মিষ্টি সিরায় ভেজানো।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kefta-dz",
@@ -4869,7 +5035,7 @@
    "চওড়া কড়াইয়ে তেল ঢেলে মাঝারি-বেশি আঁচে ৩ মিনিট গরম করুন৤ একটু গুঁড়ো ফেলে দেখুন: সঙ্গে সঙ্গে ছ্যাঁক করে উঠতে হবে৤",
    "গরুর মাংসের কোফতা নিজের শরীর থেকে দূরে সরিয়ে একটা একটা করে আস্তে তেলে দিন৤ গরম তেলে উপর থেকে খাবার ফেলবেন না৤",
    "অল্প অল্প করে ভাজুন, কড়াই কখনো ভরে ফেলবেন না৤ বেশি দিলে তেল ঠান্ডা হয়ে যায় আর সবকিছু নরম হয়ে যায়, মচমচে হয় না৤",
-   "মোট 25 minutes ভাজুন, মাঝে একবার উল্টে, যতক্ষণ না বাইরে সোনালি ও মচমচে হয়৤",
+   "মোট 25 মিনিট ভাজুন, মাঝে একবার উল্টে, যতক্ষণ না বাইরে সোনালি ও মচমচে হয়৤",
    "ভেতরটা পুরো সেদ্ধ হওয়া চাই: মাছ কাঁটায় খুলে আসবে, মাংসে কাঁচা গোলাপি অংশ থাকবে না, আর উপরের আবরণের গন্ধ বাদামি হবে, পোড়া নয়৤",
    "ছিদ্রযুক্ত চামচ দিয়ে তুলে কাগজের উপর ২ মিনিট রেখে তেল ঝরান৤ এতে মচমচে থাকবে, তেলতেলে হবে না৤",
    "তেলে ধোঁয়া উঠতে শুরু করলে সঙ্গে সঙ্গে আঁচ কমান৤ ধোঁয়া ওঠা তেল খাবার পুড়িয়ে দেয় আর আগুন ধরতে পারে, তাই কড়াই ফেলে কোথাও যাবেন না৤",
@@ -4920,7 +5086,11 @@
    "paprika"
   ],
   "description": "Kefta — spiced beef meatballs simmered in a rich tomato sauce, served with bread or rice.",
-  "description_bn": "কেফতা — মসলাদার গরুর মাংসের বল টমেটোর ঘন সসে রান্না করা, রুটি বা ভাতের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "কেফতা — মসলাদার গরুর মাংসের বল টমেটোর ঘন সসে রান্না করা, রুটি বা ভাতের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "crevettes-pil-pil-dz",
@@ -4980,7 +5150,7 @@
    "চওড়া কড়াইয়ে তেল ঢেলে মাঝারি-বেশি আঁচে ৩ মিনিট গরম করুন৤ একটু গুঁড়ো ফেলে দেখুন: সঙ্গে সঙ্গে ছ্যাঁক করে উঠতে হবে৤",
    "রসুনে ভাজা চিংড়ি নিজের শরীর থেকে দূরে সরিয়ে একটা একটা করে আস্তে তেলে দিন৤ গরম তেলে উপর থেকে খাবার ফেলবেন না৤",
    "অল্প অল্প করে ভাজুন, কড়াই কখনো ভরে ফেলবেন না৤ বেশি দিলে তেল ঠান্ডা হয়ে যায় আর সবকিছু নরম হয়ে যায়, মচমচে হয় না৤",
-   "মোট 10 minutes ভাজুন, মাঝে একবার উল্টে, যতক্ষণ না বাইরে সোনালি ও মচমচে হয়৤",
+   "মোট 10 মিনিট ভাজুন, মাঝে একবার উল্টে, যতক্ষণ না বাইরে সোনালি ও মচমচে হয়৤",
    "ভেতরটা পুরো সেদ্ধ হওয়া চাই: মাছ কাঁটায় খুলে আসবে, মাংসে কাঁচা গোলাপি অংশ থাকবে না, আর উপরের আবরণের গন্ধ বাদামি হবে, পোড়া নয়৤",
    "ছিদ্রযুক্ত চামচ দিয়ে তুলে কাগজের উপর ২ মিনিট রেখে তেল ঝরান৤ এতে মচমচে থাকবে, তেলতেলে হবে না৤",
    "তেলে ধোঁয়া উঠতে শুরু করলে সঙ্গে সঙ্গে আঁচ কমান৤ ধোঁয়া ওঠা তেল খাবার পুড়িয়ে দেয় আর আগুন ধরতে পারে, তাই কড়াই ফেলে কোথাও যাবেন না৤",
@@ -5031,7 +5201,11 @@
    "black-pepper"
   ],
   "description": "Crevettes pil pil — prawns sizzled in garlic, paprika and chilli oil, finished with lemon and parsley.",
-  "description_bn": "ক্রেভেত পিল পিল — রসুন, পাপরিকা ও মরিচের তেলে চিংড়ি ভাজা, শেষে লেবু ও পার্সলে দেওয়া হয়।"
+  "description_bn": "ক্রেভেত পিল পিল — রসুন, পাপরিকা ও মরিচের তেলে চিংড়ি ভাজা, শেষে লেবু ও পার্সলে দেওয়া হয়।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sardines-farcies-dz",
@@ -5091,7 +5265,7 @@
    "চওড়া কড়াইয়ে তেল ঢেলে মাঝারি-বেশি আঁচে ৩ মিনিট গরম করুন৤ একটু গুঁড়ো ফেলে দেখুন: সঙ্গে সঙ্গে ছ্যাঁক করে উঠতে হবে৤",
    "পুর ভরা সার্ডিন মাছ নিজের শরীর থেকে দূরে সরিয়ে একটা একটা করে আস্তে তেলে দিন৤ গরম তেলে উপর থেকে খাবার ফেলবেন না৤",
    "অল্প অল্প করে ভাজুন, কড়াই কখনো ভরে ফেলবেন না৤ বেশি দিলে তেল ঠান্ডা হয়ে যায় আর সবকিছু নরম হয়ে যায়, মচমচে হয় না৤",
-   "মোট 15 minutes ভাজুন, মাঝে একবার উল্টে, যতক্ষণ না বাইরে সোনালি ও মচমচে হয়৤",
+   "মোট 15 মিনিট ভাজুন, মাঝে একবার উল্টে, যতক্ষণ না বাইরে সোনালি ও মচমচে হয়৤",
    "ভেতরটা পুরো সেদ্ধ হওয়া চাই: মাছ কাঁটায় খুলে আসবে, মাংসে কাঁচা গোলাপি অংশ থাকবে না, আর উপরের আবরণের গন্ধ বাদামি হবে, পোড়া নয়৤",
    "ছিদ্রযুক্ত চামচ দিয়ে তুলে কাগজের উপর ২ মিনিট রেখে তেল ঝরান৤ এতে মচমচে থাকবে, তেলতেলে হবে না৤",
    "তেলে ধোঁয়া উঠতে শুরু করলে সঙ্গে সঙ্গে আঁচ কমান৤ ধোঁয়া ওঠা তেল খাবার পুড়িয়ে দেয় আর আগুন ধরতে পারে, তাই কড়াই ফেলে কোথাও যাবেন না৤",
@@ -5142,7 +5316,11 @@
    "kacha-morich"
   ],
   "description": "Sardines farcies — sardines stuffed with garlic, coriander and cumin, fried golden and served with lemon.",
-  "description_bn": "সারদিন ফারসি — রসুন, ধনেপাতা ও জিরা ভরে সারদিন মাছ সোনালি করে ভাজা, লেবুর সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "সারদিন ফারসি — রসুন, ধনেপাতা ও জিরা ভরে সারদিন মাছ সোনালি করে ভাজা, লেবুর সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mchewek-dz",
@@ -5203,7 +5381,7 @@
    "ভেজা মিশ্রণ শুকনো মিশ্রণে ঢেলে স্প্যাটুলা দিয়ে আলতো করে মেশান৤ শুকনো ময়দা আর দেখা না গেলেই থামুন; বেশি মেশালে শক্ত হয়ে যাবে৤",
    "শেষে কাঠবাদামের কুকিজ ও বাদাম বা ফল মেশান, যাতে সমানভাবে ছড়িয়ে থাকে আর তলায় জমে না যায়৤",
    "মিশ্রণ টিনে ঢেলে উপরটা সমান করুন৤ টিন একবার টেবিলে ঠুকে বড় বাতাসের বুদবুদ বের করে দিন৤",
-   "মাঝের তাকে 20 minutes বেক করুন৤ প্রথম ১৫ মিনিট ওভেনের দরজা খুলবেন না, নইলে বসে যেতে পারে৤",
+   "মাঝের তাকে 20 মিনিট বেক করুন৤ প্রথম ১৫ মিনিট ওভেনের দরজা খুলবেন না, নইলে বসে যেতে পারে৤",
    "তৈরি হয়েছে যখন উপরটা সোনালি হবে, কিনারা টিন থেকে সরে আসবে, আর মাঝখানে কাঠি ঢুকিয়ে বের করলে পরিষ্কার আসবে৤",
    "ওভেনের গ্লাভস পরে বের করে টিনে ১০ মিনিট ঠান্ডা করুন, তারপর র‍্যাকে তুলে পুরো ঠান্ডা হতে দিন৤",
    "গরম থাকতে কাটা একটি সাধারণ ভুল, এতে ভেঙে যায়৤ কাটার আগে হালকা গরম হওয়া পর্যন্ত অপেক্ষা করুন৤",
@@ -5253,7 +5431,11 @@
    "rose-water"
   ],
   "description": "Mchewek — soft almond cookies with lemon zest, rolled in sugar and baked until lightly golden.",
-  "description_bn": "মশেউয়েক — লেবুর খোসা দিয়ে নরম বাদামের কুকিজ, চিনিতে গড়িয়ে হালকা সোনালি করে বেক করা হয়।"
+  "description_bn": "মশেউয়েক — লেবুর খোসা দিয়ে নরম বাদামের কুকিজ, চিনিতে গড়িয়ে হালকা সোনালি করে বেক করা হয়।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tcharek-dz",
@@ -5314,7 +5496,7 @@
    "ভেজা মিশ্রণ শুকনো মিশ্রণে ঢেলে স্প্যাটুলা দিয়ে আলতো করে মেশান৤ শুকনো ময়দা আর দেখা না গেলেই থামুন; বেশি মেশালে শক্ত হয়ে যাবে৤",
    "শেষে কাঠবাদামের অর্ধচন্দ্রাকার কুকিজ ও বাদাম বা ফল মেশান, যাতে সমানভাবে ছড়িয়ে থাকে আর তলায় জমে না যায়৤",
    "মিশ্রণ টিনে ঢেলে উপরটা সমান করুন৤ টিন একবার টেবিলে ঠুকে বড় বাতাসের বুদবুদ বের করে দিন৤",
-   "মাঝের তাকে 25 minutes বেক করুন৤ প্রথম ১৫ মিনিট ওভেনের দরজা খুলবেন না, নইলে বসে যেতে পারে৤",
+   "মাঝের তাকে 25 মিনিট বেক করুন৤ প্রথম ১৫ মিনিট ওভেনের দরজা খুলবেন না, নইলে বসে যেতে পারে৤",
    "তৈরি হয়েছে যখন উপরটা সোনালি হবে, কিনারা টিন থেকে সরে আসবে, আর মাঝখানে কাঠি ঢুকিয়ে বের করলে পরিষ্কার আসবে৤",
    "ওভেনের গ্লাভস পরে বের করে টিনে ১০ মিনিট ঠান্ডা করুন, তারপর র‍্যাকে তুলে পুরো ঠান্ডা হতে দিন৤",
    "গরম থাকতে কাটা একটি সাধারণ ভুল, এতে ভেঙে যায়৤ কাটার আগে হালকা গরম হওয়া পর্যন্ত অপেক্ষা করুন৤",
@@ -5364,7 +5546,11 @@
    "pistachio"
   ],
   "description": "Tcharek — crescent-shaped almond pastries scented with rose water, the classic gazelle horns.",
-  "description_bn": "চারেক — গোলাপজলের সুগন্ধে অর্ধচন্দ্রাকার বাদামের মিষ্টি, বিখ্যাত গ্যাজেল হর্ন।"
+  "description_bn": "চারেক — গোলাপজলের সুগন্ধে অর্ধচন্দ্রাকার বাদামের মিষ্টি, বিখ্যাত গ্যাজেল হর্ন।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "boussou-la-tmessou",
@@ -5423,7 +5609,7 @@
    "ভেজা মিশ্রণ শুকনো মিশ্রণে ঢেলে স্প্যাটুলা দিয়ে আলতো করে মেশান৤ শুকনো ময়দা আর দেখা না গেলেই থামুন; বেশি মেশালে শক্ত হয়ে যাবে৤",
    "শেষে মাখনের কুকিজ ও বাদাম বা ফল মেশান, যাতে সমানভাবে ছড়িয়ে থাকে আর তলায় জমে না যায়৤",
    "মিশ্রণ টিনে ঢেলে উপরটা সমান করুন৤ টিন একবার টেবিলে ঠুকে বড় বাতাসের বুদবুদ বের করে দিন৤",
-   "মাঝের তাকে 20 minutes বেক করুন৤ প্রথম ১৫ মিনিট ওভেনের দরজা খুলবেন না, নইলে বসে যেতে পারে৤",
+   "মাঝের তাকে 20 মিনিট বেক করুন৤ প্রথম ১৫ মিনিট ওভেনের দরজা খুলবেন না, নইলে বসে যেতে পারে৤",
    "তৈরি হয়েছে যখন উপরটা সোনালি হবে, কিনারা টিন থেকে সরে আসবে, আর মাঝখানে কাঠি ঢুকিয়ে বের করলে পরিষ্কার আসবে৤",
    "ওভেনের গ্লাভস পরে বের করে টিনে ১০ মিনিট ঠান্ডা করুন, তারপর র‍্যাকে তুলে পুরো ঠান্ডা হতে দিন৤",
    "গরম থাকতে কাটা একটি সাধারণ ভুল, এতে ভেঙে যায়৤ কাটার আগে হালকা গরম হওয়া পর্যন্ত অপেক্ষা করুন৤",
@@ -5473,7 +5659,11 @@
    "daruchini"
   ],
   "description": "Boussou la tmessou — buttery shortbread that melts in the mouth, dusted with sugar and sesame.",
-  "description_bn": "বুসু লা তমেসু — মুখে গলে যাওয়া মাখনের শর্টব্রেড, চিনি ও তিল ছিটানো।"
+  "description_bn": "বুসু লা তমেসু — মুখে গলে যাওয়া মাখনের শর্টব্রেড, চিনি ও তিল ছিটানো।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "marqa-dz",
@@ -5539,7 +5729,7 @@
    "আঁচ মাঝারি করে পেঁয়াজ দিয়ে ৫ মিনিট নরম ও সোনালি হওয়া পর্যন্ত ভাজুন৤ তারপর রসুন ও মসলা দিয়ে ১ মিনিট নাড়ুন, যতক্ষণ না সুগন্ধ বের হয়৤",
    "টমেটো ও অন্যান্য সবজি দিয়ে নাড়ুন৤ ৩ মিনিট রান্না করুন, যতক্ষণ না টমেটো নরম হয় ও কিনারায় তেল ছাড়তে শুরু করে৤",
    "পানি ঢেলে কাঠের চামচ দিয়ে হাঁড়ির তলার বাদামি অংশ তুলে নিন, তারপর সবকিছু হালকা ফুটতে দিন৤",
-   "ঢাকনা দিয়ে আঁচ কমিয়ে 60 minutes ধরে অল্প আঁচে সেদ্ধ করুন৤ ঝোল হালকা ফুটবে, জোরে ফুটবে না, আর ভেড়ার মাংসের ঝোল নরম হয়ে যাবে৤",
+   "ঢাকনা দিয়ে আঁচ কমিয়ে 60 মিনিট ধরে অল্প আঁচে সেদ্ধ করুন৤ ঝোল হালকা ফুটবে, জোরে ফুটবে না, আর ভেড়ার মাংসের ঝোল নরম হয়ে যাবে৤",
    "মাঝপথে একবার দেখে নেড়ে দিন, যাতে তলায় না লাগে৤ ঝোল বেশি ঘন হয়ে গেলে অল্প গরম পানি দিন৤",
    "লবণ চেখে ঠিক করুন৤ ভেড়ার মাংসের ঝোল ভেতর পর্যন্ত পুরো সেদ্ধ হওয়া চাই, কোনো কাঁচা অংশ থাকবে না, আর ঝোল চামচে লেগে থাকবে৤",
    "আঁচ বন্ধ করে ৫ মিনিট জিরিয়ে নিন৤ মারকা গরম গরম রুটি বা ভাতের সঙ্গে পরিবেশন করুন৤"
@@ -5588,7 +5778,11 @@
    "lemon"
   ],
   "description": "Marqa — slow-cooked lamb stew with chickpeas, tomato and cumin, served with bread or couscous.",
-  "description_bn": "মারকা — ছোলা, টমেটো ও জিরা দিয়ে ধীরে রান্না করা ভেড়ার মাংসের ঝোল, রুটি বা কুসকুসের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "মারকা — ছোলা, টমেটো ও জিরা দিয়ে ধীরে রান্না করা ভেড়ার মাংসের ঝোল, রুটি বা কুসকুসের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tajine-malsouqa-dz",
@@ -5652,7 +5846,7 @@
    "আঁচ মাঝারি করে পেঁয়াজ দিয়ে ৫ মিনিট নরম ও সোনালি হওয়া পর্যন্ত ভাজুন৤ তারপর রসুন ও মসলা দিয়ে ১ মিনিট নাড়ুন, যতক্ষণ না সুগন্ধ বের হয়৤",
    "টমেটো ও অন্যান্য সবজি দিয়ে নাড়ুন৤ ৩ মিনিট রান্না করুন, যতক্ষণ না টমেটো নরম হয় ও কিনারায় তেল ছাড়তে শুরু করে৤",
    "পানি ঢেলে কাঠের চামচ দিয়ে হাঁড়ির তলার বাদামি অংশ তুলে নিন, তারপর সবকিছু হালকা ফুটতে দিন৤",
-   "ঢাকনা দিয়ে আঁচ কমিয়ে 45 minutes ধরে অল্প আঁচে সেদ্ধ করুন৤ ঝোল হালকা ফুটবে, জোরে ফুটবে না, আর মুরগি ও কাঠবাদামের পেস্ট্রি নরম হয়ে যাবে৤",
+   "ঢাকনা দিয়ে আঁচ কমিয়ে 45 মিনিট ধরে অল্প আঁচে সেদ্ধ করুন৤ ঝোল হালকা ফুটবে, জোরে ফুটবে না, আর মুরগি ও কাঠবাদামের পেস্ট্রি নরম হয়ে যাবে৤",
    "মাঝপথে একবার দেখে নেড়ে দিন, যাতে তলায় না লাগে৤ ঝোল বেশি ঘন হয়ে গেলে অল্প গরম পানি দিন৤",
    "লবণ চেখে ঠিক করুন৤ মুরগি ও কাঠবাদামের পেস্ট্রি ভেতর পর্যন্ত পুরো সেদ্ধ হওয়া চাই, কোনো কাঁচা অংশ থাকবে না, আর ঝোল চামচে লেগে থাকবে৤",
    "আঁচ বন্ধ করে ৫ মিনিট জিরিয়ে নিন৤ তাজিন মালসুকা গরম গরম ওভেন থেকে গরম গরম টুকরো করে কেটে পরিবেশন করুন৤"
@@ -5701,7 +5895,11 @@
    "lemon"
   ],
   "description": "Tajine malsouqa — chicken and egg wrapped in crisp malsouqa pastry with almond and cinnamon.",
-  "description_bn": "তাজিন মালসুকা — মুরগি ও ডিম বাদাম ও দারুচিনি দিয়ে মুচমুচে মালসুকা পেস্ট্রিতে মোড়ানো।"
+  "description_bn": "তাজিন মালসুকা — মুরগি ও ডিম বাদাম ও দারুচিনি দিয়ে মুচমুচে মালসুকা পেস্ট্রিতে মোড়ানো।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chrik-dz",
@@ -5815,7 +6013,11 @@
    "rose-water"
   ],
   "description": "Soft orange-scented brioche, baked for breakfast and celebrations in eastern Algeria.",
-  "description_bn": "কমলার সুবাসযুক্ত নরম ব্রিয়োশ, পূর্ব আলজেরিয়ায় নাশতা ও উৎসবে বেক করা হয়।"
+  "description_bn": "কমলার সুবাসযুক্ত নরম ব্রিয়োশ, পূর্ব আলজেরিয়ায় নাশতা ও উৎসবে বেক করা হয়।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tamina-dz",
@@ -5920,7 +6122,11 @@
    "pistachio"
   ],
   "description": "Toasted semolina mixed with honey and butter, traditionally prepared in Algeria to celebrate a birth.",
-  "description_bn": "মধু ও মাখন দিয়ে মেশানো ভাজা সুজি, আলজেরিয়ায় শিশুর জন্ম উদযাপনে ঐতিহ্যগতভাবে তৈরি করা হয়।"
+  "description_bn": "মধু ও মাখন দিয়ে মেশানো ভাজা সুজি, আলজেরিয়ায় শিশুর জন্ম উদযাপনে ঐতিহ্যগতভাবে তৈরি করা হয়।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bradj-dz",
@@ -6030,7 +6236,11 @@
    "rose-water"
   ],
   "description": "Diamond-shaped semolina cakes filled with spiced date paste, a traditional Algerian sweet.",
-  "description_bn": "মশলা দেওয়া খেজুরের পুর ভরা হীরার আকৃতির সুজির কেক, আলজেরিয়ার ঐতিহ্যবাহী মিষ্টি।"
+  "description_bn": "মশলা দেওয়া খেজুরের পুর ভরা হীরার আকৃতির সুজির কেক, আলজেরিয়ার ঐতিহ্যবাহী মিষ্টি।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khobz-eddar-dz",
@@ -6140,7 +6350,11 @@
    "aniseed"
   ],
   "description": "Soft round semolina home bread, baked daily in Algerian households and eaten with every meal.",
-  "description_bn": "নরম গোল সুজির ঘরোয়া পাউরুটি, আলজেরিয়ার বাড়িতে প্রতিদিন বেক করা হয় ও প্রতিটি খাবারের সাথে খাওয়া হয়।"
+  "description_bn": "নরম গোল সুজির ঘরোয়া পাউরুটি, আলজেরিয়ার বাড়িতে প্রতিদিন বেক করা হয় ও প্রতিটি খাবারের সাথে খাওয়া হয়।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chtitha-batata-dz",
@@ -6255,7 +6469,11 @@
    "lemon"
   ],
   "description": "Potatoes braised in a fiery tomato and garlic sauce, a spicy Algerian home stew.",
-  "description_bn": "ঝাল টমেটো ও রসুনের সসে রান্না করা আলু, আলজেরিয়ার মশলাদার ঘরোয়া ঝোল।"
+  "description_bn": "ঝাল টমেটো ও রসুনের সসে রান্না করা আলু, আলজেরিয়ার মশলাদার ঘরোয়া ঝোল।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mderbel-dz",
@@ -6366,7 +6584,11 @@
    "dhonepata"
   ],
   "description": "Fried aubergine simmered in a spicy tomato sauce, served warm or at room temperature.",
-  "description_bn": "ঝাল টমেটো সসে রান্না করা ভাজা বেগুন, গরম বা ঘরের তাপমাত্রায় পরিবেশন করা হয়।"
+  "description_bn": "ঝাল টমেটো সসে রান্না করা ভাজা বেগুন, গরম বা ঘরের তাপমাত্রায় পরিবেশন করা হয়।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chorba-ades-dz",
@@ -6482,7 +6704,11 @@
    "dhonepata"
   ],
   "description": "Comforting lentil soup with cumin and tomato, a Ramadan table favourite in Algeria.",
-  "description_bn": "জিরা ও টমেটো দিয়ে আরামদায়ক মসুর ডালের স্যুপ, রমজানে আলজেরিয়ার প্রিয় খাবার।"
+  "description_bn": "জিরা ও টমেটো দিয়ে আরামদায়ক মসুর ডালের স্যুপ, রমজানে আলজেরিয়ার প্রিয় খাবার।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "felfel-mehchi-dz",
@@ -6595,7 +6821,11 @@
    "black-pepper"
   ],
   "description": "Sweet peppers stuffed with spiced mince and rice, baked in tomato sauce.",
-  "description_bn": "মশলা দেওয়া কিমা ও ভাত ভরা মিষ্টি ক্যাপসিকাম, টমেটো সসে বেক করা।"
+  "description_bn": "মশলা দেওয়া কিমা ও ভাত ভরা মিষ্টি ক্যাপসিকাম, টমেটো সসে বেক করা।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mthawem-dz",
@@ -6710,7 +6940,11 @@
    "lemon"
   ],
   "description": "Beef meatballs simmered in a white garlic sauce, a beloved Algerian family dish.",
-  "description_bn": "সাদা রসুনের সসে রান্না করা গরুর মাংসের কিমার বল, আলজেরিয়ার প্রিয় পারিবারিক পদ।"
+  "description_bn": "সাদা রসুনের সসে রান্না করা গরুর মাংসের কিমার বল, আলজেরিয়ার প্রিয় পারিবারিক পদ।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mechoui-dz",
@@ -6818,7 +7052,11 @@
    "paprika"
   ],
   "description": "Whole lamb slow-roasted over fire until crisp outside and tender inside, the Algerian feast centrepiece.",
-  "description_bn": "আগুনে ধীরে রোস্ট করা আস্ত ভেড়া, বাইরে মুচমুচে ও ভেতরে নরম — আলজেরিয়ার ভোজের প্রধান পদ।"
+  "description_bn": "আগুনে ধীরে রোস্ট করা আস্ত ভেড়া, বাইরে মুচমুচে ও ভেতরে নরম — আলজেরিয়ার ভোজের প্রধান পদ।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lham-lahlou",
@@ -6929,7 +7167,11 @@
    "elach"
   ],
   "description": "Sweet lamb braised with prunes and almonds in a cinnamon-scented syrup, an Algerian festive dish.",
-  "description_bn": "দারুচিনির সুগন্ধে আলুবোখারা ও বাদাম দিয়ে মিষ্টি করে রান্না করা ভেড়ার মাংস, আলজেরিয়ার উৎসবের পদ।"
+  "description_bn": "দারুচিনির সুগন্ধে আলুবোখারা ও বাদাম দিয়ে মিষ্টি করে রান্না করা ভেড়ার মাংস, আলজেরিয়ার উৎসবের পদ।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hmiss",
@@ -7040,7 +7282,11 @@
    "dim"
   ],
   "description": "Smoky roasted pepper and tomato salad with garlic and cumin, eaten with kesra bread.",
-  "description_bn": "রসুন ও জিরায় ধোঁয়াটে ভাজা মরিচ ও টমেটোর সালাদ, কেসরা রুটির সঙ্গে খাওয়া হয়।"
+  "description_bn": "রসুন ও জিরায় ধোঁয়াটে ভাজা মরিচ ও টমেটোর সালাদ, কেসরা রুটির সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zlabia",
@@ -7150,7 +7396,11 @@
    "pistachio"
   ],
   "description": "Crisp saffron fritters piped into spirals and soaked in syrup, a Ramadan sweet.",
-  "description_bn": "জাফরানের মচমচে বড়া সর্পিল আকারে ভেজে সিরায় ডুবানো, রমজানের মিষ্টি।"
+  "description_bn": "জাফরানের মচমচে বড়া সর্পিল আকারে ভেজে সিরায় ডুবানো, রমজানের মিষ্টি।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ghribia",
@@ -7256,7 +7506,11 @@
    "daruchini"
   ],
   "description": "Crumbly butter shortbread scented with rose water, melting on the tongue with tea.",
-  "description_bn": "গোলাপজলের সুগন্ধি ঝুরঝুরে মাখনের শর্টব্রেড, চায়ের সঙ্গে মুখে গলে যায়।"
+  "description_bn": "গোলাপজলের সুগন্ধি ঝুরঝুরে মাখনের শর্টব্রেড, চায়ের সঙ্গে মুখে গলে যায়।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sfenj",
@@ -7361,7 +7615,11 @@
    "sesame-seeds"
   ],
   "description": "Airy ring doughnuts fried golden, sold hot from Algerian street stalls with sugar or honey.",
-  "description_bn": "হালকা গোল ডোনাট সোনালি করে ভাজা, আলজেরিয়ার রাস্তার দোকানে চিনি বা মধুসহ গরম বিক্রি হয়।"
+  "description_bn": "হালকা গোল ডোনাট সোনালি করে ভাজা, আলজেরিয়ার রাস্তার দোকানে চিনি বা মধুসহ গরম বিক্রি হয়।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chorba-beida",
@@ -7474,7 +7732,11 @@
    "butter"
   ],
   "description": "Pale Algerian soup of chicken and vermicelli, brightened with lemon and parsley.",
-  "description_bn": "মুরগি ও ভার্মিসেলির হালকা আলজেরিয়ার স্যুপ, লেবু ও ধনেপাতায় উজ্জ্বল।"
+  "description_bn": "মুরগি ও ভার্মিসেলির হালকা আলজেরিয়ার স্যুপ, লেবু ও ধনেপাতায় উজ্জ্বল।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tlitli",
@@ -7592,7 +7854,11 @@
    "tomato"
   ],
   "description": "Tiny bird’s-tongue pasta steamed and finished in chicken and chickpea sauce, topped with egg.",
-  "description_bn": "ছোট পাখির জিভের পাস্তা ভাপিয়ে মুরগি ও ছোলার সসে রান্না, ওপরে ডিম।"
+  "description_bn": "ছোট পাখির জিভের পাস্তা ভাপিয়ে মুরগি ও ছোলার সসে রান্না, ওপরে ডিম।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tajine-zitoune",
@@ -7622,18 +7888,18 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ৪ কোয়া (12 g)",
+   "মুরগি - 500 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ৪ কোয়া (12 গ্রাম)",
    "লেবু - ১টি লেবু",
-   "হলুদ - ১ চা চামচ (5 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "জলপাই তেল - ৩ টেবিল চামচ (45 ml)",
-   "সবুজ জলপাই - 200 g",
-   "পার্সলে - ২ টেবিল চামচ, কুচানো (10 g) (ঐচ্ছিক)",
-   "গাজর - 200 g (ঐচ্ছিক)",
+   "হলুদ - ১ চা চামচ (5 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "জলপাই তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "সবুজ জলপাই - 200 গ্রাম",
+   "পার্সলে - ২ টেবিল চামচ, কুচানো (10 গ্রাম) (ঐচ্ছিক)",
+   "গাজর - 200 গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the chicken into even pieces about 4 cm across and pat them dry with a clean cloth or paper towel. Dry pieces brown far better than wet ones, and even pieces cook at the same speed. Wash your hands after touching raw meat.",
@@ -7708,7 +7974,11 @@
    "gajor"
   ],
   "description": "Chicken tajine with green olives and lemon, slow-cooked in turmeric and garlic.",
-  "description_bn": "সবুজ জলপাই ও লেবু দিয়ে মুরগির তাজিন, হলুদ ও রসুনে ধীরে রান্না।"
+  "description_bn": "সবুজ জলপাই ও লেবু দিয়ে মুরগির তাজিন, হলুদ ও রসুনে ধীরে রান্না।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kalb-el-louz",
@@ -7736,15 +8006,15 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "কাঠবাদাম - 50 g",
-   "ক্যাস্টার সুগার - 100 g",
+   "কাঠবাদাম - 50 গ্রাম",
+   "ক্যাস্টার সুগার - 100 গ্রাম",
    "ডিম - ৪টি ডিম",
-   "মাখন - 30 g",
-   "গোলাপ জল - ১ টেবিল চামচ (15 ml)",
-   "সুজি - 200 g",
-   "কমলা ফুলের পানি - ১ টেবিল চামচ (15 ml)",
-   "পেস্তা বাদাম - 50 g (ঐচ্ছিক)",
-   "মধু - ২ টেবিল চামচ (30 g) (ঐচ্ছিক)",
+   "মাখন - 30 গ্রাম",
+   "গোলাপ জল - ১ টেবিল চামচ (15 মিলি)",
+   "সুজি - 200 গ্রাম",
+   "কমলা ফুলের পানি - ১ টেবিল চামচ (15 মিলি)",
+   "পেস্তা বাদাম - 50 গ্রাম (ঐচ্ছিক)",
+   "মধু - ২ টেবিল চামচ (30 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -7819,7 +8089,11 @@
    "modhu"
   ],
   "description": "Dense almond cake soaked in orange-blossom syrup, the sweet heart of Algerian celebrations.",
-  "description_bn": "কমলালেবুর ফুলের সিরায় ভেজানো ঘন বাদামের কেক, আলজেরিয়ার উৎসবের প্রিয় মিষ্টি।"
+  "description_bn": "কমলালেবুর ফুলের সিরায় ভেজানো ঘন বাদামের কেক, আলজেরিয়ার উৎসবের প্রিয় মিষ্টি।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "makrout-algerian",
@@ -7846,14 +8120,14 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "সুজি - 200 g",
-   "খেজুরের পেস্ট - 150 g",
-   "মাখন - 30 g",
-   "দারুচিনি - ১/২ চা চামচ (2 g)",
-   "ক্যাস্টার সুগার - 100 g",
-   "গোলাপ জল - ১ টেবিল চামচ (15 ml)",
-   "কাঠবাদাম - 50 g (ঐচ্ছিক)",
-   "মধু - ২ টেবিল চামচ (30 g) (ঐচ্ছিক)",
+   "সুজি - 200 গ্রাম",
+   "খেজুরের পেস্ট - 150 গ্রাম",
+   "মাখন - 30 গ্রাম",
+   "দারুচিনি - ১/২ চা চামচ (2 গ্রাম)",
+   "ক্যাস্টার সুগার - 100 গ্রাম",
+   "গোলাপ জল - ১ টেবিল চামচ (15 মিলি)",
+   "কাঠবাদাম - 50 গ্রাম (ঐচ্ছিক)",
+   "মধু - ২ টেবিল চামচ (30 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -7927,7 +8201,11 @@
    "modhu"
   ],
   "description": "Diamond semolina cakes filled with date paste and cinnamon, fried and soaked in syrup.",
-  "description_bn": "খেজুরের পুর ও দারুচিনি ভরা হিরার আকারের সুজির কেক, ভেজে সিরায় ডুবানো।"
+  "description_bn": "খেজুরের পুর ও দারুচিনি ভরা হিরার আকারের সুজির কেক, ভেজে সিরায় ডুবানো।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kesra",
@@ -7953,14 +8231,14 @@
    "Fenugreek Seeds - 1 teaspoon (5 g) (optional)"
   ],
   "ingredients_bn": [
-   "সুজি - 200 g",
-   "ময়দা - 300 g",
-   "ইস্ট - ২ চা চামচ (7 g)",
-   "জলপাই তেল - ৩ টেবিল চামচ (45 ml)",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
-   "ক্যাস্টার সুগার - 50 g",
-   "তিল - ১ টেবিল চামচ (10 g) (ঐচ্ছিক)",
-   "মেথি - ১ চা চামচ (5 g) (ঐচ্ছিক)"
+   "সুজি - 200 গ্রাম",
+   "ময়দা - 300 গ্রাম",
+   "ইস্ট - ২ চা চামচ (7 গ্রাম)",
+   "জলপাই তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
+   "ক্যাস্টার সুগার - 50 গ্রাম",
+   "তিল - ১ টেবিল চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "মেথি - ১ চা চামচ (5 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Measure the flour, semolina and dry ingredients into a large bowl and mix them well. Make a hollow in the centre for the wet ingredients.",
@@ -8036,7 +8314,11 @@
    "fenugreek-seeds"
   ],
   "description": "Thick semolina flatbread baked on a griddle, the everyday bread of Algeria.",
-  "description_bn": "তাওয়ায় বেক করা মোটা সুজির রুটি, আলজেরিয়ার প্রতিদিনের রুটি।"
+  "description_bn": "তাওয়ায় বেক করা মোটা সুজির রুটি, আলজেরিয়ার প্রতিদিনের রুটি।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zviti",
@@ -8064,14 +8346,14 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "সুজি - 200 g",
-   "টমেটো - 200 g",
-   "ক্যাপসিকাম - 300 g",
-   "রসুন - ৪ কোয়া (12 g)",
-   "শুকনা মরিচ - ১ চা চামচ (5 g)",
-   "ধনেপাতা - ২ টেবিল চামচ, কুচানো (10 g)",
-   "জলপাই তেল - ৩ টেবিল চামচ (45 ml)",
-   "ধনে বীজ - ১ চা চামচ (5 g) (ঐচ্ছিক)",
+   "সুজি - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "ক্যাপসিকাম - 300 গ্রাম",
+   "রসুন - ৪ কোয়া (12 গ্রাম)",
+   "শুকনা মরিচ - ১ চা চামচ (5 গ্রাম)",
+   "ধনেপাতা - ২ টেবিল চামচ, কুচানো (10 গ্রাম)",
+   "জলপাই তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "ধনে বীজ - ১ চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
    "লেবু - ১টি লেবু (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
@@ -8145,7 +8427,11 @@
    "lemon"
   ],
   "description": "Crumbled semolina flatbread pounded in a wooden mortar with grilled peppers, tomato and chilli, from Bou Saada.",
-  "description_bn": "ভাজা মরিচ, টমেটো ও লঙ্কায় কাঠের হামানদিস্তায় গুঁড়ো করা সুজির রুটি, বু সাদা থেকে।"
+  "description_bn": "ভাজা মরিচ, টমেটো ও লঙ্কায় কাঠের হামানদিস্তায় গুঁড়ো করা সুজির রুটি, বু সাদা থেকে।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "merguez",
@@ -8175,18 +8461,18 @@
    "Cooking oil - 3 tablespoons (45 ml)"
   ],
   "ingredients_bn": [
-   "ভেড়ার মাংস - 500 g",
-   "পাপরিকা - ১ চা চামচ (5 g)",
-   "জিরা - ১ চা চামচ (5 g)",
-   "রসুন - ৪ কোয়া (12 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "ক্যারাওয়ে বীজ - ১ চা চামচ (5 g)",
-   "পেঁয়াজ - 200 g",
-   "হারিসা পেস্ট - ২ টেবিল চামচ (30 g)",
-   "টমেটো - 200 g (ঐচ্ছিক)",
-   "পার্সলে - ২ টেবিল চামচ, কুচানো (10 g) (ঐচ্ছিক)",
+   "ভেড়ার মাংস - 500 গ্রাম",
+   "পাপরিকা - ১ চা চামচ (5 গ্রাম)",
+   "জিরা - ১ চা চামচ (5 গ্রাম)",
+   "রসুন - ৪ কোয়া (12 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "ক্যারাওয়ে বীজ - ১ চা চামচ (5 গ্রাম)",
+   "পেঁয়াজ - 200 গ্রাম",
+   "হারিসা পেস্ট - ২ টেবিল চামচ (30 গ্রাম)",
+   "টমেটো - 200 গ্রাম (ঐচ্ছিক)",
+   "পার্সলে - ২ টেবিল চামচ, কুচানো (10 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "রান্নার তেল - ৩ টেবিল চামচ (45 ml)"
+   "রান্নার তেল - ৩ টেবিল চামচ (45 মিলি)"
   ],
   "steps_en": [
    "Cut the lamb into even chunks about 4 cm across and pat them dry. Even pieces cook at the same speed on the grill, and dry meat browns instead of steaming.",
@@ -8264,7 +8550,11 @@
    "parsley"
   ],
   "description": "Spiced lamb merguez grilled over charcoal, served with bread and salad.",
-  "description_bn": "মশলাদার ভেড়ার মেরগেজ কাঠকয়লায় গ্রিল করা, রুটি ও সালাদের সঙ্গে পরিবেশিত হয়।"
+  "description_bn": "মশলাদার ভেড়ার মেরগেজ কাঠকয়লায় গ্রিল করা, রুটি ও সালাদের সঙ্গে পরিবেশিত হয়।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "doubara",
@@ -8293,17 +8583,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ছোলা - 200 g",
-   "ব্রড বিনস - 200 g",
-   "টমেটো - 300 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "হারিসা পেস্ট - ১ টেবিল চামচ (15 g)",
+   "ছোলা - 200 গ্রাম",
+   "ব্রড বিনস - 200 গ্রাম",
+   "টমেটো - 300 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "হারিসা পেস্ট - ১ টেবিল চামচ (15 গ্রাম)",
    "জলপাই তেল - ৩ টেবিল চামচ",
-   "জিরা - ১ চা চামচ (5 g) (ঐচ্ছিক)",
-   "কাঁচা মরিচ - ২ চা চামচ (10 g) (ঐচ্ছিক)",
+   "জিরা - ১ চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
+   "কাঁচা মরিচ - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse and prepare everything for Doubara: wash the vegetables, peel and chop the onion, mince the garlic, and cut the Chhola into small even pieces. Soak any dried beans or lentils in cold water for 20 minutes if the recipe uses them, then drain.",
@@ -8325,7 +8615,7 @@
    "রসুন ও গুঁড়া মসলা দিয়ে ১ মিনিট সুগন্ধ না আসা পর্যন্ত ভাজুন৤ ক্রমাগত নাড়ুন, যাতে মসলা পাত্রের তলায় লেগে পুড়ে না যায়৤",
    "কাটা টমেটো ও শক্ত সবজি দিয়ে ৪ থেকে ৫ মিনিট রান্না করুন, যতক্ষণ না টমেটো নরম হয়৤ পানি দেওয়ার আগে এটাই স্যুপের স্বাদের ভিত্তি তৈরি করে৤",
    "ছোলা দিয়ে ২ মিনিট নাড়ুন, যাতে মসলায় ভালোভাবে মাখে৤ কাঁচা মাংস ব্যবহার করলে এই ধাপের পর হাত ভালোভাবে ধুয়ে পরিষ্কার চামচ ব্যবহার করুন৤",
-   "৫০০ ml গরম পানি ঢেলে পাত্রের তলা ঘষে নিন, মাঝারি-বেশি আঁচে ফুটতে দিন৤ ওপরে ওঠা ধূসর ফেনা চামচে তুলে ফেলে দিন৤",
+   "৫০০ মিলি গরম পানি ঢেলে পাত্রের তলা ঘষে নিন, মাঝারি-বেশি আঁচে ফুটতে দিন৤ ওপরে ওঠা ধূসর ফেনা চামচে তুলে ফেলে দিন৤",
    "ফুটে উঠলে আঁচ কমিয়ে ঢাকনা আধা ঢেকে ২৫ থেকে ৩০ মিনিট মৃদু আঁচে রান্না করুন৤ সবজি ও ছোলা চামচে চেপে পুরোপুরি নরম হওয়া উচিত৤ মাঝখানে একবার নেড়ে দিন, যাতে তলায় না লাগে৤",
    "স্যুপ বেশি ঘন হলে অল্প অল্প করে গরম পানি দিন; বেশি পাতলা হলে ঢাকনা ছাড়া ৫ মিনিট রান্না করুন৤ এখন লবণ চেখে ঠিক করুন, আর লেবুর রস থাকলে দিলে স্বাদ উজ্জ্বল হয়৤",
    "ঐচ্ছিক ভেষজ বা টক ক্রিম শেষ ২ মিনিটে দিয়ে আলতো করে নাড়ুন৤ তাজা ভেষজ আগেভাগে দিলে রং ও তাজা স্বাদ নষ্ট হয়, তাই সময়টা গুরুত্বপূর্ণ৤",
@@ -8377,7 +8667,11 @@
    "kacha-morich"
   ],
   "description": "Fiery chickpea and broad-bean soup from Biskra, finished with olive oil and chilli — a hearty desert broth.",
-  "description_bn": "বিসক্রার ঝাল ছোলা ও শিমের স্যুপ, জলপাই তেল ও মরিচ দিয়ে শেষ করা — মরুভূমির পুষ্টিকর ঝোল।"
+  "description_bn": "বিসক্রার ঝাল ছোলা ও শিমের স্যুপ, জলপাই তেল ও মরিচ দিয়ে শেষ করা — মরুভূমির পুষ্টিকর ঝোল।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chtitha-djedjaj",
@@ -8484,7 +8778,11 @@
    "kacha-morich"
   ],
   "description": "Chicken stewed in a garlicky cumin and tomato sauce, an Algerian home classic.",
-  "description_bn": "রসুন, জিরা ও টমেটোর সসে রান্না মুরগির ঝোল, আলজেরিয়ার ঘরোয়া ক্লাসিক।"
+  "description_bn": "রসুন, জিরা ও টমেটোর সসে রান্না মুরগির ঝোল, আলজেরিয়ার ঘরোয়া ক্লাসিক।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bourek",
@@ -8594,7 +8892,11 @@
    "black-pepper"
   ],
   "description": "Crispy pastry rolls filled with spiced meat and egg, an Algerian Ramadan favourite.",
-  "description_bn": "মসলাযুক্ত মাংস ও ডিমের পুর দেওয়া মুচমুচে পেস্ট্রি রোল, আলজেরিয়ার রমজানের প্রিয় খাবার।"
+  "description_bn": "মসলাযুক্ত মাংস ও ডিমের পুর দেওয়া মুচমুচে পেস্ট্রি রোল, আলজেরিয়ার রমজানের প্রিয় খাবার।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "berkoukes",
@@ -8699,7 +9001,11 @@
    "kacha-morich"
   ],
   "description": "Large-grain couscous simmered in a hearty vegetable and chicken soup.",
-  "description_bn": "বড় দানার কুসকুস সবজি ও মুরগির ঝোলে রান্না।"
+  "description_bn": "বড় দানার কুসকুস সবজি ও মুরগির ঝোলে রান্না।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "loubia",
@@ -8812,7 +9118,11 @@
    "chilli-powder"
   ],
   "description": "Algerian white bean stew in tomato and cumin, hearty everyday food.",
-  "description_bn": "আলজেরিয়ার সাদা শিমের স্টু, টমেটো ও জিরা দিয়ে, ভরপুর প্রতিদিনের খাবার।"
+  "description_bn": "আলজেরিয়ার সাদা শিমের স্টু, টমেটো ও জিরা দিয়ে, ভরপুর প্রতিদিনের খাবার।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bourek-algeria",
@@ -8923,7 +9233,11 @@
    "cucumber"
   ],
   "description": "Algerian fried pastry rolls with tuna, egg and parsley, the Ramadan starter.",
-  "description_bn": "আলজেরিয়ার ভাজা পেস্ট্রি রোল, টুনা, ডিম ও পার্সলে দিয়ে, রমজানের স্টার্টার।"
+  "description_bn": "আলজেরিয়ার ভাজা পেস্ট্রি রোল, টুনা, ডিম ও পার্সলে দিয়ে, রমজানের স্টার্টার।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "karantika",
@@ -9031,7 +9345,11 @@
    "roshun"
   ],
   "description": "Baked chickpea-flour flan from Oran, spiced with cumin and eaten in bread.",
-  "description_bn": "ওরানের বেক করা ছোলার বেসনের ফ্ল্যান, জিরার স্বাদে, রুটিতে খাওয়া হয়।"
+  "description_bn": "ওরানের বেক করা ছোলার বেসনের ফ্ল্যান, জিরার স্বাদে, রুটিতে খাওয়া হয়।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mhadjeb",
@@ -9141,7 +9459,11 @@
    "paprika"
   ],
   "description": "Thin Algerian flatbread folded around a spicy tomato and pepper filling.",
-  "description_bn": "মসলাদার টমেটো-মরিচের পুর ভরা পাতলা আলজেরীয় রুটি।"
+  "description_bn": "মসলাদার টমেটো-মরিচের পুর ভরা পাতলা আলজেরীয় রুটি।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rechta",
@@ -9253,7 +9575,11 @@
    "roshun"
   ],
   "description": "Handmade flat noodles steamed and served with chicken, chickpeas and cinnamon broth.",
-  "description_bn": "হাতে বানানো চ্যাপ্টা নুডলস ভাপে রান্না করে মুরগি, ছোলা ও দারুচিনির ঝোলসহ পরিবেশন করা হয়।"
+  "description_bn": "হাতে বানানো চ্যাপ্টা নুডলস ভাপে রান্না করে মুরগি, ছোলা ও দারুচিনির ঝোলসহ পরিবেশন করা হয়।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chorba-frik",
@@ -9365,7 +9691,11 @@
    "tomato-paste"
   ],
   "description": "Algerian soup of cracked green wheat and lamb in a tomato broth.",
-  "description_bn": "টমেটো ঝোলে ভাঙা সবুজ গম ও মাংসের আলজেরীয় স্যুপ।"
+  "description_bn": "টমেটো ঝোলে ভাঙা সবুজ গম ও মাংসের আলজেরীয় স্যুপ।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chakhchoukha",
@@ -9474,7 +9804,11 @@
    "dhonepata"
   ],
   "description": "Torn flatbread soaked in spicy lamb and chickpea stew.",
-  "description_bn": "ছেঁড়া ফ্ল্যাটব্রেড ঝাল ভেড়ার মাংস ও ছোলার স্টুতে ভেজানো হয়।"
+  "description_bn": "ছেঁড়া ফ্ল্যাটব্রেড ঝাল ভেড়ার মাংস ও ছোলার স্টুতে ভেজানো হয়।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "couscous-algerian",
@@ -9590,7 +9924,11 @@
    "harissa-paste"
   ],
   "description": "Steamed couscous with lamb, chickpeas and vegetables — Algeria's national dish.",
-  "description_bn": "ভাপে রান্না করা কুসকুস ভেড়ার মাংস, ছোলা ও সবজি দিয়ে — আলজেরিয়ার জাতীয় খাবার।"
+  "description_bn": "ভাপে রান্না করা কুসকুস ভেড়ার মাংস, ছোলা ও সবজি দিয়ে — আলজেরিয়ার জাতীয় খাবার।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "algerian-kesra-bread",
@@ -9694,10 +10032,12 @@
    "olive-oil"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Algerian Kesra Bread is a Bread & Roti dish from Algeria.",
+  "description_bn": "আলজেরিয়ান কেসরা ব্রেড রেসিপি — Algeria এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Algeria"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9773,30 +10113,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 6804,
-   "protein": 104,
-   "carbs": 300,
-   "fat": 576,
-   "fiber_g": 37.0,
-   "sugar_g": 73.9,
-   "sodium_mg": 14058,
-   "saturated_fat_g": 174.8,
-   "vitamin_a_mcg": 633.0,
-   "vitamin_c_mg": 155.0,
-   "vitamin_d_mcg": 6.9,
-   "vitamin_e_mg": 148.7,
-   "vitamin_k_mcg": 416.8,
-   "vitamin_b1_mg": 3.8,
-   "vitamin_b6_mg": 3.9,
-   "vitamin_b12_mcg": 35.2,
-   "folate_mcg": 1015.5,
-   "iron_mg": 45.5,
-   "calcium_mg": 1388.6,
-   "potassium_mg": 4508.8,
-   "magnesium_mg": 470.8,
-   "zinc_mg": 44.4
+   "kcal": 2619.8,
+   "protein": 129.8,
+   "carbs": 318.8,
+   "fat": 80.5,
+   "fiber_g": 19.9,
+   "sugar_g": 39.7,
+   "sodium_mg": 4063,
+   "saturated_fat_g": 29.4,
+   "vitamin_a_mcg": 340.0,
+   "vitamin_c_mg": 83.3,
+   "vitamin_d_mcg": 3.7,
+   "vitamin_e_mg": 12.4,
+   "vitamin_k_mcg": 178.9,
+   "vitamin_b1_mg": 2.0,
+   "vitamin_b6_mg": 2.1,
+   "vitamin_b12_mcg": 18.9,
+   "folate_mcg": 545.5,
+   "iron_mg": 24.0,
+   "calcium_mg": 743.7,
+   "potassium_mg": 2421.2,
+   "magnesium_mg": 252.8,
+   "zinc_mg": 23.8
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "filo-pastry",
@@ -9812,10 +10152,12 @@
    "vegetable-oil",
    "lemon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Algerian Bourek is a Snacks & Street Food dish from Algeria.",
+  "description_bn": "আলজেরিয়ান বুরেক রেসিপি — Algeria এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Algeria"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9948,10 +10290,12 @@
    "parsley",
    "lemon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Algerian Fish Couscous is a Fish & Seafood dish from Algeria.",
+  "description_bn": "আলজেরিয়ান মাছের কুসকুস রেসিপি — Algeria এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Algeria"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10074,10 +10418,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Algerian Chermoula Fish is a Fish & Seafood dish from Algeria.",
+  "description_bn": "আলজেরিয়ান চেরমৌলা মাছ রেসিপি — Algeria এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Algeria"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10195,7 +10541,11 @@
    "capsicum"
   ],
   "description": "Algerian Carrot Salad — Algerian spiced carrot salad with cumin and a vinegar dressing.",
-  "description_bn": "আলজেরীয় গাজরের সালাদ — জিরা ও ভিনেগার ড্রেসিং দিয়ে তৈরি আলজেরীয় মসলাদার গাজরের সালাদ।"
+  "description_bn": "আলজেরীয় গাজরের সালাদ — জিরা ও ভিনেগার ড্রেসিং দিয়ে তৈরি আলজেরীয় মসলাদার গাজরের সালাদ।",
+  "cuisines": [
+   "Algeria"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "algerian-kalb-el-louz",
@@ -10272,30 +10622,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 9456,
-   "protein": 284,
-   "carbs": 728,
-   "fat": 656,
-   "fiber_g": 138.7,
-   "sugar_g": 346.8,
-   "sodium_mg": 166,
-   "saturated_fat_g": 99.7,
-   "vitamin_a_mcg": 838.9,
+   "kcal": 9531.2,
+   "protein": 286.8,
+   "carbs": 732.4,
+   "fat": 662.7,
+   "fiber_g": 139.8,
+   "sugar_g": 349.1,
+   "sodium_mg": 167,
+   "saturated_fat_g": 100.5,
+   "vitamin_a_mcg": 845.6,
    "vitamin_c_mg": 0.0,
    "vitamin_d_mcg": 3.7,
-   "vitamin_e_mg": 297.1,
-   "vitamin_k_mcg": 7.6,
+   "vitamin_e_mg": 299.4,
+   "vitamin_k_mcg": 7.7,
    "vitamin_b1_mg": 2.5,
-   "vitamin_b6_mg": 2.1,
+   "vitamin_b6_mg": 2.2,
    "vitamin_b12_mcg": 1.1,
-   "folate_mcg": 567.2,
-   "iron_mg": 45.6,
-   "calcium_mg": 3193.9,
-   "potassium_mg": 8733.5,
-   "magnesium_mg": 3124.1,
-   "zinc_mg": 39.1
+   "folate_mcg": 571.7,
+   "iron_mg": 46.0,
+   "calcium_mg": 3219.3,
+   "potassium_mg": 8803.0,
+   "magnesium_mg": 3149.0,
+   "zinc_mg": 39.4
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "fine-semolina",
@@ -10311,10 +10661,12 @@
    "pani",
    "blanched-almonds"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Algerian Kalb el Louz is a Desserts & Sweets dish from Algeria.",
+  "description_bn": "আলজেরিয়ান কালব এল লুজ রেসিপি — Algeria এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Algeria"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10426,10 +10778,12 @@
   "optional": [
    "orange-zest"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Algerian Orange Blossom Lemonade is a Drinks dish from Algeria.",
+  "description_bn": "আলজেরিয়ান অরেঞ্জ ব্লসম লেমনেড রেসিপি — Algeria এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Algeria"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10544,10 +10898,12 @@
    "black-pepper",
    "olive-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Algerian Brochettes is a BBQ & Grill dish from Algeria.",
+  "description_bn": "আলজেরিয়ান ব্রোশেট রেসিপি — Algeria এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Algeria"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10660,10 +11016,12 @@
    "modhu",
    "soft-cheese"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Algerian Msemmen is a Breakfast dish from Algeria.",
+  "description_bn": "আলজেরিয়ান মসেমেন রেসিপি — Algeria এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Algeria"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10784,10 +11142,12 @@
    "vegetable-oil",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Algerian Chorba Beida is a Soup dish from Algeria.",
+  "description_bn": "আলজেরিয়ান চরবা বেইদা রেসিপি — Algeria এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Algeria"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10827,17 +11187,11 @@
    "Stir the yeast and sugar into the warm water and leave it for 10 minutes until it turns foamy. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
    "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Mix the semolina, flour and salt in a large bowl, then pour in the yeast water and the olive oil. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
-   "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Knead the dough on a floured surface for about 10 minutes until it is smooth and soft. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
-   "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Cover the bowl with a clean cloth and leave the dough to rise for 1 hour until it doubles in size. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
-   "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Press the dough down gently, shape it into a flat round loaf and place it on a lined baking tray. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
-   "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Sprinkle the nigella seeds over the top and press them lightly into the dough. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
-   "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Cover the loaf loosely and leave it to rise again for 30 minutes. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
-   "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Bake in a hot oven at 200°C for 25 to 30 minutes until the crust is golden and the base sounds hollow when tapped. Use oven gloves when you handle the hot tray, and place it on a heatproof surface so it does not burn the worktop.",
    "Oven safety: always use oven gloves, keep the oven door closed while it bakes, and check the colour through the oven window before opening the door."
   ],
@@ -10845,17 +11199,11 @@
    "ইস্ট ও চিনি কুসুম গরম পানিতে মিশিয়ে ১০ মিনিট রেখে দিন, যতক্ষণ না ফেনা ওঠে৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
    "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "একটি বড় বাটিতে সুজি, ময়দা ও লবণ মিশিয়ে ইস্টের পানি ও জলপাই তেল ঢেলে দিন৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
-   "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "ময়দা ছড়ানো জায়গায় প্রায় ১০ মিনিট মথুন, যতক্ষণ না মসৃণ ও নরম হয়৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
-   "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "বাটিটি পরিষ্কার কাপড় দিয়ে ঢেকে ১ ঘণ্টা রেখে দিন, যতক্ষণ না ডো ফুলে দ্বিগুণ হয়৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
-   "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "ডোটি আলতো করে চেপে গোল চ্যাপ্টা রুটির আকার দিন এবং লাইন দেওয়া বেকিং ট্রেতে রাখুন৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
-   "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "উপরে কালোজিরা ছিটিয়ে আলতো করে ডোতে চেপে দিন৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
-   "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "রুটিটি হালকা করে ঢেকে আবার ৩০ মিনিট ফুলতে দিন৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
-   "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "২০০° সেলসিয়াস গরম ওভেনে ২৫ থেকে ৩০ মিনিট বেক করুন, যতক্ষণ না উপরের অংশ সোনালি হয় এবং নিচে টোকা দিলে ফাঁপা শব্দ হয়৤ গরম ট্রে ধরার সময় ওভেনের গ্লাভস ব্যবহার করুন এবং তাপ সহ্য করতে পারে এমন জায়গায় রাখুন, যাতে টেবিল পুড়ে না যায়৤",
    "ওভেনের নিরাপত্তা: সবসময় ওভেনের গ্লাভস ব্যবহার করুন, বেক করার সময় ওভেনের দরজা বন্ধ রাখুন, এবং দরজা খোলার আগে জানালা দিয়ে রং দেখে নিন৤"
   ],
@@ -10903,10 +11251,12 @@
    "kalojira"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Algerian Khobz el Dar is a Bread & Roti dish from Algeria.",
+  "description_bn": "আলজেরীয় খোবজ এল দার রেসিপি — Algeria এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Algeria"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10961,8 +11311,7 @@
    "Smell the smoke as it cooks: it should smell warm and woody, and a harsh acrid smell means the heat is too high.",
    "Grill the merguez for 3 minutes on each side. Keep a pair of long tongs and a clean plate ready before you start, so you never have to leave hot meat on the grill while you search for them.",
    "Turning them gently, until they are browned and cooked through. If the outside browns too fast, move the meat to a cooler part of the grill for 2 minutes, so the inside can catch up without burning.",
-   "Serve the merguez hot with flatbread and chopped onion. This version uses only the halal ingredients listed. Wash your hands after touching raw meat, keep the raw meat away from cooked food, and never put cooked meat back on the plate that held it raw.",
-   "Heat the grill until it is properly hot before the meat goes on, because meat on a cold grill sticks and cooks unevenly."
+   "Serve the merguez hot with flatbread and chopped onion. This version uses only the halal ingredients listed. Wash your hands after touching raw meat, keep the raw meat away from cooked food, and never put cooked meat back on the plate that held it raw."
   ],
   "steps_bn": [
    "একটি বড় বাটিতে কিমা করা ভেড়ার মাংস রসুন, হারিসা, জিরা গুঁড়া, প্যাপরিকা, ধনে গুঁড়া, মৌরি বীজ, লবণ, গোলমরিচ ও অলিভ অয়েলসহ রাখুন৤ কাঁচা মাংস ধরার পর হাত ধুয়ে নিন, কাঁচা মাংস রান্না করা খাবার থেকে দূরে রাখুন, আর রান্না করা মাংস কাঁচা মাংস রাখা প্লেটে রাখবেন না৤",
@@ -10975,8 +11324,7 @@
    "রান্নার সময় ধোঁয়ার গন্ধ খেয়াল করুন: গরম ও কাঠের মতো গন্ধ আসা উচিত, আর তীব্র ঝাঁঝালো গন্ধ হলে আঁচ বেশি৤",
    "মারগেজ প্রতিদিক ৩ মিনিট করে গ্রিল করুন৤ শুরু করার আগে লম্বা চিমটা ও পরিষ্কার প্লেট তৈরি রাখুন, যাতে গ্রিলে গরম মাংস রেখে সেগুলো খুঁজতে না হয়৤",
    "আলতোভাবে উল্টে দিন, যতক্ষণ না বাদামি হয় ও ভেতরে পুরোপুরি সেদ্ধ হয়৤ বাইরে খুব তাড়াতাড়ি বাদামি হলে মাংস ২ মিনিটের জন্য গ্রিলের ঠান্ডা দিকে সরিয়ে নিন, যাতে পুড়ে না গিয়ে ভেতরটা রান্না হতে পারে৤",
-   "মারগেজ ফ্ল্যাটব্রেড ও কুচি করা পেঁয়াজসহ গরম গরম পরিবেশন করুন৤ এই রেসিপিতে তালিকাভুক্ত হালাল উপকরণই ব্যবহার করা হয়েছে৤ কাঁচা মাংস ধরার পর হাত ধুয়ে নিন, কাঁচা মাংস রান্না করা খাবার থেকে দূরে রাখুন, আর রান্না করা মাংস কাঁচা মাংস রাখা প্লেটে রাখবেন না৤",
-   "মাংস দেওয়ার আগে গ্রিল ভালোভাবে গরম করে নিন, কারণ ঠান্ডা গ্রিলে মাংস লেগে যায় আর অসমানভাবে রান্না হয়৤"
+   "মারগেজ ফ্ল্যাটব্রেড ও কুচি করা পেঁয়াজসহ গরম গরম পরিবেশন করুন৤ এই রেসিপিতে তালিকাভুক্ত হালাল উপকরণই ব্যবহার করা হয়েছে৤ কাঁচা মাংস ধরার পর হাত ধুয়ে নিন, কাঁচা মাংস রান্না করা খাবার থেকে দূরে রাখুন, আর রান্না করা মাংস কাঁচা মাংস রাখা প্লেটে রাখবেন না৤"
   ],
   "photos": [
    "/img/recipes/algerian-merguez-1.webp",
@@ -11027,12 +11375,14 @@
    "flatbreads",
    "piyaj"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Algerian Merguez is a BBQ & Grill dish from Algeria.",
+  "description_bn": "আলজেরিয়ান মারগেজ রেসিপি — Algeria এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [
    "Sausage casings, soaked, or metal skewers"
   ],
-  "cuisines": [],
+  "cuisines": [
+   "Algeria"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11153,10 +11503,12 @@
    "modhu",
    "lebur-rosh"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Algerian Makroud is a Desserts & Sweets dish from Algeria.",
+  "description_bn": "আলজেরিয়ান মাকরুদ রেসিপি — Algeria এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Algeria"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11271,10 +11623,12 @@
    "lobon-chikon",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Algerian Chtitha Sardines is a Fish & Seafood dish from Algeria.",
+  "description_bn": "আলজেরীয় ছতিতা সার্ডিন রেসিপি — Algeria এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Algeria"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11390,10 +11744,12 @@
    "dhonepata",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Algerian Chorba Frik is a Soup dish from Algeria.",
+  "description_bn": "আলজেরিয়ান চোরবা ফ্রিক রেসিপি — Algeria এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Algeria"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11508,10 +11864,12 @@
    "lobon-chikon",
    "murgi-stock"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Algerian Rechta is a Noodles & Pasta dish from Algeria.",
+  "description_bn": "আলজেরিয়ান রেশতা রেসিপি — Algeria এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Algeria"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11619,10 +11977,12 @@
   "optional": [
    "semolina"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Algerian Kesra is a Bread & Roti dish from Algeria.",
+  "description_bn": "আলজেরিয়ান কেসরা রেসিপি — Algeria এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Algeria"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11730,10 +12090,12 @@
    "mint-leaves-to-garnish"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Algerian Atay Tea is a Drinks dish from Algeria.",
+  "description_bn": "আলজেরিয়ান আতায় চা রেসিপি — Algeria এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Algeria"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11841,10 +12203,12 @@
    "pani"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Algerian Chorba is a Soup dish from Algeria.",
+  "description_bn": "আলজেরিয়ান চোরবা রেসিপি — Algeria এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Algeria"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11962,10 +12326,12 @@
    "black-pepper",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Algerian Méchoui is a BBQ & Grill dish from Algeria.",
+  "description_bn": "আলজেরিয়ান মেচুই রেসিপি — Algeria এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Algeria"
+  ],
   "unified_from": "blog"
  },
  {
@@ -12067,10 +12433,12 @@
    "ice"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Algerian Mint Tea is a Drinks dish from Algeria.",
+  "description_bn": "আলজেরিয়ান পুদিনা চা রেসিপি — Algeria এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Algeria"
+  ],
   "unified_from": "blog"
  },
  {
@@ -12185,10 +12553,12 @@
    "fennel-seeds",
    "moida"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Kesra Bread is a Bread & Roti dish from Algeria.",
+  "description_bn": "কেসরা রুটি রেসিপি — Algeria এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Algeria"
+  ],
   "unified_from": "blog"
  },
  {
@@ -12231,17 +12601,17 @@
    "জলপাই তেল"
   ],
   "steps_en": [
-   "Wash and prepare Chhola, Beef, Onion, Tomato and Harissa Paste — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chickpeas, Beef, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Paprika and Coriander Leaves and stir until fragrant.",
-   "Add Chhola, Beef, Tomato and Harissa Paste and stir to mix everything together.",
+   "Add Chickpeas, Beef, Tomato and Harissa Paste and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli, Caraway Seeds and Olive Oil near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ছোলা, গরুর মাংস, পেঁয়াজ, টমেটো ও হারিসা পেস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ছোলা, গরুর মাংস, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর পাপরিকা ও ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ছোলা, গরুর মাংস, টমেটো ও হারিসা পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12253,7 +12623,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1344.0,
    "protein": 85.9,
@@ -12298,7 +12668,10 @@
   "description": "Algiers chickpea and beef stew with paprika and harissa.",
   "description_bn": "পাপরিকা ও হারিসা দিয়ে আলজিয়ার্সের ছোলা ও গরুর মাংসের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "tchicha-dz",
@@ -12338,7 +12711,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Barley, Lamb, Tomato, Onion and Celery — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lamb, Tomato, Onion and Celery — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
    "Add Barley, Lamb, Tomato and Celery and stir to mix everything together.",
@@ -12348,7 +12721,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "যব, ভেড়ার মাংস, টমেটো, পেঁয়াজ ও সেলারি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার মাংস, টমেটো, পেঁয়াজ ও সেলারি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "যব, ভেড়ার মাংস, টমেটো ও সেলারি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12360,7 +12733,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1313.0,
    "protein": 67.1,
@@ -12404,7 +12777,10 @@
   "description": "Hearty barley soup with lamb, tomato and fresh herbs.",
   "description_bn": "ভেড়ার মাংস, টমেটো ও তাজা ভেষজ দিয়ে তৈরি যবের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "trid-dz",
@@ -12444,17 +12820,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Chicken, Chhola and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Chickpeas and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Cinnamon and Saffron and stir until fragrant.",
-   "Add Moida (Refined Flour), Chicken and Chhola and stir to mix everything together.",
+   "Add Refined Flour, Chicken and Chickpeas and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Almond, Kishmish (Raisins) and Black Pepper near the end so they stay fresh.",
+   "Stir in Almond, Raisins and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, মুরগি, ছোলা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, ছোলা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর দারুচিনি ও জাফরান দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, মুরগি ও ছোলা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12466,7 +12842,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1905.5,
    "protein": 120.7,
@@ -12510,7 +12886,10 @@
   "description": "Fine layered pastry served with chicken and chickpea stew.",
   "description_bn": "মুরগি ও ছোলার ঝোলের সঙ্গে পরিবেশিত পাতলা স্তরযুক্ত পেস্ট্রি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "kaak-dz",
@@ -12550,10 +12929,10 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Get Moida (Refined Flour), Sugar and Yeast ready before you start.",
+   "Get Refined Flour, Sugar and Yeast ready before you start.",
    "Heat Butter and Milk in a large pot over medium heat.",
    "Add Aniseed and Sesame Seeds and stir until fragrant.",
-   "Add Moida (Refined Flour), Sugar, Yeast and Milk and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Yeast and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Egg, Orange Zest and Vanilla Bean near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12572,7 +12951,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1161.1,
    "protein": 40.3,
@@ -12616,7 +12995,10 @@
   "description": "Aniseed-scented Algerian ring bread with sesame.",
   "description_bn": "মৌরির সুগন্ধ ও তিল দেওয়া আলজেরীয় গোল রুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "couscous-poulet-dz",
@@ -12658,17 +13040,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Couscous, Chicken, Carrot, Pumpkin, Chhola, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Carrot, Pumpkin, Chickpeas, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Couscous, Chicken, Carrot, Pumpkin, Chhola and Tomato and stir to mix everything together.",
+   "Add Couscous, Chicken, Carrot, Pumpkin, Chickpeas and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Harissa Paste, Kishmish (Raisins) and Coriander Leaves near the end so they stay fresh.",
+   "Stir in Harissa Paste, Raisins and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কুসকুস, মুরগি, গাজর, কুমড়া, ছোলা, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, গাজর, কুমড়া, ছোলা, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "কুসকুস, মুরগি, গাজর, কুমড়া, ছোলা ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12680,7 +13062,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1666.2,
    "protein": 116.2,
@@ -12711,7 +13093,7 @@
    "couscous",
    "murgi",
    "gajor",
-   "kumra",
+   "pumpkin",
    "chhola",
    "piyaj",
    "roshun",
@@ -12725,7 +13107,10 @@
   "description": "Steamed couscous with chicken and garden vegetables.",
   "description_bn": "মুরগি ও বাগানের সবজি দিয়ে পরিবেশিত ভাপা কুসকুস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "couscous-lait-dz",
@@ -12763,10 +13148,10 @@
    "গোলাপ জল"
   ],
   "steps_en": [
-   "Get Couscous, Sugar and Kishmish (Raisins) ready before you start.",
+   "Get Couscous, Sugar and Raisins ready before you start.",
    "Heat Milk and Butter in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Couscous, Sugar, Kishmish (Raisins), Milk and Rose Water and stir to mix everything together.",
+   "Add Couscous, Sugar, Raisins, Milk and Rose Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Almond, Dates and Rose Water near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12785,7 +13170,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1286.7,
    "protein": 31.4,
@@ -12828,7 +13213,10 @@
   "description": "Sweet milk couscous with cinnamon, raisins and butter.",
   "description_bn": "দারুচিনি, কিশমিশ ও মাখন দিয়ে তৈরি মিষ্টি দুধের কুসকুস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "dolma-dz",
@@ -12868,10 +13256,10 @@
    "পুদিনা"
   ],
   "steps_en": [
-   "Wash and prepare Cabbage, Basmati Rice (General), Beef, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cabbage, Basmati Rice, Beef, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Cabbage, Basmati Rice (General), Beef and Tomato and stir to mix everything together.",
+   "Add Cabbage, Basmati Rice, Beef and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon, Black Pepper and Mint near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -12890,7 +13278,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1359.2,
    "protein": 71.9,
@@ -12934,7 +13322,10 @@
   "description": "Cabbage leaves stuffed with spiced rice and minced beef.",
   "description_bn": "মশলাদার ভাত ও কিমা করা গরুর মাংস ভরা বাঁধাকপির পাতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "taktouka-dz",
@@ -12994,7 +13385,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 314.6,
    "protein": 5.7,
@@ -13037,7 +13428,10 @@
   "description": "Slow-cooked tomato and pepper salad with garlic and paprika.",
   "description_bn": "রসুন ও পাপরিকা দিয়ে ধীরে রান্না করা টমেটো ও মরিচের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "msemen-dz",
@@ -13075,11 +13469,11 @@
    "তিল"
   ],
   "steps_en": [
-   "Get Moida (Refined Flour), Semolina (Suji), Sugar and Yeast ready before you start.",
+   "Get Refined Flour, Semolina, Sugar and Yeast ready before you start.",
    "Heat Butter and Milk in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Semolina (Suji), Sugar, Yeast and Milk and stir to mix everything together.",
+   "Add Refined Flour, Semolina, Sugar, Yeast and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Honey (Modhu), Egg and Sesame Seeds near the end so they stay fresh.",
+   "Stir in Honey, Egg and Sesame Seeds near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -13095,7 +13489,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1540.8,
    "protein": 52.6,
@@ -13138,7 +13532,10 @@
   "description": "Flaky square flatbread, crisp outside and soft inside.",
   "description_bn": "বাইরে মুচমুচে ও ভেতরে নরম বর্গাকার পরতযুক্ত রুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "dziriettes-dz",
@@ -13176,16 +13573,16 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Wash and prepare Almond, Sugar, Moida (Refined Flour), Egg, Lemon and Orange Zest — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg, Lemon and Orange Zest — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Almond, Sugar, Moida (Refined Flour), Egg, Lemon, Orange Zest and Rose Water and stir to mix everything together.",
+   "Add Almond, Sugar, Refined Flour, Egg, Lemon, Orange Zest and Rose Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Pistachio (Pesta Badam), Rose Water and Vanilla Bean near the end so they stay fresh.",
+   "Stir in Pistachio, Rose Water and Vanilla Bean near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কাঠবাদাম, চিনি, ময়দা, ডিম, লেবু ও কমলার খোসা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম, লেবু ও কমলার খোসা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "কাঠবাদাম, চিনি, ময়দা, ডিম, লেবু, কমলার খোসা ও গোলাপ জল দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13196,7 +13593,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1297.2,
    "protein": 46.6,
@@ -13239,7 +13636,10 @@
   "description": "Delicate almond cookies scented with lemon and orange zest.",
   "description_bn": "লেবু ও কমলার খোসার সুগন্ধে তৈরি নরম বাদামের কুকি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "tajine-poulet-pruneaux-dz",
@@ -13281,10 +13681,10 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Dried Plums (Prunes) and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Dried Plums and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Cinnamon, Turmeric and Black Pepper and stir until fragrant.",
-   "Add Chicken and Dried Plums (Prunes) and stir to mix everything together.",
+   "Add Chicken and Dried Plums and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Almond, Lemon and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -13303,7 +13703,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 732.4,
    "protein": 73.0,
@@ -13348,7 +13748,10 @@
   "description": "Chicken tajine slow cooked with prunes, cinnamon and ginger.",
   "description_bn": "শুকনো আলুবোখারা, দারুচিনি ও আদা দিয়ে ধীরে রান্না মুরগির তাজিন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "couscous-dattes-dz",
@@ -13388,17 +13791,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Couscous, Dates, Onion, Almond, Kishmish (Raisins) and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Dates and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Cinnamon and stir until fragrant.",
-   "Add Couscous, Dates, Almond, Kishmish (Raisins) and Sugar and stir to mix everything together.",
+   "Add Couscous, Dates, Almond, Raisins and Sugar and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Walnut and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কুসকুস, খেজুর, পেঁয়াজ, কাঠবাদাম, কিশমিশ ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "খেজুর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুসকুস, খেজুর, কাঠবাদাম, কিশমিশ ও চিনি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13410,7 +13813,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1476.4,
    "protein": 34.4,
@@ -13454,7 +13857,10 @@
   "description": "Sweet steamed couscous with dates, almonds and cinnamon.",
   "description_bn": "খেজুর, বাদাম ও দারুচিনি দিয়ে মিষ্টি ভাপানো কুসকুস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "sardines-escabeche-dz",
@@ -13494,7 +13900,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Sardine, Vinegar and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sardine and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and Onion and cook until soft and fragrant, stirring often, then add Bay Leaf, Black Pepper and Paprika and stir until fragrant.",
    "Add Sardine and Vinegar and stir to mix everything together.",
@@ -13504,7 +13910,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "সার্ডিন মাছ, ভিনেগার ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সার্ডিন মাছ ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর তেজপাতা, গোলমরিচ ও পাপরিকা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "সার্ডিন মাছ ও ভিনেগার দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13516,7 +13922,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 598.4,
    "protein": 40.8,
@@ -13560,7 +13966,10 @@
   "description": "Fried sardines marinated in a tangy vinegar and spice dressing.",
   "description_bn": "ভিনেগার ও মশলার টক ঝোলে মাখানো ভাজা সারদিন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "tajine-poulet-citron-dz",
@@ -13600,17 +14009,17 @@
    "জাফরান"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Lemon, Olives (Zaytun), Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Lemon, Olives and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Turmeric and stir until fragrant.",
-   "Add Chicken, Lemon and Olives (Zaytun) and stir to mix everything together.",
+   "Add Chicken, Lemon and Olives and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper and Saffron near the end so they stay fresh.",
    "Sprinkle over Parsley and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, লেবু, অলিভ / জয়তুন, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, লেবু, অলিভ / জয়তুন ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর হলুদ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, লেবু ও অলিভ / জয়তুন দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13622,7 +14031,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 494.3,
    "protein": 66.0,
@@ -13666,7 +14075,10 @@
   "description": "Chicken tajine with preserved lemons, olives and ginger.",
   "description_bn": "সংরক্ষিত লেবু, জলপাই ও আদা দিয়ে মুরগির তাজিন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "couscous-mouton-dz",
@@ -13708,17 +14120,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Couscous, Lamb, Onion, Tomato, Carrot, Chhola and Harissa Paste — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lamb, Onion, Tomato, Carrot and Chickpeas — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Couscous, Lamb, Tomato, Carrot, Chhola and Harissa Paste and stir to mix everything together.",
+   "Add Couscous, Lamb, Tomato, Carrot, Chickpeas and Harissa Paste and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum, Parsley and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কুসকুস, ভেড়ার মাংস, পেঁয়াজ, টমেটো, গাজর, ছোলা ও হারিসা পেস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার মাংস, পেঁয়াজ, টমেটো, গাজর ও ছোলা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "কুসকুস, ভেড়ার মাংস, টমেটো, গাজর, ছোলা ও হারিসা পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13730,7 +14142,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1769.2,
    "protein": 91.7,
@@ -13775,7 +14187,10 @@
   "description": "Steamed couscous with lamb, chickpeas and garden vegetables.",
   "description_bn": "ভেড়ার মাংস, ছোলা ও সবজি দিয়ে ভাপানো কুসকুস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "chorba-mouton-dz",
@@ -13817,10 +14232,10 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Lamb, Onion, Tomato, Chhola and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lamb, Onion, Tomato, Chickpeas and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and Turmeric and stir until fragrant.",
-   "Add Lamb, Tomato, Chhola and Capsicum and stir to mix everything together.",
+   "Add Lamb, Tomato, Chickpeas and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon, Black Pepper and Parsley near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -13839,7 +14254,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1178.0,
    "protein": 72.3,
@@ -13884,7 +14299,10 @@
   "description": "Rich lamb soup with chickpeas, tomato and fresh coriander.",
   "description_bn": "ছোলা, টমেটো ও তাজা ধনেপাতা দিয়ে সমৃদ্ধ ভেড়ার মাংসের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "tajine-kefta-oeufs-dz",
@@ -13948,7 +14366,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 797.4,
    "protein": 71.0,
@@ -13993,7 +14411,10 @@
   "description": "Beef meatballs poached in tomato sauce with eggs on top.",
   "description_bn": "টমেটো সসে রান্না গরুর কোফতা, উপরে ডিম দিয়ে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "brik-thon-dz",
@@ -14033,17 +14454,17 @@
    "হারিসা পেস্ট"
   ],
   "steps_en": [
-   "Wash and prepare Tuna, Egg, Moida (Refined Flour), Onion, Parsley, Lemon and Capers — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tuna, Egg, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Tuna, Egg, Moida (Refined Flour), Lemon and Capers and stir to mix everything together.",
+   "Add Tuna, Egg, Refined Flour, Lemon and Capers and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Olives (Zaytun) and Harissa Paste near the end so they stay fresh.",
+   "Stir in Olives and Harissa Paste near the end so they stay fresh.",
    "Sprinkle over Parsley and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "টুনা মাছ, ডিম, ময়দা, পেঁয়াজ, পার্সলে, লেবু ও কেপার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টুনা মাছ, ডিম, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "টুনা মাছ, ডিম, ময়দা, লেবু ও কেপার দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14055,7 +14476,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1306.3,
    "protein": 83.3,
@@ -14099,7 +14520,10 @@
   "description": "Crisp pastry parcel filled with tuna, egg and capers.",
   "description_bn": "টুনা, ডিম ও কেপার ভরা মচমচে পেস্ট্রি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "sardines-chermoula-dz",
@@ -14161,7 +14585,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 601.2,
    "protein": 41.5,
@@ -14205,7 +14629,10 @@
   "description": "Grilled sardines in a fresh chermoula herb and lemon marinade.",
   "description_bn": "তাজা শেরমুলা ভেষজ ও লেবুর মাখনে গ্রিল করা সারদিন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "tajine-mouton-olives-dz",
@@ -14245,17 +14672,17 @@
    "জাফরান"
   ],
   "steps_en": [
-   "Wash and prepare Lamb, Olives (Zaytun), Onion, Lemon and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lamb, Olives, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Turmeric and stir until fragrant.",
-   "Add Lamb, Olives (Zaytun) and Lemon and stir to mix everything together.",
+   "Add Lamb, Olives and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper and Saffron near the end so they stay fresh.",
    "Sprinkle over Parsley and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ভেড়ার মাংস, অলিভ / জয়তুন, পেঁয়াজ, লেবু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার মাংস, অলিভ / জয়তুন, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর হলুদ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভেড়ার মাংস, অলিভ / জয়তুন ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14267,7 +14694,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 650.3,
    "protein": 41.6,
@@ -14311,7 +14738,10 @@
   "description": "Slow cooked lamb tajine with green olives and lemon.",
   "description_bn": "সবুজ জলপাই ও লেবু দিয়ে ধীরে রান্না ভেড়ার মাংসের তাজিন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "couscous-aux-crevettes-alg",
@@ -14351,17 +14781,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Couscous, Shrimp (Prawns), Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Couscous, Shrimp (Prawns), Tomato and Capsicum and stir to mix everything together.",
+   "Add Couscous, Shrimp, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কুসকুস, চিংড়ি, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুসকুস, চিংড়ি, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14373,7 +14803,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 994.3,
    "protein": 54.4,
@@ -14417,7 +14847,10 @@
   "description": "Steamed couscous served with shrimp simmered in a spiced tomato sauce.",
   "description_bn": "মসলাদার টমেটো সসে রান্না করা চিংড়ির সঙ্গে পরিবেশিত ভাপা কুসকুস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "chorba-aux-lentilles",
@@ -14479,7 +14912,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 832.2,
    "protein": 42.0,
@@ -14523,7 +14956,10 @@
   "description": "Hearty lentil soup with tomato, celery, cinnamon and cumin.",
   "description_bn": "টমেটো, সেলারি, দারুচিনি ও জিরা দিয়ে তৈরি পুষ্টিকর মসুর ডালের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "tajine-aux-pois-chiches",
@@ -14585,7 +15021,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 854.3,
    "protein": 36.6,
@@ -14629,7 +15065,10 @@
   "description": "Chickpeas slow-cooked with tomato, pepper and cumin in a tajine.",
   "description_bn": "তাজিনে টমেটো, ক্যাপসিকাম ও জিরা দিয়ে ধীরে রান্না করা ছোলা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "tajine-aux-aubergines",
@@ -14669,10 +15108,10 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Coriander Leaves and stir until fragrant.",
-   "Add Eggplant (Brinjal), Tomato and Capsicum and stir to mix everything together.",
+   "Add Eggplant, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Parsley near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -14691,7 +15130,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 342.6,
    "protein": 6.8,
@@ -14735,7 +15174,10 @@
   "description": "Eggplant tajine with tomato, pepper and garlic.",
   "description_bn": "টমেটো, ক্যাপসিকাম ও রসুন দিয়ে তৈরি বেগুনের তাজিন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "chorba-au-potiron",
@@ -14797,7 +15239,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 509.3,
    "protein": 6.9,
@@ -14841,7 +15283,10 @@
   "description": "Smooth pumpkin soup with carrot, cumin and cream.",
   "description_bn": "গাজর, জিরা ও ক্রিম দিয়ে তৈরি মসৃণ কুমড়ার স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "algerian-date-cake",
@@ -14881,9 +15326,9 @@
    "লেবু"
   ],
   "steps_en": [
-   "Measure out Dates, Moida (Refined Flour), Egg, Baking Powder, Sugar and Walnut so everything is ready before you start.",
+   "Measure out Dates, Refined Flour, Egg, Baking Powder, Sugar and Walnut so everything is ready before you start.",
    "Melt Butter and stir in Cinnamon until fragrant, then mix into the bowl.",
-   "Mix Dates, Moida (Refined Flour), Egg, Baking Powder, Sugar and Walnut together in a large bowl until well combined.",
+   "Mix Dates, Refined Flour, Egg, Baking Powder, Sugar and Walnut together in a large bowl until well combined.",
    "Fold in Vanilla Bean and Lemon.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -14901,7 +15346,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1538.9,
    "protein": 40.7,
@@ -14945,7 +15390,10 @@
   "description": "Moist date cake with cinnamon and walnut.",
   "description_bn": "দারুচিনি ও আখরোট দিয়ে তৈরি নরম খেজুরের কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "algerian-carrot-orange-salad",
@@ -14983,7 +15431,7 @@
    "খেজুর"
   ],
   "steps_en": [
-   "Wash Carrot, Sugar, Lemon, Orange Blossom Water and Walnut and cut into even pieces.",
+   "Wash Carrot and Lemon and cut into even pieces.",
    "Put Carrot, Sugar, Lemon, Orange Blossom Water and Walnut in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Sprinkle over Cinnamon and toss once more.",
@@ -14992,7 +15440,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "গাজর, চিনি, লেবু, কমলা ফুলের পানি ও আখরোট ধুয়ে সমান টুকরো করে কাটুন।",
+   "গাজর ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে গাজর, চিনি, লেবু, কমলা ফুলের পানি ও আখরোট রাখুন।",
    "উপরে জলপাই তেল ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে দারুচিনি ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -15003,7 +15451,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 756.1,
    "protein": 8.3,
@@ -15046,7 +15494,10 @@
   "description": "Shredded carrot with orange, cinnamon and orange blossom water.",
   "description_bn": "কমলা, দারুচিনি ও কমলার ফুলের পানি দিয়ে তৈরি কুচানো গাজরের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "algerian-sesame-biscuits",
@@ -15084,17 +15535,17 @@
    "দারুচিনি"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Sugar, Egg, Baking Powder and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Sesame Seeds and stir until fragrant.",
-   "Add Moida (Refined Flour), Sugar, Egg, Baking Powder and Vanilla Bean and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Egg, Baking Powder and Vanilla Bean and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Cinnamon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চিনি, ডিম, বেকিং পাউডার ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "তিল দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, চিনি, ডিম, বেকিং পাউডার ও ভ্যানিলা বিন দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15106,7 +15557,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1094.4,
    "protein": 35.3,
@@ -15149,7 +15600,10 @@
   "description": "Crisp sesame biscuits with butter and vanilla.",
   "description_bn": "মাখন ও ভ্যানিলা দিয়ে তৈরি মুচমুচে তিলের বিস্কুট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "algerian-baked-sea-bream",
@@ -15189,7 +15643,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Sea Bream, Tomato, Onion, Lemon and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sea Bream, Tomato, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Rub Sea Bream, Tomato and Lemon all over with Garlic and Black Pepper.",
    "Brush the grill pan with Olive Oil and heat it over medium-high heat.",
    "Grill Sea Bream, Tomato and Lemon until cooked through and lightly charred at the edges, turning once.",
@@ -15198,7 +15652,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "সি ব্রিম মাছ, টমেটো, পেঁয়াজ, লেবু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সি ব্রিম মাছ, টমেটো, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "সি ব্রিম মাছ, টমেটো ও লেবু-এর গায়ে রসুন ও গোলমরিচ ভালো করে মাখুন।",
    "গ্রিল প্যানে জলপাই তেল মাখিয়ে মাঝারি-বেশি আঁচে গরম করুন।",
    "সি ব্রিম মাছ, টমেটো ও লেবু গ্রিল করুন, একবার উল্টে, যতক্ষণ না ভালোভাবে রান্না হয় ও কিনারায় হালকা পোড়া দাগ পড়ে।",
@@ -15209,7 +15663,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 449.1,
    "protein": 33.8,
@@ -15253,7 +15707,10 @@
   "description": "Whole sea bream baked with tomato, lemon and parsley.",
   "description_bn": "টমেটো, লেবু ও পার্সলে দিয়ে বেক করা আস্ত সি ব্রিম মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "algerian-potato-egg-tajine",
@@ -15295,7 +15752,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Egg, Tomato, Onion, Capsicum and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Egg, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Potato, Egg, Tomato and Capsicum and stir to mix everything together.",
@@ -15305,7 +15762,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, ডিম, টমেটো, পেঁয়াজ, ক্যাপসিকাম ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, ডিম, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, ডিম, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15317,7 +15774,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 592.1,
    "protein": 21.9,
@@ -15362,7 +15819,10 @@
   "description": "Potato and egg tajine with tomato, pepper and parsley.",
   "description_bn": "টমেটো, ক্যাপসিকাম ও পার্সলে দিয়ে তৈরি আলু ও ডিমের তাজিন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "salade-oranges-algeria",
@@ -15396,7 +15856,7 @@
    "দারুচিনি"
   ],
   "steps_en": [
-   "Wash Mandarin Orange, Dates, Walnut, Orange Blossom Water and Sugar and cut into even pieces.",
+   "Wash Mandarin Orange and Dates and cut into even pieces.",
    "Put Mandarin Orange, Dates, Walnut, Orange Blossom Water and Sugar in a large bowl.",
    "Toss everything together gently.",
    "Add Almond and Cinnamon and mix once more.",
@@ -15404,7 +15864,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "কমলা, খেজুর, আখরোট, কমলা ফুলের পানি ও চিনি ধুয়ে সমান টুকরো করে কাটুন।",
+   "কমলা ও খেজুর ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে কমলা, খেজুর, আখরোট, কমলা ফুলের পানি ও চিনি রাখুন।",
    "সবকিছু হালকা করে মিশিয়ে নিন।",
    "কাঠবাদাম ও দারুচিনি যোগ করে আরও একবার মিশিয়ে নিন।",
@@ -15414,7 +15874,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 743.5,
    "protein": 13.6,
@@ -15455,7 +15915,10 @@
   "description": "Sweet orange salad with dates, walnuts and orange blossom water.",
   "description_bn": "খেজুর, আখরোট ও কমলাফুলের জল দিয়ে মিষ্টি কমলার সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "chorba-pois-chiches-algeria",
@@ -15495,10 +15958,10 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Chhola, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chickpeas, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves, Turmeric, Cumin and Black Pepper and stir until fragrant.",
-   "Add Chhola and Tomato and stir to mix everything together.",
+   "Add Chickpeas and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Parsley near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -15517,7 +15980,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 680.8,
    "protein": 34.2,
@@ -15561,7 +16024,10 @@
   "description": "Hearty chickpea soup with tomato, herbs and warm spices.",
   "description_bn": "টমেটো, শাক ও মশলা দিয়ে তৈরি ঘন ছোলার স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "tajine-pommes-terre-algeria",
@@ -15601,7 +16067,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Tomato, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Paprika and Black Pepper and stir until fragrant.",
    "Add Potato and Tomato and stir to mix everything together.",
@@ -15611,7 +16077,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, টমেটো, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর পাপরিকা ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15623,7 +16089,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 557.4,
    "protein": 20.4,
@@ -15667,7 +16133,10 @@
   "description": "Slow-cooked potato tajine in spiced tomato sauce.",
   "description_bn": "মশলাদার টমেটোর সসে ধীরে রান্না করা আলুর তাজিন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "mhalbi-algeria",
@@ -15706,9 +16175,9 @@
    "Get Sugar, Corn Flour, Orange Blossom Water and Almond ready before you start.",
    "Heat Milk in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Sugar, Corn Flour, Orange Blossom Water, Almond, Milk and Golap Jol (Rose Water) and stir to mix everything together.",
+   "Add Sugar, Corn Flour, Orange Blossom Water, Almond, Milk and Rose Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Pesta (Pistachio) and Golap Jol (Rose Water) near the end so they stay fresh.",
+   "Stir in Pistachio and Rose Water near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -15725,7 +16194,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 751.3,
    "protein": 20.6,
@@ -15767,7 +16236,10 @@
   "description": "Silky milk pudding scented with orange blossom and cinnamon.",
   "description_bn": "কমলাফুলের জল ও দারুচিনির সুগন্ধে মসৃণ দুধের পুডিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "couscous-pois-chiches-algeria",
@@ -15807,17 +16279,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Couscous, Chhola, Carrot, Pumpkin, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chickpeas, Carrot, Pumpkin, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Couscous, Chhola, Carrot, Pumpkin and Tomato and stir to mix everything together.",
+   "Add Couscous, Chickpeas, Carrot, Pumpkin and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Paprika and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কুসকুস, ছোলা, গাজর, কুমড়া, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ছোলা, গাজর, কুমড়া, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুসকুস, ছোলা, গাজর, কুমড়া ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15829,7 +16301,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1285.6,
    "protein": 54.4,
@@ -15860,7 +16332,7 @@
    "couscous",
    "chhola",
    "gajor",
-   "kumra",
+   "pumpkin",
    "piyaj",
    "tomato",
    "roshun",
@@ -15873,7 +16345,10 @@
   "description": "Steamed couscous served with chickpeas and vegetables.",
   "description_bn": "ছোলা ও সবজি দিয়ে পরিবেশিত ভাপা কুসকুস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "tajine-poulet-champignons-algeria",
@@ -15913,7 +16388,7 @@
    "থাইম"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Button Mushroom, Onion, Lemon and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Button Mushroom, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Chicken, Button Mushroom, Lemon and Cream and stir to mix everything together.",
@@ -15923,7 +16398,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, বাটন মাশরুম, পেঁয়াজ, লেবু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, বাটন মাশরুম, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম ও জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, বাটন মাশরুম, লেবু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15935,7 +16410,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 793.3,
    "protein": 71.0,
@@ -15979,7 +16454,10 @@
   "description": "Chicken tajine with mushrooms in a creamy lemon sauce.",
   "description_bn": "ক্রিমি লেবুর সসে মাশরুম দিয়ে রান্না করা মুরগির তাজিন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "chorba-boeuf-algeria",
@@ -16019,17 +16497,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Tomato, Onion, Vermicelli (Semai) and Chhola — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Tomato, Onion and Chickpeas — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and Turmeric and stir until fragrant.",
-   "Add Beef, Tomato, Vermicelli (Semai) and Chhola and stir to mix everything together.",
+   "Add Beef, Tomato, Vermicelli and Chickpeas and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Black Pepper near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, টমেটো, পেঁয়াজ, সেমাই ও ছোলা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, টমেটো, পেঁয়াজ ও ছোলা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা ও হলুদ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর মাংস, টমেটো, সেমাই ও ছোলা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16041,7 +16519,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1517.4,
    "protein": 97.4,
@@ -16085,7 +16563,10 @@
   "description": "Rich beef soup with vermicelli, chickpeas and herbs.",
   "description_bn": "ভার্মিসেলি, ছোলা ও শাক দিয়ে তৈরি ঘন গরুর মাংসের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "tajine-veau-olives-algeria",
@@ -16125,10 +16606,10 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Veal (Calf), Green Olives, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Veal, Green Olives, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Dried Ginger Powder and cook until soft and fragrant, stirring often, then add Saffron and Black Pepper and stir until fragrant.",
-   "Add Veal (Calf), Green Olives and Lemon and stir to mix everything together.",
+   "Add Veal, Green Olives and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Tomato near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
@@ -16147,7 +16628,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 467.8,
    "protein": 34.1,
@@ -16191,7 +16672,10 @@
   "description": "Tender veal tajine with green olives, lemon and saffron.",
   "description_bn": "সবুজ জলপাই, লেবু ও জাফরান দিয়ে রান্না করা নরম বাছুরের তাজিন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "brik-poulet-algeria",
@@ -16229,7 +16713,7 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Brik Pastry, Chicken, Egg, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Brik Pastry, Chicken and Egg and stir to mix everything together.",
@@ -16239,7 +16723,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ব্রিক পেস্ট্রি, মুরগি, ডিম, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ব্রিক পেস্ট্রি, মুরগি ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16251,7 +16735,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1039.8,
    "protein": 84.8,
@@ -16294,7 +16778,10 @@
   "description": "Crisp pastry triangles filled with chicken and egg.",
   "description_bn": "মুরগি ও ডিম ভরা মচমচে পেস্ট্রির ত্রিভুজ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "couscous-thon-algeria",
@@ -16334,7 +16821,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Couscous, Tuna, Tomato, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tuna, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Paprika and Black Pepper and stir until fragrant.",
    "Add Couscous, Tuna and Tomato and stir to mix everything together.",
@@ -16344,7 +16831,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কুসকুস, টুনা মাছ, টমেটো, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টুনা মাছ, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর পাপরিকা ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুসকুস, টুনা মাছ ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16356,7 +16843,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1108.1,
    "protein": 71.2,
@@ -16400,7 +16887,10 @@
   "description": "Steamed couscous topped with spiced tuna and tomato sauce.",
   "description_bn": "মশলাদার টুনা ও টমেটোর সস দিয়ে পরিবেশিত ভাপা কুসকুস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "chorba-hamra-dz",
@@ -16440,10 +16930,10 @@
    "জিরা"
   ],
   "steps_en": [
-   "Wash and prepare Tomato, Chhola, Lamb and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato, Chickpeas, Lamb and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and Paprika and stir until fragrant.",
-   "Add Tomato, Chhola and Lamb and stir to mix everything together.",
+   "Add Tomato, Chickpeas and Lamb and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Celery, Lemon and Cumin near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -16462,7 +16952,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1168.5,
    "protein": 72.2,
@@ -16506,7 +16996,10 @@
   "description": "Red tomato soup with chickpeas and lamb, a hearty Algerian chorba.",
   "description_bn": "টমেটো, ছোলা ও মেষশাবকের মাংস দিয়ে লাল স্যুপ, পুষ্টিকর আলজেরীয় চোরবা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "couscous-feves-dz",
@@ -16546,7 +17039,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Couscous, Dried Fava Bean, Carrot, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Dried Fava Bean, Carrot, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Cumin and stir until fragrant.",
    "Add Couscous, Dried Fava Bean, Carrot and Tomato and stir to mix everything together.",
@@ -16556,7 +17049,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কুসকুস, শুকনো ফাভা শিম, গাজর, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "শুকনো ফাভা শিম, গাজর, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর জিরা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুসকুস, শুকনো ফাভা শিম, গাজর ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16568,7 +17061,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1399.4,
    "protein": 63.2,
@@ -16612,7 +17105,10 @@
   "description": "Steamed couscous with broad beans, carrots and cumin, served with harissa.",
   "description_bn": "ব্রড বিন, গাজর ও জিরা দিয়ে ভাপে রান্না করা কুসকুস, হারিসার সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "tajine-boeuf-pruneaux-dz",
@@ -16652,17 +17148,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Dried Plums (Prunes), Onion and Almond — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Dried Plums and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Ginger and cook until soft and fragrant, stirring often, then add Cinnamon and Saffron and stir until fragrant.",
-   "Add Beef, Dried Plums (Prunes) and Almond and stir to mix everything together.",
+   "Add Beef, Dried Plums and Almond and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Sesame Seeds, Honey (Modhu) and Black Pepper near the end so they stay fresh.",
+   "Stir in Sesame Seeds, Honey and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, শুকনো আলুবোখারা, পেঁয়াজ ও কাঠবাদাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, শুকনো আলুবোখারা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর দারুচিনি ও জাফরান দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর মাংস, শুকনো আলুবোখারা ও কাঠবাদাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16674,7 +17170,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 929.0,
    "protein": 62.1,
@@ -16718,7 +17214,10 @@
   "description": "Slow-cooked beef tajine with prunes, cinnamon and almonds, sweet and savoury.",
   "description_bn": "আলুবোখারা, দারুচিনি ও বাদাম দিয়ে ধীরে রান্না করা গরুর মাংসের তাজিন, মিষ্টি ও নোনতা স্বাদের।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "tajine-poulet-safran-dz",
@@ -16760,7 +17259,7 @@
    "জিরা"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Onion, Lemon and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion, Ginger and Garlic and cook until soft and fragrant, stirring often, then add Saffron and stir until fragrant.",
    "Add Chicken and Lemon and stir to mix everything together.",
@@ -16770,7 +17269,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, পেঁয়াজ, লেবু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ, আদা ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর জাফরান দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16782,7 +17281,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 788.4,
    "protein": 72.3,
@@ -16827,7 +17326,10 @@
   "description": "Chicken tajine in a golden saffron sauce with ginger and lemon.",
   "description_bn": "জাফরানের সোনালি সসে আদা ও লেবু দিয়ে রান্না করা মুরগির তাজিন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "bourek-annabi-dz",
@@ -16867,17 +17369,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Potato, Egg, Parsley, Onion and Tuna — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Egg, Onion and Tuna — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Moida (Refined Flour), Potato, Egg and Tuna and stir to mix everything together.",
+   "Add Refined Flour, Potato, Egg and Tuna and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Garlic, Lemon and Capsicum near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, আলু, ডিম, পার্সলে, পেঁয়াজ ও টুনা মাছ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, ডিম, পেঁয়াজ ও টুনা মাছ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, আলু, ডিম ও টুনা মাছ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16889,7 +17391,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1394.5,
    "protein": 87.3,
@@ -16933,7 +17435,10 @@
   "description": "Crisp pastry from Annaba filled with mashed potato, egg, tuna and parsley.",
   "description_bn": "আন্নাবার মচমচে পেস্ট্রি, আলু ভর্তা, ডিম, টুনা ও পার্সলে দিয়ে ভরা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "brik-pommes-terre-dz",
@@ -16973,17 +17478,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Potato, Egg, Parsley and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Moida (Refined Flour), Potato and Egg and stir to mix everything together.",
+   "Add Refined Flour, Potato and Egg and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tuna, Lemon and Capsicum near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, আলু, ডিম, পার্সলে ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, আলু ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16995,7 +17500,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1394.5,
    "protein": 87.3,
@@ -17039,7 +17544,10 @@
   "description": "Thin crisp pastry folded around spiced mashed potato and egg, fried golden.",
   "description_bn": "মসলাদার আলু ভর্তা ও ডিম দিয়ে ভাঁজ করা পাতলা মচমচে পেস্ট্রি, সোনালি করে ভাজা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "frites-omelette-dz",
@@ -17077,7 +17585,7 @@
    "পাউরুটি"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Egg, Onion, Tomato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Egg, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a pan over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Potato, Egg and Tomato in a single layer and fry until golden on one side.",
@@ -17087,7 +17595,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, ডিম, পেঁয়াজ, টমেটো ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, ডিম, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "কড়াই মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, ডিম ও টমেটো এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
@@ -17099,7 +17607,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 775.9,
    "protein": 33.5,
@@ -17142,7 +17650,10 @@
   "description": "Algerian street food of fries folded into a fluffy omelette, served in bread.",
   "description_bn": "আলজেরীয় স্ট্রিট ফুড, ভাজা আলু দিয়ে মোটা ওমলেট, রুটির ভেতরে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "chorba-poisson-dz",
@@ -17204,7 +17715,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 270.8,
    "protein": 32.7,
@@ -17248,7 +17759,10 @@
   "description": "Light fish soup with tomato, herbs and a touch of harissa, from the Algerian coast.",
   "description_bn": "টমেটো, ভেষজ ও সামান্য হারিসা দিয়ে হালকা মাছের স্যুপ, আলজেরীয় উপকূলের পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "couscous-potiron-dz",
@@ -17288,17 +17802,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Couscous, Pumpkin, Chhola, Carrot, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin, Chickpeas, Carrot, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Couscous, Pumpkin, Chhola, Carrot and Tomato and stir to mix everything together.",
+   "Add Couscous, Pumpkin, Chickpeas, Carrot and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Kishmish (Raisins), Harissa Paste and Parsley near the end so they stay fresh.",
+   "Stir in Raisins, Harissa Paste and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কুসকুস, কুমড়া, ছোলা, গাজর, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া, ছোলা, গাজর, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "কুসকুস, কুমড়া, ছোলা, গাজর ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -17310,7 +17824,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1486.4,
    "protein": 53.1,
@@ -17354,7 +17868,10 @@
   "description": "Steamed couscous with sweet pumpkin, chickpeas and carrots in a light broth.",
   "description_bn": "মিষ্টি কুমড়া, ছোলা ও গাজর দিয়ে হালকা ঝোলে ভাপে রান্না করা কুসকুস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  },
  {
   "id": "couscous-navets-dz",
@@ -17396,17 +17913,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Couscous, Turnip, Chhola, Carrot, Onion, Tomato and Lamb — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Turnip, Chickpeas, Carrot, Onion, Tomato and Lamb — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Couscous, Turnip, Chhola, Carrot, Tomato and Lamb and stir to mix everything together.",
+   "Add Couscous, Turnip, Chickpeas, Carrot, Tomato and Lamb and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Harissa Paste, Parsley and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কুসকুস, শালগম, ছোলা, গাজর, পেঁয়াজ, টমেটো ও ভেড়ার মাংস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "শালগম, ছোলা, গাজর, পেঁয়াজ, টমেটো ও ভেড়ার মাংস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "কুসকুস, শালগম, ছোলা, গাজর, টমেটো ও ভেড়ার মাংস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -17418,7 +17935,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1943.1,
    "protein": 91.0,
@@ -17463,6 +17980,9 @@
   "description": "Steamed couscous with turnips, chickpeas and lamb in a spiced vegetable broth.",
   "description_bn": "শালগম, ছোলা ও মেষশাবকের মাংস দিয়ে মসলাদার সবজির ঝোলে ভাপে রান্না করা কুসকুস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Algeria"
+  ]
  }
 ]

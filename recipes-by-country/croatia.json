@@ -107,7 +107,11 @@
    "dhonepata"
   ],
   "description": "Croatian Mushroom Stew — mushrooms stewed with tomato, onion and peppers.",
-  "description_bn": "ক্রোয়েশিয়ান মাশরুমের স্ট্যু — টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে মাশরুমের স্ট্যু।"
+  "description_bn": "ক্রোয়েশিয়ান মাশরুমের স্ট্যু — টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে মাশরুমের স্ট্যু।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "croatian-bean-soup",
@@ -217,7 +221,11 @@
    "capsicum"
   ],
   "description": "Croatian Bean Soup — hearty bean soup with carrot, tomato and onion.",
-  "description_bn": "ক্রোয়েশিয়ান শিমের স্যুপ — গাজর, টমেটো ও পেঁয়াজ দিয়ে ঘন শিমের স্যুপ।"
+  "description_bn": "ক্রোয়েশিয়ান শিমের স্যুপ — গাজর, টমেটো ও পেঁয়াজ দিয়ে ঘন শিমের স্যুপ।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "croatian-banana-cake",
@@ -327,7 +335,11 @@
    "daruchini"
   ],
   "description": "Croatian Banana Cake — moist banana cake with butter and vanilla.",
-  "description_bn": "ক্রোয়েশিয়ান কলার কেক — মাখন ও ভ্যানিলা দিয়ে নরম কলার কেক।"
+  "description_bn": "ক্রোয়েশিয়ান কলার কেক — মাখন ও ভ্যানিলা দিয়ে নরম কলার কেক।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "croatian-chocolate-cake",
@@ -439,7 +451,11 @@
    "vanilla-bean"
   ],
   "description": "Croatian Chocolate Cake — rich chocolate cake with a soft crumb.",
-  "description_bn": "ক্রোয়েশিয়ান চকোলেট কেক — নরম ও সমৃদ্ধ চকোলেটের কেক।"
+  "description_bn": "ক্রোয়েশিয়ান চকোলেট কেক — নরম ও সমৃদ্ধ চকোলেটের কেক।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "croatian-roast-lamb",
@@ -545,7 +561,11 @@
    "gajor"
   ],
   "description": "Croatian Roast Lamb — whole lamb roasted with garlic, lemon and rosemary.",
-  "description_bn": "ক্রোয়েশিয়ান রোস্ট ল্যাম্ব — রসুন, লেবু ও রোজমেরি দিয়ে রোস্ট করা আস্ত ভেড়ার মাংস।"
+  "description_bn": "ক্রোয়েশিয়ান রোস্ট ল্যাম্ব — রসুন, লেবু ও রোজমেরি দিয়ে রোস্ট করা আস্ত ভেড়ার মাংস।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "croatian-baked-chicken",
@@ -653,7 +673,11 @@
    "gajor"
   ],
   "description": "Croatian Baked Chicken — oven-baked chicken with garlic, lemon and butter.",
-  "description_bn": "ক্রোয়েশিয়ান বেকড চিকেন — রসুন, লেবু ও মাখন দিয়ে ওভেনে বেক করা মুরগি।"
+  "description_bn": "ক্রোয়েশিয়ান বেকড চিকেন — রসুন, লেবু ও মাখন দিয়ে ওভেনে বেক করা মুরগি।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "croatian-grilled-fish",
@@ -757,7 +781,11 @@
    "capsicum"
   ],
   "description": "Croatian Grilled Fish — grilled cod with lemon, garlic and parsley.",
-  "description_bn": "ক্রোয়েশিয়ান গ্রিলড মাছ — লেবু, রসুন ও পার্সলে দিয়ে গ্রিল করা কড মাছ।"
+  "description_bn": "ক্রোয়েশিয়ান গ্রিলড মাছ — লেবু, রসুন ও পার্সলে দিয়ে গ্রিল করা কড মাছ।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "croatia-croatian-potato-salad",
@@ -864,10 +892,12 @@
   "optional": [
    "dhonepata"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Croatian Potato Salad is a Salad & Sides dish from Croatia.",
+  "description_bn": "ক্রোয়েশিয়ান আলুর সালাদ রেসিপি — Croatia এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Croatia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -976,7 +1006,11 @@
    "chilli-powder"
   ],
   "description": "Croatian Fish Stew — stewed cod with tomato, onion, peppers and lime.",
-  "description_bn": "ক্রোয়েশিয়ান মাছের স্ট্যু — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও লেবু দিয়ে কড মাছের স্ট্যু।"
+  "description_bn": "ক্রোয়েশিয়ান মাছের স্ট্যু — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও লেবু দিয়ে কড মাছের স্ট্যু।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "croatian-lamb-stew",
@@ -1086,7 +1120,11 @@
    "dhonepata"
   ],
   "description": "Croatian Lamb Stew — lamb stewed with tomato, onion and peppers.",
-  "description_bn": "ক্রোয়েশিয়ান ভেড়ার স্ট্যু — টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে ভেড়ার মাংসের স্ট্যু।"
+  "description_bn": "ক্রোয়েশিয়ান ভেড়ার স্ট্যু — টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে ভেড়ার মাংসের স্ট্যু।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "croatian-plum-cake",
@@ -1200,7 +1238,11 @@
    "icing-sugar"
   ],
   "description": "Croatian Plum Cake — Croatian soft baked cake of ripe plums and cinnamon.",
-  "description_bn": "ক্রোয়েশীয় বরইয়ের কেক — পাকা বরই ও দারুচিনি দিয়ে তৈরি ক্রোয়েশীয় নরম কেক।"
+  "description_bn": "ক্রোয়েশীয় বরইয়ের কেক — পাকা বরই ও দারুচিনি দিয়ে তৈরি ক্রোয়েশীয় নরম কেক।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "croatian-lemon-cake",
@@ -1314,7 +1356,11 @@
    "icing-sugar"
   ],
   "description": "Croatian Lemon Cake — Croatian soft baked cake bright with fresh lemon.",
-  "description_bn": "ক্রোয়েশীয় লেবুর কেক — তাজা লেবুর স্বাদে তৈরি ক্রোয়েশীয় নরম কেক।"
+  "description_bn": "ক্রোয়েশীয় লেবুর কেক — তাজা লেবুর স্বাদে তৈরি ক্রোয়েশীয় নরম কেক।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "croatian-spinach-soup",
@@ -1430,7 +1476,11 @@
    "lemon"
   ],
   "description": "Croatian Spinach Soup — Croatian creamy soup of spinach with potato and garlic.",
-  "description_bn": "ক্রোয়েশীয় পালং শাকের স্যুপ — আলু ও রসুন দিয়ে তৈরি ক্রোয়েশীয় পালং শাকের ক্রিমযুক্ত স্যুপ।"
+  "description_bn": "ক্রোয়েশীয় পালং শাকের স্যুপ — আলু ও রসুন দিয়ে তৈরি ক্রোয়েশীয় পালং শাকের ক্রিমযুক্ত স্যুপ।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "croatian-roast-chicken",
@@ -1546,7 +1596,11 @@
    "piyaj"
   ],
   "description": "Croatian Roast Chicken — Croatian golden roast chicken with garlic, lemon and thyme.",
-  "description_bn": "ক্রোয়েশীয় রোস্ট মুরগি — রসুন, লেবু ও থাইম দিয়ে তৈরি ক্রোয়েশীয় সোনালি রোস্ট মুরগি।"
+  "description_bn": "ক্রোয়েশীয় রোস্ট মুরগি — রসুন, লেবু ও থাইম দিয়ে তৈরি ক্রোয়েশীয় সোনালি রোস্ট মুরগি।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "croatian-lentil-soup",
@@ -1662,7 +1716,11 @@
    "parsley"
   ],
   "description": "Croatian Lentil Soup — Croatian hearty soup of brown lentils with carrot and tomato.",
-  "description_bn": "ক্রোয়েশীয় ডালের স্যুপ — গাজর ও টমেটো দিয়ে তৈরি ক্রোয়েশীয় ডালের স্যুপ।"
+  "description_bn": "ক্রোয়েশীয় ডালের স্যুপ — গাজর ও টমেটো দিয়ে তৈরি ক্রোয়েশীয় ডালের স্যুপ।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "croatian-beet-salad",
@@ -1774,7 +1832,11 @@
    "parsley"
   ],
   "description": "Croatian Beet Salad — Croatian earthy beetroot salad with walnuts and a vinegar dressing.",
-  "description_bn": "ক্রোয়েশীয় বিটের সালাদ — আখরোট ও ভিনেগার ড্রেসিং দিয়ে তৈরি ক্রোয়েশীয় বিটের সালাদ।"
+  "description_bn": "ক্রোয়েশীয় বিটের সালাদ — আখরোট ও ভিনেগার ড্রেসিং দিয়ে তৈরি ক্রোয়েশীয় বিটের সালাদ।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "croatian-cabbage-salad",
@@ -1888,7 +1950,11 @@
    "dhonepata"
   ],
   "description": "Croatian Cabbage Salad — Croatian crisp salad of cabbage and carrot with a vinegar dressing.",
-  "description_bn": "ক্রোয়েশীয় বাঁধাকপির সালাদ — গাজর ও ভিনেগার ড্রেসিং দিয়ে তৈরি ক্রোয়েশীয় মচমচে বাঁধাকপির সালাদ।"
+  "description_bn": "ক্রোয়েশীয় বাঁধাকপির সালাদ — গাজর ও ভিনেগার ড্রেসিং দিয়ে তৈরি ক্রোয়েশীয় মচমচে বাঁধাকপির সালাদ।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "croatian-carrot-salad",
@@ -2000,7 +2066,11 @@
    "golden-raisins"
   ],
   "description": "Croatian Carrot Salad — Croatian spiced carrot salad with walnuts and a vinegar dressing.",
-  "description_bn": "ক্রোয়েশীয় গাজরের সালাদ — আখরোট ও ভিনেগার ড্রেসিং দিয়ে তৈরি ক্রোয়েশীয় মসলাদার গাজরের সালাদ।"
+  "description_bn": "ক্রোয়েশীয় গাজরের সালাদ — আখরোট ও ভিনেগার ড্রেসিং দিয়ে তৈরি ক্রোয়েশীয় মসলাদার গাজরের সালাদ।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "croatian-cucumber-salad",
@@ -2114,7 +2184,11 @@
    "dhonepata"
   ],
   "description": "Croatian Cucumber Salad — Croatian crisp salad of cucumber with onion and vinegar.",
-  "description_bn": "ক্রোয়েশীয় শসার সালাদ — পেঁয়াজ ও ভিনেগার দিয়ে তৈরি ক্রোয়েশীয় মচমচে শসার সালাদ।"
+  "description_bn": "ক্রোয়েশীয় শসার সালাদ — পেঁয়াজ ও ভিনেগার দিয়ে তৈরি ক্রোয়েশীয় মচমচে শসার সালাদ।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "croatian-tomato-salad",
@@ -2228,7 +2302,11 @@
    "dhonepata"
   ],
   "description": "Croatian Tomato Salad — Croatian simple salad of ripe tomato with onion and olive oil.",
-  "description_bn": "ক্রোয়েশীয় টমেটোর সালাদ — পেঁয়াজ ও জলপাই তেল দিয়ে তৈরি ক্রোয়েশীয় পাকা টমেটোর সালাদ।"
+  "description_bn": "ক্রোয়েশীয় টমেটোর সালাদ — পেঁয়াজ ও জলপাই তেল দিয়ে তৈরি ক্রোয়েশীয় পাকা টমেটোর সালাদ।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "walnut-cake-hr",
@@ -2333,7 +2411,11 @@
    "lemon"
   ],
   "description": "Croatian walnut cake — moist cake with walnuts, butter and cinnamon.",
-  "description_bn": "ক্রোয়েশিয়ান ওয়ালনাট কেক — আখরোট, মাখন ও দারুচিনি দিয়ে তৈরি নরম কেক।"
+  "description_bn": "ক্রোয়েশিয়ান ওয়ালনাট কেক — আখরোট, মাখন ও দারুচিনি দিয়ে তৈরি নরম কেক।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "apple-cake-hr",
@@ -2442,7 +2524,11 @@
    "dim"
   ],
   "description": "Croatian apple cake — apples with cinnamon and sugar baked in pastry.",
-  "description_bn": "ক্রোয়েশিয়ান অ্যাপল কেক — দারুচিনি ও চিনি দিয়ে পেস্ট্রিতে বেক করা আপেলের কেক।"
+  "description_bn": "ক্রোয়েশিয়ান অ্যাপল কেক — দারুচিনি ও চিনি দিয়ে পেস্ট্রিতে বেক করা আপেলের কেক।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-stew-hr",
@@ -2556,7 +2642,11 @@
    "okra"
   ],
   "description": "Croatian chicken stew — chicken simmered with tomato, onion, peppers and ginger.",
-  "description_bn": "ক্রোয়েশিয়ান মুরগির স্টিউ — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও আদা দিয়ে রান্না করা মুরগি।"
+  "description_bn": "ক্রোয়েশিয়ান মুরগির স্টিউ — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও আদা দিয়ে রান্না করা মুরগি।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beef-stew-hr",
@@ -2670,7 +2760,11 @@
    "okra"
   ],
   "description": "Croatian beef stew — beef simmered with tomato, onion, peppers and ginger.",
-  "description_bn": "ক্রোয়েশিয়ান বিফ স্টিউ — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও আদা দিয়ে রান্না করা গরুর মাংস।"
+  "description_bn": "ক্রোয়েশিয়ান বিফ স্টিউ — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও আদা দিয়ে রান্না করা গরুর মাংস।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "grilled-chicken-hr",
@@ -2772,7 +2866,11 @@
    "piyaj"
   ],
   "description": "Croatian grilled chicken — chicken grilled with lemon, garlic and olive oil.",
-  "description_bn": "ক্রোয়েশিয়ান গ্রিলড চিকেন — লেবু, রসুন ও জলপাই তেল দিয়ে গ্রিল করা মুরগি।"
+  "description_bn": "ক্রোয়েশিয়ান গ্রিলড চিকেন — লেবু, রসুন ও জলপাই তেল দিয়ে গ্রিল করা মুরগি।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pumpkin-soup-hr",
@@ -2887,7 +2985,11 @@
    "capsicum"
   ],
   "description": "Croatian pumpkin soup — pumpkin simmered with onion, garlic, ginger and cream.",
-  "description_bn": "ক্রোয়েশিয়ান কুমড়ার স্যুপ — পেঁয়াজ, রসুন, আদা ও ক্রিম দিয়ে রান্না করা কুমড়ার স্যুপ।"
+  "description_bn": "ক্রোয়েশিয়ান কুমড়ার স্যুপ — পেঁয়াজ, রসুন, আদা ও ক্রিম দিয়ে রান্না করা কুমড়ার স্যুপ।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tomato-soup-hr",
@@ -3002,7 +3104,11 @@
    "alu"
   ],
   "description": "Croatian tomato soup — tomato simmered with onion, garlic, peppers and cream.",
-  "description_bn": "ক্রোয়েশিয়ান টমেটোর স্যুপ — পেঁয়াজ, রসুন, ক্যাপসিকাম ও ক্রিম দিয়ে রান্না করা টমেটোর স্যুপ।"
+  "description_bn": "ক্রোয়েশিয়ান টমেটোর স্যুপ — পেঁয়াজ, রসুন, ক্যাপসিকাম ও ক্রিম দিয়ে রান্না করা টমেটোর স্যুপ।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vegetable-soup-hr",
@@ -3113,7 +3219,11 @@
    "corn"
   ],
   "description": "Croatian vegetable soup — potato, carrot, cabbage and peppers with onion.",
-  "description_bn": "ক্রোয়েশিয়ান সবজির স্যুপ — আলু, গাজর, বাঁধাকপি ও ক্যাপসিকাম দিয়ে রান্না করা সবজির স্যুপ।"
+  "description_bn": "ক্রোয়েশিয়ান সবজির স্যুপ — আলু, গাজর, বাঁধাকপি ও ক্যাপসিকাম দিয়ে রান্না করা সবজির স্যুপ।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beef-soup-hr",
@@ -3225,7 +3335,11 @@
    "roshun"
   ],
   "description": "Croatian beef soup — beef slow-cooked with potato, carrot, onion and tomato.",
-  "description_bn": "ক্রোয়েশিয়ান গরুর মাংসের স্যুপ — আলু, গাজর, পেঁয়াজ ও টমেটো দিয়ে ধীরে রান্না করা গরুর মাংসের স্যুপ।"
+  "description_bn": "ক্রোয়েশিয়ান গরুর মাংসের স্যুপ — আলু, গাজর, পেঁয়াজ ও টমেটো দিয়ে ধীরে রান্না করা গরুর মাংসের স্যুপ।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-soup-hr",
@@ -3336,7 +3450,11 @@
    "capsicum"
   ],
   "description": "Croatian chicken soup — chicken simmered with carrot, onion, celery and garlic.",
-  "description_bn": "ক্রোয়েশিয়ান মুরগির স্যুপ — গাজর, পেঁয়াজ, সেলারি ও রসুন দিয়ে রান্না করা মুরগির স্যুপ।"
+  "description_bn": "ক্রোয়েশিয়ান মুরগির স্যুপ — গাজর, পেঁয়াজ, সেলারি ও রসুন দিয়ে রান্না করা মুরগির স্যুপ।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "snenokle-croatia",
@@ -3441,7 +3559,11 @@
    "butter"
   ],
   "description": "Šnenokle — light meringue clouds poached in warm milk and floated on vanilla custard, a classic Croatian dessert also known as floating islands.",
-  "description_bn": "শনেনোকলে — হালকা মেরাংয়ের মেঘ গরম দুধে সেদ্ধ করে ভ্যানিলা কাস্টার্ডের ওপর ভাসিয়ে পরিবেশন করা হয়, ক্রোয়েশিয়ার আসল মিষ্টি, যা ভাসমান দ্বীপ নামেও পরিচিত।"
+  "description_bn": "শনেনোকলে — হালকা মেরাংয়ের মেঘ গরম দুধে সেদ্ধ করে ভ্যানিলা কাস্টার্ডের ওপর ভাসিয়ে পরিবেশন করা হয়, ক্রোয়েশিয়ার আসল মিষ্টি, যা ভাসমান দ্বীপ নামেও পরিচিত।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "breskvice",
@@ -3558,7 +3680,11 @@
    "cocoa-powder"
   ],
   "description": "Breskvice — peach-shaped cookies, two halves joined with a peach and walnut filling and tinted to look like little peaches, a traditional Croatian wedding sweet.",
-  "description_bn": "ব্রেশকভিৎসে — আড়ুর আকৃতির কুকি, দুই অর্ধেক পিচ ও আখরোটের পুর দিয়ে জোড়া লাগিয়ে ছোট আড়ুর মতো রং করা হয়, ক্রোয়েশিয়ার ঐতিহ্যবাহী বিয়ের মিষ্টি।"
+  "description_bn": "ব্রেশকভিৎসে — আড়ুর আকৃতির কুকি, দুই অর্ধেক পিচ ও আখরোটের পুর দিয়ে জোড়া লাগিয়ে ছোট আড়ুর মতো রং করা হয়, ক্রোয়েশিয়ার ঐতিহ্যবাহী বিয়ের মিষ্টি।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "punjene-paprike-croatia",
@@ -3676,7 +3802,11 @@
    "sour-cream"
   ],
   "description": "Punjene paprike — sweet peppers stuffed with beef mince and rice, braised in tomato sauce until tender and saucy.",
-  "description_bn": "পুন্যেনে পাপরিকে — মিষ্টি ক্যাপসিকামে গরুর কিমা ও ভাতের পুর ভরে টমেটো সসে নরম হওয়া পর্যন্ত রান্না করা হয়।"
+  "description_bn": "পুন্যেনে পাপরিকে — মিষ্টি ক্যাপসিকামে গরুর কিমা ও ভাতের পুর ভরে টমেটো সসে নরম হওয়া পর্যন্ত রান্না করা হয়।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "krafi",
@@ -3786,7 +3916,11 @@
    "breadcrumbs"
   ],
   "description": "Krafi — Istrian ravioli filled with sweetened cheese, lemon zest and nutmeg, boiled and served warm with melted butter.",
-  "description_bn": "ক্রাফি — ইস্ত্রিয়ান রাভিওলি, ভেতরে মিষ্টি পনির, লেবুর খোসা ও জায়ফলের পুর, সেদ্ধ করে গলানো মাখনের সঙ্গে গরম গরম পরিবেশন করা হয়।"
+  "description_bn": "ক্রাফি — ইস্ত্রিয়ান রাভিওলি, ভেতরে মিষ্টি পনির, লেবুর খোসা ও জায়ফলের পুর, সেদ্ধ করে গলানো মাখনের সঙ্গে গরম গরম পরিবেশন করা হয়।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pljukanci",
@@ -3897,7 +4031,11 @@
    "parsley"
   ],
   "description": "Pljukanci — hand-rolled Istrian pasta, shaped by rolling dough between the palms, tossed in butter or sauce and finished with cheese.",
-  "description_bn": "প্লিউকান্তসি — হাতে গড়া ইস্ত্রিয়ান পাস্তা, তালুর মাঝে ময়দা গড়িয়ে আকৃতি দেওয়া হয়, মাখন বা সসে মিশিয়ে পনির দিয়ে শেষ করা হয়।"
+  "description_bn": "প্লিউকান্তসি — হাতে গড়া ইস্ত্রিয়ান পাস্তা, তালুর মাঝে ময়দা গড়িয়ে আকৃতি দেওয়া হয়, মাখন বা সসে মিশিয়ে পনির দিয়ে শেষ করা হয়।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jota-croatia",
@@ -4016,7 +4154,11 @@
    "paprika"
   ],
   "description": "Jota — a hearty Istrian and Kvarner soup of sauerkraut, beans and potatoes, slowly simmered until thick and warming, a traditional winter bowl.",
-  "description_bn": "ইয়োতা — সাওয়ারক্রাউট, শিম ও আলুর ঘন ইস্ত্রিয়ান ও কভার্নার স্যুপ, ধীরে সেদ্ধ করে ঘন ও উষ্ণ করা হয়, ঐতিহ্যবাহী শীতের খাবার।"
+  "description_bn": "ইয়োতা — সাওয়ারক্রাউট, শিম ও আলুর ঘন ইস্ত্রিয়ান ও কভার্নার স্যুপ, ধীরে সেদ্ধ করে ঘন ও উষ্ণ করা হয়, ঐতিহ্যবাহী শীতের খাবার।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lignje-punjene",
@@ -4132,7 +4274,11 @@
    "capsicum"
   ],
   "description": "Lignje punjene — squid tubes stuffed with a garlicky breadcrumb filling, then gently braised in tomato and olive oil, a Dalmatian coastal classic.",
-  "description_bn": "লিন্যে পুন্যেনে — স্কুইডের খোলে রসুন মাখা ব্রেডক্রাম্বের পুর ভরে টমেটো ও জলপাই তেলে ধীরে রান্না করা হয়, ডালমেশিয়ান উপকূলের আসল খাবার।"
+  "description_bn": "লিন্যে পুন্যেনে — স্কুইডের খোলে রসুন মাখা ব্রেডক্রাম্বের পুর ভরে টমেটো ও জলপাই তেলে ধীরে রান্না করা হয়, ডালমেশিয়ান উপকূলের আসল খাবার।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "purica-s-mlincima",
@@ -4251,7 +4397,11 @@
    "parsley"
   ],
   "description": "Purica s mlincima — roast turkey served with mlinci, thin baked pasta sheets softened in the roasting juices, the festive centrepiece of Hrvatsko Zagorje.",
-  "description_bn": "পুরিৎসা স ম্লিনৎসিমা — ভাজা টার্কি মাংসের সঙ্গে ম্লিনৎসি পরিবেশন করা হয়, পাতলা সেঁকা পাস্তার পাত মাংসের ঝোলে নরম করে নেওয়া হয়, হ্রভাৎস্কো জাগোরিয়ের উৎসবের প্রধান খাবার।"
+  "description_bn": "পুরিৎসা স ম্লিনৎসিমা — ভাজা টার্কি মাংসের সঙ্গে ম্লিনৎসি পরিবেশন করা হয়, পাতলা সেঁকা পাস্তার পাত মাংসের ঝোলে নরম করে নেওয়া হয়, হ্রভাৎস্কো জাগোরিয়ের উৎসবের প্রধান খাবার।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sarma-croatia",
@@ -4375,7 +4525,11 @@
    "sauerkraut"
   ],
   "description": "Sarma — cabbage leaves rolled around spiced beef mince and rice, slow-cooked in tomato sauce and served with sour cream, a winter favourite across continental Croatia.",
-  "description_bn": "সারমা — বাঁধাকপির পাতায় মসলা মাখা গরুর কিমা ও ভাত মুড়ে টমেটো সসে ধীরে রান্না করা হয়, টক ক্রিমের সঙ্গে পরিবেশন করা হয়, মহাদেশীয় ক্রোয়েশিয়ার শীতের প্রিয় খাবার।"
+  "description_bn": "সারমা — বাঁধাকপির পাতায় মসলা মাখা গরুর কিমা ও ভাত মুড়ে টমেটো সসে ধীরে রান্না করা হয়, টক ক্রিমের সঙ্গে পরিবেশন করা হয়, মহাদেশীয় ক্রোয়েশিয়ার শীতের প্রিয় খাবার।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dagnje-na-buzaru-croatia",
@@ -4493,7 +4647,11 @@
    "lemon"
   ],
   "description": "Dagnje na buzaru — fresh mussels simmered in a tomato, garlic and olive-oil buzara sauce, served with bread to soak up the sauce.",
-  "description_bn": "দাগন্যে না বুজারু — তাজা ঝিনুক টমেটো, রসুন ও জলপাই তেলের বুজারা সসে সেদ্ধ করা হয়, সস চুবিয়ে খাওয়ার জন্য রুটির সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "দাগন্যে না বুজারু — তাজা ঝিনুক টমেটো, রসুন ও জলপাই তেলের বুজারা সসে সেদ্ধ করা হয়, সস চুবিয়ে খাওয়ার জন্য রুটির সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "juha-od-gljiva",
@@ -4611,7 +4769,11 @@
    "gajor"
   ],
   "description": "Juha od gljiva — a smooth Croatian mushroom soup with cream, butter and parsley, served with bread.",
-  "description_bn": "ইউহা ওদ গ্লিভা — ক্রিম, মাখন ও পার্সলে দিয়ে তৈরি ক্রোয়েশিয়ার মসৃণ মাশরুমের স্যুপ, রুটির সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "ইউহা ওদ গ্লিভা — ক্রিম, মাখন ও পার্সলে দিয়ে তৈরি ক্রোয়েশিয়ার মসৃণ মাশরুমের স্যুপ, রুটির সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kuglof-croatia",
@@ -4726,7 +4888,11 @@
    "daruchini"
   ],
   "description": "Kuglof — a tall ring-shaped Croatian yeast cake studded with raisins and lemon zest, baked golden for holidays.",
-  "description_bn": "কুগলোফ — কিশমিশ ও লেবুর খোসা মেশানো ক্রোয়েশিয়ার উঁচু গোলাকার ইস্টের কেক, ছুটির দিনে সোনালি করে বেক করা হয়।"
+  "description_bn": "কুগলোফ — কিশমিশ ও লেবুর খোসা মেশানো ক্রোয়েশিয়ার উঁচু গোলাকার ইস্টের কেক, ছুটির দিনে সোনালি করে বেক করা হয়।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rizot-od-kozica",
@@ -4848,7 +5014,11 @@
    "tomato-puree"
   ],
   "description": "Rižot od kozica — a creamy Dalmatian prawn risotto with tomato, garlic and parsley, cooked slowly in stock.",
-  "description_bn": "রিজোত ওদ কোজিৎসা — টমেটো, রসুন ও পার্সলে দিয়ে তৈরি দালমাশিয়ার ক্রিমি চিংড়ির রিজোতো, ঝোল দিয়ে ধীরে রান্না করা হয়।"
+  "description_bn": "রিজোত ওদ কোজিৎসা — টমেটো, রসুন ও পার্সলে দিয়ে তৈরি দালমাশিয়ার ক্রিমি চিংড়ির রিজোতো, ঝোল দিয়ে ধীরে রান্না করা হয়।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "teletina-ispod-peke",
@@ -4970,7 +5140,11 @@
    "lemon"
   ],
   "description": "Teletina ispod peke — veal slow-roasted under the peka bell with potatoes, carrots and peppers until meltingly tender.",
-  "description_bn": "তেলেতিনা ইসপোদ পেকে — পেকার ঢাকনার নিচে আলু, গাজর ও মরিচ দিয়ে ধীরে রোস্ট করা বাছুরের মাংস, নরম হয়ে গলে যায়।"
+  "description_bn": "তেলেতিনা ইসপোদ পেকে — পেকার ঢাকনার নিচে আলু, গাজর ও মরিচ দিয়ে ধীরে রোস্ট করা বাছুরের মাংস, নরম হয়ে গলে যায়।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "medimurska-gibanica",
@@ -5083,7 +5257,11 @@
    "daruchini"
   ],
   "description": "Međimurska gibanica — a festive layered cake of poppy seed, walnut, apple and halal cottage cheese, baked in crisp pastry.",
-  "description_bn": "মেজিমুরস্কা গিবানিত্সা — পোস্তদানা, আখরোট, আপেল ও হালাল কটেজ চিজের স্তরে তৈরি উৎসবের কেক, মুচমুচে পেস্ট্রিতে বেক করা হয়।"
+  "description_bn": "মেজিমুরস্কা গিবানিত্সা — পোস্তদানা, আখরোট, আপেল ও হালাল কটেজ চিজের স্তরে তৈরি উৎসবের কেক, মুচমুচে পেস্ট্রিতে বেক করা হয়।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "varivo-od-graha",
@@ -5200,7 +5378,11 @@
    "parsley"
   ],
   "description": "Varivo od graha — a thick Croatian bean stew with onion, pepper, tomato and paprika, a hearty meat-free meal.",
-  "description_bn": "ভারিভো ওদ গ্রাহা — পেঁয়াজ, মরিচ, টমেটো ও পাপরিকা দিয়ে তৈরি ক্রোয়েশিয়ার একটি ঘন শিমের ঝোল, পেট ভরা মাংস ছাড়া খাবার।"
+  "description_bn": "ভারিভো ওদ গ্রাহা — পেঁয়াজ, মরিচ, টমেটো ও পাপরিকা দিয়ে তৈরি ক্রোয়েশিয়ার একটি ঘন শিমের ঝোল, পেট ভরা মাংস ছাড়া খাবার।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pasta-s-tartufima",
@@ -5309,7 +5491,11 @@
    "white-truffle"
   ],
   "description": "Pašta s tartufima — tagliatelle tossed in a creamy Istrian truffle sauce with butter and parmesan.",
-  "description_bn": "পাশতা স তারতুফিমা — মাখন ও পারমেসান দিয়ে তৈরি ইস্ত্রিয়ার ক্রিমি ট্রাফল সসে মাখানো তালিয়াতেলে।"
+  "description_bn": "পাশতা স তারতুফিমা — মাখন ও পারমেসান দিয়ে তৈরি ইস্ত্রিয়ার ক্রিমি ট্রাফল সসে মাখানো তালিয়াতেলে।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "orada-na-zaru",
@@ -5416,7 +5602,11 @@
    "capsicum"
   ],
   "description": "Orada na žaru — whole sea bream grilled with olive oil, garlic and lemon, a simple Adriatic favourite.",
-  "description_bn": "ওরাদা না জারু — জলপাই তেল, রসুন ও লেবু দিয়ে ভাজা আস্ত সামুদ্রিক মাছ, আদ্রিয়াটিকের একটি সহজ প্রিয় পদ।"
+  "description_bn": "ওরাদা না জারু — জলপাই তেল, রসুন ও লেবু দিয়ে ভাজা আস্ত সামুদ্রিক মাছ, আদ্রিয়াটিকের একটি সহজ প্রিয় পদ।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "srdela-na-gradele",
@@ -5520,7 +5710,11 @@
    "tomato"
   ],
   "description": "Srdela na gradele — fresh sardines grilled over charcoal with garlic, lemon and parsley, a Dalmatian seaside classic.",
-  "description_bn": "স্রদেলা না গ্রাদেলে — রসুন, লেবু ও পার্সলে দিয়ে কাঠকয়লায় ভাজা টাটকা সার্ডিন, দালমাশিয়ান উপকূলের একটি ধ্রুপদি পদ।"
+  "description_bn": "স্রদেলা না গ্রাদেলে — রসুন, লেবু ও পার্সলে দিয়ে কাঠকয়লায় ভাজা টাটকা সার্ডিন, দালমাশিয়ান উপকূলের একটি ধ্রুপদি পদ।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "njoki-s-umakom-od-gljiva",
@@ -5632,7 +5826,11 @@
    "parmesan"
   ],
   "description": "Njoki s umakom od gljiva — soft potato gnocchi in a creamy mushroom sauce with garlic and parsley, a Croatian comfort dish.",
-  "description_bn": "নিয়োকি স উমাকোম ওদ গ্লিভা — রসুন ও পার্সলে দিয়ে তৈরি ক্রিমি মাশরুমের সসে নরম আলুর নিয়োকি, ক্রোয়েশিয়ার একটি আরামের পদ।"
+  "description_bn": "নিয়োকি স উমাকোম ওদ গ্লিভা — রসুন ও পার্সলে দিয়ে তৈরি ক্রিমি মাশরুমের সসে নরম আলুর নিয়োকি, ক্রোয়েশিয়ার একটি আরামের পদ।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fis-paprikas-croatia",
@@ -5661,17 +5859,17 @@
    "Black Pepper - 1/2 teaspoon (2 g) (optional)"
   ],
   "ingredients_bn": [
-   "কার্প মাছ - 500 g",
-   "টমেটো - 3 medium (300 g)",
-   "পেঁয়াজ - 2 medium (200 g)",
-   "রসুন - 4 cloves (10 g)",
-   "পাপরিকা - 2 tablespoons (10 g)",
-   "ক্যাপসিকাম - 1 (150 g)",
-   "রান্নার তেল - 3 tablespoons",
-   "লবণ - 1 teaspoon",
-   "পানি - 750 ml",
-   "পার্সলে - 2 tablespoons (10 g) (ঐচ্ছিক)",
-   "গোলমরিচ - 1/2 teaspoon (2 g) (ঐচ্ছিক)"
+   "কার্প মাছ - 500 গ্রাম",
+   "টমেটো - 3 মাঝারি (300 গ্রাম)",
+   "পেঁয়াজ - 2 মাঝারি (200 গ্রাম)",
+   "রসুন - 4 কোয়া (10 গ্রাম)",
+   "পাপরিকা - 2 টেবিল চামচ (10 গ্রাম)",
+   "ক্যাপসিকাম - 1 (150 গ্রাম)",
+   "রান্নার তেল - 3 টেবিল চামচ",
+   "লবণ - 1 চা চামচ",
+   "পানি - 750 মিলি",
+   "পার্সলে - 2 টেবিল চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Cut the Carp Fish into even pieces and pat dry with paper towel. Chop the onion and tomato, crush the garlic, and grate the ginger so everything is ready before the pan gets hot.",
@@ -5744,7 +5942,11 @@
    "black-pepper"
   ],
   "description": "Slavonian river-fish stew rich with paprika, tomato and onion, cooked in a kettle over open fire.",
-  "description_bn": "পাপ্রিকা, টমেটো ও পেঁয়াজে ভরপুর স্লাভোনিয়ার নদীর মাছের ঝোল — খোলা আগুনে কেটলিতে রান্না করা হয়।"
+  "description_bn": "পাপ্রিকা, টমেটো ও পেঁয়াজে ভরপুর স্লাভোনিয়ার নদীর মাছের ঝোল — খোলা আগুনে কেটলিতে রান্না করা হয়।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "riblja-juha",
@@ -5773,16 +5975,16 @@
    "Bay Leaf - 2 (optional)"
   ],
   "ingredients_bn": [
-   "স্ন্যাপার মাছ - 500 g",
-   "পেঁয়াজ - 2 medium (200 g)",
-   "গাজর - 2 (200 g)",
-   "সেলারি - 2 sticks (100 g)",
-   "টমেটো - 2 medium (200 g)",
-   "জলপাই তেল - 2 tablespoons",
-   "পার্সলে - 2 tablespoons (10 g)",
-   "লবণ - 1 teaspoon",
-   "পানি - 1.5 litres",
-   "লেবু - 1 (50 g) (ঐচ্ছিক)",
+   "স্ন্যাপার মাছ - 500 গ্রাম",
+   "পেঁয়াজ - 2 মাঝারি (200 গ্রাম)",
+   "গাজর - 2 (200 গ্রাম)",
+   "সেলারি - 2টি (100 গ্রাম)",
+   "টমেটো - 2 মাঝারি (200 গ্রাম)",
+   "জলপাই তেল - 2 টেবিল চামচ",
+   "পার্সলে - 2 টেবিল চামচ (10 গ্রাম)",
+   "লবণ - 1 চা চামচ",
+   "পানি - 1.5 লিটার",
+   "লেবু - 1 (50 গ্রাম) (ঐচ্ছিক)",
    "তেজপাতা - 2 (ঐচ্ছিক)"
   ],
   "steps_en": [
@@ -5857,7 +6059,11 @@
    "bay-leaf"
   ],
   "description": "Clear Croatian fish soup with snapper and root vegetables, served as a first course on the coast.",
-  "description_bn": "স্ন্যাপার মাছ ও শিকড়ের সবজি দিয়ে তৈরি ক্রোয়েশিয়ার পরিষ্কার মাছের স্যুপ — উপকূলে প্রথম পদ হিসেবে পরিবেশন করা হয়।"
+  "description_bn": "স্ন্যাপার মাছ ও শিকড়ের সবজি দিয়ে তৈরি ক্রোয়েশিয়ার পরিষ্কার মাছের স্যুপ — উপকূলে প্রথম পদ হিসেবে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bakalar-na-bijelo",
@@ -5884,15 +6090,15 @@
    "Black Pepper - 1/2 teaspoon (2 g) (optional)"
   ],
   "ingredients_bn": [
-   "লবণ কড - 300 g",
-   "আলু - 400 g",
-   "জলপাই তেল - 100 ml",
-   "রসুন - 4 cloves (10 g)",
-   "পার্সলে - 2 tablespoons (10 g)",
-   "দুধ - 100 ml",
-   "লবণ - 1/2 teaspoon",
-   "লেবু - 1 (50 g) (ঐচ্ছিক)",
-   "গোলমরিচ - 1/2 teaspoon (2 g) (ঐচ্ছিক)"
+   "লবণ কড - 300 গ্রাম",
+   "আলু - 400 গ্রাম",
+   "জলপাই তেল - 100 মিলি",
+   "রসুন - 4 কোয়া (10 গ্রাম)",
+   "পার্সলে - 2 টেবিল চামচ (10 গ্রাম)",
+   "দুধ - 100 মিলি",
+   "লবণ - 1/2 চা চামচ",
+   "লেবু - 1 (50 গ্রাম) (ঐচ্ছিক)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Boil the potatoes in salted water for 20 minutes until a knife slides in easily, then drain and leave them to cool for 10 minutes. Warm potatoes mash smoothly; cold ones turn gluey.",
@@ -5965,7 +6171,11 @@
    "black-pepper"
   ],
   "description": "Creamy whipped salt-cod spread with potato, olive oil and garlic, a Dalmatian Christmas Eve classic.",
-  "description_bn": "আলু, জলপাই তেল ও রসুন দিয়ে ফেটানো ক্রিমি লবণ-কডের স্প্রেড — ডালমেশিয়ার ক্রিসমাস ইভের ক্লাসিক পদ।"
+  "description_bn": "আলু, জলপাই তেল ও রসুন দিয়ে ফেটানো ক্রিমি লবণ-কডের স্প্রেড — ডালমেশিয়ার ক্রিসমাস ইভের ক্লাসিক পদ।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "skampi-na-buzaru",
@@ -5993,16 +6203,16 @@
    "Breadcrumbs - 50 g (optional)"
   ],
   "ingredients_bn": [
-   "ল্যাঙ্গুস্টিন - 400 g",
-   "টমেটো - 3 medium (300 g)",
-   "রসুন - 4 cloves (10 g)",
-   "জলপাই তেল - 3 tablespoons",
-   "পার্সলে - 2 tablespoons (10 g)",
-   "সাদা ভিনেগার - 1 tablespoon (15 ml)",
-   "লবণ - 1 teaspoon",
-   "পানি - 250 ml",
-   "ক্যাপসিকাম - 1 (150 g) (ঐচ্ছিক)",
-   "ব্রেডক্রাম্ব - 50 g (ঐচ্ছিক)"
+   "ল্যাঙ্গুস্টিন - 400 গ্রাম",
+   "টমেটো - 3 মাঝারি (300 গ্রাম)",
+   "রসুন - 4 কোয়া (10 গ্রাম)",
+   "জলপাই তেল - 3 টেবিল চামচ",
+   "পার্সলে - 2 টেবিল চামচ (10 গ্রাম)",
+   "সাদা ভিনেগার - 1 টেবিল চামচ (15 মিলি)",
+   "লবণ - 1 চা চামচ",
+   "পানি - 250 মিলি",
+   "ক্যাপসিকাম - 1 (150 গ্রাম) (ঐচ্ছিক)",
+   "ব্রেডক্রাম্ব - 50 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Cut the Langoustine into even pieces and pat dry with paper towel. Chop the onion and tomato, crush the garlic, and grate the ginger so everything is ready before the pan gets hot.",
@@ -6075,7 +6285,11 @@
    "breadcrumbs"
   ],
   "description": "Adriatic langoustines simmered buzara-style in tomato, garlic, olive oil and a splash of vinegar.",
-  "description_bn": "টমেটো, রসুন, জলপাই তেল ও সামান্য ভিনেগারে বুজারা ধাঁচে সেদ্ধ অ্যাড্রিয়াটিক ল্যাঙ্গুস্টিন।"
+  "description_bn": "টমেটো, রসুন, জলপাই তেল ও সামান্য ভিনেগারে বুজারা ধাঁচে সেদ্ধ অ্যাড্রিয়াটিক ল্যাঙ্গুস্টিন।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lignje-na-zaru",
@@ -6101,14 +6315,14 @@
    "Black Pepper - 1/2 teaspoon (2 g) (optional)"
   ],
   "ingredients_bn": [
-   "স্কুইড - 500 g",
-   "জলপাই তেল - 3 tablespoons",
-   "রসুন - 4 cloves (10 g)",
-   "পার্সলে - 2 tablespoons (10 g)",
-   "লেবু - 1 (50 g)",
-   "লবণ - 1 teaspoon",
-   "ক্যাপসিকাম - 1 (150 g) (ঐচ্ছিক)",
-   "গোলমরিচ - 1/2 teaspoon (2 g) (ঐচ্ছিক)"
+   "স্কুইড - 500 গ্রাম",
+   "জলপাই তেল - 3 টেবিল চামচ",
+   "রসুন - 4 কোয়া (10 গ্রাম)",
+   "পার্সলে - 2 টেবিল চামচ (10 গ্রাম)",
+   "লেবু - 1 (50 গ্রাম)",
+   "লবণ - 1 চা চামচ",
+   "ক্যাপসিকাম - 1 (150 গ্রাম) (ঐচ্ছিক)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Cut the Squid into even pieces about 3 cm across, or leave whole if using steaks or a whole fish, and pat completely dry with paper towel. Dry surfaces brown and char properly; wet surfaces only steam.",
@@ -6180,7 +6394,11 @@
    "black-pepper"
   ],
   "description": "Grilled squid brushed with olive oil and garlic, a simple Adriatic seaside favourite.",
-  "description_bn": "জলপাই তেল ও রসুন মাখিয়ে গ্রিল করা স্কুইড — অ্যাড্রিয়াটিক সমুদ্রতীরের সহজ প্রিয় পদ।"
+  "description_bn": "জলপাই তেল ও রসুন মাখিয়ে গ্রিল করা স্কুইড — অ্যাড্রিয়াটিক সমুদ্রতীরের সহজ প্রিয় পদ।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hobotnica-na-salatu",
@@ -6208,16 +6426,16 @@
    "Tomato - 2 medium (200 g) (optional)"
   ],
   "ingredients_bn": [
-   "অক্টোপাস - 500 g",
-   "আলু - 400 g",
-   "পেঁয়াজ - 1 medium (100 g)",
-   "জলপাই তেল - 3 tablespoons",
-   "লেবু - 1 (50 g)",
-   "পার্সলে - 2 tablespoons (10 g)",
-   "লবণ - 1 teaspoon",
-   "পানি - as needed",
-   "ক্যাপসিকাম - 1 (150 g) (ঐচ্ছিক)",
-   "টমেটো - 2 medium (200 g) (ঐচ্ছিক)"
+   "অক্টোপাস - 500 গ্রাম",
+   "আলু - 400 গ্রাম",
+   "পেঁয়াজ - 1 মাঝারি (100 গ্রাম)",
+   "জলপাই তেল - 3 টেবিল চামচ",
+   "লেবু - 1 (50 গ্রাম)",
+   "পার্সলে - 2 টেবিল চামচ (10 গ্রাম)",
+   "লবণ - 1 চা চামচ",
+   "পানি - প্রয়োজনমতো",
+   "ক্যাপসিকাম - 1 (150 গ্রাম) (ঐচ্ছিক)",
+   "টমেটো - 2 মাঝারি (200 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Wash all the vegetables and fruit well under cold running water and pat dry. Dry ingredients keep a salad crisp instead of watery.",
@@ -6290,7 +6508,11 @@
    "tomato"
   ],
   "description": "Dalmatian octopus salad with potatoes, onion, olive oil and lemon, served along the Adriatic coast.",
-  "description_bn": "আলু, পেঁয়াজ, জলপাই তেল ও লেবু দিয়ে তৈরি ডালমেশিয়ান অক্টোপাস সালাদ — অ্যাড্রিয়াটিক উপকূলের পদ।"
+  "description_bn": "আলু, পেঁয়াজ, জলপাই তেল ও লেবু দিয়ে তৈরি ডালমেশিয়ান অক্টোপাস সালাদ — অ্যাড্রিয়াটিক উপকূলের পদ।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rapska-torta",
@@ -6317,15 +6539,15 @@
    "Vanilla - 1 teaspoon (5 ml) (optional)"
   ],
   "ingredients_bn": [
-   "কাঠবাদাম - 300 g",
+   "কাঠবাদাম - 300 গ্রাম",
    "ডিম - 4",
-   "চিনি - 200 g",
-   "লেবু - 1 (50 g)",
-   "কমলার খোসা - 1 tablespoon (5 g)",
-   "ময়দা - 2 tablespoons (for dusting the tin)",
-   "মাখন - for greasing",
-   "চেরি - 100 g (ঐচ্ছিক)",
-   "ভ্যানিলা - 1 teaspoon (5 ml) (ঐচ্ছিক)"
+   "চিনি - 200 গ্রাম",
+   "লেবু - 1 (50 গ্রাম)",
+   "কমলার খোসা - 1 টেবিল চামচ (5 গ্রাম)",
+   "ময়দা - 2 টেবিল চামচ (টিনে ছড়ানোর জন্য)",
+   "মাখন - মাখানোর জন্য",
+   "চেরি - 100 গ্রাম (ঐচ্ছিক)",
+   "ভ্যানিলা - 1 চা চামচ (5 মিলি) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Preheat the oven to 180°C and grease your baking tin with butter, then dust it lightly with flour or line it with baking paper. A well-prepared tin is what lets a cake come out cleanly.",
@@ -6398,7 +6620,11 @@
    "vanilla-bean"
   ],
   "description": "Flourless almond cake from the island of Rab, scented with lemon and orange.",
-  "description_bn": "রাব দ্বীপের ময়দা ছাড়া বাদামের কেক — লেবু ও কমলার সুগন্ধে ভরপুর।"
+  "description_bn": "রাব দ্বীপের ময়দা ছাড়া বাদামের কেক — লেবু ও কমলার সুগন্ধে ভরপুর।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "paprenjaci",
@@ -6425,15 +6651,15 @@
    "Vanilla - 1 teaspoon (5 ml) (optional)"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
+   "ময়দা - 300 গ্রাম",
    "ডিম - 1",
-   "মাখন - 100 g",
-   "ক্যাস্টার সুগার - 100 g",
-   "আখরোট - 100 g",
-   "গোলমরিচ - 1 teaspoon (5 g)",
-   "দারুচিনি - 1 teaspoon (5 g)",
-   "লেবু - 1 (50 g) (ঐচ্ছিক)",
-   "ভ্যানিলা - 1 teaspoon (5 ml) (ঐচ্ছিক)"
+   "মাখন - 100 গ্রাম",
+   "ক্যাস্টার সুগার - 100 গ্রাম",
+   "আখরোট - 100 গ্রাম",
+   "গোলমরিচ - 1 চা চামচ (5 গ্রাম)",
+   "দারুচিনি - 1 চা চামচ (5 গ্রাম)",
+   "লেবু - 1 (50 গ্রাম) (ঐচ্ছিক)",
+   "ভ্যানিলা - 1 চা চামচ (5 মিলি) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Preheat the oven to 180°C and grease your baking tin with butter, then dust it lightly with flour or line it with baking paper. A well-prepared tin is what lets a cake come out cleanly.",
@@ -6507,7 +6733,11 @@
    "vanilla-bean"
   ],
   "description": "Crisp pepper-spiced cookies from Zagreb, made with walnuts, cinnamon and honey.",
-  "description_bn": "জাগরেবের মচমচে গোলমরিচ-মসলার কুকিজ — আখরোট, দারুচিনি ও মধু দিয়ে তৈরি।"
+  "description_bn": "জাগরেবের মচমচে গোলমরিচ-মসলার কুকিজ — আখরোট, দারুচিনি ও মধু দিয়ে তৈরি।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sir-i-vrhnje",
@@ -6531,12 +6761,12 @@
    "Onion - 1 medium (100 g) (optional)"
   ],
   "ingredients_bn": [
-   "কটেজ পনির - 300 g",
-   "টক ক্রিম - 200 g",
-   "লবণ - 1/2 teaspoon",
-   "পেঁয়াজ পাতা - 100 g",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "পেঁয়াজ - 1 medium (100 g) (ঐচ্ছিক)"
+   "কটেজ পনির - 300 গ্রাম",
+   "টক ক্রিম - 200 গ্রাম",
+   "লবণ - 1/2 চা চামচ",
+   "পেঁয়াজ পাতা - 100 গ্রাম",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "পেঁয়াজ - 1 মাঝারি (100 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Crumble the cottage cheese into a large bowl and add the sour cream. Beat with a fork or whisk for 2 to 3 minutes until soft, creamy and mostly smooth, with a few small curds left for texture.",
@@ -6607,7 +6837,11 @@
    "piyaj"
   ],
   "description": "Fresh cottage cheese whipped with sour cream and spring onion, the beloved spread of Zagorje tables.",
-  "description_bn": "টাটকা কটেজ চিজ সাওয়ার ক্রিম ও পেঁয়াজকলি দিয়ে মাখানো — জাগোরিয়ের টেবিলের প্রিয় স্প্রেড।"
+  "description_bn": "টাটকা কটেজ চিজ সাওয়ার ক্রিম ও পেঁয়াজকলি দিয়ে মাখানো — জাগোরিয়ের টেবিলের প্রিয় স্প্রেড।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mlinci",
@@ -6636,17 +6870,17 @@
    "Black Pepper - 1/2 teaspoon (2 g) (optional)"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
+   "ময়দা - 300 গ্রাম",
    "ডিম - 2",
-   "দুধ - 100 ml",
-   "টার্কি মাংস - 500 g",
-   "পেঁয়াজ - 2 medium (200 g)",
-   "রসুন - 4 cloves (10 g)",
-   "মাখন - 30 g",
-   "লবণ - 1 teaspoon",
-   "পানি - 250 ml",
-   "থাইম - 1/2 teaspoon (2 g) (ঐচ্ছিক)",
-   "গোলমরিচ - 1/2 teaspoon (2 g) (ঐচ্ছিক)"
+   "দুধ - 100 মিলি",
+   "টার্কি মাংস - 500 গ্রাম",
+   "পেঁয়াজ - 2 মাঝারি (200 গ্রাম)",
+   "রসুন - 4 কোয়া (10 গ্রাম)",
+   "মাখন - 30 গ্রাম",
+   "লবণ - 1 চা চামচ",
+   "পানি - 250 মিলি",
+   "থাইম - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Mix the flour, eggs, a pinch of salt and just enough water in a large bowl to form a firm dough. Knead for 5 minutes until smooth, then cover and rest for 20 minutes.",
@@ -6720,7 +6954,11 @@
    "black-pepper"
   ],
   "description": "Croatian baked flatbread broken into pieces and softened in roast turkey juices, a Zagorje festive classic.",
-  "description_bn": "ক্রোয়েশিয়ার সেঁকা রুটি ভেঙে রোস্ট টার্কির ঝোলে নরম করা হয় — জাগোরিয়ের উৎসবের ক্লাসিক পদ।"
+  "description_bn": "ক্রোয়েশিয়ার সেঁকা রুটি ভেঙে রোস্ট টার্কির ঝোলে নরম করা হয় — জাগোরিয়ের উৎসবের ক্লাসিক পদ।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sporki-makaruli",
@@ -6836,7 +7074,11 @@
    "parmesan"
   ],
   "description": "Dubrovnik’s “dirty macaroni” — tube pasta in a slow-braised beef shank ragout spiced with cloves, nutmeg and cinnamon.",
-  "description_bn": "দুব্রোভনিকের “নোংরা ম্যাকারনি” — লবঙ্গ, জায়ফল ও দারুচিনির মসলায় ধীরে সেদ্ধ গরুর মাংসের রাগুতে নলের পাস্তা।"
+  "description_bn": "দুব্রোভনিকের “নোংরা ম্যাকারনি” — লবঙ্গ, জায়ফল ও দারুচিনির মসলায় ধীরে সেদ্ধ গরুর মাংসের রাগুতে নলের পাস্তা।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "manestra",
@@ -6950,7 +7192,11 @@
    "bay-leaf"
   ],
   "description": "Istria’s thick comfort soup of beans, potatoes, corn and seasonal vegetables.",
-  "description_bn": "ইস্ত্রিয়ার ঘন আরামের স্যুপ — বিন, আলু, ভুট্টা ও মৌসুমি সবজি দিয়ে।"
+  "description_bn": "ইস্ত্রিয়ার ঘন আরামের স্যুপ — বিন, আলু, ভুট্টা ও মৌসুমি সবজি দিয়ে।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fuzi",
@@ -7064,7 +7310,11 @@
    "dhonepata"
   ],
   "description": "Hand-rolled Istrian pasta tubes served with a creamy truffle sauce.",
-  "description_bn": "হাতে গড়া ইস্ত্রিয়ান পাস্তার নল, ক্রিমি ট্রাফল সসের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "হাতে গড়া ইস্ত্রিয়ান পাস্তার নল, ক্রিমি ট্রাফল সসের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "blitva",
@@ -7166,7 +7416,11 @@
    "black-pepper"
   ],
   "description": "Swiss chard and potatoes boiled together with garlic and olive oil — the classic Dalmatian side for grilled fish.",
-  "description_bn": "সুইস চার্ড ও আলু রসুন ও জলপাই তেলে একসঙ্গে সেদ্ধ — গ্রিল করা মাছের ক্লাসিক ডালমেশিয়ান পাশের পদ।"
+  "description_bn": "সুইস চার্ড ও আলু রসুন ও জলপাই তেলে একসঙ্গে সেদ্ধ — গ্রিল করা মাছের ক্লাসিক ডালমেশিয়ান পাশের পদ।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "orehnjaca",
@@ -7280,7 +7534,11 @@
    "vanilla-bean"
   ],
   "description": "A rolled yeast cake swirled with a sweet walnut filling.",
-  "description_bn": "মিষ্টি আখরোটের পুরে মোড়ানো ইস্টের কেক।"
+  "description_bn": "মিষ্টি আখরোটের পুরে মোড়ানো ইস্টের কেক।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kremsnita-croatia",
@@ -7391,7 +7649,11 @@
    "daruchini"
   ],
   "description": "A layered cream cake with vanilla custard and whipped cream — the pride of Samobor.",
-  "description_bn": "ভ্যানিলা কাস্টার্ড ও হুইপড ক্রিমের স্তরযুক্ত কেক — সামোবোরের গর্ব।"
+  "description_bn": "ভ্যানিলা কাস্টার্ড ও হুইপড ক্রিমের স্তরযুক্ত কেক — সামোবোরের গর্ব।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "raznjici-croatia",
@@ -7502,7 +7764,11 @@
    "dhonepata"
   ],
   "description": "Grilled lamb skewers with onion and pepper.",
-  "description_bn": "পেঁয়াজ ও ক্যাপসিকাম দিয়ে গ্রিল করা ভেড়ার শিক কাবাব।"
+  "description_bn": "পেঁয়াজ ও ক্যাপসিকাম দিয়ে গ্রিল করা ভেড়ার শিক কাবাব।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "janjetina-bizima",
@@ -7618,7 +7884,11 @@
    "tomato"
   ],
   "description": "Lamb braised with peas, potato and carrot — a Dalmatian spring dish.",
-  "description_bn": "মটর, আলু ও গাজর দিয়ে ভেড়ার মাংসের ঝোল — ডালমেশিয়ার বসন্তের পদ।"
+  "description_bn": "মটর, আলু ও গাজর দিয়ে ভেড়ার মাংসের ঝোল — ডালমেশিয়ার বসন্তের পদ।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gregada",
@@ -7734,7 +8004,11 @@
    "lemon"
   ],
   "description": "A white-fish stew from Hvar, cooked in olive oil with potato and onion.",
-  "description_bn": "হভার দ্বীপের সাদা মাছের স্টু, অলিভ অয়েলে আলু ও পেঁয়াজ দিয়ে রান্না।"
+  "description_bn": "হভার দ্বীপের সাদা মাছের স্টু, অলিভ অয়েলে আলু ও পেঁয়াজ দিয়ে রান্না।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rozata",
@@ -7839,7 +8113,11 @@
    "butter"
   ],
   "description": "A silky caramel custard from Dubrovnik, scented with lemon and vanilla.",
-  "description_bn": "দুব্রোভনিকের মসৃণ ক্যারামেল কাস্টার্ড, লেবু ও ভ্যানিলার সুগন্ধে।"
+  "description_bn": "দুব্রোভনিকের মসৃণ ক্যারামেল কাস্টার্ড, লেবু ও ভ্যানিলার সুগন্ধে।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "krostule",
@@ -7945,7 +8223,11 @@
    "daruchini"
   ],
   "description": "Crisp fried pastry ribbons dusted with sugar — a Dalmatian carnival sweet.",
-  "description_bn": "চিনি ছিটানো মচমচে ভাজা পেস্ট্রির ফিতা — ডালমেশিয়ার উৎসবের মিষ্টি।"
+  "description_bn": "চিনি ছিটানো মচমচে ভাজা পেস্ট্রির ফিতা — ডালমেশিয়ার উৎসবের মিষ্টি।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "viska-pogaca",
@@ -7972,14 +8254,14 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "ময়দা - 400 g",
-   "সার্ডিন মাছ - 500 g",
-   "টমেটো - 250 g",
-   "পেঁয়াজ - 250 g",
-   "জলপাই তেল - 3 tablespoons",
-   "পার্সলে - 2 teaspoons (10 g)",
-   "গোলমরিচ - 1/2 teaspoon (2 g) (ঐচ্ছিক)",
-   "রসুন - 2 teaspoons (10 g) (ঐচ্ছিক)",
+   "ময়দা - 400 গ্রাম",
+   "সার্ডিন মাছ - 500 গ্রাম",
+   "টমেটো - 250 গ্রাম",
+   "পেঁয়াজ - 250 গ্রাম",
+   "জলপাই তেল - 3 টেবিল চামচ",
+   "পার্সলে - 2 চা চামচ (10 গ্রাম)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "রসুন - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -7997,7 +8279,7 @@
    "Slice or serve the Viška Pogača once cool enough to handle, and store any leftovers in an airtight container for up to 3 days. Reheat slices gently if you like them warm."
   ],
   "steps_bn": [
-   "পুরো রেসিপিটি একবার পড়ুন, তারপর ওভেন 180°C (350°F) তাপমাত্রায় গরম করুন এবং বেকিং ট্রে বা ছাঁচে হালকা মাখন বা তেল লাগান যাতে ভিশকা পোগাচা আটকে না যায়৤",
+   "পুরো রেসিপিটি একবার পড়ুন, তারপর ওভেন 180°সে (350°ফা) তাপমাত্রায় গরম করুন এবং বেকিং ট্রে বা ছাঁচে হালকা মাখন বা তেল লাগান যাতে ভিশকা পোগাচা আটকে না যায়৤",
    "সব উপকরণ মেপে ছোট বাটিতে কাউন্টারে সাজিয়ে রাখুন৤ আগে থেকে মেপে রাখলে ওভেন গরম থাকা অবস্থায় তাড়াহুড়ো বা কিছু ভুলে যাওয়া হবে না৤",
    "সার্ডিন মাছ প্রস্তুত করুন: ফল বা সবজি হলে ধুয়ে সম্পূর্ণ শুকিয়ে নিন এবং সমান ছোট টুকরো করুন যাতে বেক সমানভাবে হয়৤",
    "একটি বড় বাটিতে মাখন ও চিনি ৩ থেকে ৪ মিনিট ফেটান যতক্ষণ না হালকা, নরম ও ক্রিমের মতো হয়৤ মিশ্রণটি ফোলা ও মিষ্টি গন্ধযুক্ত দেখতে হবে; দানাদার থাকলে আরও এক মিনিট ফেটান৤",
@@ -8053,7 +8335,11 @@
    "roshun"
   ],
   "description": "Vis island's sardine pie with tomato and onion, the viška pogača.",
-  "description_bn": "টমেটো ও পেঁয়াজ দিয়ে ভিস দ্বীপের সার্ডিন পাই, ভিশকা পোগাচা।"
+  "description_bn": "টমেটো ও পেঁয়াজ দিয়ে ভিস দ্বীপের সার্ডিন পাই, ভিশকা পোগাচা।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "strudla-visnje",
@@ -8081,15 +8367,15 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "ময়দা - 400 g",
-   "ডিম - 2 eggs",
-   "মাখন - 50 g",
-   "ক্যাস্টার সুগার - 100 g",
-   "চেরি - 200 g",
-   "ভ্যানিলা বিন - 1 vanilla pod",
-   "ফিলো পেস্ট্রি - 200 g",
-   "কাঠবাদাম - 60 g (ঐচ্ছিক)",
-   "লেবু - 2 lemons (ঐচ্ছিক)",
+   "ময়দা - 400 গ্রাম",
+   "ডিম - 2 ডিম",
+   "মাখন - 50 গ্রাম",
+   "ক্যাস্টার সুগার - 100 গ্রাম",
+   "চেরি - 200 গ্রাম",
+   "ভ্যানিলা বিন - 1 ভ্যানিলা শুঁটি",
+   "ফিলো পেস্ট্রি - 200 গ্রাম",
+   "কাঠবাদাম - 60 গ্রাম (ঐচ্ছিক)",
+   "লেবু - 2 লেবু (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -8107,7 +8393,7 @@
    "Slice or serve the Štrudla s Višnjama once cool enough to handle, and store any leftovers in an airtight container for up to 3 days. Reheat slices gently if you like them warm."
   ],
   "steps_bn": [
-   "পুরো রেসিপিটি একবার পড়ুন, তারপর ওভেন 180°C (350°F) তাপমাত্রায় গরম করুন এবং বেকিং ট্রে বা ছাঁচে হালকা মাখন বা তেল লাগান যাতে স্ত্রুদলা স ভিশনিয়ামা আটকে না যায়৤",
+   "পুরো রেসিপিটি একবার পড়ুন, তারপর ওভেন 180°সে (350°ফা) তাপমাত্রায় গরম করুন এবং বেকিং ট্রে বা ছাঁচে হালকা মাখন বা তেল লাগান যাতে স্ত্রুদলা স ভিশনিয়ামা আটকে না যায়৤",
    "সব উপকরণ মেপে ছোট বাটিতে কাউন্টারে সাজিয়ে রাখুন৤ আগে থেকে মেপে রাখলে ওভেন গরম থাকা অবস্থায় তাড়াহুড়ো বা কিছু ভুলে যাওয়া হবে না৤",
    "চেরি প্রস্তুত করুন: ফল বা সবজি হলে ধুয়ে সম্পূর্ণ শুকিয়ে নিন এবং সমান ছোট টুকরো করুন যাতে বেক সমানভাবে হয়৤",
    "একটি বড় বাটিতে মাখন ও চিনি ৩ থেকে ৪ মিনিট ফেটান যতক্ষণ না হালকা, নরম ও ক্রিমের মতো হয়৤ মিশ্রণটি ফোলা ও মিষ্টি গন্ধযুক্ত দেখতে হবে; দানাদার থাকলে আরও এক মিনিট ফেটান৤",
@@ -8164,7 +8450,11 @@
    "lemon"
   ],
   "description": "Croatia's cherry strudel from Slavonia, with a flaky crust.",
-  "description_bn": "খাস্তা খোসায় স্লাভোনিয়া থেকে ক্রোয়েশিয়ার চেরি স্ত্রুডেল।"
+  "description_bn": "খাস্তা খোসায় স্লাভোনিয়া থেকে ক্রোয়েশিয়ার চেরি স্ত্রুডেল।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cevapcici-croatia",
@@ -8192,14 +8482,14 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "গরুর কিমা - 500 g",
-   "পেঁয়াজ - 250 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "পাপরিকা - 1 teaspoon (5 g)",
-   "পার্সলে - 2 teaspoons (10 g)",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "টমেটো - 250 g (ঐচ্ছিক)",
-   "লেবু - 2 lemons (ঐচ্ছিক)",
+   "গরুর কিমা - 500 গ্রাম",
+   "পেঁয়াজ - 250 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "পাপরিকা - 1 চা চামচ (5 গ্রাম)",
+   "পার্সলে - 2 চা চামচ (10 গ্রাম)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "টমেটো - 250 গ্রাম (ঐচ্ছিক)",
+   "লেবু - 2 লেবু (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
@@ -8274,7 +8564,11 @@
    "lemon"
   ],
   "description": "Croatia's grilled minced-beef fingers, the ćevapčići of the grill.",
-  "description_bn": "ক্রোয়েশিয়ার গ্রিল করা কিমা গরুর মাংসের আঙুল, চেভাপচিচি।"
+  "description_bn": "ক্রোয়েশিয়ার গ্রিল করা কিমা গরুর মাংসের আঙুল, চেভাপচিচি।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fritule",
@@ -8301,14 +8595,14 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "ময়দা - 400 g",
-   "ডিম - 2 eggs",
-   "দুধ - 250 ml",
-   "মাখন - 50 g",
-   "ক্যাস্টার সুগার - 100 g",
-   "লেবু - 2 lemons",
-   "কিশমিশ - 2 tablespoons (20 g) (ঐচ্ছিক)",
-   "ভ্যানিলা বিন - 1 vanilla pod (ঐচ্ছিক)",
+   "ময়দা - 400 গ্রাম",
+   "ডিম - 2 ডিম",
+   "দুধ - 250 মিলি",
+   "মাখন - 50 গ্রাম",
+   "ক্যাস্টার সুগার - 100 গ্রাম",
+   "লেবু - 2 লেবু",
+   "কিশমিশ - 2 টেবিল চামচ (20 গ্রাম) (ঐচ্ছিক)",
+   "ভ্যানিলা বিন - 1 ভ্যানিলা শুঁটি (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -8382,7 +8676,11 @@
    "vanilla-bean"
   ],
   "description": "Croatia's sweet fritters dusted with sugar, the Dalmatian fritule.",
-  "description_bn": "চিনি ছিটানো ক্রোয়েশিয়ার মিষ্টি ফ্রিটার, ডালমেশিয়ার ফ্রিতুলে।"
+  "description_bn": "চিনি ছিটানো ক্রোয়েশিয়ার মিষ্টি ফ্রিটার, ডালমেশিয়ার ফ্রিতুলে।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zeljanica-croatia",
@@ -8410,15 +8708,15 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "ময়দা - 400 g",
-   "পালং শাক - 250 g",
-   "ফেটা পনির - 200 g",
-   "ডিম - 2 eggs",
-   "মাখন - 50 g",
-   "পেঁয়াজ - 250 g",
-   "ফিলো পেস্ট্রি - 200 g",
-   "ডিল - 2 teaspoons (10 g) (ঐচ্ছিক)",
-   "গোলমরিচ - 1/2 teaspoon (2 g) (ঐচ্ছিক)",
+   "ময়দা - 400 গ্রাম",
+   "পালং শাক - 250 গ্রাম",
+   "ফেটা পনির - 200 গ্রাম",
+   "ডিম - 2 ডিম",
+   "মাখন - 50 গ্রাম",
+   "পেঁয়াজ - 250 গ্রাম",
+   "ফিলো পেস্ট্রি - 200 গ্রাম",
+   "ডিল - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -8436,7 +8734,7 @@
    "Slice or serve the Zeljanica once cool enough to handle, and store any leftovers in an airtight container for up to 3 days. Reheat slices gently if you like them warm."
   ],
   "steps_bn": [
-   "পুরো রেসিপিটি একবার পড়ুন, তারপর ওভেন 180°C (350°F) তাপমাত্রায় গরম করুন এবং বেকিং ট্রে বা ছাঁচে হালকা মাখন বা তেল লাগান যাতে জেলিয়ানিতসা আটকে না যায়৤",
+   "পুরো রেসিপিটি একবার পড়ুন, তারপর ওভেন 180°সে (350°ফা) তাপমাত্রায় গরম করুন এবং বেকিং ট্রে বা ছাঁচে হালকা মাখন বা তেল লাগান যাতে জেলিয়ানিতসা আটকে না যায়৤",
    "সব উপকরণ মেপে ছোট বাটিতে কাউন্টারে সাজিয়ে রাখুন৤ আগে থেকে মেপে রাখলে ওভেন গরম থাকা অবস্থায় তাড়াহুড়ো বা কিছু ভুলে যাওয়া হবে না৤",
    "পালং শাক প্রস্তুত করুন: ফল বা সবজি হলে ধুয়ে সম্পূর্ণ শুকিয়ে নিন এবং সমান ছোট টুকরো করুন যাতে বেক সমানভাবে হয়৤",
    "একটি বড় বাটিতে মাখন ও চিনি ৩ থেকে ৪ মিনিট ফেটান যতক্ষণ না হালকা, নরম ও ক্রিমের মতো হয়৤ মিশ্রণটি ফোলা ও মিষ্টি গন্ধযুক্ত দেখতে হবে; দানাদার থাকলে আরও এক মিনিট ফেটান৤",
@@ -8493,7 +8791,11 @@
    "black-pepper"
   ],
   "description": "Croatia's spinach pie from the Dalmatian coast, a cousin of soparnik.",
-  "description_bn": "ডালমেশিয়ার উপকূল থেকে ক্রোয়েশিয়ার পালং শাকের পাই, সোপার্নিকের ভাই।"
+  "description_bn": "ডালমেশিয়ার উপকূল থেকে ক্রোয়েশিয়ার পালং শাকের পাই, সোপার্নিকের ভাই।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "smokvenjak",
@@ -8520,14 +8822,14 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "ময়দা - 400 g",
-   "ডিম - 2 eggs",
-   "মাখন - 50 g",
-   "ক্যাস্টার সুগার - 100 g",
-   "ডুমুর - 200 g",
-   "লেবু - 2 lemons",
-   "কাঠবাদাম - 60 g (ঐচ্ছিক)",
-   "ভ্যানিলা বিন - 1 vanilla pod (ঐচ্ছিক)",
+   "ময়দা - 400 গ্রাম",
+   "ডিম - 2 ডিম",
+   "মাখন - 50 গ্রাম",
+   "ক্যাস্টার সুগার - 100 গ্রাম",
+   "ডুমুর - 200 গ্রাম",
+   "লেবু - 2 লেবু",
+   "কাঠবাদাম - 60 গ্রাম (ঐচ্ছিক)",
+   "ভ্যানিলা বিন - 1 ভ্যানিলা শুঁটি (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -8545,7 +8847,7 @@
    "Slice or serve the Smokvenjak once cool enough to handle, and store any leftovers in an airtight container for up to 3 days. Reheat slices gently if you like them warm."
   ],
   "steps_bn": [
-   "পুরো রেসিপিটি একবার পড়ুন, তারপর ওভেন 180°C (350°F) তাপমাত্রায় গরম করুন এবং বেকিং ট্রে বা ছাঁচে হালকা মাখন বা তেল লাগান যাতে স্মোকভেনিয়াক আটকে না যায়৤",
+   "পুরো রেসিপিটি একবার পড়ুন, তারপর ওভেন 180°সে (350°ফা) তাপমাত্রায় গরম করুন এবং বেকিং ট্রে বা ছাঁচে হালকা মাখন বা তেল লাগান যাতে স্মোকভেনিয়াক আটকে না যায়৤",
    "সব উপকরণ মেপে ছোট বাটিতে কাউন্টারে সাজিয়ে রাখুন৤ আগে থেকে মেপে রাখলে ওভেন গরম থাকা অবস্থায় তাড়াহুড়ো বা কিছু ভুলে যাওয়া হবে না৤",
    "ডুমুর প্রস্তুত করুন: ফল বা সবজি হলে ধুয়ে সম্পূর্ণ শুকিয়ে নিন এবং সমান ছোট টুকরো করুন যাতে বেক সমানভাবে হয়৤",
    "একটি বড় বাটিতে মাখন ও চিনি ৩ থেকে ৪ মিনিট ফেটান যতক্ষণ না হালকা, নরম ও ক্রিমের মতো হয়৤ মিশ্রণটি ফোলা ও মিষ্টি গন্ধযুক্ত দেখতে হবে; দানাদার থাকলে আরও এক মিনিট ফেটান৤",
@@ -8601,7 +8903,11 @@
    "vanilla-bean"
   ],
   "description": "Croatia's fig cake from the islands, dense with dried figs and almonds.",
-  "description_bn": "শুকনো ডুমুর ও বাদাম দিয়ে ক্রোয়েশিয়ার দ্বীপের ডুমুরের কেক।"
+  "description_bn": "শুকনো ডুমুর ও বাদাম দিয়ে ক্রোয়েশিয়ার দ্বীপের ডুমুরের কেক।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "crni-rizot-croatia",
@@ -8713,7 +9019,11 @@
    "parmesan"
   ],
   "description": "Croatia's black risotto with squid ink, a Dalmatian coastal classic.",
-  "description_bn": "স্কুইডের কালি দিয়ে ক্রোয়েশিয়ার কালো রিসোটো, ডালমেশিয়ার উপকূলের ক্লাসিক।"
+  "description_bn": "স্কুইডের কালি দিয়ে ক্রোয়েশিয়ার কালো রিসোটো, ডালমেশিয়ার উপকূলের ক্লাসিক।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hobotnica-ispod-peke",
@@ -8821,7 +9131,11 @@
    "black-pepper"
   ],
   "description": "Slow-braised octopus in tomato and garlic, a Dalmatian harbour classic.",
-  "description_bn": "টমেটো ও রসুনে ধীরে রান্না অক্টোপাস, ডালমেশিয়ার বন্দরের ক্লাসিক খাবার।"
+  "description_bn": "টমেটো ও রসুনে ধীরে রান্না অক্টোপাস, ডালমেশিয়ার বন্দরের ক্লাসিক খাবার।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zagorski-strukli",
@@ -8932,7 +9246,11 @@
    "black-pepper"
   ],
   "description": "Croatian cheese dumplings from Zagorje, soft dough parcels filled with cottage cheese.",
-  "description_bn": "ক্রোয়েশিয়ার জাগোরিয়ের পনিরের ডাম্পলিং, নরম ময়দার ভেতর ছানার পুর।"
+  "description_bn": "ক্রোয়েশিয়ার জাগোরিয়ের পনিরের ডাম্পলিং, নরম ময়দার ভেতর ছানার পুর।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pasticada-halal",
@@ -9049,7 +9367,11 @@
    "vinegar"
   ],
   "description": "Dalmatian beef stew with prunes and root vegetables — the halal version, cooked without wine.",
-  "description_bn": "ডালমাশিয়ার গরুর মাংসের স্টু, আলুবোখারা ও মূল সবজি দিয়ে — হালাল সংস্করণ, ওয়াইন ছাড়া রান্না করা।"
+  "description_bn": "ডালমাশিয়ার গরুর মাংসের স্টু, আলুবোখারা ও মূল সবজি দিয়ে — হালাল সংস্করণ, ওয়াইন ছাড়া রান্না করা।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soparnik",
@@ -9162,7 +9484,11 @@
    "black-pepper"
   ],
   "description": "Thin Croatian savoury pie filled with leafy greens and garlic.",
-  "description_bn": "পাতা সবজি ও রসুন ভরা পাতলা ক্রোয়েশিয়ান নোনতা পাই।"
+  "description_bn": "পাতা সবজি ও রসুন ভরা পাতলা ক্রোয়েশিয়ান নোনতা পাই।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "crni-rizot",
@@ -9280,7 +9606,11 @@
    "black-pepper"
   ],
   "description": "Black risotto from the Croatian coast, coloured with squid ink.",
-  "description_bn": "স্কুইডের কালি দিয়ে কালো করা ক্রোয়েশিয়ান উপকূলের রিসোত্তো।"
+  "description_bn": "স্কুইডের কালি দিয়ে কালো করা ক্রোয়েশিয়ান উপকূলের রিসোত্তো।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "brudet",
@@ -9393,7 +9723,11 @@
    "sea-bass"
   ],
   "description": "Dalmatian fish stew in tomato and vinegar, served with polenta.",
-  "description_bn": "ডালমেশিয়ান মাছের স্টু টমেটো ও ভিনেগারে, পোলেন্টার সাথে পরিবেশন করা হয়।"
+  "description_bn": "ডালমেশিয়ান মাছের স্টু টমেটো ও ভিনেগারে, পোলেন্টার সাথে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "peka-chicken",
@@ -9448,12 +9782,12 @@
    "শুরু থেকে শেষ পর্যন্ত পুরো রেসিপিটি একবার পড়ুন, তারপর সব উপকরণ মেপে ছোট বাটিতে চুলার পাশে সাজিয়ে রাখুন৤ এতে পরে গরম কড়াইয়ের সামনে তাড়াহুড়ো করতে হবে না৤",
    "সাবান দিয়ে হাত ধুয়ে নিন৤ উপকরণের তালিকা অনুযায়ী সবজি ছুলে, ধুয়ে, কেটে নিন৤ কাঁচা মাংস বা মাছের জন্য আলাদা কাটার বোর্ড ব্যবহার করুন, আর কাঁচা মাংস বা মাছ ধরার পর হাত ও ছুরি আবার ধুয়ে নিন৤",
    "প্রয়োজনীয় কড়াই বা হাঁড়ি, কাঠের চামচ, ধারালো ছুরি, কাটার বোর্ড ও পরিবেশনের প্লেট সাজিয়ে রাখুন৤ পাশে একটি পরিষ্কার তোয়ালে রাখুন, আর ভাজাভাজির কাজ হলে তেল ছিটকালে ঢাকনা দেওয়ার জন্য ঢাকনাটি হাতের কাছে রাখুন৤",
-   "ওভেন 180°C (350°F)-এ অন্তত 10 মিনিট আগে থেকে গরম করুন৤ ওভেন পুরোপুরি গরম না হলে খাবার সমানভাবে রান্না হবে না, তাই এই ধাপে তাড়াহুড়ো করবেন না৤ বেকিং পাত্রে মাখন বা তেল হালকা করে মাখিয়ে নিন৤",
-   "কড়াইয়ে একটু তেল বা মাখন মাঝারি আঁচে গরম করে chicken 5 থেকে 6 মিনিট রান্না করুন, যতক্ষণ না সবদিকের রং বদলে সুগন্ধ ছড়ায়৤ সবজি ব্যবহার করলে এখনই দিয়ে আরও 5 মিনিট রান্না করুন, যতক্ষণ না সামান্য নরম হয়৤",
+   "ওভেন 180°সে (350°ফা)-এ অন্তত 10 মিনিট আগে থেকে গরম করুন৤ ওভেন পুরোপুরি গরম না হলে খাবার সমানভাবে রান্না হবে না, তাই এই ধাপে তাড়াহুড়ো করবেন না৤ বেকিং পাত্রে মাখন বা তেল হালকা করে মাখিয়ে নিন৤",
+   "কড়াইয়ে একটু তেল বা মাখন মাঝারি আঁচে গরম করে মুরগি 5 থেকে 6 মিনিট রান্না করুন, যতক্ষণ না সবদিকের রং বদলে সুগন্ধ ছড়ায়৤ সবজি ব্যবহার করলে এখনই দিয়ে আরও 5 মিনিট রান্না করুন, যতক্ষণ না সামান্য নরম হয়৤",
    "লবণ ও গোলমরিচ দিয়ে মসলা দিন, তারপর মিশ্রণটি তেল মাখানো বেকিং পাত্রে ঢেলে সমান করে ছড়িয়ে দিন৤ উপরে মাখানো আলু, ডিম বা চিজের আস্তরণ থাকলে তা মসৃণ করে বিছিয়ে কাঁটাচামচ দিয়ে হালকা নকশা করুন৤",
    "ধীরে বেক করতে হলে পাত্রটি আলগাভাবে ফয়েল দিয়ে ঢেকে দিন, আর মচমচে উপর চাইলে খোলা রাখুন৤ গরম ওভেনের মাঝের তাকে রেখে 30 থেকে 40 মিনিট বেক করুন৤",
    "30 মিনিট পর ওভেনের দরজা দিয়ে দেখুন: উপরটা সোনালি হওয়া উচিত এবং কিনারাগুলো ফুটতে থাকবে৤ উপর বেশি বাদামি হয়ে গেলে শেষ 10 মিনিটের জন্য ফয়েল দিয়ে ঢেকে দিন৤ দরজা বারবার খুলবেন না, এতে গরম বেরিয়ে যায়৤",
-   "ওভেনের গ্লাভস পরে পাত্রটি বের করুন — পাত্র ও হাতল খুব গরম থাকবে৤ মাঝখানে ছুরি ঢুকিয়ে দেখুন: ভেতর পর্যন্ত ধোঁয়া ওঠা গরম হতে হবে এবং chicken পুরোপুরি সেদ্ধ হতে হবে৤ পরিবেশনের আগে 5 মিনিট রেখে দিন, যাতে জমে যায় ও কাটতে সুবিধা হয়৤",
+   "ওভেনের গ্লাভস পরে পাত্রটি বের করুন — পাত্র ও হাতল খুব গরম থাকবে৤ মাঝখানে ছুরি ঢুকিয়ে দেখুন: ভেতর পর্যন্ত ধোঁয়া ওঠা গরম হতে হবে এবং মুরগি পুরোপুরি সেদ্ধ হতে হবে৤ পরিবেশনের আগে 5 মিনিট রেখে দিন, যাতে জমে যায় ও কাটতে সুবিধা হয়৤",
    "এক চামচ নিয়ে চেখে দেখুন, প্রয়োজন হলে এক চিমটি লবণ বা একটু লেবুর রস দিন৤ মনে রাখবেন, লবণ পরে বাড়ানো যায়, কিন্তু বেশি হয়ে গেলে কমানো যায় না, তাই অল্প অল্প করে দিন৤",
    "চুলা বন্ধ করে খাবারটি 5 মিনিট রেখে দিন, যাতে স্বাদ বসে যায় এবং খাবারটি নিরাপদে ধরার মতো ঠান্ডা হয়৤ Peka গরম প্লেটে গরম গরম পরিবেশন করুন, রেসিপিতে বলা সঙ্গের খাবারের সাথে৤",
    "বেঁচে যাওয়া খাবার 2 ঘণ্টার বেশি বাইরে রাখবেন না; ঢাকনা দেওয়া পাত্রে ফ্রিজে রেখে 2 দিনের মধ্যে খেয়ে ফেলুন৤ গরম করার সময় ভেতর পর্যন্ত ভালোভাবে গরম করুন, আর কড়াই গরম থাকতেই ধুয়ে ফেলুন — তখন ধোয়া অনেক সহজ৤"
@@ -9505,7 +9839,11 @@
    "tomato"
   ],
   "description": "Chicken and vegetables slow-baked under a metal bell — Croatia's Dalmatian classic.",
-  "description_bn": "ধাতব ঢাকনার নিচে ধীরে বেক করা মুরগি ও সবজি — ক্রোয়েশিয়ার ডালমেশিয়ান আসল খাবার।"
+  "description_bn": "ধাতব ঢাকনার নিচে ধীরে বেক করা মুরগি ও সবজি — ক্রোয়েশিয়ার ডালমেশিয়ান আসল খাবার।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "croatian-elderflower-cordial",
@@ -9614,10 +9952,12 @@
   "optional": [
    "mint-leaves"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Croatian Elderflower Cordial is a Drinks dish from Croatia.",
+  "description_bn": "ক্রোয়েশিয়ান এল্ডারফ্লাওয়ার কর্ডিয়াল রেসিপি — Croatia এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Croatia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9735,10 +10075,12 @@
    "alu",
    "extra-olive-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Croatian Grilled Sea Bass is a Fish & Seafood dish from Croatia.",
+  "description_bn": "ক্রোয়েশিয়ান গ্রিলড সি বাস রেসিপি — Croatia এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Croatia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9861,10 +10203,12 @@
    "ajvar",
    "flatbreads"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Croatian Grilled Cevapcici is a BBQ & Grill dish from Croatia.",
+  "description_bn": "ক্রোয়েশিয়ান গ্রিলড চেভাপচিচি রেসিপি — Croatia এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Croatia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9976,7 +10320,11 @@
    "dhonepata"
   ],
   "description": "Croatian Potato Salad — boiled potato salad with lemon and olive oil.",
-  "description_bn": "ক্রোয়েশিয়ান আলুর সালাদ — লেবু ও অলিভ অয়েল দিয়ে সেদ্ধ আলুর সালাদ।"
+  "description_bn": "ক্রোয়েশিয়ান আলুর সালাদ — লেবু ও অলিভ অয়েল দিয়ে সেদ্ধ আলুর সালাদ।",
+  "cuisines": [
+   "Croatia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "croatian-fritule-fritters",
@@ -10053,30 +10401,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 5892,
-   "protein": 44,
-   "carbs": 288,
-   "fat": 516,
-   "fiber_g": 14.9,
-   "sugar_g": 196.9,
-   "sodium_mg": 9762,
-   "saturated_fat_g": 154.9,
-   "vitamin_a_mcg": 436.2,
-   "vitamin_c_mg": 5.3,
-   "vitamin_d_mcg": 4.7,
-   "vitamin_e_mg": 153.3,
-   "vitamin_k_mcg": 105.0,
-   "vitamin_b1_mg": 0.7,
-   "vitamin_b6_mg": 0.7,
-   "vitamin_b12_mcg": 2.7,
-   "folate_mcg": 254.4,
-   "iron_mg": 11.6,
-   "calcium_mg": 516.9,
-   "potassium_mg": 1272.8,
-   "magnesium_mg": 172.6,
-   "zinc_mg": 7.4
+   "kcal": 1631.6,
+   "protein": 47.1,
+   "carbs": 323.0,
+   "fat": 24.6,
+   "fiber_g": 7.5,
+   "sugar_g": 97.7,
+   "sodium_mg": 1393,
+   "saturated_fat_g": 11.7,
+   "vitamin_a_mcg": 218.1,
+   "vitamin_c_mg": 2.7,
+   "vitamin_d_mcg": 2.4,
+   "vitamin_e_mg": 9.1,
+   "vitamin_k_mcg": 7.5,
+   "vitamin_b1_mg": 0.4,
+   "vitamin_b6_mg": 0.4,
+   "vitamin_b12_mcg": 1.4,
+   "folate_mcg": 127.2,
+   "iron_mg": 5.3,
+   "calcium_mg": 256.3,
+   "potassium_mg": 635.7,
+   "magnesium_mg": 86.2,
+   "zinc_mg": 3.7
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "plain-flour",
@@ -10093,10 +10441,12 @@
    "vegetable-oil",
    "icing-sugar"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Croatian Fritule Fritters is a Breakfast dish from Croatia.",
+  "description_bn": "ক্রোয়েশিয়ান ফ্রিতুলে ফ্রিটার্স রেসিপি — Croatia এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Croatia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10217,16 +10567,18 @@
   ],
   "optional": [
    "apple-cider-vinegar",
-   "tejpata",
+   "bay-leaf",
    "rosemary",
    "vegetable-oil",
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Croatian Pasticada Beef is a Meat & Chicken dish from Croatia.",
+  "description_bn": "ক্রোয়েশিয়ান পাশতিচাদা বিফ রেসিপি — Croatia এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Croatia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10334,10 +10686,12 @@
    "kalojira"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Croatian Lepinja is a Bread & Roti dish from Croatia.",
+  "description_bn": "ক্রোয়েশিয়ান লেপিনিয়া রেসিপি — Croatia এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Croatia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10459,15 +10813,17 @@
   "optional": [
    "mach-stock",
    "lebur-rosh",
-   "tejpata",
+   "bay-leaf",
    "chilli-flakes",
    "parsley",
    "polenta"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Croatian Brudet is a Fish & Seafood dish from Croatia.",
+  "description_bn": "ক্রোয়েশিয়ান ব্রুদেত রেসিপি — Croatia এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Croatia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10571,10 +10927,12 @@
    "parsley"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Croatian Blitva is a Salad & Sides dish from Croatia.",
+  "description_bn": "ক্রোয়েশিয়ান ব্লিতভা রেসিপি — Croatia এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Croatia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10693,16 +11051,18 @@
   ],
   "optional": [
    "apple-cider-vinegar",
-   "tejpata",
+   "bay-leaf",
    "olive-oil",
    "goru-stock",
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Croatian Pasticada is a Curry dish from Croatia.",
+  "description_bn": "ক্রোয়েশিয়ান পাস্তিচাদা রেসিপি — Croatia এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Croatia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10752,9 +11112,7 @@
    "Grill the rolls over medium-hot charcoal or a hot grill pan for 3 to 4 minutes on each side until browned and cooked through. Cook on medium heat and wait until the underside turns golden before you turn it, because moving the food too early tears the surface and it will not brown evenly.",
    "Grill tip: turn the food only once, and if the grill smokes, move the food to a cooler spot for 1 minute instead of letting it burn.",
    "Warm the flatbread on the grill for the last minute. Cook on medium-high heat and watch the edges closely, because they can go from golden to burnt in under a minute.",
-   "Grill tip: turn the food only once, and if the grill smokes, move the food to a cooler spot for 1 minute instead of letting it burn.",
-   "Serve the ćevapi hot in flatbread with chopped onion. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
-   "Look, smell and taste as you go: the food should look golden or soft, smell warm and fresh, and if it smells sharp or burnt, turn the heat down to low at once."
+   "Serve the ćevapi hot in flatbread with chopped onion. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step."
   ],
   "steps_bn": [
    "একটি বড় বাটিতে গরুর কিমা, খাসির কিমা, গ্রেট করা পেঁয়াজ, রসুন, পাপরিকা, লবণ, গোলমরিচ, বেকিং সোডা ও সোডা পানি মিশিয়ে নিন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
@@ -10766,9 +11124,7 @@
    "মাঝারি-গরম কয়লার আগুনে বা গরম গ্রিল প্যানে প্রতি পাশে ৩ থেকে ৪ মিনিট গ্রিল করুন, যতক্ষণ না বাদামি হয় ও ভেতরে সেদ্ধ হয়৤ মাঝারি আঁচে রান্না করুন এবং নিচের দিক সোনালি না হওয়া পর্যন্ত উল্টাবেন না, কারণ আগেভাগে নাড়লে ওপরের অংশ ছিঁড়ে যায় এবং সমানভাবে বাদামি হয় না৤",
    "গ্রিলের পরামর্শ: খাবারটি মাত্র একবার উল্টান, এবং গ্রিলে ধোঁয়া উঠলে পুড়তে না দিয়ে ১ মিনিটের জন্য ঠান্ডা জায়গায় সরিয়ে নিন৤",
    "শেষ এক মিনিটে ফ্ল্যাটব্রেড গ্রিলে গরম করে নিন৤ মাঝারি-উচ্চ আঁচে রান্না করুন এবং কিনারাগুলো ভালোভাবে লক্ষ করুন, কারণ এক মিনিটের কম সময়ে সোনালি থেকে পুড়ে যেতে পারে৤",
-   "গ্রিলের পরামর্শ: খাবারটি মাত্র একবার উল্টান, এবং গ্রিলে ধোঁয়া উঠলে পুড়তে না দিয়ে ১ মিনিটের জন্য ঠান্ডা জায়গায় সরিয়ে নিন৤",
-   "সেভাপি ফ্ল্যাটব্রেডে কুচি করা পেঁয়াজ দিয়ে গরম গরম পরিবেশন করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
-   "দেখুন, গন্ধ শুঁকুন ও স্বাদ দেখে এগিয়ে যান: খাবারটি সোনালি বা নরম দেখাতে হবে, গন্ধ উষ্ণ ও তাজা হতে হবে, এবং তীব্র বা পোড়া গন্ধ পেলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤"
+   "সেভাপি ফ্ল্যাটব্রেডে কুচি করা পেঁয়াজ দিয়ে গরম গরম পরিবেশন করুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤"
   ],
   "photos": [
    "/img/recipes/croatian-cevapi-croatia-1.webp",
@@ -10817,10 +11173,12 @@
    "sparkling-water",
    "flatbreads"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Croatian Ćevapi (Grilled Minced Meat Rolls) is a Meat & Chicken dish from Croatia.",
+  "description_bn": "ক্রোয়েশিয়ান সেভাপি (গ্রিল করা মাংসের রোল) রেসিপি — Croatia এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Croatia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10938,14 +11296,15 @@
   "optional": [
    "black-pepper",
    "chilli-flakes",
-   "parsley"
+   "parsley",
+   "mixed-seafood"
   ],
-  "description": "",
-  "description_bn": "",
-  "unmatched_ingredients": [
-   "300 g mixed seafood (prawns, mussels, squid)"
+  "description": "Croatian Seafood Risotto (Rižot) is a Rice & Biryani dish from Croatia.",
+  "description_bn": "ক্রোয়েশিয়ান সামুদ্রিক খাবারের রিসোত্তো (রিজোত) রেসিপি — Croatia এর একটি Rice & Biryani খাবার।",
+  "unmatched_ingredients": [],
+  "cuisines": [
+   "Croatia"
   ],
-  "cuisines": [],
   "unified_from": "blog"
  },
  {
@@ -11059,10 +11418,12 @@
   "optional": [
    "crusty-bread"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Croatian Grilled Sardines is a Fish & Seafood dish from Croatia.",
+  "description_bn": "ক্রোয়েশিয়ান গ্রিলড সার্ডিন রেসিপি — Croatia এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Croatia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11177,10 +11538,12 @@
    "sesame-seeds",
    "kalojira"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Croatian Pogaca is a Bread & Roti dish from Croatia.",
+  "description_bn": "ক্রোয়েশিয়ান পোগাচা রেসিপি — Croatia এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Croatia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11258,30 +11621,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 6132,
-   "protein": 48,
-   "carbs": 352,
-   "fat": 516,
-   "fiber_g": 21.8,
-   "sugar_g": 231.8,
-   "sodium_mg": 9702,
-   "saturated_fat_g": 154.2,
-   "vitamin_a_mcg": 326.6,
-   "vitamin_c_mg": 16.0,
-   "vitamin_d_mcg": 2.6,
-   "vitamin_e_mg": 152.4,
-   "vitamin_k_mcg": 105.6,
-   "vitamin_b1_mg": 1.3,
-   "vitamin_b6_mg": 0.9,
-   "vitamin_b12_mcg": 2.2,
-   "folate_mcg": 372.2,
-   "iron_mg": 11.5,
-   "calcium_mg": 611.0,
-   "potassium_mg": 1652.7,
-   "magnesium_mg": 210.4,
-   "zinc_mg": 8.0
+   "kcal": 1861.0,
+   "protein": 50.8,
+   "carbs": 386.3,
+   "fat": 22.0,
+   "fiber_g": 10.9,
+   "sugar_g": 115.4,
+   "sodium_mg": 1363,
+   "saturated_fat_g": 11.1,
+   "vitamin_a_mcg": 163.3,
+   "vitamin_c_mg": 8.0,
+   "vitamin_d_mcg": 1.3,
+   "vitamin_e_mg": 8.7,
+   "vitamin_k_mcg": 7.8,
+   "vitamin_b1_mg": 0.7,
+   "vitamin_b6_mg": 0.4,
+   "vitamin_b12_mcg": 1.1,
+   "folate_mcg": 186.1,
+   "iron_mg": 5.3,
+   "calcium_mg": 303.3,
+   "potassium_mg": 825.6,
+   "magnesium_mg": 105.1,
+   "zinc_mg": 4.0
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "plain-flour",
@@ -11298,10 +11661,12 @@
    "vegetable-oil",
    "icing-sugar"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Croatian Fritule is a Snacks & Street Food dish from Croatia.",
+  "description_bn": "ক্রোয়েশিয়ান ফ্রিটুলে রেসিপি — Croatia এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Croatia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11409,10 +11774,12 @@
    "ice"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Croatian Elderflower Juice is a Drinks dish from Croatia.",
+  "description_bn": "ক্রোয়েশিয়ান এল্ডারফ্লাওয়ার জুস রেসিপি — Croatia এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Croatia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11520,10 +11887,12 @@
   "optional": [
    "rosemary"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Croatian Pogača is a Bread & Roti dish from Croatia.",
+  "description_bn": "ক্রোয়েশিয়ান পোগাচা রেসিপি — Croatia এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Croatia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11635,10 +12004,12 @@
   "optional": [
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Croatian Fuži is a Noodles & Pasta dish from Croatia.",
+  "description_bn": "ক্রোয়েশিয়ান ফুজি রেসিপি — Croatia এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Croatia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11756,10 +12127,12 @@
    "halal-certified",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Croatian Fuzi Pasta is a Noodles & Pasta dish from Croatia.",
+  "description_bn": "ক্রোয়েশিয়ান ফুজি পাস্তা রেসিপি — Croatia এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Croatia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11880,10 +12253,12 @@
    "red-onion",
    "ajvar"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Croatian Cevapi is a BBQ & Grill dish from Croatia.",
+  "description_bn": "ক্রোয়েশিয়ান চেভাপি রেসিপি — Croatia এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Croatia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -12004,10 +12379,12 @@
    "parsley",
    "lemon-wedges"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Croatian Black Risotto is a Rice & Biryani dish from Croatia.",
+  "description_bn": "ক্রোয়েশিয়ান ব্ল্যাক রিসোত্তো রেসিপি — Croatia এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Croatia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -12120,10 +12497,12 @@
    "black-pepper",
    "white-grape-juice"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Peka is a Meat & Chicken dish from Croatia.",
+  "description_bn": "পেকা রেসিপি — Croatia এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Croatia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -12164,10 +12543,10 @@
    "পাপরিকা"
   ],
   "steps_en": [
-   "Wash and prepare Chhola, Onion, Tomato and Celery — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chickpeas, Onion, Tomato and Celery — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and Black Pepper and stir until fragrant.",
-   "Add Chhola, Tomato and Celery and stir to mix everything together.",
+   "Add Chickpeas, Tomato and Celery and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Lemon, Capsicum and Paprika near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -12186,7 +12565,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 698.8,
    "protein": 35.3,
@@ -12230,7 +12609,10 @@
   "description": "Bright chickpea soup with tomato, celery and herbs.",
   "description_bn": "টমেটো, সেলারি ও ভেষজ দিয়ে তৈরি উজ্জ্বল ছোলার ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-rice-soup",
@@ -12270,10 +12652,10 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Chicken, Onion, Carrot and Celery — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Chicken, Onion, Carrot and Celery — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Basmati Rice (General), Chicken, Carrot and Celery and stir to mix everything together.",
+   "Add Basmati Rice, Chicken, Carrot and Celery and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Tomato, Lemon and Black Pepper near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -12292,7 +12674,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1199.7,
    "protein": 81.2,
@@ -12336,7 +12718,10 @@
   "description": "Comforting rice soup with chicken, carrot and celery.",
   "description_bn": "মুরগি, গাজর ও সেলারি দিয়ে তৈরি সান্ত্বনাদায়ক ভাতের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-barley-soup",
@@ -12376,7 +12761,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Barley, Onion, Carrot, Celery and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion, Carrot, Celery and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
    "Add Barley, Carrot, Celery, Tomato and Cream and stir to mix everything together.",
@@ -12386,7 +12771,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "যব, পেঁয়াজ, গাজর, সেলারি ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ, গাজর, সেলারি ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "যব, গাজর, সেলারি, টমেটো ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12398,7 +12783,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1027.7,
    "protein": 31.6,
@@ -12442,7 +12827,10 @@
   "description": "Rustic barley soup with carrot, celery and herbs.",
   "description_bn": "গাজর, সেলারি ও ভেষজ দিয়ে তৈরি গ্রামীণ যবের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-cabbage-soup",
@@ -12504,7 +12892,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 217.2,
    "protein": 8.5,
@@ -12548,7 +12936,10 @@
   "description": "Light cabbage soup with tomato, celery and herbs.",
   "description_bn": "টমেটো, সেলারি ও ভেষজ দিয়ে তৈরি হালকা বাঁধাকপির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-carrot-soup",
@@ -12610,7 +13001,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 435.2,
    "protein": 9.6,
@@ -12654,7 +13045,10 @@
   "description": "Velvety carrot soup with potato, cream and herbs.",
   "description_bn": "আলু, ক্রিম ও ভেষজ দিয়ে তৈরি মসৃণ গাজরের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-cauliflower-soup",
@@ -12716,7 +13110,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 431.7,
    "protein": 11.6,
@@ -12760,7 +13154,10 @@
   "description": "Creamy cauliflower soup with potato and fresh herbs.",
   "description_bn": "আলু ও তাজা ভেষজ দিয়ে তৈরি ক্রিমযুক্ত ফুলকপির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-potato-soup",
@@ -12822,7 +13219,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 435.2,
    "protein": 9.6,
@@ -12866,7 +13263,10 @@
   "description": "Simple hearty potato soup with carrot, celery and herbs.",
   "description_bn": "গাজর, সেলারি ও ভেষজ দিয়ে তৈরি সরল সমৃদ্ধ আলুর ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-pea-soup",
@@ -12928,7 +13328,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 515.7,
    "protein": 16.8,
@@ -12972,7 +13372,10 @@
   "description": "Bright pea soup with potato, celery and fresh herbs.",
   "description_bn": "আলু, সেলারি ও তাজা ভেষজ দিয়ে তৈরি উজ্জ্বল মটরশুঁটির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-bean-salad",
@@ -13010,8 +13413,8 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash Rajma, Onion, Tomato and Lemon and cut into even pieces.",
-   "Put Rajma, Tomato and Lemon in a large bowl.",
+   "Wash Kidney Beans, Onion, Tomato and Lemon and cut into even pieces.",
+   "Put Kidney Beans, Tomato and Lemon in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Sprinkle over Coriander Leaves and toss once more.",
    "Add Black Pepper, Capsicum and Garlic and mix once more.",
@@ -13030,7 +13433,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 801.0,
    "protein": 40.4,
@@ -13073,7 +13476,10 @@
   "description": "Fresh bean salad with tomato, onion and lemon.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে তৈরি তাজা শিমের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-lentil-salad",
@@ -13131,7 +13537,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 818.2,
    "protein": 41.5,
@@ -13174,7 +13580,10 @@
   "description": "Bright lentil salad with tomato, onion and lemon.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে তৈরি উজ্জ্বল মসুরের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-onion-soup",
@@ -13214,17 +13623,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Onion, Egg, Moida (Refined Flour) and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Milk and Parmesan in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Egg, Moida (Refined Flour) and Milk and stir to mix everything together.",
+   "Add Egg, Refined Flour and Milk and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Parmesan and Lemon near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "পেঁয়াজ, ডিম, ময়দা ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, দুধ ও পারমেজান পনির গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ডিম, ময়দা ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13236,7 +13645,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1560.6,
    "protein": 78.2,
@@ -13280,7 +13689,10 @@
   "description": "Silky onion soup thickened with egg and a light roux.",
   "description_bn": "ডিম ও হালকা রু দিয়ে ঘন করা মোলায়েম পেঁয়াজের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-leek-soup",
@@ -13320,7 +13732,7 @@
    "পারমেজান পনির"
   ],
   "steps_en": [
-   "Wash and prepare Leek, Onion, Potato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Leek, Onion and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Cream and Parmesan in a large pot over medium heat.",
    "Add Leek, Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Potato and Cream and stir to mix everything together.",
@@ -13330,7 +13742,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "লিক, পেঁয়াজ, আলু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লিক, পেঁয়াজ ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, ক্রিম ও পারমেজান পনির গরম করুন।",
    "লিক, পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13342,7 +13754,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 963.1,
    "protein": 47.3,
@@ -13386,7 +13798,10 @@
   "description": "Gentle leek soup with potato, butter and cream.",
   "description_bn": "আলু, মাখন ও ক্রিম দিয়ে হালকা লিকের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-zucchini-soup",
@@ -13426,7 +13841,7 @@
    "পারমেজান পনির"
   ],
   "steps_en": [
-   "Wash and prepare Zucchini, Onion, Potato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Zucchini, Onion and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Cream and Parmesan in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Zucchini, Potato and Cream and stir to mix everything together.",
@@ -13436,7 +13851,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "জুকিনি, পেঁয়াজ, আলু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "জুকিনি, পেঁয়াজ ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, ক্রিম ও পারমেজান পনির গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "জুকিনি, আলু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13448,7 +13863,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 927.6,
    "protein": 47.6,
@@ -13492,7 +13907,10 @@
   "description": "Smooth zucchini soup with potato, butter and cream.",
   "description_bn": "আলু, মাখন ও ক্রিম দিয়ে মোলায়েম জুকিনির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-cheese-soup",
@@ -13532,7 +13950,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Onion, Potato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Cheddar Cheese, Butter, Milk and Cream in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Potato, Milk and Cream and stir to mix everything together.",
@@ -13542,7 +13960,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "পেঁয়াজ, আলু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে চেডার পনির, মাখন, দুধ ও ক্রিম গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, দুধ ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13554,7 +13972,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 935.1,
    "protein": 33.4,
@@ -13598,7 +14016,10 @@
   "description": "Rich cheese soup with potato, milk and butter.",
   "description_bn": "আলু, দুধ ও মাখন দিয়ে সমৃদ্ধ চিজ স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-eggplant-stew",
@@ -13638,17 +14059,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Tomato, Onion, Capsicum and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Eggplant (Brinjal), Tomato and Capsicum and stir to mix everything together.",
+   "Add Eggplant, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and the stew has thickened a little.",
    "Stir in Lemon and Coriander Leaves near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেগুন, টমেটো, পেঁয়াজ, ক্যাপসিকাম ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বেগুন, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বেগুন, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13660,7 +14081,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 342.6,
    "protein": 6.8,
@@ -13704,7 +14125,10 @@
   "description": "Braised eggplant stew with tomato, pepper and garlic.",
   "description_bn": "টমেটো, মরিচ ও রসুন দিয়ে রান্না বেগুনের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-zucchini-stew",
@@ -13744,7 +14168,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Zucchini, Tomato, Onion, Capsicum and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Zucchini, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Zucchini, Tomato and Capsicum and stir to mix everything together.",
@@ -13754,7 +14178,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "জুকিনি, টমেটো, পেঁয়াজ, ক্যাপসিকাম ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "জুকিনি, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "জুকিনি, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13766,7 +14190,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 330.6,
    "protein": 7.1,
@@ -13810,7 +14234,10 @@
   "description": "Braised zucchini stew with tomato, pepper and garlic.",
   "description_bn": "টমেটো, মরিচ ও রসুন দিয়ে রান্না জুকিনির স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-pumpkin-stew",
@@ -13850,7 +14277,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Pumpkin, Onion, Tomato, Capsicum and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Pumpkin, Tomato and Capsicum and stir to mix everything together.",
@@ -13860,7 +14287,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কুমড়া, পেঁয়াজ, টমেটো, ক্যাপসিকাম ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুমড়া, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13872,7 +14299,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 331.1,
    "protein": 6.3,
@@ -13916,7 +14343,10 @@
   "description": "Braised pumpkin stew with tomato, pepper and garlic.",
   "description_bn": "টমেটো, মরিচ ও রসুন দিয়ে রান্না মিষ্টি কুমড়ার স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-vegetable-stew",
@@ -13956,7 +14386,7 @@
    "বাঁধাকপি"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Carrot, Capsicum, Tomato, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Carrot, Capsicum, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Potato, Carrot, Capsicum and Tomato and stir to mix everything together.",
@@ -13966,7 +14396,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, গাজর, ক্যাপসিকাম, টমেটো, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, গাজর, ক্যাপসিকাম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, গাজর, ক্যাপসিকাম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13978,7 +14408,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 320.0,
    "protein": 10.9,
@@ -14022,7 +14452,10 @@
   "description": "Hearty vegetable stew with potato, carrot and sweet pepper.",
   "description_bn": "আলু, গাজর ও মিষ্টি মরিচ দিয়ে ঘন সবজির স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-mango-chicken",
@@ -14084,7 +14517,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 540.4,
    "protein": 67.7,
@@ -14128,7 +14561,10 @@
   "description": "Chicken simmered with ripe mango, pepper and ginger.",
   "description_bn": "পাকা আম, মরিচ ও আদা দিয়ে রান্না মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-pineapple-chicken",
@@ -14190,7 +14626,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 500.4,
    "protein": 67.0,
@@ -14234,7 +14670,10 @@
   "description": "Chicken cooked with sweet pineapple, pepper and ginger.",
   "description_bn": "মিষ্টি আনারস, মরিচ ও আদা দিয়ে রান্না মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-chicken-peka",
@@ -14298,7 +14737,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 765.9,
    "protein": 69.7,
@@ -14343,7 +14782,10 @@
   "description": "Chicken slow-cooked under a bell with potato, carrot and rosemary.",
   "description_bn": "আলু, গাজর ও রোজমেরি দিয়ে ঘণ্টার নিচে ধীরে রান্না করা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-beef-peka",
@@ -14407,7 +14849,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 935.9,
    "protein": 59.7,
@@ -14452,7 +14894,10 @@
   "description": "Beef slow-cooked under a bell with potato, carrot and rosemary.",
   "description_bn": "আলু, গাজর ও রোজমেরি দিয়ে ঘণ্টার নিচে ধীরে রান্না করা গরুর মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-lamb-peka",
@@ -14516,7 +14961,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 921.9,
    "protein": 45.3,
@@ -14561,7 +15006,10 @@
   "description": "Lamb slow-cooked under a bell with potato, carrot and rosemary.",
   "description_bn": "আলু, গাজর ও রোজমেরি দিয়ে ঘণ্টার নিচে ধীরে রান্না করা খাসির মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-fish-peka",
@@ -14625,7 +15073,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 693.9,
    "protein": 59.7,
@@ -14670,7 +15118,10 @@
   "description": "Fish slow-cooked under a bell with potato, carrot and rosemary.",
   "description_bn": "আলু, গাজর ও রোজমেরি দিয়ে ঘণ্টার নিচে ধীরে রান্না করা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-shrimp-risotto",
@@ -14710,17 +15161,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Arborio Rice, Onion, Tomato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Arborio Rice, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Shrimp (Prawns), Arborio Rice and Tomato and stir to mix everything together.",
+   "Add Shrimp, Arborio Rice and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Capsicum near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিংড়ি, আর্বোরিও চাল, পেঁয়াজ, টমেটো ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, আর্বোরিও চাল, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "চিংড়ি, আর্বোরিও চাল ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14732,7 +15183,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1150.3,
    "protein": 48.2,
@@ -14776,7 +15227,10 @@
   "description": "Creamy shrimp risotto with tomato, garlic and parsley.",
   "description_bn": "টমেটো, রসুন ও পার্সলে দিয়ে তৈরি নরম চিংড়ির রিসোটো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-mushroom-risotto",
@@ -14816,7 +15270,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Mushroom, Arborio Rice, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mushroom, Arborio Rice and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Mushroom, Arborio Rice and Cream and stir to mix everything together.",
@@ -14826,7 +15280,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মাশরুম, আর্বোরিও চাল, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মাশরুম, আর্বোরিও চাল ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম ও জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মাশরুম, আর্বোরিও চাল ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14838,7 +15292,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1207.8,
    "protein": 23.2,
@@ -14882,7 +15336,10 @@
   "description": "Creamy mushroom risotto with garlic and parsley.",
   "description_bn": "রসুন ও পার্সলে দিয়ে তৈরি নরম মাশরুমের রিসোটো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-vegetable-risotto",
@@ -14946,7 +15403,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1066.1,
    "protein": 19.2,
@@ -14991,7 +15448,10 @@
   "description": "Vegetable risotto with carrot, pepper and tomato.",
   "description_bn": "গাজর, ক্যাপসিকাম ও টমেটো দিয়ে তৈরি সবজির রিসোটো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-apple-strudel",
@@ -15031,17 +15491,17 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Apple, Sugar, Walnut, Vanilla Bean and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Apple and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Moida (Refined Flour), Apple, Sugar, Walnut, Vanilla Bean, Lemon and Cream and stir to mix everything together.",
+   "Add Refined Flour, Apple, Sugar, Walnut, Vanilla Bean, Lemon and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Kishmish (Raisins) and Cream near the end so they stay fresh.",
+   "Stir in Raisins and Cream near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, আপেল, চিনি, আখরোট, ভ্যানিলা বিন ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আপেল ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, আপেল, চিনি, আখরোট, ভ্যানিলা বিন, লেবু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15053,7 +15513,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1386.1,
    "protein": 28.2,
@@ -15097,7 +15557,10 @@
   "description": "Flaky apple strudel with walnut and cinnamon.",
   "description_bn": "আখরোট ও দারুচিনি দিয়ে তৈরি পাতলা আপেলের স্ট্রুডেল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-cherry-strudel",
@@ -15137,16 +15600,16 @@
    "দারুচিনি"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Cherry, Sugar, Egg, Baking Powder, Vanilla Bean and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cherry, Egg and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Cherry, Sugar, Egg, Baking Powder, Vanilla Bean and Lemon and stir to mix everything together.",
+   "Add Refined Flour, Cherry, Sugar, Egg, Baking Powder, Vanilla Bean and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Walnut and Cinnamon near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চেরি, চিনি, ডিম, বেকিং পাউডার, ভ্যানিলা বিন ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চেরি, ডিম ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "ময়দা, চেরি, চিনি, ডিম, বেকিং পাউডার, ভ্যানিলা বিন ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15157,7 +15620,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1311.9,
    "protein": 39.9,
@@ -15201,7 +15664,10 @@
   "description": "Flaky cherry strudel with vanilla and lemon.",
   "description_bn": "ভ্যানিলা ও লেবু দিয়ে তৈরি পাতলা চেরির স্ট্রুডেল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-honey-cake",
@@ -15239,9 +15705,9 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Measure out Moida (Refined Flour), Egg, Baking Powder, Walnut and Sugar so everything is ready before you start.",
+   "Measure out Refined Flour, Egg, Baking Powder, Walnut and Sugar so everything is ready before you start.",
    "Melt Butter and stir in Cinnamon until fragrant, then mix into the bowl.",
-   "Mix Moida (Refined Flour), Egg, Baking Powder, Walnut and Sugar together in a large bowl until well combined.",
+   "Mix Refined Flour, Egg, Baking Powder, Walnut and Sugar together in a large bowl until well combined.",
    "Fold in Lemon and Vanilla Bean.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -15259,7 +15725,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1261.9,
    "protein": 38.9,
@@ -15302,7 +15768,10 @@
   "description": "Spiced walnut cake sweetened with honey.",
   "description_bn": "মধু দিয়ে মিষ্টি করা মসলাদার আখরোটের কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "cobanac-croatia",
@@ -15342,7 +15811,7 @@
    "তেজপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Onion, Tomato and Tomato Paste — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Paprika and Black Pepper and stir until fragrant.",
    "Add Beef, Tomato and Tomato Paste and stir to mix everything together.",
@@ -15352,7 +15821,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, পেঁয়াজ, টমেটো ও টমেটো পেস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর পাপরিকা ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর মাংস, টমেটো ও টমেটো পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15364,7 +15833,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 664.6,
    "protein": 57.8,
@@ -15408,7 +15877,10 @@
   "description": "Rich Slavonian beef stew with onion, paprika and tomato.",
   "description_bn": "পেঁয়াজ, পাপরিকা ও টমেটো দিয়ে রান্না সমৃদ্ধ স্লাভোনীয় গরুর মাংসের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "saran-u-rasljama-croatia",
@@ -15446,7 +15918,7 @@
    "তেজপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Carp Fish, Lemon, Parsley and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Carp Fish, Lemon and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Carp Fish and Lemon and stir to mix everything together.",
@@ -15456,7 +15928,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কার্প মাছ, লেবু, পার্সলে ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কার্প মাছ, লেবু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কার্প মাছ ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15468,7 +15940,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 542.5,
    "protein": 39.7,
@@ -15511,7 +15983,10 @@
   "description": "Carp roasted on a wooden fork over open fire with garlic and lemon.",
   "description_bn": "কার্প মাছ কাঠের কাঁটায় খোলা আগুনে রসুন ও লেবু দিয়ে ঝলসানো হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "fuzi-s-tartufima-croatia",
@@ -15569,7 +16044,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1225.1,
    "protein": 61.8,
@@ -15612,7 +16087,10 @@
   "description": "Istrian fuži pasta tossed in a creamy truffle and parmesan sauce.",
   "description_bn": "ইস্ত্রীয় ফুজি পাস্তা ক্রিমি ট্রাফল ও পারমেসান সসে মেশানো হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "rizot-od-liganja-croatia",
@@ -15652,7 +16130,7 @@
    "টমেটো পেস্ট"
   ],
   "steps_en": [
-   "Wash and prepare Squid, Arborio Rice, Onion, Tomato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Squid, Arborio Rice, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Squid, Arborio Rice and Tomato and stir to mix everything together.",
@@ -15662,7 +16140,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "স্কুইড, আর্বোরিও চাল, পেঁয়াজ, টমেটো ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্কুইড, আর্বোরিও চাল, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "স্কুইড, আর্বোরিও চাল ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15674,7 +16152,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1189.1,
    "protein": 48.5,
@@ -15718,7 +16196,10 @@
   "description": "Creamy squid risotto with tomato, garlic, onion and parsley.",
   "description_bn": "টমেটো, রসুন, পেঁয়াজ ও পার্সলে দিয়ে রান্না ক্রিমি স্কুইড রিসোত্তো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "pileci-paprikas-croatia",
@@ -15778,7 +16259,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 508.1,
    "protein": 36.7,
@@ -15821,7 +16302,10 @@
   "description": "Chicken stewed in a paprika and tomato sauce finished with sour cream.",
   "description_bn": "মুরগি পাপরিকা ও টমেটোর সসে রান্না করে টক ক্রিম দিয়ে শেষ করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "janjetina-na-raznju-croatia",
@@ -15859,7 +16343,7 @@
    "থাইম"
   ],
   "steps_en": [
-   "Wash and prepare Lamb, Lemon and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lamb and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Rosemary and Black Pepper and stir until fragrant.",
    "Add Lamb and Lemon and stir to mix everything together.",
@@ -15869,7 +16353,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভেড়ার মাংস, লেবু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার মাংস ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর রোজমেরি ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভেড়ার মাংস ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15881,7 +16365,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 753.0,
    "protein": 40.7,
@@ -15924,7 +16408,10 @@
   "description": "Whole lamb slow roasted on a spit with garlic, rosemary and lemon.",
   "description_bn": "আস্ত ভেড়া রসুন, রোজমেরি ও লেবু দিয়ে শিকে ধীরে ঝলসানো হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "pecena-patka-croatia",
@@ -15986,7 +16473,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 516.7,
    "protein": 43.6,
@@ -16030,7 +16517,10 @@
   "description": "Roast duck with potatoes, onion, garlic and rosemary.",
   "description_bn": "হাঁস আলু, পেঁয়াজ, রসুন ও রোজমেরি দিয়ে রোস্ট করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "madarica-croatia",
@@ -16068,16 +16558,16 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Wash and prepare Maida (Refined Flour), Cocoa Powder, Sugar, Dark Chocolate and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Milk in a large pot over medium heat.",
-   "Add Maida (Refined Flour), Cocoa Powder, Sugar, Dark Chocolate, Egg and Milk and stir to mix everything together.",
+   "Add Refined Flour, Cocoa Powder, Sugar, Dark Chocolate, Egg and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Walnuts (Akhrot) and Vanilla Bean near the end so they stay fresh.",
+   "Stir in Walnuts and Vanilla Bean near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, কোকো পাউডার, চিনি, ডার্ক চকলেট ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও দুধ গরম করুন।",
    "ময়দা, কোকো পাউডার, চিনি, ডার্ক চকলেট, ডিম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -16088,7 +16578,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1030.2,
    "protein": 32.9,
@@ -16131,7 +16621,10 @@
   "description": "Layered chocolate cake with thin pastry sheets and cocoa cream.",
   "description_bn": "পাতলা পেস্ট্রি স্তর ও কোকো ক্রিম দিয়ে তৈরি স্তরযুক্ত চকলেট কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "knedle-sa-sljivama-croatia",
@@ -16169,16 +16662,16 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Maida (Refined Flour), Plum, Sugar, Breadcrumbs and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Plum and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
-   "Add Potato, Maida (Refined Flour), Plum, Sugar, Breadcrumbs and Egg and stir to mix everything together.",
+   "Add Potato, Refined Flour, Plum, Sugar, Breadcrumbs and Egg and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cinnamon and Vanilla Bean near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, ময়দা, আলুবোখারা, চিনি, ব্রেডক্রাম্ব ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, আলুবোখারা ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "আলু, ময়দা, আলুবোখারা, চিনি, ব্রেডক্রাম্ব ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -16189,7 +16682,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1042.1,
    "protein": 33.9,
@@ -16232,7 +16725,10 @@
   "description": "Potato dough dumplings filled with plums and rolled in buttered crumbs.",
   "description_bn": "আলুর খামিরের ডাম্পলিংয়ে বরই ভরে মাখন মাখানো গুঁড়োয় গড়ানো হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "palacinke-croatia",
@@ -16270,16 +16766,16 @@
    "কোকো পাউডার"
   ],
   "steps_en": [
-   "Wash and prepare Maida (Refined Flour), Sugar, Vanilla Bean and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Butter in a large pot over medium heat.",
-   "Add Maida (Refined Flour), Sugar, Vanilla Bean, Egg and Milk and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Vanilla Bean, Egg and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Fruit Jam, Walnuts (Akhrot) and Cocoa Powder near the end so they stay fresh.",
+   "Stir in Fruit Jam, Walnuts and Cocoa Powder near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চিনি, ভ্যানিলা বিন ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "ময়দা, চিনি, ভ্যানিলা বিন, ডিম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -16290,7 +16786,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 989.9,
    "protein": 32.2,
@@ -16333,7 +16829,10 @@
   "description": "Thin Croatian pancakes served with jam, walnuts or chocolate.",
   "description_bn": "পাতলা ক্রোয়েশীয় প্যানকেক জ্যাম, আখরোট বা চকলেট দিয়ে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "croatian-musaka-hr",
@@ -16373,10 +16872,10 @@
    "জায়ফল"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Beef Mince (Keema), Egg, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Beef Mince, Egg, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Potato, Beef Mince (Keema), Egg, Tomato and Milk and stir to mix everything together.",
+   "Add Potato, Beef Mince, Egg, Tomato and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Nutmeg near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -16395,7 +16894,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 746.0,
    "protein": 50.4,
@@ -16439,7 +16938,10 @@
   "description": "Layered potato and minced beef bake topped with an egg and milk custard, a Croatian home classic.",
   "description_bn": "আলু ও কিমার স্তরে স্তরে সাজানো বেক, উপরে ডিম-দুধের কাস্টার্ড, ক্রোয়েশিয়ার ঘরোয়া ক্লাসিক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "burek-od-sira-hr",
@@ -16475,8 +16977,8 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Filo Pastry and Egg — cut them into even pieces so they cook at the same speed.",
-   "Heat Cottage Cheese, Yogurt (Doi) and Butter in a large pot over medium heat.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
+   "Heat Cottage Cheese, Yogurt and Butter in a large pot over medium heat.",
    "Add Black Pepper and stir until fragrant.",
    "Add Filo Pastry and Egg and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -16485,7 +16987,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ফিলো পেস্ট্রি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে কটেজ পনির, দই ও মাখন গরম করুন।",
    "গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ফিলো পেস্ট্রি ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16497,7 +16999,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 734.5,
    "protein": 35.1,
@@ -16539,7 +17041,10 @@
   "description": "Flaky filo pastry coiled around a soft cheese and egg filling, baked crisp and golden.",
   "description_bn": "নরম পনির ও ডিমের পুর ভরে পেঁচানো মচমচে ফিলো পেস্ট্রি, মুচমুচে সোনালি করে সেঁকা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "burek-s-mesom-hr",
@@ -16575,17 +17080,17 @@
    "পাপরিকা"
   ],
   "steps_en": [
-   "Wash and prepare Filo Pastry, Beef Mince (Keema) and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Filo Pastry and Beef Mince (Keema) and stir to mix everything together.",
+   "Add Filo Pastry and Beef Mince and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Paprika near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ফিলো পেস্ট্রি, গরুর কিমা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ফিলো পেস্ট্রি ও গরুর কিমা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16597,7 +17102,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 807.7,
    "protein": 37.5,
@@ -16639,7 +17144,10 @@
   "description": "Crisp filo pastry rolled around seasoned minced beef and onion, the classic Balkan burek.",
   "description_bn": "মসলাদার কিমা ও পেঁয়াজ ভরে পেঁচানো মুচমুচে ফিলো পেস্ট্রি, বলকানের ক্লাসিক বুরেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "makovnjaca-hr",
@@ -16677,17 +17185,17 @@
    "কিশমিশ"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Sugar, Yeast and Lemon Zest — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lemon Zest — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Butter in a large pot over medium heat.",
    "Add Poppy Seeds and stir until fragrant.",
-   "Add Moida (Refined Flour), Sugar, Yeast, Lemon Zest and Milk and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Yeast, Lemon Zest and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Vanilla Bean and Kishmish (Raisins) near the end so they stay fresh.",
+   "Stir in Vanilla Bean and Raisins near the end so they stay fresh.",
    "Squeeze over Lemon Zest just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চিনি, ইস্ট ও লেবুর খোসা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লেবুর খোসা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "পোস্ত দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, চিনি, ইস্ট, লেবুর খোসা ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16699,7 +17207,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1054.3,
    "protein": 27.6,
@@ -16742,7 +17250,10 @@
   "description": "Soft yeast roll swirled with a sweet poppy seed filling, a beloved Croatian festive cake.",
   "description_bn": "মিষ্টি পোস্তদানার পুর পেঁচিয়ে তৈরি নরম ইস্টের রোল, ক্রোয়েশিয়ার প্রিয় উৎসবের কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "punjene-tikvice-s-mesom-hr",
@@ -16782,17 +17293,17 @@
    "পারমেজান পনির"
   ],
   "steps_en": [
-   "Wash and prepare Zucchini, Beef Mince (Keema), Atap Rice, Tomato, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Zucchini, Beef Mince, Atap Rice, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Parmesan in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Zucchini, Beef Mince (Keema), Atap Rice and Tomato and stir to mix everything together.",
+   "Add Zucchini, Beef Mince, Atap Rice and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum and Parmesan near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "জুকিনি, গরুর কিমা, আতপ চাল, টমেটো, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "জুকিনি, গরুর কিমা, আতপ চাল, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পারমেজান পনির গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "জুকিনি, গরুর কিমা, আতপ চাল ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16804,7 +17315,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1610.5,
    "protein": 86.7,
@@ -16848,7 +17359,10 @@
   "description": "Zucchini hollowed and filled with minced beef, rice and tomato, then baked in sauce.",
   "description_bn": "জুকিনি ফাঁপা করে কিমা, ভাত ও টমেটো ভরে ঝোলে সেঁকা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "brancin-na-zaru-hr",
@@ -16886,7 +17400,7 @@
    "তেজপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Sea Bass, Lemon and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sea Bass and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Rosemary and stir until fragrant.",
    "Add Sea Bass and Lemon and stir to mix everything together.",
@@ -16896,7 +17410,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "সি বাস মাছ, লেবু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সি বাস মাছ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও রোজমেরি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "সি বাস মাছ ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16908,7 +17422,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 436.6,
    "protein": 39.2,
@@ -16951,7 +17465,10 @@
   "description": "Whole sea bass grilled over charcoal with lemon, garlic and rosemary, a Dalmatian favourite.",
   "description_bn": "লেবু, রসুন ও রোজমেরি দিয়ে কাঠকয়লায় ঝলসানো আস্ত সামুদ্রিক বাস মাছ, ডালমেশিয়ার প্রিয় পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "girice-hr",
@@ -16987,17 +17504,17 @@
    "পাপরিকা"
   ],
   "steps_en": [
-   "Wash and prepare Whitebait, Moida (Refined Flour), Lemon and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Whitebait and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Black Pepper and stir until fragrant.",
-   "Add Whitebait, Moida (Refined Flour) and Lemon and stir to mix everything together.",
+   "Add Whitebait, Refined Flour and Lemon and stir to mix everything together.",
    "Cover, lower the heat, and cook until the rice is tender.",
    "Stir in Garlic and Paprika near the end so they stay fresh.",
    "Sprinkle over Parsley and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "হোয়াইটবেইট, ময়দা, লেবু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "হোয়াইটবেইট ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "হোয়াইটবেইট, ময়দা ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -17009,7 +17526,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1056.9,
    "protein": 40.0,
@@ -17051,7 +17568,10 @@
   "description": "Tiny whitebait dusted in flour and fried crisp, served with lemon on the Dalmatian coast.",
   "description_bn": "ময়দায় গড়িয়ে মুচমুচে করে ভাজা ছোট মাছ, ডালমেশিয়ার উপকূলে লেবু দিয়ে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "pasta-fazol-hr",
@@ -17091,7 +17611,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Macaroni, Borlotti Bean, Tomato, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Borlotti Bean, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Bay Leaf and stir until fragrant.",
    "Add Macaroni, Borlotti Bean and Tomato and stir to mix everything together.",
@@ -17101,7 +17621,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ম্যাকারনি, বরলোত্তি শিম, টমেটো, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বরলোত্তি শিম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর তেজপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ম্যাকারনি, বরলোত্তি শিম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -17113,7 +17633,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1185.0,
    "protein": 50.9,
@@ -17157,7 +17677,10 @@
   "description": "Istrian pasta and bean stew with tomato, garlic and bay leaf, hearty and rustic.",
   "description_bn": "টমেটো, রসুন ও তেজপাতা দিয়ে ইস্ত্রিয়ার পাস্তা ও ডালের ঝোল, পেটভরা গ্রামীণ পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "krpice-sa-zeljem-hr",
@@ -17195,7 +17718,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Tagliatelle, Cabbage, Smoked Beef Brisket and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cabbage, Smoked Beef Brisket and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Tagliatelle, Cabbage and Smoked Beef Brisket and stir to mix everything together.",
@@ -17205,7 +17728,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "তাগলিয়াতেলে, বাঁধাকপি, ধোঁয়ায় শুকানো গরুর ব্রিসকেট ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বাঁধাকপি, ধোঁয়ায় শুকানো গরুর ব্রিসকেট ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "তাগলিয়াতেলে, বাঁধাকপি ও ধোঁয়ায় শুকানো গরুর ব্রিসকেট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -17217,7 +17740,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1099.7,
    "protein": 54.8,
@@ -17260,7 +17783,10 @@
   "description": "Istrian pasta squares with soft cabbage and smoked beef instead of bacon, pan fried together.",
   "description_bn": "নরম বাঁধাকপি ও ধোঁয়া দেওয়া গরুর মাংস দিয়ে ইস্ত্রিয়ার পাস্তার টুকরো, একসাথে কড়াইয়ে ভাজা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  },
  {
   "id": "tuna-na-zaru-hr",
@@ -17298,7 +17824,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Tuna, Lemon and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tuna and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Rosemary and stir until fragrant.",
    "Add Tuna and Lemon and stir to mix everything together.",
@@ -17308,7 +17834,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "টুনা মাছ, লেবু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টুনা মাছ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও রোজমেরি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "টুনা মাছ ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -17320,7 +17846,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 545.0,
    "protein": 49.9,
@@ -17363,6 +17889,9 @@
   "description": "Thick tuna steaks grilled with lemon, garlic and rosemary, a simple Adriatic classic.",
   "description_bn": "লেবু, রসুন ও রোজমেরি দিয়ে ঝলসানো মোটা টুনার টুকরো, অ্যাড্রিয়াটিকের সহজ ক্লাসিক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Croatia"
+  ]
  }
 ]
