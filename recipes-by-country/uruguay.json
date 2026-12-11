@@ -56,7 +56,7 @@
    "পরিষ্কার জায়গায় ডো ৩-৪ মিনিট মাখুন যতক্ষণ মসৃণ না হয়, তারপর কাপড় দিয়ে ঢেকে ২০ মিনিট বিশ্রাম দিন৤",
    "কাটা টমেটো অরেগানো ও এক চিমটি লবণের সাথে একটি বাটিতে মিশিয়ে সস বানান৤",
    "ডো বেলে প্রায় ৩০ সেমি ব্যাসের বড় গোল করে ট্রেতে রাখুন৤ উপরে টমেটোর সস ছড়িয়ে দিন, কিনারায় একটু জায়গা রেখে, তারপর মোজারেলা, পেঁয়াজ ও ক্যাপসিকাম ছড়িয়ে দিন৤",
-   "ওভেন 220°C গরম করুন ও বেকিং ট্রেতে বেকিং কাগজ বিছান৤ টুকরোগুলো ট্রেতে একটু ফাঁক দিয়ে সাজান৤",
+   "ওভেন 220°সে গরম করুন ও বেকিং ট্রেতে বেকিং কাগজ বিছান৤ টুকরোগুলো ট্রেতে একটু ফাঁক দিয়ে সাজান৤",
    "১৫ মিনিট বেক করুন যতক্ষণ ক্রাস্ট সোনালি হয় ও পনির গলে ফুটতে শুরু করে৤",
    "ট্রে ওভেন থেকে বের করে তারের র্যাকে ১০ মিনিট ঠান্ডা করুন, যাতে নিজের ভাপে নিচটা নরম না হয়ে মচমচে থাকে৤",
    "ফালি করে কেটে গরম গরম পরিবেশন করুন৤",
@@ -105,7 +105,11 @@
    "mushroom"
   ],
   "description": "Pizza Uruguaya — Uruguayan thick-crust pizza with tomato, cheese and peppers.",
-  "description_bn": "উরুগুয়ের পিজা — টমেটো, পনির ও ক্যাপসিকাম দিয়ে উরুগুয়ের মোটা পিজা।"
+  "description_bn": "উরুগুয়ের পিজা — টমেটো, পনির ও ক্যাপসিকাম দিয়ে উরুগুয়ের মোটা পিজা।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cordero-al-asador",
@@ -211,7 +215,11 @@
    "parsley"
   ],
   "description": "Cordero al Asador — Uruguayan spit-roasted lamb with rosemary and lemon.",
-  "description_bn": "কর্দেরো আল আসাদোর — রোজমেরি ও লেবু দিয়ে উরুগুয়ের শিকে ঝলসানো ভেড়া।"
+  "description_bn": "কর্দেরো আল আসাদোর — রোজমেরি ও লেবু দিয়ে উরুগুয়ের শিকে ঝলসানো ভেড়া।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "higado-a-la-criolla",
@@ -319,7 +327,11 @@
    "lemon"
   ],
   "description": "Higado a la Criolla — Uruguayan liver with onion, pepper and tomato.",
-  "description_bn": "ইগাদো আ লা ক্রিওলা — পেঁয়াজ, ক্যাপসিকাম ও টমেটো দিয়ে উরুগুয়ের কলিজা।"
+  "description_bn": "ইগাদো আ লা ক্রিওলা — পেঁয়াজ, ক্যাপসিকাম ও টমেটো দিয়ে উরুগুয়ের কলিজা।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "empanada-de-atun-uruguay",
@@ -376,7 +388,7 @@
    "পরিষ্কার জায়গায় ডো ৩-৪ মিনিট মাখুন যতক্ষণ মসৃণ না হয়, তারপর কাপড় দিয়ে ঢেকে ২০ মিনিট বিশ্রাম দিন৤",
    "টিনের টুনা কাটা পেঁয়াজ, টমেটো ও ফেটানো ডিমের সাথে একটি বাটিতে মিশিয়ে পুর বানান৤",
    "ডো পাতলা করে বেলে প্রায় ১২ সেমি ব্যাসের গোল করে কাটুন৤ প্রতিটি গোলের এক অর্ধেকে একটু পুর দিয়ে অন্য অর্ধেক ভাঁজ করে কাঁটা চামচ দিয়ে কিনারা চেপে বন্ধ করুন৤",
-   "ওভেন 200°C গরম করুন ও বেকিং ট্রেতে বেকিং কাগজ বিছান৤ টুকরোগুলো ট্রেতে একটু ফাঁক দিয়ে সাজান৤",
+   "ওভেন 200°সে গরম করুন ও বেকিং ট্রেতে বেকিং কাগজ বিছান৤ টুকরোগুলো ট্রেতে একটু ফাঁক দিয়ে সাজান৤",
    "২৫ মিনিট বেক করুন যতক্ষণ উপরে হালকা সোনালি ও মচমচে না হয়৤ উপরে সাদা থাকলে আরও কয়েক মিনিট লাগবে৤",
    "ট্রে ওভেন থেকে বের করে তারের র্যাকে ১০ মিনিট ঠান্ডা করুন, যাতে নিজের ভাপে নিচটা নরম না হয়ে মচমচে থাকে৤",
    "স্ন্যাকস হিসেবে বা সালাদের সাথে গরম গরম পরিবেশন করুন৤",
@@ -425,7 +437,11 @@
    "black-pepper"
   ],
   "description": "Empanada de Atun — Uruguayan tuna empanada with onion, tomato and egg.",
-  "description_bn": "এমপানাদা দে আতুন — পেঁয়াজ, টমেটো ও ডিম দিয়ে উরুগুয়ের টুনার এমপানাদা।"
+  "description_bn": "এমপানাদা দে আতুন — পেঁয়াজ, টমেটো ও ডিম দিয়ে উরুগুয়ের টুনার এমপানাদা।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "buseca",
@@ -537,7 +553,11 @@
    "parsley"
   ],
   "description": "Buseca — Uruguayan tripe and chickpea stew with potato and tomato.",
-  "description_bn": "বুসেকা — ছোলা, আলু ও টমেটো দিয়ে উরুগুয়ের ভুঁড়ির তরকারি।"
+  "description_bn": "বুসেকা — ছোলা, আলু ও টমেটো দিয়ে উরুগুয়ের ভুঁড়ির তরকারি।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-pescado-uruguaya",
@@ -647,7 +667,11 @@
    "lemon"
   ],
   "description": "Sopa de Pescado Uruguaya — Uruguayan fish soup with cod, potato and carrot.",
-  "description_bn": "উরুগুয়ের মাছের স্যুপ — কড মাছ, আলু ও গাজর দিয়ে উরুগুয়ের মাছের স্যুপ।"
+  "description_bn": "উরুগুয়ের মাছের স্যুপ — কড মাছ, আলু ও গাজর দিয়ে উরুগুয়ের মাছের স্যুপ।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-pollo-uruguay",
@@ -757,7 +781,11 @@
    "lemon"
   ],
   "description": "Sopa de Pollo — Uruguayan chicken soup with potato, carrot and celery.",
-  "description_bn": "উরুগুয়ের মুরগির স্যুপ — আলু, গাজর ও সেলারি দিয়ে উরুগুয়ের মুরগির স্যুপ।"
+  "description_bn": "উরুগুয়ের মুরগির স্যুপ — আলু, গাজর ও সেলারি দিয়ে উরুগুয়ের মুরগির স্যুপ।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "canelones-de-verdura-uruguay",
@@ -865,7 +893,11 @@
    "basil"
   ],
   "description": "Canelones de Verdura — Uruguayan pasta tubes filled with spinach and ricotta.",
-  "description_bn": "কানেলোনেস দে ভেরদুরা — পালং শাক ও রিকোটা ভরা উরুগুয়ের পাস্তা।"
+  "description_bn": "কানেলোনেস দে ভেরদুরা — পালং শাক ও রিকোটা ভরা উরুগুয়ের পাস্তা।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pollo-al-horno-uruguay",
@@ -971,7 +1003,11 @@
    "capsicum"
   ],
   "description": "Pollo al Horno Uruguayo — Uruguayan oven-roasted chicken with potato and lemon.",
-  "description_bn": "উরুগুয়ের বেকড মুরগি — আলু ও লেবু দিয়ে উরুগুয়ের ওভেনে ভাজা মুরগি।"
+  "description_bn": "উরুগুয়ের বেকড মুরগি — আলু ও লেবু দিয়ে উরুগুয়ের ওভেনে ভাজা মুরগি।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lasagne-uruguaya",
@@ -1079,7 +1115,11 @@
    "basil"
   ],
   "description": "Lasagne Uruguaya — Uruguayan baked pasta layers with beef, tomato and cheese.",
-  "description_bn": "উরুগুয়ের লাজানিয়া — গরুর মাংস, টমেটো ও পনির দিয়ে উরুগুয়ের বেক করা পাস্তা।"
+  "description_bn": "উরুগুয়ের লাজানিয়া — গরুর মাংস, টমেটো ও পনির দিয়ে উরুগুয়ের বেক করা পাস্তা।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "uruguay-uruguayan-potato-salad",
@@ -1193,10 +1233,12 @@
    "capsicum",
    "tomato"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Uruguayan Potato Salad is a Salad & Sides dish from Uruguay.",
+  "description_bn": "উরুগুয়ের আলুর সালাদ রেসিপি — Uruguay এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Uruguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -1315,7 +1357,11 @@
    "green-peas"
   ],
   "description": "Uruguayan Seafood Rice — Uruguayan savoury rice cooked with shrimps, tomato and capsicum.",
-  "description_bn": "উরুগুয়ের সিফুড রাইস — চিংড়ি, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা উরুগুয়ের সুস্বাদু ভাত।"
+  "description_bn": "উরুগুয়ের সিফুড রাইস — চিংড়ি, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা উরুগুয়ের সুস্বাদু ভাত।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "uruguayan-lemon-cake",
@@ -1427,7 +1473,11 @@
    "poppy-seeds"
   ],
   "description": "Uruguayan Lemon Cake — Uruguayan bright baked cake with fresh lemon.",
-  "description_bn": "উরুগুয়ের লেবুর কেক — তাজা লেবু দিয়ে তৈরি উরুগুয়ের উজ্জ্বল কেক।"
+  "description_bn": "উরুগুয়ের লেবুর কেক — তাজা লেবু দিয়ে তৈরি উরুগুয়ের উজ্জ্বল কেক।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "uruguayan-chocolate-cake",
@@ -1539,7 +1589,11 @@
    "chocolate-chips"
   ],
   "description": "Uruguayan Chocolate Cake — Uruguayan rich baked chocolate cake.",
-  "description_bn": "উরুগুয়ের চকলেট কেক — উরুগুয়ের সমৃদ্ধ চকলেট কেক।"
+  "description_bn": "উরুগুয়ের চকলেট কেক — উরুগুয়ের সমৃদ্ধ চকলেট কেক।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "uruguayan-chickpea-stew",
@@ -1657,7 +1711,11 @@
    "spinach"
   ],
   "description": "Uruguayan Chickpea Stew — Uruguayan hearty stew of chickpeas with tomato, capsicum and ginger.",
-  "description_bn": "উরুগুয়ের ছোলার তরকারি — টমেটো, ক্যাপসিকাম ও আদা দিয়ে রান্না করা উরুগুয়ের ছোলার তরকারি।"
+  "description_bn": "উরুগুয়ের ছোলার তরকারি — টমেটো, ক্যাপসিকাম ও আদা দিয়ে রান্না করা উরুগুয়ের ছোলার তরকারি।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "uruguay-uruguayan-bean-soup",
@@ -1780,10 +1838,12 @@
    "lemon",
    "celery-sticks"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Uruguayan Bean Soup is a Soup dish from Uruguay.",
+  "description_bn": "উরুগুয়ের লাল শিমের স্যুপ রেসিপি — Uruguay এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Uruguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -1902,7 +1962,11 @@
    "lemon"
   ],
   "description": "Uruguayan Vegetable Soup — Uruguayan hearty soup of potato, carrot, tomato and celery.",
-  "description_bn": "উরুগুয়ের সবজির স্যুপ — আলু, গাজর, টমেটো ও সেলারি দিয়ে তৈরি উরুগুয়ের সবজির স্যুপ।"
+  "description_bn": "উরুগুয়ের সবজির স্যুপ — আলু, গাজর, টমেটো ও সেলারি দিয়ে তৈরি উরুগুয়ের সবজির স্যুপ।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "uruguayan-corn-soup",
@@ -2018,7 +2082,11 @@
    "capsicum"
   ],
   "description": "Uruguayan Corn Soup — Uruguayan creamy soup of sweet corn with potato and milk.",
-  "description_bn": "উরুগুয়ের ভুট্টার স্যুপ — আলু ও দুধ দিয়ে তৈরি উরুগুয়ের মিষ্টি ভুট্টার ক্রিমযুক্ত স্যুপ।"
+  "description_bn": "উরুগুয়ের ভুট্টার স্যুপ — আলু ও দুধ দিয়ে তৈরি উরুগুয়ের মিষ্টি ভুট্টার ক্রিমযুক্ত স্যুপ।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "uruguayan-chicken-stew",
@@ -2138,7 +2206,11 @@
    "celery"
   ],
   "description": "Uruguayan Chicken Stew — Uruguayan slow-cooked chicken stew with potato, carrot and tomato.",
-  "description_bn": "উরুগুয়ের মুরগির তরকারি — আলু, গাজর ও টমেটো দিয়ে ধীরে রান্না করা উরুগুয়ের মুরগির তরকারি।"
+  "description_bn": "উরুগুয়ের মুরগির তরকারি — আলু, গাজর ও টমেটো দিয়ে ধীরে রান্না করা উরুগুয়ের মুরগির তরকারি।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "uruguayan-beef-stew",
@@ -2258,7 +2330,11 @@
    "celery"
   ],
   "description": "Uruguayan Beef Stew — Uruguayan slow-cooked beef stew with potato, carrot and tomato.",
-  "description_bn": "উরুগুয়ের গরুর মাংসের তরকারি — আলু, গাজর ও টমেটো দিয়ে ধীরে রান্না করা উরুগুয়ের গরুর মাংসের তরকারি।"
+  "description_bn": "উরুগুয়ের গরুর মাংসের তরকারি — আলু, গাজর ও টমেটো দিয়ে ধীরে রান্না করা উরুগুয়ের গরুর মাংসের তরকারি।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "torta-manzana-uy",
@@ -2369,7 +2445,11 @@
    "lemon"
   ],
   "description": "Torta de manzana — Uruguayan apple cake with cinnamon, baked soft and sweet.",
-  "description_bn": "তোর্তা দে মানসানা — দারুচিনি দিয়ে বেক করা উরুগুয়ের নরম মিষ্টি আপেলের কেক।"
+  "description_bn": "তোর্তা দে মানসানা — দারুচিনি দিয়ে বেক করা উরুগুয়ের নরম মিষ্টি আপেলের কেক।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dulce-batata-uy",
@@ -2479,7 +2559,11 @@
    "cream"
   ],
   "description": "Dulce de batata con queso — Uruguayan sweet potato paste served with cheese.",
-  "description_bn": "দুলসে দে বাতাতা কন কেসো — পনির দিয়ে পরিবেশন করা উরুগুয়ের মিষ্টি আলুর পেস্ট।"
+  "description_bn": "দুলসে দে বাতাতা কন কেসো — পনির দিয়ে পরিবেশন করা উরুগুয়ের মিষ্টি আলুর পেস্ট।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bunuelos-manzana-uy",
@@ -2590,7 +2674,11 @@
    "walnuts"
   ],
   "description": "Buñuelos de manzana — Uruguayan apple fritters with cinnamon, fried golden.",
-  "description_bn": "বুনুয়েলোস দে মানসানা — দারুচিনি দিয়ে সোনালি করে ভাজা উরুগুয়ের আপেলের বড়া।"
+  "description_bn": "বুনুয়েলোস দে মানসানা — দারুচিনি দিয়ে সোনালি করে ভাজা উরুগুয়ের আপেলের বড়া।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tortilla-acelga-uy",
@@ -2703,7 +2791,11 @@
    "capsicum"
   ],
   "description": "Tortilla de acelga — Uruguayan chard omelette with egg, onion, garlic and cheese.",
-  "description_bn": "তোর্তিয়া দে আসেলগা — ডিম, পেঁয়াজ, রসুন ও পনির দিয়ে উরুগুয়ের সুইস চার্ডের অমলেট।"
+  "description_bn": "তোর্তিয়া দে আসেলগা — ডিম, পেঁয়াজ, রসুন ও পনির দিয়ে উরুগুয়ের সুইস চার্ডের অমলেট।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pollo-horno-papas-uy",
@@ -2816,7 +2908,11 @@
    "tomato"
   ],
   "description": "Pollo al horno con papas — Uruguayan roast chicken with potatoes, onion and lemon.",
-  "description_bn": "উরুগুয়ের ওভেনে ভাজা মুরগি ও আলু — পেঁয়াজ ও লেবু দিয়ে ওভেনে ভাজা মুরগি।"
+  "description_bn": "উরুগুয়ের ওভেনে ভাজা মুরগি ও আলু — পেঁয়াজ ও লেবু দিয়ে ওভেনে ভাজা মুরগি।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-lentejas-uy",
@@ -2931,7 +3027,11 @@
    "dhonepata"
   ],
   "description": "Sopa de lentejas — Uruguayan lentil soup with carrot, tomato, onion and garlic.",
-  "description_bn": "উরুগুয়ের ডালের স্যুপ — গাজর, টমেটো, পেঁয়াজ ও রসুন দিয়ে রান্না করা ডালের স্যুপ।"
+  "description_bn": "উরুগুয়ের ডালের স্যুপ — গাজর, টমেটো, পেঁয়াজ ও রসুন দিয়ে রান্না করা ডালের স্যুপ।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-zapallo-uy",
@@ -3046,7 +3146,11 @@
    "gajor"
   ],
   "description": "Sopa de zapallo — Uruguayan pumpkin soup with potato, onion and cream.",
-  "description_bn": "উরুগুয়ের কুমড়ার স্যুপ — আলু, পেঁয়াজ ও ক্রিম দিয়ে তৈরি কুমড়ার স্যুপ।"
+  "description_bn": "উরুগুয়ের কুমড়ার স্যুপ — আলু, পেঁয়াজ ও ক্রিম দিয়ে তৈরি কুমড়ার স্যুপ।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tarta-zapallo-uy",
@@ -3157,7 +3261,11 @@
    "capsicum"
   ],
   "description": "Tarta de zapallo — Uruguayan pumpkin tart with cheese, egg and onion.",
-  "description_bn": "তার্তা দে সাপায়ো — পনির, ডিম ও পেঁয়াজ দিয়ে উরুগুয়ের কুমড়ার তার্তা।"
+  "description_bn": "তার্তা দে সাপায়ো — পনির, ডিম ও পেঁয়াজ দিয়ে উরুগুয়ের কুমড়ার তার্তা।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "milanesa-pescado-uy",
@@ -3270,7 +3378,11 @@
    "capsicum"
   ],
   "description": "Milanesa de pescado — Uruguayan fish fillet crumbed and fried, served with lemon.",
-  "description_bn": "মিলানেসা দে পেসকাদো — ব্রেডক্রাম্বে ভাজা উরুগুয়ের মাছের ফিলে, লেবু দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "মিলানেসা দে পেসকাদো — ব্রেডক্রাম্বে ভাজা উরুগুয়ের মাছের ফিলে, লেবু দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pollo-portuguesa-uy",
@@ -3388,7 +3500,11 @@
    "lemon"
   ],
   "description": "Pollo a la portuguesa — Uruguayan chicken stewed with peppers, tomato, peas and onion.",
-  "description_bn": "পোলো আ লা পর্তুগেসা — ক্যাপসিকাম, টমেটো, মটরশুঁটি ও পেঁয়াজ দিয়ে রান্না করা উরুগুয়ের মুরগি।"
+  "description_bn": "পোলো আ লা পর্তুগেসা — ক্যাপসিকাম, টমেটো, মটরশুঁটি ও পেঁয়াজ দিয়ে রান্না করা উরুগুয়ের মুরগি।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tortilla-de-papa-uy",
@@ -3415,15 +3531,15 @@
    "Garlic - 2 teaspoons (10 g) (optional)"
   ],
   "ingredients_bn": [
-   "আলু - 500 g",
-   "ডিম - ৪টি আস্ত (200 g)",
-   "পেঁয়াজ - 100 g",
-   "জলপাই তেল - 4 tablespoons (60 ml)",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
+   "আলু - 500 গ্রাম",
+   "ডিম - ৪টি আস্ত (200 গ্রাম)",
+   "পেঁয়াজ - 100 গ্রাম",
+   "জলপাই তেল - 4 টেবিল চামচ (60 মিলি)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পার্সলে, কুচানো - 2 teaspoons (10 g) (ঐচ্ছিক)",
-   "ক্যাপসিকাম, কুচানো - 100 g (ঐচ্ছিক)",
-   "রসুন - 2 teaspoons (10 g) (ঐচ্ছিক)"
+   "পার্সলে, কুচানো - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "ক্যাপসিকাম, কুচানো - 100 গ্রাম (ঐচ্ছিক)",
+   "রসুন - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Peel the potatoes and cut them into thin slices about 3 mm thick, then cut the slices into halves so they cook evenly.",
@@ -3496,7 +3612,11 @@
    "roshun"
   ],
   "description": "Tortilla de papa — thick Uruguayan potato omelette with soft onion, golden outside and tender inside, served warm or at room temperature.",
-  "description_bn": "তোর্তিয়া দে পাপা — নরম পেঁয়াজ দিয়ে তৈরি পুরু উরুগুয়ের আলুর অমলেট, বাইরে সোনালি ও ভেতরে নরম, গরম বা ঠান্ডা পরিবেশন করা হয়।"
+  "description_bn": "তোর্তিয়া দে পাপা — নরম পেঁয়াজ দিয়ে তৈরি পুরু উরুগুয়ের আলুর অমলেট, বাইরে সোনালি ও ভেতরে নরম, গরম বা ঠান্ডা পরিবেশন করা হয়।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pan-dulce-uy",
@@ -3525,17 +3645,17 @@
    "Nutmeg - 1/2 teaspoon (2 g) (optional)"
   ],
   "ingredients_bn": [
-   "ময়দা - 400 g",
-   "ইস্ট - 1 teaspoon (5 g)",
-   "ডিম - ২টি আস্ত (100 g)",
-   "মাখন, নরম - 60 g",
-   "দুধ, হালকা গরম - 150 ml",
-   "চিনি - 80 g",
-   "ক্যান্ডিড ফল, কুচানো - 100 g",
-   "লবণ - 1/2 teaspoon (2 g)",
-   "কাঠবাদাম, কুচানো - 30 g (ঐচ্ছিক)",
-   "আখরোট, কুচানো - 30 g (ঐচ্ছিক)",
-   "জায়ফল - 1/2 teaspoon (2 g) (ঐচ্ছিক)"
+   "ময়দা - 400 গ্রাম",
+   "ইস্ট - 1 চা চামচ (5 গ্রাম)",
+   "ডিম - ২টি আস্ত (100 গ্রাম)",
+   "মাখন, নরম - 60 গ্রাম",
+   "দুধ, হালকা গরম - 150 মিলি",
+   "চিনি - 80 গ্রাম",
+   "ক্যান্ডিড ফল, কুচানো - 100 গ্রাম",
+   "লবণ - 1/2 চা চামচ (2 গ্রাম)",
+   "কাঠবাদাম, কুচানো - 30 গ্রাম (ঐচ্ছিক)",
+   "আখরোট, কুচানো - 30 গ্রাম (ঐচ্ছিক)",
+   "জায়ফল - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Warm the milk until it feels just warm on your wrist, about 40°C. Stir in the yeast and 1 teaspoon of the sugar and leave it for 10 minutes until foamy. If it does not foam, the yeast is dead and you need fresh yeast.",
@@ -3610,7 +3730,11 @@
    "nutmeg"
   ],
   "description": "Pan dulce — rich yeasted Christmas sweet bread studded with candied fruit, sliced and shared at the Uruguayan festive table.",
-  "description_bn": "পান দুলসে — ক্যান্ডি করা ফল মেশানো সমৃদ্ধ ইস্টের বড়দিনের মিষ্টি রুটি, উরুগুয়ের উৎসবের টেবিলে কেটে ভাগ করে খাওয়া হয়।"
+  "description_bn": "পান দুলসে — ক্যান্ডি করা ফল মেশানো সমৃদ্ধ ইস্টের বড়দিনের মিষ্টি রুটি, উরুগুয়ের উৎসবের টেবিলে কেটে ভাগ করে খাওয়া হয়।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dulce-de-zapallo-uy",
@@ -3636,14 +3760,14 @@
    "Nutmeg - 1/2 teaspoon (2 g) (optional)"
   ],
   "ingredients_bn": [
-   "কুমড়া, খোসা ছাড়িয়ে টুকরো করা - 600 g",
-   "চিনি - 200 g",
-   "লেবুর রস - 2 tablespoons",
-   "এলাচ - 1/2 teaspoon (2 g)",
-   "লবঙ্গ - 1/2 teaspoon (2 g)",
-   "পানি - 250 ml",
-   "দারুচিনি - 1/2 teaspoon (2 g) (ঐচ্ছিক)",
-   "জায়ফল - 1/2 teaspoon (2 g) (ঐচ্ছিক)"
+   "কুমড়া, খোসা ছাড়িয়ে টুকরো করা - 600 গ্রাম",
+   "চিনি - 200 গ্রাম",
+   "লেবুর রস - 2 টেবিল চামচ",
+   "এলাচ - 1/2 চা চামচ (2 গ্রাম)",
+   "লবঙ্গ - 1/2 চা চামচ (2 গ্রাম)",
+   "পানি - 250 মিলি",
+   "দারুচিনি - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "জায়ফল - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Peel the pumpkin, scoop out the seeds, and cut the flesh into even cubes about 3 cm across.",
@@ -3704,7 +3828,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "sugar",
    "lemon",
    "elach",
@@ -3715,7 +3839,11 @@
    "nutmeg"
   ],
   "description": "Dulce de zapallo — pumpkin slowly cooked in syrup with lemon, cardamom and clove until glossy and sweet, eaten with cheese or on its own.",
-  "description_bn": "দুলসে দে সাপায়ো — লেবু, এলাচ ও লবঙ্গ দিয়ে চিনির সিরায় ধীরে রান্না করা ঝলমলে মিষ্টি কুমড়ার মোরব্বা, পনিরের সঙ্গে বা এমনিতেই খাওয়া হয়।"
+  "description_bn": "দুলসে দে সাপায়ো — লেবু, এলাচ ও লবঙ্গ দিয়ে চিনির সিরায় ধীরে রান্না করা ঝলমলে মিষ্টি কুমড়ার মোরব্বা, পনিরের সঙ্গে বা এমনিতেই খাওয়া হয়।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "torta-de-ricota-uy",
@@ -3743,16 +3871,16 @@
    "Almonds, flaked - 30 g (optional)"
   ],
   "ingredients_bn": [
-   "রিকোটা পনির - 400 g",
-   "ময়দা - 200 g",
-   "ডিম - ২টি আস্ত (100 g)",
-   "চিনি - 120 g",
-   "লেবুর খোসার কুচি - 1 tablespoon",
-   "মাখন, নরম - 60 g",
-   "বেকিং পাউডার - 1 teaspoon (5 g)",
+   "রিকোটা পনির - 400 গ্রাম",
+   "ময়দা - 200 গ্রাম",
+   "ডিম - ২টি আস্ত (100 গ্রাম)",
+   "চিনি - 120 গ্রাম",
+   "লেবুর খোসার কুচি - 1 টেবিল চামচ",
+   "মাখন, নরম - 60 গ্রাম",
+   "বেকিং পাউডার - 1 চা চামচ (5 গ্রাম)",
    "লবণ - এক চিমটি",
-   "ক্রিম - 50 ml (ঐচ্ছিক)",
-   "কাঠবাদাম, পাতলা কাটা - 30 g (ঐচ্ছিক)"
+   "ক্রিম - 50 মিলি (ঐচ্ছিক)",
+   "কাঠবাদাম, পাতলা কাটা - 30 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Grease a 20 cm round cake tin and line the base with baking paper.",
@@ -3826,7 +3954,11 @@
    "almond"
   ],
   "description": "Torta de ricota — Uruguayan ricotta cake with a tender crumb and bright lemon, a classic of the afternoon merienda with mate.",
-  "description_bn": "তোর্তা দে রিকোতা — নরম ভেতর ও লেবুর সতেজ স্বাদের উরুগুয়ের রিকোতা কেক, বিকেলের মেরিয়েন্দায় মাতের সঙ্গে খাওয়ার ঐতিহ্যবাহী মিষ্টি।"
+  "description_bn": "তোর্তা দে রিকোতা — নরম ভেতর ও লেবুর সতেজ স্বাদের উরুগুয়ের রিকোতা কেক, বিকেলের মেরিয়েন্দায় মাতের সঙ্গে খাওয়ার ঐতিহ্যবাহী মিষ্টি।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zapallitos-rellenos-uy",
@@ -3857,19 +3989,19 @@
    "Oregano - 1/2 teaspoon (2 g) (optional)"
   ],
   "ingredients_bn": [
-   "গোল জুকিনি (বা ছোট গোল লাউ) - 600 g (প্রায় ৮টি)",
-   "গরুর কিমা - 500 g",
-   "পেঁয়াজ - 100 g",
-   "টমেটো, কুচানো - 300 g",
-   "ডিম - ২টি আস্ত (100 g)",
-   "ব্রেডক্রাম্ব - 50 g",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
+   "গোল জুকিনি (বা ছোট গোল লাউ) - 600 গ্রাম (প্রায় ৮টি)",
+   "গরুর কিমা - 500 গ্রাম",
+   "পেঁয়াজ - 100 গ্রাম",
+   "টমেটো, কুচানো - 300 গ্রাম",
+   "ডিম - ২টি আস্ত (100 গ্রাম)",
+   "ব্রেডক্রাম্ব - 50 গ্রাম",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "রান্নার তেল - 2 tablespoons",
-   "পানি - 250 ml",
-   "পারমেজান পনির, কোরানো - 50 g (ঐচ্ছিক)",
-   "রসুন - 2 teaspoons (10 g) (ঐচ্ছিক)",
-   "অরেগানো - 1/2 teaspoon (2 g) (ঐচ্ছিক)"
+   "রান্নার তেল - 2 টেবিল চামচ",
+   "পানি - 250 মিলি",
+   "পারমেজান পনির, কোরানো - 50 গ্রাম (ঐচ্ছিক)",
+   "রসুন - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "অরেগানো - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Cut the tops off the zucchini and scoop out the flesh with a teaspoon, leaving a shell about 1 cm thick. Keep the scooped flesh and chop it finely.",
@@ -3944,7 +4076,11 @@
    "oregano"
   ],
   "description": "Zapallitos rellenos — round zucchini hollowed and stuffed with seasoned beef mince, tomato and breadcrumbs, then baked until tender.",
-  "description_bn": "সাপায়িতোস রেয়েনোস — গোল লাউয়ের ভেতর মশলাদার গরুর কিমা, টমেটো ও ব্রেডক্রাম্ব ভরে নরম না হওয়া পর্যন্ত সেঁকে তৈরি উরুগুয়ের পদ।"
+  "description_bn": "সাপায়িতোস রেয়েনোস — গোল লাউয়ের ভেতর মশলাদার গরুর কিমা, টমেটো ও ব্রেডক্রাম্ব ভরে নরম না হওয়া পর্যন্ত সেঁকে তৈরি উরুগুয়ের পদ।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bunuelos-de-acelga-uy",
@@ -3973,17 +4109,17 @@
    "Nutmeg - 1/2 teaspoon (2 g) (optional)"
   ],
   "ingredients_bn": [
-   "সুইস চার্ড (বা পালং শাক) - 400 g",
-   "ডিম - ২টি আস্ত (100 g)",
-   "ময়দা - 150 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "বেকিং পাউডার - 1 teaspoon (5 g)",
+   "সুইস চার্ড (বা পালং শাক) - 400 গ্রাম",
+   "ডিম - ২টি আস্ত (100 গ্রাম)",
+   "ময়দা - 150 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "বেকিং পাউডার - 1 চা চামচ (5 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "রান্নার তেল, ডুবো ভাজার জন্য - 500 ml",
-   "পারমেজান পনির, কোরানো - 50 g (ঐচ্ছিক)",
-   "পেঁয়াজ, মিহি কুচানো - 100 g (ঐচ্ছিক)",
-   "জায়ফল - 1/2 teaspoon (2 g) (ঐচ্ছিক)"
+   "রান্নার তেল, ডুবো ভাজার জন্য - 500 মিলি",
+   "পারমেজান পনির, কোরানো - 50 গ্রাম (ঐচ্ছিক)",
+   "পেঁয়াজ, মিহি কুচানো - 100 গ্রাম (ঐচ্ছিক)",
+   "জায়ফল - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Wash the Swiss chard well in several changes of water to remove all grit, then shake off the extra water.",
@@ -4057,7 +4193,11 @@
    "nutmeg"
   ],
   "description": "Buñuelos de acelga — crisp Swiss chard fritters in a light egg batter with garlic and black pepper, a home-style Uruguayan snack.",
-  "description_bn": "বুনুয়েলোস দে আসেলগা — রসুন ও কালো মরিচ দিয়ে হালকা ডিমের ব্যাটারে তৈরি মুচমুচে পালং শাকের বড়া, উরুগুয়ের ঘরোয়া নাস্তা।"
+  "description_bn": "বুনুয়েলোস দে আসেলগা — রসুন ও কালো মরিচ দিয়ে হালকা ডিমের ব্যাটারে তৈরি মুচমুচে পালং শাকের বড়া, উরুগুয়ের ঘরোয়া নাস্তা।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "merluza-a-la-romana-uy",
@@ -4085,16 +4225,16 @@
    "Paprika - 1 teaspoon (5 g) (optional)"
   ],
   "ingredients_bn": [
-   "হেক মাছের ফিলে - 500 g",
-   "ডিম - ২টি আস্ত (100 g)",
-   "ময়দা - 100 g",
-   "লেবু - ১টি আস্ত (50 g)",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "জলপাই তেল, ভাজার জন্য - 100 ml",
+   "হেক মাছের ফিলে - 500 গ্রাম",
+   "ডিম - ২টি আস্ত (100 গ্রাম)",
+   "ময়দা - 100 গ্রাম",
+   "লেবু - ১টি আস্ত (50 গ্রাম)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "জলপাই তেল, ভাজার জন্য - 100 মিলি",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পার্সলে, কুচানো - 2 teaspoons (10 g) (ঐচ্ছিক)",
-   "রসুন - 2 teaspoons (10 g) (ঐচ্ছিক)",
-   "পাপরিকা - 1 teaspoon (5 g) (ঐচ্ছিক)"
+   "পার্সলে, কুচানো - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "রসুন - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "পাপরিকা - 1 চা চামচ (5 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Pat the hake fillets dry with paper towels and cut them into even pieces about 8 cm long.",
@@ -4168,7 +4308,11 @@
    "paprika"
   ],
   "description": "Merluza a la romana — hake fillets dipped in egg batter and fried golden, served with lemon, a everyday favourite of the Uruguayan coast.",
-  "description_bn": "মেরলুসা আ লা রোমানা — ডিমের ব্যাটারে ডুবিয়ে সোনালি করে ভাজা হেক মাছের ফিলে, লেবু দিয়ে পরিবেশন করা হয়, উরুগুয়ের উপকূলের প্রিয় খাবার।"
+  "description_bn": "মেরলুসা আ লা রোমানা — ডিমের ব্যাটারে ডুবিয়ে সোনালি করে ভাজা হেক মাছের ফিলে, লেবু দিয়ে পরিবেশন করা হয়, উরুগুয়ের উপকূলের প্রিয় খাবার।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chupin-de-pescado-uy",
@@ -4200,19 +4344,19 @@
    "Bay leaf - 1 leaf (optional)"
   ],
   "ingredients_bn": [
-   "সাদা মাছের ফিলে (ভেটকি বা একই ধরনের) - 500 g",
-   "আলু - 400 g",
-   "টমেটো, কুচানো - 300 g",
-   "পেঁয়াজ - 100 g",
-   "ক্যাপসিকাম - 150 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "পাপরিকা - 1 teaspoon (5 g)",
+   "সাদা মাছের ফিলে (ভেটকি বা একই ধরনের) - 500 গ্রাম",
+   "আলু - 400 গ্রাম",
+   "টমেটো, কুচানো - 300 গ্রাম",
+   "পেঁয়াজ - 100 গ্রাম",
+   "ক্যাপসিকাম - 150 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "পাপরিকা - 1 চা চামচ (5 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "রান্নার তেল - 2 tablespoons",
-   "পানি - 500 ml",
+   "রান্নার তেল - 2 টেবিল চামচ",
+   "পানি - 500 মিলি",
    "লেবুর টুকরো, পরিবেশনের জন্য (ঐচ্ছিক)",
-   "পার্সলে, কুচানো - 2 teaspoons (10 g) (ঐচ্ছিক)",
+   "পার্সলে, কুচানো - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "তেজপাতা - ১টি পাতা (ঐচ্ছিক)"
   ],
   "steps_en": [
@@ -4289,7 +4433,11 @@
    "bay-leaf"
   ],
   "description": "Chupín de pescado — Uruguayan fish stew of white fish simmered with potato, tomato, onion and pepper in a paprika broth.",
-  "description_bn": "চুপিন দে পেসকাদো — আলু, টমেটো, পেঁয়াজ ও মরিচ দিয়ে পাপরিকার ঝোলে ধীরে রান্না করা উরুগুয়ের সাদা মাছের ঝোল।"
+  "description_bn": "চুপিন দে পেসকাদো — আলু, টমেটো, পেঁয়াজ ও মরিচ দিয়ে পাপরিকার ঝোলে ধীরে রান্না করা উরুগুয়ের সাদা মাছের ঝোল।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tallarines-con-tuco-uy",
@@ -4320,19 +4468,19 @@
    "Parmesan cheese, grated - 50 g (optional)"
   ],
   "ingredients_bn": [
-   "ফেতুচিনি পাস্তা - 300 g",
-   "গরুর কিমা - 500 g",
-   "টমেটো, কুচানো - 400 g",
-   "পেঁয়াজ - 100 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "গাজর - 100 g",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
+   "ফেতুচিনি পাস্তা - 300 গ্রাম",
+   "গরুর কিমা - 500 গ্রাম",
+   "টমেটো, কুচানো - 400 গ্রাম",
+   "পেঁয়াজ - 100 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "গাজর - 100 গ্রাম",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "রান্নার তেল - 2 tablespoons",
+   "রান্নার তেল - 2 টেবিল চামচ",
    "পানি - ২ লিটার (পাস্তার জন্য)",
    "তেজপাতা - ১টি পাতা (ঐচ্ছিক)",
-   "অরেগানো - 1/2 teaspoon (2 g) (ঐচ্ছিক)",
-   "পারমেজান পনির, কোরানো - 50 g (ঐচ্ছিক)"
+   "অরেগানো - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "পারমেজান পনির, কোরানো - 50 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Peel and finely chop the onion, garlic and carrot so they melt into the sauce as it cooks.",
@@ -4407,7 +4555,11 @@
    "parmesan"
   ],
   "description": "Tallarines con tuco — flat pasta served with tuco, a slow-cooked beef and tomato sauce with onion, garlic and carrot, a Sunday lunch staple.",
-  "description_bn": "তাল্লারিনেস কন তুকো — পেঁয়াজ, রসুন ও গাজর দিয়ে ধীরে রান্না করা গরুর মাংস-টমেটোর তুকো সসের সঙ্গে পরিবেশিত চ্যাপ্টা পাস্তা, রবিবারের দুপুরের খাবারের প্রিয় পদ।"
+  "description_bn": "তাল্লারিনেস কন তুকো — পেঁয়াজ, রসুন ও গাজর দিয়ে ধীরে রান্না করা গরুর মাংস-টমেটোর তুকো সসের সঙ্গে পরিবেশিত চ্যাপ্টা পাস্তা, রবিবারের দুপুরের খাবারের প্রিয় পদ।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vitel-tone-uy",
@@ -4437,18 +4589,18 @@
    "Olive oil - 1 tablespoon (20 g) (optional)"
   ],
   "ingredients_bn": [
-   "গরুর মাংস (রাউন্ড বা টপসাইড), এক টুকরো - 500 g",
-   "ক্যানড টুনা, পানি ঝরানো - 150 g",
-   "অ্যাংচোভি, পানি ঝরানো - 40 g",
-   "কেপার - 30 g",
-   "মেয়োনিজ - 100 g",
-   "লেবুর রস - 2 tablespoons",
-   "ক্রিম - 100 ml",
+   "গরুর মাংস (রাউন্ড বা টপসাইড), এক টুকরো - 500 গ্রাম",
+   "ক্যানড টুনা, পানি ঝরানো - 150 গ্রাম",
+   "অ্যাংচোভি, পানি ঝরানো - 40 গ্রাম",
+   "কেপার - 30 গ্রাম",
+   "মেয়োনিজ - 100 গ্রাম",
+   "লেবুর রস - 2 টেবিল চামচ",
+   "ক্রিম - 100 মিলি",
    "পানি - ১ লিটার",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "সরষে সস - 1 teaspoon (10 g) (ঐচ্ছিক)",
-   "জলপাই তেল - 1 tablespoon (20 g) (ঐচ্ছিক)"
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "সরষে সস - 1 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "জলপাই তেল - 1 টেবিল চামচ (20 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Put the beef in a large pot with the water and a pinch of salt. Bring to a gentle boil over high heat, then skim off any foam that rises.",
@@ -4523,7 +4675,11 @@
    "olive-oil"
   ],
   "description": "Vitel toné — cold sliced beef covered in a creamy tuna, caper and anchovy sauce, the classic Christmas dish of Uruguay.",
-  "description_bn": "ভিটেল টোনে — টুনা, ক্যাপার ও অ্যাঙ্কোভির ক্রিমি সসে ঢাকা ঠান্ডা গরুর মাংসের টুকরো, উরুগুয়ের বড়দিনের ঐতিহ্যবাহী খাবার।"
+  "description_bn": "ভিটেল টোনে — টুনা, ক্যাপার ও অ্যাঙ্কোভির ক্রিমি সসে ঢাকা ঠান্ডা গরুর মাংসের টুকরো, উরুগুয়ের বড়দিনের ঐতিহ্যবাহী খাবার।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "churros-uy",
@@ -4550,15 +4706,15 @@
    "Cocoa Powder - 1 tablespoon (5 g) (optional)"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
-   "মাখন - 50 g",
-   "চিনি - 2 tablespoons (30 g)",
-   "ডিম - 4 large eggs",
-   "দারুচিনি - 1/2 teaspoon (2 g)",
-   "পানি - 500 ml",
-   "চিকন লবণ - 1 teaspoon (5 g)",
-   "দুলসে দে লেচে - 200 g (ঐচ্ছিক)",
-   "কোকো পাউডার - 1 tablespoon (5 g) (ঐচ্ছিক)"
+   "ময়দা - 300 গ্রাম",
+   "মাখন - 50 গ্রাম",
+   "চিনি - 2 টেবিল চামচ (30 গ্রাম)",
+   "ডিম - 4 বড় ডিম",
+   "দারুচিনি - 1/2 চা চামচ (2 গ্রাম)",
+   "পানি - 500 মিলি",
+   "চিকন লবণ - 1 চা চামচ (5 গ্রাম)",
+   "দুলসে দে লেচে - 200 গ্রাম (ঐচ্ছিক)",
+   "কোকো পাউডার - 1 টেবিল চামচ (5 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Measure out all the ingredients for the Churros and mix the sugar with the cinnamon in a shallow bowl for the final coating.",
@@ -4635,7 +4791,11 @@
    "cocoa-powder"
   ],
   "description": "Crisp fried dough sticks rolled in cinnamon sugar, dipped in dulce de leche — a favourite Uruguayan street sweet.",
-  "description_bn": "দারুচিনি চিনিতে মোড়ানো মুচমুচে ভাজা ময়দার স্টিক, দুলসে দে লেচে ডুবিয়ে খাওয়া হয় — উরুগুয়ের প্রিয় রাস্তার মিষ্টি।"
+  "description_bn": "দারুচিনি চিনিতে মোড়ানো মুচমুচে ভাজা ময়দার স্টিক, দুলসে দে লেচে ডুবিয়ে খাওয়া হয় — উরুগুয়ের প্রিয় রাস্তার মিষ্টি।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tarta-de-pollo-uy",
@@ -4664,17 +4824,17 @@
    "Fine Salt - 1 teaspoon (5 g)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g, cut into pieces",
-   "পেঁয়াজ - 2 medium, finely chopped",
-   "ডিম - 4 large eggs",
-   "ক্রিম - 100 ml",
-   "মোজারেলা - 200 g",
-   "শর্টক্রাস্ট পেস্ট্রি - 300 g",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "ক্যাপসিকাম - 2, diced (ঐচ্ছিক)",
-   "পার্সলে - a small bunch, chopped (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons (45 ml)",
-   "লবণ - 1 teaspoon (5 g)"
+   "মুরগি - 500 গ্রাম, কাটা টুকরো",
+   "পেঁয়াজ - 2 মাঝারি, মিহি করে কুচি করা",
+   "ডিম - 4 বড় ডিম",
+   "ক্রিম - 100 মিলি",
+   "মোজারেলা - 200 গ্রাম",
+   "শর্টক্রাস্ট পেস্ট্রি - 300 গ্রাম",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "ক্যাপসিকাম - 2, কুচি (ঐচ্ছিক)",
+   "পার্সলে - একটি ছোট আঁটি, কুচি করা (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)",
+   "লবণ - 1 চা চামচ (5 গ্রাম)"
   ],
   "steps_en": [
    "Preheat the oven to 190 C (375 F) and lightly grease a pie dish or baking tray.",
@@ -4748,7 +4908,11 @@
    "parsley"
   ],
   "description": "Golden chicken tart with a creamy egg filling and melted cheese in a crisp pastry shell, served warm for lunch.",
-  "description_bn": "মুচমুচে পেস্ট্রির খোসায় ক্রিমি ডিমের পুর ও গলানো পনির দিয়ে তৈরি সোনালি মুরগির টার্ট, দুপুরে গরম পরিবেশন করা হয়।"
+  "description_bn": "মুচমুচে পেস্ট্রির খোসায় ক্রিমি ডিমের পুর ও গলানো পনির দিয়ে তৈরি সোনালি মুরগির টার্ট, দুপুরে গরম পরিবেশন করা হয়।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-con-pollo-uy",
@@ -4779,19 +4943,19 @@
    "Water - 500 ml"
   ],
   "ingredients_bn": [
-   "বাসমতি চাল (সাধারণ) - 300 g",
-   "মুরগি - 500 g, cut into pieces",
-   "ক্যাপসিকাম - 2, diced",
-   "পেঁয়াজ - 2 medium, finely chopped",
-   "গাজর - 2 medium, diced",
-   "সবুজ মটর - 1 cup (150 g)",
-   "জাফরান - a pinch (1 g)",
-   "রসুন - 6 cloves, minced",
-   "টমেটো - 2 medium, chopped (ঐচ্ছিক)",
-   "পার্সলে - a small bunch, chopped (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons (45 ml)",
-   "লবণ - 1 teaspoon (5 g)",
-   "পানি - 500 ml"
+   "বাসমতি চাল (সাধারণ) - 300 গ্রাম",
+   "মুরগি - 500 গ্রাম, কাটা টুকরো",
+   "ক্যাপসিকাম - 2, কুচি",
+   "পেঁয়াজ - 2 মাঝারি, মিহি করে কুচি করা",
+   "গাজর - 2 মাঝারি, কুচি",
+   "সবুজ মটর - 1 কাপ (150 গ্রাম)",
+   "জাফরান - এক চিমটি (1 গ্রাম)",
+   "রসুন - 6 কোয়া, কিমা করা",
+   "টমেটো - 2 মাঝারি, কুচি করা (ঐচ্ছিক)",
+   "পার্সলে - একটি ছোট আঁটি, কুচি করা (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)",
+   "লবণ - 1 চা চামচ (5 গ্রাম)",
+   "পানি - 500 মিলি"
   ],
   "steps_en": [
    "Rinse the basmati rice in a large bowl under cold water, swirling with your hand, and drain. Repeat 3 to 4 times until the water runs mostly clear, then soak the rice in fresh cold water for 30 minutes.",
@@ -4869,7 +5033,11 @@
    "parsley"
   ],
   "description": "Saffron rice cooked in one pot with chicken, peppers and peas — a sunny, everyday Uruguayan family dish.",
-  "description_bn": "জাফরান চাল এক হাঁড়িতে মুরগি, ক্যাপসিকাম ও মটরশুঁটির সঙ্গে রান্না করা হয় — উরুগুয়ের রোজকার পারিবারিক পদ।"
+  "description_bn": "জাফরান চাল এক হাঁড়িতে মুরগি, ক্যাপসিকাম ও মটরশুঁটির সঙ্গে রান্না করা হয় — উরুগুয়ের রোজকার পারিবারিক পদ।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lengua-vinagreta-uy",
@@ -4897,16 +5065,16 @@
    "Fine Salt - 1 teaspoon (5 g)"
   ],
   "ingredients_bn": [
-   "গরুর জিভ - 500 g",
-   "ভিনেগার - 2 tablespoons (30 ml)",
-   "জলপাই তেল - 4 tablespoons (60 ml)",
-   "রসুন - 6 cloves, minced",
-   "পার্সলে - a small bunch, chopped",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "তেজপাতা - 2 leaves (5 g)",
-   "ক্যাপসিকাম - 2, diced (ঐচ্ছিক)",
-   "পেঁয়াজ - 2 medium, finely chopped (ঐচ্ছিক)",
-   "লবণ - 1 teaspoon (5 g)"
+   "গরুর জিভ - 500 গ্রাম",
+   "ভিনেগার - 2 টেবিল চামচ (30 মিলি)",
+   "জলপাই তেল - 4 টেবিল চামচ (60 মিলি)",
+   "রসুন - 6 কোয়া, কিমা করা",
+   "পার্সলে - একটি ছোট আঁটি, কুচি করা",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "তেজপাতা - 2 পাতা (5 গ্রাম)",
+   "ক্যাপসিকাম - 2, কুচি (ঐচ্ছিক)",
+   "পেঁয়াজ - 2 মাঝারি, মিহি করে কুচি করা (ঐচ্ছিক)",
+   "লবণ - 1 চা চামচ (5 গ্রাম)"
   ],
   "steps_en": [
    "Rinse the beef tongue under cold running water and trim off any loose fat or rough skin with a sharp knife.",
@@ -4980,7 +5148,11 @@
    "piyaj"
   ],
   "description": "Tender sliced beef tongue chilled in a garlicky vinegar and olive oil dressing with parsley — a classic Uruguayan cold cut.",
-  "description_bn": "নরম করে কাটা গরুর জিহ্বা রসুন, ভিনেগার ও জলপাই তেলের ড্রেসিংয়ে পার্সলে দিয়ে ঠান্ডা করে পরিবেশন করা হয় — উরুগুয়ের ক্লাসিক ঠান্ডা পদ।"
+  "description_bn": "নরম করে কাটা গরুর জিহ্বা রসুন, ভিনেগার ও জলপাই তেলের ড্রেসিংয়ে পার্সলে দিয়ে ঠান্ডা করে পরিবেশন করা হয় — উরুগুয়ের ক্লাসিক ঠান্ডা পদ।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ensalada-rusa-uy",
@@ -5007,15 +5179,15 @@
    "Fine Salt - 1 teaspoon (5 g)"
   ],
   "ingredients_bn": [
-   "আলু - 400 g, peeled and diced",
-   "গাজর - 2 medium, diced",
-   "সবুজ মটর - 1 cup (150 g)",
-   "ডিম - 4 large eggs",
-   "মেয়োনিজ - 3 tablespoons (45 g)",
-   "লেবু - 1 lemon, juiced",
-   "পার্সলে - a small bunch, chopped (ঐচ্ছিক)",
-   "গোলমরিচ - 1/2 teaspoon (2 g) (ঐচ্ছিক)",
-   "লবণ - 1 teaspoon (5 g)"
+   "আলু - 400 গ্রাম, খোসা ছাড়ানো ও কুচি",
+   "গাজর - 2 মাঝারি, কুচি",
+   "সবুজ মটর - 1 কাপ (150 গ্রাম)",
+   "ডিম - 4 বড় ডিম",
+   "মেয়োনিজ - 3 টেবিল চামচ (45 গ্রাম)",
+   "লেবু - 1 লেবু, রস করা",
+   "পার্সলে - একটি ছোট আঁটি, কুচি করা (ঐচ্ছিক)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "লবণ - 1 চা চামচ (5 গ্রাম)"
   ],
   "steps_en": [
    "Wash all the vegetables for the Ensalada Rusa under cold running water and dry them well; wet salad leaves make the dressing slide off.",
@@ -5088,7 +5260,11 @@
    "black-pepper"
   ],
   "description": "Creamy potato, carrot and pea salad bound with mayonnaise, a must-have side at every Uruguayan asado and family table.",
-  "description_bn": "মেয়োনিজে মাখানো আলু, গাজর ও মটরশুঁটির ক্রিমি সালাদ, উরুগুয়ের প্রতিটি আসাদো ও পারিবারিক টেবিলের অপরিহার্য সঙ্গী।"
+  "description_bn": "মেয়োনিজে মাখানো আলু, গাজর ও মটরশুঁটির ক্রিমি সালাদ, উরুগুয়ের প্রতিটি আসাদো ও পারিবারিক টেবিলের অপরিহার্য সঙ্গী।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "guiso-fideos-uy",
@@ -5119,19 +5295,19 @@
    "Water - 1 litre"
   ],
   "ingredients_bn": [
-   "ম্যাকারনি - 300 g",
-   "গরুর কিমা - 500 g",
-   "আলু - 400 g, peeled and diced",
-   "গাজর - 2 medium, diced",
-   "পেঁয়াজ - 2 medium, finely chopped",
-   "টমেটো - 2 medium, chopped",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "তেজপাতা - 2 leaves (5 g)",
-   "সবুজ মটর - 1 cup (150 g) (ঐচ্ছিক)",
-   "পার্সলে - a small bunch, chopped (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons (45 ml)",
-   "লবণ - 1 teaspoon (5 g)",
-   "পানি - 1 litre"
+   "ম্যাকারনি - 300 গ্রাম",
+   "গরুর কিমা - 500 গ্রাম",
+   "আলু - 400 গ্রাম, খোসা ছাড়ানো ও কুচি",
+   "গাজর - 2 মাঝারি, কুচি",
+   "পেঁয়াজ - 2 মাঝারি, মিহি করে কুচি করা",
+   "টমেটো - 2 মাঝারি, কুচি করা",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "তেজপাতা - 2 পাতা (5 গ্রাম)",
+   "সবুজ মটর - 1 কাপ (150 গ্রাম) (ঐচ্ছিক)",
+   "পার্সলে - একটি ছোট আঁটি, কুচি করা (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)",
+   "লবণ - 1 চা চামচ (5 গ্রাম)",
+   "পানি - 1 লিটার"
   ],
   "steps_en": [
    "Put a large pot of salted water on to boil over high heat for the noodles, and heat the oil in a second large pot over medium heat.",
@@ -5206,7 +5382,11 @@
    "parsley"
   ],
   "description": "Hearty Uruguayan noodle stew with minced beef, potato and carrot simmered in a tomato broth — classic home cooking.",
-  "description_bn": "কিমা করা গরুর মাংস, আলু ও গাজর টমেটোর ঝোলে সিদ্ধ করে তৈরি উরুগুয়ের হৃদয়গ্রাহী নুডলসের স্টু — ক্লাসিক ঘরোয়া রান্না।"
+  "description_bn": "কিমা করা গরুর মাংস, আলু ও গাজর টমেটোর ঝোলে সিদ্ধ করে তৈরি উরুগুয়ের হৃদয়গ্রাহী নুডলসের স্টু — ক্লাসিক ঘরোয়া রান্না।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pastel-de-carne-uy",
@@ -5235,17 +5415,17 @@
    "Fine Salt - 1 teaspoon (5 g)"
   ],
   "ingredients_bn": [
-   "গরুর কিমা - 500 g",
-   "পেঁয়াজ - 2 medium, finely chopped",
-   "ডিম - 4 large eggs",
-   "সবুজ জলপাই - 100 g, pitted",
-   "কিশমিশ - 50 g",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "শর্টক্রাস্ট পেস্ট্রি - 300 g",
-   "পাপরিকা - 1 teaspoon (5 g) (ঐচ্ছিক)",
-   "পার্সলে - a small bunch, chopped (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons (45 ml)",
-   "লবণ - 1 teaspoon (5 g)"
+   "গরুর কিমা - 500 গ্রাম",
+   "পেঁয়াজ - 2 মাঝারি, মিহি করে কুচি করা",
+   "ডিম - 4 বড় ডিম",
+   "সবুজ জলপাই - 100 গ্রাম, আঁটি ছাড়ানো",
+   "কিশমিশ - 50 গ্রাম",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "শর্টক্রাস্ট পেস্ট্রি - 300 গ্রাম",
+   "পাপরিকা - 1 চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
+   "পার্সলে - একটি ছোট আঁটি, কুচি করা (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)",
+   "লবণ - 1 চা চামচ (5 গ্রাম)"
   ],
   "steps_en": [
    "Preheat the oven to 190 C (375 F) and lightly grease a pie dish or baking tray.",
@@ -5319,7 +5499,11 @@
    "parsley"
   ],
   "description": "Savoury meat pie with seasoned minced beef, hard-boiled egg, olives and raisins baked in a golden pastry crust.",
-  "description_bn": "মসলাদার কিমা করা গরুর মাংস, সেদ্ধ ডিম, জলপাই ও কিশমিশ দিয়ে তৈরি সুস্বাদু মাংসের পাই, সোনালি পেস্ট্রির খোসায় বেক করা হয়।"
+  "description_bn": "মসলাদার কিমা করা গরুর মাংস, সেদ্ধ ডিম, জলপাই ও কিশমিশ দিয়ে তৈরি সুস্বাদু মাংসের পাই, সোনালি পেস্ট্রির খোসায় বেক করা হয়।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "budin-de-pan-uy",
@@ -5345,14 +5529,14 @@
    "Cinnamon - 1/2 teaspoon (2 g) (optional)"
   ],
   "ingredients_bn": [
-   "ব্যাগেট - 1 large, stale",
-   "দুধ - 500 ml",
-   "ডিম - 4 large eggs",
-   "চিনি - 2 tablespoons (30 g)",
-   "ভ্যানিলা পাউডার - 1 teaspoon (5 g)",
-   "লেবু - 1 lemon, juiced",
-   "কিশমিশ - 50 g (ঐচ্ছিক)",
-   "দারুচিনি - 1/2 teaspoon (2 g) (ঐচ্ছিক)"
+   "ব্যাগেট - 1 বড়, বাসি",
+   "দুধ - 500 মিলি",
+   "ডিম - 4 বড় ডিম",
+   "চিনি - 2 টেবিল চামচ (30 গ্রাম)",
+   "ভ্যানিলা পাউডার - 1 চা চামচ (5 গ্রাম)",
+   "লেবু - 1 লেবু, রস করা",
+   "কিশমিশ - 50 গ্রাম (ঐচ্ছিক)",
+   "দারুচিনি - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Preheat the oven to 180 C (350 F) and line a baking tray with baking paper so nothing sticks.",
@@ -5425,7 +5609,11 @@
    "daruchini"
   ],
   "description": "Golden bread pudding made from day-old bread soaked in sweet vanilla milk, baked until set and served with dulce de leche.",
-  "description_bn": "আগের দিনের রুটি মিষ্টি ভ্যানিলা দুধে ভিজিয়ে সোনালি ব্রেড পুডিং তৈরি করা হয়, জমাট বেঁধে দুলসে দে লেচের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "আগের দিনের রুটি মিষ্টি ভ্যানিলা দুধে ভিজিয়ে সোনালি ব্রেড পুডিং তৈরি করা হয়, জমাট বেঁধে দুলসে দে লেচের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pionono-uy",
@@ -5449,12 +5637,12 @@
    "Cocoa Powder - 1 tablespoon (5 g) (optional)"
   ],
   "ingredients_bn": [
-   "ডিম - 4 large eggs",
-   "চিনি - 2 tablespoons (30 g)",
-   "ময়দা - 300 g",
-   "দুলসে দে লেচে - 200 g",
-   "ভ্যানিলা পাউডার - 1 teaspoon (5 g)",
-   "কোকো পাউডার - 1 tablespoon (5 g) (ঐচ্ছিক)"
+   "ডিম - 4 বড় ডিম",
+   "চিনি - 2 টেবিল চামচ (30 গ্রাম)",
+   "ময়দা - 300 গ্রাম",
+   "দুলসে দে লেচে - 200 গ্রাম",
+   "ভ্যানিলা পাউডার - 1 চা চামচ (5 গ্রাম)",
+   "কোকো পাউডার - 1 টেবিল চামচ (5 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Preheat the oven to 190 C (375 F) and line a rectangular baking tray with baking paper.",
@@ -5525,7 +5713,11 @@
    "cocoa-powder"
   ],
   "description": "Thin sponge cake rolled around dulce de leche into a soft spiral, sliced and served with afternoon mate.",
-  "description_bn": "পাতলা স্পঞ্জ কেক দুলসে দে লেচে দিয়ে পেঁচিয়ে নরম সর্পিল আকারে তৈরি করা হয়, কেটে বিকেলের মাতের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "পাতলা স্পঞ্জ কেক দুলসে দে লেচে দিয়ে পেঁচিয়ে নরম সর্পিল আকারে তৈরি করা হয়, কেটে বিকেলের মাতের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "milanesa-napolitana-uy",
@@ -5554,17 +5746,17 @@
    "Fine Salt - 1 teaspoon (5 g)"
   ],
   "ingredients_bn": [
-   "গরুর সারলয়েন - 500 g, thinly sliced",
-   "ব্রেডক্রাম্ব - 100 g",
-   "ডিম - 4 large eggs",
-   "ময়দা - 300 g",
-   "টমেটো পেস্ট - 2 tablespoons (30 g)",
-   "মোজারেলা - 200 g",
-   "অরেগানো - 1/2 teaspoon (2 g)",
-   "পারমেজান পনির - 50 g, grated (ঐচ্ছিক)",
-   "গোলমরিচ - 1/2 teaspoon (2 g) (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons (45 ml)",
-   "লবণ - 1 teaspoon (5 g)"
+   "গরুর সারলয়েন - 500 গ্রাম, পাতলা করে কাটা",
+   "ব্রেডক্রাম্ব - 100 গ্রাম",
+   "ডিম - 4 বড় ডিম",
+   "ময়দা - 300 গ্রাম",
+   "টমেটো পেস্ট - 2 টেবিল চামচ (30 গ্রাম)",
+   "মোজারেলা - 200 গ্রাম",
+   "অরেগানো - 1/2 চা চামচ (2 গ্রাম)",
+   "পারমেজান পনির - 50 গ্রাম, কোরা (ঐচ্ছিক)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)",
+   "লবণ - 1 চা চামচ (5 গ্রাম)"
   ],
   "steps_en": [
    "Place the beef sirloin slices between two sheets of baking paper and pound them gently with a rolling pin or meat mallet until they are about 1 cm thick and even all over.",
@@ -5638,7 +5830,11 @@
    "black-pepper"
   ],
   "description": "Breaded beef cutlet baked with tomato sauce and melted mozzarella, Uruguay's beloved take on the Italian classic.",
-  "description_bn": "ব্রেডক্রাম্বে মোড়ানো গরুর কাটলেট টমেটো সস ও গলানো মোজারেল্লা দিয়ে বেক করা হয়, ইতালীয় ক্লাসিকের উরুগুয়ের প্রিয় সংস্করণ।"
+  "description_bn": "ব্রেডক্রাম্বে মোড়ানো গরুর কাটলেট টমেটো সস ও গলানো মোজারেল্লা দিয়ে বেক করা হয়, ইতালীয় ক্লাসিকের উরুগুয়ের প্রিয় সংস্করণ।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "matambre-uy",
@@ -5756,7 +5952,11 @@
    "tomato"
   ],
   "description": "Rolled beef flank stuffed with egg, carrot and peppers, sliced and served cold or warm.",
-  "description_bn": "ডিম, গাজর ও ক্যাপসিকাম ভরা গরুর পেটের মাংসের রোল, ঠান্ডা বা গরম পরিবেশন করা হয়।"
+  "description_bn": "ডিম, গাজর ও ক্যাপসিকাম ভরা গরুর পেটের মাংসের রোল, ঠান্ডা বা গরম পরিবেশন করা হয়।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "canelones-uy",
@@ -5871,7 +6071,11 @@
    "dim"
   ],
   "description": "Pasta tubes filled with minced beef and baked under tomato sauce and béchamel.",
-  "description_bn": "গরুর কিমা ভরা পাস্তার নল, টমেটো সস ও বেচামেল দিয়ে বেক করা।"
+  "description_bn": "গরুর কিমা ভরা পাস্তার নল, টমেটো সস ও বেচামেল দিয়ে বেক করা।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bizcochos-uy",
@@ -5984,7 +6188,11 @@
    "orange-zest"
   ],
   "description": "Buttery Uruguayan pastries, from croissants to sugared spirals, eaten with mate.",
-  "description_bn": "মাখন দেওয়া উরুগুয়ের পেস্ট্রি, ক্রোয়াসাঁ থেকে চিনি দেওয়া স্পাইরাল পর্যন্ত, মাতে-র সঙ্গে খাওয়া হয়।"
+  "description_bn": "মাখন দেওয়া উরুগুয়ের পেস্ট্রি, ক্রোয়াসাঁ থেকে চিনি দেওয়া স্পাইরাল পর্যন্ত, মাতে-র সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "martin-fierro-uy",
@@ -6082,7 +6290,11 @@
   ],
   "optional": [],
   "description": "Slices of cheese and quince paste, Uruguay’s classic dessert named after the gaucho hero.",
-  "description_bn": "পনির ও কুইন্স পেস্টের টুকরো, গাউচো নায়কের নামে নামকরণ করা উরুগুয়ের ক্লাসিক মিষ্টি।"
+  "description_bn": "পনির ও কুইন্স পেস্টের টুকরো, গাউচো নায়কের নামে নামকরণ করা উরুগুয়ের ক্লাসিক মিষ্টি।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gnocchi-uruguay",
@@ -6191,7 +6403,11 @@
    "cream"
   ],
   "description": "Potato gnocchi in tomato sauce, eaten on the 29th of the month in Uruguay.",
-  "description_bn": "টমেটোর সসে আলুর নিওকি, উরুগুয়ে মাসের ২৯ তারিখে খাওয়া হয়।"
+  "description_bn": "টমেটোর সসে আলুর নিওকি, উরুগুয়ে মাসের ২৯ তারিখে খাওয়া হয়।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ravioles-uruguay",
@@ -6306,7 +6522,11 @@
    "cream"
   ],
   "description": "Stuffed pasta in tomato sauce with parmesan, the Uruguayan Sunday pasta.",
-  "description_bn": "টমেটোর সসে পারমেসান দিয়ে ভরা পাস্তা, উরুগুয়ান রবিবারের পাস্তা।"
+  "description_bn": "টমেটোর সসে পারমেসান দিয়ে ভরা পাস্তা, উরুগুয়ান রবিবারের পাস্তা।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "guiso-lentejas-uruguay",
@@ -6421,7 +6641,11 @@
    "capsicum"
   ],
   "description": "Thick lentil stew with beef, potato and paprika, a Uruguayan winter comfort dish.",
-  "description_bn": "গরুর মাংস, আলু ও পাপরিকা দিয়ে ঘন ডালের স্টু, উরুগুয়ান শীতের আরামের পদ।"
+  "description_bn": "গরুর মাংস, আলু ও পাপরিকা দিয়ে ঘন ডালের স্টু, উরুগুয়ান শীতের আরামের পদ।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "puchero-uruguay",
@@ -6539,7 +6763,11 @@
    "sweet-potato"
   ],
   "description": "Hearty boiled beef stew with potato, pumpkin, corn and vegetables, a Uruguayan winter pot.",
-  "description_bn": "আলু, কুমড়ো, ভুট্টা ও সবজি দিয়ে সেদ্ধ করা গরুর মাংসের পুষ্টিকর স্টু, উরুগুয়ান শীতের হাঁড়ি।"
+  "description_bn": "আলু, কুমড়ো, ভুট্টা ও সবজি দিয়ে সেদ্ধ করা গরুর মাংসের পুষ্টিকর স্টু, উরুগুয়ান শীতের হাঁড়ি।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-con-leche-uruguay",
@@ -6646,7 +6874,11 @@
    "kishmish"
   ],
   "description": "Creamy rice pudding with cinnamon and lemon, a Uruguayan home dessert.",
-  "description_bn": "দারুচিনি ও লেবু দিয়ে ক্রিমি ভাতের পুডিং, উরুগুয়ান ঘরোয়া মিষ্টান্ন।"
+  "description_bn": "দারুচিনি ও লেবু দিয়ে ক্রিমি ভাতের পুডিং, উরুগুয়ান ঘরোয়া মিষ্টান্ন।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dulce-de-leche-uruguay",
@@ -6744,7 +6976,11 @@
   ],
   "optional": [],
   "description": "Slow-cooked caramelised milk, spread on bread and alfajores or eaten by the spoonful.",
-  "description_bn": "ধীরে রান্না ক্যারামেল করা দুধ, রুটি ও আলফাহোরেসে মাখানো বা চামচে খাওয়া হয়।"
+  "description_bn": "ধীরে রান্না ক্যারামেল করা দুধ, রুটি ও আলফাহোরেসে মাখানো বা চামচে খাওয়া হয়।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "alfajores-uruguay",
@@ -6852,7 +7088,11 @@
   ],
   "optional": [],
   "description": "Soft cornstarch cookies sandwiched with dulce de leche and rolled in coconut.",
-  "description_bn": "দুলসে দে লেচে ভরা নরম কুকি, নারকেলে গড়ানো।"
+  "description_bn": "দুলসে দে লেচে ভরা নরম কুকি, নারকেলে গড়ানো।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mate-uruguay",
@@ -6957,7 +7197,11 @@
   ],
   "optional": [],
   "description": "Yerba mate leaves steeped in hot water and drunk from a shared gourd through a metal straw, the national drink of Uruguay.",
-  "description_bn": "গরম পানিতে ভেজানো ইয়েরবা মাতে পাতা, ধাতব স্ট্র দিয়ে ভাগ করা লাউ থেকে পান করা হয়, উরুগুয়ের জাতীয় পানীয়।"
+  "description_bn": "গরম পানিতে ভেজানো ইয়েরবা মাতে পাতা, ধাতব স্ট্র দিয়ে ভাগ করা লাউ থেকে পান করা হয়, উরুগুয়ের জাতীয় পানীয়।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "empanadas-uruguay",
@@ -7075,7 +7319,11 @@
    "capsicum"
   ],
   "description": "Baked pastry pockets filled with spiced beef, onion and egg, the Uruguayan snack.",
-  "description_bn": "মশলাদার গরুর মাংস, পেঁয়াজ ও ডিম ভরা বেকড পেস্ট্রি, উরুগুয়ান স্ন্যাকস।"
+  "description_bn": "মশলাদার গরুর মাংস, পেঁয়াজ ও ডিম ভরা বেকড পেস্ট্রি, উরুগুয়ান স্ন্যাকস।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "milanesa-uruguaya",
@@ -7104,17 +7352,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "গরুর মাংস - 500 g",
-   "ডিম - 2 eggs",
-   "ময়দা - 300 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "পেঁয়াজ - 200 g",
-   "লেবুর রস - 2 tablespoons (30 ml) (ঐচ্ছিক)",
-   "টমেটো - 200 g (ঐচ্ছিক)",
+   "গরুর মাংস - 500 গ্রাম",
+   "ডিম - 2 ডিম",
+   "ময়দা - 300 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "পেঁয়াজ - 200 গ্রাম",
+   "লেবুর রস - 2 টেবিল চামচ (30 মিলি) (ঐচ্ছিক)",
+   "টমেটো - 200 গ্রাম (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the Egg into even pieces or strips, rinse briefly, and pat completely dry with a clean cloth or paper towel. A dry surface fries crisp and golden, while a wet surface makes the hot oil spit and splatter.",
@@ -7187,7 +7435,11 @@
    "tomato"
   ],
   "description": "Breaded beef cutlet fried golden — the Uruguayan milanesa, served on a plate with chips or in a sandwich.",
-  "description_bn": "ব্রেডক্রাম্বে মোড়ানো সোনালি ভাজা গরুর মাংসের কাটলেট — উরুগুয়ের মিলানেসা, চিপসহ প্লেটে বা স্যান্ডউইচে পরিবেশিত।"
+  "description_bn": "ব্রেডক্রাম্বে মোড়ানো সোনালি ভাজা গরুর মাংসের কাটলেট — উরুগুয়ের মিলানেসা, চিপসহ প্লেটে বা স্যান্ডউইচে পরিবেশিত।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "asado-uruguayo",
@@ -7215,16 +7467,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "গরুর মাংস - 500 g",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "লবণ - 1 teaspoon (5 g)",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g",
-   "ধনে গুঁড়া - 1 teaspoon (5 g)",
-   "লেবুর রস - 2 tablespoons (30 ml) (ঐচ্ছিক)",
-   "রসুন - 2 teaspoons (10 g) (ঐচ্ছিক)",
+   "গরুর মাংস - 500 গ্রাম",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "লবণ - 1 চা চামচ (5 গ্রাম)",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "ধনে গুঁড়া - 1 চা চামচ (5 গ্রাম)",
+   "লেবুর রস - 2 টেবিল চামচ (30 মিলি) (ঐচ্ছিক)",
+   "রসুন - 2 চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Prepare the Beef: rinse briefly, pat dry, and cut into even pieces or steaks so they cook at the same speed. Wash your hands well after touching raw meat or seafood.",
@@ -7297,7 +7549,11 @@
    "roshun"
   ],
   "description": "Uruguayan asado — beef slow-grilled over wood embers on a parrilla, the national social ritual, served with salad and bread.",
-  "description_bn": "উরুগুয়ের আসাদো — পারিয়ায় কাঠের আগুনে ধীরে গ্রিল করা গরুর মাংস, জাতীয় সামাজিক আচার, সালাদ ও রুটির সঙ্গে পরিবেশিত।"
+  "description_bn": "উরুগুয়ের আসাদো — পারিয়ায় কাঠের আগুনে ধীরে গ্রিল করা গরুর মাংস, জাতীয় সামাজিক আচার, সালাদ ও রুটির সঙ্গে পরিবেশিত।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "flan-uruguayo",
@@ -7403,7 +7659,11 @@
    "nutmeg"
   ],
   "description": "A silky caramel flan served with dulce de leche and cream. A classic Uruguayan dessert, found in every traditional restaurant.",
-  "description_bn": "দুলসে দে লেচে ও ক্রিমের সঙ্গে পরিবেশন করা মসৃণ ক্যারামেল ফ্লান। উরুগুয়ের ক্লাসিক মিষ্টি, প্রতিটি ঐতিহ্যবাহী রেস্তোরাঁয় পাওয়া যায়।"
+  "description_bn": "দুলসে দে লেচে ও ক্রিমের সঙ্গে পরিবেশন করা মসৃণ ক্যারামেল ফ্লান। উরুগুয়ের ক্লাসিক মিষ্টি, প্রতিটি ঐতিহ্যবাহী রেস্তোরাঁয় পাওয়া যায়।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fugazzeta-uruguaya",
@@ -7516,7 +7776,11 @@
    "tomato"
   ],
   "description": "A thick-crust pizza topped with sweet onion and mozzarella, with no tomato sauce. A beloved Uruguayan pizzeria classic.",
-  "description_bn": "মিষ্টি পেঁয়াজ ও মোজারেল্লা দিয়ে সাজানো পুরু ক্রাস্টের পিৎজা, টমেটোর সস ছাড়া। উরুগুয়ের প্রিয় পিজ্জেরিয়া ক্লাসিক।"
+  "description_bn": "মিষ্টি পেঁয়াজ ও মোজারেল্লা দিয়ে সাজানো পুরু ক্রাস্টের পিৎজা, টমেটোর সস ছাড়া। উরুগুয়ের প্রিয় পিজ্জেরিয়া ক্লাসিক।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pastafrola",
@@ -7625,7 +7889,11 @@
    "lemon"
   ],
   "description": "A sweet tart with a lattice crust, filled with quince paste. A beloved Uruguayan and River Plate dessert, served with afternoon mate.",
-  "description_bn": "জালের ক্রাস্টযুক্ত মিষ্টি টার্ট, ভেতরে কুইন্স পেস্টের পুর। উরুগুয়ে ও রিও দে লা প্লাতার প্রিয় মিষ্টি, বিকেলের মাতের সঙ্গে খাওয়া হয়।"
+  "description_bn": "জালের ক্রাস্টযুক্ত মিষ্টি টার্ট, ভেতরে কুইন্স পেস্টের পুর। উরুগুয়ে ও রিও দে লা প্লাতার প্রিয় মিষ্টি, বিকেলের মাতের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "revuelto-gramajo",
@@ -7738,7 +8006,11 @@
    "tomato"
   ],
   "description": "Scrambled eggs mixed with crispy fried potato and chicken, cooked quickly in a pan. A classic Uruguayan dish, named after a famous cook. The halal version uses chicken.",
-  "description_bn": "ভাজা আলু ও মুরগি মিশিয়ে প্যানে দ্রুত রান্না করা ভাজা ডিম। একজন বিখ্যাত রাঁধুনির নামে নামকরণ করা উরুগুয়ের ক্লাসিক পদ। হালাল সংস্করণে মুরগি ব্যবহার করা হয়।"
+  "description_bn": "ভাজা আলু ও মুরগি মিশিয়ে প্যানে দ্রুত রান্না করা ভাজা ডিম। একজন বিখ্যাত রাঁধুনির নামে নামকরণ করা উরুগুয়ের ক্লাসিক পদ। হালাল সংস্করণে মুরগি ব্যবহার করা হয়।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "capeletis-a-la-caruso",
@@ -7854,7 +8126,11 @@
    "black-pepper"
   ],
   "description": "Small stuffed pasta in a creamy mushroom sauce, a Uruguayan creation named after the tenor Enrico Caruso. The halal version uses chicken and no cured meat.",
-  "description_bn": "ক্রিমযুক্ত মাশরুমের সসে ছোট পুর ভরা পাস্তা, টেনর এনরিকো কারুসোর নামে নামকরণ করা উরুগুয়ের সৃষ্টি। হালাল সংস্করণে মুরগি ব্যবহার করা হয়, কোনো শুকনো মাংস নয়।"
+  "description_bn": "ক্রিমযুক্ত মাশরুমের সসে ছোট পুর ভরা পাস্তা, টেনর এনরিকো কারুসোর নামে নামকরণ করা উরুগুয়ের সৃষ্টি। হালাল সংস্করণে মুরগি ব্যবহার করা হয়, কোনো শুকনো মাংস নয়।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chaja",
@@ -7963,7 +8239,11 @@
    "butter"
   ],
   "description": "A light sponge cake layered with cream, meringue and peaches, from Paysandú. Uruguay's most famous cake, created in 1927.",
-  "description_bn": "পাইসান্দুর হালকা স্পঞ্জ কেক, ক্রিম, মেরিং ও পীচের স্তর দিয়ে। উরুগুয়ের সবচেয়ে বিখ্যাত কেক, ১৯২৭ সালে তৈরি।"
+  "description_bn": "পাইসান্দুর হালকা স্পঞ্জ কেক, ক্রিম, মেরিং ও পীচের স্তর দিয়ে। উরুগুয়ের সবচেয়ে বিখ্যাত কেক, ১৯২৭ সালে তৈরি।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "torta-frita",
@@ -8067,7 +8347,11 @@
    "dulce-de-leche"
   ],
   "description": "Crisp fried dough rounds, a rainy-day snack eaten with mate.",
-  "description_bn": "মচমচে ভাজা ময়দার গোল রুটি, বৃষ্টির দিনে মাতের সঙ্গে খাওয়া হয়।"
+  "description_bn": "মচমচে ভাজা ময়দার গোল রুটি, বৃষ্টির দিনে মাতের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "faina",
@@ -8172,7 +8456,11 @@
    "piyaj"
   ],
   "description": "A thin chickpea flour flatbread, baked crisp and eaten with pizza.",
-  "description_bn": "ছোলার ময়দার পাতলা ফ্ল্যাটব্রেড, মচমচে করে বেক করে পিজ্জার সঙ্গে খাওয়া হয়।"
+  "description_bn": "ছোলার ময়দার পাতলা ফ্ল্যাটব্রেড, মচমচে করে বেক করে পিজ্জার সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "uruguay-pascualina",
@@ -8273,7 +8561,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "palak",
+   "spinach",
    "dim",
    "plain-flour",
    "mozzarella-cheese",
@@ -8286,10 +8574,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Uruguayan Pascualina is a Vegetarian dish from Uruguay.",
+  "description_bn": "উরুগুয়ে পাসকুয়ালিনা রেসিপি — Uruguay এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Uruguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8407,10 +8697,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Uruguayan Chivito is a Meat & Chicken dish from Uruguay.",
+  "description_bn": "উরুগুয়ে চিভিতো রেসিপি — Uruguay এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Uruguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8484,30 +8776,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 4164,
-   "protein": 396,
-   "carbs": 40,
-   "fat": 252,
-   "fiber_g": 18.9,
-   "sugar_g": 24.1,
-   "sodium_mg": 3395,
-   "saturated_fat_g": 90.1,
-   "vitamin_a_mcg": 2578.1,
-   "vitamin_c_mg": 138.4,
-   "vitamin_d_mcg": 8.1,
-   "vitamin_e_mg": 12.8,
-   "vitamin_k_mcg": 393.5,
-   "vitamin_b1_mg": 2.3,
-   "vitamin_b6_mg": 6.9,
-   "vitamin_b12_mcg": 135.0,
-   "folate_mcg": 532.4,
-   "iron_mg": 53.1,
-   "calcium_mg": 533.2,
-   "potassium_mg": 7376.3,
-   "magnesium_mg": 475.0,
-   "zinc_mg": 93.3
+   "kcal": 4627.8,
+   "protein": 400.0,
+   "carbs": 126.2,
+   "fat": 256.6,
+   "fiber_g": 21.0,
+   "sugar_g": 26.7,
+   "sodium_mg": 3773,
+   "saturated_fat_g": 95.7,
+   "vitamin_a_mcg": 2865.2,
+   "vitamin_c_mg": 153.9,
+   "vitamin_d_mcg": 9.0,
+   "vitamin_e_mg": 14.2,
+   "vitamin_k_mcg": 437.4,
+   "vitamin_b1_mg": 2.5,
+   "vitamin_b6_mg": 7.7,
+   "vitamin_b12_mcg": 150.0,
+   "folate_mcg": 591.7,
+   "iron_mg": 59.0,
+   "calcium_mg": 592.6,
+   "potassium_mg": 8197.9,
+   "magnesium_mg": 527.9,
+   "zinc_mg": 103.7
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "red-kidney-beans",
@@ -8524,7 +8816,11 @@
    "celery"
   ],
   "description": "Uruguayan Bean Soup — Uruguayan warming soup of red kidney beans with tomato and capsicum.",
-  "description_bn": "উরুগুয়ের লাল শিমের স্যুপ — টমেটো ও ক্যাপসিকাম দিয়ে তৈরি উরুগুয়ের লাল শিমের স্যুপ।"
+  "description_bn": "উরুগুয়ের লাল শিমের স্যুপ — টমেটো ও ক্যাপসিকাম দিয়ে তৈরি উরুগুয়ের লাল শিমের স্যুপ।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "uruguayan-tortas-fritas",
@@ -8627,10 +8923,12 @@
    "vegetable-oil"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Uruguayan Tortas Fritas is a Snacks & Street Food dish from Uruguay.",
+  "description_bn": "উরুগুয়ান তোর্তাস ফ্রিতাস রেসিপি — Uruguay এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Uruguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8738,10 +9036,12 @@
    "baking-powder"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Uruguayan Chipa is a Bread & Roti dish from Uruguay.",
+  "description_bn": "উরুগুয়ের চিপা রেসিপি — Uruguay এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Uruguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8785,7 +9085,6 @@
    "Pour the hot water slowly into the hollow, a little at a time, until the gourd is nearly full. Look and smell as you go, and take your time rather than rushing this step.",
    "Leave the mate to rest for 1 minute so the leaves swell and settle around the bombilla. Look and smell as you go, and take your time rather than rushing this step.",
    "Sip through the bombilla straight away, refilling with hot water as the gourd empties, and serve with a lemon wedge on the side.",
-   "Look and smell as you go, and take your time rather than rushing this step.",
    "Taste a small sip and add a little more sugar only if it needs it, stirring until it dissolves.",
    "Pour into glasses and serve cold at once, and chill any leftovers in a covered jug."
   ],
@@ -8799,7 +9098,6 @@
    "গর্তে অল্প অল্প করে গরম পানি ঢালুন, যতক্ষণ না পাত্র প্রায় ভরে যায়৤ করতে করতে দেখুন ও গন্ধ নিন, আর তাড়াহুড়া না করে ধীরে ধীরে করুন৤",
    "মাতে ১ মিনিট রেখে দিন, যাতে পাতা ফুলে বোম্বিলার চারপাশে বসে যায়৤ করতে করতে দেখুন ও গন্ধ নিন, আর তাড়াহুড়া না করে ধীরে ধীরে করুন৤",
    "বোম্বিলা দিয়ে সঙ্গে সঙ্গে চুমুক দিন, পাত্র খালি হলে গরম পানি দিয়ে আবার ভরে নিন, পাশে লেবুর টুকরাসহ পরিবেশন করুন৤",
-   "করতে করতে দেখুন ও গন্ধ নিন, আর তাড়াহুড়া না করে ধীরে ধীরে করুন৤",
    "একটু চেখে দেখুন, দরকার হলে অল্প চিনি দিন ও গলে যাওয়া পর্যন্ত নাড়ুন৤",
    "গ্লাসে ঢেলে ঠান্ডা ঠান্ডা সঙ্গে সঙ্গে পরিবেশন করুন, আর বাকিটা ঢাকা জগে ফ্রিজে রাখুন৤"
   ],
@@ -8814,7 +9112,7 @@
    "kcal": 84,
    "protein": 0,
    "carbs": 20,
-   "fat": 0,
+   "fat": 0.1,
    "fiber_g": 4.9,
    "sugar_g": 20.0,
    "sodium_mg": 62,
@@ -8845,12 +9143,14 @@
    "lemon-wedges"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Uruguayan Mate is a Drinks dish from Uruguay.",
+  "description_bn": "উরুগুয়ান মাতে রেসিপি — Uruguay এর একটি Drinks খাবার।",
   "unmatched_ingredients": [
    "1 bombilla, a metal straw with a filter"
   ],
-  "cuisines": [],
+  "cuisines": [
+   "Uruguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8971,10 +9271,12 @@
    "lebur-rosh",
    "crusty-bread"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Uruguayan Asado Beef is a BBQ & Grill dish from Uruguay.",
+  "description_bn": "উরুগুয়ান আসাদো বিফ রেসিপি — Uruguay এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Uruguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9088,12 +9390,14 @@
   "optional": [
    "lemon-wedges"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Uruguayan Tortilla de Papas is a Vegetarian dish from Uruguay.",
+  "description_bn": "উরুগুয়ান টর্টিলা দে পাপাস রেসিপি — Uruguay এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [
    "1 handful mixed salad leaves, to serve"
   ],
-  "cuisines": [],
+  "cuisines": [
+   "Uruguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9211,10 +9515,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Uruguayan Chivito is a Meat & Chicken dish from Uruguay.",
+  "description_bn": "উরুগুয়ান চিভিটো রেসিপি — Uruguay এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Uruguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9321,7 +9627,7 @@
    "beef-shank",
    "alu",
    "sweet-potato",
-   "kumra",
+   "pumpkin",
    "corn-cobs",
    "gajor",
    "piyaj",
@@ -9329,15 +9635,17 @@
   ],
   "optional": [
    "cabbage",
-   "tejpata",
+   "bay-leaf",
    "pani",
    "vegetable-oil",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Uruguayan Puchero is a Soup dish from Uruguay.",
+  "description_bn": "উরুগুয়ের পুচেরো রেসিপি — Uruguay এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Uruguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9442,10 +9750,12 @@
    "milk"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Uruguayan Pan Casero is a Bread & Roti dish from Uruguay.",
+  "description_bn": "উরুগুয়ের পান কাসেরো রেসিপি — Uruguay এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Uruguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9521,30 +9831,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 6208,
-   "protein": 548,
-   "carbs": 176,
-   "fat": 368,
-   "fiber_g": 63.8,
-   "sugar_g": 26.2,
-   "sodium_mg": 13343,
-   "saturated_fat_g": 134.2,
-   "vitamin_a_mcg": 882.0,
-   "vitamin_c_mg": 193.2,
-   "vitamin_d_mcg": 10.0,
-   "vitamin_e_mg": 24.0,
-   "vitamin_k_mcg": 960.3,
-   "vitamin_b1_mg": 2.9,
-   "vitamin_b6_mg": 9.5,
-   "vitamin_b12_mcg": 119.9,
-   "folate_mcg": 452.8,
-   "iron_mg": 88.8,
-   "calcium_mg": 1598.6,
-   "potassium_mg": 10738.1,
-   "magnesium_mg": 1088.3,
-   "zinc_mg": 125.4
+   "kcal": 6000.0,
+   "protein": 400.0,
+   "carbs": 174.6,
+   "fat": 354.7,
+   "fiber_g": 61.7,
+   "sugar_g": 25.3,
+   "sodium_mg": 9200,
+   "saturated_fat_g": 129.7,
+   "vitamin_a_mcg": 852.5,
+   "vitamin_c_mg": 186.8,
+   "vitamin_d_mcg": 9.7,
+   "vitamin_e_mg": 23.3,
+   "vitamin_k_mcg": 928.1,
+   "vitamin_b1_mg": 2.8,
+   "vitamin_b6_mg": 9.2,
+   "vitamin_b12_mcg": 115.9,
+   "folate_mcg": 437.7,
+   "iron_mg": 85.8,
+   "calcium_mg": 1545.1,
+   "potassium_mg": 10378.3,
+   "magnesium_mg": 1051.8,
+   "zinc_mg": 121.2
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "mixed-beef-cuts",
@@ -9560,10 +9870,12 @@
    "shukna-morich",
    "lemon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Uruguayan Asado is a BBQ & Grill dish from Uruguay.",
+  "description_bn": "উরুগুয়ের আসাদো রেসিপি — Uruguay এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Uruguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9678,10 +9990,12 @@
    "egg-yolk",
    "sugar-syrup"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Uruguayan Medialunas is a Breakfast dish from Uruguay.",
+  "description_bn": "উরুগুয়ের মেদিয়ালুনাস রেসিপি — Uruguay এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Uruguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9736,8 +10050,7 @@
    "Let the fish rest for 2 minutes after cooking, so the juices settle and the pieces hold together when you serve them.",
    "Lift the fish onto a serving plate and drizzle with the remaining lemon juice. If the pan looks dry, lower the heat for 2 minutes and let the fish finish gently, instead of turning the heat up.",
    "Taste a small piece before serving to check that it is cooked right through and seasoned the way you like it.",
-   "Spoon the fresh salsa criolla generously over the top and serve at once with lemon wedges. Keep the fish cold until you cook it, wash your hands after touching raw fish, and never use the same board for the cooked fish without washing it.",
-   "Use medium heat at first so the fish cooks gently, then raise the heat only if the recipe says so."
+   "Spoon the fresh salsa criolla generously over the top and serve at once with lemon wedges. Keep the fish cold until you cook it, wash your hands after touching raw fish, and never use the same board for the cooked fish without washing it."
   ],
   "steps_bn": [
    "একটি বাটিতে লাল পেঁয়াজ, টমেটো, লাল মরিচ, পার্সলে, সাদা ভিনেগার, অরেগানো ও সালসার অলিভ অয়েল মিশিয়ে এক চিমটি লবণ দিয়ে মাছ রান্না হওয়ার সময় রেখে দিন৤ মাছ রান্না না করা পর্যন্ত ঠান্ডায় রাখুন, কাঁচা মাছ ধরার পর হাত ধুয়ে নিন, আর রান্না করা মাছের জন্য ধোয়া ছাড়া একই বোর্ড ব্যবহার করবেন না৤",
@@ -9750,8 +10063,7 @@
    "রান্নার পর মাছ ২ মিনিট রেখে দিন, যাতে রস জমে যায় আর পরিবেশনের সময় টুকরোগুলো একসঙ্গে থাকে৤",
    "মাছ পরিবেশনের প্লেটে তুলে বাকি লেবুর রস ছিটিয়ে দিন৤ প্যান শুকনো মনে হলে আঁচ কমিয়ে ২ মিনিট রেখে মাছ ধীরে ধীরে শেষ করতে দিন, আঁচ বাড়াবেন না৤",
    "পরিবেশনের আগে একটি ছোট টুকরো খেয়ে দেখুন, যাতে ভেতর পর্যন্ত রান্না হয়েছে আর স্বাদ আপনার পছন্দমতো হয়েছে কি না বোঝা যায়৤",
-   "ওপরে প্রচুর পরিমাণে তাজা সালসা ক্রিওয়া ঢেলে লেবুর টুকরোসহ সঙ্গে সঙ্গে পরিবেশন করুন৤ মাছ রান্না না করা পর্যন্ত ঠান্ডায় রাখুন, কাঁচা মাছ ধরার পর হাত ধুয়ে নিন, আর রান্না করা মাছের জন্য ধোয়া ছাড়া একই বোর্ড ব্যবহার করবেন না৤",
-   "প্রথমে মাঝারি আঁচে রান্না করুন, যাতে মাছ ধীরে ধীরে রান্না হয়, আর রেসিপিতে বলা থাকলেই আঁচ বাড়ান৤"
+   "ওপরে প্রচুর পরিমাণে তাজা সালসা ক্রিওয়া ঢেলে লেবুর টুকরোসহ সঙ্গে সঙ্গে পরিবেশন করুন৤ মাছ রান্না না করা পর্যন্ত ঠান্ডায় রাখুন, কাঁচা মাছ ধরার পর হাত ধুয়ে নিন, আর রান্না করা মাছের জন্য ধোয়া ছাড়া একই বোর্ড ব্যবহার করবেন না৤"
   ],
   "photos": [
    "/img/recipes/uruguayan-grilled-corvina-1.webp",
@@ -9801,10 +10113,12 @@
    "white-vinegar",
    "oregano"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Uruguayan Grilled Corvina is a Fish & Seafood dish from Uruguay.",
+  "description_bn": "উরুগুয়ান গ্রিলড করভিনা রেসিপি — Uruguay এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Uruguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9917,7 +10231,11 @@
    "tomato"
   ],
   "description": "Uruguayan Potato Salad — Uruguayan creamy potato salad with egg, onion and mayonnaise.",
-  "description_bn": "উরুগুয়ের আলুর সালাদ — ডিম, পেঁয়াজ ও মেয়োনিজ দিয়ে তৈরি উরুগুয়ের ক্রিমযুক্ত আলুর সালাদ।"
+  "description_bn": "উরুগুয়ের আলুর সালাদ — ডিম, পেঁয়াজ ও মেয়োনিজ দিয়ে তৈরি উরুগুয়ের ক্রিমযুক্ত আলুর সালাদ।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "uruguayan-chicken-milanesa",
@@ -10037,10 +10355,12 @@
    "tomato",
    "lettuce"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Uruguayan Chicken Milanesa is a Meat & Chicken dish from Uruguay.",
+  "description_bn": "উরুগুয়ের মুরগির মিলানেসা রেসিপি — Uruguay এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Uruguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10155,10 +10475,12 @@
    "black-pepper",
    "milk"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Uruguayan Pascualina is a Vegetarian dish from Uruguay.",
+  "description_bn": "উরুগুয়ান পাসকুয়ালিনা রেসিপি — Uruguay এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Uruguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10232,30 +10554,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 6936,
-   "protein": 64,
-   "carbs": 428,
-   "fat": 556,
-   "fiber_g": 26.0,
-   "sugar_g": 116.6,
-   "sodium_mg": 4779,
-   "saturated_fat_g": 195.5,
-   "vitamin_a_mcg": 986.8,
+   "kcal": 2594.6,
+   "protein": 69.4,
+   "carbs": 454.0,
+   "fat": 67.0,
+   "fiber_g": 13.6,
+   "sugar_g": 58.9,
+   "sodium_mg": 2501,
+   "saturated_fat_g": 37.8,
+   "vitamin_a_mcg": 516.4,
    "vitamin_c_mg": 0.0,
-   "vitamin_d_mcg": 3.9,
-   "vitamin_e_mg": 148.0,
-   "vitamin_k_mcg": 107.0,
-   "vitamin_b1_mg": 1.2,
-   "vitamin_b6_mg": 0.8,
-   "vitamin_b12_mcg": 2.6,
-   "folate_mcg": 318.7,
-   "iron_mg": 14.3,
-   "calcium_mg": 673.6,
-   "potassium_mg": 1780.5,
-   "magnesium_mg": 265.4,
-   "zinc_mg": 9.7
+   "vitamin_d_mcg": 2.1,
+   "vitamin_e_mg": 9.9,
+   "vitamin_k_mcg": 11.0,
+   "vitamin_b1_mg": 0.6,
+   "vitamin_b6_mg": 0.4,
+   "vitamin_b12_mcg": 1.4,
+   "folate_mcg": 166.8,
+   "iron_mg": 7.1,
+   "calcium_mg": 352.5,
+   "potassium_mg": 931.8,
+   "magnesium_mg": 138.9,
+   "zinc_mg": 5.1
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "plain-flour",
@@ -10268,10 +10590,12 @@
    "vegetable-oil"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Uruguayan Torta Frita is a Breakfast dish from Uruguay.",
+  "description_bn": "উরুগুয়ান টর্টা ফ্রিটা রেসিপি — Uruguay এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Uruguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10381,10 +10705,12 @@
   "optional": [
    "chilli-flakes"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Uruguayan Choripán is a Snacks & Street Food dish from Uruguay.",
+  "description_bn": "উরুগুয়ান চোরিপান রেসিপি — Uruguay এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Uruguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10491,15 +10817,17 @@
    "tomato-sauce",
    "tomato-paste",
    "oregano",
-   "tejpata"
+   "bay-leaf"
   ],
   "optional": [
    "parmesan-cheese"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Uruguayan Tallarines con Tuco is a Noodles & Pasta dish from Uruguay.",
+  "description_bn": "উরুগুয়ান তাল্লারিনেস কন তুকো রেসিপি — Uruguay এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Uruguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10579,7 +10907,7 @@
    "fat": 492,
    "fiber_g": 17.7,
    "sugar_g": 27.7,
-   "sodium_mg": 15000,
+   "sodium_mg": 13800,
    "saturated_fat_g": 102.7,
    "vitamin_a_mcg": 173.6,
    "vitamin_c_mg": 156.7,
@@ -10596,7 +10924,7 @@
    "magnesium_mg": 559.1,
    "zinc_mg": 102.9
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "beef-short-ribs",
@@ -10611,10 +10939,12 @@
   "optional": [
    "lemon-wedges"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Uruguayan Asado is a BBQ & Grill dish from Uruguay.",
+  "description_bn": "উরুগুয়ান আসাদো রেসিপি — Uruguay এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Uruguay"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10714,7 +11044,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "palak",
+   "spinach",
    "dim",
    "moida",
    "mozzarella",
@@ -10725,7 +11055,11 @@
    "dhonepata"
   ],
   "description": "Uruguayan spinach and egg pie in crisp pastry.",
-  "description_bn": "উরুগুয়ের পালং শাক ও ডিমের পাই মচমচে পেস্ট্রিতে।"
+  "description_bn": "উরুগুয়ের পালং শাক ও ডিমের পাই মচমচে পেস্ট্রিতে।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chivito",
@@ -10837,7 +11171,11 @@
    "dhonepata"
   ],
   "description": "Uruguay's famous steak sandwich with cheese, egg and tomato — halal version without ham.",
-  "description_bn": "উরুগুয়ের বিখ্যাত স্টেক স্যান্ডউইচ পনির, ডিম ও টমেটো দিয়ে — হ্যাম ছাড়া হালাল সংস্করণ।"
+  "description_bn": "উরুগুয়ের বিখ্যাত স্টেক স্যান্ডউইচ পনির, ডিম ও টমেটো দিয়ে — হ্যাম ছাড়া হালাল সংস্করণ।",
+  "cuisines": [
+   "Uruguay"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "milanesa-pollo-uy",
@@ -10873,7 +11211,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Chicken Breast, Breadcrumbs, Egg, Parsley and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken Breast, Egg and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Parmesan in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often.",
    "Add Chicken Breast, Breadcrumbs, Egg and Lime and stir to mix everything together.",
@@ -10883,7 +11221,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগির বুকের মাংস, ব্রেডক্রাম্ব, ডিম, পার্সলে ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগির বুকের মাংস, ডিম ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পারমেজান পনির গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মুরগির বুকের মাংস, ব্রেডক্রাম্ব, ডিম ও কাগজি লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10895,7 +11233,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1000.5,
    "protein": 93.4,
@@ -10937,7 +11275,10 @@
   "description": "Uruguayan chicken milanesa in crisp breadcrumbs with lemon.",
   "description_bn": "লেবু দিয়ে মচমচে ব্রেডক্রাম্বে মোড়ানো উরুগুয়ের মুরগির মিলানেসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "milanesa-berenjena-uy",
@@ -10973,17 +11314,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Breadcrumbs, Egg and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Parmesan in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often.",
-   "Add Eggplant (Brinjal), Breadcrumbs and Egg and stir to mix everything together.",
+   "Add Eggplant, Breadcrumbs and Egg and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tomato and Black Pepper near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেগুন, ব্রেডক্রাম্ব, ডিম ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বেগুন ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পারমেজান পনির গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "বেগুন, ব্রেডক্রাম্ব ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10995,7 +11336,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 861.0,
    "protein": 61.7,
@@ -11037,7 +11378,10 @@
   "description": "Uruguayan eggplant milanesa in crisp breadcrumbs with parmesan.",
   "description_bn": "পারমেজান দিয়ে মচমচে ব্রেডক্রাম্বে মোড়ানো উরুগুয়ের বেগুনের মিলানেসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "chivito-pollo-uy",
@@ -11073,17 +11417,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Chicken Breast, Bread Loaf, Egg, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken Breast, Egg, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Mozzarella in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
    "Add Chicken Breast, Bread Loaf, Egg and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Olives (Zaytun) and Black Pepper near the end so they stay fresh.",
+   "Stir in Olives and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগির বুকের মাংস, পাউরুটি, ডিম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগির বুকের মাংস, ডিম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মোজারেলা গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মুরগির বুকের মাংস, পাউরুটি, ডিম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11095,7 +11439,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1152.0,
    "protein": 85.1,
@@ -11137,7 +11481,10 @@
   "description": "Uruguayan chicken chivito sandwich with cheese, egg and tomato.",
   "description_bn": "পনির, ডিম ও টমেটো দিয়ে তৈরি উরুগুয়ের মুরগির চিভিতো স্যান্ডউইচ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "guiso-arroz-uy",
@@ -11197,7 +11544,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1248.8,
    "protein": 55.3,
@@ -11240,7 +11587,10 @@
   "description": "Uruguayan rice stew with beef, potato and carrot.",
   "description_bn": "গরুর মাংস, আলু ও গাজর দিয়ে তৈরি উরুগুয়ের ভাতের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "empanada-carne-uy",
@@ -11276,9 +11626,9 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Measure out Beef Mince (Keema), Onion, Egg, Olives (Zaytun) and Maida (Refined Flour) so everything is ready before you start.",
+   "Measure out Beef Mince, Onion, Egg, Olives and Refined Flour so everything is ready before you start.",
    "Melt Butter and mix into the bowl.",
-   "Mix Beef Mince (Keema), Egg, Olives (Zaytun) and Maida (Refined Flour) together in a large bowl until well combined.",
+   "Mix Beef Mince, Egg, Olives and Refined Flour together in a large bowl until well combined.",
    "Fold in Cumin and Black Pepper.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -11296,7 +11646,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1070.3,
    "protein": 53.9,
@@ -11338,7 +11688,10 @@
   "description": "Uruguayan beef empanada with onion, egg and olives.",
   "description_bn": "পেঁয়াজ, ডিম ও জলপাই দিয়ে তৈরি উরুগুয়ের গরুর এমপানাদা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "empanada-pollo-uy",
@@ -11374,10 +11727,10 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Measure out Chicken, Onion, Capsicum, Egg and Maida (Refined Flour) so everything is ready before you start.",
+   "Measure out Chicken, Onion, Capsicum, Egg and Refined Flour so everything is ready before you start.",
    "Melt Butter and mix into the bowl.",
-   "Mix Chicken, Capsicum, Egg and Maida (Refined Flour) together in a large bowl until well combined.",
-   "Fold in Olives (Zaytun) and Black Pepper.",
+   "Mix Chicken, Capsicum, Egg and Refined Flour together in a large bowl until well combined.",
+   "Fold in Olives and Black Pepper.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
    "Let it cool slightly, then serve."
@@ -11394,7 +11747,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1089.1,
    "protein": 88.5,
@@ -11436,7 +11789,10 @@
   "description": "Uruguayan chicken empanada with onion and peppers.",
   "description_bn": "পেঁয়াজ ও ক্যাপসিকাম দিয়ে তৈরি উরুগুয়ের মুরগির এমপানাদা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "empanada-verdura-uy",
@@ -11472,9 +11828,9 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Measure out Spinach, Onion, Egg and Maida (Refined Flour) so everything is ready before you start.",
+   "Measure out Spinach, Onion, Egg and Refined Flour so everything is ready before you start.",
    "Melt Ricotta and Butter and mix into the bowl.",
-   "Mix Spinach, Egg and Maida (Refined Flour) together in a large bowl until well combined.",
+   "Mix Spinach, Egg and Refined Flour together in a large bowl until well combined.",
    "Fold in Nutmeg and Black Pepper.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -11492,7 +11848,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 879.1,
    "protein": 39.1,
@@ -11534,7 +11890,10 @@
   "description": "Uruguayan vegetable empanada with spinach and ricotta.",
   "description_bn": "পালং শাক ও রিকোটা দিয়ে তৈরি উরুগুয়ের সবজির এমপানাদা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "tarta-verdura-uy",
@@ -11570,9 +11929,9 @@
    "পারমেজান পনির"
   ],
   "steps_en": [
-   "Measure out Spinach, Egg, Onion and Maida (Refined Flour) so everything is ready before you start.",
+   "Measure out Spinach, Egg, Onion and Refined Flour so everything is ready before you start.",
    "Melt Ricotta, Butter and Parmesan and mix into the bowl.",
-   "Mix Spinach, Egg and Maida (Refined Flour) together in a large bowl until well combined.",
+   "Mix Spinach, Egg and Refined Flour together in a large bowl until well combined.",
    "Fold in Nutmeg and Parmesan.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -11590,7 +11949,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1305.0,
    "protein": 77.4,
@@ -11632,7 +11991,10 @@
   "description": "Uruguayan spinach and ricotta tart in shortcrust pastry.",
   "description_bn": "পালং শাক ও রিকোটা দিয়ে তৈরি উরুগুয়ের সবজির তার্তা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "asado-de-tira-uy",
@@ -11688,7 +12050,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 557.2,
    "protein": 28.6,
@@ -11729,7 +12091,10 @@
   "description": "Uruguayan short rib asado grilled over coals.",
   "description_bn": "কয়লায় গ্রিল করা উরুগুয়ের শর্ট রিব আসাদো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "pamplona-pollo-uy",
@@ -11765,7 +12130,7 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Chicken Breast, Capsicum, Egg, Breadcrumbs and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken Breast, Capsicum and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Mozzarella in a large pot over medium heat.",
    "Add Chicken Breast, Capsicum, Egg and Breadcrumbs and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -11774,7 +12139,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগির বুকের মাংস, ক্যাপসিকাম, ডিম, ব্রেডক্রাম্ব ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগির বুকের মাংস, ক্যাপসিকাম ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মোজারেলা গরম করুন।",
    "মুরগির বুকের মাংস, ক্যাপসিকাম, ডিম ও ব্রেডক্রাম্ব দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -11785,7 +12150,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 883.5,
    "protein": 78.1,
@@ -11827,7 +12192,10 @@
   "description": "Uruguayan stuffed chicken roll with cheese and peppers.",
   "description_bn": "পনির ও ক্যাপসিকাম ভরা উরুগুয়ের মুরগির রোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "parrillada-uruguay",
@@ -11889,7 +12257,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1603.9,
    "protein": 156.0,
@@ -11933,7 +12301,10 @@
   "description": "Uruguayan mixed grill of beef, chicken and lamb.",
   "description_bn": "গরু, মুরগি ও ভেড়ার মাংসের মিশ্র গ্রিল — উরুগুয়ের পাররিয়াদা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "matambre-pizza-uruguay",
@@ -11993,7 +12364,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1077.7,
    "protein": 78.2,
@@ -12036,7 +12407,10 @@
   "description": "Uruguayan matambre topped with tomato, cheese and peppers.",
   "description_bn": "টমেটো, পনির ও ক্যাপসিকাম দিয়ে উরুগুয়ের পিজ্জা মাতামব্রে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "budin-naranja",
@@ -12072,16 +12446,16 @@
    "কাঠবাদাম"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Egg, Sugar and Orange Zest — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg and Orange Zest — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Milk in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Egg, Sugar, Orange Zest and Milk and stir to mix everything together.",
+   "Add Refined Flour, Egg, Sugar, Orange Zest and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean and Almond near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, ডিম, চিনি ও কমলার খোসা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ও কমলার খোসা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও দুধ গরম করুন।",
    "ময়দা, ডিম, চিনি, কমলার খোসা ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -12092,7 +12466,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1283.2,
    "protein": 43.4,
@@ -12134,7 +12508,10 @@
   "description": "Uruguayan orange pudding cake with zest and butter.",
   "description_bn": "কমলার খোসা ও মাখন দিয়ে উরুগুয়ের বুদিন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "pastel-pollo",
@@ -12174,17 +12551,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Moida (Refined Flour), Egg, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Egg, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Chicken, Moida (Refined Flour), Egg, Tomato and Capsicum and stir to mix everything together.",
+   "Add Chicken, Refined Flour, Egg, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Olives (Zaytun), Black Pepper and Parsley near the end so they stay fresh.",
+   "Stir in Olives, Black Pepper and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, ময়দা, ডিম, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, ডিম, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মুরগি, ময়দা, ডিম, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12196,7 +12573,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1382.0,
    "protein": 100.5,
@@ -12240,7 +12617,10 @@
   "description": "Uruguayan chicken pie with egg, onion and peppers.",
   "description_bn": "ডিম, পেঁয়াজ ও ক্যাপসিকাম দিয়ে উরুগুয়ের মুরগির পাই।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "guiso-zapallo-uruguay",
@@ -12302,7 +12682,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 794.0,
    "protein": 61.4,
@@ -12346,7 +12726,10 @@
   "description": "Uruguayan pumpkin stew with potato, carrot and tomato.",
   "description_bn": "আলু, গাজর ও টমেটো দিয়ে উরুগুয়ের কুমড়ার গুইসো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "lengua-salsa-uruguay",
@@ -12408,7 +12791,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 504.8,
    "protein": 29.3,
@@ -12452,7 +12835,10 @@
   "description": "Uruguayan beef tongue in tomato sauce with peppers.",
   "description_bn": "টমেটোর ঝোলে ক্যাপসিকাম দিয়ে উরুগুয়ের গরুর জিভ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "tarta-atun",
@@ -12492,10 +12878,10 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Measure out Tuna, Moida (Refined Flour), Egg, Onion, Tomato and Capsicum so everything is ready before you start.",
+   "Measure out Tuna, Refined Flour, Egg, Onion, Tomato and Capsicum so everything is ready before you start.",
    "Stir Garlic into the mixture.",
-   "Mix Tuna, Moida (Refined Flour), Egg, Tomato and Capsicum together in a large bowl until well combined.",
-   "Fold in Olives (Zaytun), Black Pepper and Parsley.",
+   "Mix Tuna, Refined Flour, Egg, Tomato and Capsicum together in a large bowl until well combined.",
+   "Fold in Olives, Black Pepper and Parsley.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
    "Let it cool slightly, then serve."
@@ -12512,7 +12898,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1340.0,
    "protein": 85.1,
@@ -12556,7 +12942,10 @@
   "description": "Uruguayan tuna tart with egg, onion and peppers.",
   "description_bn": "ডিম, পেঁয়াজ ও ক্যাপসিকাম দিয়ে উরুগুয়ের টুনার তারতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "merluza-plancha-uruguay",
@@ -12594,7 +12983,7 @@
    "পেঁয়াজ"
   ],
   "steps_en": [
-   "Wash and prepare Hake, Lemon and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Hake and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Hake and Lemon and stir to mix everything together.",
@@ -12604,7 +12993,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "হেক মাছ, লেবু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "হেক মাছ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "হেক মাছ ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12616,7 +13005,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 428.8,
    "protein": 31.7,
@@ -12659,7 +13048,10 @@
   "description": "Uruguayan grilled hake with lemon, garlic and parsley.",
   "description_bn": "লেবু, রসুন ও পার্সলে দিয়ে উরুগুয়ের গ্রিল করা মেরলুসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "tarta-choclo-uruguay",
@@ -12699,9 +13091,9 @@
    "ফেটা পনির"
   ],
   "steps_en": [
-   "Measure out Corn, Moida (Refined Flour), Egg, Onion and Capsicum so everything is ready before you start.",
+   "Measure out Corn, Refined Flour, Egg, Onion and Capsicum so everything is ready before you start.",
    "Melt Milk and Feta Cheese and stir in Black Pepper until fragrant, then mix into the bowl.",
-   "Mix Corn, Moida (Refined Flour), Egg, Capsicum and Milk together in a large bowl until well combined.",
+   "Mix Corn, Refined Flour, Egg, Capsicum and Milk together in a large bowl until well combined.",
    "Fold in Parsley, Tomato and Feta Cheese.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -12719,7 +13111,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1448.6,
    "protein": 60.0,
@@ -12763,7 +13155,10 @@
   "description": "Uruguayan corn tart with egg, onion and peppers.",
   "description_bn": "ডিম, পেঁয়াজ ও ক্যাপসিকাম দিয়ে উরুগুয়ের ভুট্টার তারতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "dulce-membrillo-uruguay",
@@ -12795,7 +13190,7 @@
    "আখরোট"
   ],
   "steps_en": [
-   "Wash and prepare Quince, Sugar, Lemon and Apple.",
+   "Wash and prepare Quince, Lemon and Apple.",
    "Heat a pan over medium heat.",
    "Add Cinnamon and stir until fragrant.",
    "Add Quince, Sugar, Lemon and Apple and cook gently, stirring often.",
@@ -12805,7 +13200,7 @@
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "কুইন্স, চিনি, লেবু ও আপেল ধুয়ে প্রস্তুত করুন।",
+   "কুইন্স, লেবু ও আপেল ধুয়ে প্রস্তুত করুন।",
    "কড়াই মাঝারি আঁচে গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুইন্স, চিনি, লেবু ও আপেল দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
@@ -12817,7 +13212,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 363.3,
    "protein": 5.9,
@@ -12857,7 +13252,10 @@
   "description": "Uruguayan quince paste with sugar and lemon.",
   "description_bn": "চিনি ও লেবু দিয়ে উরুগুয়ের কুইন্সের মিষ্টি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "empanada-choclo-uy",
@@ -12895,9 +13293,9 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Measure out Moida (Refined Flour), Corn, Egg, Onion and Capsicum so everything is ready before you start.",
+   "Measure out Refined Flour, Corn, Egg, Onion and Capsicum so everything is ready before you start.",
    "Melt Butter and Mozzarella and stir in Black Pepper until fragrant, then mix into the bowl.",
-   "Mix Moida (Refined Flour), Corn, Egg and Capsicum together in a large bowl until well combined.",
+   "Mix Refined Flour, Corn, Egg and Capsicum together in a large bowl until well combined.",
    "Fold in Mozzarella and Parsley.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -12915,7 +13313,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1512.2,
    "protein": 64.0,
@@ -12958,7 +13356,10 @@
   "description": "Baked pastry filled with sweet corn, onion and peppers.",
   "description_bn": "মিষ্টি ভুট্টা, পেঁয়াজ ও মরিচের পুর দিয়ে বেক করা পেস্ট্রি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "tarta-espinaca-uy",
@@ -12996,9 +13397,9 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Measure out Moida (Refined Flour), Spinach, Egg and Onion so everything is ready before you start.",
+   "Measure out Refined Flour, Spinach, Egg and Onion so everything is ready before you start.",
    "Melt Ricotta, Butter and Mozzarella and stir in Black Pepper until fragrant, then mix into the bowl.",
-   "Mix Moida (Refined Flour), Spinach and Egg together in a large bowl until well combined.",
+   "Mix Refined Flour, Spinach and Egg together in a large bowl until well combined.",
    "Fold in Mozzarella and Parsley.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -13016,7 +13417,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1535.2,
    "protein": 71.7,
@@ -13059,7 +13460,10 @@
   "description": "Savoury tart filled with spinach, ricotta and egg.",
   "description_bn": "পালং শাক, রিকোটা ও ডিমের পুর দিয়ে ভরা ঝাল টার্ট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "guiso-porotos-uy",
@@ -13121,7 +13525,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 473.0,
    "protein": 22.3,
@@ -13165,7 +13569,10 @@
   "description": "Slow-cooked bean stew with potato, carrot and tomato.",
   "description_bn": "আলু, গাজর ও টমেটো দিয়ে ধীরে রান্না করা বিনের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "guiso-garbanzos-uy",
@@ -13205,10 +13612,10 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Chhola, Potato, Carrot, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chickpeas, Potato, Carrot, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Chhola, Potato, Carrot, Tomato and Capsicum and stir to mix everything together.",
+   "Add Chickpeas, Potato, Carrot, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -13227,7 +13634,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 828.5,
    "protein": 37.9,
@@ -13271,7 +13678,10 @@
   "description": "Slow-cooked chickpea stew with potato, carrot and tomato.",
   "description_bn": "আলু, গাজর ও টমেটো দিয়ে ধীরে রান্না করা ছোলার ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "sopa-zanahoria-uy",
@@ -13331,7 +13741,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 515.6,
    "protein": 8.6,
@@ -13374,7 +13784,10 @@
   "description": "Smooth blended soup of carrot, potato and onion.",
   "description_bn": "গাজর, আলু ও পেঁয়াজের মসৃণ মিশ্রিত স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "pollo-limon-uy",
@@ -13412,7 +13825,7 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Lemon, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Lemon and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Chicken and Lemon and stir to mix everything together.",
@@ -13422,7 +13835,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, লেবু, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, লেবু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13434,7 +13847,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 632.8,
    "protein": 67.0,
@@ -13477,7 +13890,10 @@
   "description": "Chicken cooked in a bright lemon and garlic sauce.",
   "description_bn": "লেবু ও রসুনের উজ্জ্বল সসে রান্না করা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "pescado-horno-uy",
@@ -13537,7 +13953,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 496.8,
    "protein": 41.8,
@@ -13580,7 +13996,10 @@
   "description": "Whole fish baked in the oven with tomato, onion and lemon.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে ওভেনে বেক করা আস্ত মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "calamares-fritos-uy",
@@ -13618,17 +14037,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Squid, Moida (Refined Flour), Egg and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Squid, Egg and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Sunflower Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Squid, Moida (Refined Flour), Egg and Lemon and stir to mix everything together.",
+   "Add Squid, Refined Flour, Egg and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Capsicum near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "স্কুইড, ময়দা, ডিম ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্কুইড, ডিম ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে সূর্যমুখী তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "স্কুইড, ময়দা, ডিম ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13640,7 +14059,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1311.8,
    "protein": 67.8,
@@ -13683,7 +14102,10 @@
   "description": "Crisp battered squid rings fried golden, served with lemon.",
   "description_bn": "লেবুর সঙ্গে পরিবেশিত সোনালি করে ভাজা মুচমুচে স্কুইডের রিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "ensalada-remolacha-uy",
@@ -13721,7 +14143,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash Beetroot, Onion, Lemon, Egg and Parsley and cut into even pieces.",
+   "Wash Beetroot, Onion, Lemon and Egg and cut into even pieces.",
    "Put Beetroot, Lemon and Egg in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Sprinkle over Black Pepper and toss once more.",
@@ -13730,7 +14152,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "বিটরুট, পেঁয়াজ, লেবু, ডিম ও পার্সলে ধুয়ে সমান টুকরো করে কাটুন।",
+   "বিটরুট, পেঁয়াজ, লেবু ও ডিম ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে বিটরুট, লেবু ও ডিম রাখুন।",
    "উপরে জলপাই তেল ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে গোলমরিচ ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -13741,7 +14163,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 530.4,
    "protein": 19.8,
@@ -13784,7 +14206,10 @@
   "description": "Chilled beetroot salad with onion, egg and lemon dressing.",
   "description_bn": "পেঁয়াজ, ডিম ও লেবুর ড্রেসিং দিয়ে ঠান্ডা বিটের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "alfajores-maicena-uy",
@@ -13824,16 +14249,16 @@
    "খেজুর"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Egg, Sugar, Lemon, Vanilla Bean, Baking Powder and Dulce de Leche — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Egg, Sugar, Lemon, Vanilla Bean, Baking Powder and Dulce de Leche and stir to mix everything together.",
+   "Add Refined Flour, Egg, Sugar, Lemon, Vanilla Bean, Baking Powder and Dulce de Leche and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coconut and Dates near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, ডিম, চিনি, লেবু, ভ্যানিলা বিন, বেকিং পাউডার ও দুলসে দে লেচে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "ময়দা, ডিম, চিনি, লেবু, ভ্যানিলা বিন, বেকিং পাউডার ও দুলসে দে লেচে দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13844,7 +14269,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1738.9,
    "protein": 40.3,
@@ -13888,7 +14313,10 @@
   "description": "Delicate cornstarch sandwich cookies filled with sweet milk caramel.",
   "description_bn": "মিষ্টি দুধের ক্যারামেল দিয়ে ভরা নরম ময়দার স্যান্ডউইচ কুকি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "milanesa-a-caballo-uy",
@@ -13928,17 +14356,17 @@
    "লেবুর রস"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Breadcrumbs, Egg and Moida (Refined Flour) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Mozzarella in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Beef, Breadcrumbs, Egg, Moida (Refined Flour) and Lebur Rosh (Lemon Juice) and stir to mix everything together.",
+   "Add Beef, Breadcrumbs, Egg, Refined Flour and Lemon Juice and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Tomato, Onion, Mozzarella and Lebur Rosh (Lemon Juice) near the end so they stay fresh.",
+   "Stir in Tomato, Onion, Mozzarella and Lemon Juice near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, ব্রেডক্রাম্ব, ডিম ও ময়দা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মোজারেলা গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর মাংস, ব্রেডক্রাম্ব, ডিম, ময়দা ও লেবুর রস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13950,7 +14378,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1958.1,
    "protein": 117.4,
@@ -13994,7 +14422,10 @@
   "description": "Breaded beef cutlet fried golden and topped with two fried eggs, served with chips and salad.",
   "description_bn": "সোনালি ভাজা ব্রেডক্রাম্বের গরুর কাটলেটের ওপর দুটি ভাজা ডিম, চিপস ও সালাদের সাথে পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "sorrentinos-de-ricota-uy",
@@ -14034,17 +14465,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Spinach, Moida (Refined Flour) and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Spinach and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Ricotta, Parmesan, Cream and Mozzarella in a large pot over medium heat.",
    "Add Nutmeg and stir until fragrant.",
-   "Add Spinach, Moida (Refined Flour), Egg and Cream and stir to mix everything together.",
+   "Add Spinach, Refined Flour, Egg and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cream, Tomato, Mozzarella and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "পালং শাক, ময়দা ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পালং শাক ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে রিকোটা, পারমেজান পনির, ক্রিম ও মোজারেলা গরম করুন।",
    "জায়ফল দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "পালং শাক, ময়দা, ডিম ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14056,7 +14487,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 2013.5,
    "protein": 111.1,
@@ -14100,7 +14531,10 @@
   "description": "Round stuffed pasta filled with ricotta and spinach, served with tomato or cream sauce.",
   "description_bn": "রিকোটা ও পালং শাকের পুর ভরা গোল পাস্তা, টমেটো বা ক্রিম সসের সাথে পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "choripan-uruguayo",
@@ -14138,7 +14572,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Halal Beef Sausage, Bread Loaf, Chimichurri, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Halal Beef Sausage, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
    "Add Halal Beef Sausage, Bread Loaf, Chimichurri and Tomato and stir to mix everything together.",
@@ -14148,7 +14582,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "হালাল গরুর সসেজ, পাউরুটি, চিমিচুরি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "হালাল গরুর সসেজ, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "হালাল গরুর সসেজ, পাউরুটি, চিমিচুরি ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14160,7 +14594,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1103.1,
    "protein": 36.1,
@@ -14203,7 +14637,10 @@
   "description": "Grilled halal beef sausage in crusty bread with chimichurri, tomato and onion, the classic Uruguayan street sandwich.",
   "description_bn": "চিমিচুরি, টমেটো ও পেঁয়াজ দিয়ে খাস্তা রুটির মধ্যে গ্রিল করা হালাল গরুর সসেজ, উরুগুয়ের ঐতিহ্যবাহী রাস্তার স্যান্ডউইচ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "ensalada-criolla-uruguaya",
@@ -14241,7 +14678,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash Tomato, Onion, Capsicum and Vinegar and cut into even pieces.",
+   "Wash Tomato, Onion and Capsicum and cut into even pieces.",
    "Put Tomato, Capsicum and Vinegar in a large bowl.",
    "Drizzle over Olive Oil and Vinegar and toss gently.",
    "Sprinkle over Black Pepper and toss once more.",
@@ -14250,7 +14687,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "টমেটো, পেঁয়াজ, ক্যাপসিকাম ও ভিনেগার ধুয়ে সমান টুকরো করে কাটুন।",
+   "টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে টমেটো, ক্যাপসিকাম ও ভিনেগার রাখুন।",
    "উপরে জলপাই তেল ও ভিনেগার ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে গোলমরিচ ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -14261,7 +14698,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 292.0,
    "protein": 4.6,
@@ -14304,7 +14741,10 @@
   "description": "Crisp tomato, onion and pepper salad dressed with oil and vinegar, the fresh side dish of the Uruguayan asado table.",
   "description_bn": "তেল ও ভিনেগারে সাজানো টমেটো, পেঁয়াজ ও ক্যাপসিকামের মুচমুচে সালাদ, উরুগুয়ের আসাদোর টেবিলের সতেজ সঙ্গী।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "massini-uruguay",
@@ -14344,16 +14784,16 @@
    "দুধ"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Egg, Sugar, Lemon and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Cream, Butter and Milk in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Egg, Sugar, Lemon, Baking Powder, Cream and Milk and stir to mix everything together.",
+   "Add Refined Flour, Egg, Sugar, Lemon, Baking Powder, Cream and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean, Almond and Milk near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, ডিম, চিনি, লেবু ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম, মাখন ও দুধ গরম করুন।",
    "ময়দা, ডিম, চিনি, লেবু, বেকিং পাউডার, ক্রিম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14364,7 +14804,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1465.5,
    "protein": 45.2,
@@ -14408,7 +14848,10 @@
   "description": "Layered sponge cake filled with lemon cream and whipped cream, a classic of Montevideo confectioneries.",
   "description_bn": "লেবুর ক্রিম ও হুইপড ক্রিম ভরা স্তরে স্তরে সাজানো স্পঞ্জ কেক, মন্তেভিদেওর মিষ্টির দোকানের ঐতিহ্যবাহী কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "panqueques-dulce-leche-uy",
@@ -14446,16 +14889,16 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Egg, Sugar and Dulce de Leche.",
+   "Wash and prepare Egg.",
    "Heat Milk, Butter and Cream in a pan over medium heat.",
-   "Add Moida (Refined Flour), Egg, Sugar, Dulce de Leche, Milk and Cream and cook gently, stirring often.",
+   "Add Refined Flour, Egg, Sugar, Dulce de Leche, Milk and Cream and cook gently, stirring often.",
    "Keep cooking gently until thickened and set.",
    "Stir in Vanilla Bean, Cinnamon and Cream near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "ময়দা, ডিম, চিনি ও দুলসে দে লেচে ধুয়ে প্রস্তুত করুন।",
+   "ডিম ধুয়ে প্রস্তুত করুন।",
    "কড়াইয়ে মাঝারি আঁচে দুধ, মাখন ও ক্রিম গরম করুন।",
    "ময়দা, ডিম, চিনি, দুলসে দে লেচে, দুধ ও ক্রিম দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
    "ঘন ও জমাট বাঁধা পর্যন্ত হালকা আঁচে রান্না করতে থাকুন।",
@@ -14466,7 +14909,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1326.7,
    "protein": 39.3,
@@ -14509,7 +14952,10 @@
   "description": "Thin golden pancakes rolled around dulce de leche, a sweet Uruguayan merienda favourite.",
   "description_bn": "দুলসে দে লেচে মুড়িয়ে সোনালি পাতলা প্যানকেক, উরুগুয়ের মিষ্টি বিকেলের নাশতার প্রিয় খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "garrapinada-uruguaya",
@@ -14541,10 +14987,10 @@
    "কোকো পাউডার"
   ],
   "steps_en": [
-   "Get Peanuts (China Badam), Sugar, Water and Vanilla Bean ready before you start.",
+   "Get Peanuts, Sugar, Water and Vanilla Bean ready before you start.",
    "Heat a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Peanuts (China Badam), Sugar, Water and Vanilla Bean and stir to mix everything together.",
+   "Add Peanuts, Sugar, Water and Vanilla Bean and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cocoa Powder near the end so it stays fresh.",
    "Give it one last gentle stir.",
@@ -14563,7 +15009,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 239.5,
    "protein": 8.8,
@@ -14603,7 +15049,10 @@
   "description": "Crunchy caramel coated peanuts sold warm on Uruguayan streets, sweet with vanilla and cinnamon.",
   "description_bn": "ভ্যানিলা ও দারুচিনির মিষ্টি স্বাদে ক্যারামেলে মোড়ানো মুচমুচে বাদাম, উরুগুয়ের রাস্তায় গরম গরম বিক্রি হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "bifes-a-la-criolla-uy",
@@ -14665,7 +15114,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 758.5,
    "protein": 60.5,
@@ -14709,7 +15158,10 @@
   "description": "Beef steaks simmered with onion, tomato and peppers in a criolla sauce, served with potatoes.",
   "description_bn": "পেঁয়াজ, টমেটো ও ক্যাপসিকামের ক্রিওয়া সসে সিদ্ধ গরুর স্টেক, আলুর সাথে পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "mejillones-provenzal-uy",
@@ -14747,7 +15199,7 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Mussels, Parsley and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mussels and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Mussels and Lemon and stir to mix everything together.",
@@ -14757,7 +15209,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ঝিনুক (মাসেল), পার্সলে ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ঝিনুক (মাসেল) ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ঝিনুক (মাসেল) ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14769,7 +15221,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 394.5,
    "protein": 21.8,
@@ -14812,7 +15264,10 @@
   "description": "Mussels steamed and dressed with garlic, parsley and olive oil, a classic dish of the Uruguayan coast.",
   "description_bn": "রসুন, পার্সলে ও জলপাই তেলে সাজানো ভাপানো ঝিনুক, উরুগুয়ের উপকূলের ঐতিহ্যবাহী খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "bunuelos-banana-uy",
@@ -14850,17 +15305,17 @@
    "দুলসে দে লেচে"
   ],
   "steps_en": [
-   "Wash and prepare Banana, Moida (Refined Flour), Egg, Sugar and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Banana and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Milk in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Banana, Moida (Refined Flour), Egg, Sugar, Baking Powder and Milk and stir to mix everything together.",
+   "Add Banana, Refined Flour, Egg, Sugar, Baking Powder and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Milk, Vanilla Bean and Dulce de Leche near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কলা, ময়দা, ডিম, চিনি ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কলা ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কলা, ময়দা, ডিম, চিনি, বেকিং পাউডার ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14872,7 +15327,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1140.8,
    "protein": 38.9,
@@ -14915,7 +15370,10 @@
   "description": "Sweet banana fritters dusted with cinnamon sugar, a warm Uruguayan merienda treat.",
   "description_bn": "দারুচিনি চিনিতে মোড়ানো মিষ্টি কলার বড়া, উরুগুয়ের গরম বিকেলের নাশতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "asado-vacio-uruguay",
@@ -14951,7 +15409,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Beef Sirloin, Onion, Capsicum, Tomato and Chimichurri — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Sirloin, Onion, Capsicum and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Beef Sirloin, Capsicum, Tomato and Chimichurri and stir to mix everything together.",
@@ -14961,7 +15419,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর সারলয়েন, পেঁয়াজ, ক্যাপসিকাম, টমেটো ও চিমিচুরি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর সারলয়েন, পেঁয়াজ, ক্যাপসিকাম ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "গরুর সারলয়েন, ক্যাপসিকাম, টমেটো ও চিমিচুরি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14973,7 +15431,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 561.7,
    "protein": 38.7,
@@ -15015,7 +15473,10 @@
   "description": "Flank steak grilled over wood fire, a Uruguayan asado.",
   "description_bn": "কাঠের আগুনে গ্রিল করা গরুর মাংস, উরুগুয়ের আসাদো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "pamplona-carne-uruguay",
@@ -15073,7 +15534,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 826.2,
    "protein": 72.9,
@@ -15115,7 +15576,10 @@
   "description": "Beef rolled with cheese and peppers, a Uruguayan pamplona.",
   "description_bn": "পনির ও মরিচ দিয়ে মোড়ানো গরুর মাংস, উরুগুয়ের পামপ্লোনা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "tortilla-zapallitos-uruguay",
@@ -15175,7 +15639,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 666.5,
    "protein": 36.3,
@@ -15218,7 +15682,10 @@
   "description": "Zucchini and egg omelette, a Uruguayan tortilla.",
   "description_bn": "জুকিনি ও ডিমের অমলেট, উরুগুয়ের তোর্তিয়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "bunuelos-zapallo-uruguay",
@@ -15252,17 +15719,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Pumpkin, Moida (Refined Flour), Egg, Sugar and Yeast — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Pumpkin, Moida (Refined Flour), Egg, Sugar and Yeast and stir to mix everything together.",
+   "Add Pumpkin, Refined Flour, Egg, Sugar and Yeast and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কুমড়া, ময়দা, ডিম, চিনি ও ইস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুমড়া, ময়দা, ডিম, চিনি ও ইস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15274,7 +15741,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 983.4,
    "protein": 37.2,
@@ -15315,7 +15782,10 @@
   "description": "Pumpkin fritters with sugar, a Uruguayan buñuelo.",
   "description_bn": "চিনি দিয়ে কুমড়োর ফ্রিটার, উরুগুয়ের বুনুয়েলো।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "sopa-fideos-uruguay",
@@ -15353,7 +15823,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Spaghetti, Chicken, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Spaghetti, Chicken, Tomato and Capsicum and stir to mix everything together.",
@@ -15363,7 +15833,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "স্প্যাগেটি, মুরগি, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "স্প্যাগেটি, মুরগি, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15375,7 +15845,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 861.7,
    "protein": 80.6,
@@ -15418,7 +15888,10 @@
   "description": "Chicken noodle soup, a Uruguayan sopa.",
   "description_bn": "মুরগির নুডল স্যুপ, উরুগুয়ের সোপা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "canelones-pollo-uruguay",
@@ -15456,17 +15929,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Moida (Refined Flour), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Ricotta and Mozzarella in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Chicken, Moida (Refined Flour) and Tomato and stir to mix everything together.",
+   "Add Chicken, Refined Flour and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Mozzarella, Coriander Leaves and Capsicum near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, ময়দা, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে রিকোটা ও মোজারেলা গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মুরগি, ময়দা ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15478,7 +15951,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1636.2,
    "protein": 120.3,
@@ -15521,7 +15994,10 @@
   "description": "Pasta tubes filled with chicken and ricotta, Uruguayan canelones.",
   "description_bn": "মুরগি ও রিকোটা ভরা পাস্তা, উরুগুয়ের কানেলোনেস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "pollo-mostaza-uruguay",
@@ -15559,17 +16035,17 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Mustard (Prepared), Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Chicken, Mustard (Prepared), Capsicum and Cream and stir to mix everything together.",
+   "Add Chicken, Mustard, Capsicum and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves, Lemon and Tomato near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, সরষে সস, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মুরগি, সরষে সস, ক্যাপসিকাম ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15581,7 +16057,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 626.3,
    "protein": 68.5,
@@ -15624,7 +16100,10 @@
   "description": "Chicken in mustard cream sauce, a Uruguayan dish.",
   "description_bn": "সরিষার ক্রিম সসে মুরগি, উরুগুয়ের খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "pastel-papa-uruguay",
@@ -15664,12 +16143,12 @@
    "মোজারেলা"
   ],
   "steps_en": [
-   "Wash and prepare Beef Mince (Keema), Egg, Onion, Tomato, Capsicum and Potato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince, Egg, Onion, Tomato, Capsicum and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Mozzarella in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Beef Mince (Keema), Egg, Tomato, Capsicum and Potato and stir to mix everything together.",
+   "Add Beef Mince, Egg, Tomato, Capsicum and Potato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Coriander Leaves, Olives (Zaytun) and Mozzarella near the end so they stay fresh.",
+   "Stir in Coriander Leaves, Olives and Mozzarella near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -15686,7 +16165,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1054.7,
    "protein": 70.7,
@@ -15730,7 +16209,10 @@
   "description": "Meat pie topped with mashed potato, a Uruguayan pastel.",
   "description_bn": "ম্যাশ করা আলু দিয়ে ঢাকা মাংসের পাই, উরুগুয়ের পাস্তেল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "lomo-horno-uruguay",
@@ -15768,7 +16250,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Beef Sirloin, Onion, Tomato, Capsicum, Tomato Paste and Potato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Sirloin, Onion, Tomato, Capsicum and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Beef Sirloin, Tomato, Capsicum, Tomato Paste and Potato and stir to mix everything together.",
@@ -15778,7 +16260,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর সারলয়েন, পেঁয়াজ, টমেটো, ক্যাপসিকাম, টমেটো পেস্ট ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর সারলয়েন, পেঁয়াজ, টমেটো, ক্যাপসিকাম ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "গরুর সারলয়েন, টমেটো, ক্যাপসিকাম, টমেটো পেস্ট ও আলু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15790,7 +16272,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 514.5,
    "protein": 41.8,
@@ -15833,7 +16315,10 @@
   "description": "Roast beef tenderloin with vegetables, a Uruguayan dish.",
   "description_bn": "সবজি দিয়ে ভাজা গরুর মাংস, উরুগুয়ের খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  },
  {
   "id": "torta-naranja-uruguay",
@@ -15865,10 +16350,9 @@
    "লেবু"
   ],
   "steps_en": [
-   "Measure out Moida (Refined Flour), Egg, Sugar and Lemon so everything is ready before you start.",
+   "Measure out Refined Flour, Egg, Sugar and Lemon so everything is ready before you start.",
    "Melt Butter and mix into the bowl.",
-   "Mix Moida (Refined Flour), Egg, Sugar and Lemon together in a large bowl until well combined.",
-   "Fold in Lemon.",
+   "Mix Refined Flour, Egg, Sugar and Lemon together in a large bowl until well combined.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
    "Let it cool slightly, then serve."
@@ -15877,7 +16361,6 @@
    "শুরু করার আগে ময়দা, ডিম, চিনি ও লেবু মেপে প্রস্তুত রাখুন।",
    "মাখন গলিয়ে বাটিতে মিশিয়ে নিন।",
    "বড় বাটিতে ময়দা, ডিম, চিনি ও লেবু ভালো করে মিশিয়ে নিন।",
-   "লেবু আলতো করে মিশিয়ে নিন।",
    "সবকিছু বেকিং ডিশে ঢেলে জমে ও উপরে সোনালি হওয়া পর্যন্ত বেক করুন।",
    "মাঝখানটা জমেছে কি না দেখে নামান।",
    "একটু ঠান্ডা হতে দিয়ে পরিবেশন করুন।"
@@ -15885,7 +16368,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1058.2,
    "protein": 34.8,
@@ -15919,12 +16402,13 @@
    "butter",
    "lemon"
   ],
-  "optional": [
-   "lemon"
-  ],
+  "optional": [],
   "description": "Orange sponge cake, a Uruguayan torta.",
   "description_bn": "কমলার স্পঞ্জ কেক, উরুগুয়ের তোর্তা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Uruguay"
+  ]
  }
 ]
