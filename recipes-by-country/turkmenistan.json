@@ -105,7 +105,11 @@
    "black-pepper"
   ],
   "description": "Sogan Chorba — Turkmen onion soup with potato and cream.",
-  "description_bn": "সোগান চোরবা — আলু ও ক্রিম দিয়ে তুর্কমেন পেঁয়াজের স্যুপ।"
+  "description_bn": "সোগান চোরবা — আলু ও ক্রিম দিয়ে তুর্কমেন পেঁয়াজের স্যুপ।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "balykly-unash",
@@ -215,7 +219,11 @@
    "lemon"
   ],
   "description": "Balykly Unash — Turkmen fish noodle soup with carp and vegetables.",
-  "description_bn": "বালিকলি উনাশ — কার্প মাছ ও সবজি দিয়ে তুর্কমেন নুডলস স্যুপ।"
+  "description_bn": "বালিকলি উনাশ — কার্প মাছ ও সবজি দিয়ে তুর্কমেন নুডলস স্যুপ।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "balyk-borek-turkmen",
@@ -323,7 +331,11 @@
    "lemon"
   ],
   "description": "Balyk Borek — Turkmen fish pie with carp, onion and dill.",
-  "description_bn": "বালিক বোরেক — কার্প মাছ, পেঁয়াজ ও ডিল দিয়ে তুর্কমেন মাছের পিঠা।"
+  "description_bn": "বালিক বোরেক — কার্প মাছ, পেঁয়াজ ও ডিল দিয়ে তুর্কমেন মাছের পিঠা।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chak-chak-turkmen",
@@ -427,7 +439,11 @@
    "walnuts"
   ],
   "description": "Turkmen Chak-Chak — crisp fried dough pieces glazed with honey.",
-  "description_bn": "তুর্কমেন চাক-চাক — মধুতে মাখানো মচমচে ভাজা মিষ্টি।"
+  "description_bn": "তুর্কমেন চাক-চাক — মধুতে মাখানো মচমচে ভাজা মিষ্টি।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mash-plov-turkmen",
@@ -537,7 +553,11 @@
    "capsicum"
   ],
   "description": "Mash Plov — Turkmen rice pilaf with mung beans, carrots and beef.",
-  "description_bn": "মাশ প্লোভ — মুগ ডাল, গাজর ও গরুর মাংস দিয়ে তুর্কমেন ভাত।"
+  "description_bn": "মাশ প্লোভ — মুগ ডাল, গাজর ও গরুর মাংস দিয়ে তুর্কমেন ভাত।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "suzme-turkmen",
@@ -640,7 +660,11 @@
    "cucumber"
   ],
   "description": "Suzme — Turkmen strained yogurt with fresh herbs.",
-  "description_bn": "সুজমে — তাজা ভেষজ দিয়ে তুর্কমেন ছাঁকা দই।"
+  "description_bn": "সুজমে — তাজা ভেষজ দিয়ে তুর্কমেন ছাঁকা দই।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shirchay-turkmen",
@@ -740,7 +764,11 @@
    "elach"
   ],
   "description": "Shirchay — Turkmen milk tea, creamy and lightly sweet.",
-  "description_bn": "শিরচায় — ঘন দুধের তুর্কমেন চা, হালকা মিষ্টি।"
+  "description_bn": "শিরচায় — ঘন দুধের তুর্কমেন চা, হালকা মিষ্টি।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yagly-chorek",
@@ -840,10 +868,14 @@
   ],
   "optional": [
    "sesame-seeds",
-   "nigella-seeds"
+   "kalojira"
   ],
   "description": "Yagly Chorek — rich Turkmen oily flatbread, golden from butter.",
-  "description_bn": "ইয়াগলি চোরেক — মাখনে ভাজা সোনালি তুর্কমেন তেলের রুটি।"
+  "description_bn": "ইয়াগলি চোরেক — মাখনে ভাজা সোনালি তুর্কমেন তেলের রুটি।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "komech",
@@ -943,7 +975,11 @@
    "sesame-seeds"
   ],
   "description": "Komech — Turkmen flatbread baked in hot ash.",
-  "description_bn": "কোমেচ — গরম ছাইয়ে সেঁকা তুর্কমেন রুটি।"
+  "description_bn": "কোমেচ — গরম ছাইয়ে সেঁকা তুর্কমেন রুটি।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soganlama",
@@ -1051,7 +1087,11 @@
    "lemon"
   ],
   "description": "Soganlama — Turkmen beef fried with onions, tomatoes and peppers.",
-  "description_bn": "সোগানলামা — পেঁয়াজ, টমেটো ও ক্যাপসিকাম দিয়ে ভাজা তুর্কমেন গরুর মাংস।"
+  "description_bn": "সোগানলামা — পেঁয়াজ, টমেটো ও ক্যাপসিকাম দিয়ে ভাজা তুর্কমেন গরুর মাংস।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmen-beef-potato-stew",
@@ -1126,7 +1166,7 @@
    "ঝোলের স্বাদ দেখে অল্প অল্প করে লবণ দিন৤ ঝোল বেশি ঘন হলে একটু গরম পানি দিন; বেশি পাতলা হলে ঢাকনা খুলে আরও ৫ মিনিট রান্না করুন৤",
    "স্বাদ দেখে প্রয়োজনে আরেকটু লবণ দিন৤",
    "উপরে ধনেপাতা ছড়িয়ে দিন৤",
-   "আঁচ বন্ধ করে ঢাকনা দিয়ে ৫ মিনিট রেখে দিন, তারপর ভাত বা রুটির সঙ্গে গরম গরম পরিবেশন করুন৤ Always wash your hands and the chopping board after handling raw meat, and never put cooked food back on the plate that held it raw."
+   "আঁচ বন্ধ করে ঢাকনা দিয়ে ৫ মিনিট রেখে দিন, তারপর ভাত বা রুটির সঙ্গে গরম গরম পরিবেশন করুন৤ Always ধোয়া your hands ও the chopping board after handling কাঁচা meat, ও never put রান্না করা food back on the plate that held it কাঁচা."
   ],
   "photos": [],
   "video_url": "",
@@ -1173,7 +1213,11 @@
    "celery"
   ],
   "description": "Turkmen Beef Potato Stew — Turkmen slow-cooked beef stew with potatoes, carrot and tomato.",
-  "description_bn": "তুর্কমেন গরুর মাংস ও আলুর তরকারি — আলু, গাজর ও টমেটো দিয়ে ধীরে রান্না করা তুর্কমেন গরুর মাংসের তরকারি।"
+  "description_bn": "তুর্কমেন গরুর মাংস ও আলুর তরকারি — আলু, গাজর ও টমেটো দিয়ে ধীরে রান্না করা তুর্কমেন গরুর মাংসের তরকারি।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmen-tomato-salad",
@@ -1280,7 +1324,11 @@
    "capsicum"
   ],
   "description": "Turkmen Tomato Salad — Turkmen fresh salad of ripe tomatoes, onion and cucumber.",
-  "description_bn": "তুর্কমেন টমেটোর সালাদ — পাকা টমেটো, পেঁয়াজ ও শসা দিয়ে তৈরি তুর্কমেন তাজা সালাদ।"
+  "description_bn": "তুর্কমেন টমেটোর সালাদ — পাকা টমেটো, পেঁয়াজ ও শসা দিয়ে তৈরি তুর্কমেন তাজা সালাদ।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmen-eggplant-salad",
@@ -1390,7 +1438,11 @@
    "parsley"
   ],
   "description": "Turkmen Eggplant Salad — Turkmen grilled eggplant salad with tomato, onion and garlic.",
-  "description_bn": "তুর্কমেন বেগুনের সালাদ — টমেটো, পেঁয়াজ ও রসুন দিয়ে তৈরি তুর্কমেন ঝলসানো বেগুনের সালাদ।"
+  "description_bn": "তুর্কমেন বেগুনের সালাদ — টমেটো, পেঁয়াজ ও রসুন দিয়ে তৈরি তুর্কমেন ঝলসানো বেগুনের সালাদ।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmen-green-bean-stew",
@@ -1512,7 +1564,11 @@
    "capsicum"
   ],
   "description": "Turkmen Green Bean Stew — Turkmen green beans simmered with tomato, onion and ginger.",
-  "description_bn": "তুর্কমেন সবুজ শিমের তরকারি — টমেটো, পেঁয়াজ ও আদা দিয়ে রান্না করা তুর্কমেন সবুজ শিমের তরকারি।"
+  "description_bn": "তুর্কমেন সবুজ শিমের তরকারি — টমেটো, পেঁয়াজ ও আদা দিয়ে রান্না করা তুর্কমেন সবুজ শিমের তরকারি।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmen-walnut-cake",
@@ -1626,7 +1682,11 @@
    "cocoa-powder"
   ],
   "description": "Turkmen Walnut Cake — Turkmen rich baked cake studded with walnuts.",
-  "description_bn": "তুর্কমেন আখরোটের কেক — আখরোট দিয়ে তৈরি তুর্কমেন সমৃদ্ধ কেক।"
+  "description_bn": "তুর্কমেন আখরোটের কেক — আখরোট দিয়ে তৈরি তুর্কমেন সমৃদ্ধ কেক।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmen-beet-salad",
@@ -1736,7 +1796,11 @@
    "parsley"
   ],
   "description": "Turkmen Beet Salad — Turkmen earthy beetroot salad with walnuts and a vinegar dressing.",
-  "description_bn": "তুর্কমেন বিটের সালাদ — আখরোট ও ভিনেগার ড্রেসিং দিয়ে তৈরি তুর্কমেন বিটের সালাদ।"
+  "description_bn": "তুর্কমেন বিটের সালাদ — আখরোট ও ভিনেগার ড্রেসিং দিয়ে তৈরি তুর্কমেন বিটের সালাদ।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmen-chickpea-stew",
@@ -1858,7 +1922,11 @@
    "capsicum"
   ],
   "description": "Turkmen Chickpea Stew — Turkmen hearty stew of chickpeas simmered with tomato, ginger and cumin.",
-  "description_bn": "তুর্কমেন ছোলার তরকারি — টমেটো, আদা ও জিরা দিয়ে রান্না করা তুর্কমেন ছোলার তরকারি।"
+  "description_bn": "তুর্কমেন ছোলার তরকারি — টমেটো, আদা ও জিরা দিয়ে রান্না করা তুর্কমেন ছোলার তরকারি।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmen-pumpkin-soup",
@@ -1976,7 +2044,11 @@
    "celery"
   ],
   "description": "Turkmen Pumpkin Soup — Turkmen creamy soup of sweet pumpkin finished with cream and butter.",
-  "description_bn": "তুর্কমেন মিষ্টি কুমড়ার স্যুপ — ক্রিম ও মাখন দিয়ে তৈরি তুর্কমেন মিষ্টি কুমড়ার ক্রিমযুক্ত স্যুপ।"
+  "description_bn": "তুর্কমেন মিষ্টি কুমড়ার স্যুপ — ক্রিম ও মাখন দিয়ে তৈরি তুর্কমেন মিষ্টি কুমড়ার ক্রিমযুক্ত স্যুপ।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmen-lentil-soup",
@@ -2094,7 +2166,11 @@
    "celery"
   ],
   "description": "Turkmen Lentil Soup — Turkmen warming soup of red lentils simmered with carrot, tomato and cumin.",
-  "description_bn": "তুর্কমেন ডালের স্যুপ — গাজর, টমেটো ও জিরা দিয়ে রান্না করা তুর্কমেন মুসুর ডালের স্যুপ।"
+  "description_bn": "তুর্কমেন ডালের স্যুপ — গাজর, টমেটো ও জিরা দিয়ে রান্না করা তুর্কমেন মুসুর ডালের স্যুপ।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmenistan-turkmen-carrot-salad",
@@ -2207,10 +2283,12 @@
    "lemon",
    "sesame-seeds"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Turkmen Carrot Salad is a Salad & Sides dish from Turkmenistan.",
+  "description_bn": "তুর্কমেন গাজরের সালাদ রেসিপি — Turkmenistan এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Turkmenistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -2325,7 +2403,11 @@
    "olive-oil"
   ],
   "description": "Turkmen grilled chicken — chicken grilled with lemon, garlic and peppers.",
-  "description_bn": "তুর্কমেন গ্রিল করা মুরগি — লেবু, রসুন ও ক্যাপসিকাম দিয়ে গ্রিল করা মুরগি।"
+  "description_bn": "তুর্কমেন গ্রিল করা মুরগি — লেবু, রসুন ও ক্যাপসিকাম দিয়ে গ্রিল করা মুরগি।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmen-vegetable-shurpa",
@@ -2443,7 +2525,11 @@
    "parsley"
   ],
   "description": "Turkmen vegetable shurpa — vegetable soup with carrot, potato, onion, tomato and peppers.",
-  "description_bn": "তুর্কমেন সবজির শুরপা — গাজর, আলু, পেঁয়াজ, টমেটো ও ক্যাপসিকাম দিয়ে সবজির স্যুপ।"
+  "description_bn": "তুর্কমেন সবজির শুরপা — গাজর, আলু, পেঁয়াজ, টমেটো ও ক্যাপসিকাম দিয়ে সবজির স্যুপ।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmen-apricot-cake",
@@ -2552,7 +2638,11 @@
    "lemon"
   ],
   "description": "Turkmen apricot cake — a soft cake made with apricot, butter and vanilla.",
-  "description_bn": "তুর্কমেন এপ্রিকটের কেক — এপ্রিকট, মাখন ও ভ্যানিলা দিয়ে তৈরি নরম কেক।"
+  "description_bn": "তুর্কমেন এপ্রিকটের কেক — এপ্রিকট, মাখন ও ভ্যানিলা দিয়ে তৈরি নরম কেক।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmen-apple-cake",
@@ -2663,7 +2753,11 @@
    "lemon"
   ],
   "description": "Turkmen apple cake — a soft cake made with apple, butter, cinnamon and vanilla.",
-  "description_bn": "তুর্কমেন আপেলের কেক — আপেল, মাখন, দারুচিনি ও ভ্যানিলা দিয়ে তৈরি নরম কেক।"
+  "description_bn": "তুর্কমেন আপেলের কেক — আপেল, মাখন, দারুচিনি ও ভ্যানিলা দিয়ে তৈরি নরম কেক।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmen-chicken-samsa",
@@ -2783,7 +2877,11 @@
    "parsley"
   ],
   "description": "Turkmen chicken samsa — baked pastry filled with chicken, onion, garlic and peppers.",
-  "description_bn": "তুর্কমেন মুরগির সামসা — মুরগি, পেঁয়াজ, রসুন ও ক্যাপসিকাম ভরা বেক করা পেস্ট্রি।"
+  "description_bn": "তুর্কমেন মুরগির সামসা — মুরগি, পেঁয়াজ, রসুন ও ক্যাপসিকাম ভরা বেক করা পেস্ট্রি।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmenistan-turkmen-pumpkin-manti",
@@ -2888,7 +2986,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "moida",
    "piyaj",
    "garlic-cloves",
@@ -2903,10 +3001,12 @@
    "capsicum",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Turkmen Pumpkin Manti is a Snacks & Street Food dish from Turkmenistan.",
+  "description_bn": "তুর্কমেনিস্তান তুর্কমেন কুমড়ার মান্তি রেসিপি — Turkmenistan এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Turkmenistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -3023,7 +3123,11 @@
    "parsley"
   ],
   "description": "Turkmen fish shurpa — fish soup with potato, carrot, onion and tomato.",
-  "description_bn": "তুর্কমেন মাছের শুরপা — আলু, গাজর, পেঁয়াজ ও টমেটো দিয়ে মাছের স্যুপ।"
+  "description_bn": "তুর্কমেন মাছের শুরপা — আলু, গাজর, পেঁয়াজ ও টমেটো দিয়ে মাছের স্যুপ।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmen-chicken-shurpa",
@@ -3141,7 +3245,11 @@
    "parsley"
   ],
   "description": "Turkmen chicken shurpa — chicken soup with potato, carrot, onion and tomato.",
-  "description_bn": "তুর্কমেন মুরগির শুরপা — আলু, গাজর, পেঁয়াজ ও টমেটো দিয়ে মুরগির স্যুপ।"
+  "description_bn": "তুর্কমেন মুরগির শুরপা — আলু, গাজর, পেঁয়াজ ও টমেটো দিয়ে মুরগির স্যুপ।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmen-beef-plov",
@@ -3263,7 +3371,11 @@
    "lemon"
   ],
   "description": "Turkmen beef plov — spiced rice cooked with beef, carrot, onion and cinnamon.",
-  "description_bn": "তুর্কমেন গরুর প্লভ — গরুর মাংস, গাজর, পেঁয়াজ ও দারুচিনি দিয়ে মসলাদার ভাত।"
+  "description_bn": "তুর্কমেন গরুর প্লভ — গরুর মাংস, গাজর, পেঁয়াজ ও দারুচিনি দিয়ে মসলাদার ভাত।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmenistan-turkmen-chicken-plov",
@@ -3391,10 +3503,12 @@
    "dhonepata",
    "lemon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Turkmen Chicken Plov is a Rice & Biryani dish from Turkmenistan.",
+  "description_bn": "তুর্কমেনিস্তান তুর্কমেন মুরগির প্লভ রেসিপি — Turkmenistan এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Turkmenistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -3491,7 +3605,11 @@
   ],
   "optional": [],
   "description": "Garpyz şerbeti — Turkmen watermelon sherbet with lemon, rose water and mint, a cooling summer drink of the oasis towns.",
-  "description_bn": "গারপিজ শেরবেতি — লেবু, গোলাপজল ও পুদিনা দিয়ে তুর্কমেন তরমুজের শরবত, মরূদ্যান শহরগুলোর ঠান্ডা করা গ্রীষ্মের পানীয়।"
+  "description_bn": "গারপিজ শেরবেতি — লেবু, গোলাপজল ও পুদিনা দিয়ে তুর্কমেন তরমুজের শরবত, মরূদ্যান শহরগুলোর ঠান্ডা করা গ্রীষ্মের পানীয়।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kadi-chorba-turkmen",
@@ -3587,7 +3705,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "piyaj",
    "tomato",
    "roshun",
@@ -3599,7 +3717,11 @@
    "dill"
   ],
   "description": "Kädi çorba — Turkmen pumpkin soup, sweet pumpkin simmered with onion, tomato and milk into a smooth golden soup.",
-  "description_bn": "ক্যাদি চোরবা — তুর্কমেন কুমড়ার স্যুপ, মিষ্টি কুমড়া পেঁয়াজ, টমেটো ও দুধ দিয়ে রান্না করে মসৃণ সোনালি স্যুপ তৈরি করা হয়।"
+  "description_bn": "ক্যাদি চোরবা — তুর্কমেন কুমড়ার স্যুপ, মিষ্টি কুমড়া পেঁয়াজ, টমেটো ও দুধ দিয়ে রান্না করে মসৃণ সোনালি স্যুপ তৈরি করা হয়।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pomidorly-yumurtga-turkmen",
@@ -3703,7 +3825,11 @@
    "chilli-powder"
   ],
   "description": "Pomidorly yumurtga — Turkmen tomato and egg, eggs folded into soft fried tomato and onion, eaten warm with fresh bread.",
-  "description_bn": "পমিদরলি ইউমুর্তগা — তুর্কমেন টমেটো-ডিম, নরম করে ভাজা টমেটো ও পেঁয়াজে ডিম মিশিয়ে রান্না করা, তাজা রুটির সঙ্গে গরম গরম খাওয়া হয়।"
+  "description_bn": "পমিদরলি ইউমুর্তগা — তুর্কমেন টমেটো-ডিম, নরম করে ভাজা টমেটো ও পেঁয়াজে ডিম মিশিয়ে রান্না করা, তাজা রুটির সঙ্গে গরম গরম খাওয়া হয়।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "suytli-ash-turkmen",
@@ -3804,7 +3930,11 @@
    "cream"
   ],
   "description": "Süýtli aş — Turkmen milk noodle soup, soft noodles simmered in milk with butter and onion, a gentle dish for children and the elderly.",
-  "description_bn": "সুইতলি আশ — তুর্কমেন দুধের নুডল স্যুপ, মাখন ও পেঁয়াজ দিয়ে দুধে নরম নুডল রান্না করা, শিশু ও বয়স্কদের জন্য মৃদু স্বাদের খাবার।"
+  "description_bn": "সুইতলি আশ — তুর্কমেন দুধের নুডল স্যুপ, মাখন ও পেঁয়াজ দিয়ে দুধে নরম নুডল রান্না করা, শিশু ও বয়স্কদের জন্য মৃদু স্বাদের খাবার।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "duzlama-turkmen",
@@ -3915,7 +4045,11 @@
    "bay-leaf"
   ],
   "description": "Duzlama — Turkmen slow stew of beef with potato, carrot, onion and tomato, cooked until the meat is tender and the broth rich.",
-  "description_bn": "দুজলামা — আলু, গাজর, পেঁয়াজ ও টমেটো দিয়ে ধীরে রান্না করা তুর্কমেন গরুর মাংসের ঝোল, মাংস নরম ও ঝোল ঘন না হওয়া পর্যন্ত রান্না করা হয়।"
+  "description_bn": "দুজলামা — আলু, গাজর, পেঁয়াজ ও টমেটো দিয়ে ধীরে রান্না করা তুর্কমেন গরুর মাংসের ঝোল, মাংস নরম ও ঝোল ঘন না হওয়া পর্যন্ত রান্না করা হয়।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kofte-turkmen",
@@ -4024,7 +4158,11 @@
    "parsley"
   ],
   "description": "Turkmen köfte — spiced beef meatballs with onion, garlic and cumin, fried golden and served with bread or rice.",
-  "description_bn": "তুর্কমেন কেফতে — পেঁয়াজ, রসুন ও জিরা দিয়ে মশলাদার গরুর মাংসের কাবাব-বড়া, সোনালি করে ভেজে রুটি বা ভাতের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "তুর্কমেন কেফতে — পেঁয়াজ, রসুন ও জিরা দিয়ে মশলাদার গরুর মাংসের কাবাব-বড়া, সোনালি করে ভেজে রুটি বা ভাতের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tamdyr-balyk-turkmen",
@@ -4083,7 +4221,7 @@
    "লেবুর রস, রসুন, গোলমরিচ, পাপরিকা ও লবণ মিশিয়ে পেস্ট করে মাছের সর্বত্র ও পেটের ভেতরে মাখিয়ে নিন৤",
    "কাটা পেঁয়াজ ও টমেটো মাছের পেটের ভেতরে ভরে দিন৤",
    "ঢেকে ফ্রিজে ৩০ মিনিট ম্যারিনেট করুন৤",
-   "ওভেন ২০০°C তাপমাত্রায় গরম করে বেকিং ট্রেতে তেল মাখিয়ে মাছ রাখুন এবং তেল ও ঘি (যদি ব্যবহার করেন) মাখিয়ে দিন৤",
+   "ওভেন ২০০°সে তাপমাত্রায় গরম করে বেকিং ট্রেতে তেল মাখিয়ে মাছ রাখুন এবং তেল ও ঘি (যদি ব্যবহার করেন) মাখিয়ে দিন৤",
    "২৫ মিনিট বেক করুন, যতক্ষণ না চামড়া সোনালি ও মুচমচে হয় ও মাংস কাঁটাচামচে সহজে খুলে আসে৤",
    "মাথার কাছের সবচেয়ে মোটা অংশ দেখুন: মাংস সাদা ও অস্বচ্ছ হওয়া উচিত, ভেতরে কাঁচা কাচের মতো অংশ থাকা উচিত নয়৤",
    "পরিবেশনের আগে মাছ ৫ মিনিট রেখে দিন, যাতে রস ভেতরে জমে যায়৤",
@@ -4133,7 +4271,11 @@
    "dill"
   ],
   "description": "Tamdyr balyk — whole fish marinated with onion, lemon and paprika and baked in the clay tandyr, a Caspian coast speciality.",
-  "description_bn": "তামদির বালিক — পেঁয়াজ, লেবু ও পাপরিকা দিয়ে ম্যারিনেট করা আস্ত মাছ মাটির তান্দিরে সেঁকা, কাস্পিয়ান উপকূলের বিশেষ খাবার।"
+  "description_bn": "তামদির বালিক — পেঁয়াজ, লেবু ও পাপরিকা দিয়ে ম্যারিনেট করা আস্ত মাছ মাটির তান্দিরে সেঁকা, কাস্পিয়ান উপকূলের বিশেষ খাবার।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "balyk-shorba-turkmen",
@@ -4247,7 +4389,11 @@
    "bay-leaf"
   ],
   "description": "Balyk shorba — Turkmen fish soup from the Caspian catch, simmered with potato, carrot, onion and dill until light and fragrant.",
-  "description_bn": "বালিক শোরবা — কাস্পিয়ান মাছ দিয়ে রান্না করা তুর্কমেন মাছের স্যুপ, আলু, গাজর, পেঁয়াজ ও ডিল দিয়ে হালকা ও সুগন্ধি করে রান্না করা হয়।"
+  "description_bn": "বালিক শোরবা — কাস্পিয়ান মাছ দিয়ে রান্না করা তুর্কমেন মাছের স্যুপ, আলু, গাজর, পেঁয়াজ ও ডিল দিয়ে হালকা ও সুগন্ধি করে রান্না করা হয়।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gatlama-turkmen",
@@ -4352,7 +4498,11 @@
    "ghee"
   ],
   "description": "Gatlama — Turkmen layered flatbread fried until golden and crisp, served warm with tea as a breakfast bread.",
-  "description_bn": "গাতলামা — সোনালি ও মুচমুচে না হওয়া পর্যন্ত ভেজে তৈরি তুর্কমেন স্তরযুক্ত রুটি, সকালের নাস্তায় গরম গরম চায়ের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "গাতলামা — সোনালি ও মুচমুচে না হওয়া পর্যন্ত ভেজে তৈরি তুর্কমেন স্তরযুক্ত রুটি, সকালের নাস্তায় গরম গরম চায়ের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "petir-chorek-turkmen",
@@ -4408,7 +4558,7 @@
    "ওপরে গলানো ঘি (যদি ব্যবহার করেন) বা আরেকটু গলানো মাখন মাখিয়ে সুইস রোলের মতো শক্ত করে গুটিয়ে নিন৤",
    "রোল গুটিয়ে সর্পিল আকার দিয়ে চেপে চ্যাপ্টা করে আবার প্রায় ১ সেন্টিমিটার পুরু গোল রুটি বেলে নিন৤",
    "ওপরে অল্প দুধ মাখিয়ে তিল ছড়িয়ে দিন৤",
-   "ওভেন ২০০°C তাপমাত্রায় গরম করে গরম ট্রেতে ১৫ মিনিট বেক করুন, যতক্ষণ না সোনালি ও ফুলে ওঠে, ভেতরে স্তরযুক্ত হয়৤",
+   "ওভেন ২০০°সে তাপমাত্রায় গরম করে গরম ট্রেতে ১৫ মিনিট বেক করুন, যতক্ষণ না সোনালি ও ফুলে ওঠে, ভেতরে স্তরযুক্ত হয়৤",
    "গরম থাকতে থাকতে আরেকটু গলানো মাখন মাখিয়ে টুকরো ছিঁড়ে চা বা স্যুপের সঙ্গে গরম গরম পরিবেশন করুন৤"
   ],
   "photos": [],
@@ -4453,7 +4603,11 @@
    "sugar"
   ],
   "description": "Petir chorek — flaky layered Turkmen flatbread brushed with butter and baked in the tandyr, torn and eaten with tea or soup.",
-  "description_bn": "পেতির চোরেক — মাখন মাখিয়ে তান্দিরে সেঁকা স্তরে স্তরে ভাঁজ করা তুর্কমেন রুটি, ছিঁড়ে চা বা স্যুপের সঙ্গে খাওয়া হয়।"
+  "description_bn": "পেতির চোরেক — মাখন মাখিয়ে তান্দিরে সেঁকা স্তরে স্তরে ভাঁজ করা তুর্কমেন রুটি, ছিঁড়ে চা বা স্যুপের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bulgur-plov-turkmen",
@@ -4565,7 +4719,11 @@
    "dhonepata"
   ],
   "description": "Bulgur plov — cracked wheat cooked with minced beef, carrot and onion like a Turkmen pilaf, hearty and fragrant.",
-  "description_bn": "বুলগুর পোলাও — কিমা করা গরুর মাংস, গাজর ও পেঁয়াজের সঙ্গে তুর্কমেন পোলাওয়ের মতো রান্না করা ভাঙা গম, হৃদয়গ্রাহী ও সুগন্ধি।"
+  "description_bn": "বুলগুর পোলাও — কিমা করা গরুর মাংস, গাজর ও পেঁয়াজের সঙ্গে তুর্কমেন পোলাওয়ের মতো রান্না করা ভাঙা গম, হৃদয়গ্রাহী ও সুগন্ধি।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmen-rice-pudding",
@@ -4670,7 +4828,11 @@
    "pistachio"
   ],
   "description": "Turkmen rice pudding — slow-cooked rice in sweetened milk with cardamom and cinnamon, served warm or chilled as dessert.",
-  "description_bn": "তুর্কমেন চালের পায়েস — এলাচ ও দারুচিনি দিয়ে মিষ্টি দুধে ধীরে রান্না করা চাল, গরম বা ঠান্ডা মিষ্টান্ন হিসেবে পরিবেশন করা হয়।"
+  "description_bn": "তুর্কমেন চালের পায়েস — এলাচ ও দারুচিনি দিয়ে মিষ্টি দুধে ধীরে রান্না করা চাল, গরম বা ঠান্ডা মিষ্টান্ন হিসেবে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kaygana-turkmen",
@@ -4775,7 +4937,11 @@
    "capsicum"
   ],
   "description": "Kaygana — a fluffy Turkmen omelette folded with fresh herbs and onion, cooked in butter and eaten warm with bread.",
-  "description_bn": "কায়গানা — তাজা ভেষজ ও পেঁয়াজ মিশিয়ে মাখনে ভাজা ফুলকো তুর্কমেন অমলেট, রুটির সঙ্গে গরম খাওয়া হয়।"
+  "description_bn": "কায়গানা — তাজা ভেষজ ও পেঁয়াজ মিশিয়ে মাখনে ভাজা ফুলকো তুর্কমেন অমলেট, রুটির সঙ্গে গরম খাওয়া হয়।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tamdyr-kebab-turkmen",
@@ -4882,7 +5048,11 @@
    "dhonepata"
   ],
   "description": "Tamdyr kebab — marinated lamb slow-roasted in a clay tandoor oven until tender and smoky, carved and served with onion.",
-  "description_bn": "তামদির কাবাব — মেরিনেট করা ভেড়ার মাংস মাটির তন্দুরে ধীরে রোস্ট করে নরম ও ধোঁয়াটে করা হয়, কেটে পেঁয়াজের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "তামদির কাবাব — মেরিনেট করা ভেড়ার মাংস মাটির তন্দুরে ধীরে রোস্ট করে নরম ও ধোঁয়াটে করা হয়, কেটে পেঁয়াজের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kompot-turkmen",
@@ -4984,7 +5154,11 @@
    "lemon"
   ],
   "description": "Turkmen kompot — a gently spiced drink of dried and fresh fruit simmered in water, served cool with meals or on its own.",
-  "description_bn": "তুর্কমেন কমপোট — শুকনো ও তাজা ফল পানিতে হালকা মশলা দিয়ে সেদ্ধ করা পানীয়, খাবারের সঙ্গে বা একা ঠান্ডা পরিবেশন করা হয়।"
+  "description_bn": "তুর্কমেন কমপোট — শুকনো ও তাজা ফল পানিতে হালকা মশলা দিয়ে সেদ্ধ করা পানীয়, খাবারের সঙ্গে বা একা ঠান্ডা পরিবেশন করা হয়।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pakhlava-turkmen",
@@ -5096,7 +5270,11 @@
    "lemon"
   ],
   "description": "Turkmen pakhlava — crisp layers of pastry filled with walnut and almond, soaked in sweet syrup and scented with cardamom.",
-  "description_bn": "তুর্কমেন পাখলাভা — আখরোট ও বাদাম ভরা মুচমুচে স্তরযুক্ত পেস্ট্রি, মিষ্টি সিরাপে ভেজানো ও এলাচের সুগন্ধে ভরপুর।"
+  "description_bn": "তুর্কমেন পাখলাভা — আখরোট ও বাদাম ভরা মুচমুচে স্তরযুক্ত পেস্ট্রি, মিষ্টি সিরাপে ভেজানো ও এলাচের সুগন্ধে ভরপুর।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "halva-turkmen",
@@ -5208,7 +5386,11 @@
    "daruchini"
   ],
   "description": "Turkmen halva — a sweet, crumbly confection of flour, sugar and ghee with almonds and pistachios, served at weddings and celebrations.",
-  "description_bn": "তুর্কমেন হালুয়া — ময়দা, চিনি ও ঘি দিয়ে তৈরি মিষ্টি, ঝুরঝুরে মিষ্টান্ন, বাদাম ও পেস্তা দিয়ে, বিয়ে ও উৎসবে পরিবেশন করা হয়।"
+  "description_bn": "তুর্কমেন হালুয়া — ময়দা, চিনি ও ঘি দিয়ে তৈরি মিষ্টি, ঝুরঝুরে মিষ্টান্ন, বাদাম ও পেস্তা দিয়ে, বিয়ে ও উৎসবে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dushbara-turkmen",
@@ -5320,7 +5502,11 @@
    "parsley"
   ],
   "description": "Dushbara — tiny Turkmen meat dumplings simmered in a clear savoury broth, sprinkled with fresh herbs and served steaming hot.",
-  "description_bn": "দুশবারা — পরিষ্কার সুস্বাদু ঝোলে সেদ্ধ করা ছোট ছোট তুর্কমেন মাংসের ডাম্পলিং, তাজা ভেষজ ছিটিয়ে ধোঁয়া ওঠা গরম পরিবেশন করা হয়।"
+  "description_bn": "দুশবারা — পরিষ্কার সুস্বাদু ঝোলে সেদ্ধ করা ছোট ছোট তুর্কমেন মাংসের ডাম্পলিং, তাজা ভেষজ ছিটিয়ে ধোঁয়া ওঠা গরম পরিবেশন করা হয়।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmen-chelpek",
@@ -5427,7 +5613,11 @@
    "butter"
   ],
   "description": "Çelpek — thin Turkmen fried flatbread, crisp at the edges and soft in the middle, eaten warm with butter or jam.",
-  "description_bn": "চেলপেক — পাতলা তুর্কমেন ভাজা ফ্ল্যাটব্রেড, কিনারায় মুচমুচে ও মাঝখানে নরম, মাখন বা জ্যামের সঙ্গে গরম খাওয়া হয়।"
+  "description_bn": "চেলপেক — পাতলা তুর্কমেন ভাজা ফ্ল্যাটব্রেড, কিনারায় মুচমুচে ও মাঝখানে নরম, মাখন বা জ্যামের সঙ্গে গরম খাওয়া হয়।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmen-borek",
@@ -5537,7 +5727,11 @@
    "dim"
   ],
   "description": "Turkmen börek — flaky layered pastry filled with spiced minced beef and onion, baked golden and served hot with tea.",
-  "description_bn": "তুর্কমেন বোরেক — মশলা দেওয়া কিমা করা গরুর মাংস ও পেঁয়াজ ভরা মুচমুচে স্তরযুক্ত পেস্ট্রি, সোনালি করে বেক করে গরম পরিবেশন করা হয়।"
+  "description_bn": "তুর্কমেন বোরেক — মশলা দেওয়া কিমা করা গরুর মাংস ও পেঁয়াজ ভরা মুচমুচে স্তরযুক্ত পেস্ট্রি, সোনালি করে বেক করে গরম পরিবেশন করা হয়।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kelem-dolmasy-turkmen",
@@ -5647,7 +5841,11 @@
    "black-pepper"
   ],
   "description": "Cabbage leaves rolled around spiced minced lamb and rice, simmered in tomato sauce.",
-  "description_bn": "মশলা দেওয়া কিমা ও ভাত মুড়িয়ে বাঁধাকপির পাতা, টমেটোর সসে সেদ্ধ।"
+  "description_bn": "মশলা দেওয়া কিমা ও ভাত মুড়িয়ে বাঁধাকপির পাতা, টমেটোর সসে সেদ্ধ।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmenistan-turkmen-ayran",
@@ -5751,10 +5949,12 @@
    "ice"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Turkmen Ayran is a Drinks dish from Turkmenistan.",
+  "description_bn": "তুর্কমেন আয়রান রেসিপি — Turkmenistan এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Turkmenistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -5868,7 +6068,11 @@
    "tomato"
   ],
   "description": "Hearty soup of sheep’s head and vegetables, a traditional Turkmen feast dish.",
-  "description_bn": "ভেড়ার মাথা ও সবজির মজবুত স্যুপ, তুর্কমেনিস্তানের ঐতিহ্যবাহী ভোজের পদ।"
+  "description_bn": "ভেড়ার মাথা ও সবজির মজবুত স্যুপ, তুর্কমেনিস্তানের ঐতিহ্যবাহী ভোজের পদ।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dolma-turkmen",
@@ -5983,7 +6187,11 @@
    "yogurt"
   ],
   "description": "Eggplants and tomatoes stuffed with spiced minced lamb and rice, simmered in tomato sauce.",
-  "description_bn": "মশলা দেওয়া কিমা ও ভাত ভরা বেগুন ও টমেটো, টমেটোর সসে সেদ্ধ।"
+  "description_bn": "মশলা দেওয়া কিমা ও ভাত ভরা বেগুন ও টমেটো, টমেটোর সসে সেদ্ধ।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shirin-plov-turkmen",
@@ -6096,7 +6304,11 @@
    "apricot"
   ],
   "description": "Sweet festive plov with carrot, raisins and saffron, served without meat at Turkmen celebrations.",
-  "description_bn": "গাজর, কিশমিশ ও জাফরান দিয়ে মিষ্টি উৎসবের প্লভ, তুর্কমেন উদযাপনে মাংস ছাড়া পরিবেশিত।"
+  "description_bn": "গাজর, কিশমিশ ও জাফরান দিয়ে মিষ্টি উৎসবের প্লভ, তুর্কমেন উদযাপনে মাংস ছাড়া পরিবেশিত।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mash-chorba-turkmen",
@@ -6212,7 +6424,11 @@
    "dhonepata"
   ],
   "description": "Hearty mung bean soup with meat, vegetables and a little rice, a Turkmen winter soup.",
-  "description_bn": "মাংস, সবজি ও সামান্য ভাত দিয়ে পুষ্টিকর মুগ ডালের স্যুপ, তুর্কমেন শীতের স্যুপ।"
+  "description_bn": "মাংস, সবজি ও সামান্য ভাত দিয়ে পুষ্টিকর মুগ ডালের স্যুপ, তুর্কমেন শীতের স্যুপ।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "balyk-plov-turkmen",
@@ -6328,7 +6544,11 @@
    "lemon"
   ],
   "description": "Caspian fish cooked into spiced rice with carrot and onion, the Turkmen fisherman's plov.",
-  "description_bn": "গাজর ও পেঁয়াজ সহ মশলাদার ভাতে কাস্পিয়ান মাছ, তুর্কমেন জেলেদের প্লভ।"
+  "description_bn": "গাজর ও পেঁয়াজ সহ মশলাদার ভাতে কাস্পিয়ান মাছ, তুর্কমেন জেলেদের প্লভ।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kavurma-turkmen",
@@ -6439,7 +6659,11 @@
    "gajor"
   ],
   "description": "Mutton fried with onion, tomato and pepper until browned, a Turkmen home-cooking staple.",
-  "description_bn": "পেঁয়াজ, টমেটো ও মরিচ দিয়ে বাদামি করে ভাজা ভেড়ার মাংস, তুর্কমেন ঘরোয়া রান্নার প্রধান পদ।"
+  "description_bn": "পেঁয়াজ, টমেটো ও মরিচ দিয়ে বাদামি করে ভাজা ভেড়ার মাংস, তুর্কমেন ঘরোয়া রান্নার প্রধান পদ।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lagman-turkmen",
@@ -6556,7 +6780,11 @@
    "celery"
   ],
   "description": "Hand-pulled noodles in a rich meat and vegetable sauce, a Turkmen noodle classic.",
-  "description_bn": "সমৃদ্ধ মাংস ও সবজির সসে হাতে টানা নুডলস, তুর্কমেন নুডলসের ক্লাসিক।"
+  "description_bn": "সমৃদ্ধ মাংস ও সবজির সসে হাতে টানা নুডলস, তুর্কমেন নুডলসের ক্লাসিক।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samsa-turkmen",
@@ -6664,7 +6892,11 @@
    "sesame-seeds"
   ],
   "description": "Crisp baked pastry parcels filled with spiced minced meat and onion, sold hot in Turkmen bazaars.",
-  "description_bn": "মশলাদার কিমা মাংস ও পেঁয়াজ ভরা মুচমুচে বেকড পেস্ট্রি, তুর্কমেন বাজারে গরম বিক্রি হয়।"
+  "description_bn": "মশলাদার কিমা মাংস ও পেঁয়াজ ভরা মুচমুচে বেকড পেস্ট্রি, তুর্কমেন বাজারে গরম বিক্রি হয়।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pishme-turkmen",
@@ -6692,16 +6924,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ময়দা - ৪০০ g",
-   "ক্যাস্টার সুগার - ১০০ g",
-   "ইস্ট - ২ চা চামচ (7 g)",
-   "দুধ - ২৫০ ml",
-   "মাখন - ৩০ g",
+   "ময়দা - ৪০০ গ্রাম",
+   "ক্যাস্টার সুগার - ১০০ গ্রাম",
+   "ইস্ট - ২ চা চামচ (7 গ্রাম)",
+   "দুধ - ২৫০ মিলি",
+   "মাখন - ৩০ গ্রাম",
    "সূর্যমুখী তেল - ৩ টেবিল চামচ",
-   "তিল - ১ টেবিল চামচ (10 g) (ঐচ্ছিক)",
+   "তিল - ১ টেবিল চামচ (10 গ্রাম) (ঐচ্ছিক)",
    "ভ্যানিলা বিন - ১ চা চামচ ভ্যানিলা এসেন্স (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Put 400 g refined flour, 100 g caster sugar, 2 teaspoons yeast and 1 teaspoon salt in a large bowl and mix well.",
@@ -6774,7 +7006,11 @@
    "vanilla-bean"
   ],
   "description": "Soft sweet fried dough, dusted with sugar and eaten warm with green tea.",
-  "description_bn": "নরম মিষ্টি ভাজা ময়দা, চিনি ছিটিয়ে গ্রিন টি দিয়ে গরম গরম খাওয়া হয়।"
+  "description_bn": "নরম মিষ্টি ভাজা ময়দা, চিনি ছিটিয়ে গ্রিন টি দিয়ে গরম গরম খাওয়া হয়।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fitchi-turkmen",
@@ -6802,16 +7038,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ময়দা - ৪০০ g",
-   "বয়স্ক ভেড়ার মাংস - ৫০০ g",
-   "পেঁয়াজ - ২০০ g (২টি মাঝারি পেঁয়াজ)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "মাখন - ৩০ g",
-   "ইস্ট - ২ চা চামচ (7 g)",
-   "টমেটো - ২০০ g (২টি মাঝারি টমেটো) (ঐচ্ছিক)",
-   "ক্যাপসিকাম - ৪০০ g (ঐচ্ছিক)",
+   "ময়দা - ৪০০ গ্রাম",
+   "বয়স্ক ভেড়ার মাংস - ৫০০ গ্রাম",
+   "পেঁয়াজ - ২০০ গ্রাম (২টি মাঝারি পেঁয়াজ)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "মাখন - ৩০ গ্রাম",
+   "ইস্ট - ২ চা চামচ (7 গ্রাম)",
+   "টমেটো - ২০০ গ্রাম (২টি মাঝারি টমেটো) (ঐচ্ছিক)",
+   "ক্যাপসিকাম - ৪০০ গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Put 400 g refined flour, 2 teaspoons yeast and 1 teaspoon salt in a large bowl. Add about 200 ml lukewarm water a little at a time and mix into a soft dough.",
@@ -6886,7 +7122,11 @@
    "capsicum"
   ],
   "description": "Round mutton pie baked golden, a smaller everyday cousin of the festive ishlekli.",
-  "description_bn": "সোনালি করে বেকড গোল খাসির মাংসের পাই, উৎসবের ইশলেকলির ছোট সংস্করণ।"
+  "description_bn": "সোনালি করে বেকড গোল খাসির মাংসের পাই, উৎসবের ইশলেকলির ছোট সংস্করণ।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "unash",
@@ -6916,18 +7156,18 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ডিমের নুডলস - ২০০ g",
-   "কালো ডাল - ৪০০ g (সেদ্ধ করা)",
-   "পেঁয়াজ - ২০০ g (২টি মাঝারি পেঁয়াজ)",
-   "টমেটো - ২০০ g (২টি মাঝারি টমেটো)",
-   "রসুন - ৪ কোয়া (15 g)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "মুগ ডাল - ১৫০ g",
-   "বয়স্ক ভেড়ার মাংস - ৫০০ g (ঐচ্ছিক)",
-   "ডিল - ৩০ g (১ ছোট আঁটি) (ঐচ্ছিক)",
+   "ডিমের নুডলস - ২০০ গ্রাম",
+   "কালো ডাল - ৪০০ গ্রাম (সেদ্ধ করা)",
+   "পেঁয়াজ - ২০০ গ্রাম (২টি মাঝারি পেঁয়াজ)",
+   "টমেটো - ২০০ গ্রাম (২টি মাঝারি টমেটো)",
+   "রসুন - ৪ কোয়া (15 গ্রাম)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "মুগ ডাল - ১৫০ গ্রাম",
+   "বয়স্ক ভেড়ার মাংস - ৫০০ গ্রাম (ঐচ্ছিক)",
+   "ডিল - ৩০ গ্রাম (১ ছোট আঁটি) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Soak 150 g mung beans in cold water for 2 hours, or overnight if you have time, then drain. Soaking shortens the cooking time and makes the beans easier to digest.",
@@ -7001,7 +7241,11 @@
    "dill"
   ],
   "description": "Hearty bean soup with noodles, a warming everyday bowl from Turkmen home cooking.",
-  "description_bn": "নুডলস দিয়ে রান্না করা সুস্বাদু ডালের স্যুপ, তুর্কমেন ঘরোয়া রান্নার প্রতিদিনের খাবার।"
+  "description_bn": "নুডলস দিয়ে রান্না করা সুস্বাদু ডালের স্যুপ, তুর্কমেন ঘরোয়া রান্নার প্রতিদিনের খাবার।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "manti-turkmen",
@@ -7028,14 +7272,14 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "ময়দা - ৪০০ g",
-   "গরুর কিমা - ৫০০ g",
-   "পেঁয়াজ - ২০০ g (২টি মাঝারি পেঁয়াজ)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "মাখন - ৩০ g",
-   "পানি - ৫০০ ml (প্রয়োজনমতো)",
-   "কুমড়া - ৪০০ g (ঐচ্ছিক)",
-   "টক ক্রিম - ১০০ g (ঐচ্ছিক)",
+   "ময়দা - ৪০০ গ্রাম",
+   "গরুর কিমা - ৫০০ গ্রাম",
+   "পেঁয়াজ - ২০০ গ্রাম (২টি মাঝারি পেঁয়াজ)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "মাখন - ৩০ গ্রাম",
+   "পানি - ৫০০ মিলি (প্রয়োজনমতো)",
+   "কুমড়া - ৪০০ গ্রাম (ঐচ্ছিক)",
+   "টক ক্রিম - ১০০ গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
   "steps_en": [
@@ -7109,7 +7353,11 @@
    "sour-cream"
   ],
   "description": "Large steamed dumplings of spiced ground meat and onion, a shared Silk Road favourite.",
-  "description_bn": "মশলাদার কিমা ও পেঁয়াজ ভরা বড় ভাপা ডাম্পলিং, সিল্ক রোডের প্রিয় খাবার।"
+  "description_bn": "মশলাদার কিমা ও পেঁয়াজ ভরা বড় ভাপা ডাম্পলিং, সিল্ক রোডের প্রিয় খাবার।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gok-chorek",
@@ -7212,7 +7460,11 @@
    "chives"
   ],
   "description": "A Turkmen flatbread filled with spinach and herbs, baked in the tandoor.",
-  "description_bn": "তুর্কমেন ফ্ল্যাটব্রেড, পালং শাক ও ভেষজ ভরা, তন্দুরে সেঁকা।"
+  "description_bn": "তুর্কমেন ফ্ল্যাটব্রেড, পালং শাক ও ভেষজ ভরা, তন্দুরে সেঁকা।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmen-kebab",
@@ -7320,7 +7572,11 @@
    "capsicum"
   ],
   "description": "Turkmen lamb kebabs, marinated in onion and lemon and grilled over coals.",
-  "description_bn": "তুর্কমেন মাটনের কাবাব, পেঁয়াজ ও লেবুতে মাখানো, কয়লায় গ্রিল করা।"
+  "description_bn": "তুর্কমেন মাটনের কাবাব, পেঁয়াজ ও লেবুতে মাখানো, কয়লায় গ্রিল করা।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tamdyr-chorek",
@@ -7425,7 +7681,11 @@
    "butter"
   ],
   "description": "Turkmen tandoor bread, round and golden with a sesame crust.",
-  "description_bn": "তুর্কমেন তন্দুরি রুটি, গোল ও সোনালি, তিলের খোলসসহ।"
+  "description_bn": "তুর্কমেন তন্দুরি রুটি, গোল ও সোনালি, তিলের খোলসসহ।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yarma",
@@ -7530,7 +7790,11 @@
    "gajor"
   ],
   "description": "A Turkmen porridge of cracked wheat and mutton, enriched with butter.",
-  "description_bn": "তুর্কমেন পোরিজ: ভাঙা গম ও মাটন, মাখনে সমৃদ্ধ।"
+  "description_bn": "তুর্কমেন পোরিজ: ভাঙা গম ও মাটন, মাখনে সমৃদ্ধ।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chekderme",
@@ -7640,7 +7904,11 @@
    "capsicum"
   ],
   "description": "Turkmen lamb cooked with tomato and onion until tender and saucy.",
-  "description_bn": "তুর্কমেন মাটন টমেটো ও পেঁয়াজসহ নরম ও সসযুক্ত হওয়া পর্যন্ত রান্না।"
+  "description_bn": "তুর্কমেন মাটন টমেটো ও পেঁয়াজসহ নরম ও সসযুক্ত হওয়া পর্যন্ত রান্না।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gutap",
@@ -7667,15 +7935,15 @@
    "Water - 150 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ময়দা - 250 g",
-   "গরুর কিমা - 500 g",
-   "কুমড়া - 300 g",
-   "পেঁয়াজ - 2টি মাঝারি (200 g)",
-   "গোলমরিচ - 1/2 চা চামচ (2 g)",
-   "পিংক সল্ট - 1 চা চামচ (5 g)",
-   "চাইভস - 2 টেবিল চামচ, কুচানো (10 g) (ঐচ্ছিক)",
-   "রান্নার তেল - 2 tablespoons",
-   "পানি - 150 ml (প্রয়োজনমতো)"
+   "ময়দা - 250 গ্রাম",
+   "গরুর কিমা - 500 গ্রাম",
+   "কুমড়া - 300 গ্রাম",
+   "পেঁয়াজ - 2টি মাঝারি (200 গ্রাম)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "পিংক সল্ট - 1 চা চামচ (5 গ্রাম)",
+   "চাইভস - 2 টেবিল চামচ, কুচানো (10 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - 2 টেবিল চামচ",
+   "পানি - 150 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash your hands and lay out all the ingredients. If the bread is stuffed, finely chop the onion and mix it with the Beef Mince (Keema) and the black pepper for the filling, and set it aside.",
@@ -7745,7 +8013,11 @@
    "chives"
   ],
   "description": "A thin Turkmen flatbread stuffed with meat or pumpkin, folded and griddled.",
-  "description_bn": "পাতলা তুর্কমেন ফ্ল্যাটব্রেড, মাংস বা কুমড়ো ভরা, ভাঁজ করে তাওয়ায় সেঁকা।"
+  "description_bn": "পাতলা তুর্কমেন ফ্ল্যাটব্রেড, মাংস বা কুমড়ো ভরা, ভাঁজ করে তাওয়ায় সেঁকা।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shurpa-turkmen",
@@ -7774,17 +8046,17 @@
    "Water - 1 litre (as needed)"
   ],
   "ingredients_bn": [
-   "ভেড়ার মাংস - 500 g",
-   "আলু - 400 g",
-   "গাজর - 200 g",
-   "পেঁয়াজ - 2টি মাঝারি (200 g)",
-   "টমেটো - 2টি মাঝারি (200 g)",
-   "গরুর স্টক - 500 ml",
-   "গোলমরিচ - 1/2 চা চামচ (2 g)",
-   "চাইভস - 2 টেবিল চামচ, কুচানো (10 g) (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons",
+   "ভেড়ার মাংস - 500 গ্রাম",
+   "আলু - 400 গ্রাম",
+   "গাজর - 200 গ্রাম",
+   "পেঁয়াজ - 2টি মাঝারি (200 গ্রাম)",
+   "টমেটো - 2টি মাঝারি (200 গ্রাম)",
+   "গরুর স্টক - 500 মিলি",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "চাইভস - 2 টেবিল চামচ, কুচানো (10 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ",
    "লবণ - 1 চা চামচ (স্বাদমতো)",
-   "পানি - 1 litre (প্রয়োজনমতো)"
+   "পানি - 1 লিটার (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash your hands and lay out all the ingredients. Rinse the Mutton under cold water, pat it dry, and cut it into even pieces so it cooks at the same speed. Wash your hands again after touching raw meat or fish.",
@@ -7855,7 +8127,11 @@
    "chives"
   ],
   "description": "A Turkmen soup of mutton, potato, carrot and tomato in a clear broth.",
-  "description_bn": "তুর্কমেন স্যুপ: মাটন, আলু, গাজর ও টমেটো পরিষ্কার ঝোলে।"
+  "description_bn": "তুর্কমেন স্যুপ: মাটন, আলু, গাজর ও টমেটো পরিষ্কার ঝোলে।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ishlekli",
@@ -7966,7 +8242,11 @@
    "lemon"
   ],
   "description": "Turkmen meat pie of thin dough wrapped around spiced mutton and onion.",
-  "description_bn": "পাতলা খামিরে মশলাদার খাসির মাংস ও পেঁয়াজ মুড়ে তৈরি তুর্কমেন মাংসের পাই।"
+  "description_bn": "পাতলা খামিরে মশলাদার খাসির মাংস ও পেঁয়াজ মুড়ে তৈরি তুর্কমেন মাংসের পাই।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dogroma",
@@ -8079,7 +8359,11 @@
    "lemon"
   ],
   "description": "Shredded flatbread soaked in a hot mutton broth with onion and tomato.",
-  "description_bn": "ছেঁড়া রুটি গরম খাসির ঝোলে ভিজিয়ে, পেঁয়াজ ও টমেটো দিয়ে।"
+  "description_bn": "ছেঁড়া রুটি গরম খাসির ঝোলে ভিজিয়ে, পেঁয়াজ ও টমেটো দিয়ে।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-shashlik",
@@ -8191,7 +8475,11 @@
    "kacha-morich"
   ],
   "description": "Char-grilled chicken skewers marinated in onion and lemon — Central Asia's barbecue.",
-  "description_bn": "পেঁয়াজ ও লেবুতে মেরিনেট করা গ্রিল মুরগির শিক — মধ্য এশিয়ার বারবিকিউ।"
+  "description_bn": "পেঁয়াজ ও লেবুতে মেরিনেট করা গ্রিল মুরগির শিক — মধ্য এশিয়ার বারবিকিউ।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmenistan-turkmen-plov",
@@ -8308,10 +8596,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Turkmen Plov is a Rice & Biryani dish from Turkmenistan.",
+  "description_bn": "তুর্কমেন প্লোভ রেসিপি — Turkmenistan এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Turkmenistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8417,10 +8707,12 @@
    "pani"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Turkmen Honey Halva is a Desserts & Sweets dish from Turkmenistan.",
+  "description_bn": "তুর্কমেন হানি হালভা রেসিপি — Turkmenistan এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Turkmenistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8526,7 +8818,11 @@
    "cucumber"
   ],
   "description": "Chilled salted yogurt drink with mint, served to cool rich Turkmen meals.",
-  "description_bn": "পুদিনা দেওয়া ঠান্ডা লবণাক্ত দইয়ের পানীয়, তুর্কমেনিস্তানের ভারী খাবারের সঙ্গে ঠান্ডা করতে পরিবেশন করা হয়।"
+  "description_bn": "পুদিনা দেওয়া ঠান্ডা লবণাক্ত দইয়ের পানীয়, তুর্কমেনিস্তানের ভারী খাবারের সঙ্গে ঠান্ডা করতে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmen-flatbread",
@@ -8637,10 +8933,12 @@
   "optional": [
    "kalojira"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Turkmen Flatbread is a Bread & Roti dish from Turkmenistan.",
+  "description_bn": "তুর্কমেন ফ্ল্যাটব্রেড রেসিপি — Turkmenistan এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Turkmenistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8744,12 +9042,14 @@
    "modhu"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Turkmen Green Tea is a Drinks dish from Turkmenistan.",
+  "description_bn": "তুর্কমেন গ্রিন টি রেসিপি — Turkmenistan এর একটি Drinks খাবার।",
   "unmatched_ingredients": [
    "4 small bowls"
   ],
-  "cuisines": [],
+  "cuisines": [
+   "Turkmenistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8873,10 +9173,12 @@
    "parsley",
    "tomato"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Turkmenistan Plov is a Rice & Biryani dish from Turkmenistan.",
+  "description_bn": "তুর্কমেনিস্তান প্লভ রেসিপি — Turkmenistan এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Turkmenistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8996,7 +9298,11 @@
    "parsley"
   ],
   "description": "Turkmen pumpkin manti — steamed dumplings filled with pumpkin, onion and garlic.",
-  "description_bn": "তুর্কমেন কুমড়ার মান্তি — কুমড়া, পেঁয়াজ ও রসুন ভরা ভাপানো ডাম্পলিং।"
+  "description_bn": "তুর্কমেন কুমড়ার মান্তি — কুমড়া, পেঁয়াজ ও রসুন ভরা ভাপানো ডাম্পলিং।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmen-chicken-plov",
@@ -9115,7 +9421,11 @@
    "lemon"
   ],
   "description": "Turkmen chicken plov — spiced rice cooked with chicken, carrot, onion and cinnamon.",
-  "description_bn": "তুর্কমেন মুরগির প্লভ — মুরগি, গাজর, পেঁয়াজ ও দারুচিনি দিয়ে মসলাদার ভাত।"
+  "description_bn": "তুর্কমেন মুরগির প্লভ — মুরগি, গাজর, পেঁয়াজ ও দারুচিনি দিয়ে মসলাদার ভাত।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmenistan-shurpa",
@@ -9228,15 +9538,17 @@
    "dhone-gura"
   ],
   "optional": [
-   "tejpata",
+   "bay-leaf",
    "pani",
    "vegetable-oil",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Turkmen Shurpa is a Soup dish from Turkmenistan.",
+  "description_bn": "তুর্কমেন শুরপা রেসিপি — Turkmenistan এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Turkmenistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9354,10 +9666,12 @@
    "sesame-seeds",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Turkmen Samsa is a Snacks & Street Food dish from Turkmenistan.",
+  "description_bn": "তুর্কমেন সামসা রেসিপি — Turkmenistan এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Turkmenistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9437,30 +9751,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 5904,
-   "protein": 320,
-   "carbs": 436,
-   "fat": 316,
-   "fiber_g": 48.8,
-   "sugar_g": 141.9,
-   "sodium_mg": 2060,
-   "saturated_fat_g": 77.7,
-   "vitamin_a_mcg": 254.3,
-   "vitamin_c_mg": 52.2,
-   "vitamin_d_mcg": 5.5,
-   "vitamin_e_mg": 12.9,
-   "vitamin_k_mcg": 182.3,
-   "vitamin_b1_mg": 4.4,
+   "kcal": 5429.1,
+   "protein": 299.7,
+   "carbs": 484.0,
+   "fat": 254.7,
+   "fiber_g": 25.3,
+   "sugar_g": 52.3,
+   "sodium_mg": 2270,
+   "saturated_fat_g": 84.3,
+   "vitamin_a_mcg": 253.5,
+   "vitamin_c_mg": 53.6,
+   "vitamin_d_mcg": 6.6,
+   "vitamin_e_mg": 13.8,
+   "vitamin_k_mcg": 208.1,
+   "vitamin_b1_mg": 2.7,
    "vitamin_b6_mg": 6.7,
-   "vitamin_b12_mcg": 62.4,
-   "folate_mcg": 1737.1,
-   "iron_mg": 54.8,
-   "calcium_mg": 818.0,
-   "potassium_mg": 7930.4,
-   "magnesium_mg": 785.8,
-   "zinc_mg": 76.8
+   "vitamin_b12_mcg": 78.1,
+   "folate_mcg": 697.6,
+   "iron_mg": 46.9,
+   "calcium_mg": 607.8,
+   "potassium_mg": 6904.2,
+   "magnesium_mg": 582.3,
+   "zinc_mg": 86.3
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "white-rice-long-grain",
@@ -9479,10 +9793,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Turkmen Plov is a Rice & Biryani dish from Turkmenistan.",
+  "description_bn": "তুর্কমেন প্লভ রেসিপি — Turkmenistan এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Turkmenistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9568,30 +9884,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 5172,
-   "protein": 332,
-   "carbs": 308,
-   "fat": 296,
-   "fiber_g": 66.2,
-   "sugar_g": 29.2,
-   "sodium_mg": 3577,
-   "saturated_fat_g": 87.2,
-   "vitamin_a_mcg": 491.9,
-   "vitamin_c_mg": 125.5,
-   "vitamin_d_mcg": 6.8,
-   "vitamin_e_mg": 14.7,
-   "vitamin_k_mcg": 484.2,
-   "vitamin_b1_mg": 5.5,
-   "vitamin_b6_mg": 8.3,
-   "vitamin_b12_mcg": 81.5,
-   "folate_mcg": 2274.1,
-   "iron_mg": 70.1,
-   "calcium_mg": 827.7,
-   "potassium_mg": 10573.1,
-   "magnesium_mg": 973.0,
-   "zinc_mg": 96.0
+   "kcal": 4939.7,
+   "protein": 332.9,
+   "carbs": 306.3,
+   "fat": 270.6,
+   "fiber_g": 62.4,
+   "sugar_g": 27.8,
+   "sodium_mg": 3419,
+   "saturated_fat_g": 82.5,
+   "vitamin_a_mcg": 468.9,
+   "vitamin_c_mg": 119.7,
+   "vitamin_d_mcg": 6.5,
+   "vitamin_e_mg": 14.0,
+   "vitamin_k_mcg": 459.6,
+   "vitamin_b1_mg": 5.3,
+   "vitamin_b6_mg": 8.0,
+   "vitamin_b12_mcg": 78.0,
+   "folate_mcg": 2174.3,
+   "iron_mg": 66.5,
+   "calcium_mg": 777.0,
+   "potassium_mg": 10072.5,
+   "magnesium_mg": 921.7,
+   "zinc_mg": 91.8
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "lamb",
@@ -9611,10 +9927,12 @@
    "black-pepper",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Turkmen Lamb Curry is a Curry dish from Turkmenistan.",
+  "description_bn": "তুর্কমেন ল্যাম্ব কারি রেসিপি — Turkmenistan এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Turkmenistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9667,8 +9985,7 @@
    "Pressing the centre thinner than the rim. A common mistake is rolling the pieces too thin or too thick, so keep them even and about the same size for even cooking.",
    "Prick the centre all over with a fork in a decorative pattern, leaving the rim puffy. Stand back when you open a hot oven, and use oven gloves, because the steam and heat can burn your hands and face.",
    "Taste a small piece first to check the texture: it should be soft inside with a lightly crisp outside, not doughy in the middle.",
-   "Brush with beaten egg yolk, sprinkle with sesame seeds and nigella seeds, and bake at 220°C for 15 minutes until golden, then serve warm with butter. Work with clean hands on a clean surface, and keep the dough covered whenever you are not shaping it, so it does not dry out.",
-   "Use medium heat so the outside turns golden without burning while the inside cooks right through."
+   "Brush with beaten egg yolk, sprinkle with sesame seeds and nigella seeds, and bake at 220°C for 15 minutes until golden, then serve warm with butter. Work with clean hands on a clean surface, and keep the dough covered whenever you are not shaping it, so it does not dry out."
   ],
   "steps_bn": [
    "ইস্ট ও চিনি হালকা গরম পানিতে মিশিয়ে ১০ মিনিট রাখুন, যতক্ষণ না ফেনা ওঠে৤ পরিষ্কার হাতে পরিষ্কার জায়গায় কাজ করুন, আর ময়দা আকার দেওয়ার সময় ছাড়া ঢেকে রাখুন, যাতে শুকিয়ে না যায়৤",
@@ -9681,8 +9998,7 @@
    "মাঝখান কিনারার চেয়ে পাতলা রাখুন৤ একটি সাধারণ ভুল হলো টুকরোগুলো খুব পাতলা বা খুব মোটা করে বেলা, তাই সবগুলো সমান আকারে রাখুন, যাতে সমানভাবে রান্না হয়৤",
    "মাঝখানে কাঁটাচামচ দিয়ে নকশা করে সর্বত্র ছিদ্র করুন, কিনারা ফোলা রাখুন৤ গরম ওভেন খোলার সময় পিছনে দাঁড়ান আর ওভেনের গ্লাভস ব্যবহার করুন, কারণ বাষ্প ও গরমে হাত ও মুখ পুড়ে যেতে পারে৤",
    "প্রথমে একটি ছোট টুকরো খেয়ে দেখুন: ভেতরটা নরম আর বাইরেটা হালকা মুচমুচে হবে, মাঝখানটা কাঁচা ময়দার মতো হবে না৤",
-   "ফেটানো ডিমের কুসুম মাখিয়ে তিল ও কালোজিরা ছিটিয়ে ২২০ ডিগ্রি সেলসিয়াসে ১৫ মিনিট বেক করুন, যতক্ষণ না সোনালি হয়, তারপর মাখনসহ গরম গরম পরিবেশন করুন৤ পরিষ্কার হাতে পরিষ্কার জায়গায় কাজ করুন, আর ময়দা আকার দেওয়ার সময় ছাড়া ঢেকে রাখুন, যাতে শুকিয়ে না যায়৤",
-   "মাঝারি আঁচে রান্না করুন, যাতে বাইরে সোনালি হয় কিন্তু পুড়ে না যায় আর ভেতরটা ভালোভাবে রান্না হয়৤"
+   "ফেটানো ডিমের কুসুম মাখিয়ে তিল ও কালোজিরা ছিটিয়ে ২২০ ডিগ্রি সেলসিয়াসে ১৫ মিনিট বেক করুন, যতক্ষণ না সোনালি হয়, তারপর মাখনসহ গরম গরম পরিবেশন করুন৤ পরিষ্কার হাতে পরিষ্কার জায়গায় কাজ করুন, আর ময়দা আকার দেওয়ার সময় ছাড়া ঢেকে রাখুন, যাতে শুকিয়ে না যায়৤"
   ],
   "photos": [
    "/img/recipes/turkmen-chorek-bread-1.webp",
@@ -9732,10 +10048,12 @@
    "kalojira",
    "butter"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Turkmen Chorek Bread is a Bread & Roti dish from Turkmenistan.",
+  "description_bn": "তুর্কমেন চোরেক রুটি রেসিপি — Turkmenistan এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Turkmenistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9849,7 +10167,11 @@
    "sesame-seeds"
   ],
   "description": "Turkmen Carrot Salad — Turkmen spicy carrot salad with onion, garlic and a sharp vinegar dressing.",
-  "description_bn": "তুর্কমেন গাজরের সালাদ — পেঁয়াজ, রসুন ও ঝাঁঝালো ভিনেগার ড্রেসিং দিয়ে তৈরি তুর্কমেন মসলাদার গাজরের সালাদ।"
+  "description_bn": "তুর্কমেন গাজরের সালাদ — পেঁয়াজ, রসুন ও ঝাঁঝালো ভিনেগার ড্রেসিং দিয়ে তৈরি তুর্কমেন মসলাদার গাজরের সালাদ।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmen-ichlekli",
@@ -9963,10 +10285,12 @@
    "warm-water",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Turkmen Ichlekli is a Meat & Chicken dish from Turkmenistan.",
+  "description_bn": "তুর্কমেন ইচলেকলি রেসিপি — Turkmenistan এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Turkmenistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10078,10 +10402,12 @@
   "optional": [
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Turkmen Achik Chuchuk is a Salad & Sides dish from Turkmenistan.",
+  "description_bn": "তুর্কমেন আচিক চুচুক রেসিপি — Turkmenistan এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Turkmenistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10200,7 +10526,11 @@
    "capsicum"
   ],
   "description": "Lamb marinated in yogurt and onion, then grilled on skewers.",
-  "description_bn": "দই ও পেঁয়াজে মাখানো ভেড়ার মাংস শিকে গেঁথে গ্রিল করা।"
+  "description_bn": "দই ও পেঁয়াজে মাখানো ভেড়ার মাংস শিকে গেঁথে গ্রিল করা।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmen-dograma",
@@ -10311,10 +10641,12 @@
   "optional": [
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Turkmen Dograma is a Soup dish from Turkmenistan.",
+  "description_bn": "তুর্কমেন দোগরামা রেসিপি — Turkmenistan এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Turkmenistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10430,10 +10762,12 @@
    "dill",
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Turkmen Shurpa is a Soup dish from Turkmenistan.",
+  "description_bn": "তুর্কমেন শুরপা রেসিপি — Turkmenistan এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Turkmenistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10513,30 +10847,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 4664,
-   "protein": 400,
-   "carbs": 256,
-   "fat": 212,
-   "fiber_g": 67.6,
-   "sugar_g": 22.5,
-   "sodium_mg": 3382,
-   "saturated_fat_g": 81.3,
-   "vitamin_a_mcg": 379.0,
-   "vitamin_c_mg": 86.3,
+   "kcal": 4652.2,
+   "protein": 375.6,
+   "carbs": 342.0,
+   "fat": 197.8,
+   "fiber_g": 55.7,
+   "sugar_g": 22.7,
+   "sodium_mg": 3322,
+   "saturated_fat_g": 74.9,
+   "vitamin_a_mcg": 376.8,
+   "vitamin_c_mg": 88.3,
    "vitamin_d_mcg": 6.4,
-   "vitamin_e_mg": 10.6,
-   "vitamin_k_mcg": 397.3,
-   "vitamin_b1_mg": 3.1,
-   "vitamin_b6_mg": 7.2,
-   "vitamin_b12_mcg": 77.0,
-   "folate_mcg": 382.7,
-   "iron_mg": 61.9,
-   "calcium_mg": 933.8,
-   "potassium_mg": 8198.0,
-   "magnesium_mg": 958.0,
-   "zinc_mg": 86.6
+   "vitamin_e_mg": 9.7,
+   "vitamin_k_mcg": 370.0,
+   "vitamin_b1_mg": 3.0,
+   "vitamin_b6_mg": 7.0,
+   "vitamin_b12_mcg": 76.5,
+   "folate_mcg": 365.5,
+   "iron_mg": 54.3,
+   "calcium_mg": 743.3,
+   "potassium_mg": 7675.0,
+   "magnesium_mg": 834.9,
+   "zinc_mg": 85.2
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "wheat-noodles",
@@ -10553,10 +10887,12 @@
    "goru-stock",
    "dill"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Turkmen Lagman is a Noodles & Pasta dish from Turkmenistan.",
+  "description_bn": "তুর্কমেন লাগমান রেসিপি — Turkmenistan এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Turkmenistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10634,30 +10970,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 4148,
-   "protein": 180,
-   "carbs": 416,
-   "fat": 192,
-   "fiber_g": 48.3,
-   "sugar_g": 215.9,
-   "sodium_mg": 1529,
-   "saturated_fat_g": 33.8,
-   "vitamin_a_mcg": 375.2,
-   "vitamin_c_mg": 88.8,
-   "vitamin_d_mcg": 2.0,
-   "vitamin_e_mg": 5.9,
-   "vitamin_k_mcg": 282.4,
-   "vitamin_b1_mg": 3.4,
-   "vitamin_b6_mg": 3.7,
-   "vitamin_b12_mcg": 18.6,
-   "folate_mcg": 1498.0,
-   "iron_mg": 34.0,
-   "calcium_mg": 831.0,
-   "potassium_mg": 5592.1,
-   "magnesium_mg": 601.5,
-   "zinc_mg": 31.6
+   "kcal": 3492.8,
+   "protein": 182.9,
+   "carbs": 462.0,
+   "fat": 94.4,
+   "fiber_g": 32.3,
+   "sugar_g": 41.6,
+   "sodium_mg": 1694,
+   "saturated_fat_g": 31.4,
+   "vitamin_a_mcg": 311.9,
+   "vitamin_c_mg": 89.3,
+   "vitamin_d_mcg": 2.6,
+   "vitamin_e_mg": 5.0,
+   "vitamin_k_mcg": 282.7,
+   "vitamin_b1_mg": 2.3,
+   "vitamin_b6_mg": 3.9,
+   "vitamin_b12_mcg": 30.1,
+   "folate_mcg": 860.0,
+   "iron_mg": 28.6,
+   "calcium_mg": 487.6,
+   "potassium_mg": 4842.2,
+   "magnesium_mg": 466.6,
+   "zinc_mg": 39.6
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "atap",
@@ -10673,7 +11009,11 @@
    "dhonepata"
   ],
   "description": "Turkmen pilaf with dried apricots — sweet, fragrant rice for weddings and feasts.",
-  "description_bn": "শুকনো খুবানি দিয়ে তুর্কমেন পোলাও — মিষ্টি, সুগন্ধি ভাত বিয়ে ও উৎসবের জন্য।"
+  "description_bn": "শুকনো খুবানি দিয়ে তুর্কমেন পোলাও — মিষ্টি, সুগন্ধি ভাত বিয়ে ও উৎসবের জন্য।",
+  "cuisines": [
+   "Turkmenistan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turkmen-chorek",
@@ -10790,10 +11130,12 @@
    "egg-yolk",
    "moida"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Turkmen Chorek is a Bread & Roti dish from Turkmenistan.",
+  "description_bn": "তুর্কমেন চোরেক রেসিপি — Turkmenistan এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Turkmenistan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10854,7 +11196,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 533.7,
    "protein": 41.8,
@@ -10897,7 +11239,10 @@
   "description": "Turkmen fried meat and potato stew with onion and carrot.",
   "description_bn": "পেঁয়াজ ও গাজর দিয়ে ভাজা গরুর মাংস ও আলুর তুর্কমেন স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "toy-plov-turkmen",
@@ -10935,17 +11280,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Long-Grain White Rice, Lamb, Carrot, Onion, Chhola and Kishmish (Raisins) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Long-Grain White Rice, Lamb, Carrot, Onion and Chickpeas — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Long-Grain White Rice, Lamb, Carrot, Chhola and Kishmish (Raisins) and stir to mix everything together.",
+   "Add Long-Grain White Rice, Lamb, Carrot, Chickpeas and Raisins and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "লম্বা দানার সাদা চাল, ভেড়ার মাংস, গাজর, পেঁয়াজ, ছোলা ও কিশমিশ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লম্বা দানার সাদা চাল, ভেড়ার মাংস, গাজর, পেঁয়াজ ও ছোলা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "লম্বা দানার সাদা চাল, ভেড়ার মাংস, গাজর, ছোলা ও কিশমিশ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10957,7 +11302,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1925.0,
    "protein": 84.4,
@@ -11000,7 +11345,10 @@
   "description": "Festive Turkmen wedding pilaf with lamb, carrot and chickpeas.",
   "description_bn": "ভেড়ার মাংস, গাজর ও ছোলা দিয়ে তৈরি তুর্কমেন বিয়ের প্লোভ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "omac-asy-turkmen",
@@ -11038,7 +11386,7 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Wheat Noodles, Beef Sirloin, Onion, Tomato and Carrot — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Sirloin, Onion, Tomato and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
    "Add Wheat Noodles, Beef Sirloin, Tomato and Carrot and stir to mix everything together.",
@@ -11048,7 +11396,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গমের নুডলস, গরুর সারলয়েন, পেঁয়াজ, টমেটো ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর সারলয়েন, পেঁয়াজ, টমেটো ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গমের নুডলস, গরুর সারলয়েন, টমেটো ও গাজর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11060,7 +11408,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 789.2,
    "protein": 51.8,
@@ -11103,7 +11451,10 @@
   "description": "Turkmen hand-pulled noodle soup with beef and vegetables.",
   "description_bn": "গরুর মাংস ও সবজি দিয়ে তৈরি তুর্কমেন হাতে টানা নুডলসের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "yagly-unash-turkmen",
@@ -11137,7 +11488,7 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Wheat Noodles and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Coriander Leaves and Black Pepper and stir until fragrant.",
    "Add Wheat Noodles and stir to mix everything together.",
@@ -11147,7 +11498,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গমের নুডলস ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গমের নুডলস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11159,7 +11510,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 558.8,
    "protein": 16.2,
@@ -11200,7 +11551,10 @@
   "description": "Turkmen buttered noodles with onion and herbs.",
   "description_bn": "মাখন, পেঁয়াজ ও ভেষজ দিয়ে তৈরি তুর্কমেন নুডলস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "etli-borek-turkmen",
@@ -11234,17 +11588,17 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Maida (Refined Flour), Beef Mince (Keema) and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Maida (Refined Flour) and Beef Mince (Keema) and stir to mix everything together.",
+   "Add Refined Flour and Beef Mince and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves and Tomato near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, গরুর কিমা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা ও গরুর কিমা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11256,7 +11610,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 859.4,
    "protein": 40.8,
@@ -11297,7 +11651,10 @@
   "description": "Turkmen pastry filled with spiced beef mince and onion.",
   "description_bn": "মসলাদার গরুর কিমা ও পেঁয়াজ ভরা তুর্কমেন পেস্ট্রি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "ak-shorba-turkmen",
@@ -11355,7 +11712,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1446.8,
    "protein": 57.3,
@@ -11397,7 +11754,10 @@
   "description": "Turkmen milky soup with lamb, rice and butter.",
   "description_bn": "ভেড়ার মাংস, ভাত ও মাখন দিয়ে তৈরি তুর্কমেন দুধের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "beshbarmak-turkmen",
@@ -11431,7 +11791,7 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Lamb, Wheat Noodles and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lamb and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and Coriander Leaves and stir until fragrant.",
    "Add Lamb and Wheat Noodles and stir to mix everything together.",
@@ -11441,7 +11801,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভেড়ার মাংস, গমের নুডলস ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার মাংস ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভেড়ার মাংস ও গমের নুডলস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11453,7 +11813,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 960.2,
    "protein": 53.7,
@@ -11494,7 +11854,10 @@
   "description": "Turkmen boiled lamb served over flat noodles with onion.",
   "description_bn": "পেঁয়াজ দিয়ে সেদ্ধ ভেড়ার মাংস ও চ্যাপ্টা নুডলসের তুর্কমেন পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "kuurdak-turkmen",
@@ -11552,7 +11915,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 665.2,
    "protein": 70.1,
@@ -11594,7 +11957,10 @@
   "description": "Turkmen fried meat and liver with potato and onion.",
   "description_bn": "গরুর মাংস ও কলিজা, আলু ও পেঁয়াজ দিয়ে ভাজা তুর্কমেন পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "oromo-turkmen",
@@ -11630,17 +11996,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Maida (Refined Flour), Beef Mince (Keema), Onion and Carrot — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince, Onion and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Maida (Refined Flour), Beef Mince (Keema) and Carrot and stir to mix everything together.",
+   "Add Refined Flour, Beef Mince and Carrot and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tomato and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, গরুর কিমা, পেঁয়াজ ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা, পেঁয়াজ ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, গরুর কিমা ও গাজর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11652,7 +12018,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 900.4,
    "protein": 41.7,
@@ -11694,7 +12060,10 @@
   "description": "Turkmen steamed layered dough roll filled with meat and carrot.",
   "description_bn": "মাংস ও গাজর ভরা স্তরে স্তরে সাজানো ভাপে রান্না তুর্কমেন রোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "mampar-turkmen",
@@ -11732,7 +12101,7 @@
    "সেলারি"
   ],
   "steps_en": [
-   "Wash and prepare Wheat Noodles, Beef Sirloin, Capsicum, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Sirloin, Capsicum, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
    "Add Wheat Noodles, Beef Sirloin, Capsicum and Tomato and stir to mix everything together.",
@@ -11742,7 +12111,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গমের নুডলস, গরুর সারলয়েন, ক্যাপসিকাম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর সারলয়েন, ক্যাপসিকাম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গমের নুডলস, গরুর সারলয়েন, ক্যাপসিকাম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11754,7 +12123,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 762.2,
    "protein": 51.6,
@@ -11797,7 +12166,10 @@
   "description": "Turkmen noodle soup with beef, peppers and tomato.",
   "description_bn": "গরুর মাংস, ক্যাপসিকাম ও টমেটো দিয়ে তৈরি তুর্কমেন নুডলসের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "nohut-chorba",
@@ -11837,10 +12209,10 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Chhola, Onion, Tomato, Carrot and Lamb — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chickpeas, Onion, Tomato, Carrot and Lamb — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Chhola, Tomato, Carrot and Lamb and stir to mix everything together.",
+   "Add Chickpeas, Tomato, Carrot and Lamb and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley, Coriander Leaves and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -11859,7 +12231,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1171.3,
    "protein": 71.4,
@@ -11903,7 +12275,10 @@
   "description": "Turkmen chickpea soup with lamb, tomato and carrot.",
   "description_bn": "ভেড়ার মাংস, টমেটো ও গাজর দিয়ে তুর্কমেনিস্তানের ছোলার স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "yaprak-dolmasy",
@@ -11945,17 +12320,17 @@
    "দই"
   ],
   "steps_en": [
-   "Wash and prepare Long-Grain White Rice, Lamb Mince (Keema), Onion, Tomato, Parsley and Grape Leaves — cut them into even pieces so they cook at the same speed.",
-   "Heat Yogurt (Doi) in a large pot over medium heat.",
+   "Wash and prepare Long-Grain White Rice, Lamb Mince, Onion, Tomato and Grape Leaves — cut them into even pieces so they cook at the same speed.",
+   "Heat Yogurt in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Long-Grain White Rice, Lamb Mince (Keema), Tomato and Grape Leaves and stir to mix everything together.",
+   "Add Long-Grain White Rice, Lamb Mince, Tomato and Grape Leaves and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Lemon, Black Pepper and Yogurt (Doi) near the end so they stay fresh.",
+   "Stir in Lemon, Black Pepper and Yogurt near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves and Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "লম্বা দানার সাদা চাল, ভেড়ার কিমা, পেঁয়াজ, টমেটো, পার্সলে ও আঙুর পাতা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লম্বা দানার সাদা চাল, ভেড়ার কিমা, পেঁয়াজ, টমেটো ও আঙুর পাতা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দই গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "লম্বা দানার সাদা চাল, ভেড়ার কিমা, টমেটো ও আঙুর পাতা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11967,7 +12342,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1325.8,
    "protein": 54.2,
@@ -12012,7 +12387,10 @@
   "description": "Turkmen vine leaves stuffed with spiced rice and lamb.",
   "description_bn": "মসলাদার ভাত ও ভেড়ার মাংস ভরা তুর্কমেনিস্তানের আঙুর পাতার দলমা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "uzumli-plov",
@@ -12050,17 +12428,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Long-Grain White Rice, Carrot, Onion, Lamb and Kishmish (Raisins) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Long-Grain White Rice, Carrot, Onion and Lamb — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Long-Grain White Rice, Carrot, Lamb and Kishmish (Raisins) and stir to mix everything together.",
+   "Add Long-Grain White Rice, Carrot, Lamb and Raisins and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Chhola, Parsley and Lemon near the end so they stay fresh.",
+   "Stir in Chickpeas, Parsley and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "লম্বা দানার সাদা চাল, গাজর, পেঁয়াজ, ভেড়ার মাংস ও কিশমিশ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লম্বা দানার সাদা চাল, গাজর, পেঁয়াজ ও ভেড়ার মাংস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "লম্বা দানার সাদা চাল, গাজর, ভেড়ার মাংস ও কিশমিশ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12072,7 +12450,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1925.9,
    "protein": 84.4,
@@ -12115,7 +12493,10 @@
   "description": "Turkmen plov with raisins, carrot and lamb.",
   "description_bn": "কিশমিশ, গাজর ও ভেড়ার মাংস দিয়ে তুর্কমেনিস্তানের প্লভ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "turkmen-lamb-shashlik",
@@ -12177,7 +12558,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 790.6,
    "protein": 42.6,
@@ -12221,7 +12602,10 @@
   "description": "Turkmen grilled lamb skewers with onion, tomato and lemon.",
   "description_bn": "পেঁয়াজ, টমেটো ও লেবু দিয়ে তুর্কমেনিস্তানের গ্রিল করা ভেড়ার শাশলিক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "lyulya-kebab-turkmen",
@@ -12261,16 +12645,16 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Lamb Mince (Keema), Onion and Parsley — cut them into even pieces so they cook at the same speed.",
-   "Rub Lamb Mince (Keema) all over with Garlic, Coriander Leaves, Black Pepper and Paprika.",
+   "Wash and prepare Lamb Mince and Onion — cut them into even pieces so they cook at the same speed.",
+   "Rub Lamb Mince all over with Garlic, Coriander Leaves, Black Pepper and Paprika.",
    "Heat a grill pan over medium-high heat.",
-   "Grill Lamb Mince (Keema) until cooked through and lightly charred at the edges, turning once.",
+   "Grill Lamb Mince until cooked through and lightly charred at the edges, turning once.",
    "Serve with Tomato, Lemon and Capsicum on the side.",
    "Sprinkle over Parsley and Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ভেড়ার কিমা, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার কিমা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "ভেড়ার কিমা-এর গায়ে রসুন, ধনেপাতা, গোলমরিচ ও পাপরিকা ভালো করে মাখুন।",
    "গ্রিল প্যান মাঝারি-বেশি আঁচে গরম করুন।",
    "ভেড়ার কিমা গ্রিল করুন, একবার উল্টে, যতক্ষণ না ভালোভাবে রান্না হয় ও কিনারায় হালকা পোড়া দাগ পড়ে।",
@@ -12281,7 +12665,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 485.9,
    "protein": 33.0,
@@ -12325,7 +12709,10 @@
   "description": "Turkmen minced lamb kebab with onion, herbs and paprika.",
   "description_bn": "পেঁয়াজ, ভেষজ ও পাপরিকা দিয়ে তুর্কমেনিস্তানের কিমা করা ভেড়ার কাবাব।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "turkmen-pumpkin-samsa",
@@ -12363,17 +12750,17 @@
    "জিরা"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Pumpkin, Onion and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Moida (Refined Flour), Pumpkin and Sugar and stir to mix everything together.",
+   "Add Refined Flour, Pumpkin and Sugar and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Sesame Seeds, Egg and Cumin near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, কুমড়া, পেঁয়াজ ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, কুমড়া ও চিনি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12385,7 +12772,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1147.7,
    "protein": 37.8,
@@ -12428,7 +12815,10 @@
   "description": "Turkmen baked pastry filled with spiced pumpkin and onion.",
   "description_bn": "মসলাদার কুমড়া ও পেঁয়াজ ভরা তুর্কমেনিস্তানের বেক করা সামসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "turkmen-lamb-shurpa",
@@ -12490,7 +12880,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 756.3,
    "protein": 46.2,
@@ -12534,7 +12924,10 @@
   "description": "Turkmen lamb soup with potato, carrot and peppers.",
   "description_bn": "আলু, গাজর ও ক্যাপসিকাম দিয়ে তুর্কমেনিস্তানের ভেড়ার শুরপা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "pirozhki-turkmen",
@@ -12572,17 +12965,17 @@
    "দুধ"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Beef, Onion and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Onion and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Milk in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Moida (Refined Flour), Beef, Egg and Milk and stir to mix everything together.",
+   "Add Refined Flour, Beef, Egg and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Garlic, Parsley and Milk near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, গরুর মাংস, পেঁয়াজ ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, পেঁয়াজ ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও দুধ গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, গরুর মাংস, ডিম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12594,7 +12987,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1615.1,
    "protein": 91.2,
@@ -12637,7 +13030,10 @@
   "description": "Turkmen fried buns filled with spiced beef and onion.",
   "description_bn": "মসলাদার গরুর মাংস ও পেঁয়াজ ভরা তুর্কমেনিস্তানের ভাজা পিরোশকি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "kofteli-chorba",
@@ -12677,7 +13073,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Long-Grain White Rice, Onion, Tomato, Carrot and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Long-Grain White Rice, Onion, Tomato and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Beef, Long-Grain White Rice, Tomato and Carrot and stir to mix everything together.",
@@ -12687,7 +13083,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, লম্বা দানার সাদা চাল, পেঁয়াজ, টমেটো, গাজর ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, লম্বা দানার সাদা চাল, পেঁয়াজ, টমেটো ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "গরুর মাংস, লম্বা দানার সাদা চাল, টমেটো ও গাজর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12699,7 +13095,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1369.3,
    "protein": 71.0,
@@ -12743,7 +13139,10 @@
   "description": "Turkmen meatball soup with rice, tomato and carrot.",
   "description_bn": "ভাত, টমেটো ও গাজর দিয়ে তুর্কমেনিস্তানের মাংসের বলের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "mashkichiri-turkmen",
@@ -12805,7 +13204,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1417.5,
    "protein": 56.0,
@@ -12849,7 +13248,10 @@
   "description": "Turkmen rice and mung bean porridge with carrot and tomato.",
   "description_bn": "গাজর ও টমেটো দিয়ে তুর্কমেনিস্তানের ভাত ও মুগ ডালের খিচুড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "turkmen-beef-shashlik",
@@ -12909,7 +13311,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 789.7,
    "protein": 56.4,
@@ -12952,7 +13354,10 @@
   "description": "Skewered beef grilled over charcoal with onion, tomato and peppers.",
   "description_bn": "পেঁয়াজ, টমেটো ও মরিচের সঙ্গে কয়লায় গ্রিল করা শিকে গাঁথা গরুর মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "turkmen-fish-shashlik",
@@ -13012,7 +13417,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 705.7,
    "protein": 44.4,
@@ -13055,7 +13460,10 @@
   "description": "Caspian-style skewered fish grilled with lemon, onion and peppers.",
   "description_bn": "লেবু, পেঁয়াজ ও মরিচ দিয়ে গ্রিল করা কাস্পিয়ান ধাঁচের শিকে গাঁথা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "turkmen-chicken-kebab",
@@ -13095,7 +13503,7 @@
   "steps_en": [
    "Wash and prepare Chicken, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Rub Chicken and Lemon all over with Garlic and Black Pepper.",
-   "Brush the grill pan with Yogurt (Doi) and Olive Oil and heat it over medium-high heat.",
+   "Brush the grill pan with Yogurt and Olive Oil and heat it over medium-high heat.",
    "Grill Chicken and Lemon until cooked through and lightly charred at the edges, turning once.",
    "Serve with Tomato and Capsicum on the side.",
    "Squeeze over Lemon just before serving.",
@@ -13113,7 +13521,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 690.2,
    "protein": 70.2,
@@ -13156,7 +13564,10 @@
   "description": "Chicken marinated in yogurt and onion, then grilled on skewers.",
   "description_bn": "দই ও পেঁয়াজে মাখানো মুরগি শিকে গেঁথে গ্রিল করা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "turkmen-potato-shurpa",
@@ -13218,7 +13629,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 781.2,
    "protein": 60.9,
@@ -13262,7 +13673,10 @@
   "description": "Hearty meat soup with potato, carrot and tomato.",
   "description_bn": "আলু, গাজর ও টমেটো দিয়ে রান্না করা মাংসের ঘন স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "turkmen-pumpkin-shurpa",
@@ -13322,7 +13736,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 676.2,
    "protein": 44.4,
@@ -13350,7 +13764,7 @@
   "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "lamb",
    "piyaj",
    "gajor",
@@ -13365,7 +13779,10 @@
   "description": "Rich lamb soup with pumpkin, carrot and tomato.",
   "description_bn": "মিষ্টি কুমড়া, গাজর ও টমেটো দিয়ে রান্না করা ভেড়ার মাংসের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "turkmen-lentil-shurpa",
@@ -13427,7 +13844,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 712.5,
    "protein": 43.6,
@@ -13471,7 +13888,10 @@
   "description": "Warming lentil soup with carrot, tomato and cumin.",
   "description_bn": "গাজর, টমেটো ও জিরা দিয়ে রান্না করা মসুর ডালের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "turkmen-cheese-borek",
@@ -13507,17 +13927,17 @@
    "তিল"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Egg and Parsley — cut them into even pieces so they cook at the same speed.",
-   "Heat Feta Cheese, Butter and Yogurt (Doi) in a large pot over medium heat.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
+   "Heat Feta Cheese, Butter and Yogurt in a large pot over medium heat.",
    "Add Black Pepper and stir until fragrant.",
-   "Add Moida (Refined Flour) and Egg and stir to mix everything together.",
+   "Add Refined Flour and Egg and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Yogurt (Doi) and Sesame Seeds near the end so they stay fresh.",
+   "Stir in Yogurt and Sesame Seeds near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, ডিম ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ফেটা পনির, মাখন ও দই গরম করুন।",
    "গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13529,7 +13949,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1352.8,
    "protein": 52.8,
@@ -13571,7 +13991,10 @@
   "description": "Flaky pastry parcels filled with cheese and parsley.",
   "description_bn": "পনির ও পার্সলে দিয়ে ভরা মুচমুচে পেস্ট্রি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "turkmen-spinach-manti",
@@ -13607,17 +14030,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Spinach and Onion — cut them into even pieces so they cook at the same speed.",
-   "Heat Butter and Yogurt (Doi) in a large pot over medium heat.",
+   "Wash and prepare Spinach and Onion — cut them into even pieces so they cook at the same speed.",
+   "Heat Butter and Yogurt in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Moida (Refined Flour) and Spinach and stir to mix everything together.",
+   "Add Refined Flour and Spinach and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Garlic and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, পালং শাক ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পালং শাক ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও দই গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা ও পালং শাক দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13629,7 +14052,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 983.1,
    "protein": 29.4,
@@ -13671,7 +14094,10 @@
   "description": "Steamed dumplings filled with spinach and onion, served with yogurt.",
   "description_bn": "পালং শাক ও পেঁয়াজের পুর দিয়ে ভাপে রান্না করা ডাম্পলিং, দইয়ের সঙ্গে পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "turkmen-cucumber-salad",
@@ -13729,7 +14155,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 333.1,
    "protein": 6.4,
@@ -13772,7 +14198,10 @@
   "description": "Fresh cucumber and tomato salad with onion, herbs and lemon.",
   "description_bn": "শসা, টমেটো, পেঁয়াজ, ভেষজ ও লেবু দিয়ে তৈরি তাজা সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "etli-nan-turkmen",
@@ -13812,17 +14241,17 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Bread Flour, Lamb Mince (Keema), Onion and Yeast — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lamb Mince and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and Pink Salt and stir until fragrant.",
-   "Add Bread Flour, Lamb Mince (Keema) and Yeast and stir to mix everything together.",
+   "Add Bread Flour, Lamb Mince and Yeast and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Garlic, Coriander Leaves and Tomato near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ব্রেডের আটা, ভেড়ার কিমা, পেঁয়াজ ও ইস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার কিমা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও পিংক সল্ট দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ব্রেডের আটা, ভেড়ার কিমা ও ইস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13834,7 +14263,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 908.5,
    "protein": 44.8,
@@ -13878,7 +14307,10 @@
   "description": "Ground lamb and onion pressed into flatbread dough and baked in the tamdyr, a Turkmen teahouse favourite.",
   "description_bn": "তামদিরে বেক করা কিমা ও পেঁয়াজ ভরা ফ্ল্যাটব্রেড, তুর্কমেন চায়ের দোকানের প্রিয় খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "yshtykma-turkmen",
@@ -13940,7 +14372,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1345.8,
    "protein": 56.2,
@@ -13984,7 +14416,10 @@
   "description": "Whole duck stuffed with rice and onion, roasted until golden, a festive Turkmen poultry dish.",
   "description_bn": "ভাত ও পেঁয়াজ ভরা আস্ত হাঁস সোনালি করে রোস্ট করা, তুর্কমেন উৎসবের হাঁসের পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "kakmach-turkmen",
@@ -14040,7 +14475,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 567.0,
    "protein": 40.6,
@@ -14081,7 +14516,10 @@
   "description": "Strips of lamb salted and sun dried until firm, the portable preserved meat of Turkmen herders.",
   "description_bn": "লবণ মাখিয়ে রোদে শুকানো মাটনের টুকরো, তুর্কমেন রাখালদের বহনযোগ্য সংরক্ষিত মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "garyn-turkmen",
@@ -14117,10 +14555,10 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Lamb Mince (Keema), Lamb Tripe (Lamb Stomach), Long-Grain White Rice and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lamb Mince, Lamb Tripe, Long-Grain White Rice and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Lamb Mince (Keema), Lamb Tripe (Lamb Stomach) and Long-Grain White Rice and stir to mix everything together.",
+   "Add Lamb Mince, Lamb Tripe and Long-Grain White Rice and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves and Tomato near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -14139,7 +14577,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1281.2,
    "protein": 62.4,
@@ -14181,7 +14619,10 @@
   "description": "Minced lamb and rice stuffed into sheep stomach and boiled, a hearty Turkmen feast dish.",
   "description_bn": "কিমা ও ভাত ভরা ভেড়ার পাকস্থলী সেদ্ধ করা, তুর্কমেন ভোজের মজবুত পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "balykly-yanyakhly-turkmen",
@@ -14241,7 +14682,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1235.0,
    "protein": 40.7,
@@ -14284,7 +14725,10 @@
   "description": "Caspian sturgeon served with saffron rice and pomegranate juice, a festive fish dish from the Turkmen coast.",
   "description_bn": "জাফরান ভাত ও ডালিমের রসসহ কাস্পিয়ান স্টার্জন, তুর্কমেন উপকূলের উৎসবের মাছের পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "gara-chorba-turkmen",
@@ -14344,7 +14788,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 752.7,
    "protein": 45.9,
@@ -14387,7 +14831,10 @@
   "description": "Rich tomato soup with lamb, potato and carrot in a clear broth, a Turkmen first course.",
   "description_bn": "মাটন, আলু ও গাজরসহ ঘন টমেটোর স্যুপ, তুর্কমেন প্রথম পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "gurt-turkmen",
@@ -14422,9 +14869,9 @@
   ],
   "steps_en": [
    "Get Dill ready before you start.",
-   "Heat Yogurt (Doi), Milk and Cream in a large pot over medium heat.",
-   "Add Lobon Mota (Coarse Salt) and stir until fragrant.",
-   "Add Yogurt (Doi), Milk, Cream, Lobon Mota (Coarse Salt) and Dill and stir to mix everything together.",
+   "Heat Yogurt, Milk and Cream in a large pot over medium heat.",
+   "Add Coarse Salt and stir until fragrant.",
+   "Add Yogurt, Milk, Cream, Coarse Salt and Dill and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves and Parsley near the end so they stay fresh.",
    "Sprinkle over Dill just before serving.",
@@ -14443,7 +14890,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 302.2,
    "protein": 9.0,
@@ -14484,7 +14931,10 @@
   "description": "Hard salty balls of strained yogurt dried in the sun, sometimes with herbs, eaten as a snack or stirred into soup.",
   "description_bn": "রোদে শুকানো লবণাক্ত দইয়ের শক্ত বল, নাশতা হিসেবে খাওয়া হয় বা স্যুপে গুঁড়িয়ে দেওয়া হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "gainatma-turkmen",
@@ -14524,10 +14974,10 @@
    "তেজপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Split Peas (Yellow), Lamb, Onion, Carrot and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Split Peas, Lamb, Onion, Carrot and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Split Peas (Yellow), Lamb, Carrot and Tomato and stir to mix everything together.",
+   "Add Split Peas, Lamb, Carrot and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves, Potato and Bay Leaf near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -14546,7 +14996,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1249.9,
    "protein": 81.8,
@@ -14590,7 +15040,10 @@
   "description": "Hearty pea soup with lamb and vegetables, a nourishing dish from Turkmen home cooking.",
   "description_bn": "মাটন ও সবজিসহ মটরের স্যুপ, তুর্কমেন ঘরোয়া রান্নার পুষ্টিকর পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "keyikjeren-kebab-turkmen",
@@ -14628,7 +15081,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Goat Meat, Onion, Lemon, Tomato, Capsicum and Chives — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Goat Meat, Onion, Lemon, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Goat Meat, Lemon, Tomato and Capsicum and stir to mix everything together.",
@@ -14638,7 +15091,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ছাগলের মাংস, পেঁয়াজ, লেবু, টমেটো, ক্যাপসিকাম ও চাইভস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ছাগলের মাংস, পেঁয়াজ, লেবু, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ছাগলের মাংস, লেবু, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14650,7 +15103,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 413.7,
    "protein": 59.3,
@@ -14693,7 +15146,10 @@
   "description": "Kebab of young mountain goat meat marinated in onion and lemon and grilled over coals.",
   "description_bn": "তরুণ পাহাড়ি ছাগলের মাংসের কাবাব, পেঁয়াজ ও লেবুতে মাখিয়ে কয়লায় গ্রিল করা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "umpach-zashchi-turkmen",
@@ -14731,17 +15187,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Onion and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and Black Pepper and stir until fragrant.",
-   "Add Moida (Refined Flour) and Water and stir to mix everything together.",
+   "Add Refined Flour and Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Dill and Parsley near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, পেঁয়াজ ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14753,7 +15209,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 905.7,
    "protein": 23.5,
@@ -14796,7 +15252,10 @@
   "description": "Light soup of toasted flour with onion and herbs, a traditional Turkmen flour soup.",
   "description_bn": "ভাজা ময়দা, পেঁয়াজ ও ভেষজ দিয়ে রান্না করা হালকা স্যুপ, তুর্কমেন ঐতিহ্যবাহী পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "govurma-turkmen",
@@ -14854,7 +15313,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 710.7,
    "protein": 45.0,
@@ -14896,7 +15355,10 @@
   "description": "Fried lamb with onion and tomato, a Turkmen meat dish.",
   "description_bn": "পেঁয়াজ ও টমেটো দিয়ে ভাজা খাসির মাংস, তুর্কমেন খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "balyk-govurma-turkmen",
@@ -14952,7 +15414,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 357.7,
    "protein": 45.8,
@@ -14993,7 +15455,10 @@
   "description": "Fried fish with onion and tomato, a Turkmen Caspian dish.",
   "description_bn": "পেঁয়াজ ও টমেটো দিয়ে ভাজা মাছ, তুর্কমেন কাস্পিয়ান খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "tovuk-chorba-turkmen",
@@ -15053,7 +15518,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 571.0,
    "protein": 70.0,
@@ -15096,7 +15561,10 @@
   "description": "Chicken soup with vegetables, a Turkmen chorba.",
   "description_bn": "সবজি দিয়ে মুরগির স্যুপ, তুর্কমেন চোরবা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "soganly-yumurtga-turkmen",
@@ -15152,7 +15620,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 263.8,
    "protein": 17.5,
@@ -15193,7 +15661,10 @@
   "description": "Eggs scrambled with onion and tomato, a Turkmen breakfast dish.",
   "description_bn": "পেঁয়াজ ও টমেটো দিয়ে ভাজা ডিম, তুর্কমেন প্রাতঃরাশের খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "kelem-chorba-turkmen",
@@ -15251,7 +15722,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 655.0,
    "protein": 58.8,
@@ -15293,7 +15764,10 @@
   "description": "Cabbage soup with meat and tomato, a Turkmen chorba.",
   "description_bn": "মাংস ও টমেটো দিয়ে বাঁধাকপির স্যুপ, তুর্কমেন চোরবা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "kadi-plov-turkmen",
@@ -15334,7 +15808,7 @@
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Long-Grain White Rice, Pumpkin, Beef and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Coriander Leaves and Kishmish (Raisins) near the end so they stay fresh.",
+   "Stir in Coriander Leaves and Raisins near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -15351,7 +15825,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1403.0,
    "protein": 71.1,
@@ -15393,7 +15867,10 @@
   "description": "Rice pilaf with pumpkin and meat, a Turkmen plov.",
   "description_bn": "কুমড়ো ও মাংস দিয়ে ভাতের প্লভ, তুর্কমেন খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "tamdyr-tovuk-turkmen",
@@ -15453,7 +15930,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 461.7,
    "protein": 67.1,
@@ -15496,7 +15973,10 @@
   "description": "Chicken roasted in a clay tandoor oven, a Turkmen dish.",
   "description_bn": "মাটির তন্দুরে ভাজা মুরগি, তুর্কমেন খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "turkmen-beef-samsa",
@@ -15532,17 +16012,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Beef, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Moida (Refined Flour), Beef and Tomato and stir to mix everything together.",
+   "Add Refined Flour, Beef and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves, Green Chilli and Capsicum near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, গরুর মাংস, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ময়দা, গরুর মাংস ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15554,7 +16034,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1337.2,
    "protein": 77.0,
@@ -15596,7 +16076,10 @@
   "description": "Baked pastry filled with beef and onion, a Turkmen samsa.",
   "description_bn": "গরুর মাংস ও পেঁয়াজ ভরা বেক করা পেস্ট্রি, তুর্কমেন সামসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "turkmen-lamb-manti",
@@ -15632,17 +16115,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Lamb, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
-   "Heat Yogurt (Doi) in a large pot over medium heat.",
+   "Wash and prepare Lamb, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Heat Yogurt in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Moida (Refined Flour), Lamb and Tomato and stir to mix everything together.",
+   "Add Refined Flour, Lamb and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Coriander Leaves, Yogurt (Doi) and Capsicum near the end so they stay fresh.",
+   "Stir in Coriander Leaves, Yogurt and Capsicum near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, ভেড়ার মাংস, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার মাংস, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দই গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ময়দা, ভেড়ার মাংস ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15654,7 +16137,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1380.2,
    "protein": 65.9,
@@ -15696,7 +16179,10 @@
   "description": "Steamed dumplings filled with lamb and onion, a Turkmen manti.",
   "description_bn": "খাসির মাংস ও পেঁয়াজ ভরা ভাপানো ডাম্পলিং, তুর্কমেন মান্তি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  },
  {
   "id": "turkmen-spinach-borek",
@@ -15732,17 +16218,17 @@
    "তিল"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Spinach and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Spinach and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Feta Cheese in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Moida (Refined Flour) and Spinach and stir to mix everything together.",
+   "Add Refined Flour and Spinach and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves, Egg and Sesame Seeds near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, পালং শাক ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পালং শাক ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ফেটা পনির গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ময়দা ও পালং শাক দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15754,7 +16240,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1255.9,
    "protein": 53.5,
@@ -15796,6 +16282,9 @@
   "description": "Baked pastry filled with spinach and cheese, a Turkmen börek.",
   "description_bn": "পালং শাক ও পনির ভরা বেক করা পেস্ট্রি, তুর্কমেন বোরেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Turkmenistan"
+  ]
  }
 ]
