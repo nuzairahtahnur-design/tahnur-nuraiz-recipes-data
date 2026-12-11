@@ -107,7 +107,11 @@
    "icing-sugar"
   ],
   "description": "Armenian Honey Cake — spiced walnut cake sweetened with honey.",
-  "description_bn": "আর্মেনিয়ান মধুর কেক — মধু দিয়ে মিষ্টি করা মসলাদার আখরোটের কেক।"
+  "description_bn": "আর্মেনিয়ান মধুর কেক — মধু দিয়ে মিষ্টি করা মসলাদার আখরোটের কেক।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "armenian-halva",
@@ -212,7 +216,11 @@
    "pistachio"
   ],
   "description": "Armenian Halva — crumbly flour halva with butter and walnuts.",
-  "description_bn": "আর্মেনিয়ান হালভা — মাখন ও আখরোট দিয়ে ঝুরঝুরে ময়দার হালভা।"
+  "description_bn": "আর্মেনিয়ান হালভা — মাখন ও আখরোট দিয়ে ঝুরঝুরে ময়দার হালভা।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "spinach-boreg-armenia",
@@ -324,7 +332,11 @@
    "sesame-seeds"
   ],
   "description": "Spinach Boreg — Armenian flaky pastry filled with spinach and onion.",
-  "description_bn": "স্পিনাচ বোরেগ — পালং শাক ও পেঁয়াজ ভরা আর্মেনিয়ান পাতলা পেস্ট্রি।"
+  "description_bn": "স্পিনাচ বোরেগ — পালং শাক ও পেঁয়াজ ভরা আর্মেনিয়ান পাতলা পেস্ট্রি।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cheese-boreg-armenia",
@@ -434,7 +446,11 @@
    "sesame-seeds"
   ],
   "description": "Cheese Boreg — Armenian flaky pastry filled with cheese and onion.",
-  "description_bn": "চিজ বোরেগ — পনির ও পেঁয়াজ ভরা আর্মেনিয়ান পাতলা পেস্ট্রি।"
+  "description_bn": "চিজ বোরেগ — পনির ও পেঁয়াজ ভরা আর্মেনিয়ান পাতলা পেস্ট্রি।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-pilaf-armenia",
@@ -546,7 +562,11 @@
    "capsicum"
   ],
   "description": "Chicken Pilaf — Armenian rice pilaf with chicken, carrot and onion.",
-  "description_bn": "চিকেন পিলাফ — মুরগি, গাজর ও পেঁয়াজ দিয়ে আর্মেনিয়ান ভাতের পিলাফ।"
+  "description_bn": "চিকেন পিলাফ — মুরগি, গাজর ও পেঁয়াজ দিয়ে আর্মেনিয়ান ভাতের পিলাফ।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lentil-pilaf-armenia",
@@ -658,7 +678,11 @@
    "dhonepata"
   ],
   "description": "Lentil Pilaf — Armenian rice pilaf with lentils, carrot and onion.",
-  "description_bn": "লেনটিল পিলাফ — মসুর ডাল, গাজর ও পেঁয়াজ দিয়ে আর্মেনিয়ান ভাতের পিলাফ।"
+  "description_bn": "লেনটিল পিলাফ — মসুর ডাল, গাজর ও পেঁয়াজ দিয়ে আর্মেনিয়ান ভাতের পিলাফ।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vermicelli-pilaf-armenia",
@@ -765,7 +789,11 @@
    "dhonepata"
   ],
   "description": "Vermicelli Pilaf — Armenian rice pilaf with toasted vermicelli and butter.",
-  "description_bn": "ভার্মিসেলি পিলাফ — ভাজা ভার্মিসেলি ও মাখন দিয়ে আর্মেনিয়ান ভাতের পিলাফ।"
+  "description_bn": "ভার্মিসেলি পিলাফ — ভাজা ভার্মিসেলি ও মাখন দিয়ে আর্মেনিয়ান ভাতের পিলাফ।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lamb-khorovats-armenia",
@@ -873,7 +901,11 @@
    "dhonepata"
   ],
   "description": "Lamb Khorovats — Armenian grilled lamb with garlic, lemon and onion.",
-  "description_bn": "ল্যাম্ব খোরোভাতস — রসুন, লেবু ও পেঁয়াজ দিয়ে গ্রিল করা আর্মেনিয়ান ভেড়ার মাংস।"
+  "description_bn": "ল্যাম্ব খোরোভাতস — রসুন, লেবু ও পেঁয়াজ দিয়ে গ্রিল করা আর্মেনিয়ান ভেড়ার মাংস।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-khorovats-armenia",
@@ -981,7 +1013,11 @@
    "capsicum"
   ],
   "description": "Chicken Khorovats — Armenian grilled chicken with garlic and lemon.",
-  "description_bn": "চিকেন খোরোভাতস — রসুন ও লেবু দিয়ে গ্রিল করা আর্মেনিয়ান মুরগি।"
+  "description_bn": "চিকেন খোরোভাতস — রসুন ও লেবু দিয়ে গ্রিল করা আর্মেনিয়ান মুরগি।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fish-khorovats-armenia",
@@ -1089,7 +1125,11 @@
    "dhonepata"
   ],
   "description": "Fish Khorovats — Armenian grilled trout with garlic, lemon and onion.",
-  "description_bn": "ফিশ খোরোভাতস — রসুন, লেবু ও পেঁয়াজ দিয়ে গ্রিল করা আর্মেনিয়ান ট্রাউট মাছ।"
+  "description_bn": "ফিশ খোরোভাতস — রসুন, লেবু ও পেঁয়াজ দিয়ে গ্রিল করা আর্মেনিয়ান ট্রাউট মাছ।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "armenian-cabbage-salad",
@@ -1203,7 +1243,11 @@
    "dhonepata"
   ],
   "description": "Armenian Cabbage Salad — Armenian crisp salad of cabbage and carrot with a vinegar dressing.",
-  "description_bn": "আর্মেনীয় বাঁধাকপির সালাদ — গাজর ও ভিনেগার ড্রেসিং দিয়ে তৈরি আর্মেনীয় মচমচে বাঁধাকপির সালাদ।"
+  "description_bn": "আর্মেনীয় বাঁধাকপির সালাদ — গাজর ও ভিনেগার ড্রেসিং দিয়ে তৈরি আর্মেনীয় মচমচে বাঁধাকপির সালাদ।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "armenian-mushroom-stew",
@@ -1319,7 +1363,11 @@
    "celery"
   ],
   "description": "Armenian Mushroom Stew — Armenian mushrooms simmered with tomato and cream.",
-  "description_bn": "আর্মেনীয় মাশরুমের তরকারি — টমেটো ও ক্রিম দিয়ে রান্না করা আর্মেনীয় মাশরুমের তরকারি।"
+  "description_bn": "আর্মেনীয় মাশরুমের তরকারি — টমেটো ও ক্রিম দিয়ে রান্না করা আর্মেনীয় মাশরুমের তরকারি।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "armenian-tomato-stew",
@@ -1435,7 +1483,11 @@
    "dhonepata"
   ],
   "description": "Armenian Tomato Stew — Armenian slow-cooked stew of tomato, eggplant and sweet pepper.",
-  "description_bn": "আর্মেনীয় টমেটোর তরকারি — টমেটো, বেগুন ও মিষ্টি মরিচ দিয়ে ধীরে রান্না করা আর্মেনীয় টমেটোর তরকারি।"
+  "description_bn": "আর্মেনীয় টমেটোর তরকারি — টমেটো, বেগুন ও মিষ্টি মরিচ দিয়ে ধীরে রান্না করা আর্মেনীয় টমেটোর তরকারি।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "armenian-grilled-vegetables",
@@ -1549,7 +1601,11 @@
    "feta"
   ],
   "description": "Armenian Grilled Vegetables — Armenian mixed vegetables grilled with garlic and olive oil.",
-  "description_bn": "আর্মেনীয় ঝলসানো সবজি — রসুন ও জলপাই তেল দিয়ে তৈরি আর্মেনীয় মিশ্র ঝলসানো সবজি।"
+  "description_bn": "আর্মেনীয় ঝলসানো সবজি — রসুন ও জলপাই তেল দিয়ে তৈরি আর্মেনীয় মিশ্র ঝলসানো সবজি।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "armenian-walnut-cake",
@@ -1663,7 +1719,11 @@
    "icing-sugar"
   ],
   "description": "Armenian Walnut Cake — Armenian rich baked cake studded with walnuts.",
-  "description_bn": "আর্মেনীয় আখরোটের কেক — আখরোট দিয়ে তৈরি আর্মেনীয় সমৃদ্ধ কেক।"
+  "description_bn": "আর্মেনীয় আখরোটের কেক — আখরোট দিয়ে তৈরি আর্মেনীয় সমৃদ্ধ কেক।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "armenian-carrot-salad",
@@ -1777,7 +1837,11 @@
    "golden-raisins"
   ],
   "description": "Armenian Carrot Salad — Armenian spiced carrot salad with walnuts and a vinegar dressing.",
-  "description_bn": "আর্মেনীয় গাজরের সালাদ — আখরোট ও ভিনেগার ড্রেসিং দিয়ে তৈরি আর্মেনীয় মসলাদার গাজরের সালাদ।"
+  "description_bn": "আর্মেনীয় গাজরের সালাদ — আখরোট ও ভিনেগার ড্রেসিং দিয়ে তৈরি আর্মেনীয় মসলাদার গাজরের সালাদ।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "armenian-potato-salad",
@@ -1893,7 +1957,11 @@
    "dhonepata"
   ],
   "description": "Armenian Potato Salad — Armenian simple potato salad with onion, oil and vinegar.",
-  "description_bn": "আর্মেনীয় আলুর সালাদ — পেঁয়াজ, তেল ও ভিনেগার দিয়ে তৈরি আর্মেনীয় আলুর সালাদ।"
+  "description_bn": "আর্মেনীয় আলুর সালাদ — পেঁয়াজ, তেল ও ভিনেগার দিয়ে তৈরি আর্মেনীয় আলুর সালাদ।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "armenian-spinach-soup",
@@ -2011,7 +2079,11 @@
    "capsicum"
   ],
   "description": "Armenian Spinach Soup — Armenian light soup of spinach with potato, yogurt and lemon.",
-  "description_bn": "আর্মেনীয় পালং শাকের স্যুপ — আলু, দই ও লেবু দিয়ে তৈরি আর্মেনীয় পালং শাকের হালকা স্যুপ।"
+  "description_bn": "আর্মেনীয় পালং শাকের স্যুপ — আলু, দই ও লেবু দিয়ে তৈরি আর্মেনীয় পালং শাকের হালকা স্যুপ।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "armenian-beef-stew",
@@ -2129,7 +2201,11 @@
    "parsley"
   ],
   "description": "Armenian Beef Stew — Armenian slow-cooked beef stew with potato, carrot and tomato.",
-  "description_bn": "আর্মেনীয় গরুর মাংসের তরকারি — আলু, গাজর ও টমেটো দিয়ে ধীরে রান্না করা আর্মেনীয় গরুর মাংসের তরকারি।"
+  "description_bn": "আর্মেনীয় গরুর মাংসের তরকারি — আলু, গাজর ও টমেটো দিয়ে ধীরে রান্না করা আর্মেনীয় গরুর মাংসের তরকারি।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "armenian-chicken-soup",
@@ -2247,7 +2323,11 @@
    "capsicum"
   ],
   "description": "Armenian Chicken Soup — Armenian hearty soup of chicken with potato, carrot and onion.",
-  "description_bn": "আর্মেনীয় মুরগির স্যুপ — আলু, গাজর ও পেঁয়াজ দিয়ে তৈরি আর্মেনীয় মুরগির স্যুপ।"
+  "description_bn": "আর্মেনীয় মুরগির স্যুপ — আলু, গাজর ও পেঁয়াজ দিয়ে তৈরি আর্মেনীয় মুরগির স্যুপ।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kompot-am",
@@ -2353,7 +2433,11 @@
    "walnuts"
   ],
   "description": "Armenian fruit compote — apples, dried apricots and raisins simmered in sweet syrup.",
-  "description_bn": "আর্মেনীয় ফলের কম্পোট — আপেল, শুকনো এপ্রিকট ও কিশমিশ দিয়ে তৈরি মিষ্টি সিরাপের ফল।"
+  "description_bn": "আর্মেনীয় ফলের কম্পোট — আপেল, শুকনো এপ্রিকট ও কিশমিশ দিয়ে তৈরি মিষ্টি সিরাপের ফল।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "apple-cake-am",
@@ -2410,7 +2494,7 @@
    "Slice with a sharp knife, wiping the blade clean between cuts for neat slices. Serve at room temperature with tea. Leftover cake keeps in a covered container for 2 to 3 days."
   ],
   "steps_bn": [
-   "ওভেন 180°C তাপে গরম করুন এবং কেকের ছাঁচে বেকিং কাগজ বিছান৤ ছাঁচে কাগজ না থাকলে কেক আটকে যাবে, টেনে তোলা যাবে না৤",
+   "ওভেন 180°সে তাপে গরম করুন এবং কেকের ছাঁচে বেকিং কাগজ বিছান৤ ছাঁচে কাগজ না থাকলে কেক আটকে যাবে, টেনে তোলা যাবে না৤",
    "ডিম ও মাখন 30 মিনিট আগে ফ্রিজ থেকে বের করে রাখুন, যাতে ঘরের তাপমাত্রায় আসে৤ ঠান্ডা ডিমে মিশ্রণ ফেটে যায়, আর ঠান্ডা মাখন ভালো করে ফেটানো যায় না৤",
    "আপেল তৈরি করুন: খোসা ছাড়িয়ে, ধুয়ে রেসিপি অনুযায়ী কেটে বা চটকে পাশের বাটিতে রাখুন৤ বড় টুকরো তলায় ডুবে যায়, তাই টুকরো ছোট ও সমান রাখুন৤",
    "একটি বড় বাটিতে মাখন ও চিনি 3 থেকে 4 মিনিট ফেটান, যতক্ষণ না ফ্যাকাশে, ফুলে ওঠা ও প্রায় সাদা হয়৤ এই ধাপে কেকে বাতাস ঢোকে, তাই তাড়াহুড়া করবেন না৤",
@@ -2467,7 +2551,11 @@
    "lemon"
   ],
   "description": "Armenian apple cake — soft cake with apples, cardamom and butter.",
-  "description_bn": "আর্মেনীয় আপেলের কেক — আপেল, এলাচ ও মাখন দিয়ে তৈরি নরম কেক।"
+  "description_bn": "আর্মেনীয় আপেলের কেক — আপেল, এলাচ ও মাখন দিয়ে তৈরি নরম কেক।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pumpkin-soup-am",
@@ -2586,7 +2674,11 @@
    "walnuts"
   ],
   "description": "Armenian pumpkin soup — pumpkin simmered with carrot, onion and cream.",
-  "description_bn": "আর্মেনীয় কুমড়ার স্যুপ — গাজর, পেঁয়াজ ও ক্রিম দিয়ে রান্না করা কুমড়ার স্যুপ।"
+  "description_bn": "আর্মেনীয় কুমড়ার স্যুপ — গাজর, পেঁয়াজ ও ক্রিম দিয়ে রান্না করা কুমড়ার স্যুপ।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lamb-pilaf-am",
@@ -2702,7 +2794,11 @@
    "lemon"
   ],
   "description": "Armenian lamb pilaf — lamb and rice with carrot, raisins and cardamom.",
-  "description_bn": "আর্মেনীয় ভেড়ার পিলাফ — গাজর, কিশমিশ ও এলাচ দিয়ে রান্না করা ভেড়ার মাংসের পোলাও।"
+  "description_bn": "আর্মেনীয় ভেড়ার পিলাফ — গাজর, কিশমিশ ও এলাচ দিয়ে রান্না করা ভেড়ার মাংসের পোলাও।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "roast-chicken-am",
@@ -2762,11 +2858,11 @@
    "মাংস কাগজের তোয়ালে দিয়ে খুব ভালো করে মুছে শুকিয়ে নিন৤ শুকনো চামড়াই ওভেনে সোনালি ও মুচমুচে হয়; ভেজা চামড়া ভাপে সেদ্ধ হয়ে ফ্যাকাশে ও চামড়ার মতো থাকে৤",
    "মাংসের সবদিকে লবণ, গোলমরিচ ও জলপাই তেল মাখান৤ কুচানো রসুন ও ভেষজ চামড়ার নিচে বা মাংসে কাটা দাগে ঢুকিয়ে দিন, যাতে স্বাদ ভেতর পর্যন্ত যায়৤",
    "আলু ও অন্যান্য সবজি ধুয়ে, খোসা ছাড়িয়ে বড় টুকরো করে রোস্টিং ট্রেতে ছড়িয়ে দিন৤ মাংসের রস এগুলোতে পড়ে রোস্টের সবচেয়ে সুস্বাদু অংশ হয়ে যায়৤",
-   "ওভেন 200°C তাপে গরম করুন৤ মাংস সবজির উপরে ট্রেতে বসান, যাতে গরম বাতাস চারপাশে চলতে পারে, এবং ট্রেতে এক কাপ পানি দিন, যাতে ওভেনে বাষ্প থাকে৤",
-   "200°C তাপে 20 মিনিট রোস্ট করুন, যাতে বাইরে বাদামি হয়, তারপর ওভেন 180°C এ নামিয়ে দিন৤ শুরুতে তীব্র তাপে রং আসে, কিন্তু নরম আঁচেই মাঝখান শুকিয়ে না গিয়ে রান্না হয়৤",
+   "ওভেন 200°সে তাপে গরম করুন৤ মাংস সবজির উপরে ট্রেতে বসান, যাতে গরম বাতাস চারপাশে চলতে পারে, এবং ট্রেতে এক কাপ পানি দিন, যাতে ওভেনে বাষ্প থাকে৤",
+   "200°সে তাপে 20 মিনিট রোস্ট করুন, যাতে বাইরে বাদামি হয়, তারপর ওভেন 180°সে এ নামিয়ে দিন৤ শুরুতে তীব্র তাপে রং আসে, কিন্তু নরম আঁচেই মাঝখান শুকিয়ে না গিয়ে রান্না হয়৤",
    "আরও 45 থেকে 60 মিনিট রোস্ট করুন, প্রতি 20 মিনিটে ট্রের রস চামচ দিয়ে মাংসের উপর ঢেলে দিন৤ এতে উপরটা আর্দ্র থাকে এবং গাঢ় সোনালি রং আসে৤",
    "রোস্টের শেষ 15 মিনিটে মাংসের উপর লেবুর রস চিপে দিন৤ লেবু আগে দিলে পুড়ে তেতো হয়; শেষে দিলে চর্বির স্বাদ ভারসাম্য পায়৤",
-   "মাংস পুরোপুরি হয়েছে কি না দেখুন: সবচেয়ে মোটা অংশে ছিদ্র করলে পরিষ্কার রস বের হওয়া উচিত, আর থার্মোমিটার থাকলে ভেতরে 74°C হওয়া উচিত৤ রস গোলাপি হলে আরও 10 মিনিট রোস্ট করুন৤",
+   "মাংস পুরোপুরি হয়েছে কি না দেখুন: সবচেয়ে মোটা অংশে ছিদ্র করলে পরিষ্কার রস বের হওয়া উচিত, আর থার্মোমিটার থাকলে ভেতরে 74°সে হওয়া উচিত৤ রস গোলাপি হলে আরও 10 মিনিট রোস্ট করুন৤",
    "মাংস তুলে বোর্ডে রেখে আলগাভাবে ফয়েল দিয়ে ঢেকে দিন৤ কাটার আগে 15 মিনিট রেখে দিন; বিশ্রামে রস মাংসের ভেতরে ফিরে যায়, বোর্ডে গড়িয়ে পড়ে না৤",
    "মাংস আঁশের আড়াআড়ি সমান টুকরো করে কেটে গরম প্লেটে ভাজা সবজির সঙ্গে সাজান৤ উপরে ট্রের রস চামচ দিয়ে ঢেলে দিন৤",
    "ট্রের ভাজা সবজির সঙ্গে গরম গরম পরিবেশন করুন৤ বেঁচে যাওয়া রোস্ট ফ্রিজে 2 দিন পর্যন্ত রাখা যায়; ঢাকনা দেওয়া প্যানে কম আঁচে সামান্য পানি দিয়ে আস্তে গরম করুন৤"
@@ -2815,7 +2911,11 @@
    "rosemary"
   ],
   "description": "Armenian roast chicken — chicken roasted with garlic, lemon, thyme and olive oil.",
-  "description_bn": "আর্মেনীয় রোস্ট চিকেন — রসুন, লেবু, থাইম ও জলপাই তেল দিয়ে রোস্ট করা মুরগি।"
+  "description_bn": "আর্মেনীয় রোস্ট চিকেন — রসুন, লেবু, থাইম ও জলপাই তেল দিয়ে রোস্ট করা মুরগি।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tomato-salad-am",
@@ -2924,7 +3024,11 @@
    "black-pepper"
   ],
   "description": "Armenian tomato salad — fresh tomato, cucumber, onion and herbs with lemon.",
-  "description_bn": "আর্মেনীয় টমেটোর সালাদ — টমেটো, শসা, পেঁয়াজ ও ভেষজ দিয়ে তৈরি তাজা সালাদ।"
+  "description_bn": "আর্মেনীয় টমেটোর সালাদ — টমেটো, শসা, পেঁয়াজ ও ভেষজ দিয়ে তৈরি তাজা সালাদ।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "eggplant-salad-am",
@@ -3038,7 +3142,11 @@
    "roshun"
   ],
   "description": "Armenian eggplant salad — grilled eggplant with tomato, onion and lemon.",
-  "description_bn": "আর্মেনীয় বেগুনের সালাদ — টমেটো, পেঁয়াজ ও লেবু দিয়ে তৈরি গ্রিল করা বেগুনের সালাদ।"
+  "description_bn": "আর্মেনীয় বেগুনের সালাদ — টমেটো, পেঁয়াজ ও লেবু দিয়ে তৈরি গ্রিল করা বেগুনের সালাদ।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bulgur-pilaf-am",
@@ -3151,7 +3259,11 @@
    "roshun"
   ],
   "description": "Bulgur Pilaf — Armenian bulgur cooked with tomato, onion and butter.",
-  "description_bn": "বুলগুর পিলাফ — টমেটো, পেঁয়াজ ও মাখন দিয়ে রান্না করা আর্মেনিয়ার বুলগুর।"
+  "description_bn": "বুলগুর পিলাফ — টমেটো, পেঁয়াজ ও মাখন দিয়ে রান্না করা আর্মেনিয়ার বুলগুর।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pasuts-tolma-am",
@@ -3265,7 +3377,11 @@
    "roshun"
   ],
   "description": "Pasuts Tolma — Armenian meatless stuffed grape leaves with lentils, chickpeas and bulgur.",
-  "description_bn": "পাসুৎস টোলমা — মসুর ডাল, ছোলা ও বুলগুর ভরা আর্মেনিয়ার মাংস ছাড়া আঙুর পাতার মোড়ক।"
+  "description_bn": "পাসুৎস টোলমা — মসুর ডাল, ছোলা ও বুলগুর ভরা আর্মেনিয়ার মাংস ছাড়া আঙুর পাতার মোড়ক।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lavash-am",
@@ -3323,7 +3439,7 @@
    "আটা হালকা ময়দা ছড়ানো জায়গায় নিয়ে 8 থেকে 10 মিনিট মথুন, হাতের গোড়ালি দিয়ে ঠেলে, ভাঁজ করে, ঘুরিয়ে৤ আটা মসৃণ হলে এবং আঙুলে টিপলে ফিরে উঠলে তৈরি৤",
    "আটা গোল করে হালকা তেল বা মাখন মাখানো বাটিতে রেখে পরিষ্কার কাপড়ে ঢেকে দিন৤ গরম জায়গায় 1 ঘণ্টা রেখে দিন, যতক্ষণ না দ্বিগুণ হয়৤ ঠান্ডা রান্নাঘরে আরও বেশি সময় লাগতে পারে, ধৈর্য ধরুন৤",
    "ফুলে ওঠা আটা হালকা চাপ দিয়ে বাতাস বের করে সমান ভাগে ভাগ করুন৤ প্রতিটি ভাগ ময়দা ছড়ানো জায়গায় পাতলা করে বেলুন, যাতে না লাগে সেজন্য মাঝে মাঝে ঘুরিয়ে নিন৤",
-   "একটি শুকনো তাওয়া মাঝারি আঁচে 2 মিনিট গরম করুন, অথবা ওভেন 200°C তাপে গরম করে ট্রেতে বেকিং কাগজ বিছান৤ বেশি গরম তাওয়ায় বাইরে পুড়ে যায়, ভেতর কাঁচা থাকে৤",
+   "একটি শুকনো তাওয়া মাঝারি আঁচে 2 মিনিট গরম করুন, অথবা ওভেন 200°সে তাপে গরম করে ট্রেতে বেকিং কাগজ বিছান৤ বেশি গরম তাওয়ায় বাইরে পুড়ে যায়, ভেতর কাঁচা থাকে৤",
    "প্রতিটি রুটি প্রতি পাশে 2 থেকে 3 মিনিট সেঁকুন, যতক্ষণ না সোনালি দাগ পড়ে এবং একটু ফুলে ওঠে৤ মাত্র এক-দুবার উল্টান; খুন্তি দিয়ে চেপে ধরলে বাষ্প বেরিয়ে শক্ত হয়ে যায়৤",
    "গরম রুটির উপর হালকা করে গলানো মাখন বা ঘি মাখিয়ে পরিষ্কার কাপড়ের নিচে 5 মিনিট রেখে দিন৤ কাপড় বাষ্প আটকে রুটি নরম রাখে৤",
    "স্যুপ, কারি বা দইয়ের সঙ্গে গরম গরম পরিবেশন করুন৤ বেঁচে যাওয়া রুটি বন্ধ ব্যাগে 1 দিন রাখা যায়; আবার পরিবেশনের আগে শুকনো তাওয়ায় প্রতি পাশে 1 মিনিট গরম করুন৤"
@@ -3371,7 +3487,11 @@
    "kalojira"
   ],
   "description": "Lavash — Armenian thin flatbread baked soft and supple.",
-  "description_bn": "লাভাশ — নরম করে বেক করা আর্মেনিয়ার পাতলা রুটি।"
+  "description_bn": "লাভাশ — নরম করে বেক করা আর্মেনিয়ার পাতলা রুটি।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lobov-apur",
@@ -3486,7 +3606,11 @@
    "lemon"
   ],
   "description": "Lobov Apur — a simple Armenian bean soup with potato, carrot, onion and tomato, finished with fresh coriander.",
-  "description_bn": "লোবভ আপুর — আলু, গাজর, পেঁয়াজ ও টমেটো দিয়ে রান্না করা আর্মেনীয় শিমের স্যুপ, তাজা ধনেপাতা দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "লোবভ আপুর — আলু, গাজর, পেঁয়াজ ও টমেটো দিয়ে রান্না করা আর্মেনীয় শিমের স্যুপ, তাজা ধনেপাতা দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "blinchik-armenia",
@@ -3595,7 +3719,11 @@
    "dhonepata"
   ],
   "description": "Blinchik — Armenian thin pancakes rolled around a savoury filling of seasoned minced beef and onion, pan-fried until golden.",
-  "description_bn": "ব্লিনচিক — মসলা মাখানো গরুর কিমা ও পেঁয়াজের পুর মুড়িয়ে তৈরি আর্মেনীয় পাতলা প্যানকেক, সোনালি হওয়া পর্যন্ত ভাজা হয়।"
+  "description_bn": "ব্লিনচিক — মসলা মাখানো গরুর কিমা ও পেঁয়াজের পুর মুড়িয়ে তৈরি আর্মেনীয় পাতলা প্যানকেক, সোনালি হওয়া পর্যন্ত ভাজা হয়।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mikado-cake",
@@ -3709,7 +3837,11 @@
    "walnut"
   ],
   "description": "Mikado Cake — a beloved Armenian layered chocolate cake with thin cocoa sponge layers and a rich condensed-milk butter cream.",
-  "description_bn": "মিকাডো কেক — পাতলা কোকো স্পঞ্জের স্তর ও কনডেন্সড মিল্ক-মাখনের ঘন ক্রিম দিয়ে তৈরি আর্মেনিয়ার প্রিয় স্তরযুক্ত চকলেট কেক।"
+  "description_bn": "মিকাডো কেক — পাতলা কোকো স্পঞ্জের স্তর ও কনডেন্সড মিল্ক-মাখনের ঘন ক্রিম দিয়ে তৈরি আর্মেনিয়ার প্রিয় স্তরযুক্ত চকলেট কেক।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "alani",
@@ -3812,7 +3944,11 @@
    "rose-water"
   ],
   "description": "Alani — dried peaches stuffed with a sweet filling of ground walnuts, sugar and cinnamon, a traditional Armenian sweet.",
-  "description_bn": "আলানি — গুঁড়ো আখরোট, চিনি ও দারুচিনির মিষ্টি পুর ভরা শুকনো পীচ, আর্মেনিয়ার ঐতিহ্যবাহী মিষ্টি।"
+  "description_bn": "আলানি — গুঁড়ো আখরোট, চিনি ও দারুচিনির মিষ্টি পুর ভরা শুকনো পীচ, আর্মেনিয়ার ঐতিহ্যবাহী মিষ্টি।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bamya-armenia",
@@ -3925,7 +4061,11 @@
    "dhonepata"
   ],
   "description": "Bamya — Armenian okra stewed in a rich tomato sauce with lamb, onion and garlic, finished with lemon.",
-  "description_bn": "বামিয়া — টমেটোর ঘন সসে ভেড়ার মাংস, পেঁয়াজ ও রসুনের সঙ্গে সেদ্ধ করা আর্মেনীয় ঢেঁড়সের ঝোল, লেবু দিয়ে শেষ করা হয়।"
+  "description_bn": "বামিয়া — টমেটোর ঘন সসে ভেড়ার মাংস, পেঁয়াজ ও রসুনের সঙ্গে সেদ্ধ করা আর্মেনীয় ঢেঁড়সের ঝোল, লেবু দিয়ে শেষ করা হয়।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tarkhana-soup-armenia",
@@ -4033,7 +4173,11 @@
    "dhonepata"
   ],
   "description": "Tarkhana Soup — an Armenian soup made from tarkhana, a dried blend of yogurt and wheat, simmered with onion, butter and mint.",
-  "description_bn": "তারখানা স্যুপ — দই ও গম শুকিয়ে তৈরি তারখানা দিয়ে রান্না করা আর্মেনীয় স্যুপ, পেঁয়াজ, মাখন ও পুদিনা দিয়ে সেদ্ধ করা হয়।"
+  "description_bn": "তারখানা স্যুপ — দই ও গম শুকিয়ে তৈরি তারখানা দিয়ে রান্না করা আর্মেনীয় স্যুপ, পেঁয়াজ, মাখন ও পুদিনা দিয়ে সেদ্ধ করা হয়।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "krchik",
@@ -4146,7 +4290,11 @@
    "dhonepata"
   ],
   "description": "Krchik — a hearty Armenian soup of sauerkraut, bulgur and beans with potato, onion and tomato, a warming winter dish.",
-  "description_bn": "ক্রচিক — সাওয়ারক্রাউট, বুলগুর ও শিমের সঙ্গে আলু, পেঁয়াজ ও টমেটো দিয়ে রান্না করা আর্মেনীয় স্যুপ, শীতের দিনের উষ্ণ খাবার।"
+  "description_bn": "ক্রচিক — সাওয়ারক্রাউট, বুলগুর ও শিমের সঙ্গে আলু, পেঁয়াজ ও টমেটো দিয়ে রান্না করা আর্মেনীয় স্যুপ, শীতের দিনের উষ্ণ খাবার।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kchuch-armenia",
@@ -4262,7 +4410,11 @@
    "roshun"
   ],
   "description": "Kchuch — an Armenian clay-pot stew of lamb slowly cooked with potato, tomato, onion, pepper and carrot until tender.",
-  "description_bn": "কচুচ — মাটির পাত্রে ধীরে ধীরে রান্না করা আর্মেনীয় স্ট্যু, যেখানে ভেড়ার মাংস আলু, টমেটো, পেঁয়াজ, ক্যাপসিকাম ও গাজরের সঙ্গে নরম হওয়া পর্যন্ত রান্না হয়।"
+  "description_bn": "কচুচ — মাটির পাত্রে ধীরে ধীরে রান্না করা আর্মেনীয় স্ট্যু, যেখানে ভেড়ার মাংস আলু, টমেটো, পেঁয়াজ, ক্যাপসিকাম ও গাজরের সঙ্গে নরম হওয়া পর্যন্ত রান্না হয়।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tatar-boraki",
@@ -4379,7 +4531,11 @@
    "dhonepata"
   ],
   "description": "Tatar Boraki — Armenian fried dumplings filled with seasoned minced beef and onion, served with yogurt and a paprika butter sauce.",
-  "description_bn": "তাতার বোরাকি — মসলা মাখানো গরুর কিমা ও পেঁয়াজের পুর ভরা আর্মেনীয় ভাজা ডাম্পলিং, দই ও প্যাপরিকা-মাখনের সসের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "তাতার বোরাকি — মসলা মাখানো গরুর কিমা ও পেঁয়াজের পুর ভরা আর্মেনীয় ভাজা ডাম্পলিং, দই ও প্যাপরিকা-মাখনের সসের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jajik-armenia",
@@ -4485,7 +4641,11 @@
    "black-pepper"
   ],
   "description": "Jajik — a cool Armenian yogurt dip with grated cucumber, garlic, dill and mint, served with lavash or grilled meat.",
-  "description_bn": "জাজিক — কুচানো শসা, রসুন, ডিল ও পুদিনা মেশানো ঠান্ডা আর্মেনীয় দইয়ের ডিপ, লাভাশ বা গ্রিল করা মাংসের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "জাজিক — কুচানো শসা, রসুন, ডিল ও পুদিনা মেশানো ঠান্ডা আর্মেনীয় দইয়ের ডিপ, লাভাশ বা গ্রিল করা মাংসের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khorovats-lavash-am",
@@ -4595,7 +4755,11 @@
    "olive-oil"
   ],
   "description": "Khorovats in lavash — charcoal-grilled meat and vegetables wrapped in thin lavash bread, Armenia's favourite street wrap.",
-  "description_bn": "লাভাশে খোরোভাৎস — কয়লায় ঝলসানো মাংস ও সবজি পাতলা লাভাশ রুটিতে মোড়ানো, আর্মেনিয়ার প্রিয় রাস্তার খাবার।"
+  "description_bn": "লাভাশে খোরোভাৎস — কয়লায় ঝলসানো মাংস ও সবজি পাতলা লাভাশ রুটিতে মোড়ানো, আর্মেনিয়ার প্রিয় রাস্তার খাবার।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "basturma-eggs-am",
@@ -4704,7 +4868,11 @@
    "roshun"
   ],
   "description": "Basturma with eggs — spiced cured beef fried with tomato and onion, then scrambled with eggs for breakfast.",
-  "description_bn": "ডিম দিয়ে বাসতুরমা — মসলাদার শুকনো গরুর মাংস টমেটো ও পেঁয়াজ দিয়ে ভেজে ডিমের সঙ্গে মিশিয়ে সকালের নাশতা হিসেবে খাওয়া হয়।"
+  "description_bn": "ডিম দিয়ে বাসতুরমা — মসলাদার শুকনো গরুর মাংস টমেটো ও পেঁয়াজ দিয়ে ভেজে ডিমের সঙ্গে মিশিয়ে সকালের নাশতা হিসেবে খাওয়া হয়।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kelleh-pacha-am",
@@ -4819,7 +4987,11 @@
    "capsicum"
   ],
   "description": "Kelleh pacha — a rich soup of sheep's head and trotters, slow-cooked with onion and garlic and eaten with lavash.",
-  "description_bn": "কেলেহ পাচা — ভেড়ার মাথা ও পায়ের ঘন স্যুপ, পেঁয়াজ ও রসুন দিয়ে ধীরে রান্না করা, লাভাশের সঙ্গে খাওয়া হয়।"
+  "description_bn": "কেলেহ পাচা — ভেড়ার মাথা ও পায়ের ঘন স্যুপ, পেঁয়াজ ও রসুন দিয়ে ধীরে রান্না করা, লাভাশের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khorovats-salad-am",
@@ -4929,7 +5101,11 @@
    "parsley"
   ],
   "description": "Khorovats salad — smoky grilled eggplant, tomato and pepper chopped with onion and herbs, served with barbecue.",
-  "description_bn": "খোরোভাৎস সালাদ — ধোঁয়ার গন্ধযুক্ত ঝলসানো বেগুন, টমেটো ও মরিচ পেঁয়াজ ও ভেষজ দিয়ে কাটা, বারবিকিউর সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "খোরোভাৎস সালাদ — ধোঁয়ার গন্ধযুক্ত ঝলসানো বেগুন, টমেটো ও মরিচ পেঁয়াজ ও ভেষজ দিয়ে কাটা, বারবিকিউর সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fasolya-am",
@@ -4999,7 +5175,7 @@
    "আঁচ মাঝারি করে পেঁয়াজ দিয়ে ৫ মিনিট নরম ও সোনালি হওয়া পর্যন্ত ভাজুন৤ তারপর রসুন ও মসলা দিয়ে ১ মিনিট নাড়ুন, যতক্ষণ না সুগন্ধ বের হয়৤",
    "টমেটো ও অন্যান্য সবজি দিয়ে নাড়ুন৤ ৩ মিনিট রান্না করুন, যতক্ষণ না টমেটো নরম হয় ও কিনারায় তেল ছাড়তে শুরু করে৤",
    "পানি ঢেলে কাঠের চামচ দিয়ে হাঁড়ির তলার বাদামি অংশ তুলে নিন, তারপর সবকিছু হালকা ফুটতে দিন৤",
-   "ঢাকনা দিয়ে আঁচ কমিয়ে 50 minutes ধরে অল্প আঁচে সেদ্ধ করুন৤ ঝোল হালকা ফুটবে, জোরে ফুটবে না, আর শিমের ঝোল নরম হয়ে যাবে৤",
+   "ঢাকনা দিয়ে আঁচ কমিয়ে 50 মিনিট ধরে অল্প আঁচে সেদ্ধ করুন৤ ঝোল হালকা ফুটবে, জোরে ফুটবে না, আর শিমের ঝোল নরম হয়ে যাবে৤",
    "মাঝপথে একবার দেখে নেড়ে দিন, যাতে তলায় না লাগে৤ ঝোল বেশি ঘন হয়ে গেলে অল্প গরম পানি দিন৤",
    "লবণ চেখে ঠিক করুন৤ শিমের ঝোল ভেতর পর্যন্ত পুরো সেদ্ধ হওয়া চাই, কোনো কাঁচা অংশ থাকবে না, আর ঝোল চামচে লেগে থাকবে৤",
    "আঁচ বন্ধ করে ৫ মিনিট জিরিয়ে নিন৤ ফাসোলিয়া গরম গরম গরম গরম রুটি বা ভাতের সঙ্গে পরিবেশন করুন৤"
@@ -5051,7 +5227,11 @@
    "celery"
   ],
   "description": "Fasolya — red kidney beans simmered with tomato, onion and pepper into a rich, comforting stew.",
-  "description_bn": "ফাসোলিয়া — লাল রাজমা টমেটো, পেঁয়াজ ও মরিচ দিয়ে ঘন আরামদায়ক ঝোলে রান্না করা হয়।"
+  "description_bn": "ফাসোলিয়া — লাল রাজমা টমেটো, পেঁয়াজ ও মরিচ দিয়ে ঘন আরামদায়ক ঝোলে রান্না করা হয়।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ponchig-am",
@@ -5112,7 +5292,7 @@
    "ভেজা মিশ্রণ শুকনো মিশ্রণে ঢেলে স্প্যাটুলা দিয়ে আলতো করে মেশান৤ শুকনো ময়দা আর দেখা না গেলেই থামুন; বেশি মেশালে শক্ত হয়ে যাবে৤",
    "শেষে মিষ্টি ভাজা ময়দার বল ও বাদাম বা ফল মেশান, যাতে সমানভাবে ছড়িয়ে থাকে আর তলায় জমে না যায়৤",
    "মিশ্রণ টিনে ঢেলে উপরটা সমান করুন৤ টিন একবার টেবিলে ঠুকে বড় বাতাসের বুদবুদ বের করে দিন৤",
-   "মাঝের তাকে 30 minutes plus rising বেক করুন৤ প্রথম ১৫ মিনিট ওভেনের দরজা খুলবেন না, নইলে বসে যেতে পারে৤",
+   "মাঝের তাকে 30 মিনিট plus rising বেক করুন৤ প্রথম ১৫ মিনিট ওভেনের দরজা খুলবেন না, নইলে বসে যেতে পারে৤",
    "তৈরি হয়েছে যখন উপরটা সোনালি হবে, কিনারা টিন থেকে সরে আসবে, আর মাঝখানে কাঠি ঢুকিয়ে বের করলে পরিষ্কার আসবে৤",
    "ওভেনের গ্লাভস পরে বের করে টিনে ১০ মিনিট ঠান্ডা করুন, তারপর র‍্যাকে তুলে পুরো ঠান্ডা হতে দিন৤",
    "গরম থাকতে কাটা একটি সাধারণ ভুল, এতে ভেঙে যায়৤ কাটার আগে হালকা গরম হওয়া পর্যন্ত অপেক্ষা করুন৤",
@@ -5163,7 +5343,11 @@
    "modhu"
   ],
   "description": "Ponchig — soft fried dough balls dusted with sugar, a sweet Armenian treat sold at fairs and bakeries.",
-  "description_bn": "পোনচিগ — চিনি ছিটানো নরম ভাজা ময়দার বল, মেলা ও বেকারিতে বিক্রি হওয়া আর্মেনিয়ার মিষ্টি খাবার।"
+  "description_bn": "পোনচিগ — চিনি ছিটানো নরম ভাজা ময়দার বল, মেলা ও বেকারিতে বিক্রি হওয়া আর্মেনিয়ার মিষ্টি খাবার।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beeshee-am",
@@ -5221,7 +5405,7 @@
    "চওড়া কড়াইয়ে তেল ঢেলে মাঝারি-বেশি আঁচে ৩ মিনিট গরম করুন৤ একটু গুঁড়ো ফেলে দেখুন: সঙ্গে সঙ্গে ছ্যাঁক করে উঠতে হবে৤",
    "ভাজা মিষ্টি ময়দা নিজের শরীর থেকে দূরে সরিয়ে একটা একটা করে আস্তে তেলে দিন৤ গরম তেলে উপর থেকে খাবার ফেলবেন না৤",
    "অল্প অল্প করে ভাজুন, কড়াই কখনো ভরে ফেলবেন না৤ বেশি দিলে তেল ঠান্ডা হয়ে যায় আর সবকিছু নরম হয়ে যায়, মচমচে হয় না৤",
-   "মোট 25 minutes plus rising ভাজুন, মাঝে একবার উল্টে, যতক্ষণ না বাইরে সোনালি ও মচমচে হয়৤",
+   "মোট 25 মিনিট plus rising ভাজুন, মাঝে একবার উল্টে, যতক্ষণ না বাইরে সোনালি ও মচমচে হয়৤",
    "ভেতরটা পুরো সেদ্ধ হওয়া চাই: মাছ কাঁটায় খুলে আসবে, মাংসে কাঁচা গোলাপি অংশ থাকবে না, আর উপরের আবরণের গন্ধ বাদামি হবে, পোড়া নয়৤",
    "ছিদ্রযুক্ত চামচ দিয়ে তুলে কাগজের উপর ২ মিনিট রেখে তেল ঝরান৤ এতে মচমচে থাকবে, তেলতেলে হবে না৤",
    "তেলে ধোঁয়া উঠতে শুরু করলে সঙ্গে সঙ্গে আঁচ কমান৤ ধোঁয়া ওঠা তেল খাবার পুড়িয়ে দেয় আর আগুন ধরতে পারে, তাই কড়াই ফেলে কোথাও যাবেন না৤",
@@ -5272,7 +5456,11 @@
    "vanilla-powder"
   ],
   "description": "Beeshee — puffy fried dough rounds, lightly sweet, eaten warm with honey or jam.",
-  "description_bn": "বিশি — ফোলা ভাজা ময়দার গোল টুকরো, হালকা মিষ্টি, গরম গরম মধু বা জ্যাম দিয়ে খাওয়া হয়।"
+  "description_bn": "বিশি — ফোলা ভাজা ময়দার গোল টুকরো, হালকা মিষ্টি, গরম গরম মধু বা জ্যাম দিয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sini-kebab-am",
@@ -5335,7 +5523,7 @@
    "ভেজা মিশ্রণ শুকনো মিশ্রণে ঢেলে স্প্যাটুলা দিয়ে আলতো করে মেশান৤ শুকনো ময়দা আর দেখা না গেলেই থামুন; বেশি মেশালে শক্ত হয়ে যাবে৤",
    "শেষে ট্রে কাবাব ও বাদাম বা ফল মেশান, যাতে সমানভাবে ছড়িয়ে থাকে আর তলায় জমে না যায়৤",
    "মিশ্রণ টিনে ঢেলে উপরটা সমান করুন৤ টিন একবার টেবিলে ঠুকে বড় বাতাসের বুদবুদ বের করে দিন৤",
-   "মাঝের তাকে 40 minutes বেক করুন৤ প্রথম ১৫ মিনিট ওভেনের দরজা খুলবেন না, নইলে বসে যেতে পারে৤",
+   "মাঝের তাকে 40 মিনিট বেক করুন৤ প্রথম ১৫ মিনিট ওভেনের দরজা খুলবেন না, নইলে বসে যেতে পারে৤",
    "তৈরি হয়েছে যখন উপরটা সোনালি হবে, কিনারা টিন থেকে সরে আসবে, আর মাঝখানে কাঠি ঢুকিয়ে বের করলে পরিষ্কার আসবে৤",
    "ওভেনের গ্লাভস পরে বের করে টিনে ১০ মিনিট ঠান্ডা করুন, তারপর র‍্যাকে তুলে পুরো ঠান্ডা হতে দিন৤",
    "গরম থাকতে কাটা একটি সাধারণ ভুল, এতে ভেঙে যায়৤ কাটার আগে হালকা গরম হওয়া পর্যন্ত অপেক্ষা করুন৤",
@@ -5386,7 +5574,11 @@
    "lemon"
   ],
   "description": "Sini kebab — seasoned minced lamb baked in a round tray with tomato and pepper, scooped up with lavash.",
-  "description_bn": "সিনি কাবাব — টমেটো ও মরিচ দিয়ে গোল ট্রেতে বেক করা মসলাদার কিমা ভেড়ার মাংস, লাভাশ দিয়ে তুলে খাওয়া হয়।"
+  "description_bn": "সিনি কাবাব — টমেটো ও মরিচ দিয়ে গোল ট্রেতে বেক করা মসলাদার কিমা ভেড়ার মাংস, লাভাশ দিয়ে তুলে খাওয়া হয়।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shashlik-am",
@@ -5452,7 +5644,7 @@
    "গরম থাকতেই অল্প তেল ও লেবুর রস মাখিয়ে দিন, চকচকে ও তাজা স্বাদের জন্য৤",
    "ভেড়ার মাংসের শাশলিক গরম প্লেটে ৩ মিনিট জিরিয়ে নিন, যাতে রস ভেতরে ফিরে যায়৤",
    "লবণ চেখে দেখুন, স্বাদ ফ্যাকাশে লাগলে অল্প লবণ বা লেবু দিন৤",
-   "আর্মেনিয়ান শাশলিক গরম গরম গ্রিল থেকে গরম গরম লাভাশের সঙ্গে পরিবেশন করুন৤ মোট রান্নার সময় প্রায় 25 minutes plus marinating৤",
+   "আর্মেনিয়ান শাশলিক গরম গরম গ্রিল থেকে গরম গরম লাভাশের সঙ্গে পরিবেশন করুন৤ মোট রান্নার সময় প্রায় 25 মিনিট plus marinating৤",
    "হাত ও জামার হাতা গরম গ্রিল থেকে দূরে রাখুন, আর গ্রিল কখনো একা ফেলে রাখবেন না৤"
   ],
   "photos": [],
@@ -5500,7 +5692,11 @@
    "lavash"
   ],
   "description": "Armenian shashlik — marinated lamb skewered and grilled over charcoal, served with onion, tomato and lavash.",
-  "description_bn": "আর্মেনিয়ান শাশলিক — মেরিনেট করা ভেড়ার মাংস শিকে গেঁথে কয়লায় ঝলসানো, পেঁয়াজ, টমেটো ও লাভাশের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "আর্মেনিয়ান শাশলিক — মেরিনেট করা ভেড়ার মাংস শিকে গেঁথে কয়লায় ঝলসানো, পেঁয়াজ, টমেটো ও লাভাশের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mshosh-am",
@@ -5564,7 +5760,7 @@
    "আঁচ মাঝারি করে পেঁয়াজ দিয়ে ৫ মিনিট নরম ও সোনালি হওয়া পর্যন্ত ভাজুন৤ তারপর রসুন ও মসলা দিয়ে ১ মিনিট নাড়ুন, যতক্ষণ না সুগন্ধ বের হয়৤",
    "টমেটো ও অন্যান্য সবজি দিয়ে নাড়ুন৤ ৩ মিনিট রান্না করুন, যতক্ষণ না টমেটো নরম হয় ও কিনারায় তেল ছাড়তে শুরু করে৤",
    "পানি ঢেলে কাঠের চামচ দিয়ে হাঁড়ির তলার বাদামি অংশ তুলে নিন, তারপর সবকিছু হালকা ফুটতে দিন৤",
-   "ঢাকনা দিয়ে আঁচ কমিয়ে 40 minutes ধরে অল্প আঁচে সেদ্ধ করুন৤ ঝোল হালকা ফুটবে, জোরে ফুটবে না, আর মসুর ডাল ও খুবানির ঝোল নরম হয়ে যাবে৤",
+   "ঢাকনা দিয়ে আঁচ কমিয়ে 40 মিনিট ধরে অল্প আঁচে সেদ্ধ করুন৤ ঝোল হালকা ফুটবে, জোরে ফুটবে না, আর মসুর ডাল ও খুবানির ঝোল নরম হয়ে যাবে৤",
    "মাঝপথে একবার দেখে নেড়ে দিন, যাতে তলায় না লাগে৤ ঝোল বেশি ঘন হয়ে গেলে অল্প গরম পানি দিন৤",
    "লবণ চেখে ঠিক করুন৤ মসুর ডাল ও খুবানির ঝোল ভেতর পর্যন্ত পুরো সেদ্ধ হওয়া চাই, কোনো কাঁচা অংশ থাকবে না, আর ঝোল চামচে লেগে থাকবে৤",
    "আঁচ বন্ধ করে ৫ মিনিট জিরিয়ে নিন৤ মশোশ গরম গরম গরম গরম রুটির সঙ্গে পরিবেশন করুন৤"
@@ -5613,7 +5809,11 @@
    "roshun"
   ],
   "description": "Mshosh — a lentil dish with dried apricots and walnuts, sweet-savoury and served as a salad or side.",
-  "description_bn": "মশোশ — শুকনো এপ্রিকট ও আখরোট দিয়ে মসুর ডালের খাবার, মিষ্টি-নোনতা স্বাদের সালাদ বা সাইড ডিশ হিসেবে পরিবেশন করা হয়।"
+  "description_bn": "মশোশ — শুকনো এপ্রিকট ও আখরোট দিয়ে মসুর ডালের খাবার, মিষ্টি-নোনতা স্বাদের সালাদ বা সাইড ডিশ হিসেবে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "armenian-pakhlava-am",
@@ -5726,7 +5926,11 @@
    "rose-water"
   ],
   "description": "Layered pastry filled with walnuts and honey syrup, the Armenian version of pakhlava.",
-  "description_bn": "আখরোট ও মধুর সিরাপ ভরা স্তরযুক্ত পেস্ট্রি, পাখলাভার আর্মেনিয়ান সংস্করণ।"
+  "description_bn": "আখরোট ও মধুর সিরাপ ভরা স্তরযুক্ত পেস্ট্রি, পাখলাভার আর্মেনিয়ান সংস্করণ।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tjvjik-am",
@@ -5836,7 +6040,11 @@
    "lemon"
   ],
   "description": "Fried liver with onions and tomato, a hearty Armenian home dish.",
-  "description_bn": "পেঁয়াজ ও টমেটো দিয়ে ভাজা কলিজা, আর্মেনিয়ার পুষ্টিকর ঘরোয়া পদ।"
+  "description_bn": "পেঁয়াজ ও টমেটো দিয়ে ভাজা কলিজা, আর্মেনিয়ার পুষ্টিকর ঘরোয়া পদ।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kololak-am",
@@ -5946,7 +6154,11 @@
    "lemon"
   ],
   "description": "Armenian meatball soup with rice and herbs, a warming home soup.",
-  "description_bn": "ভাত ও ভেষজ দিয়ে আর্মেনিয়ার মাংসের বলের স্যুপ, উষ্ণ ঘরোয়া স্যুপ।"
+  "description_bn": "ভাত ও ভেষজ দিয়ে আর্মেনিয়ার মাংসের বলের স্যুপ, উষ্ণ ঘরোয়া স্যুপ।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lula-kebab-am",
@@ -6061,7 +6273,11 @@
    "tomato"
   ],
   "description": "Minced beef and lamb kebabs grilled over charcoal, an Armenian barbecue favourite.",
-  "description_bn": "কাঠকয়লায় গ্রিল করা কিমা করা গরু ও ভেড়ার মাংসের কাবাব, আর্মেনিয়ার বারবিকিউর প্রিয় পদ।"
+  "description_bn": "কাঠকয়লায় গ্রিল করা কিমা করা গরু ও ভেড়ার মাংসের কাবাব, আর্মেনিয়ার বারবিকিউর প্রিয় পদ।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tan-am",
@@ -6169,7 +6385,11 @@
    "black-pepper"
   ],
   "description": "Chilled yoghurt drink thinned with water, the refreshing Armenian summer drink.",
-  "description_bn": "পানি দিয়ে পাতলা করা ঠান্ডা দইয়ের পানীয়, আর্মেনিয়ার সতেজ গ্রীষ্মের পানীয়।"
+  "description_bn": "পানি দিয়ে পাতলা করা ঠান্ডা দইয়ের পানীয়, আর্মেনিয়ার সতেজ গ্রীষ্মের পানীয়।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "matnakash-am",
@@ -6276,7 +6496,11 @@
    "rosemary"
   ],
   "description": "Soft oval flatbread with a golden crust, the everyday bread of Armenia.",
-  "description_bn": "সোনালি খোসাযুক্ত নরম ডিম্বাকৃতি ফ্ল্যাটব্রেড, আর্মেনিয়ার প্রতিদিনের রুটি।"
+  "description_bn": "সোনালি খোসাযুক্ত নরম ডিম্বাকৃতি ফ্ল্যাটব্রেড, আর্মেনিয়ার প্রতিদিনের রুটি।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sujukh-am",
@@ -6384,7 +6608,11 @@
    "pistachio"
   ],
   "description": "Walnuts threaded on a string and dipped in thickened grape must, an Armenian festive sweet.",
-  "description_bn": "সুতায় গাঁথা আখরোট আঙুরের ঘন রসে ডুবিয়ে তৈরি, আর্মেনিয়ার উৎসবের মিষ্টি।"
+  "description_bn": "সুতায় গাঁথা আখরোট আঙুরের ঘন রসে ডুবিয়ে তৈরি, আর্মেনিয়ার উৎসবের মিষ্টি।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "basturma-am",
@@ -6493,7 +6721,11 @@
    "lemon"
   ],
   "description": "Air-dried cured beef coated in spiced fenugreek paste, the famed Armenian cured meat.",
-  "description_bn": "মশলাদার মেথির পেস্টে মোড়ানো বাতাসে শুকানো গরুর মাংস, আর্মেনিয়ার বিখ্যাত সংরক্ষিত মাংস।"
+  "description_bn": "মশলাদার মেথির পেস্টে মোড়ানো বাতাসে শুকানো গরুর মাংস, আর্মেনিয়ার বিখ্যাত সংরক্ষিত মাংস।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kufta-am",
@@ -6601,7 +6833,11 @@
    "lemon"
   ],
   "description": "Pounded beef and bulgur meatballs, poached or fried, a classic Armenian dish.",
-  "description_bn": "কুটে তৈরি গরুর মাংস ও বুলগুরের কিমার বল, সেদ্ধ বা ভাজা — আর্মেনিয়ার ক্লাসিক পদ।"
+  "description_bn": "কুটে তৈরি গরুর মাংস ও বুলগুরের কিমার বল, সেদ্ধ বা ভাজা — আর্মেনিয়ার ক্লাসিক পদ।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khash-am",
@@ -6717,7 +6953,11 @@
    "capsicum"
   ],
   "description": "Slow-boiled cow trotters eaten by hand with garlic and herbs, the ancient Armenian ritual meal.",
-  "description_bn": "রসুন ও ভেষজ দিয়ে হাতে খাওয়া ধীরে সেদ্ধ করা গরুর পায়া, আর্মেনিয়ার প্রাচীন আচারগত খাবার।"
+  "description_bn": "রসুন ও ভেষজ দিয়ে হাতে খাওয়া ধীরে সেদ্ধ করা গরুর পায়া, আর্মেনিয়ার প্রাচীন আচারগত খাবার।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arishta-pilaf",
@@ -6820,7 +7060,11 @@
    "parsley"
   ],
   "description": "Hand-rolled noodles toasted in butter and cooked into a pilaf.",
-  "description_bn": "হাতে বেলা নুডলস ভেজে মাখনে রান্না পিলাফ।"
+  "description_bn": "হাতে বেলা নুডলস ভেজে মাখনে রান্না পিলাফ।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "aveluk-apur",
@@ -6926,7 +7170,11 @@
    "roshun"
   ],
   "description": "Sour soup of dried wild sorrel with lentils, potato and walnuts.",
-  "description_bn": "শুকনো বুনো টক পাতা (আভেলুক) দিয়ে টক স্যুপ, ডাল, আলু ও আখরোট সহ।"
+  "description_bn": "শুকনো বুনো টক পাতা (আভেলুক) দিয়ে টক স্যুপ, ডাল, আলু ও আখরোট সহ।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "choreg",
@@ -7028,7 +7276,11 @@
   ],
   "optional": [],
   "description": "Braided Easter bread scented with mahleb, brushed golden with egg yolk.",
-  "description_bn": "মাহলেবের সুগন্ধে বোনা মিষ্টি ইস্টার রুটি।"
+  "description_bn": "মাহলেবের সুগন্ধে বোনা মিষ্টি ইস্টার রুটি।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "anoushabour",
@@ -7137,7 +7389,11 @@
    "pistachio"
   ],
   "description": "Sweet wheat pudding with dried fruit and nuts, served at Christmas and New Year.",
-  "description_bn": "শুকনো ফল ও বাদাম দিয়ে রান্না মিষ্টি গমের পুডিং, ক্রিসমাস ও নববর্ষের পদ।"
+  "description_bn": "শুকনো ফল ও বাদাম দিয়ে রান্না মিষ্টি গমের পুডিং, ক্রিসমাস ও নববর্ষের পদ।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khashlama-armenia",
@@ -7251,7 +7507,11 @@
    "dhonepata"
   ],
   "description": "Lamb and vegetables simmered gently in their own juices with bay leaf.",
-  "description_bn": "ভেড়ার মাংস ও সবজি তেজপাতা দিয়ে নিজের রসে ধীরে রান্না।"
+  "description_bn": "ভেড়ার মাংস ও সবজি তেজপাতা দিয়ে নিজের রসে ধীরে রান্না।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zhingyalov-khats",
@@ -7362,7 +7622,11 @@
    "black-pepper"
   ],
   "description": "A thin flatbread stuffed with wild herbs and greens, from Artsakh.",
-  "description_bn": "বুনো ভেষজ ও শাক ভরা পাতলা রুটি, আর্টসাখ অঞ্চলের।"
+  "description_bn": "বুনো ভেষজ ও শাক ভরা পাতলা রুটি, আর্টসাখ অঞ্চলের।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "boreg-armenia",
@@ -7473,7 +7737,11 @@
    "sesame-seeds"
   ],
   "description": "Crisp layers of pastry wrapped around a salty cheese filling.",
-  "description_bn": "নোনতা পনিরের পুর ভরা মচমচে পেস্ট্রির স্তর।"
+  "description_bn": "নোনতা পনিরের পুর ভরা মচমচে পেস্ট্রির স্তর।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vospi-apur",
@@ -7589,7 +7857,11 @@
    "black-pepper"
   ],
   "description": "A simple nourishing lentil soup with potato and carrot, finished with lemon.",
-  "description_bn": "আলু ও গাজর দিয়ে সহজ পুষ্টিকর মসুর ডালের স্যুপ, লেবু দিয়ে শেষ করা।"
+  "description_bn": "আলু ও গাজর দিয়ে সহজ পুষ্টিকর মসুর ডালের স্যুপ, লেবু দিয়ে শেষ করা।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "eech-armenia",
@@ -7700,7 +7972,11 @@
    "black-pepper"
   ],
   "description": "A bright bulgur salad with tomato, onion and parsley, dressed with lemon and olive oil.",
-  "description_bn": "টমেটো, পেঁয়াজ ও ধনেপাতার উজ্জ্বল বুলগুর সালাদ, লেবু ও অলিভ অয়েলে মাখানো।"
+  "description_bn": "টমেটো, পেঁয়াজ ও ধনেপাতার উজ্জ্বল বুলগুর সালাদ, লেবু ও অলিভ অয়েলে মাখানো।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ishkhan-trout",
@@ -7809,7 +8085,11 @@
    "piyaj"
   ],
   "description": "Lake Sevan trout grilled whole with lemon and herbs — Armenia's most famous fish.",
-  "description_bn": "সেভান হ্রদের ট্রাউট মাছ লেবু ও ভেষজে গ্রিল করা — আর্মেনিয়ার সবচেয়ে বিখ্যাত মাছ।"
+  "description_bn": "সেভান হ্রদের ট্রাউট মাছ লেবু ও ভেষজে গ্রিল করা — আর্মেনিয়ার সবচেয়ে বিখ্যাত মাছ।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yalanchi",
@@ -7923,7 +8203,11 @@
    "black-pepper"
   ],
   "description": "Grape leaves stuffed with herbed rice, currants and onion, served cold with lemon.",
-  "description_bn": "আঙুর পাতায় ভেষজ ভাত, কিশমিশ ও পেঁয়াজ ভরে লেবু দিয়ে ঠান্ডা পরিবেশন।"
+  "description_bn": "আঙুর পাতায় ভেষজ ভাত, কিশমিশ ও পেঁয়াজ ভরে লেবু দিয়ে ঠান্ডা পরিবেশন।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gata",
@@ -7975,7 +8259,7 @@
    "Serve at room temperature, store any leftovers covered in the fridge for up to 3 days, and reheat gently if you like it warm."
   ],
   "steps_bn": [
-   "ওভেন 180°C (350°F) তাপমাত্রায় গরম করুন এবং বেকিং ডিশে হালকা তেল মাখিয়ে বা বেকিং পেপার বিছিয়ে নিন, যাতে Gata লেগে না যায়৤",
+   "ওভেন 180°সে (350°ফা) তাপমাত্রায় গরম করুন এবং বেকিং ডিশে হালকা তেল মাখিয়ে বা বেকিং পেপার বিছিয়ে নিন, যাতে Gata লেগে না যায়৤",
    "ওপরের সব উপকরণ মেপে কাউন্টারে সাজিয়ে নিন, হাত ধুয়ে নিন এবং শুরু করার আগে পুরো রেসিপিটি একবার পড়ে নিন৤",
    "একটি বড় বাটিতে ডিম ও চিনি মাঝারি গতিতে প্রায় 3 মিনিট ফেটান, যতক্ষণ না মিশ্রণটি হালকা, ঘন ও ফুলে ওঠে৤",
    "গলানো মাখন, দুধ বা ক্রিম ও ভ্যানিলা দিয়ে কম গতিতে 1 মিনিট নাড়ুন, যতক্ষণ না সব মিশে যায়৤",
@@ -8031,7 +8315,11 @@
    "modhu"
   ],
   "description": "Armenian sweet flat cake with a sugary crust, the classic gata.",
-  "description_bn": "চিনির খাস্তা উপরিভাগসহ আর্মেনিয়ার মিষ্টি ফ্ল্যাট কেক, ক্লাসিক গাতা।"
+  "description_bn": "চিনির খাস্তা উপরিভাগসহ আর্মেনিয়ার মিষ্টি ফ্ল্যাট কেক, ক্লাসিক গাতা।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khashil",
@@ -8139,7 +8427,11 @@
    "lemon"
   ],
   "description": "Armenian wheat-flour porridge with butter and sugar, the khashil.",
-  "description_bn": "মাখন ও চিনি দিয়ে আর্মেনিয়ার গমের ময়দার পোরিজ, খাশিল।"
+  "description_bn": "মাখন ও চিনি দিয়ে আর্মেনিয়ার গমের ময়দার পোরিজ, খাশিল।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ghapama-rice",
@@ -8249,7 +8541,11 @@
    "daruchini"
   ],
   "description": "Pumpkin stuffed with sweet rice, dried fruit and honey — Armenia's festive ghapama, here with the rice version.",
-  "description_bn": "মিষ্টি ভাত, শুকনো ফল ও মধু ভরা কুমড়ো — আর্মেনিয়ার উৎসবের ঘাপামা।"
+  "description_bn": "মিষ্টি ভাত, শুকনো ফল ও মধু ভরা কুমড়ো — আর্মেনিয়ার উৎসবের ঘাপামা।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "topik",
@@ -8357,7 +8653,11 @@
    "dill"
   ],
   "description": "Armenian chickpea-stuffed potato balls with tahini, the Lenten topik.",
-  "description_bn": "তাহিনি দিয়ে আর্মেনিয়ার ছোলা ভরা আলুর বল, লেন্টের তোপিক।"
+  "description_bn": "তাহিনি দিয়ে আর্মেনিয়ার ছোলা ভরা আলুর বল, লেন্টের তোপিক।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nazook",
@@ -8409,7 +8709,7 @@
    "Serve at room temperature, store any leftovers covered in the fridge for up to 3 days, and reheat gently if you like it warm."
   ],
   "steps_bn": [
-   "ওভেন 180°C (350°F) তাপমাত্রায় গরম করুন এবং বেকিং ডিশে হালকা তেল মাখিয়ে বা বেকিং পেপার বিছিয়ে নিন, যাতে Nazook লেগে না যায়৤",
+   "ওভেন 180°সে (350°ফা) তাপমাত্রায় গরম করুন এবং বেকিং ডিশে হালকা তেল মাখিয়ে বা বেকিং পেপার বিছিয়ে নিন, যাতে Nazook লেগে না যায়৤",
    "ওপরের সব উপকরণ মেপে কাউন্টারে সাজিয়ে নিন, হাত ধুয়ে নিন এবং শুরু করার আগে পুরো রেসিপিটি একবার পড়ে নিন৤",
    "একটি বড় বাটিতে ডিম ও চিনি মাঝারি গতিতে প্রায় 3 মিনিট ফেটান, যতক্ষণ না মিশ্রণটি হালকা, ঘন ও ফুলে ওঠে৤",
    "গলানো মাখন, দুধ বা ক্রিম ও ভ্যানিলা দিয়ে কম গতিতে 1 মিনিট নাড়ুন, যতক্ষণ না সব মিশে যায়৤",
@@ -8465,7 +8765,11 @@
    "modhu"
   ],
   "description": "Armenian walnut-filled sweet bread, baked for celebrations.",
-  "description_bn": "আখরোট ভরা আর্মেনিয়ার মিষ্টি রুটি, উৎসবের জন্য বেক করা হয়।"
+  "description_bn": "আখরোট ভরা আর্মেনিয়ার মিষ্টি রুটি, উৎসবের জন্য বেক করা হয়।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "armenian-pilaf",
@@ -8575,7 +8879,11 @@
    "kishmish"
   ],
   "description": "Armenian rice pilaf with toasted vermicelli and butter.",
-  "description_bn": "ভাজা ভার্মিসেলি ও মাখন দিয়ে আর্মেনিয়ার ভাতের পিলাফ।"
+  "description_bn": "ভাজা ভার্মিসেলি ও মাখন দিয়ে আর্মেনিয়ার ভাতের পিলাফ।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "borani-armenia",
@@ -8683,7 +8991,11 @@
    "lemon"
   ],
   "description": "Armenian spinach in garlic yoghurt, the borani.",
-  "description_bn": "রসুনের দইয়ে আর্মেনিয়ার পালং শাক, বোরানি।"
+  "description_bn": "রসুনের দইয়ে আর্মেনিয়ার পালং শাক, বোরানি।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lahmajun-armenia",
@@ -8735,7 +9047,7 @@
    "Serve warm with a fresh salad or yogurt, and keep leftovers covered in the fridge for up to 2 days, reheating in a hot oven to crisp them again."
   ],
   "steps_bn": [
-   "ওভেন 190°C (375°F) তাপমাত্রায় গরম করুন, বেকিং ট্রেতে হালকা তেল মাখান এবং Lahmajun-এর সব উপকরণ কাউন্টারে সাজিয়ে নিন৤",
+   "ওভেন 190°সে (375°ফা) তাপমাত্রায় গরম করুন, বেকিং ট্রেতে হালকা তেল মাখান এবং Lahmajun-এর সব উপকরণ কাউন্টারে সাজিয়ে নিন৤",
    "আগে পুর তৈরি করুন: সবজি বা ফল কুচি করুন, পনির গুঁড়ো করুন এবং ভেষজ, লবণ ও গোলমরিচ দিয়ে বাটিতে মেশান৤",
    "ময়দার রেসিপি হলে ময়দা, ডিম ও মাখন পরিষ্কার ময়দা ছড়ানো জায়গায় 5 মিনিট মথুন, যতক্ষণ না মসৃণ ও আঠালো ভাব চলে যায়৤",
    "ময়দা পরিষ্কার কাপড়ে ঢেকে 20 মিনিট রাখুন, যাতে নরম হয়ে পাতলা করে বেলা সহজ হয়৤",
@@ -8791,7 +9103,11 @@
    "roshun"
   ],
   "description": "Armenian thin flatbread topped with spiced minced beef, tomato and onion — 'Armenian pizza'.",
-  "description_bn": "মশলাদার কিমা গরুর মাংস, টমেটো ও পেঁয়াজ দিয়ে পাতলা ফ্ল্যাটব্রেড — 'আর্মেনিয়ান পিজা'।"
+  "description_bn": "মশলাদার কিমা গরুর মাংস, টমেটো ও পেঁয়াজ দিয়ে পাতলা ফ্ল্যাটব্রেড — 'আর্মেনিয়ান পিজা'।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "manti-armenia-halal",
@@ -8907,7 +9223,11 @@
    "tomato-paste"
   ],
   "description": "Armenian baked dumplings with spiced meat, served with yogurt and butter — the halal version.",
-  "description_bn": "আর্মেনিয়ার বেক করা ডাম্পলিং, মশলাদার মাংসের পুর দিয়ে, দই ও মাখনের সঙ্গে — হালাল সংস্করণ।"
+  "description_bn": "আর্মেনিয়ার বেক করা ডাম্পলিং, মশলাদার মাংসের পুর দিয়ে, দই ও মাখনের সঙ্গে — হালাল সংস্করণ।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "spas-armenia",
@@ -9018,7 +9338,11 @@
    "black-pepper"
   ],
   "description": "Armenian yogurt soup with wheat berries and herbs, light, tangy and soothing.",
-  "description_bn": "আর্মেনিয়ার দইয়ের স্যুপ, গমের দানা ও ভেষজ দিয়ে, হালকা, টক ও প্রশান্তিদায়ক।"
+  "description_bn": "আর্মেনিয়ার দইয়ের স্যুপ, গমের দানা ও ভেষজ দিয়ে, হালকা, টক ও প্রশান্তিদায়ক।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ghapama",
@@ -9130,7 +9454,11 @@
    "apple"
   ],
   "description": "Pumpkin stuffed with sweet rice, dried fruit and nuts.",
-  "description_bn": "মিষ্টি ভাত, শুকনো ফল ও বাদাম ভরা কুমড়া।"
+  "description_bn": "মিষ্টি ভাত, শুকনো ফল ও বাদাম ভরা কুমড়া।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khorovats",
@@ -9244,7 +9572,11 @@
    "parsley"
   ],
   "description": "Armenian barbecue — skewered meat grilled over open coals.",
-  "description_bn": "আর্মেনিয়ান বারবিকিউ — কয়লার আগুনে গ্রিল করা শিকের মাংস।"
+  "description_bn": "আর্মেনিয়ান বারবিকিউ — কয়লার আগুনে গ্রিল করা শিকের মাংস।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tolma-armenian",
@@ -9351,7 +9683,11 @@
    "lemon"
   ],
   "description": "Vine leaves stuffed with spiced minced meat and rice, served with yogurt.",
-  "description_bn": "আঙুর পাতায় মশলাদার কিমা ও ভাত ভরে বানানো হয়, দইয়ের সাথে পরিবেশন করা হয়।"
+  "description_bn": "আঙুর পাতায় মশলাদার কিমা ও ভাত ভরে বানানো হয়, দইয়ের সাথে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "harissa-armenian",
@@ -9458,7 +9794,11 @@
    "ada"
   ],
   "description": "Wheat and chicken slow-cooked into a thick porridge — Armenia's national dish.",
-  "description_bn": "গম ও মুরগি ধীরে রান্না করে ঘন পায়েসের মতো বানানো হয় — আর্মেনিয়ার জাতীয় খাবার।"
+  "description_bn": "গম ও মুরগি ধীরে রান্না করে ঘন পায়েসের মতো বানানো হয় — আর্মেনিয়ার জাতীয় খাবার।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "armenian-lavash-bread",
@@ -9553,10 +9893,12 @@
    "vegetable-oil"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Armenian Lavash Bread is a Bread & Roti dish from Armenia.",
+  "description_bn": "আর্মেনিয়ান লাভাশ ব্রেড রেসিপি — Armenia এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Armenia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9668,10 +10010,12 @@
   "optional": [
    "sesame-seeds"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Armenian Choreg is a Bread & Roti dish from Armenia.",
+  "description_bn": "আর্মেনিয়ান চোরেগ রেসিপি — Armenia এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Armenia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9797,10 +10141,12 @@
    "dhone-gura",
    "lemon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Armenian Fish Kebab is a Fish & Seafood dish from Armenia.",
+  "description_bn": "আর্মেনিয়ান মাছের কাবাব রেসিপি — Armenia এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Armenia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9921,10 +10267,12 @@
    "dill",
    "lemon-wedges"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Armenian Trout Kebab is a Fish & Seafood dish from Armenia.",
+  "description_bn": "আর্মেনিয়ান ট্রাউট কাবাব রেসিপি — Armenia এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Armenia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10042,10 +10390,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Armenian Cucumber Tomato Salad is a Salad & Sides dish from Armenia.",
+  "description_bn": "আর্মেনিয়ান শসা-টমেটো সালাদ রেসিপি — Armenia এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Armenia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10164,10 +10514,12 @@
    "pani",
    "modhu"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Armenian Pakhlava is a Desserts & Sweets dish from Armenia.",
+  "description_bn": "আর্মেনিয়ান পাখলাভা রেসিপি — Armenia এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Armenia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10242,7 +10594,7 @@
    "kcal": 192,
    "protein": 0,
    "carbs": 48,
-   "fat": 0,
+   "fat": 1.3,
    "fiber_g": 1.5,
    "sugar_g": 48.0,
    "sodium_mg": 49,
@@ -10273,13 +10625,15 @@
    "turkish-delight"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Armenian Coffee is a Drinks dish from Armenia.",
+  "description_bn": "আর্মেনিয়ান কফি রেসিপি — Armenia এর একটি Drinks খাবার।",
   "unmatched_ingredients": [
    "1 small cezve (ibrik)",
    "2 small demitasse cups"
   ],
-  "cuisines": [],
+  "cuisines": [
+   "Armenia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10394,10 +10748,12 @@
    "black-pepper",
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Armenian Shish Kebab is a BBQ & Grill dish from Armenia.",
+  "description_bn": "আর্মেনিয়ান শিশ কাবাব রেসিপি — Armenia এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Armenia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10512,10 +10868,12 @@
    "black-pepper",
    "lavash"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Armenian Havgit is a Breakfast dish from Armenia.",
+  "description_bn": "আর্মেনিয়ান হাভগিত রেসিপি — Armenia এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Armenia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10633,7 +10991,11 @@
    "dhonepata"
   ],
   "description": "Hearty lentil soup with carrot, tomato and cumin.",
-  "description_bn": "গাজর, টমেটো ও জিরা দিয়ে তৈরি পুষ্টিকর ডালের স্যুপ।"
+  "description_bn": "গাজর, টমেটো ও জিরা দিয়ে তৈরি পুষ্টিকর ডালের স্যুপ।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "armenian-lavash",
@@ -10668,37 +11030,27 @@
    "Stir the yeast and sugar into the warm water and leave it for 10 minutes until it turns foamy. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
    "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Mix the flour and salt in a large bowl, then add the yeast water and the vegetable oil. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
-   "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Knead for about 8 minutes until the dough is smooth and firm. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
-   "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Cover the bowl and leave the dough to rest for 45 minutes. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
-   "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Divide the dough into 6 equal pieces and roll each one into a ball. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
-   "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Roll each ball out as thin as you can into a large oval on a floured surface. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
    "Look, smell and taste as you go: the food should look golden or soft, smell warm and fresh, and if it smells sharp or burnt, turn the heat down to low at once.",
    "Heat a large dry frying pan or flat griddle over medium-high heat. Cook on medium heat and wait until the underside turns golden before you turn it, because moving the food too early tears the surface and it will not brown evenly.",
    "Hot oil safety: stand back when you lower food into the oil, lower it away from you, and never pour water on hot oil, because it spatters and can burn you badly.",
-   "Cook each lavash for 1 to 2 minutes on each side until pale golden spots appear, then keep them wrapped in a cloth so they stay soft. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
-   "Look, smell and taste as you go: the food should look golden or soft, smell warm and fresh, and if it smells sharp or burnt, turn the heat down to low at once."
+   "Cook each lavash for 1 to 2 minutes on each side until pale golden spots appear, then keep them wrapped in a cloth so they stay soft. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step."
   ],
   "steps_bn": [
    "ইস্ট ও চিনি কুসুম গরম পানিতে মিশিয়ে ১০ মিনিট রেখে দিন, যতক্ষণ না ফেনা ওঠে৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
    "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "একটি বড় বাটিতে ময়দা ও লবণ মিশিয়ে ইস্টের পানি ও উদ্ভিজ্জ তেল যোগ করুন৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
-   "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "প্রায় ৮ মিনিট মথুন, যতক্ষণ না ডো মসৃণ ও শক্ত হয়৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
-   "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "বাটিটি ঢেকে ৪৫ মিনিট রেখে দিন৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
-   "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "ডো ৬টি সমান ভাগে ভাগ করে প্রতিটি বলের আকার দিন৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
-   "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "ময়দা ছড়ানো জায়গায় প্রতিটি বল যতটা সম্ভব পাতলা করে বড় ডিম্বাকৃতি করে বেলুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
    "দেখুন, গন্ধ শুঁকুন ও স্বাদ দেখে এগিয়ে যান: খাবারটি সোনালি বা নরম দেখাতে হবে, গন্ধ উষ্ণ ও তাজা হতে হবে, এবং তীব্র বা পোড়া গন্ধ পেলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤",
    "একটি বড় শুকনো ফ্রাইং প্যান বা তাওয়া মাঝারি-উচ্চ আঁচে গরম করুন৤ মাঝারি আঁচে রান্না করুন এবং নিচের দিক সোনালি না হওয়া পর্যন্ত উল্টাবেন না, কারণ আগেভাগে নাড়লে ওপরের অংশ ছিঁড়ে যায় এবং সমানভাবে বাদামি হয় না৤",
    "গরম তেলের নিরাপত্তা: তেলে খাবার নামানোর সময় দূরে দাঁড়ান, নিজের থেকে দূরে সরিয়ে নামান, এবং গরম তেলে কখনো পানি ঢালবেন না, কারণ এটি ছিটকে পড়ে মারাত্মকভাবে পুড়িয়ে দিতে পারে৤",
-   "প্রতিটি লাভাশ প্রতি পাশে ১ থেকে ২ মিনিট সেঁকুন, যতক্ষণ না হালকা সোনালি দাগ পড়ে, তারপর নরম রাখতে কাপড়ে মুড়িয়ে রাখুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
-   "দেখুন, গন্ধ শুঁকুন ও স্বাদ দেখে এগিয়ে যান: খাবারটি সোনালি বা নরম দেখাতে হবে, গন্ধ উষ্ণ ও তাজা হতে হবে, এবং তীব্র বা পোড়া গন্ধ পেলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤"
+   "প্রতিটি লাভাশ প্রতি পাশে ১ থেকে ২ মিনিট সেঁকুন, যতক্ষণ না হালকা সোনালি দাগ পড়ে, তারপর নরম রাখতে কাপড়ে মুড়িয়ে রাখুন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤"
   ],
   "photos": [
    "/img/recipes/armenian-lavash-1.webp",
@@ -10742,10 +11094,12 @@
    "vegetable-oil"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Armenian Lavash is a Bread & Roti dish from Armenia.",
+  "description_bn": "আর্মেনীয় লাভাশ রেসিপি — Armenia এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Armenia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10800,8 +11154,7 @@
    "Smell the smoke as it cooks: it should smell warm and woody, and a harsh acrid smell means the heat is too high.",
    "Grill the lula kebabs for 4 minutes on each side. Keep a pair of long tongs and a clean plate ready before you start, so you never have to leave hot meat on the grill while you search for them.",
    "Turning them once, until they are browned outside and cooked through. If the outside browns too fast, move the meat to a cooler part of the grill for 2 minutes, so the inside can catch up without burning.",
-   "Slide the kebabs off the skewers onto warm lavash with sliced tomato and onion and serve at once. This version uses only the halal ingredients listed. Wash your hands after touching raw meat, keep the raw meat away from cooked food, and never put cooked meat back on the plate that held it raw.",
-   "Heat the grill until it is properly hot before the meat goes on, because meat on a cold grill sticks and cooks unevenly."
+   "Slide the kebabs off the skewers onto warm lavash with sliced tomato and onion and serve at once. This version uses only the halal ingredients listed. Wash your hands after touching raw meat, keep the raw meat away from cooked food, and never put cooked meat back on the plate that held it raw."
   ],
   "steps_bn": [
    "একটি বড় বাটিতে কিমা করা ভেড়ার মাংস ও গরুর মাংস কোরানো পেঁয়াজ, পার্সলে, ধনেপাতা, প্যাপরিকা, লবণ, গোলমরিচ ও জিরা গুঁড়াসহ রাখুন৤ কাঁচা মাংস ধরার পর হাত ধুয়ে নিন, কাঁচা মাংস রান্না করা খাবার থেকে দূরে রাখুন, আর রান্না করা মাংস কাঁচা মাংস রাখা প্লেটে রাখবেন না৤",
@@ -10814,8 +11167,7 @@
    "রান্নার সময় ধোঁয়ার গন্ধ খেয়াল করুন: গরম ও কাঠের মতো গন্ধ আসা উচিত, আর তীব্র ঝাঁঝালো গন্ধ হলে আঁচ বেশি৤",
    "লুলা কাবাব প্রতিদিক ৪ মিনিট করে গ্রিল করুন৤ শুরু করার আগে লম্বা চিমটা ও পরিষ্কার প্লেট তৈরি রাখুন, যাতে গ্রিলে গরম মাংস রেখে সেগুলো খুঁজতে না হয়৤",
    "একবার উল্টে দিন, যতক্ষণ না বাইরে বাদামি হয় ও ভেতরে পুরোপুরি সেদ্ধ হয়৤ বাইরে খুব তাড়াতাড়ি বাদামি হলে মাংস ২ মিনিটের জন্য গ্রিলের ঠান্ডা দিকে সরিয়ে নিন, যাতে পুড়ে না গিয়ে ভেতরটা রান্না হতে পারে৤",
-   "কাবাব শিক থেকে খুলে গরম লাভাশে কাটা টমেটো ও পেঁয়াজসহ বসিয়ে সঙ্গে সঙ্গে পরিবেশন করুন৤ এই রেসিপিতে তালিকাভুক্ত হালাল উপকরণই ব্যবহার করা হয়েছে৤ কাঁচা মাংস ধরার পর হাত ধুয়ে নিন, কাঁচা মাংস রান্না করা খাবার থেকে দূরে রাখুন, আর রান্না করা মাংস কাঁচা মাংস রাখা প্লেটে রাখবেন না৤",
-   "মাংস দেওয়ার আগে গ্রিল ভালোভাবে গরম করে নিন, কারণ ঠান্ডা গ্রিলে মাংস লেগে যায় আর অসমানভাবে রান্না হয়৤"
+   "কাবাব শিক থেকে খুলে গরম লাভাশে কাটা টমেটো ও পেঁয়াজসহ বসিয়ে সঙ্গে সঙ্গে পরিবেশন করুন৤ এই রেসিপিতে তালিকাভুক্ত হালাল উপকরণই ব্যবহার করা হয়েছে৤ কাঁচা মাংস ধরার পর হাত ধুয়ে নিন, কাঁচা মাংস রান্না করা খাবার থেকে দূরে রাখুন, আর রান্না করা মাংস কাঁচা মাংস রাখা প্লেটে রাখবেন না৤"
   ],
   "photos": [
    "/img/recipes/armenian-lula-kebab-1.webp",
@@ -10866,10 +11218,12 @@
    "lavash-flatbread",
    "tomato"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Armenian Lula Kebab is a BBQ & Grill dish from Armenia.",
+  "description_bn": "আর্মেনিয়ান লুলা কাবাব রেসিপি — Armenia এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Armenia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10989,10 +11343,12 @@
    "egg-yolk",
    "walnut"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Armenian Gata is a Desserts & Sweets dish from Armenia.",
+  "description_bn": "আর্মেনিয়ান গাতা রেসিপি — Armenia এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Armenia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11107,10 +11463,12 @@
    "dill",
    "lemon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Armenian Grilled Trout is a Fish & Seafood dish from Armenia.",
+  "description_bn": "আর্মেনীয় গ্রিল করা ট্রাউট রেসিপি — Armenia এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Armenia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11225,10 +11583,12 @@
    "lobon-chikon",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Armenian Spas Soup is a Soup dish from Armenia.",
+  "description_bn": "আর্মেনিয়ান স্পাস স্যুপ রেসিপি — Armenia এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Armenia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11343,10 +11703,12 @@
    "butter",
    "plain-yoghurt"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Armenian Manti is a Noodles & Pasta dish from Armenia.",
+  "description_bn": "আর্মেনিয়ান মানতি রেসিপি — Armenia এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Armenia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11454,10 +11816,12 @@
   "optional": [
    "moida"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Armenian Matnakash is a Bread & Roti dish from Armenia.",
+  "description_bn": "আর্মেনিয়ান মাতনাকাশ রেসিপি — Armenia এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Armenia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11569,10 +11933,12 @@
   "optional": [
    "olive-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Armenian Lentil Kofta (Vospov Kufta) is a Vegetarian dish from Armenia.",
+  "description_bn": "আর্মেনিয়ান লেন্টিল কুফতা রেসিপি — Armenia এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Armenia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11691,10 +12057,12 @@
    "black-pepper",
    "lettuce-leaves"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Armenian Eetch is a Salad & Sides dish from Armenia.",
+  "description_bn": "আর্মেনিয়ান ইচ রেসিপি — Armenia এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Armenia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11809,14 +12177,15 @@
   ],
   "optional": [
    "tomato",
-   "eggplant"
+   "eggplant",
+   "mixed-herbs"
   ],
-  "description": "",
-  "description_bn": "",
-  "unmatched_ingredients": [
-   "Fresh herbs, to serve"
+  "description": "Armenian Khorovats is a BBQ & Grill dish from Armenia.",
+  "description_bn": "আর্মেনিয়ান খোরোভাৎস রেসিপি — Armenia এর একটি BBQ & Grill খাবার।",
+  "unmatched_ingredients": [],
+  "cuisines": [
+   "Armenia"
   ],
-  "cuisines": [],
   "unified_from": "blog"
  },
  {
@@ -11894,7 +12263,7 @@
    "fat": 16,
    "fiber_g": 1.7,
    "sugar_g": 28.0,
-   "sodium_mg": 5878,
+   "sodium_mg": 1369,
    "saturated_fat_g": 10.2,
    "vitamin_a_mcg": 281.0,
    "vitamin_c_mg": 83.0,
@@ -11911,7 +12280,7 @@
    "magnesium_mg": 106.1,
    "zinc_mg": 3.4
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "plain-yogurt",
@@ -11923,10 +12292,12 @@
    "ice"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Armenian Tan is a Drinks dish from Armenia.",
+  "description_bn": "আর্মেনিয়ান তান রেসিপি — Armenia এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Armenia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -12039,7 +12410,11 @@
    "butter"
   ],
   "description": "Iranian thin flaky flatbread, the most common bread in Iran and the Caucasus.",
-  "description_bn": "ইরানের পাতলা ফ্ল্যাটব্রেড, ইরান ও ককেশাসের সবচেয়ে সাধারণ রুটি।"
+  "description_bn": "ইরানের পাতলা ফ্ল্যাটব্রেড, ইরান ও ককেশাসের সবচেয়ে সাধারণ রুটি।",
+  "cuisines": [
+   "Armenia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "armenian-veg-pilaf",
@@ -12079,10 +12454,10 @@
    "মাখন"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Carrot, Green Peas, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Carrot, Green Peas, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Basmati Rice (General), Carrot, Green Peas and Tomato and stir to mix everything together.",
+   "Add Basmati Rice, Carrot, Green Peas and Tomato and stir to mix everything together.",
    "Cover, lower the heat, and cook until the rice is tender.",
    "Stir in Black Pepper, Capsicum and Butter near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -12101,7 +12476,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1100.3,
    "protein": 27.5,
@@ -12145,7 +12520,10 @@
   "description": "Fragrant pilaf with carrot, peas and garden vegetables.",
   "description_bn": "গাজর, মটরশুঁটি ও বাগানের সবজি দিয়ে তৈরি সুগন্ধি পোলাও।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-eggplant-pilaf",
@@ -12185,10 +12563,10 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Brinjal, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Eggplant, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and Black Pepper and stir until fragrant.",
-   "Add Basmati Rice (General), Brinjal and Tomato and stir to mix everything together.",
+   "Add Basmati Rice, Eggplant and Tomato and stir to mix everything together.",
    "Cover, lower the heat, and cook until the rice is tender.",
    "Stir in Capsicum, Butter and Lemon near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -12207,7 +12585,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 989.8,
    "protein": 20.6,
@@ -12251,7 +12629,10 @@
   "description": "Rich pilaf with aubergine, tomato and fresh herbs.",
   "description_bn": "বেগুন, টমেটো ও তাজা ভেষজ দিয়ে তৈরি সমৃদ্ধ পোলাও।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-mushroom-pilaf",
@@ -12291,10 +12672,10 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Mushroom and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Mushroom and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and Black Pepper and stir until fragrant.",
-   "Add Basmati Rice (General) and Mushroom and stir to mix everything together.",
+   "Add Basmati Rice and Mushroom and stir to mix everything together.",
    "Cover, lower the heat, and cook until the rice is tender.",
    "Stir in Tomato, Capsicum and Lemon near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -12313,7 +12694,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 985.3,
    "protein": 23.7,
@@ -12357,7 +12738,10 @@
   "description": "Buttery pilaf with mushrooms, onion and herbs.",
   "description_bn": "মাশরুম, পেঁয়াজ ও ভেষজ দিয়ে তৈরি মাখনের পোলাও।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-cucumber-salad",
@@ -12415,7 +12799,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 312.7,
    "protein": 5.7,
@@ -12458,7 +12842,10 @@
   "description": "Crisp cucumber and tomato salad with lemon and herbs.",
   "description_bn": "লেবু ও ভেষজ দিয়ে তৈরি মুচমুচে শসা ও টমেটোর সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-beet-salad",
@@ -12496,7 +12883,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash Beetroot, Walnut and Onion and cut into even pieces.",
+   "Wash Beetroot and Onion and cut into even pieces.",
    "Put Beetroot and Walnut in a large bowl.",
    "Drizzle over Olive Oil and toss gently.",
    "Sprinkle over Garlic and Coriander Leaves and toss once more.",
@@ -12505,7 +12892,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "বিটরুট, আখরোট ও পেঁয়াজ ধুয়ে সমান টুকরো করে কাটুন।",
+   "বিটরুট ও পেঁয়াজ ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে বিটরুট ও আখরোট রাখুন।",
    "উপরে জলপাই তেল ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে রসুন ও ধনেপাতা ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -12516,7 +12903,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 517.8,
    "protein": 10.0,
@@ -12559,7 +12946,10 @@
   "description": "Earthy beet salad with walnuts, garlic and herbs.",
   "description_bn": "আখরোট, রসুন ও ভেষজ দিয়ে তৈরি মাটির স্বাদের বিটের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-lentil-salad",
@@ -12617,7 +13007,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 818.2,
    "protein": 41.5,
@@ -12660,7 +13050,10 @@
   "description": "Bright lentil salad with tomato, onion and lemon.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে তৈরি উজ্জ্বল মসুরের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-potato-soup",
@@ -12722,7 +13115,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 424.3,
    "protein": 9.4,
@@ -12766,7 +13159,10 @@
   "description": "Simple hearty potato soup with carrot, celery and herbs.",
   "description_bn": "গাজর, সেলারি ও ভেষজ দিয়ে তৈরি সরল সমৃদ্ধ আলুর ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-apricot-jam",
@@ -12802,7 +13198,7 @@
    "গোলাপ জল"
   ],
   "steps_en": [
-   "Wash and prepare Apricot, Sugar, Lemon, Water and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Apricot and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Apricot, Sugar, Lemon, Water, Vanilla Bean and Rose Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -12811,7 +13207,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "খুবানি, চিনি, লেবু, পানি ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "খুবানি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "খুবানি, চিনি, লেবু, পানি, ভ্যানিলা বিন ও গোলাপ জল দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -12822,7 +13218,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 294.2,
    "protein": 8.4,
@@ -12864,7 +13260,10 @@
   "description": "Golden apricot jam, sweet with a touch of lemon.",
   "description_bn": "লেবুর হালকা টক ভাবসহ সোনালি খুবানির জ্যাম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-cherry-jam",
@@ -12900,7 +13299,7 @@
    "গোলাপ জল"
   ],
   "steps_en": [
-   "Wash and prepare Cherry, Sugar, Lemon, Water and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cherry and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Cherry, Sugar, Lemon, Water, Vanilla Bean and Rose Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -12909,7 +13308,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "চেরি, চিনি, লেবু, পানি ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চেরি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "চেরি, চিনি, লেবু, পানি, ভ্যানিলা বিন ও গোলাপ জল দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -12920,7 +13319,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 296.2,
    "protein": 8.0,
@@ -12962,7 +13361,10 @@
   "description": "Deep red cherry jam with lemon and vanilla.",
   "description_bn": "লেবু ও ভ্যানিলা দিয়ে তৈরি গাঢ় লাল চেরির জ্যাম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-walnut-jam",
@@ -12998,7 +13400,7 @@
    "গোলাপ জল"
   ],
   "steps_en": [
-   "Wash and prepare Walnut, Sugar, Lemon and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
    "Add Walnut, Sugar, Lemon, Water and Rose Water and stir to mix everything together.",
@@ -13008,7 +13410,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আখরোট, চিনি, লেবু ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আখরোট, চিনি, লেবু, পানি ও গোলাপ জল দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13020,7 +13422,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 274.2,
    "protein": 5.3,
@@ -13062,7 +13464,10 @@
   "description": "Dark walnut preserve with cinnamon and lemon.",
   "description_bn": "দারুচিনি ও লেবু দিয়ে তৈরি গাঢ় আখরোটের মোরব্বা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "tolma-cabbage-am",
@@ -13124,7 +13529,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1355.8,
    "protein": 71.9,
@@ -13168,7 +13573,10 @@
   "description": "Cabbage leaves stuffed with minced beef and rice, gently braised.",
   "description_bn": "কিমা গরুর মাংস ও ভাত ভরা বাঁধাকপির পাতা, হালকা ঝোলে রান্না।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "khorovats-beef-am",
@@ -13208,17 +13616,17 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Onion, Tomato, Capsicum, Parsley and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Onion, Tomato, Capsicum and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Beef, Tomato, Capsicum and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Eggplant (Brinjal) and Garlic near the end so they stay fresh.",
+   "Stir in Eggplant and Garlic near the end so they stay fresh.",
    "Sprinkle over Parsley and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, পেঁয়াজ, টমেটো, ক্যাপসিকাম, পার্সলে ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, পেঁয়াজ, টমেটো, ক্যাপসিকাম ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর মাংস, টমেটো, ক্যাপসিকাম ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13230,7 +13638,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 840.3,
    "protein": 58.5,
@@ -13274,7 +13682,10 @@
   "description": "Charcoal grilled beef skewers with onion and tomato.",
   "description_bn": "কাঠকয়লায় গ্রিল করা গরুর শিক কাবাব, পেঁয়াজ ও টমেটোসহ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "baked-ishkhan-am",
@@ -13314,7 +13725,7 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Trout, Lemon, Parsley, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Trout, Lemon, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Rub Trout, Lemon and Tomato all over with Garlic and Black Pepper.",
    "Brush the grill pan with Butter and heat it over medium-high heat.",
    "Grill Trout, Lemon and Tomato until cooked through and lightly charred at the edges, turning once.",
@@ -13323,7 +13734,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ট্রাউট মাছ, লেবু, পার্সলে, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ট্রাউট মাছ, লেবু, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "ট্রাউট মাছ, লেবু ও টমেটো-এর গায়ে রসুন ও গোলমরিচ ভালো করে মাখুন।",
    "গ্রিল প্যানে মাখন মাখিয়ে মাঝারি-বেশি আঁচে গরম করুন।",
    "ট্রাউট মাছ, লেবু ও টমেটো গ্রিল করুন, একবার উল্টে, যতক্ষণ না ভালোভাবে রান্না হয় ও কিনারায় হালকা পোড়া দাগ পড়ে।",
@@ -13334,7 +13745,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 475.9,
    "protein": 46.5,
@@ -13378,7 +13789,10 @@
   "description": "Baked Sevan trout with lemon, garlic and fresh herbs.",
   "description_bn": "লেবু, রসুন ও তাজা ভেষজ দিয়ে বেক করা সেভান ট্রাউট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-fish-soup",
@@ -13418,7 +13832,7 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Trout, Onion, Potato, Carrot, Tomato, Parsley and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Trout, Onion, Potato, Carrot, Tomato and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Trout, Potato, Carrot, Tomato and Lemon and stir to mix everything together.",
@@ -13428,7 +13842,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ট্রাউট মাছ, পেঁয়াজ, আলু, গাজর, টমেটো, পার্সলে ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ট্রাউট মাছ, পেঁয়াজ, আলু, গাজর, টমেটো ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ট্রাউট মাছ, আলু, গাজর, টমেটো ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13440,7 +13854,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 494.8,
    "protein": 48.9,
@@ -13484,7 +13898,10 @@
   "description": "Clear fish soup with potato, carrot and fresh herbs.",
   "description_bn": "আলু, গাজর ও তাজা ভেষজ দিয়ে পরিষ্কার মাছের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-lamb-stew",
@@ -13524,17 +13941,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Lamb, Onion, Tomato, Potato, Capsicum and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lamb, Onion, Tomato, Potato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Lamb, Tomato, Potato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and the stew has thickened a little.",
-   "Stir in Eggplant (Brinjal) and Lemon near the end so they stay fresh.",
+   "Stir in Eggplant and Lemon near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ভেড়ার মাংস, পেঁয়াজ, টমেটো, আলু, ক্যাপসিকাম ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার মাংস, পেঁয়াজ, টমেটো, আলু ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভেড়ার মাংস, টমেটো, আলু ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13546,7 +13963,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 765.0,
    "protein": 47.1,
@@ -13590,7 +14007,10 @@
   "description": "Slow cooked lamb stew with potato, tomato and sweet pepper.",
   "description_bn": "আলু, টমেটো ও মিষ্টি মরিচ দিয়ে ধীরে রান্না ভেড়ার মাংসের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-mushroom-soup",
@@ -13630,7 +14050,7 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Mushroom, Onion, Potato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mushroom, Onion and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Mushroom, Potato and Cream and stir to mix everything together.",
@@ -13640,7 +14060,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মাশরুম, পেঁয়াজ, আলু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মাশরুম, পেঁয়াজ ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মাশরুম, আলু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13652,7 +14072,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 508.4,
    "protein": 12.3,
@@ -13696,7 +14116,10 @@
   "description": "Creamy mushroom soup with potato and fresh parsley.",
   "description_bn": "আলু ও তাজা পার্সলে দিয়ে মোলায়েম মাশরুম স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-eggplant-stew",
@@ -13736,17 +14159,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Tomato, Onion, Capsicum and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Eggplant (Brinjal), Tomato and Capsicum and stir to mix everything together.",
+   "Add Eggplant, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and the stew has thickened a little.",
    "Stir in Lemon and Coriander Leaves near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেগুন, টমেটো, পেঁয়াজ, ক্যাপসিকাম ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বেগুন, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বেগুন, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13758,7 +14181,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 342.6,
    "protein": 6.8,
@@ -13802,7 +14225,10 @@
   "description": "Braised eggplant stew with tomato, pepper and garlic.",
   "description_bn": "টমেটো, মরিচ ও রসুন দিয়ে রান্না বেগুনের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-zucchini-stew",
@@ -13842,7 +14268,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Zucchini, Tomato, Onion, Capsicum and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Zucchini, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Zucchini, Tomato and Capsicum and stir to mix everything together.",
@@ -13852,7 +14278,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "জুকিনি, টমেটো, পেঁয়াজ, ক্যাপসিকাম ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "জুকিনি, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "জুকিনি, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13864,7 +14290,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 330.6,
    "protein": 7.1,
@@ -13908,7 +14334,10 @@
   "description": "Braised zucchini stew with tomato, pepper and garlic.",
   "description_bn": "টমেটো, মরিচ ও রসুন দিয়ে রান্না জুকিনির স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-cauliflower-stew",
@@ -13948,7 +14377,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Cauliflower, Tomato, Onion, Capsicum and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cauliflower, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Cauliflower, Tomato and Capsicum and stir to mix everything together.",
@@ -13958,7 +14387,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ফুলকপি, টমেটো, পেঁয়াজ, ক্যাপসিকাম ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ফুলকপি, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ফুলকপি, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13970,7 +14399,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 342.6,
    "protein": 8.1,
@@ -14014,7 +14443,10 @@
   "description": "Braised cauliflower stew with tomato, pepper and garlic.",
   "description_bn": "টমেটো, মরিচ ও রসুন দিয়ে রান্না ফুলকপির স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-carrot-soup",
@@ -14054,7 +14486,7 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Carrot, Onion, Potato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Carrot, Onion and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Carrot, Potato and Cream and stir to mix everything together.",
@@ -14064,7 +14496,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গাজর, পেঁয়াজ, আলু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গাজর, পেঁয়াজ ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গাজর, আলু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14076,7 +14508,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 516.4,
    "protein": 8.6,
@@ -14120,7 +14552,10 @@
   "description": "Smooth carrot soup with potato, butter and cream.",
   "description_bn": "আলু, মাখন ও ক্রিম দিয়ে মোলায়েম গাজরের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-chicken-kebab",
@@ -14160,7 +14595,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Onion, Lemon, Parsley and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion, Lemon and Tomato — cut them into even pieces so they cook at the same speed.",
    "Rub Chicken, Lemon and Tomato all over with Black Pepper and Paprika.",
    "Brush the grill pan with Olive Oil and heat it over medium-high heat.",
    "Grill Chicken, Lemon and Tomato until cooked through and lightly charred at the edges, turning once.",
@@ -14169,7 +14604,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, পেঁয়াজ, লেবু, পার্সলে ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ, লেবু ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "মুরগি, লেবু ও টমেটো-এর গায়ে গোলমরিচ ও পাপরিকা ভালো করে মাখুন।",
    "গ্রিল প্যানে জলপাই তেল মাখিয়ে মাঝারি-বেশি আঁচে গরম করুন।",
    "মুরগি, লেবু ও টমেটো গ্রিল করুন, একবার উল্টে, যতক্ষণ না ভালোভাবে রান্না হয় ও কিনারায় হালকা পোড়া দাগ পড়ে।",
@@ -14180,7 +14615,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 634.3,
    "protein": 67.3,
@@ -14224,7 +14659,10 @@
   "description": "Grilled chicken kebab marinated in lemon, paprika and parsley.",
   "description_bn": "লেবু, প্যাপরিকা ও পার্সলে মাখিয়ে গ্রিল করা মুরগির কাবাব।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-beef-kebab",
@@ -14264,16 +14702,16 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Beef Mince (Keema), Onion, Parsley, Tomato and Lemon — cut them into even pieces so they cook at the same speed.",
-   "Rub Beef Mince (Keema), Tomato and Lemon all over with Black Pepper and Paprika.",
+   "Wash and prepare Beef Mince, Onion, Tomato and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Rub Beef Mince, Tomato and Lemon all over with Black Pepper and Paprika.",
    "Brush the grill pan with Olive Oil and heat it over medium-high heat.",
-   "Grill Beef Mince (Keema), Tomato and Lemon until cooked through and lightly charred at the edges, turning once.",
+   "Grill Beef Mince, Tomato and Lemon until cooked through and lightly charred at the edges, turning once.",
    "Serve with Capsicum and Coriander Leaves on the side.",
    "Sprinkle over Parsley and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর কিমা, পেঁয়াজ, পার্সলে, টমেটো ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা, পেঁয়াজ, টমেটো ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "গরুর কিমা, টমেটো ও লেবু-এর গায়ে গোলমরিচ ও পাপরিকা ভালো করে মাখুন।",
    "গ্রিল প্যানে জলপাই তেল মাখিয়ে মাঝারি-বেশি আঁচে গরম করুন।",
    "গরুর কিমা, টমেটো ও লেবু গ্রিল করুন, একবার উল্টে, যতক্ষণ না ভালোভাবে রান্না হয় ও কিনারায় হালকা পোড়া দাগ পড়ে।",
@@ -14284,7 +14722,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 626.8,
    "protein": 33.2,
@@ -14328,7 +14766,10 @@
   "description": "Grilled minced beef kebab with onion, parsley and paprika.",
   "description_bn": "পেঁয়াজ, পার্সলে ও প্যাপরিকা দিয়ে গ্রিল করা কিমার গরুর কাবাব।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-roast-potatoes",
@@ -14386,7 +14827,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 356.6,
    "protein": 5.7,
@@ -14429,7 +14870,10 @@
   "description": "Crisp roast potatoes with garlic, rosemary and lemon.",
   "description_bn": "রসুন, রোজমেরি ও লেবু দিয়ে মুচমুচে ভাজা আলু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-stuffed-peppers",
@@ -14491,7 +14935,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1035.1,
    "protein": 19.5,
@@ -14535,7 +14979,10 @@
   "description": "Sweet peppers stuffed with rice, tomato and herbs.",
   "description_bn": "ভাত, টমেটো ও ভেষজ দিয়ে ভরা মিষ্টি ক্যাপসিকাম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-yogurt-cucumber-soup",
@@ -14574,7 +15021,7 @@
   ],
   "steps_en": [
    "Wash and prepare Cucumber — cut them into even pieces so they cook at the same speed.",
-   "Heat Yogurt (Doi) and Olive Oil in a large pot over medium heat.",
+   "Heat Yogurt and Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves, Mint and Black Pepper and stir until fragrant.",
    "Add Cucumber and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
@@ -14595,7 +15042,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 344.0,
    "protein": 7.6,
@@ -14638,7 +15085,10 @@
   "description": "Cool yogurt soup with cucumber, garlic and mint.",
   "description_bn": "শসা, রসুন ও পুদিনা দিয়ে তৈরি ঠান্ডা দইয়ের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-cheese-bread",
@@ -14676,7 +15126,7 @@
    "তিল"
   ],
   "steps_en": [
-   "Mix Moida (Refined Flour), Egg, Yeast and Sugar and knead into a soft dough.",
+   "Mix Refined Flour, Egg, Yeast and Sugar and knead into a soft dough.",
    "Rest the dough for a few minutes.",
    "Heat Mozzarella, Butter and Milk in a pan over medium heat.",
    "Roll out portions of the dough and cook each one in the pan until golden spots appear on both sides.",
@@ -14696,7 +15146,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1437.8,
    "protein": 62.3,
@@ -14739,7 +15189,10 @@
   "description": "Soft baked bread filled with melted cheese.",
   "description_bn": "গলানো পনির দিয়ে ভরা নরম বেক করা রুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-apricot-cake",
@@ -14779,9 +15232,9 @@
    "দারুচিনি"
   ],
   "steps_en": [
-   "Measure out Apricot, Moida (Refined Flour), Sugar, Egg, Baking Powder, Vanilla Bean and Lemon so everything is ready before you start.",
+   "Measure out Apricot, Refined Flour, Sugar, Egg, Baking Powder, Vanilla Bean and Lemon so everything is ready before you start.",
    "Melt Butter and mix into the bowl.",
-   "Mix Apricot, Moida (Refined Flour), Sugar, Egg, Baking Powder, Vanilla Bean and Lemon together in a large bowl until well combined.",
+   "Mix Apricot, Refined Flour, Sugar, Egg, Baking Powder, Vanilla Bean and Lemon together in a large bowl until well combined.",
    "Fold in Walnut and Cinnamon.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -14799,7 +15252,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1309.9,
    "protein": 40.3,
@@ -14843,7 +15296,10 @@
   "description": "Soft apricot cake with vanilla and lemon.",
   "description_bn": "ভ্যানিলা ও লেবু দিয়ে তৈরি নরম খুবানির কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-cherry-cake",
@@ -14883,9 +15339,9 @@
    "দারুচিনি"
   ],
   "steps_en": [
-   "Measure out Cherry, Moida (Refined Flour), Sugar, Egg, Baking Powder, Vanilla Bean and Lemon so everything is ready before you start.",
+   "Measure out Cherry, Refined Flour, Sugar, Egg, Baking Powder, Vanilla Bean and Lemon so everything is ready before you start.",
    "Melt Butter and mix into the bowl.",
-   "Mix Cherry, Moida (Refined Flour), Sugar, Egg, Baking Powder, Vanilla Bean and Lemon together in a large bowl until well combined.",
+   "Mix Cherry, Refined Flour, Sugar, Egg, Baking Powder, Vanilla Bean and Lemon together in a large bowl until well combined.",
    "Fold in Walnut and Cinnamon.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -14903,7 +15359,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1311.9,
    "protein": 39.9,
@@ -14947,7 +15403,10 @@
   "description": "Soft cherry cake with vanilla and lemon.",
   "description_bn": "ভ্যানিলা ও লেবু দিয়ে তৈরি নরম চেরির কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-walnut-bread",
@@ -14985,7 +15444,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Mix Moida (Refined Flour), Walnut, Yeast and Sugar and knead into a soft dough.",
+   "Mix Refined Flour, Walnut, Yeast and Sugar and knead into a soft dough.",
    "Rest the dough for a few minutes.",
    "Heat Milk and Butter in a pan over medium heat.",
    "Add Cinnamon and stir until fragrant.",
@@ -15007,7 +15466,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1181.5,
    "protein": 31.1,
@@ -15050,7 +15509,10 @@
   "description": "Sweet walnut bread scented with cinnamon.",
   "description_bn": "দারুচিনির সুগন্ধে মিষ্টি আখরোটের রুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "aveluk-salad-am",
@@ -15082,7 +15544,7 @@
    "ডালিমের গুড়"
   ],
   "steps_en": [
-   "Wash Walnut, Onion, Lemon and Parsley and cut into even pieces.",
+   "Wash Onion and Lemon and cut into even pieces.",
    "Put Walnut and Lemon in a large bowl.",
    "Drizzle over Olive Oil, Pomegranate Molasses and Lemon and toss gently.",
    "Add Pomegranate Molasses and mix once more.",
@@ -15090,7 +15552,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "আখরোট, পেঁয়াজ, লেবু ও পার্সলে ধুয়ে সমান টুকরো করে কাটুন।",
+   "পেঁয়াজ ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে আখরোট ও লেবু রাখুন।",
    "উপরে জলপাই তেল, ডালিমের গুড় ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "ডালিমের গুড় যোগ করে আরও একবার মিশিয়ে নিন।",
@@ -15100,7 +15562,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 561.1,
    "protein": 6.5,
@@ -15140,7 +15602,10 @@
   "description": "Mountain sorrel salad tossed with walnuts, onion and lemon dressing.",
   "description_bn": "পাহাড়ি সোরেলের সালাদ, আখরোট, পেঁয়াজ ও লেবুর ড্রেসিংয়ে মেশানো হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "brduch-am",
@@ -15172,7 +15637,7 @@
    "পেঁয়াজ পাতা"
   ],
   "steps_en": [
-   "Wash and prepare Lavash, Parsley, Cucumber and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cucumber and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Feta Cheese in a large pot over medium heat.",
    "Add Lavash, Cucumber and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -15181,7 +15646,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "লাভাশ, পার্সলে, শসা ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "শসা ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ফেটা পনির গরম করুন।",
    "লাভাশ, শসা ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15192,7 +15657,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 599.1,
    "protein": 26.4,
@@ -15232,7 +15697,10 @@
   "description": "Lavash flatbread wrapped around cheese, fresh herbs and vegetables.",
   "description_bn": "লাভাশ রুটিতে পনির, তাজা ভেষজ ও সবজি মুড়িয়ে খাওয়া হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "eggplant-caviar-am",
@@ -15266,17 +15734,17 @@
    "আখরোট"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Tomato, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Eggplant (Brinjal) and Tomato and stir to mix everything together.",
+   "Add Eggplant and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Walnut near the end so it stays fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেগুন, টমেটো, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বেগুন, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "বেগুন ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15288,7 +15756,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 487.0,
    "protein": 9.0,
@@ -15329,7 +15797,10 @@
   "description": "Smoky mashed eggplant spread with tomato, onion and garlic.",
   "description_bn": "ধোঁয়াটে স্বাদের ম্যাশ করা বেগুন, টমেটো, পেঁয়াজ ও রসুনের স্প্রেড।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "stuffed-eggplant-am",
@@ -15363,17 +15834,17 @@
    "পাপরিকা"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Beef Mince (Keema), Long-Grain White Rice, Tomato, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant, Beef Mince, Long-Grain White Rice, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Eggplant (Brinjal), Beef Mince (Keema), Long-Grain White Rice and Tomato and stir to mix everything together.",
+   "Add Eggplant, Beef Mince, Long-Grain White Rice and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Paprika near the end so it stays fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেগুন, গরুর কিমা, লম্বা দানার সাদা চাল, টমেটো, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বেগুন, গরুর কিমা, লম্বা দানার সাদা চাল, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "বেগুন, গরুর কিমা, লম্বা দানার সাদা চাল ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15385,7 +15856,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1165.7,
    "protein": 46.6,
@@ -15426,7 +15897,10 @@
   "description": "Eggplants filled with spiced minced beef and rice, baked in tomato sauce.",
   "description_bn": "মসলাদার কিমা ও ভাতের পুর ভরা বেগুন, টমেটো সসে বেক করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "lentil-kufta-am",
@@ -15460,7 +15934,7 @@
    "পাপরিকা"
   ],
   "steps_en": [
-   "Wash and prepare Red Lentil Split, Bulgur, Walnut, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Red Lentil Split and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Cumin and stir until fragrant.",
    "Add Red Lentil Split, Bulgur and Walnut and stir to mix everything together.",
@@ -15470,7 +15944,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভাঙা লাল মসুর ডাল, বুলগুর, আখরোট, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভাঙা লাল মসুর ডাল ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর জিরা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভাঙা লাল মসুর ডাল, বুলগুর ও আখরোট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15482,7 +15956,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1313.6,
    "protein": 62.9,
@@ -15523,7 +15997,10 @@
   "description": "Soft lentil and bulgur patties with walnuts, onion and cumin.",
   "description_bn": "মসুর ডাল ও বুলগুরের নরম প্যাটি, আখরোট, পেঁয়াজ ও জিরা দিয়ে তৈরি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "barley-soup-am",
@@ -15557,7 +16034,7 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Barley, Potato, Carrot, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Carrot and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
    "Add Barley, Potato and Carrot and stir to mix everything together.",
@@ -15567,7 +16044,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "যব, আলু, গাজর, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, গাজর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "যব, আলু ও গাজর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15579,7 +16056,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1019.9,
    "protein": 30.8,
@@ -15620,7 +16097,10 @@
   "description": "Hearty barley soup with potato, carrot and onion.",
   "description_bn": "যব, আলু, গাজর ও পেঁয়াজের পুষ্টিকর স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "gatnabur-am",
@@ -15652,7 +16132,7 @@
    "কাঠবাদাম"
   ],
   "steps_en": [
-   "Get Short-Grain White Rice, Sugar and Vanilla Bean ready before you start.",
+   "Wash and prepare Short-Grain White Rice — cut them into even pieces so they cook at the same speed.",
    "Heat Milk in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
    "Add Short-Grain White Rice, Sugar, Vanilla Bean and Milk and stir to mix everything together.",
@@ -15662,7 +16142,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ছোট দানার সাদা চাল, চিনি ও ভ্যানিলা বিন প্রস্তুত রাখুন।",
+   "ছোট দানার সাদা চাল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ছোট দানার সাদা চাল, চিনি, ভ্যানিলা বিন ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15674,7 +16154,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1012.7,
    "protein": 22.6,
@@ -15714,7 +16194,10 @@
   "description": "Creamy Armenian rice pudding scented with cinnamon and vanilla.",
   "description_bn": "দারুচিনি ও ভ্যানিলার সুগন্ধে ভরা ঘন আর্মেনিয়ান চালের পুডিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "fruit-lavash-am",
@@ -15746,16 +16229,16 @@
    "শুকনো ডুমুর (আঞ্জির)"
   ],
   "steps_en": [
-   "Wash and prepare Dried Apricots, Dried Plums (Prunes), Dried Cherries, Sugar and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Dried Apricots, Dried Plums, Dried Cherries and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Dried Apricots, Dried Plums (Prunes), Dried Cherries, Sugar and Lemon and stir to mix everything together.",
+   "Add Dried Apricots, Dried Plums, Dried Cherries, Sugar and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Dried Figs (Anjeer) near the end so it stays fresh.",
+   "Stir in Dried Figs near the end so it stays fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "শুকনো খুবানি, শুকনো আলুবোখারা, শুকনো চেরি, চিনি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "শুকনো খুবানি, শুকনো আলুবোখারা, শুকনো চেরি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "শুকনো খুবানি, শুকনো আলুবোখারা, শুকনো চেরি, চিনি ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15766,7 +16249,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 584.7,
    "protein": 6.0,
@@ -15806,7 +16289,10 @@
   "description": "Thin sheets of sun-dried fruit leather made from apricots, plums and cherries.",
   "description_bn": "খুবানি, আলুবোখারা ও চেরির রোদে শুকানো পাতলা ফলের লাভাশ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "apricot-pilaf-am",
@@ -15840,16 +16326,16 @@
    "দারুচিনি"
   ],
   "steps_en": [
-   "Wash and prepare Long-Grain White Rice, Dried Apricots, Sugar and Almond — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Long-Grain White Rice and Dried Apricots — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Long-Grain White Rice, Dried Apricots, Sugar and Almond and stir to mix everything together.",
    "Cover, lower the heat, and cook until the rice is tender.",
-   "Stir in Golden Raisins (Sultanas) and Cinnamon near the end so they stay fresh.",
+   "Stir in Golden Raisins and Cinnamon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "লম্বা দানার সাদা চাল, শুকনো খুবানি, চিনি ও কাঠবাদাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লম্বা দানার সাদা চাল ও শুকনো খুবানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "লম্বা দানার সাদা চাল, শুকনো খুবানি, চিনি ও কাঠবাদাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে আঁচ কমিয়ে রান্না করুন, যতক্ষণ না চাল নরম হয়।",
@@ -15860,7 +16346,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1326.4,
    "protein": 24.2,
@@ -15901,7 +16387,10 @@
   "description": "Buttery rice pilaf studded with sweet dried apricots and almonds.",
   "description_bn": "মাখনের ভাতের পোলাও, মিষ্টি শুকনো খুবানি ও বাদামে ভরা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "nettle-soup-am",
@@ -15935,7 +16424,7 @@
    "টক ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Nettle Leaves, Potato, Onion, Egg and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Onion and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Sour Cream in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
    "Add Potato, Egg and Sour Cream and stir to mix everything together.",
@@ -15945,7 +16434,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "বিছুটি পাতা, আলু, পেঁয়াজ, ডিম ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, পেঁয়াজ ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও টক ক্রিম গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "আলু, ডিম ও টক ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15957,7 +16446,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 619.5,
    "protein": 20.3,
@@ -15998,7 +16487,10 @@
   "description": "Spring nettle soup with potato and onion, finished with a boiled egg.",
   "description_bn": "বসন্তের বিছুটি পাতা, আলু ও পেঁয়াজের স্যুপ, সেদ্ধ ডিম দিয়ে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-sorrel-soup",
@@ -16036,9 +16528,9 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Sorrel, Potato, Onion, Egg and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Onion and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
-   "Add Onion and cook until soft and fragrant, stirring often, then add Lobon Mota (Coarse Salt) and stir until fragrant.",
+   "Add Onion and cook until soft and fragrant, stirring often, then add Coarse Salt and stir until fragrant.",
    "Add Potato, Egg and Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves and Black Pepper near the end so they stay fresh.",
@@ -16046,7 +16538,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "সরেল, আলু, পেঁয়াজ, ডিম ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, পেঁয়াজ ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর মোটা লবণ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, ডিম ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16058,7 +16550,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 427.6,
    "protein": 17.9,
@@ -16101,7 +16593,10 @@
   "description": "Tangy sorrel leaves simmered with potato and onion, finished with a beaten egg.",
   "description_bn": "টক সোরেল পাতা আলু ও পেঁয়াজ দিয়ে সেদ্ধ করে ফেটানো ডিম দিয়ে শেষ করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-leek-soup",
@@ -16139,7 +16634,7 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Leek, Potato, Onion and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Leek, Potato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Milk and Cream in a large pot over medium heat.",
    "Add Leek and Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Potato, Water, Milk and Cream and stir to mix everything together.",
@@ -16149,7 +16644,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "লিক, আলু, পেঁয়াজ ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লিক, আলু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, দুধ ও ক্রিম গরম করুন।",
    "লিক ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, পানি, দুধ ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16161,7 +16656,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 563.7,
    "protein": 10.8,
@@ -16204,7 +16699,10 @@
   "description": "Mild leek and potato soup cooked in butter and finished with milk.",
   "description_bn": "মাখনে রান্না করা হালকা লিক ও আলুর স্যুপ, দুধ দিয়ে শেষ করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-cabbage-stew",
@@ -16264,7 +16762,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 836.3,
    "protein": 58.9,
@@ -16307,7 +16805,10 @@
   "description": "Cabbage slowly braised with beef, tomato and paprika until soft and rich.",
   "description_bn": "বাঁধাকপি গরুর মাংস, টমেটো ও পাপরিকা দিয়ে ধীরে রান্না করে নরম ও ঘন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-grilled-mushrooms",
@@ -16363,7 +16864,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 267.4,
    "protein": 7.2,
@@ -16405,7 +16906,10 @@
   "description": "Whole mushrooms brushed with garlic oil and grilled over coals until juicy.",
   "description_bn": "আস্ত মাশরুমে রসুনের তেল মাখিয়ে কয়লার আগুনে রসালো হওয়া পর্যন্ত গ্রিল করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-barley-pilaf",
@@ -16441,17 +16945,17 @@
    "মাশরুম"
   ],
   "steps_en": [
-   "Wash and prepare Barley, Onion, Carrot and Murgir Stock (Chicken Stock) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Barley, Carrot and Murgir Stock (Chicken Stock) and stir to mix everything together.",
+   "Add Barley, Carrot and Chicken Stock and stir to mix everything together.",
    "Cover, lower the heat, and cook until the rice is tender.",
    "Stir in Parsley and Mushroom near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "যব, পেঁয়াজ, গাজর ও মুরগির স্টক ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "যব, গাজর ও মুরগির স্টক দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16463,7 +16967,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 950.2,
    "protein": 33.6,
@@ -16505,7 +17009,10 @@
   "description": "Pearl barley cooked in chicken stock with onion and carrot into a nutty savoury pilaf.",
   "description_bn": "মুক্তো বার্লি মুরগির স্টকে পেঁয়াজ ও গাজর দিয়ে রান্না করে বাদামি স্বাদের পিলাফ বানানো হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-pumpkin-jam",
@@ -16541,7 +17048,7 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Wash and prepare Pumpkin, Sugar, Lemon and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Cinnamon and Cloves and stir until fragrant.",
    "Add Pumpkin, Sugar, Lemon and Water and stir to mix everything together.",
@@ -16551,7 +17058,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কুমড়া, চিনি, লেবু ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "দারুচিনি ও লবঙ্গ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুমড়া, চিনি, লেবু ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16563,7 +17070,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 300.2,
    "protein": 6.3,
@@ -16605,7 +17112,10 @@
   "description": "Pumpkin cubes slowly cooked in spiced sugar syrup until translucent and fragrant.",
   "description_bn": "কুমড়ার টুকরো মসলাদার চিনির সিরায় ধীরে রান্না করে স্বচ্ছ ও সুগন্ধি করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-fig-jam",
@@ -16639,7 +17149,7 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Wash and prepare Fig, Sugar, Lemon, Walnut and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Fig and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Fig, Sugar, Lemon, Walnut and Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -16648,7 +17158,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ডুমুর, চিনি, লেবু, আখরোট ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডুমুর ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "ডুমুর, চিনি, লেবু, আখরোট ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -16659,7 +17169,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 342.7,
    "protein": 6.0,
@@ -16700,7 +17210,10 @@
   "description": "Whole figs simmered in sugar syrup with lemon and walnuts into a dark amber preserve.",
   "description_bn": "আস্ত ডুমুর লেবু ও আখরোট দিয়ে চিনির সিরায় সেদ্ধ করে গাঢ় অ্যাম্বার রঙের জ্যাম বানানো হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-quince-jam",
@@ -16734,7 +17247,7 @@
    "লবঙ্গ"
   ],
   "steps_en": [
-   "Wash and prepare Quince, Sugar, Lemon and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Quince and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
    "Add Quince, Sugar, Lemon and Water and stir to mix everything together.",
@@ -16744,7 +17257,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কুইন্স, চিনি, লেবু ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুইন্স ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুইন্স, চিনি, লেবু ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16756,7 +17269,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 316.8,
    "protein": 5.7,
@@ -16797,7 +17310,10 @@
   "description": "Quince slices cooked in cinnamon sugar syrup until ruby red and tender.",
   "description_bn": "কুইন্সের টুকরো দারুচিনির চিনির সিরায় রান্না করে রুবি লাল ও নরম করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-stuffed-zucchini",
@@ -16857,7 +17373,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1349.8,
    "protein": 71.8,
@@ -16900,7 +17416,10 @@
   "description": "Zucchini hollowed and filled with spiced beef and rice, then simmered in tomato sauce.",
   "description_bn": "জুকিনি ফাঁপা করে মসলাদার গরুর মাংস ও ভাতের পুর দিয়ে টমেটো সসে সেদ্ধ করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  },
  {
   "id": "armenian-roast-lamb",
@@ -16958,7 +17477,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 864.9,
    "protein": 43.4,
@@ -17001,6 +17520,9 @@
   "description": "Lamb rubbed with garlic, rosemary and lemon, roasted slowly until tender and crisp outside.",
   "description_bn": "ভেড়ার মাংসে রসুন, রোজমেরি ও লেবু মাখিয়ে ধীরে রোস্ট করে ভেতর নরম ও বাইরে মচমচে করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Armenia"
+  ]
  }
 ]
