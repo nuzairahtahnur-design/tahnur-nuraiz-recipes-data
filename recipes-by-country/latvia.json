@@ -106,7 +106,11 @@
    "cucumber"
   ],
   "description": "Burkānu Zupa — Latvian creamy carrot soup with potato and cream.",
-  "description_bn": "বুরকানু জুপা — আলু ও ক্রিম দিয়ে তৈরি লাটভিয়ান ক্রিমি গাজরের স্যুপ।"
+  "description_bn": "বুরকানু জুপা — আলু ও ক্রিম দিয়ে তৈরি লাটভিয়ান ক্রিমি গাজরের স্যুপ।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mellenu-zupa",
@@ -209,7 +213,11 @@
    "cream"
   ],
   "description": "Melleņu Zupa — Latvian sweet blueberry soup with cinnamon and lemon.",
-  "description_bn": "মেল্লেনু জুপা — দারুচিনি ও লেবু দিয়ে তৈরি লাটভিয়ান মিষ্টি ব্লুবেরির স্যুপ।"
+  "description_bn": "মেল্লেনু জুপা — দারুচিনি ও লেবু দিয়ে তৈরি লাটভিয়ান মিষ্টি ব্লুবেরির স্যুপ।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "biezpiena-sacepums-ar-aboliem",
@@ -316,7 +324,11 @@
    "cream"
   ],
   "description": "Biezpiena Sacepums ar Āboliem — Latvian cottage cheese bake with apples.",
-  "description_bn": "বিয়েজপিয়েনা সাসেপুমস আর আবোলিয়েম — আপেল দিয়ে বেক করা লাটভিয়ান ছানার পিঠা।"
+  "description_bn": "বিয়েজপিয়েনা সাসেপুমস আর আবোলিয়েম — আপেল দিয়ে বেক করা লাটভিয়ান ছানার পিঠা।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cepta-zivs-ar-darzeniem",
@@ -425,7 +437,11 @@
    "tomato"
   ],
   "description": "Cepta Zivs ar Dārzeņiem — Latvian baked fish with carrot, onion and lemon.",
-  "description_bn": "সেপ্তা জিভস আর দারজেনিয়েম — গাজর, পেঁয়াজ ও লেবু দিয়ে বেক করা লাটভিয়ান মাছ।"
+  "description_bn": "সেপ্তা জিভস আর দারজেনিয়েম — গাজর, পেঁয়াজ ও লেবু দিয়ে বেক করা লাটভিয়ান মাছ।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vistas-salati",
@@ -532,7 +548,11 @@
    "dill"
   ],
   "description": "Vistas Salāti — Latvian chicken salad with potato, egg and cucumber.",
-  "description_bn": "ভিস্তাস সালাতি — আলু, ডিম ও শসা দিয়ে তৈরি লাটভিয়ান মুরগির সালাদ।"
+  "description_bn": "ভিস্তাস সালাতি — আলু, ডিম ও শসা দিয়ে তৈরি লাটভিয়ান মুরগির সালাদ।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "senu-salati",
@@ -638,7 +658,11 @@
    "dim"
   ],
   "description": "Sēņu Salāti — Latvian mushroom salad with onion, garlic and cream.",
-  "description_bn": "সেনু সালাতি — পেঁয়াজ, রসুন ও ক্রিম দিয়ে তৈরি লাটভিয়ান মাশরুমের সালাদ।"
+  "description_bn": "সেনু সালাতি — পেঁয়াজ, রসুন ও ক্রিম দিয়ে তৈরি লাটভিয়ান মাশরুমের সালাদ।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kartupelu-salati",
@@ -745,7 +769,11 @@
    "green-peas"
   ],
   "description": "Kartupeļu Salāti — Latvian potato salad with egg, cucumber and dill.",
-  "description_bn": "কারতুপেলু সালাতি — ডিম, শসা ও ডিল দিয়ে তৈরি লাটভিয়ান আলুর সালাদ।"
+  "description_bn": "কারতুপেলু সালাতি — ডিম, শসা ও ডিল দিয়ে তৈরি লাটভিয়ান আলুর সালাদ।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "auzu-putra",
@@ -851,7 +879,11 @@
    "banana"
   ],
   "description": "Auzu Putra — Latvian oat porridge with apple and cinnamon.",
-  "description_bn": "আউজু পুত্রা — আপেল ও দারুচিনি দিয়ে তৈরি লাটভিয়ান ওটের পায়েস।"
+  "description_bn": "আউজু পুত্রা — আপেল ও দারুচিনি দিয়ে তৈরি লাটভিয়ান ওটের পায়েস।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "griku-putra-ar-pienu",
@@ -954,7 +986,11 @@
    "apple"
   ],
   "description": "Griķu Putra ar Pienu — Latvian buckwheat porridge cooked in milk.",
-  "description_bn": "গ্রিকু পুত্রা আর পিয়েনু — দুধে রান্না করা লাটভিয়ান বাকউইটের পায়েস।"
+  "description_bn": "গ্রিকু পুত্রা আর পিয়েনু — দুধে রান্না করা লাটভিয়ান বাকউইটের পায়েস।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kartupelu-putra-ar-senem",
@@ -1063,7 +1099,11 @@
    "dill"
   ],
   "description": "Kartupeļu Putra ar Sēnēm — Latvian mashed potato with mushrooms and cream.",
-  "description_bn": "কারতুপেলু পুত্রা আর সেনেম — মাশরুম ও ক্রিম দিয়ে তৈরি লাটভিয়ান আলুর ভর্তা।"
+  "description_bn": "কারতুপেলু পুত্রা আর সেনেম — মাশরুম ও ক্রিম দিয়ে তৈরি লাটভিয়ান আলুর ভর্তা।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cepta-menca-latvia",
@@ -1177,7 +1217,11 @@
    "roshun"
   ],
   "description": "Cepta Menca — Latvian baked cod with lemon, dill and cream.",
-  "description_bn": "সেপ্তা মেনসা — লেবু, ডিল ও ক্রিম দিয়ে সেঁকা লাটভিয়ান কড মাছ।"
+  "description_bn": "সেপ্তা মেনসা — লেবু, ডিল ও ক্রিম দিয়ে সেঁকা লাটভিয়ান কড মাছ।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pankukas-ar-ievarijumu",
@@ -1293,7 +1337,11 @@
    "sour-cream"
   ],
   "description": "Pankūkas ar Ievārījumu — Latvian pancakes filled with apricot jam.",
-  "description_bn": "পানকুকাস আর ইয়েভারিজুমু — এপ্রিকট জ্যাম ভরা লাটভিয়ান প্যানকেক।"
+  "description_bn": "পানকুকাস আর ইয়েভারিজুমু — এপ্রিকট জ্যাম ভরা লাটভিয়ান প্যানকেক।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "griki-ar-darzeniem",
@@ -1409,7 +1457,11 @@
    "tomato"
   ],
   "description": "Griķi ar Dārzeņiem — Latvian buckwheat with carrot, mushroom and onion.",
-  "description_bn": "গ্রিকি আর দার্জনিয়েম — গাজর, মাশরুম ও পেঁয়াজ দিয়ে রান্না করা লাটভিয়ান বাকউইট।"
+  "description_bn": "গ্রিকি আর দার্জনিয়েম — গাজর, মাশরুম ও পেঁয়াজ দিয়ে রান্না করা লাটভিয়ান বাকউইট।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "piena-zupa-ar-makaroniem",
@@ -1522,7 +1574,11 @@
    "daruchini"
   ],
   "description": "Piena Zupa ar Makaroniem — Latvian sweet milk soup with pasta and vanilla.",
-  "description_bn": "পিয়েনা জুপা আর মাকারোনিয়েম — পাস্তা ও ভ্যানিলা দিয়ে তৈরি লাটভিয়ান মিষ্টি দুধের স্যুপ।"
+  "description_bn": "পিয়েনা জুপা আর মাকারোনিয়েম — পাস্তা ও ভ্যানিলা দিয়ে তৈরি লাটভিয়ান মিষ্টি দুধের স্যুপ।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cepta-lasis",
@@ -1636,7 +1692,11 @@
    "roshun"
   ],
   "description": "Cepta Lasis — Latvian baked salmon with lemon, dill and cream.",
-  "description_bn": "সেপ্তা লাসিস — লেবু, ডিল ও ক্রিম দিয়ে সেঁকা লাটভিয়ান স্যামন মাছ।"
+  "description_bn": "সেপ্তা লাসিস — লেবু, ডিল ও ক্রিম দিয়ে সেঁকা লাটভিয়ান স্যামন মাছ।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zirnu-biezputra-latvia",
@@ -1749,7 +1809,11 @@
    "roshun"
   ],
   "description": "Zirņu Biezputra — Latvian creamy pea and potato mash with butter.",
-  "description_bn": "জির্নু বিয়েজপুত্রা — মাখন দিয়ে তৈরি লাটভিয়ান ক্রিমযুক্ত মটর ও আলুর ভর্তা।"
+  "description_bn": "জির্নু বিয়েজপুত্রা — মাখন দিয়ে তৈরি লাটভিয়ান ক্রিমযুক্ত মটর ও আলুর ভর্তা।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "liellopa-stroganovs-latvia",
@@ -1867,7 +1931,11 @@
    "lemon"
   ],
   "description": "Liellopa Stroganovs — Latvian beef stroganoff with mushrooms and sour cream.",
-  "description_bn": "লিয়েলোপা স্ত্রোগানোভস — মাশরুম ও টক ক্রিম দিয়ে রান্না করা লাটভিয়ান গরুর মাংস।"
+  "description_bn": "লিয়েলোপা স্ত্রোগানোভস — মাশরুম ও টক ক্রিম দিয়ে রান্না করা লাটভিয়ান গরুর মাংস।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vista-ar-darziniem",
@@ -1985,7 +2053,11 @@
    "parsley"
   ],
   "description": "Vista ar Dārzeņiem — Latvian chicken stewed with carrot, potato and onion.",
-  "description_bn": "ভিস্তা আর দার্জনিয়েম — গাজর, আলু ও পেঁয়াজ দিয়ে রান্না করা লাটভিয়ান মুরগি।"
+  "description_bn": "ভিস্তা আর দার্জনিয়েম — গাজর, আলু ও পেঁয়াজ দিয়ে রান্না করা লাটভিয়ান মুরগি।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "biezpiena-kotletes",
@@ -2099,7 +2171,11 @@
    "milk"
   ],
   "description": "Biezpiena Kotletes — Latvian golden cottage cheese patties with vanilla.",
-  "description_bn": "বিয়েজপিয়েনা কোতলেতেস — ভ্যানিলা দিয়ে ভাজা লাটভিয়ান সোনালি ছানার প্যাটি।"
+  "description_bn": "বিয়েজপিয়েনা কোতলেতেস — ভ্যানিলা দিয়ে ভাজা লাটভিয়ান সোনালি ছানার প্যাটি।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kartupelu-kotletes-latvia",
@@ -2215,7 +2291,11 @@
    "dill"
   ],
   "description": "Kartupeļu Kotletes — Latvian crisp potato cutlets with onion and parsley.",
-  "description_bn": "কারতুপেলু কোতলেতেস — পেঁয়াজ ও পার্সলে দিয়ে ভাজা লাটভিয়ান মুচমুচে আলুর কাটলেট।"
+  "description_bn": "কারতুপেলু কোতলেতেস — পেঁয়াজ ও পার্সলে দিয়ে ভাজা লাটভিয়ান মুচমুচে আলুর কাটলেট।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vistas-zupa",
@@ -2334,7 +2414,11 @@
    "roshun"
   ],
   "description": "Vistas zupa — a clear Latvian chicken soup with potato, carrot and dill, the gentle home remedy of the Latvian kitchen.",
-  "description_bn": "ভিস্তাস জুপা — আলু, গাজর ও ডিল দিয়ে রান্না করা লাটভিয়ার একটি পরিষ্কার মুরগির স্যুপ, লাটভিয়ার রান্নাঘরের একটি নরম ঘরোয়া খাবার।"
+  "description_bn": "ভিস্তাস জুপা — আলু, গাজর ও ডিল দিয়ে রান্না করা লাটভিয়ার একটি পরিষ্কার মুরগির স্যুপ, লাটভিয়ার রান্নাঘরের একটি নরম ঘরোয়া খাবার।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "burkanu-salati",
@@ -2442,7 +2526,11 @@
    "parsley"
   ],
   "description": "Burkānu salāti — grated carrot and apple dressed with lemon and sour cream, a fresh sweet Latvian side salad.",
-  "description_bn": "বুরকানু সালাতি — কুরানো গাজর ও আপেল লেবু ও টক ক্রিমে মেশানো হয়, লাটভিয়ার একটি তাজা মিষ্টি সালাদ।"
+  "description_bn": "বুরকানু সালাতি — কুরানো গাজর ও আপেল লেবু ও টক ক্রিমে মেশানো হয়, লাটভিয়ার একটি তাজা মিষ্টি সালাদ।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "biezpiena-pankukas",
@@ -2560,7 +2648,11 @@
    "icing-sugar"
   ],
   "description": "Biezpiena pankūkas — soft cottage-cheese pancakes fried golden and dusted with sugar, a Latvian breakfast and dessert favourite.",
-  "description_bn": "বিয়েজপিয়েনা পানকূকাস — নরম ছানার প্যানকেক সোনালি করে ভেজে চিনি ছিটিয়ে পরিবেশন করা হয়, লাটভিয়ার সকালের নাশতা ও মিষ্টির একটি প্রিয় খাবার।"
+  "description_bn": "বিয়েজপিয়েনা পানকূকাস — নরম ছানার প্যানকেক সোনালি করে ভেজে চিনি ছিটিয়ে পরিবেশন করা হয়, লাটভিয়ার সকালের নাশতা ও মিষ্টির একটি প্রিয় খাবার।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "liellopa-gulass",
@@ -2678,7 +2770,11 @@
    "parsley"
   ],
   "description": "Liellopa gulašs — beef slow-cooked with onion, tomato and paprika into a rich goulash, a Latvian comfort dish with potatoes or bread.",
-  "description_bn": "লিয়েলোপা গুলাশ — পেঁয়াজ, টমেটো ও পাপরিকা দিয়ে গরুর মাংস ধীরে ধীরে রান্না করে ঘন গুলাশ বানানো হয়, আলু বা রুটির সঙ্গে খাওয়া লাটভিয়ার একটি আরামদায়ক খাবার।"
+  "description_bn": "লিয়েলোপা গুলাশ — পেঁয়াজ, টমেটো ও পাপরিকা দিয়ে গরুর মাংস ধীরে ধীরে রান্না করে ঘন গুলাশ বানানো হয়, আলু বা রুটির সঙ্গে খাওয়া লাটভিয়ার একটি আরামদায়ক খাবার।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "senu-merce",
@@ -2798,7 +2894,11 @@
    "lemon"
   ],
   "description": "Sēņu mērce — forest mushrooms folded into a creamy sour-cream sauce with onion and dill, poured over potatoes in Latvia.",
-  "description_bn": "সেনু মেরসে — বনের মাশরুম পেঁয়াজ ও ডিল দিয়ে টক ক্রিমের ঝোলে মেশানো হয়, লাটভিয়ায় আলুর উপর ঢেলে পরিবেশন করা হয়।"
+  "description_bn": "সেনু মেরসে — বনের মাশরুম পেঁয়াজ ও ডিল দিয়ে টক ক্রিমের ঝোলে মেশানো হয়, লাটভিয়ায় আলুর উপর ঢেলে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kapostu-zupa",
@@ -2914,7 +3014,11 @@
    "roshun"
   ],
   "description": "Kāpostu zupa — a hearty Latvian cabbage soup with potato, carrot and tomato, a winter staple of the farmhouse table.",
-  "description_bn": "কাপোস্তু জুপা — আলু, গাজর ও টমেটো দিয়ে রান্না করা লাটভিয়ার একটি পুষ্টিকর বাঁধাকপির স্যুপ, খামারবাড়ির শীতের টেবিলের প্রধান খাবার।"
+  "description_bn": "কাপোস্তু জুপা — আলু, গাজর ও টমেটো দিয়ে রান্না করা লাটভিয়ার একটি পুষ্টিকর বাঁধাকপির স্যুপ, খামারবাড়ির শীতের টেবিলের প্রধান খাবার।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "biesu-zupa",
@@ -3030,7 +3134,11 @@
    "black-pepper"
   ],
   "description": "Biešu zupa — a warm Latvian beet soup with potato, carrot and onion, finished with sour cream and dill.",
-  "description_bn": "বিয়েশু জুপা — আলু, গাজর ও পেঁয়াজ দিয়ে রান্না করা লাটভিয়ার একটি গরম বিটের স্যুপ, টক ক্রিম ও ডিল দিয়ে শেষ করা হয়।"
+  "description_bn": "বিয়েশু জুপা — আলু, গাজর ও পেঁয়াজ দিয়ে রান্না করা লাটভিয়ার একটি গরম বিটের স্যুপ, টক ক্রিম ও ডিল দিয়ে শেষ করা হয়।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kartupelu-sacepums",
@@ -3144,7 +3252,11 @@
    "dill"
   ],
   "description": "Kartupeļu sacepums — layered potatoes baked golden in milk, egg and sour cream, a comforting Latvian home casserole.",
-  "description_bn": "কার্তুপেলু সাসেপুমস — স্তরে স্তরে সাজানো আলু দুধ, ডিম ও টক ক্রিমে সোনালি করে সেঁকা হয়, লাটভিয়ার ঘরোয়া একটি আরামদায়ক খাবার।"
+  "description_bn": "কার্তুপেলু সাসেপুমস — স্তরে স্তরে সাজানো আলু দুধ, ডিম ও টক ক্রিমে সোনালি করে সেঁকা হয়, লাটভিয়ার ঘরোয়া একটি আরামদায়ক খাবার।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kupinata-zivs",
@@ -3255,7 +3367,11 @@
    "alu"
   ],
   "description": "Kūpināta zivs — Latvian smoked fish served with lemon, dill and dark bread, a coastal staple of the Baltic shore.",
-  "description_bn": "কূপিনাতা জিভস — লাটভিয়ার ধোঁয়া দেওয়া মাছ লেবু, ডিল ও কালো রুটির সঙ্গে পরিবেশন করা হয়, বাল্টিক উপকূলের একটি প্রধান খাবার।"
+  "description_bn": "কূপিনাতা জিভস — লাটভিয়ার ধোঁয়া দেওয়া মাছ লেবু, ডিল ও কালো রুটির সঙ্গে পরিবেশন করা হয়, বাল্টিক উপকূলের একটি প্রধান খাবার।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cepta-forele",
@@ -3371,7 +3487,11 @@
    "capsicum"
   ],
   "description": "Cepta forele — fresh trout baked in butter with lemon, dill and garlic, a simple Latvian lakeshore main served with potatoes.",
-  "description_bn": "সেপ্তা ফোরেলে — তাজা ট্রাউট মাছ লেবু, ডিল ও রসুন দিয়ে মাখনে সেঁকা হয়, আলুর সঙ্গে পরিবেশন করা লাটভিয়ার হ্রদতীরের একটি সহজ খাবার।"
+  "description_bn": "সেপ্তা ফোরেলে — তাজা ট্রাউট মাছ লেবু, ডিল ও রসুন দিয়ে মাখনে সেঁকা হয়, আলুর সঙ্গে পরিবেশন করা লাটভিয়ার হ্রদতীরের একটি সহজ খাবার।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zivju-kotletes",
@@ -3484,7 +3604,11 @@
    "black-pepper"
   ],
   "description": "Zivju kotletes — Latvian fish cakes made from cod and potato with dill, fried golden and served with lemon.",
-  "description_bn": "জিভজু কোতলেতেস — কড মাছ ও আলু দিয়ে ডিল মিশিয়ে তৈরি লাটভিয়ার মাছের কাটলেট, সোনালি করে ভেজে লেবুর সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "জিভজু কোতলেতেস — কড মাছ ও আলু দিয়ে ডিল মিশিয়ে তৈরি লাটভিয়ার মাছের কাটলেট, সোনালি করে ভেজে লেবুর সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mellenu-pirags",
@@ -3592,7 +3716,11 @@
    "daruchini"
   ],
   "description": "Melleņu pīrāgs — buttery Latvian pie filled with wild blueberries, sweet-tart and served warm or cold.",
-  "description_bn": "মেল্লেনু পিরাগস — বুনো ব্লুবেরি ভরা মাখনের লাটভিয়ার পাই, মিষ্টি-টক স্বাদের, গরম বা ঠান্ডা পরিবেশন করা হয়।"
+  "description_bn": "মেল্লেনু পিরাগস — বুনো ব্লুবেরি ভরা মাখনের লাটভিয়ার পাই, মিষ্টি-টক স্বাদের, গরম বা ঠান্ডা পরিবেশন করা হয়।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "biezpiena-kuka",
@@ -3703,7 +3831,11 @@
    "sour-cream"
   ],
   "description": "Biezpiena kūka — baked Latvian cottage cheese cake with lemon and vanilla, soft inside with a golden top.",
-  "description_bn": "বিয়েজপিয়েনা কুকা — লেবু ও ভ্যানিলা দিয়ে বেক করা লাটভিয়ার ছানার কেক, ভেতরে নরম ও ওপরে সোনালি।"
+  "description_bn": "বিয়েজপিয়েনা কুকা — লেবু ও ভ্যানিলা দিয়ে বেক করা লাটভিয়ার ছানার কেক, ভেতরে নরম ও ওপরে সোনালি।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vareniki-ar-biezpienu",
@@ -3813,7 +3945,11 @@
    "strawberry"
   ],
   "description": "Vareņiki ar biezpienu — soft dumplings filled with sweet cottage cheese, boiled and served with butter and sour cream.",
-  "description_bn": "ভারেনিকি আর বিয়েজপিয়েনু — মিষ্টি ছানা ভরা নরম ডাম্পলিং, সেদ্ধ করে মাখন ও টক ক্রিমের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "ভারেনিকি আর বিয়েজপিয়েনু — মিষ্টি ছানা ভরা নরম ডাম্পলিং, সেদ্ধ করে মাখন ও টক ক্রিমের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pelmeni-ar-liellopa-galu",
@@ -3923,7 +4059,11 @@
    "dill"
   ],
   "description": "Pelmeņi ar liellopa gaļu — small dough dumplings filled with seasoned beef mince, boiled and served with butter and sour cream.",
-  "description_bn": "পেলমেনি আর লিয়েলোপা গালু — মসলাদার গরুর কিমা ভরা ছোট ময়দার ডাম্পলিং, সেদ্ধ করে মাখন ও টক ক্রিমের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "পেলমেনি আর লিয়েলোপা গালু — মসলাদার গরুর কিমা ভরা ছোট ময়দার ডাম্পলিং, সেদ্ধ করে মাখন ও টক ক্রিমের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mannas-putra",
@@ -4028,7 +4168,11 @@
    "modhu"
   ],
   "description": "Mannas putra — smooth semolina porridge cooked in milk with butter and vanilla, a Latvian childhood breakfast.",
-  "description_bn": "মান্নাস পুত্রা — দুধে মাখন ও ভ্যানিলা দিয়ে রান্না করা মসৃণ সুজির পায়েস, লাটভিয়ার শিশুদের প্রিয় সকালের খাবার।"
+  "description_bn": "মান্নাস পুত্রা — দুধে মাখন ও ভ্যানিলা দিয়ে রান্না করা মসৃণ সুজির পায়েস, লাটভিয়ার শিশুদের প্রিয় সকালের খাবার।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "miezu-putra",
@@ -4133,7 +4277,11 @@
    "modhu"
   ],
   "description": "Miežu putra — slow-cooked barley porridge with milk and butter, sweetened lightly and served warm for breakfast.",
-  "description_bn": "মিয়েজু পুত্রা — দুধ ও মাখন দিয়ে ধীরে রান্না করা বার্লির পায়েস, হালকা মিষ্টি করে সকালের নাশতায় গরম গরম পরিবেশন করা হয়।"
+  "description_bn": "মিয়েজু পুত্রা — দুধ ও মাখন দিয়ে ধীরে রান্না করা বার্লির পায়েস, হালকা মিষ্টি করে সকালের নাশতায় গরম গরম পরিবেশন করা হয়।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kartupelu-zupa",
@@ -4246,7 +4394,11 @@
    "black-pepper"
   ],
   "description": "Kartupeļu zupa — simple Latvian potato soup with carrot, onion and dill, a warming everyday bowl.",
-  "description_bn": "কার্তুপেলু জুপা — গাজর, পেঁয়াজ ও ডিল দিয়ে লাটভিয়ার সাধারণ আলুর স্যুপ, প্রতিদিনের উষ্ণ এক বাটি খাবার।"
+  "description_bn": "কার্তুপেলু জুপা — গাজর, পেঁয়াজ ও ডিল দিয়ে লাটভিয়ার সাধারণ আলুর স্যুপ, প্রতিদিনের উষ্ণ এক বাটি খাবার।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cepta-vista-ar-aboliem",
@@ -4357,7 +4509,11 @@
    "lemon"
   ],
   "description": "Cepta vista ar āboliem — whole chicken roasted with apples, onion and thyme until the skin is crisp and the apples are soft.",
-  "description_bn": "সেপ্তা ভিস্তা আর আবোলিয়েম — আপেল, পেঁয়াজ ও থাইম দিয়ে আস্ত মুরগি রোস্ট করা হয়, চামড়া মুচমুচে ও আপেল নরম হওয়া পর্যন্ত।"
+  "description_bn": "সেপ্তা ভিস্তা আর আবোলিয়েম — আপেল, পেঁয়াজ ও থাইম দিয়ে আস্ত মুরগি রোস্ট করা হয়, চামড়া মুচমুচে ও আপেল নরম হওয়া পর্যন্ত।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "liellopa-karbonade",
@@ -4468,7 +4624,11 @@
    "breadcrumbs"
   ],
   "description": "Liellopa karbonāde — beef schnitzel coated in egg and flour, fried golden in butter and served with lemon.",
-  "description_bn": "লিয়েলোপা কার্বোনাদে — ডিম ও ময়দা মাখিয়ে মাখনে সোনালি করে ভাজা গরুর মাংসের স্নিটজেল, লেবুর সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "লিয়েলোপা কার্বোনাদে — ডিম ও ময়দা মাখিয়ে মাখনে সোনালি করে ভাজা গরুর মাংসের স্নিটজেল, লেবুর সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vistas-kotletes",
@@ -4579,7 +4739,11 @@
    "dill"
   ],
   "description": "Juicy Latvian chicken cutlets, minced with onion and fried golden, served with mashed potatoes.",
-  "description_bn": "পেঁয়াজ মেশানো কিমা দিয়ে তৈরি রসালো লাটভিয়ার মুরগির কাটলেট, সোনালি করে ভেজে আলুর ভর্তার সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "পেঁয়াজ মেশানো কিমা দিয়ে তৈরি রসালো লাটভিয়ার মুরগির কাটলেট, সোনালি করে ভেজে আলুর ভর্তার সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kartupeli-ar-silki",
@@ -4687,7 +4851,11 @@
    "parsley"
   ],
   "description": "Boiled potatoes served with salted herring, onion and sour cream — a beloved Latvian everyday meal.",
-  "description_bn": "সেদ্ধ আলুর সঙ্গে নোনতা হেরিং মাছ, পেঁয়াজ ও টক দইয়ের ক্রিম পরিবেশন করা হয়, এটি লাটভিয়ার একটি প্রিয় দৈনন্দিন খাবার।"
+  "description_bn": "সেদ্ধ আলুর সঙ্গে নোনতা হেরিং মাছ, পেঁয়াজ ও টক দইয়ের ক্রিম পরিবেশন করা হয়, এটি লাটভিয়ার একটি প্রিয় দৈনন্দিন খাবার।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zivju-zupa",
@@ -4803,7 +4971,11 @@
    "cream"
   ],
   "description": "A clear Latvian fish soup with trout, potatoes and dill, light and fresh from the Baltic catch.",
-  "description_bn": "ট্রাউট মাছ, আলু ও ডিল দিয়ে তৈরি লাটভিয়ার একটি হালকা স্বচ্ছ মাছের স্যুপ, বাল্টিকের তাজা মাছের স্বাদে ভরপুর।"
+  "description_bn": "ট্রাউট মাছ, আলু ও ডিল দিয়ে তৈরি লাটভিয়ার একটি হালকা স্বচ্ছ মাছের স্যুপ, বাল্টিকের তাজা মাছের স্বাদে ভরপুর।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kartupelu-biezputra",
@@ -4913,7 +5085,11 @@
    "sour-cream"
   ],
   "description": "A thick Latvian potato and barley porridge with milk and butter, humble farmhouse food.",
-  "description_bn": "দুধ ও মাখন দিয়ে তৈরি লাটভিয়ার একটি ঘন আলু ও বার্লির পোরিজ, সরল খামারবাড়ির খাবার।"
+  "description_bn": "দুধ ও মাখন দিয়ে তৈরি লাটভিয়ার একটি ঘন আলু ও বার্লির পোরিজ, সরল খামারবাড়ির খাবার।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "zirnu-zupa",
@@ -5029,7 +5205,11 @@
    "barley"
   ],
   "description": "A hearty Latvian pea soup with chicken and potatoes, flavoured with dill and bay leaf.",
-  "description_bn": "মুরগি ও আলু দিয়ে তৈরি লাটভিয়ার একটি পেটভরা মটরশুঁটির স্যুপ, ডিল ও তেজপাতার সুগন্ধে ভরপুর।"
+  "description_bn": "মুরগি ও আলু দিয়ে তৈরি লাটভিয়ার একটি পেটভরা মটরশুঁটির স্যুপ, ডিল ও তেজপাতার সুগন্ধে ভরপুর।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "abolu-pirags",
@@ -5140,7 +5320,11 @@
    "icing-sugar"
   ],
   "description": "A homely Latvian apple pie with a buttery crust and soft spiced apple filling, baked until golden.",
-  "description_bn": "মাখনের খাস্তা আবরণ ও নরম মশলা দেওয়া আপেলের পুর ভরা লাটভিয়ার ঘরোয়া আপেল পাই, সোনালি করে বেক করা হয়।"
+  "description_bn": "মাখনের খাস্তা আবরণ ও নরম মশলা দেওয়া আপেলের পুর ভরা লাটভিয়ার ঘরোয়া আপেল পাই, সোনালি করে বেক করা হয়।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "biezpiena-sacepums",
@@ -5253,7 +5437,11 @@
    "butter"
   ],
   "description": "A soft baked Latvian cottage cheese casserole, lightly sweet with vanilla, served warm with sour cream.",
-  "description_bn": "ভ্যানিলার হালকা মিষ্টি স্বাদের নরম বেক করা লাটভিয়ার ছানা পনিরের ক্যাসেরোল, গরম অবস্থায় টক দইয়ের ক্রিমের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "ভ্যানিলার হালকা মিষ্টি স্বাদের নরম বেক করা লাটভিয়ার ছানা পনিরের ক্যাসেরোল, গরম অবস্থায় টক দইয়ের ক্রিমের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cepta-silke",
@@ -5361,7 +5549,11 @@
    "parsley"
   ],
   "description": "Fresh herring floured and fried in butter until crisp, served with onion and dill.",
-  "description_bn": "তাজা হেরিং মাছ ময়দা মাখিয়ে মাখনে ভেজে মচমচে করা হয়, পেঁয়াজ ও ডিলের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "তাজা হেরিং মাছ ময়দা মাখিয়ে মাখনে ভেজে মচমচে করা হয়, পেঁয়াজ ও ডিলের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "frikadelu-zupa",
@@ -5484,7 +5676,11 @@
    "barley"
   ],
   "description": "A comforting Latvian meatball soup with potatoes and dill, simmered in a light clear broth.",
-  "description_bn": "আলু ও ডিল দিয়ে হালকা স্বচ্ছ ঝোলে সেদ্ধ লাটভিয়ার একটি আরামদায়ক মাংসের বলের স্যুপ।"
+  "description_bn": "আলু ও ডিল দিয়ে হালকা স্বচ্ছ ঝোলে সেদ্ধ লাটভিয়ার একটি আরামদায়ক মাংসের বলের স্যুপ।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vistas-karbonade",
@@ -5594,7 +5790,11 @@
    "mustard"
   ],
   "description": "A golden breaded chicken schnitzel fried in butter, a Latvian classic served with potatoes and salad.",
-  "description_bn": "মাখনে ভাজা সোনালি ব্রেডক্রাম্ব দেওয়া মুরগির স্নিৎজেল, আলু ও সালাদের সঙ্গে পরিবেশন করা হয়, এটি লাটভিয়ার একটি ক্লাসিক পদ।"
+  "description_bn": "মাখনে ভাজা সোনালি ব্রেডক্রাম্ব দেওয়া মুরগির স্নিৎজেল, আলু ও সালাদের সঙ্গে পরিবেশন করা হয়, এটি লাটভিয়ার একটি ক্লাসিক পদ।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rupjmaizes-saldejums",
@@ -5697,7 +5897,11 @@
    "daruchini"
   ],
   "description": "Latvian rye-bread ice cream, crumbled dark bread folded into sweet cream and served with cranberry sauce.",
-  "description_bn": "মিষ্টি ক্রিমে গুঁড়ো করা গাঢ় রাইয়ের রুটি মিশিয়ে তৈরি লাটভিয়ার রাই-রুটির আইসক্রিম, ক্র্যানবেরি সসের সঙ্গে পরিবেশন।"
+  "description_bn": "মিষ্টি ক্রিমে গুঁড়ো করা গাঢ় রাইয়ের রুটি মিশিয়ে তৈরি লাটভিয়ার রাই-রুটির আইসক্রিম, ক্র্যানবেরি সসের সঙ্গে পরিবেশন।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kirbju-zupa",
@@ -5807,7 +6011,11 @@
    "pumpkin-seeds"
   ],
   "description": "Silky pumpkin soup with carrot and onion, finished with cream — a warming Latvian autumn soup.",
-  "description_bn": "গাজর ও পেঁয়াজ দিয়ে মসৃণ কুমড়োর স্যুপ, ক্রিম দিয়ে শেষ করা — লাটভিয়ার উষ্ণ শরতের স্যুপ।"
+  "description_bn": "গাজর ও পেঁয়াজ দিয়ে মসৃণ কুমড়োর স্যুপ, ক্রিম দিয়ে শেষ করা — লাটভিয়ার উষ্ণ শরতের স্যুপ।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "debesmanna",
@@ -5907,7 +6115,11 @@
    "vanilla-bean"
   ],
   "description": "Airy cranberry and semolina mousse whipped until light as a cloud, served with milk — a Latvian dessert.",
-  "description_bn": "দুধের সঙ্গে পরিবেশিত মেঘের মতো হালকা ক্র্যানবেরি ও সুজির মুস — লাটভিয়ার মিষ্টি।"
+  "description_bn": "দুধের সঙ্গে পরিবেশিত মেঘের মতো হালকা ক্র্যানবেরি ও সুজির মুস — লাটভিয়ার মিষ্টি।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "silke-krejuma",
@@ -6013,7 +6225,11 @@
    "mustard"
   ],
   "description": "Pickled herring fillets served in a sour-cream sauce with onion and dill — a Latvian cold starter.",
-  "description_bn": "পেঁয়াজ ও ডিল দিয়ে টক ক্রিমের সসে পরিবেশিত আচারি হেরিং মাছ — লাটভিয়ার ঠান্ডা স্টার্টার।"
+  "description_bn": "পেঁয়াজ ও ডিল দিয়ে টক ক্রিমের সসে পরিবেশিত আচারি হেরিং মাছ — লাটভিয়ার ঠান্ডা স্টার্টার।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "klingjeris",
@@ -6042,17 +6258,17 @@
    "Icing Sugar - 2 tablespoons, for dusting"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
-   "ইস্ট - 1 teaspoon (5 g)",
-   "মাখন - 60 g, গলানো",
+   "ময়দা - 300 গ্রাম",
+   "ইস্ট - 1 চা চামচ (5 গ্রাম)",
+   "মাখন - 60 গ্রাম, গলানো",
    "ডিম - 2টি বড়",
-   "চিনি - 3 tablespoon (45 g)",
-   "কাঠবাদাম - 60 g, কুচি করা",
-   "কিশমিশ - 40 g",
-   "লবণ - 1/2 teaspoon (2 g)",
-   "এলাচ - 1/2 teaspoon, গুঁড়া (ঐচ্ছিক)",
-   "কুসুম গরম দুধ - 150 ml",
-   "আইসিং সুগার - 2 tablespoon, ছিটানোর জন্য"
+   "চিনি - 3 টেবিল চামচ (45 গ্রাম)",
+   "কাঠবাদাম - 60 গ্রাম, কুচি করা",
+   "কিশমিশ - 40 গ্রাম",
+   "লবণ - 1/2 চা চামচ (2 গ্রাম)",
+   "এলাচ - 1/2 চা চামচ, গুঁড়া (ঐচ্ছিক)",
+   "কুসুম গরম দুধ - 150 মিলি",
+   "আইসিং সুগার - 2 টেবিল চামচ, ছিটানোর জন্য"
   ],
   "steps_en": [
    "Stir the yeast into the warm milk with 1 teaspoon of the sugar and leave for 10 minutes until frothy on top.",
@@ -6078,7 +6294,7 @@
    "খামির আস্তে চেপে বাতাস বের করে ৩টি সমান ভাগ করুন৤ প্রতিটি ভাগ প্রায় ৪০ সেমি লম্বা দড়ির মতো বেলুন৤",
    "৩টি দড়ি একসঙ্গে বেণি করুন, প্রান্তগুলো চেপে একসঙ্গে আটকে নিচে গুঁজে দিন৤",
    "বেণি গোল বা প্রেটজেল আকারে বানিয়ে বেকিং পেপার বিছানো ট্রেতে রাখুন৤ ঢেকে আরও ৩০ মিনিট ফুলতে দিন৤",
-   "ওভেন ১৮০°C গরম করুন৤ ক্লিনগেরিস ২৫-৩০ মিনিট বেক করুন যতক্ষণ না গাঢ় সোনালি বাদামি হয় এবং তলায় টোকা দিলে ফাঁপা শব্দ হয়৤",
+   "ওভেন ১৮০°সে গরম করুন৤ ক্লিনগেরিস ২৫-৩০ মিনিট বেক করুন যতক্ষণ না গাঢ় সোনালি বাদামি হয় এবং তলায় টোকা দিলে ফাঁপা শব্দ হয়৤",
    "তারের র‍্যাকে ১৫ মিনিট ঠান্ডা করুন, তারপর আইসিং সুগার ছিটিয়ে দিন৤",
    "টুকরো করে গরম বা ঘরের তাপমাত্রায় চা বা কফির সঙ্গে পরিবেশন করুন৤ ঢাকা পাত্রে ৩ দিন পর্যন্ত রাখা যায়৤"
   ],
@@ -6125,7 +6341,11 @@
    "elach"
   ],
   "description": "Latvian kliņģeris — a sweet braided pretzel cake with almonds and raisins, baked for celebrations.",
-  "description_bn": "লাটভিয়ার ক্লিনগেরিস — বাদাম ও কিশমিশ দেওয়া মিষ্টি বেণি-আকৃতির প্রেৎজেল কেক, উৎসবে বেক করা হয়।"
+  "description_bn": "লাটভিয়ার ক্লিনগেরিস — বাদাম ও কিশমিশ দেওয়া মিষ্টি বেণি-আকৃতির প্রেৎজেল কেক, উৎসবে বেক করা হয়।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "griki-ar-senem",
@@ -6153,16 +6373,16 @@
    "Water - 600 ml"
   ],
   "ingredients_bn": [
-   "বাকউইট - 300 g",
-   "মাশরুম - 400 g, কুচি করা",
-   "পেঁয়াজ - 250 g, কুচি করা",
-   "মাখন - 30 g",
-   "টক ক্রিম - 200 g",
-   "ডিল - 2 tablespoon, কুচি করা (10 g)",
-   "লবণ - 1 teaspoon (5 g)",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "গাজর - 200 g, টুকরো করা (ঐচ্ছিক)",
-   "পানি - 600 ml"
+   "বাকউইট - 300 গ্রাম",
+   "মাশরুম - 400 গ্রাম, কুচি করা",
+   "পেঁয়াজ - 250 গ্রাম, কুচি করা",
+   "মাখন - 30 গ্রাম",
+   "টক ক্রিম - 200 গ্রাম",
+   "ডিল - 2 টেবিল চামচ, কুচি করা (10 গ্রাম)",
+   "লবণ - 1 চা চামচ (5 গ্রাম)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "গাজর - 200 গ্রাম, টুকরো করা (ঐচ্ছিক)",
+   "পানি - 600 মিলি"
   ],
   "steps_en": [
    "Rinse the buckwheat under cold water and drain it well. Pick out any dark or damaged grains.",
@@ -6234,7 +6454,11 @@
    "gajor"
   ],
   "description": "Latvian buckwheat with mushrooms — nutty buckwheat groats fried with mushrooms and onion, enriched with sour cream.",
-  "description_bn": "লাটভিয়ার মাশরুম-বাকহুইট — বাদামি স্বাদের বাকহুইট মাশরুম ও পেঁয়াজে ভেজে টক ক্রিম দিয়ে সমৃদ্ধ।"
+  "description_bn": "লাটভিয়ার মাশরুম-বাকহুইট — বাদামি স্বাদের বাকহুইট মাশরুম ও পেঁয়াজে ভেজে টক ক্রিম দিয়ে সমৃদ্ধ।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "biezpiena-placenisi",
@@ -6263,17 +6487,17 @@
    "Butter - 15 g, for frying"
   ],
   "ingredients_bn": [
-   "কটেজ পনির - 400 g",
+   "কটেজ পনির - 400 গ্রাম",
    "ডিম - 4টি বড়",
-   "ময়দা - 300 g",
-   "চিনি - 3 tablespoon (45 g)",
-   "ভ্যানিলা বিন - 1টি, বীজ বের করা (5 g)",
-   "টক ক্রিম - 200 g, পরিবেশনের জন্য",
-   "লবণ - 1/2 teaspoon (2 g)",
-   "রান্নার তেল - 3 tablespoon (45 ml)",
-   "কিশমিশ - 40 g (ঐচ্ছিক)",
-   "স্ট্রবেরি - 200 g, পরিবেশনের জন্য (ঐচ্ছিক)",
-   "মাখন - 15 g, ভাজার জন্য"
+   "ময়দা - 300 গ্রাম",
+   "চিনি - 3 টেবিল চামচ (45 গ্রাম)",
+   "ভ্যানিলা বিন - 1টি, বীজ বের করা (5 গ্রাম)",
+   "টক ক্রিম - 200 গ্রাম, পরিবেশনের জন্য",
+   "লবণ - 1/2 চা চামচ (2 গ্রাম)",
+   "রান্নার তেল - 3 টেবিল চামচ (45 মিলি)",
+   "কিশমিশ - 40 গ্রাম (ঐচ্ছিক)",
+   "স্ট্রবেরি - 200 গ্রাম, পরিবেশনের জন্য (ঐচ্ছিক)",
+   "মাখন - 15 গ্রাম, ভাজার জন্য"
   ],
   "steps_en": [
    "Press the cottage cheese through a sieve or mash it well with a fork until it is smooth with no large lumps. A smooth base makes tender pancakes.",
@@ -6346,7 +6570,11 @@
    "strawberry"
   ],
   "description": "Latvian cottage cheese pancakes — golden fritters of curd cheese, served warm with sour cream.",
-  "description_bn": "লাটভিয়ার ছানা-চিজের প্যানকেক — দই-চিজের সোনালি ভাজা পিঠা, গরম করে টক ক্রিম দিয়ে পরিবেশন।"
+  "description_bn": "লাটভিয়ার ছানা-চিজের প্যানকেক — দই-চিজের সোনালি ভাজা পিঠা, গরম করে টক ক্রিম দিয়ে পরিবেশন।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kiselis",
@@ -6371,13 +6599,13 @@
    "Milk - 200 ml, to serve (optional)"
   ],
   "ingredients_bn": [
-   "লিঙ্গনবেরি - 200 g",
-   "রাস্পবেরি - 200 g",
-   "চিনি - 4 tablespoon (60 g)",
-   "আলুর স্টার্চ - 4 tablespoon (40 g)",
-   "লেবুর রস - 1 tablespoon (15 ml)",
-   "পানি - 1 litre",
-   "দুধ - 200 ml, পরিবেশনের জন্য (ঐচ্ছিক)"
+   "লিঙ্গনবেরি - 200 গ্রাম",
+   "রাস্পবেরি - 200 গ্রাম",
+   "চিনি - 4 টেবিল চামচ (60 গ্রাম)",
+   "আলুর স্টার্চ - 4 টেবিল চামচ (40 গ্রাম)",
+   "লেবুর রস - 1 টেবিল চামচ (15 মিলি)",
+   "পানি - 1 লিটার",
+   "দুধ - 200 মিলি, পরিবেশনের জন্য (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Rinse the lingonberries and raspberries under cold water and pick out any leaves or stalks.",
@@ -6448,11 +6676,14 @@
    "lemon"
   ],
   "optional": [
-   "raspberry",
    "milk"
   ],
   "description": "Latvian kissel — a thick, glossy cranberry dessert soup, sweet-tart and served cold with milk.",
-  "description_bn": "লাটভিয়ার কিসেল — ঘন, চকচকে ক্র্যানবেরির মিষ্টি-টক ডেজার্ট সুপ, ঠান্ডা করে দুধ দিয়ে পরিবেশন।"
+  "description_bn": "লাটভিয়ার কিসেল — ঘন, চকচকে ক্র্যানবেরির মিষ্টি-টক ডেজার্ট সুপ, ঠান্ডা করে দুধ দিয়ে পরিবেশন।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kapostu-titeni",
@@ -6482,18 +6713,18 @@
    "Water - 500 ml"
   ],
   "ingredients_bn": [
-   "বাঁধাকপি - 1টি বড় (400 g পাতা)",
-   "গরুর কিমা - 500 g",
-   "সেলা চাল - 300 g",
-   "টমেটো - 400 g, কুচি করা",
-   "পেঁয়াজ - 250 g, কুচি করা",
-   "রসুন - 3 কোয়া, থেঁতো করা (10 g)",
-   "টক ক্রিম - 200 g",
-   "লবণ - 1 teaspoon (5 g)",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "গাজর - 200 g, কোরানো (ঐচ্ছিক)",
-   "রান্নার তেল - 2 tablespoon (30 ml)",
-   "পানি - 500 ml"
+   "বাঁধাকপি - 1টি বড় (400 গ্রাম পাতা)",
+   "গরুর কিমা - 500 গ্রাম",
+   "সেলা চাল - 300 গ্রাম",
+   "টমেটো - 400 গ্রাম, কুচি করা",
+   "পেঁয়াজ - 250 গ্রাম, কুচি করা",
+   "রসুন - 3 কোয়া, থেঁতো করা (10 গ্রাম)",
+   "টক ক্রিম - 200 গ্রাম",
+   "লবণ - 1 চা চামচ (5 গ্রাম)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "গাজর - 200 গ্রাম, কোরানো (ঐচ্ছিক)",
+   "রান্নার তেল - 2 টেবিল চামচ (30 মিলি)",
+   "পানি - 500 মিলি"
   ],
   "steps_en": [
    "Rinse the rice until the water runs clear, then boil it in plenty of water for 8 minutes until half-cooked. Drain and cool it; it will finish cooking inside the rolls.",
@@ -6566,7 +6797,11 @@
    "gajor"
   ],
   "description": "Latvian cabbage rolls — beef and rice wrapped in cabbage leaves and braised in tomato sauce; this version uses halal beef.",
-  "description_bn": "লাটভিয়ার বাঁধাকপির রোল — গরুর মাংস ও ভাত বাঁধাকপির পাতায় মুড়ে টমেটো সসে রান্না; এই সংস্করণে হালাল গরুর মাংস ব্যবহার করা হয়।"
+  "description_bn": "লাটভিয়ার বাঁধাকপির রোল — গরুর মাংস ও ভাত বাঁধাকপির পাতায় মুড়ে টমেটো সসে রান্না; এই সংস্করণে হালাল গরুর মাংস ব্যবহার করা হয়।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "senu-zupa",
@@ -6595,17 +6830,17 @@
    "Water - 1.25 litres"
   ],
   "ingredients_bn": [
-   "মাশরুম - 400 g, কুচি করা",
-   "আলু - 400 g, টুকরো করা",
-   "গাজর - 200 g, টুকরো করা",
-   "পেঁয়াজ - 250 g, কুচি করা",
-   "ক্রিম - 100 ml",
-   "ডিল - 2 tablespoon, কুচি করা (10 g)",
-   "মাখন - 30 g",
-   "লবণ - 1 teaspoon (5 g)",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "যব - 100 g (ঐচ্ছিক)",
-   "পানি - 1.25 litre"
+   "মাশরুম - 400 গ্রাম, কুচি করা",
+   "আলু - 400 গ্রাম, টুকরো করা",
+   "গাজর - 200 গ্রাম, টুকরো করা",
+   "পেঁয়াজ - 250 গ্রাম, কুচি করা",
+   "ক্রিম - 100 মিলি",
+   "ডিল - 2 টেবিল চামচ, কুচি করা (10 গ্রাম)",
+   "মাখন - 30 গ্রাম",
+   "লবণ - 1 চা চামচ (5 গ্রাম)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "যব - 100 গ্রাম (ঐচ্ছিক)",
+   "পানি - 1.25 লিটার"
   ],
   "steps_en": [
    "Wipe the mushrooms clean with a damp cloth and slice them evenly. Dice the potato and carrot into small even cubes so they cook at the same speed.",
@@ -6678,7 +6913,11 @@
    "barley"
   ],
   "description": "Latvian mushroom soup — forest mushrooms simmered with potato and carrot, finished with cream and dill.",
-  "description_bn": "লাটভিয়ার মাশরুম সুপ — বনের মাশরুম আলু ও গাজর দিয়ে সিদ্ধ, ক্রিম ও ডিল দিয়ে শেষ।"
+  "description_bn": "লাটভিয়ার মাশরুম সুপ — বনের মাশরুম আলু ও গাজর দিয়ে সিদ্ধ, ক্রিম ও ডিল দিয়ে শেষ।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "silke-kazoka",
@@ -6707,17 +6946,17 @@
    "Apple - 150 g, diced (optional)"
   ],
   "ingredients_bn": [
-   "আচার করা হেরিং মাছ - 400 g, ফিলে করা",
-   "বিটরুট - 400 g, সেদ্ধ করা",
-   "আলু - 400 g, সেদ্ধ করা",
-   "গাজর - 200 g, সেদ্ধ করা",
+   "আচার করা হেরিং মাছ - 400 গ্রাম, ফিলে করা",
+   "বিটরুট - 400 গ্রাম, সেদ্ধ করা",
+   "আলু - 400 গ্রাম, সেদ্ধ করা",
+   "গাজর - 200 গ্রাম, সেদ্ধ করা",
    "ডিম - 4টি বড়, সেদ্ধ করা",
-   "মেয়োনিজ - 100 g",
-   "পেঁয়াজ - 200 g, মিহি কুচি করা",
-   "লবণ - 1/2 teaspoon (2 g)",
-   "গোলমরিচ - 1/2 teaspoon (2 g)",
-   "ডিল - 2 tablespoon, কুচি করা (ঐচ্ছিক)",
-   "আপেল - 150 g, কুচি করা (ঐচ্ছিক)"
+   "মেয়োনিজ - 100 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম, মিহি কুচি করা",
+   "লবণ - 1/2 চা চামচ (2 গ্রাম)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "ডিল - 2 টেবিল চামচ, কুচি করা (ঐচ্ছিক)",
+   "আপেল - 150 গ্রাম, কুচি করা (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Boil the beetroot, potato and carrot in separate pots of salted water until tender: beetroot 35 to 40 minutes, potato 20 minutes, carrot 15 minutes. Drain and cool them completely.",
@@ -6791,7 +7030,11 @@
    "apple"
   ],
   "description": "Latvian herring under a fur coat — layers of pickled herring, beetroot, potato and egg under mayonnaise, a festive salad.",
-  "description_bn": "লাটভিয়ার পশম-কোটের নিচে হেরিং — আচারি হেরিং, বিট, আলু ও ডিমের স্তরে মেয়োনেজ, উৎসবের সালাদ।"
+  "description_bn": "লাটভিয়ার পশম-কোটের নিচে হেরিং — আচারি হেরিং, বিট, আলু ও ডিমের স্তরে মেয়োনেজ, উৎসবের সালাদ।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rasols",
@@ -6907,7 +7150,11 @@
    "black-pepper"
   ],
   "description": "Latvian potato salad with pickles, carrot and egg in sour cream, a festive cold-table staple.",
-  "description_bn": "আচার, গাজর ও ডিম দিয়ে টক ক্রিমে লাটভিয়ার আলুর সালাদ, উৎসবের ঠান্ডা টেবিলের খাবার।"
+  "description_bn": "আচার, গাজর ও ডিম দিয়ে টক ক্রিমে লাটভিয়ার আলুর সালাদ, উৎসবের ঠান্ডা টেবিলের খাবার।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "skabenu-zupa",
@@ -7020,7 +7267,11 @@
    "cream"
   ],
   "description": "Tangy sorrel soup with potato and boiled egg, Latvia's spring soup.",
-  "description_bn": "আলু ও সেদ্ধ ডিম দিয়ে টক পাতার স্যুপ, লাটভিয়ার বসন্তের স্যুপ।"
+  "description_bn": "আলু ও সেদ্ধ ডিম দিয়ে টক পাতার স্যুপ, লাটভিয়ার বসন্তের স্যুপ।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bukstinputra",
@@ -7128,7 +7379,11 @@
    "dill"
   ],
   "description": "Hearty potato-and-barley porridge, a traditional Latvian farmhouse dish.",
-  "description_bn": "ঘন আলু-বার্লির পোরিজ, লাটভিয়ার ঐতিহ্যবাহী খামারবাড়ির খাবার।"
+  "description_bn": "ঘন আলু-বার্লির পোরিজ, লাটভিয়ার ঐতিহ্যবাহী খামারবাড়ির খাবার।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kiploku-grauzdini",
@@ -7238,7 +7493,11 @@
    "parsley"
   ],
   "description": "Strips of dark rye bread fried crisp and rubbed with garlic, Latvia's favourite snack.",
-  "description_bn": "গাঢ় রাই রুটির টুকরো ভেজে মচমচে করে রসুন মাখানো, লাটভিয়ার প্রিয় বিয়ারের স্ন্যাক।"
+  "description_bn": "গাঢ় রাই রুটির টুকরো ভেজে মচমচে করে রসুন মাখানো, লাটভিয়ার প্রিয় বিয়ারের স্ন্যাক।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "maizes-zupa",
@@ -7348,7 +7607,11 @@
    "vanilla-bean"
   ],
   "description": "Sweet cold rye-bread soup with raisins and cinnamon, Latvia's old-fashioned bread dessert.",
-  "description_bn": "কিশমিশ ও দারুচিনি দিয়ে মিষ্টি ঠান্ডা রাই-রুটির স্যুপ, লাটভিয়ার পুরনো রুটির মিষ্টি।"
+  "description_bn": "কিশমিশ ও দারুচিনি দিয়ে মিষ্টি ঠান্ডা রাই-রুটির স্যুপ, লাটভিয়ার পুরনো রুটির মিষ্টি।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rupjmaizes-kartojums",
@@ -7458,7 +7721,11 @@
    "daruchini"
   ],
   "description": "Toasted rye crumbs layered with whipped cream and lingonberry jam — rye bread turned into dessert.",
-  "description_bn": "ভাজা রাই রুটির গুঁড়ো, ফেটানো ক্রিম ও লিঙ্গনবেরি জ্যাম দিয়ে স্তরে স্তরে সাজানো মিষ্টি।"
+  "description_bn": "ভাজা রাই রুটির গুঁড়ো, ফেটানো ক্রিম ও লিঙ্গনবেরি জ্যাম দিয়ে স্তরে স্তরে সাজানো মিষ্টি।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kartupelu-pankukas",
@@ -7568,7 +7835,11 @@
    "roshun"
   ],
   "description": "Crisp grated-potato pancakes served with sour cream, Latvia's familiar comfort food.",
-  "description_bn": "মচমচে কুচানো আলুর প্যানকেক, টক ক্রিম দিয়ে পরিবেশন করা হয়, লাটভিয়ার পরিচিত আরামের খাবার।"
+  "description_bn": "মচমচে কুচানো আলুর প্যানকেক, টক ক্রিম দিয়ে পরিবেশন করা হয়, লাটভিয়ার পরিচিত আরামের খাবার।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "piragi-chicken",
@@ -7681,7 +7952,11 @@
    "dill"
   ],
   "description": "Little crescent yeast buns stuffed with chicken and onion, Latvia's essential party snack — halal version of the classic pīrāgi.",
-  "description_bn": "মুরগি ও পেঁয়াজ ভরা ছোট অর্ধচন্দ্রাকার খামিরের বান, লাটভিয়ার অপরিহার্য উৎসবের খাবার।"
+  "description_bn": "মুরগি ও পেঁয়াজ ভরা ছোট অর্ধচন্দ্রাকার খামিরের বান, লাটভিয়ার অপরিহার্য উৎসবের খাবার।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "skabu-kapostu-zupa",
@@ -7796,7 +8071,11 @@
    "black-pepper"
   ],
   "description": "Latvian sauerkraut soup with beef and potato, the skābu kāpostu zupa.",
-  "description_bn": "গরুর মাংস ও আলু দিয়ে লাটভিয়ার টক বাঁধাকপির স্যুপ, স্কাবু কাপোস্তু জুপা।"
+  "description_bn": "গরুর মাংস ও আলু দিয়ে লাটভিয়ার টক বাঁধাকপির স্যুপ, স্কাবু কাপোস্তু জুপা।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "janu-siers",
@@ -7902,7 +8181,11 @@
    "black-pepper"
   ],
   "description": "Latvian caraway cheese, a soft homemade cheese made for the Jāņi midsummer festival.",
-  "description_bn": "লাটভিয়ার ক্যারাওয়ে পনির, ঘরে তৈরি নরম পনির, ইয়ানি গ্রীষ্ম উৎসবের জন্য বানানো হয়।"
+  "description_bn": "লাটভিয়ার ক্যারাওয়ে পনির, ঘরে তৈরি নরম পনির, ইয়ানি গ্রীষ্ম উৎসবের জন্য বানানো হয়।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rupjmaize",
@@ -8012,7 +8295,11 @@
    "coriander-seeds"
   ],
   "description": "Latvian dark rye bread, dense and sour-sweet with caraway seeds.",
-  "description_bn": "লাটভিয়ার গাঢ় রাই রুটি, ঘন ও টক-মিষ্টি, ক্যারাওয়ে বীজ দিয়ে।"
+  "description_bn": "লাটভিয়ার গাঢ় রাই রুটি, ঘন ও টক-মিষ্টি, ক্যারাওয়ে বীজ দিয়ে।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sklandrausis",
@@ -8047,7 +8334,7 @@
    "দারুচিনি 1 চা চামচ",
    "লবণ ১ চা চামচ",
    "দুধ 250 মিলি (ঐচ্ছিক)",
-   "ডিম 4 টি বড় eগ্রামগ্রামs (ঐচ্ছিক)"
+   "ডিম 4 টি বড় (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Wash your hands and heat the oven to 180°C; line a baking tray with baking paper or brush it lightly with oil so nothing sticks.",
@@ -8120,7 +8407,11 @@
    "dim"
   ],
   "description": "Latvian rye tart filled with sweet carrot and potato.",
-  "description_bn": "মিষ্টি গাজর ও আলু ভরা লাটভিয়ান রাইয়ের টার্ট।"
+  "description_bn": "মিষ্টি গাজর ও আলু ভরা লাটভিয়ান রাইয়ের টার্ট।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "auksta-zupa",
@@ -8229,7 +8520,11 @@
    "radish"
   ],
   "description": "Latvia's chilled pink beet soup with kefir and egg, a summer classic.",
-  "description_bn": "লাটভিয়ার ঠান্ডা গোলাপি বিটের স্যুপ কেফির ও ডিম দিয়ে, গ্রীষ্মের আসল খাবার।"
+  "description_bn": "লাটভিয়ার ঠান্ডা গোলাপি বিটের স্যুপ কেফির ও ডিম দিয়ে, গ্রীষ্মের আসল খাবার।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "latvia-grey-peas",
@@ -8346,10 +8641,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Latvian Grey Peas (Pelēkie Zirņi) is a Meat & Chicken dish from Latvia.",
+  "description_bn": "লাটভিয়া গ্রে পিস (পেলেকিয়ে জিরনি) রেসিপি — Latvia এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Latvia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8457,10 +8754,12 @@
    "dill"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Latvian Rosols Salad is a Salad & Sides dish from Latvia.",
+  "description_bn": "লাটভিয়ান রোসোলস সালাদ রেসিপি — Latvia এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Latvia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8532,30 +8831,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 1636,
-   "protein": 60,
-   "carbs": 224,
-   "fat": 60,
-   "fiber_g": 5.5,
-   "sugar_g": 110.5,
-   "sodium_mg": 12005,
-   "saturated_fat_g": 42.6,
-   "vitamin_a_mcg": 825.2,
-   "vitamin_c_mg": 16.0,
-   "vitamin_d_mcg": 1.8,
-   "vitamin_e_mg": 3.2,
-   "vitamin_k_mcg": 38.5,
-   "vitamin_b1_mg": 0.8,
-   "vitamin_b6_mg": 0.8,
-   "vitamin_b12_mcg": 5.0,
-   "folate_mcg": 82.9,
-   "iron_mg": 1.5,
-   "calcium_mg": 1456.3,
-   "potassium_mg": 2130.5,
-   "magnesium_mg": 165.4,
-   "zinc_mg": 6.7
+   "kcal": 1328.1,
+   "protein": 47.6,
+   "carbs": 156.5,
+   "fat": 59.5,
+   "fiber_g": 4.5,
+   "sugar_g": 81.6,
+   "sodium_mg": 1025,
+   "saturated_fat_g": 34.6,
+   "vitamin_a_mcg": 669.9,
+   "vitamin_c_mg": 13.0,
+   "vitamin_d_mcg": 1.5,
+   "vitamin_e_mg": 2.6,
+   "vitamin_k_mcg": 31.3,
+   "vitamin_b1_mg": 0.6,
+   "vitamin_b6_mg": 0.6,
+   "vitamin_b12_mcg": 4.1,
+   "folate_mcg": 67.3,
+   "iron_mg": 1.2,
+   "calcium_mg": 1176.8,
+   "potassium_mg": 1727.7,
+   "magnesium_mg": 134.0,
+   "zinc_mg": 5.4
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "milk",
@@ -8568,10 +8867,12 @@
    "berry-jam"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Latvian Semolina Porridge is a Breakfast dish from Latvia.",
+  "description_bn": "লাটভিয়ান সুজির পোরিজ রেসিপি — Latvia এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Latvia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8689,10 +8990,12 @@
    "walnut",
    "lebur-rosh"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Latvian Rye Bread Trifle is a Desserts & Sweets dish from Latvia.",
+  "description_bn": "লাটভিয়ান রাই ব্রেড ট্রাইফল রেসিপি — Latvia এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Latvia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8742,7 +9045,6 @@
    "Cover and leave the dough to rise in a warm place for 1 hour until doubled in size. If the dough feels sticky, dust your hands lightly and work it gently rather than adding a lot of extra flour.",
    "Mix the chopped smoked chicken with the onion and black pepper for the filling. Make sure the meat is cooked right through with no pink left inside, and wash your hands after touching raw meat.",
    "Roll the dough out and cut into rounds, place a spoonful of filling in the centre of each, fold over and pinch the edges shut into a crescent.",
-   "If the dough feels sticky, dust your hands lightly and work it gently rather than adding a lot of extra flour.",
    "Place the piragi on a lined baking tray, brush with beaten egg yolk and leave to rise for 20 minutes. If the dough feels sticky, dust your hands lightly and work it gently rather than adding a lot of extra flour.",
    "Bake at 190°C for 18 minutes until golden brown and serve warm. Do not open the oven door early, or the bake can sink, and use oven gloves because the tray is very hot.",
    "Check one piece first to make sure it is cooked through and golden, then cook the rest the same way.",
@@ -8756,7 +9058,6 @@
    "ঢেকে গরম জায়গায় ১ ঘণ্টা ফুলতে দিন, যতক্ষণ না আকার দ্বিগুণ হয়৤ ময়দার তাল আঠালো লাগলে হাতে হালকা করে ময়দা মাখিয়ে নরমভাবে কাজ করুন, বেশি বাড়তি ময়দা দেবেন না৤",
    "কুচি করা ধোঁয়া দেওয়া মুরগি পেঁয়াজ ও কালো গোলমরিচের সঙ্গে মিশিয়ে পুর বানান৤ মাংস ভেতর পর্যন্ত ভালো করে সেদ্ধ হয়েছে কি না দেখুন, ভেতরে গোলাপি ভাব থাকা চলবে না, আর কাঁচা মাংস ধরার পর হাত ধুয়ে নিন৤",
    "ময়দার তাল বেলে গোল করে কেটে প্রতিটির মাঝখানে এক চামচ পুর দিয়ে ভাঁজ করে কিনারা চেপে অর্ধচন্দ্রাকারে বন্ধ করুন৤",
-   "ময়দার তাল আঠালো লাগলে হাতে হালকা করে ময়দা মাখিয়ে নরমভাবে কাজ করুন, বেশি বাড়তি ময়দা দেবেন না৤",
    "পিরাগিগুলো বেকিং পেপার বিছানো ট্রেতে রেখে ফেটানো ডিমের কুসুম মাখিয়ে ২০ মিনিট ফুলতে দিন৤ ময়দার তাল আঠালো লাগলে হাতে হালকা করে ময়দা মাখিয়ে নরমভাবে কাজ করুন, বেশি বাড়তি ময়দা দেবেন না৤",
    "১৯০ ডিগ্রি সেলসিয়াসে ১৮ মিনিট বেক করুন, যতক্ষণ না সোনালি বাদামি হয়, তারপর গরম গরম পরিবেশন করুন৤ ওভেনের দরজা আগেভাগে খুলবেন না, নইলে বেক করা জিনিস বসে যেতে পারে, আর ট্রে খুব গরম থাকে বলে ওভেন গ্লাভস ব্যবহার করুন৤",
    "প্রথমে একটি টুকরা পরীক্ষা করুন, ভেতর পর্যন্ত সেদ্ধ হয়েছে কি না ও সোনালি হয়েছে কি না দেখুন, তারপর বাকিগুলো একইভাবে করুন৤",
@@ -8810,10 +9111,12 @@
    "black-pepper",
    "egg-yolk"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Latvian Piragi is a Snacks & Street Food dish from Latvia.",
+  "description_bn": "লাটভিয়ান পিরাগি রেসিপি — Latvia এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Latvia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -8934,10 +9237,12 @@
    "lobon-chikon",
    "dill"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Latvian Chicken Pilaf is a Rice & Biryani dish from Latvia.",
+  "description_bn": "লাটভিয়ান চিকেন পিলাফ রেসিপি — Latvia এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Latvia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9054,13 +9359,15 @@
   ],
   "optional": [
    "thyme",
-   "tejpata",
+   "bay-leaf",
    "capsicum"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Latvian Shashlik is a BBQ & Grill dish from Latvia.",
+  "description_bn": "লাটভিয়ান শাশলিক রেসিপি — Latvia এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Latvia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9172,10 +9479,12 @@
   "optional": [
    "jam"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Latvian Curd Pancakes is a Breakfast dish from Latvia.",
+  "description_bn": "লাটভিয়ান কার্ড প্যানকেক রেসিপি — Latvia এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Latvia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9291,10 +9600,12 @@
    "walnut",
    "cranberries"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Latvian Rupjmaizes Kārtojums is a Desserts & Sweets dish from Latvia.",
+  "description_bn": "লাতভিয়ান রুপমাইজেস কার্তোয়ুমস রেসিপি — Latvia এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Latvia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9393,10 +9704,12 @@
    "ice"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Latvian Birch Sap Drink is a Drinks dish from Latvia.",
+  "description_bn": "লাটভিয়ান বার্চ স্যাপ ড্রিংক রেসিপি — Latvia এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Latvia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9512,10 +9825,12 @@
    "black-pepper",
    "chives"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Latvian Herring with Potatoes is a Fish & Seafood dish from Latvia.",
+  "description_bn": "লাটভিয়ান হেরিং ও আলু রেসিপি — Latvia এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Latvia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9637,10 +9952,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Latvian Rasols Salad is a Salad & Sides dish from Latvia.",
+  "description_bn": "লাতভিয়ান রাসলস রেসিপি — Latvia এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Latvia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9761,10 +10078,12 @@
    "cooking-oil",
    "dill"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Latvian Roast Chicken is a Meat & Chicken dish from Latvia.",
+  "description_bn": "লাতভিয়ান রোস্ট চিকেন রেসিপি — Latvia এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Latvia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9882,10 +10201,12 @@
    "halal-cheese",
    "dill"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Latvian Minced Beef Pasta is a Noodles & Pasta dish from Latvia.",
+  "description_bn": "লাতভিয়ান মাংসের ম্যাকারনি রেসিপি — Latvia এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Latvia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9995,10 +10316,12 @@
   "optional": [
    "berry-jam"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Latvian Cottage Cheese Pancakes is a Breakfast dish from Latvia.",
+  "description_bn": "লাটভিয়ান কটেজ চিজ প্যানকেক রেসিপি — Latvia এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Latvia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10113,10 +10436,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Latvian Beetroot Salad is a Salad & Sides dish from Latvia.",
+  "description_bn": "লাটভিয়ান বিটরুট সালাদ রেসিপি — Latvia এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Latvia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10218,16 +10543,18 @@
    "piyaj",
    "leek",
    "mach-stock",
-   "tejpata",
+   "bay-leaf",
    "dill"
   ],
   "optional": [
    "butter"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Latvian Fish Soup is a Fish & Seafood dish from Latvia.",
+  "description_bn": "লাটভিয়ান ফিশ স্যুপ রেসিপি — Latvia এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Latvia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10340,10 +10667,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Latvian Rasols is a Salad & Sides dish from Latvia.",
+  "description_bn": "লাটভিয়ার রাসোলস রেসিপি — Latvia এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Latvia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10451,10 +10780,12 @@
    "dill"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Latvian Herring Under a Fur Coat is a Fish & Seafood dish from Latvia.",
+  "description_bn": "লাটভিয়া হেরিং আন্ডার আ ফার কোট রেসিপি — Latvia এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Latvia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10569,10 +10900,12 @@
    "dim",
    "sour-cream"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Latvian Sklandrausis is a Breakfast dish from Latvia.",
+  "description_bn": "লাটভিয়ান স্ক্লান্দ্রাউসিস রেসিপি — Latvia এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Latvia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10646,37 +10979,37 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 1312,
-   "protein": 104,
-   "carbs": 96,
-   "fat": 68,
-   "fiber_g": 30.2,
-   "sugar_g": 19.2,
-   "sodium_mg": 12202,
-   "saturated_fat_g": 10.3,
-   "vitamin_a_mcg": 227.3,
-   "vitamin_c_mg": 71.4,
-   "vitamin_d_mcg": 24.2,
-   "vitamin_e_mg": 7.4,
-   "vitamin_k_mcg": 121.3,
+   "kcal": 1356.2,
+   "protein": 104.0,
+   "carbs": 107.9,
+   "fat": 68.0,
+   "fiber_g": 31.2,
+   "sugar_g": 19.8,
+   "sodium_mg": 9200,
+   "saturated_fat_g": 7.2,
+   "vitamin_a_mcg": 235.0,
+   "vitamin_c_mg": 73.8,
+   "vitamin_d_mcg": 25.0,
+   "vitamin_e_mg": 7.6,
+   "vitamin_k_mcg": 125.4,
    "vitamin_b1_mg": 1.0,
-   "vitamin_b6_mg": 2.1,
-   "vitamin_b12_mcg": 14.5,
-   "folate_mcg": 156.9,
-   "iron_mg": 18.8,
-   "calcium_mg": 682.7,
-   "potassium_mg": 3281.5,
-   "magnesium_mg": 430.5,
-   "zinc_mg": 5.2
+   "vitamin_b6_mg": 2.2,
+   "vitamin_b12_mcg": 15.0,
+   "folate_mcg": 162.2,
+   "iron_mg": 19.4,
+   "calcium_mg": 705.6,
+   "potassium_mg": 3392.0,
+   "magnesium_mg": 445.0,
+   "zinc_mg": 5.3
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "eel-fillets",
    "lobon-chikon",
    "brown-sugar",
    "black-pepper",
-   "tejpata",
+   "bay-leaf",
    "juniper-berries",
    "wood-chips",
    "lemon"
@@ -10684,10 +11017,12 @@
   "optional": [
    "dill"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Latvian Smoked Eel is a Fish & Seafood dish from Latvia.",
+  "description_bn": "লাটভিয়ান স্মোকড ঈল রেসিপি — Latvia এর একটি Fish & Seafood খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Latvia"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10795,7 +11130,11 @@
    "parsley"
   ],
   "description": "Latvia's national dish of grey peas with meat — halal beef version.",
-  "description_bn": "লাটভিয়ার জাতীয় খাবার — ধূসর মটর ও মাংস — হালাল গরুর সংস্করণ, আসলে বেকন দিয়ে হয়।"
+  "description_bn": "লাটভিয়ার জাতীয় খাবার — ধূসর মটর ও মাংস — হালাল গরুর সংস্করণ, আসলে বেকন দিয়ে হয়।",
+  "cuisines": [
+   "Latvia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "senu-kotletes",
@@ -10833,7 +11172,7 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Mushroom, Potato, Onion, Egg and Breadcrumbs — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mushroom, Potato, Onion and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Mushroom, Potato, Egg and Breadcrumbs and stir to mix everything together.",
@@ -10843,7 +11182,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মাশরুম, আলু, পেঁয়াজ, ডিম ও ব্রেডক্রাম্ব ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মাশরুম, আলু, পেঁয়াজ ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মাশরুম, আলু, ডিম ও ব্রেডক্রাম্ব দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10855,7 +11194,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 660.0,
    "protein": 29.4,
@@ -10898,7 +11237,10 @@
   "description": "Sēņu Kotletes — crisp mushroom and potato cutlets fried in butter.",
   "description_bn": "সেনু কটলেতেস — মাখনে ভাজা মচমচে মাশরুম ও আলুর কাটলেট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "pankukas-ar-senem",
@@ -10936,17 +11278,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Mushroom, Moida (Refined Flour), Egg and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mushroom, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Milk, Butter and Cream in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Mushroom, Moida (Refined Flour), Egg, Milk and Cream and stir to mix everything together.",
+   "Add Mushroom, Refined Flour, Egg, Milk and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মাশরুম, ময়দা, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মাশরুম, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ, মাখন ও ক্রিম গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মাশরুম, ময়দা, ডিম, দুধ ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10958,7 +11300,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1303.2,
    "protein": 44.6,
@@ -11001,7 +11343,10 @@
   "description": "Pankūkas ar Sēnēm — soft pancakes filled with creamy mushrooms and onion.",
   "description_bn": "পানকুকাস আর সেনেম — ক্রিমি মাশরুম ও পেঁয়াজের পুর ভরা নরম প্যানকেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "griki-ar-liellopa-galu",
@@ -11039,7 +11384,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Buckwheat, Beef Sirloin, Onion, Carrot and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Sirloin, Onion, Carrot and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and Bay Leaf and stir until fragrant.",
    "Add Buckwheat, Beef Sirloin, Carrot and Tomato and stir to mix everything together.",
@@ -11049,7 +11394,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "বাকউইট, গরুর সারলয়েন, পেঁয়াজ, গাজর ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর সারলয়েন, পেঁয়াজ, গাজর ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও তেজপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বাকউইট, গরুর সারলয়েন, গাজর ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11061,7 +11406,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1091.2,
    "protein": 64.5,
@@ -11104,7 +11449,10 @@
   "description": "Griķi ar Liellopa Gaļu — buckwheat served with tender beef and vegetables.",
   "description_bn": "গ্রিকি আর লিয়েলোপা গালু — নরম গরুর মাংস ও সবজি দিয়ে পরিবেশিত বাজরা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "kirsu-pirags",
@@ -11140,16 +11488,16 @@
    "কাঠবাদাম"
   ],
   "steps_en": [
-   "Wash and prepare Cherry, Moida (Refined Flour), Sugar and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cherry and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Milk in a large pot over medium heat.",
-   "Add Cherry, Moida (Refined Flour), Sugar, Egg and Milk and stir to mix everything together.",
+   "Add Cherry, Refined Flour, Sugar, Egg and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean and Almond near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চেরি, ময়দা, চিনি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চেরি ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও দুধ গরম করুন।",
    "চেরি, ময়দা, চিনি, ডিম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -11160,7 +11508,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1328.4,
    "protein": 44.3,
@@ -11202,7 +11550,10 @@
   "description": "Ķiršu Pīrāgs — buttery cherry pie with a golden crust.",
   "description_bn": "কিরশু পিরাগস — সোনালি খাস্তা খোসাসহ মাখনের চেরি পাই।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "rabarberu-pirags",
@@ -11238,16 +11589,16 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Sugar, Egg and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Milk and Cream in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Sugar, Egg, Vanilla Bean, Milk and Cream and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Egg, Vanilla Bean, Milk and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Almond and Cream near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চিনি, ডিম ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, দুধ ও ক্রিম গরম করুন।",
    "ময়দা, চিনি, ডিম, ভ্যানিলা বিন, দুধ ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -11258,7 +11609,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1448.4,
    "protein": 44.7,
@@ -11300,7 +11651,10 @@
   "description": "Rabarberu Pīrāgs — tart rhubarb pie with a buttery crust.",
   "description_bn": "রাবারবেরু পিরাগস — মাখনের খোসাসহ টক রুবার্বের পাই।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "biesu-salati",
@@ -11336,7 +11690,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash Beetroot, Onion, Cucumber, Dill and Lemon and cut into even pieces.",
+   "Wash Beetroot, Onion, Cucumber and Lemon and cut into even pieces.",
    "Put Beetroot, Cucumber and Lemon in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Add Black Pepper and Parsley and mix once more.",
@@ -11344,7 +11698,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "বিটরুট, পেঁয়াজ, শসা, ডিল ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
+   "বিটরুট, পেঁয়াজ, শসা ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে বিটরুট, শসা ও লেবু রাখুন।",
    "উপরে জলপাই তেল ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "গোলমরিচ ও পার্সলে যোগ করে আরও একবার মিশিয়ে নিন।",
@@ -11354,7 +11708,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 331.2,
    "protein": 6.0,
@@ -11396,7 +11750,10 @@
   "description": "Biešu Salāti — fresh beetroot salad with cucumber, dill and lemon.",
   "description_bn": "বিয়েশু সালাতি — শসা, ডিল ও লেবু দিয়ে তৈরি তাজা বিটের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "kapostu-salati",
@@ -11432,7 +11789,7 @@
    "জলপাই তেল"
   ],
   "steps_en": [
-   "Wash Cabbage, Carrot, Onion, Dill, Vinegar and Sugar and cut into even pieces.",
+   "Wash Cabbage, Carrot and Onion and cut into even pieces.",
    "Put Cabbage, Carrot, Vinegar and Sugar in a large bowl.",
    "Drizzle over Vinegar and Olive Oil and toss gently.",
    "Add Black Pepper and Olive Oil and mix once more.",
@@ -11440,7 +11797,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "বাঁধাকপি, গাজর, পেঁয়াজ, ডিল, ভিনেগার ও চিনি ধুয়ে সমান টুকরো করে কাটুন।",
+   "বাঁধাকপি, গাজর ও পেঁয়াজ ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে বাঁধাকপি, গাজর, ভিনেগার ও চিনি রাখুন।",
    "উপরে ভিনেগার ও জলপাই তেল ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "গোলমরিচ ও জলপাই তেল যোগ করে আরও একবার মিশিয়ে নিন।",
@@ -11450,7 +11807,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 345.1,
    "protein": 4.5,
@@ -11492,7 +11849,10 @@
   "description": "Kāpostu Salāti — crisp cabbage salad with carrot, dill and vinegar.",
   "description_bn": "কাপোস্তু সালাতি — গাজর, ডিল ও ভিনেগার দিয়ে তৈরি মচমচে বাঁধাকপির সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "kupinats-lasis",
@@ -11528,7 +11888,7 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Salmon, Lemon, Dill and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Salmon, Lemon and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Salmon, Lemon and Cream and stir to mix everything together.",
@@ -11538,7 +11898,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "স্যামন মাছ, লেবু, ডিল ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্যামন মাছ, লেবু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "স্যামন মাছ, লেবু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11550,7 +11910,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 779.9,
    "protein": 44.8,
@@ -11592,7 +11952,10 @@
   "description": "Kūpināts Lasis — smoked salmon with lemon, dill and butter.",
   "description_bn": "কুপিনাতস লাসিস — লেবু, ডিল ও মাখন দিয়ে তৈরি ধোঁয়া দেওয়া স্যামন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "vista-ar-senem",
@@ -11652,7 +12015,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 709.6,
    "protein": 70.6,
@@ -11695,7 +12058,10 @@
   "description": "Vista ar Sēnēm — chicken simmered in a creamy mushroom sauce.",
   "description_bn": "ভিস্তা আর সেনেম — ক্রিমি মাশরুমের সসে রান্না করা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "vareniki-ar-kartupeļiem",
@@ -11731,17 +12097,17 @@
    "দুধ"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Potato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Cream and Milk in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Moida (Refined Flour), Potato, Cream and Milk and stir to mix everything together.",
+   "Add Refined Flour, Potato, Cream and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Dill and Milk near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, আলু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, ক্রিম ও দুধ গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, আলু, ক্রিম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11753,7 +12119,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1231.4,
    "protein": 30.0,
@@ -11795,7 +12161,10 @@
   "description": "Vareņiki ar Kartupeļiem — dumplings filled with potato and onion.",
   "description_bn": "ভারেনিকি আর কার্তুপেলিয়েম — আলু ও পেঁয়াজের পুর ভরা ডাম্পলিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "cepta-liellopa-gala-ar-senem-latvia",
@@ -11855,7 +12224,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 879.6,
    "protein": 60.6,
@@ -11898,7 +12267,10 @@
   "description": "Roast beef with mushrooms, onion and cream sauce, a Latvian Sunday dish.",
   "description_bn": "মাশরুম, পেঁয়াজ ও ক্রিম সসে রোস্ট গরুর মাংস, লাটভিয়ার রবিবারের পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "vistas-zupa-ar-nudelem-latvia",
@@ -11936,7 +12308,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Egg Noodles, Carrot, Onion and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Carrot and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Chicken, Egg Noodles and Carrot and stir to mix everything together.",
@@ -11946,7 +12318,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, ডিমের নুডলস, গাজর, পেঁয়াজ ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, গাজর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মুরগি, ডিমের নুডলস ও গাজর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11958,7 +12330,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 852.8,
    "protein": 81.0,
@@ -12001,7 +12373,10 @@
   "description": "Chicken noodle soup with carrot, onion and fresh dill.",
   "description_bn": "গাজর, পেঁয়াজ ও তাজা ডিল দিয়ে মুরগির নুডল স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "zivju-zupa-ar-krejumu-latvia",
@@ -12039,7 +12414,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Cod, Potato, Onion and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cod, Potato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Cod, Potato and Cream and stir to mix everything together.",
@@ -12049,7 +12424,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কড মাছ, আলু, পেঁয়াজ ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কড মাছ, আলু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "কড মাছ, আলু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12061,7 +12436,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 490.8,
    "protein": 34.4,
@@ -12104,7 +12479,10 @@
   "description": "Creamy fish soup with potato, onion and dill from the Baltic coast.",
   "description_bn": "আলু, পেঁয়াজ ও ডিল দিয়ে ক্রিমি মাছের স্যুপ, বাল্টিক উপকূলের পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "kapostu-salati-ar-burkaniem-latvia",
@@ -12142,7 +12520,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash Cabbage, Carrot, Onion, Vinegar and Sugar and cut into even pieces.",
+   "Wash Cabbage, Carrot and Onion and cut into even pieces.",
    "Put Cabbage, Carrot, Vinegar and Sugar in a large bowl.",
    "Drizzle over Olive Oil and Vinegar and toss gently.",
    "Add Black Pepper, Dill and Lemon and mix once more.",
@@ -12150,7 +12528,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "বাঁধাকপি, গাজর, পেঁয়াজ, ভিনেগার ও চিনি ধুয়ে সমান টুকরো করে কাটুন।",
+   "বাঁধাকপি, গাজর ও পেঁয়াজ ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে বাঁধাকপি, গাজর, ভিনেগার ও চিনি রাখুন।",
    "উপরে জলপাই তেল ও ভিনেগার ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "গোলমরিচ, ডিল ও লেবু যোগ করে আরও একবার মিশিয়ে নিন।",
@@ -12160,7 +12538,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 359.6,
    "protein": 5.1,
@@ -12203,7 +12581,10 @@
   "description": "Crunchy cabbage and carrot salad with a light sweet vinegar dressing.",
   "description_bn": "হালকা মিষ্টি ভিনেগার ড্রেসিংয়ে মচমচে বাঁধাকপি ও গাজরের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "biesu-salati-ar-aboliem-latvia",
@@ -12241,15 +12622,15 @@
    "দই"
   ],
   "steps_en": [
-   "Wash Beetroot, Apple, Onion, Walnut and Lemon and cut into even pieces.",
+   "Wash Beetroot, Apple, Onion and Lemon and cut into even pieces.",
    "Put Beetroot, Apple, Walnut and Lemon in a large bowl.",
-   "Drizzle over Olive Oil, Yogurt (Doi) and Lemon and toss gently.",
-   "Add Black Pepper, Parsley and Yogurt (Doi) and mix once more.",
+   "Drizzle over Olive Oil, Yogurt and Lemon and toss gently.",
+   "Add Black Pepper, Parsley and Yogurt and mix once more.",
    "Squeeze over Lemon just before serving.",
    "Serve fresh."
   ],
   "steps_bn": [
-   "বিটরুট, আপেল, পেঁয়াজ, আখরোট ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
+   "বিটরুট, আপেল, পেঁয়াজ ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে বিটরুট, আপেল, আখরোট ও লেবু রাখুন।",
    "উপরে জলপাই তেল, দই ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "গোলমরিচ, পার্সলে ও দই যোগ করে আরও একবার মিশিয়ে নিন।",
@@ -12259,7 +12640,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 613.6,
    "protein": 12.9,
@@ -12302,7 +12683,10 @@
   "description": "Earthy beet salad with apple, walnut and lemon dressing.",
   "description_bn": "আপেল, আখরোট ও লেবুর ড্রেসিংয়ে মাটির স্বাদের বিটের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "griki-ar-vistu-latvia",
@@ -12340,7 +12724,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Buckwheat, Chicken, Onion and Carrot — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Buckwheat, Chicken and Carrot and stir to mix everything together.",
@@ -12350,7 +12734,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "বাকউইট, মুরগি, পেঁয়াজ ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "বাকউইট, মুরগি ও গাজর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12362,7 +12746,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1258.8,
    "protein": 93.3,
@@ -12405,7 +12789,10 @@
   "description": "Buttery buckwheat with chicken, onion and carrot, a Latvian staple.",
   "description_bn": "মুরগি, পেঁয়াজ ও গাজরের সঙ্গে মাখনে মাখানো বাকহুইট, লাটভিয়ার প্রধান খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "kartupelu-sacepums-ar-vistu-latvia",
@@ -12465,7 +12852,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1232.6,
    "protein": 104.0,
@@ -12508,7 +12895,10 @@
   "description": "Baked potato and chicken casserole with cream and melted cheese.",
   "description_bn": "ক্রিম ও গলানো পনিরে বেক করা আলু ও মুরগির ক্যাসেরোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "senu-zupa-ar-krejumu-latvia",
@@ -12568,7 +12958,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 493.9,
    "protein": 11.8,
@@ -12611,7 +13001,10 @@
   "description": "Silky creamy mushroom soup with potato and onion.",
   "description_bn": "আলু ও পেঁয়াজ দিয়ে মসৃণ ক্রিমি মাশরুমের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "piragi-ar-senem-latvia",
@@ -12649,17 +13042,17 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Mushroom, Onion, Egg and Yeast — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mushroom, Onion and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Moida (Refined Flour), Mushroom, Egg, Yeast and Cream and stir to mix everything together.",
+   "Add Refined Flour, Mushroom, Egg, Yeast and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper, Dill and Cream near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, মাশরুম, পেঁয়াজ, ডিম ও ইস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মাশরুম, পেঁয়াজ ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ময়দা, মাশরুম, ডিম, ইস্ট ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12671,7 +13064,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1259.1,
    "protein": 43.5,
@@ -12714,7 +13107,10 @@
   "description": "Soft baked buns filled with mushroom and onion.",
   "description_bn": "মাশরুম ও পেঁয়াজ ভরা নরম বেক করা বান।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "abolu-zupa-latvia",
@@ -12748,7 +13144,7 @@
    "কাঠবাদাম"
   ],
   "steps_en": [
-   "Wash and prepare Apple, Sugar and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Apple and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
    "Add Apple, Sugar, Lemon and Cream and stir to mix everything together.",
@@ -12758,7 +13154,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আপেল, চিনি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আপেল ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আপেল, চিনি, লেবু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12770,7 +13166,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 468.2,
    "protein": 8.7,
@@ -12811,7 +13207,10 @@
   "description": "Sweet apple dessert soup with cinnamon, lemon and cream.",
   "description_bn": "দারুচিনি, লেবু ও ক্রিম দিয়ে মিষ্টি আপেলের ডেজার্ট স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "pupinu-zupa",
@@ -12851,7 +13250,7 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Red Kidney Beans, Potato, Carrot, Onion and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Red Kidney Beans, Potato, Carrot and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Bay Leaf and stir until fragrant.",
    "Add Red Kidney Beans, Potato, Carrot and Water and stir to mix everything together.",
@@ -12861,7 +13260,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "লাল রাজমা শিম, আলু, গাজর, পেঁয়াজ ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লাল রাজমা শিম, আলু, গাজর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও তেজপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "লাল রাজমা শিম, আলু, গাজর ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12873,7 +13272,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 430.5,
    "protein": 20.2,
@@ -12917,7 +13316,10 @@
   "description": "Hearty bean soup with potato, carrot and bay leaf, cooked slowly.",
   "description_bn": "আলু, গাজর ও তেজপাতা দিয়ে ধীরে রান্না করা ভরপুর শিমের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "lecu-zupa",
@@ -12957,7 +13359,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Brown Lentil, Carrot, Potato, Onion, Tomato and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Brown Lentil, Carrot, Potato, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Brown Lentil, Carrot, Potato, Tomato and Water and stir to mix everything together.",
@@ -12967,7 +13369,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "বাদামি মসুর ডাল, গাজর, আলু, পেঁয়াজ, টমেটো ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বাদামি মসুর ডাল, গাজর, আলু, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বাদামি মসুর ডাল, গাজর, আলু, টমেটো ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12979,7 +13381,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 780.5,
    "protein": 44.5,
@@ -13023,7 +13425,10 @@
   "description": "Warm lentil soup with carrot, potato and tomato, a filling winter bowl.",
   "description_bn": "গাজর, আলু ও টমেটো দিয়ে তৈরি উষ্ণ মসুর ডালের স্যুপ, শীতের ভরপুর খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "kapostu-sacepums",
@@ -13063,10 +13468,10 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Cabbage, Beef Mince (Keema), Long-Grain White Rice, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cabbage, Beef Mince, Long-Grain White Rice, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Cheddar Cheese in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Cabbage, Beef Mince (Keema), Long-Grain White Rice, Tomato and Cream and stir to mix everything together.",
+   "Add Cabbage, Beef Mince, Long-Grain White Rice, Tomato and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cheddar Cheese and Dill near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -13085,7 +13490,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1745.2,
    "protein": 71.5,
@@ -13129,7 +13534,10 @@
   "description": "Layered cabbage casserole with minced beef, rice and tomato, baked with cream.",
   "description_bn": "কিমা, ভাত ও টমেটোর স্তরে বাঁধাকপির ক্যাসেরোল, ক্রিম দিয়ে বেক করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "liellopa-sacepums",
@@ -13191,7 +13599,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1311.0,
    "protein": 83.3,
@@ -13235,7 +13643,10 @@
   "description": "Slow baked beef casserole with potato, carrot and tomato in cream.",
   "description_bn": "আলু, গাজর ও টমেটো দিয়ে ক্রিমে ধীরে বেক করা গরুর মাংসের ক্যাসেরোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "vistas-sacepums",
@@ -13275,7 +13686,7 @@
    "চেডার পনির"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Potato, Carrot, Onion and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Potato, Carrot and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Cheddar Cheese in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Chicken, Potato, Carrot and Cream and stir to mix everything together.",
@@ -13285,7 +13696,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, আলু, গাজর, পেঁয়াজ ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, আলু, গাজর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম ও চেডার পনির গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, আলু, গাজর ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13297,7 +13708,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1156.7,
    "protein": 97.1,
@@ -13341,7 +13752,10 @@
   "description": "Chicken baked with potato, carrot and onion in a creamy dill sauce.",
   "description_bn": "আলু, গাজর ও পেঁয়াজ দিয়ে ক্রিম ও ডিলের সসে বেক করা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "darzenu-sacepums",
@@ -13403,7 +13817,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 868.7,
    "protein": 35.3,
@@ -13447,7 +13861,10 @@
   "description": "Garden vegetable casserole baked in cream with onion and garlic.",
   "description_bn": "পেঁয়াজ ও রসুন দিয়ে ক্রিমে বেক করা বাগানের সবজির ক্যাসেরোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "cepta-pile",
@@ -13507,7 +13924,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 558.4,
    "protein": 43.5,
@@ -13550,7 +13967,10 @@
   "description": "Whole duck roasted with apple, potato and thyme until crisp and golden.",
   "description_bn": "আপেল, আলু ও থাইম দিয়ে মুচমুচে সোনালি করে ভাজা আস্ত হাঁস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "cepts-jers",
@@ -13612,7 +14032,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 869.5,
    "protein": 43.5,
@@ -13656,7 +14076,10 @@
   "description": "Roast lamb with rosemary, thyme, garlic and root vegetables.",
   "description_bn": "রোজমেরি, থাইম, রসুন ও মূলজ সবজি দিয়ে ভাজা ভেড়ার মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "marineti-gurki",
@@ -13696,17 +14119,17 @@
    "সরষে সস"
   ],
   "steps_en": [
-   "Wash and prepare Cucumber, Vinegar, Dill, Sugar and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cucumber — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Bay Leaf and stir until fragrant.",
    "Add Cucumber, Vinegar, Sugar and Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Capsicum and Mustard (Prepared) near the end so they stay fresh.",
+   "Stir in Capsicum and Mustard near the end so they stay fresh.",
    "Sprinkle over Dill and squeeze over Vinegar just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "শসা, ভিনেগার, ডিল, চিনি ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "শসা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও তেজপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "শসা, ভিনেগার, চিনি ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13718,7 +14141,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 139.5,
    "protein": 4.3,
@@ -13762,7 +14185,10 @@
   "description": "Crisp cucumbers pickled in vinegar with dill, garlic and bay leaf.",
   "description_bn": "ভিনেগারে ডিল, রসুন ও তেজপাতা দিয়ে আচার করা মুচমুচে শসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "medus-kuka",
@@ -13802,16 +14228,16 @@
    "দারুচিনি"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Egg, Sugar, Baking Powder and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Cream and Milk in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Egg, Sugar, Baking Powder, Vanilla Bean, Cream and Milk and stir to mix everything together.",
+   "Add Refined Flour, Egg, Sugar, Baking Powder, Vanilla Bean, Cream and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Walnut and Cinnamon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, ডিম, চিনি, বেকিং পাউডার ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, ক্রিম ও দুধ গরম করুন।",
    "ময়দা, ডিম, চিনি, বেকিং পাউডার, ভ্যানিলা বিন, ক্রিম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13822,7 +14248,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1478.4,
    "protein": 43.0,
@@ -13866,7 +14292,10 @@
   "description": "Layered honey sponge cake with cream filling, a Latvian celebration cake.",
   "description_bn": "ক্রিমের পুর ভরা স্তরযুক্ত মধুর স্পঞ্জ কেক, লাটভিয়ার উৎসবের কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "frikadeles-ar-merci-latvia",
@@ -13906,17 +14335,17 @@
    "মাখন"
   ],
   "steps_en": [
-   "Wash and prepare Beef Mince (Keema), Onion, Egg, Breadcrumbs and Tomato Paste — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince, Onion and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Beef Mince (Keema), Egg, Breadcrumbs, Tomato Paste and Milk and stir to mix everything together.",
+   "Add Beef Mince, Egg, Breadcrumbs, Tomato Paste and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Garlic, Parsley and Butter near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর কিমা, পেঁয়াজ, ডিম, ব্রেডক্রাম্ব ও টমেটো পেস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা, পেঁয়াজ ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর কিমা, ডিম, ব্রেডক্রাম্ব, টমেটো পেস্ট ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13928,7 +14357,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 917.9,
    "protein": 53.8,
@@ -13972,7 +14401,10 @@
   "description": "Small beef meatballs simmered in a tomato sauce and served with potatoes.",
   "description_bn": "ছোট গরুর মাংসের বল টমেটোর সসে সেদ্ধ করে আলুর সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "cepta-zoss-latvia",
@@ -14034,7 +14466,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 583.8,
    "protein": 49.2,
@@ -14078,7 +14510,10 @@
   "description": "A whole goose roasted with apples and herbs until the skin turns crisp.",
   "description_bn": "পুরো হাঁস আপেল ও ভেষজ দিয়ে রোস্ট করে চামড়া মচমচে করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "cepta-titara-gala-latvia",
@@ -14140,7 +14575,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 485.8,
    "protein": 46.8,
@@ -14184,7 +14619,10 @@
   "description": "Roast turkey rubbed with butter, garlic and herbs, served for festive meals.",
   "description_bn": "মাখন, রসুন ও ভেষজ মাখানো রোস্ট টার্কি উৎসবের খাবারে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "cepta-jera-gala-latvia",
@@ -14229,7 +14667,7 @@
    "Add Garlic and cook until soft and fragrant, stirring often, then add Rosemary, Thyme and Black Pepper and stir until fragrant.",
    "Add Lamb and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Onion, Mustard (Prepared) and Bay Leaf near the end so they stay fresh.",
+   "Stir in Onion, Mustard and Bay Leaf near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
@@ -14246,7 +14684,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 771.6,
    "protein": 41.1,
@@ -14290,7 +14728,10 @@
   "description": "Roast lamb seasoned with garlic, rosemary and lemon, sliced and served hot.",
   "description_bn": "রসুন, রোজমেরি ও লেবু দিয়ে মাখানো রোস্ট ভেড়ার মাংস গরম গরম কেটে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "liellopa-cepetis-latvia",
@@ -14335,7 +14776,7 @@
    "Add Garlic and Onion and cook until soft and fragrant, stirring often, then add Rosemary, Thyme and Black Pepper and stir until fragrant.",
    "Add Beef Sirloin and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Mustard (Prepared), Lemon and Bay Leaf near the end so they stay fresh.",
+   "Stir in Mustard, Lemon and Bay Leaf near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -14352,7 +14793,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 483.4,
    "protein": 37.1,
@@ -14396,7 +14837,10 @@
   "description": "A beef roast rubbed with garlic and herbs, cooked until tender and sliced.",
   "description_bn": "রসুন ও ভেষজ মাখানো গরুর রোস্ট নরম করে রান্না করে কেটে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "abolu-pankukas-latvia",
@@ -14436,17 +14880,17 @@
    "লেবুর খোসা"
   ],
   "steps_en": [
-   "Wash and prepare Apple, Moida (Refined Flour), Egg, Sugar and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Apple and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Butter in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Apple, Moida (Refined Flour), Egg, Sugar, Baking Powder and Milk and stir to mix everything together.",
+   "Add Apple, Refined Flour, Egg, Sugar, Baking Powder and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Butter, Vanilla Bean and Lemon Zest near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "আপেল, ময়দা, ডিম, চিনি ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আপেল ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আপেল, ময়দা, ডিম, চিনি, বেকিং পাউডার ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14458,7 +14902,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1166.6,
    "protein": 37.4,
@@ -14502,7 +14946,10 @@
   "description": "Soft pancakes studded with apple and cinnamon, served warm with sour cream.",
   "description_bn": "আপেল ও দারুচিনি মেশানো নরম প্যানকেক টক ক্রিম দিয়ে গরম গরম পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "risu-putra-ar-pienu-latvia",
@@ -14541,7 +14988,7 @@
    "Measure out Long-Grain White Rice, Sugar and Vanilla Bean so everything is ready before you start.",
    "Melt Milk and Butter and mix into the bowl.",
    "Mix Long-Grain White Rice, Sugar, Vanilla Bean and Milk together in a large bowl until well combined.",
-   "Fold in Golden Raisins (Sultanas), Almonds (Badam) and Cinnamon.",
+   "Fold in Golden Raisins, Almonds and Cinnamon.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
    "Let it cool slightly, then serve."
@@ -14558,7 +15005,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1281.3,
    "protein": 25.7,
@@ -14600,7 +15047,10 @@
   "description": "A creamy milk rice porridge served warm with butter and sugar.",
   "description_bn": "ক্রিমি দুধের ভাতের পায়েস মাখন ও চিনি দিয়ে গরম গরম পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "svaigu-gurku-salati-latvia",
@@ -14638,7 +15088,7 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash Cucumber, Tomato, Red Onion and Dill and cut into even pieces.",
+   "Wash Cucumber, Tomato and Red Onion and cut into even pieces.",
    "Put Cucumber and Tomato in a large bowl.",
    "Drizzle over Sour Cream and toss gently.",
    "Sprinkle over Black Pepper and toss once more.",
@@ -14647,7 +15097,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "শসা, টমেটো, লাল পেঁয়াজ ও ডিল ধুয়ে সমান টুকরো করে কাটুন।",
+   "শসা, টমেটো ও লাল পেঁয়াজ ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে শসা ও টমেটো রাখুন।",
    "উপরে টক ক্রিম ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে গোলমরিচ ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -14658,7 +15108,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 315.8,
    "protein": 7.5,
@@ -14701,7 +15151,10 @@
   "description": "A fresh salad of cucumber, tomato and onion with dill and sour cream.",
   "description_bn": "শসা, টমেটো ও পেঁয়াজের তাজা সালাদ ধনে ও টক ক্রিম দিয়ে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "olu-salati-latvia",
@@ -14739,16 +15192,16 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash Egg, Onion, Dill and Mustard (Prepared) and cut into even pieces.",
-   "Put Egg and Mustard (Prepared) in a large bowl.",
-   "Drizzle over Sour Cream and Mustard (Prepared) and toss gently.",
+   "Wash Egg and Onion and cut into even pieces.",
+   "Put Egg and Mustard in a large bowl.",
+   "Drizzle over Sour Cream and Mustard and toss gently.",
    "Sprinkle over Black Pepper and toss once more.",
    "Add Parsley, Cucumber and Lemon and mix once more.",
    "Sprinkle over Dill just before serving.",
    "Serve fresh."
   ],
   "steps_bn": [
-   "ডিম, পেঁয়াজ, ডিল ও সরষে সস ধুয়ে সমান টুকরো করে কাটুন।",
+   "ডিম ও পেঁয়াজ ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে ডিম ও সরষে সস রাখুন।",
    "উপরে টক ক্রিম ও সরষে সস ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে গোলমরিচ ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -14759,7 +15212,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 444.5,
    "protein": 19.3,
@@ -14802,7 +15255,10 @@
   "description": "A simple salad of chopped egg and onion dressed with sour cream and mustard.",
   "description_bn": "কাটা ডিম ও পেঁয়াজের সাধারণ সালাদ টক ক্রিম ও সরিষা দিয়ে সাজানো হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "garneles-ar-kiplokiem-latvia",
@@ -14842,17 +15298,17 @@
    "জলপাই তেল"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Lemon, Parsley and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Shrimp (Prawns) and Lemon and stir to mix everything together.",
+   "Add Shrimp and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tomato, White Pepper and Olive Oil near the end so they stay fresh.",
    "Sprinkle over Parsley and Dill and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিংড়ি, লেবু, পার্সলে ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও জলপাই তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "চিংড়ি ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14864,7 +15320,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 478.1,
    "protein": 33.4,
@@ -14908,7 +15364,10 @@
   "description": "Shrimp pan fried in garlic butter with lemon and fresh herbs.",
   "description_bn": "চিংড়ি রসুন মাখনে ভেজে লেবু ও তাজা ভেষজ দিয়ে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "piragi-ar-biezpienu-latvia",
@@ -14944,9 +15403,9 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Measure out Moida (Refined Flour), Egg, Sugar and Yeast so everything is ready before you start.",
+   "Measure out Refined Flour, Egg, Sugar and Yeast so everything is ready before you start.",
    "Melt Cottage Cheese and Butter and mix into the bowl.",
-   "Mix Moida (Refined Flour), Egg, Sugar and Yeast together in a large bowl until well combined.",
+   "Mix Refined Flour, Egg, Sugar and Yeast together in a large bowl until well combined.",
    "Fold in Lemon Zest and Vanilla Bean.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -14964,7 +15423,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1160.2,
    "protein": 46.9,
@@ -15006,7 +15465,10 @@
   "description": "Soft baked buns filled with sweet cottage cheese.",
   "description_bn": "মিষ্টি ছানা ভরা নরম বেক করা বান।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "piragi-ar-kapostiem-latvia",
@@ -15042,17 +15504,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Cabbage, Spanish Yellow Onion, Egg and Yeast — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cabbage, Spanish Yellow Onion and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Spanish Yellow Onion and cook until soft and fragrant, stirring often.",
-   "Add Moida (Refined Flour), Cabbage, Egg and Yeast and stir to mix everything together.",
+   "Add Refined Flour, Cabbage, Egg and Yeast and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Caraway Seeds and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, বাঁধাকপি, স্প্যানিশ হলুদ পেঁয়াজ, ডিম ও ইস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বাঁধাকপি, স্প্যানিশ হলুদ পেঁয়াজ ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ময়দা, বাঁধাকপি, ডিম ও ইস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15064,7 +15526,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1106.0,
    "protein": 40.0,
@@ -15106,7 +15568,10 @@
   "description": "Golden baked buns filled with savoury cabbage and onion.",
   "description_bn": "বাঁধাকপি ও পেঁয়াজের ঝাল পুর ভরা সোনালি বেক করা বান।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "darzenu-zupa-latvia",
@@ -15164,7 +15629,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 460.7,
    "protein": 12.2,
@@ -15206,7 +15671,10 @@
   "description": "Simple hearty soup of potatoes, carrot, cabbage and cauliflower.",
   "description_bn": "আলু, গাজর, বাঁধাকপি ও ফুলকপি দিয়ে তৈরি সাধারণ ভরপুর স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "zivju-sacepums-latvia",
@@ -15242,7 +15710,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Cod, Potato, Spanish Yellow Onion and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cod, Potato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Butter in a large pot over medium heat.",
    "Add Spanish Yellow Onion and cook until soft and fragrant, stirring often.",
    "Add Cod, Potato and Cream and stir to mix everything together.",
@@ -15252,7 +15720,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কড মাছ, আলু, স্প্যানিশ হলুদ পেঁয়াজ ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কড মাছ, আলু ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম ও মাখন গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "কড মাছ, আলু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15264,7 +15732,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 579.9,
    "protein": 33.6,
@@ -15306,7 +15774,10 @@
   "description": "Baked cod and potatoes in a creamy sauce with onion and dill.",
   "description_bn": "পেঁয়াজ ও ডিলের সঙ্গে ক্রিমি সসে বেক করা কড মাছ ও আলু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "senu-sacepums-latvia",
@@ -15342,7 +15813,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Button Mushroom, Potato, Spanish Yellow Onion and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Button Mushroom, Potato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Butter in a large pot over medium heat.",
    "Add Spanish Yellow Onion and cook until soft and fragrant, stirring often.",
    "Add Button Mushroom, Potato and Cream and stir to mix everything together.",
@@ -15352,7 +15823,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "বাটন মাশরুম, আলু, স্প্যানিশ হলুদ পেঁয়াজ ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বাটন মাশরুম, আলু ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম ও মাখন গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "বাটন মাশরুম, আলু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15364,7 +15835,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 532.4,
    "protein": 13.1,
@@ -15406,7 +15877,10 @@
   "description": "Creamy baked mushroom and potato casserole with onion and dill.",
   "description_bn": "পেঁয়াজ ও ডিলের সঙ্গে ক্রিমি বেক করা মাশরুম ও আলুর ক্যাসেরোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "burkanu-kuka-latvia",
@@ -15442,17 +15916,17 @@
    "জায়ফল"
   ],
   "steps_en": [
-   "Wash and prepare Carrot, Moida (Refined Flour), Egg and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Carrot and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Carrot, Moida (Refined Flour), Egg and Sugar and stir to mix everything together.",
+   "Add Carrot, Refined Flour, Egg and Sugar and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Walnut and Nutmeg near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গাজর, ময়দা, ডিম ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গাজর ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গাজর, ময়দা, ডিম ও চিনি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15464,7 +15938,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1281.9,
    "protein": 39.4,
@@ -15506,7 +15980,10 @@
   "description": "Moist spiced carrot cake with cinnamon and a buttery crumb.",
   "description_bn": "দারুচিনি ও মাখনের স্বাদে ভরা নরম মশলাদার গাজরের কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "sokolades-kuka-latvia",
@@ -15542,16 +16019,16 @@
    "আইসিং সুগার"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Cocoa Powder, Egg, Sugar and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Cocoa Powder, Egg, Sugar and Baking Powder and stir to mix everything together.",
+   "Add Refined Flour, Cocoa Powder, Egg, Sugar and Baking Powder and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean and Icing Sugar near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, কোকো পাউডার, ডিম, চিনি ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "ময়দা, কোকো পাউডার, ডিম, চিনি ও বেকিং পাউডার দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15562,7 +16039,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1116.1,
    "protein": 34.7,
@@ -15604,7 +16081,10 @@
   "description": "Rich dark chocolate cake with a soft tender crumb.",
   "description_bn": "নরম তুলতুলে ভেতরসহ সমৃদ্ধ গাঢ় চকলেট কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "biezpiena-sacepums-ar-mellenem-latvia",
@@ -15640,9 +16120,9 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Measure out Blueberry, Moida (Refined Flour), Egg and Sugar so everything is ready before you start.",
+   "Measure out Blueberry, Refined Flour, Egg and Sugar so everything is ready before you start.",
    "Melt Cottage Cheese and Butter and mix into the bowl.",
-   "Mix Blueberry, Moida (Refined Flour), Egg and Sugar together in a large bowl until well combined.",
+   "Mix Blueberry, Refined Flour, Egg and Sugar together in a large bowl until well combined.",
    "Fold in Lemon Zest and Vanilla Bean.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -15660,7 +16140,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1201.0,
    "protein": 45.6,
@@ -15702,7 +16182,10 @@
   "description": "Baked cottage cheese pudding studded with fresh blueberries.",
   "description_bn": "তাজা ব্লুবেরি দেওয়া বেক করা ছানার পুডিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "piena-zupa-ar-risiem-latvia",
@@ -15756,7 +16239,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1008.6,
    "protein": 17.9,
@@ -15797,7 +16280,10 @@
   "description": "Gentle milk soup with soft rice, butter and a hint of cinnamon.",
   "description_bn": "নরম চাল, মাখন ও হালকা দারুচিনির স্বাদে তৈরি মৃদু দুধের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  },
  {
   "id": "kartupelu-sacepums-ar-senem-latvia",
@@ -15855,7 +16341,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 478.4,
    "protein": 11.2,
@@ -15897,6 +16383,9 @@
   "description": "Baked potato and mushroom casserole in a creamy peppered sauce.",
   "description_bn": "ক্রিমি গোলমরিচের সসে বেক করা আলু ও মাশরুমের ক্যাসেরোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Latvia"
+  ]
  }
 ]
