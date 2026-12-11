@@ -97,7 +97,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "piyaj",
    "tomato",
    "roshun",
@@ -109,7 +109,11 @@
    "dhonepata"
   ],
   "description": "Cuban Pumpkin Stew — pumpkin stewed with tomato, onion and peppers.",
-  "description_bn": "কিউবান মিষ্টি কুমড়ার স্ট্যু — টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে মিষ্টি কুমড়ার স্ট্যু।"
+  "description_bn": "কিউবান মিষ্টি কুমড়ার স্ট্যু — টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে মিষ্টি কুমড়ার স্ট্যু।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cuban-potato-salad",
@@ -213,7 +217,11 @@
    "dhonepata"
   ],
   "description": "Cuban Potato Salad — boiled potato salad with lemon and olive oil.",
-  "description_bn": "কিউবান আলুর সালাদ — লেবু ও অলিভ অয়েল দিয়ে সেদ্ধ আলুর সালাদ।"
+  "description_bn": "কিউবান আলুর সালাদ — লেবু ও অলিভ অয়েল দিয়ে সেদ্ধ আলুর সালাদ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cuban-apple-cake",
@@ -321,7 +329,11 @@
    "lemon"
   ],
   "description": "Cuban Apple Cake — soft cinnamon apple cake.",
-  "description_bn": "কিউবান আপেল কেক — দারুচিনি দিয়ে নরম আপেলের কেক।"
+  "description_bn": "কিউবান আপেল কেক — দারুচিনি দিয়ে নরম আপেলের কেক।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cuban-chocolate-cake",
@@ -429,7 +441,11 @@
    "vanilla-bean"
   ],
   "description": "Cuban Chocolate Cake — rich chocolate cake with a soft crumb.",
-  "description_bn": "কিউবান চকোলেট কেক — নরম ও সমৃদ্ধ চকোলেটের কেক।"
+  "description_bn": "কিউবান চকোলেট কেক — নরম ও সমৃদ্ধ চকোলেটের কেক।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cuban-roast-chicken",
@@ -537,7 +553,11 @@
    "gajor"
   ],
   "description": "Cuban Roast Chicken — whole chicken roasted with garlic, lemon and rosemary.",
-  "description_bn": "কিউবান রোস্ট চিকেন — রসুন, লেবু ও রোজমেরি দিয়ে রোস্ট করা আস্ত মুরগি।"
+  "description_bn": "কিউবান রোস্ট চিকেন — রসুন, লেবু ও রোজমেরি দিয়ে রোস্ট করা আস্ত মুরগি।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cuban-baked-chicken",
@@ -645,7 +665,11 @@
    "gajor"
   ],
   "description": "Cuban Baked Chicken — oven-baked chicken with garlic, lemon and butter.",
-  "description_bn": "কিউবান বেকড চিকেন — রসুন, লেবু ও মাখন দিয়ে ওভেনে বেক করা মুরগি।"
+  "description_bn": "কিউবান বেকড চিকেন — রসুন, লেবু ও মাখন দিয়ে ওভেনে বেক করা মুরগি।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cuban-grilled-lamb",
@@ -751,7 +775,11 @@
    "capsicum"
   ],
   "description": "Cuban Grilled Lamb — grilled lamb with garlic, lemon and pepper.",
-  "description_bn": "কিউবান গ্রিলড ল্যাম্ব — রসুন, লেবু ও গোলমরিচ দিয়ে গ্রিল করা ভেড়ার মাংস।"
+  "description_bn": "কিউবান গ্রিলড ল্যাম্ব — রসুন, লেবু ও গোলমরিচ দিয়ে গ্রিল করা ভেড়ার মাংস।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cuban-cabbage-salad",
@@ -855,7 +883,11 @@
    "dhonepata"
   ],
   "description": "Cuban Cabbage Salad — crunchy cabbage salad with carrot, lemon and olive oil.",
-  "description_bn": "কিউবান বাঁধাকপির সালাদ — গাজর, লেবু ও অলিভ অয়েল দিয়ে মুচমুচে বাঁধাকপির সালাদ।"
+  "description_bn": "কিউবান বাঁধাকপির সালাদ — গাজর, লেবু ও অলিভ অয়েল দিয়ে মুচমুচে বাঁধাকপির সালাদ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cuban-fish-stew",
@@ -963,7 +995,11 @@
    "chilli-powder"
   ],
   "description": "Cuban Fish Stew — stewed cod with tomato, onion, peppers and lime.",
-  "description_bn": "কিউবান মাছের স্ট্যু — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও লেবু দিয়ে কড মাছের স্ট্যু।"
+  "description_bn": "কিউবান মাছের স্ট্যু — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও লেবু দিয়ে কড মাছের স্ট্যু।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cuban-lamb-stew",
@@ -1073,7 +1109,11 @@
    "dhonepata"
   ],
   "description": "Cuban Lamb Stew — lamb stewed with tomato, onion and peppers.",
-  "description_bn": "কিউবান ভেড়ার স্ট্যু — টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে ভেড়ার মাংসের স্ট্যু।"
+  "description_bn": "কিউবান ভেড়ার স্ট্যু — টমেটো, পেঁয়াজ ও ক্যাপসিকাম দিয়ে ভেড়ার মাংসের স্ট্যু।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cuban-grilled-vegetables",
@@ -1187,7 +1227,11 @@
    "feta"
   ],
   "description": "Cuban Grilled Vegetables — Cuban mixed vegetables grilled with garlic and olive oil.",
-  "description_bn": "কিউবান ঝলসানো সবজি — রসুন ও জলপাই তেল দিয়ে তৈরি কিউবান মিশ্র ঝলসানো সবজি।"
+  "description_bn": "কিউবান ঝলসানো সবজি — রসুন ও জলপাই তেল দিয়ে তৈরি কিউবান মিশ্র ঝলসানো সবজি।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cuban-sweet-potato-soup",
@@ -1305,7 +1349,11 @@
    "lemon"
   ],
   "description": "Cuban Sweet Potato Soup — Cuban creamy soup of sweet potato with coconut milk.",
-  "description_bn": "কিউবান মিষ্টি আলুর স্যুপ — নারকেল দুধ দিয়ে তৈরি কিউবান মিষ্টি আলুর ক্রিমযুক্ত স্যুপ।"
+  "description_bn": "কিউবান মিষ্টি আলুর স্যুপ — নারকেল দুধ দিয়ে তৈরি কিউবান মিষ্টি আলুর ক্রিমযুক্ত স্যুপ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cuban-lemon-cake",
@@ -1419,7 +1467,11 @@
    "icing-sugar"
   ],
   "description": "Cuban Lemon Cake — Cuban soft baked cake bright with fresh lemon.",
-  "description_bn": "কিউবান লেবুর কেক — তাজা লেবুর স্বাদে তৈরি কিউবান নরম কেক।"
+  "description_bn": "কিউবান লেবুর কেক — তাজা লেবুর স্বাদে তৈরি কিউবান নরম কেক।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cuban-banana-cake",
@@ -1533,7 +1585,11 @@
    "milk"
   ],
   "description": "Cuban Banana Cake — Cuban soft baked cake of ripe banana and cinnamon.",
-  "description_bn": "কিউবান কলার কেক — পাকা কলা ও দারুচিনি দিয়ে তৈরি কিউবান নরম কেক।"
+  "description_bn": "কিউবান কলার কেক — পাকা কলা ও দারুচিনি দিয়ে তৈরি কিউবান নরম কেক।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cuban-corn-soup",
@@ -1651,7 +1707,11 @@
    "celery"
   ],
   "description": "Cuban Corn Soup — Cuban creamy soup of sweet corn with potato and onion.",
-  "description_bn": "কিউবান ভুট্টার স্যুপ — আলু ও পেঁয়াজ দিয়ে তৈরি কিউবান মিষ্টি ভুট্টার ক্রিমযুক্ত স্যুপ।"
+  "description_bn": "কিউবান ভুট্টার স্যুপ — আলু ও পেঁয়াজ দিয়ে তৈরি কিউবান মিষ্টি ভুট্টার ক্রিমযুক্ত স্যুপ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cuban-plantain-porridge",
@@ -1762,7 +1822,11 @@
    "golden-raisins"
   ],
   "description": "Cuban Plantain Porridge — Cuban warming porridge of plantain in coconut milk with cinnamon.",
-  "description_bn": "কিউবান কলার পায়েস — নারকেল দুধে দারুচিনি দিয়ে তৈরি কিউবান কলার পায়েস।"
+  "description_bn": "কিউবান কলার পায়েস — নারকেল দুধে দারুচিনি দিয়ে তৈরি কিউবান কলার পায়েস।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cuban-grilled-shrimp",
@@ -1876,7 +1940,11 @@
    "lime"
   ],
   "description": "Cuban Grilled Shrimp — Cuban shrimp grilled with garlic, lemon and chilli.",
-  "description_bn": "কিউবান ঝলসানো চিংড়ি — রসুন, লেবু ও মরিচ দিয়ে তৈরি কিউবান ঝলসানো চিংড়ি।"
+  "description_bn": "কিউবান ঝলসানো চিংড়ি — রসুন, লেবু ও মরিচ দিয়ে তৈরি কিউবান ঝলসানো চিংড়ি।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cuban-carrot-salad",
@@ -1990,7 +2058,11 @@
    "golden-raisins"
   ],
   "description": "Cuban Carrot Salad — Cuban spiced carrot salad with walnuts and a vinegar dressing.",
-  "description_bn": "কিউবান গাজরের সালাদ — আখরোট ও ভিনেগার ড্রেসিং দিয়ে তৈরি কিউবান মসলাদার গাজরের সালাদ।"
+  "description_bn": "কিউবান গাজরের সালাদ — আখরোট ও ভিনেগার ড্রেসিং দিয়ে তৈরি কিউবান মসলাদার গাজরের সালাদ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cuban-cucumber-salad",
@@ -2104,7 +2176,11 @@
    "dhonepata"
   ],
   "description": "Cuban Cucumber Salad — Cuban crisp salad of cucumber with onion and vinegar.",
-  "description_bn": "কিউবান শসার সালাদ — পেঁয়াজ ও ভিনেগার দিয়ে তৈরি কিউবান মচমচে শসার সালাদ।"
+  "description_bn": "কিউবান শসার সালাদ — পেঁয়াজ ও ভিনেগার দিয়ে তৈরি কিউবান মচমচে শসার সালাদ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cuban-tomato-salad",
@@ -2218,7 +2294,11 @@
    "dhonepata"
   ],
   "description": "Cuban Tomato Salad — Cuban simple salad of ripe tomato with onion and olive oil.",
-  "description_bn": "কিউবান টমেটোর সালাদ — পেঁয়াজ ও জলপাই তেল দিয়ে তৈরি কিউবান পাকা টমেটোর সালাদ।"
+  "description_bn": "কিউবান টমেটোর সালাদ — পেঁয়াজ ও জলপাই তেল দিয়ে তৈরি কিউবান পাকা টমেটোর সালাদ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "avocado-salad-cu",
@@ -2326,7 +2406,11 @@
    "mango"
   ],
   "description": "Cuban avocado salad — avocado with tomato, cucumber, onion and lime.",
-  "description_bn": "কিউবান অ্যাভোকাডো সালাদ — অ্যাভোকাডো, টমেটো, শসা, পেঁয়াজ ও লেবু দিয়ে তৈরি।"
+  "description_bn": "কিউবান অ্যাভোকাডো সালাদ — অ্যাভোকাডো, টমেটো, শসা, পেঁয়াজ ও লেবু দিয়ে তৈরি।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mango-salad-cu",
@@ -2428,7 +2512,11 @@
    "avocado"
   ],
   "description": "Cuban mango salad — ripe mango with cucumber, lime, onion and coriander leaves.",
-  "description_bn": "কিউবান ম্যাঙ্গো সালাদ — পাকা আম, শসা, লেবু, পেঁয়াজ ও ধনেপাতা দিয়ে তৈরি।"
+  "description_bn": "কিউবান ম্যাঙ্গো সালাদ — পাকা আম, শসা, লেবু, পেঁয়াজ ও ধনেপাতা দিয়ে তৈরি।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-stew-cu",
@@ -2542,7 +2630,11 @@
    "okra"
   ],
   "description": "Cuban chicken stew — chicken simmered with tomato, onion, peppers and ginger.",
-  "description_bn": "কিউবান মুরগির স্টিউ — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও আদা দিয়ে রান্না করা মুরগি।"
+  "description_bn": "কিউবান মুরগির স্টিউ — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও আদা দিয়ে রান্না করা মুরগি।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beef-stew-cu",
@@ -2656,7 +2748,11 @@
    "okra"
   ],
   "description": "Cuban beef stew — beef simmered with tomato, onion, peppers and ginger.",
-  "description_bn": "কিউবান বিফ স্টিউ — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও আদা দিয়ে রান্না করা গরুর মাংস।"
+  "description_bn": "কিউবান বিফ স্টিউ — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও আদা দিয়ে রান্না করা গরুর মাংস।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "grilled-fish-cu",
@@ -2758,7 +2854,11 @@
    "capsicum"
   ],
   "description": "Cuban grilled fish — snapper grilled with lemon, garlic and olive oil.",
-  "description_bn": "কিউবান গ্রিলড মাছ — লেবু, রসুন ও জলপাই তেল দিয়ে গ্রিল করা স্ন্যাপার।"
+  "description_bn": "কিউবান গ্রিলড মাছ — লেবু, রসুন ও জলপাই তেল দিয়ে গ্রিল করা স্ন্যাপার।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pumpkin-soup-cu",
@@ -2873,7 +2973,11 @@
    "capsicum"
   ],
   "description": "Cuban pumpkin soup — pumpkin simmered with onion, garlic, ginger and cream.",
-  "description_bn": "কিউবান কুমড়ার স্যুপ — পেঁয়াজ, রসুন, আদা ও ক্রিম দিয়ে রান্না করা কুমড়ার স্যুপ।"
+  "description_bn": "কিউবান কুমড়ার স্যুপ — পেঁয়াজ, রসুন, আদা ও ক্রিম দিয়ে রান্না করা কুমড়ার স্যুপ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tomato-soup-cu",
@@ -2988,7 +3092,11 @@
    "alu"
   ],
   "description": "Cuban tomato soup — tomato simmered with onion, garlic, peppers and cream.",
-  "description_bn": "কিউবান টমেটোর স্যুপ — পেঁয়াজ, রসুন, ক্যাপসিকাম ও ক্রিম দিয়ে রান্না করা টমেটোর স্যুপ।"
+  "description_bn": "কিউবান টমেটোর স্যুপ — পেঁয়াজ, রসুন, ক্যাপসিকাম ও ক্রিম দিয়ে রান্না করা টমেটোর স্যুপ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vegetable-soup-cu",
@@ -3099,7 +3207,11 @@
    "corn"
   ],
   "description": "Cuban vegetable soup — potato, carrot, cabbage and peppers with onion.",
-  "description_bn": "কিউবান সবজির স্যুপ — আলু, গাজর, বাঁধাকপি ও ক্যাপসিকাম দিয়ে রান্না করা সবজির স্যুপ।"
+  "description_bn": "কিউবান সবজির স্যুপ — আলু, গাজর, বাঁধাকপি ও ক্যাপসিকাম দিয়ে রান্না করা সবজির স্যুপ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fish-soup-cu",
@@ -3213,7 +3325,11 @@
    "gajor"
   ],
   "description": "Cuban fish soup — snapper simmered with tomato, onion, peppers and lemon.",
-  "description_bn": "কিউবান মাছের স্যুপ — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও লেবু দিয়ে রান্না করা স্ন্যাপার।"
+  "description_bn": "কিউবান মাছের স্যুপ — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও লেবু দিয়ে রান্না করা স্ন্যাপার।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beef-soup-cu",
@@ -3325,7 +3441,11 @@
    "roshun"
   ],
   "description": "Cuban beef soup — beef slow-cooked with potato, carrot, onion and tomato.",
-  "description_bn": "কিউবান গরুর মাংসের স্যুপ — আলু, গাজর, পেঁয়াজ ও টমেটো দিয়ে ধীরে রান্না করা গরুর মাংসের স্যুপ।"
+  "description_bn": "কিউবান গরুর মাংসের স্যুপ — আলু, গাজর, পেঁয়াজ ও টমেটো দিয়ে ধীরে রান্না করা গরুর মাংসের স্যুপ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "churros-cubanos",
@@ -3433,7 +3553,11 @@
   ],
   "optional": [],
   "description": "Churros cubanos — piped dough fried crisp and golden, rolled in sugar, a sweet Cuban street snack sold warm from fry stands.",
-  "description_bn": "চুরোস কুবানোস — পাইপ করা ময়দা মুচমুচে ও সোনালি করে ভেজে চিনিতে গড়ানো হয়, ভাজা স্ট্যান্ড থেকে গরম গরম বিক্রি হওয়া কিউবার একটি মিষ্টি স্ট্রিট স্ন্যাকস।"
+  "description_bn": "চুরোস কুবানোস — পাইপ করা ময়দা মুচমুচে ও সোনালি করে ভেজে চিনিতে গড়ানো হয়, ভাজা স্ট্যান্ড থেকে গরম গরম বিক্রি হওয়া কিউবার একটি মিষ্টি স্ট্রিট স্ন্যাকস।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "flan-de-queso-cubano",
@@ -3538,7 +3662,11 @@
   ],
   "optional": [],
   "description": "Flan de queso — a silky baked custard of cream cheese, condensed milk and egg over dark caramel, the Cuban cheese version of the classic flan.",
-  "description_bn": "ফ্লান দে কেসো — ক্রিম চিজ, কনডেন্সড মিল্ক ও ডিমের মসৃণ সেঁকা কাস্টার্ড, গাঢ় ক্যারামেলের উপরে পরিবেশন করা হয়, ক্লাসিক ফ্লানের কিউবান পনির সংস্করণ।"
+  "description_bn": "ফ্লান দে কেসো — ক্রিম চিজ, কনডেন্সড মিল্ক ও ডিমের মসৃণ সেঁকা কাস্টার্ড, গাঢ় ক্যারামেলের উপরে পরিবেশন করা হয়, ক্লাসিক ফ্লানের কিউবান পনির সংস্করণ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "frituras-de-yuca-cuba",
@@ -3646,7 +3774,11 @@
    "parsley"
   ],
   "description": "Frituras de yuca — grated cassava mixed with flour and egg, seasoned with garlic and fried into golden fritters, a Cuban side and snack.",
-  "description_bn": "ফ্রিতুরাস দে ইউকা — কোরানো কাসাভা ময়দা ও ডিমের সঙ্গে মিশিয়ে রসুন দিয়ে মসলা মেখে সোনালি করে ভাজা হয়, কিউবার একটি জনপ্রিয় পার্শ্বখাবার ও নাস্তা।"
+  "description_bn": "ফ্রিতুরাস দে ইউকা — কোরানো কাসাভা ময়দা ও ডিমের সঙ্গে মিশিয়ে রসুন দিয়ে মসলা মেখে সোনালি করে ভাজা হয়, কিউবার একটি জনপ্রিয় পার্শ্বখাবার ও নাস্তা।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "empanadas-de-pollo-cubanas",
@@ -3761,7 +3893,11 @@
    "black-pepper"
   ],
   "description": "Empanadas de pollo — crisp pastry turnovers filled with seasoned chicken, onion, peppers and olives, a Cuban snack sold in bakeries across the island.",
-  "description_bn": "এমপানাদাস দে পোয়ো — মসলাদার মুরগি, পেঁয়াজ, ক্যাপসিকাম ও জলপাই ভরা মুচমুচে পেস্ট্রি, দ্বীপজুড়ে কিউবার বেকারিগুলোতে বিক্রি হওয়া একটি জনপ্রিয় নাস্তা।"
+  "description_bn": "এমপানাদাস দে পোয়ো — মসলাদার মুরগি, পেঁয়াজ, ক্যাপসিকাম ও জলপাই ভরা মুচমুচে পেস্ট্রি, দ্বীপজুড়ে কিউবার বেকারিগুলোতে বিক্রি হওয়া একটি জনপ্রিয় নাস্তা।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pan-con-bistec-cuba",
@@ -3876,7 +4012,11 @@
    "cucumber"
   ],
   "description": "Pan con bistec — thin grilled steak with fried onions and peppers tucked into crusty Cuban bread with mayonnaise, a beloved Havana street sandwich.",
-  "description_bn": "পান কোন বিসতেক — পাতলা করে গ্রিল করা গরুর মাংস, ভাজা পেঁয়াজ ও ক্যাপসিকাম মেয়োনিজ দিয়ে মুচমুচে কিউবান রুটির ভেতরে দেওয়া হয়, হাভানার একটি প্রিয় স্ট্রিট স্যান্ডউইচ।"
+  "description_bn": "পান কোন বিসতেক — পাতলা করে গ্রিল করা গরুর মাংস, ভাজা পেঁয়াজ ও ক্যাপসিকাম মেয়োনিজ দিয়ে মুচমুচে কিউবান রুটির ভেতরে দেওয়া হয়, হাভানার একটি প্রিয় স্ট্রিট স্যান্ডউইচ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chilindron-de-pollo-cuba",
@@ -3991,7 +4131,11 @@
    "bay-leaf"
   ],
   "description": "Chilindrón de pollo — chicken braised with sweet peppers, tomato, onion and oregano in a savoury sauce, served with white rice.",
-  "description_bn": "চিলিনদ্রোন দে পোয়ো — মুরগি মিষ্টি ক্যাপসিকাম, টমেটো, পেঁয়াজ ও অরেগানো দিয়ে সুস্বাদু সসে রান্না করা হয়, সাদা ভাতের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "চিলিনদ্রোন দে পোয়ো — মুরগি মিষ্টি ক্যাপসিকাম, টমেটো, পেঁয়াজ ও অরেগানো দিয়ে সুস্বাদু সসে রান্না করা হয়, সাদা ভাতের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rabo-encendido-cuba",
@@ -4106,7 +4250,11 @@
    "lime"
   ],
   "description": "Rabo encendido — oxtail slow-braised in a rich tomato, pepper and onion sauce until the meat falls off the bone, a festive Cuban stew.",
-  "description_bn": "রাবো এনসেনদিদো — গরুর লেজ টমেটো, ক্যাপসিকাম ও পেঁয়াজের ঘন সসে ধীরে ধীরে রান্না করা হয় যতক্ষণ না মাংস হাড় থেকে খুলে আসে, এটি কিউবার একটি উৎসবের স্টু।"
+  "description_bn": "রাবো এনসেনদিদো — গরুর লেজ টমেটো, ক্যাপসিকাম ও পেঁয়াজের ঘন সসে ধীরে ধীরে রান্না করা হয় যতক্ষণ না মাংস হাড় থেকে খুলে আসে, এটি কিউবার একটি উৎসবের স্টু।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "quimbombo-cubano",
@@ -4221,7 +4369,11 @@
    "bay-leaf"
   ],
   "description": "Quimbombó — okra stewed with chicken, tomato, onion and lime, an Afro-Cuban dish where the lime keeps the okra from turning slimy.",
-  "description_bn": "কিমবোম্বো — ঢ্যাঁড়স মুরগি, টমেটো, পেঁয়াজ ও লেবু দিয়ে রান্না করা হয়, এটি আফ্রো-কিউবান একটি খাবার, যেখানে লেবু ঢ্যাঁড়সকে আঠালো হতে দেয় না।"
+  "description_bn": "কিমবোম্বো — ঢ্যাঁড়স মুরগি, টমেটো, পেঁয়াজ ও লেবু দিয়ে রান্না করা হয়, এটি আফ্রো-কিউবান একটি খাবার, যেখানে লেবু ঢ্যাঁড়সকে আঠালো হতে দেয় না।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pescado-en-escabeche-cuba",
@@ -4334,7 +4486,11 @@
    "black-pepper"
   ],
   "description": "Pescado en escabeche — fried snapper marinated in a vinegar sauce with onion, peppers and bay leaf, served cool as a Cuban coastal classic.",
-  "description_bn": "পেসকাদো এন এসকাবেচে — ভাজা স্ন্যাপার মাছ পেঁয়াজ, ক্যাপসিকাম ও তেজপাতা দিয়ে ভিনেগারের সসে ভিজিয়ে রাখা হয়, ঠান্ডা করে পরিবেশন করা কিউবার উপকূলের একটি ক্লাসিক খাবার।"
+  "description_bn": "পেসকাদো এন এসকাবেচে — ভাজা স্ন্যাপার মাছ পেঁয়াজ, ক্যাপসিকাম ও তেজপাতা দিয়ে ভিনেগারের সসে ভিজিয়ে রাখা হয়, ঠান্ডা করে পরিবেশন করা কিউবার উপকূলের একটি ক্লাসিক খাবার।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "camarones-al-ajillo-cuba",
@@ -4442,7 +4598,11 @@
    "white-vinegar"
   ],
   "description": "Camarones al ajillo — shrimp quickly sautéed in olive oil with plenty of garlic, lime and parsley, a classic Cuban seafood plate served with rice.",
-  "description_bn": "কামারোনেস আল আহিয়ো — চিংড়ি প্রচুর রসুন, লেবু ও পার্সলে দিয়ে অলিভ অয়েলে দ্রুত ভাজা হয়, ভাতের সঙ্গে পরিবেশন করা কিউবার একটি ক্লাসিক সামুদ্রিক খাবার।"
+  "description_bn": "কামারোনেস আল আহিয়ো — চিংড়ি প্রচুর রসুন, লেবু ও পার্সলে দিয়ে অলিভ অয়েলে দ্রুত ভাজা হয়, ভাতের সঙ্গে পরিবেশন করা কিউবার একটি ক্লাসিক সামুদ্রিক খাবার।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pargo-frito-cuba",
@@ -4555,7 +4715,11 @@
    "olive-oil"
   ],
   "description": "Pargo frito — whole red snapper fried crisp with garlic and lime, served with onion and tomato.",
-  "description_bn": "পার্গো ফ্রিতো — রসুন ও লেবু দিয়ে মুচমুচে ভাজা আস্ত লাল স্ন্যাপার, পেঁয়াজ ও টমেটোর সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "পার্গো ফ্রিতো — রসুন ও লেবু দিয়ে মুচমুচে ভাজা আস্ত লাল স্ন্যাপার, পেঁয়াজ ও টমেটোর সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "langosta-enchilada-cuba",
@@ -4675,7 +4839,11 @@
    "dhonepata"
   ],
   "description": "Langosta enchilada — Cuban lobster simmered in a rich tomato, pepper and garlic sauce, a festive coastal dish.",
-  "description_bn": "লাংগোস্তা এনচিলাদা — টমেটো, মরিচ ও রসুনের ঘন সসে রান্না করা কিউবার লবস্টার, উপকূলের একটি উৎসবের পদ।"
+  "description_bn": "লাংগোস্তা এনচিলাদা — টমেটো, মরিচ ও রসুনের ঘন সসে রান্না করা কিউবার লবস্টার, উপকূলের একটি উৎসবের পদ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "batido-de-mango-cuba",
@@ -4778,7 +4946,11 @@
    "ice"
   ],
   "description": "Batido de mango — a creamy Cuban mango milkshake blended with milk, sugar and a squeeze of lime.",
-  "description_bn": "বাতিদো দে মাংগো — দুধ, চিনি ও লেবুর রস দিয়ে ব্লেন্ড করা কিউবার ক্রিমি আমের মিল্কশেক।"
+  "description_bn": "বাতিদো দে মাংগো — দুধ, চিনি ও লেবুর রস দিয়ে ব্লেন্ড করা কিউবার ক্রিমি আমের মিল্কশেক।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "batido-de-guanabana-cuba",
@@ -4881,7 +5053,11 @@
    "vanilla-bean"
   ],
   "description": "Batido de guanábana — a thick Cuban soursop milkshake blended with milk, sugar and lime.",
-  "description_bn": "বাতিদো দে গুয়ানাবানা — দুধ, চিনি ও লেবু দিয়ে ব্লেন্ড করা কিউবার ঘন সাওয়ারসপের মিল্কশেক।"
+  "description_bn": "বাতিদো দে গুয়ানাবানা — দুধ, চিনি ও লেবু দিয়ে ব্লেন্ড করা কিউবার ঘন সাওয়ারসপের মিল্কশেক।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "coquitos-cuba",
@@ -4984,7 +5160,11 @@
    "coconut-flakes"
   ],
   "description": "Coquitos — chewy Cuban coconut sweets made with egg, sugar and vanilla, baked until golden at the edges.",
-  "description_bn": "কোকিতোস — ডিম, চিনি ও ভ্যানিলা দিয়ে তৈরি কিউবার চিবানো নারকেলের মিষ্টি, কিনারা সোনালি করে বেক করা হয়।"
+  "description_bn": "কোকিতোস — ডিম, চিনি ও ভ্যানিলা দিয়ে তৈরি কিউবার চিবানো নারকেলের মিষ্টি, কিনারা সোনালি করে বেক করা হয়।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "boniatillo-cuba",
@@ -5094,7 +5274,11 @@
    "lime"
   ],
   "description": "Boniatillo — a smooth Cuban sweet-potato pudding scented with cinnamon and lemon, served chilled.",
-  "description_bn": "বোনিয়াতিয়ো — দারুচিনি ও লেবুর সুবাসে তৈরি কিউবার মসৃণ মিষ্টি আলুর পুডিং, ঠান্ডা করে পরিবেশন করা হয়।"
+  "description_bn": "বোনিয়াতিয়ো — দারুচিনি ও লেবুর সুবাসে তৈরি কিউবার মসৃণ মিষ্টি আলুর পুডিং, ঠান্ডা করে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mariquitas-cuba",
@@ -5206,7 +5390,11 @@
    "tomato"
   ],
   "description": "Mariquitas — paper-thin fried green plantain chips served with garlic mojo for dipping.",
-  "description_bn": "মারিকিতাস — কাগজের মতো পাতলা ভাজা সবুজ কলার চিপস, ডুবিয়ে খাওয়ার জন্য রসুনের মোহো দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "মারিকিতাস — কাগজের মতো পাতলা ভাজা সবুজ কলার চিপস, ডুবিয়ে খাওয়ার জন্য রসুনের মোহো দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tostones-rellenos-cuba",
@@ -5324,7 +5512,11 @@
    "avocado"
   ],
   "description": "Tostones rellenos — crisp twice-fried plantain cups filled with seasoned chicken, onion and tomato.",
-  "description_bn": "তোস্তোনেস রেয়েনোস — দুবার ভাজা মুচমুচে কলার কাপে মসলাদার মুরগি, পেঁয়াজ ও টমেটো ভরা হয়।"
+  "description_bn": "তোস্তোনেস রেয়েনোস — দুবার ভাজা মুচমুচে কলার কাপে মসলাদার মুরগি, পেঁয়াজ ও টমেটো ভরা হয়।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "boliche-cuba",
@@ -5446,7 +5638,11 @@
    "parsley"
   ],
   "description": "Boliche — a Cuban stuffed beef roast, filled with halal beef sausage and slow-braised in tomato and pepper sauce.",
-  "description_bn": "বোলিচে — হালাল গরুর সসেজ ভরে টমেটো ও মরিচের সসে ধীরে রান্না করা কিউবার একটি ভরাট গরুর রোস্ট।"
+  "description_bn": "বোলিচে — হালাল গরুর সসেজ ভরে টমেটো ও মরিচের সসে ধীরে রান্না করা কিউবার একটি ভরাট গরুর রোস্ট।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "boniato-frito-cuba",
@@ -5558,7 +5754,11 @@
    "piyaj"
   ],
   "description": "Boniato frito — crisp-fried Cuban sweet potato served with garlic mojo, a sweet and garlicky side dish.",
-  "description_bn": "বোনিয়াতো ফ্রিতো — রসুনের মোহো দিয়ে পরিবেশন করা কিউবার মুচমুচে ভাজা মিষ্টি আলু, একটি মিষ্টি ও রসুনের স্বাদের পাশের পদ।"
+  "description_bn": "বোনিয়াতো ফ্রিতো — রসুনের মোহো দিয়ে পরিবেশন করা কিউবার মুচমুচে ভাজা মিষ্টি আলু, একটি মিষ্টি ও রসুনের স্বাদের পাশের পদ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mantecaditos",
@@ -5658,7 +5858,11 @@
    "pink-salt"
   ],
   "description": "Buttery Cuban shortbread cookies, often topped with a dot of guava paste, crumbly and melt-in-the-mouth.",
-  "description_bn": "মাখন দিয়ে তৈরি কিউবান শর্টব্রেড কুকি, প্রায়ই পেয়ারার পেস্ট দিয়ে সাজানো হয়, ভঙ্গুর ও মুখে গলে যায়।"
+  "description_bn": "মাখন দিয়ে তৈরি কিউবান শর্টব্রেড কুকি, প্রায়ই পেয়ারার পেস্ট দিয়ে সাজানো হয়, ভঙ্গুর ও মুখে গলে যায়।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dulce-de-leche-cortada",
@@ -5759,7 +5963,11 @@
   ],
   "optional": [],
   "description": "Tender curds of milk simmered in a sweet lime syrup, a traditional Cuban dessert made from curdled milk.",
-  "description_bn": "মিষ্টি লেবুর সিরায় সেদ্ধ করা দুধের নরম ছানা, ঘন দুধ দিয়ে তৈরি কিউবার ঐতিহ্যবাহী মিষ্টান্ন।"
+  "description_bn": "মিষ্টি লেবুর সিরায় সেদ্ধ করা দুধের নরম ছানা, ঘন দুধ দিয়ে তৈরি কিউবার ঐতিহ্যবাহী মিষ্টান্ন।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "flan-de-coco-cubano",
@@ -5783,12 +5991,12 @@
    "Coconut Flakes - 50 g"
   ],
   "ingredients_bn": [
-   "নারকেলের দুধ - 400 ml",
+   "নারকেলের দুধ - 400 মিলি",
    "ডিম - 4",
-   "চিনি - 150 g",
-   "কনডেন্সড মিল্ক - 100 ml",
-   "ভ্যানিলা - 1 teaspoon (5 ml)",
-   "নারকেলের ফ্লেকস - 50 g"
+   "চিনি - 150 গ্রাম",
+   "কনডেন্সড মিল্ক - 100 মিলি",
+   "ভ্যানিলা - 1 চা চামচ (5 মিলি)",
+   "নারকেলের ফ্লেকস - 50 গ্রাম"
   ],
   "steps_en": [
    "Preheat the oven to 180°C and grease your baking tin with butter, then dust it lightly with flour or line it with baking paper. A well-prepared tin is what lets a cake come out cleanly.",
@@ -5858,7 +6066,11 @@
   ],
   "optional": [],
   "description": "Silky coconut flan with a dark caramel top, a tropical Cuban twist on the classic Spanish custard.",
-  "description_bn": "গাঢ় ক্যারামেলের স্তরসহ মসৃণ নারকেলের ফ্লান, ক্লাসিক স্প্যানিশ কাস্টার্ডের ক্রান্তীয় কিউবান রূপ।"
+  "description_bn": "গাঢ় ক্যারামেলের স্তরসহ মসৃণ নারকেলের ফ্লান, ক্লাসিক স্প্যানিশ কাস্টার্ডের ক্রান্তীয় কিউবান রূপ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pudin-de-pan-cubano",
@@ -5884,14 +6096,14 @@
    "Cinnamon - 1 teaspoon (5 g)"
   ],
   "ingredients_bn": [
-   "পাউরুটি - 300 g",
-   "দুধ - 500 ml",
+   "পাউরুটি - 300 গ্রাম",
+   "দুধ - 500 মিলি",
    "ডিম - 3",
-   "চিনি - 150 g",
-   "ভ্যানিলা - 1 teaspoon (5 ml)",
-   "সোনালি কিশমিশ (সুলতানা) - 100 g",
-   "মাখন - 30 g",
-   "দারুচিনি - 1 teaspoon (5 g)"
+   "চিনি - 150 গ্রাম",
+   "ভ্যানিলা - 1 চা চামচ (5 মিলি)",
+   "সোনালি কিশমিশ (সুলতানা) - 100 গ্রাম",
+   "মাখন - 30 গ্রাম",
+   "দারুচিনি - 1 চা চামচ (5 গ্রাম)"
   ],
   "steps_en": [
    "Preheat the oven to 180°C and grease your baking tin with butter, then dust it lightly with flour or line it with baking paper. A well-prepared tin is what lets a cake come out cleanly.",
@@ -5963,7 +6175,11 @@
   ],
   "optional": [],
   "description": "Soft Cuban bread pudding baked with milk, eggs and raisins, sweet and comforting with a caramel top.",
-  "description_bn": "দুধ, ডিম ও কিশমিশ দিয়ে তৈরি নরম কিউবান ব্রেড পুডিং, ক্যারামেলের স্তরসহ মিষ্টি ও আরামদায়ক মিষ্টান্ন।"
+  "description_bn": "দুধ, ডিম ও কিশমিশ দিয়ে তৈরি নরম কিউবান ব্রেড পুডিং, ক্যারামেলের স্তরসহ মিষ্টি ও আরামদায়ক মিষ্টান্ন।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "batido-de-mamey",
@@ -5988,13 +6204,13 @@
    "Pink Salt - 1 pinch (optional)"
   ],
   "ingredients_bn": [
-   "মামি - 300 g",
-   "দুধ - 500 ml",
-   "চিনি - 2 tablespoons (20 g)",
-   "ভ্যানিলা - 1 teaspoon (5 ml)",
-   "কনডেন্সড মিল্ক - 50 ml",
-   "বরফ - 1 cup (100 g)",
-   "পিংক সল্ট - 1 pinch (ঐচ্ছিক)"
+   "মামি - 300 গ্রাম",
+   "দুধ - 500 মিলি",
+   "চিনি - 2 টেবিল চামচ (20 গ্রাম)",
+   "ভ্যানিলা - 1 চা চামচ (5 মিলি)",
+   "কনডেন্সড মিল্ক - 50 মিলি",
+   "বরফ - 1 কাপ (100 গ্রাম)",
+   "পিংক সল্ট - 1 চিমটি (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Rinse the fruit and peel it, removing any seeds or tough skin. Cut the flesh into small chunks so the blender can catch it easily and blend it smooth.",
@@ -6065,7 +6281,11 @@
    "pink-salt"
   ],
   "description": "Thick, creamy Cuban milkshake blended from sweet mamey fruit, milk and vanilla — a Havana street-corner favourite.",
-  "description_bn": "মিষ্টি মামে ফল, দুধ ও ভ্যানিলা দিয়ে তৈরি ঘন ক্রিমি কিউবান মিল্কশেক — হাভানার রাস্তার প্রিয় পানীয়।"
+  "description_bn": "মিষ্টি মামে ফল, দুধ ও ভ্যানিলা দিয়ে তৈরি ঘন ক্রিমি কিউবান মিল্কশেক — হাভানার রাস্তার প্রিয় পানীয়।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "frituras-de-malanga",
@@ -6092,15 +6312,15 @@
    "Black Pepper - 1/2 teaspoon (2 g) (optional)"
   ],
   "ingredients_bn": [
-   "মালাঙ্গা - 400 g",
-   "রসুন - 4 cloves (10 g)",
-   "পেঁয়াজ - 1 medium (100 g)",
-   "পার্সলে - 2 tablespoons (10 g)",
+   "মালাঙ্গা - 400 গ্রাম",
+   "রসুন - 4 কোয়া (10 গ্রাম)",
+   "পেঁয়াজ - 1 মাঝারি (100 গ্রাম)",
+   "পার্সলে - 2 টেবিল চামচ (10 গ্রাম)",
    "ডিম - 1",
-   "ব্রেডক্রাম্ব - 100 g",
-   "সয়াবিন তেল - for frying",
-   "লবণ - 1 teaspoon",
-   "গোলমরিচ - 1/2 teaspoon (2 g) (ঐচ্ছিক)"
+   "ব্রেডক্রাম্ব - 100 গ্রাম",
+   "সয়াবিন তেল - ভাজার জন্য",
+   "লবণ - 1 চা চামচ",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Peel the Malanga and grate it finely into a large bowl, or mash the ripe bananas until smooth with a fork. Fine grating makes fritters that cook through evenly.",
@@ -6173,7 +6393,11 @@
    "black-pepper"
   ],
   "description": "Crisp golden fritters of grated malanga root with garlic and parsley, a beloved Cuban snack and side dish.",
-  "description_bn": "রসুন ও পার্সলে দিয়ে তৈরি মালাঙ্গা মূলের মুচমুচে সোনালি বড়া, কিউবার প্রিয় নাশতা ও সহযোগী পদ।"
+  "description_bn": "রসুন ও পার্সলে দিয়ে তৈরি মালাঙ্গা মূলের মুচমুচে সোনালি বড়া, কিউবার প্রিয় নাশতা ও সহযোগী পদ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-con-maiz-cubano",
@@ -6203,18 +6427,18 @@
    "Black Pepper - 1/2 teaspoon (2 g) (optional)"
   ],
   "ingredients_bn": [
-   "লম্বা দানার সাদা চাল - 300 g",
-   "ভুট্টা - 300 g",
-   "পেঁয়াজ - 2 medium (200 g)",
-   "রসুন - 4 cloves (10 g)",
-   "টমেটো - 2 medium (200 g)",
+   "লম্বা দানার সাদা চাল - 300 গ্রাম",
+   "ভুট্টা - 300 গ্রাম",
+   "পেঁয়াজ - 2 মাঝারি (200 গ্রাম)",
+   "রসুন - 4 কোয়া (10 গ্রাম)",
+   "টমেটো - 2 মাঝারি (200 গ্রাম)",
    "তেজপাতা - 2",
-   "জলপাই তেল - 3 tablespoons",
-   "কিউবানেল পেপার - 1 (150 g)",
-   "জিরা - 1 teaspoon (5 g)",
-   "লবণ - 1 teaspoon",
-   "পানি - 600 ml",
-   "গোলমরিচ - 1/2 teaspoon (2 g) (ঐচ্ছিক)"
+   "জলপাই তেল - 3 টেবিল চামচ",
+   "কিউবানেল পেপার - 1 (150 গ্রাম)",
+   "জিরা - 1 চা চামচ (5 গ্রাম)",
+   "লবণ - 1 চা চামচ",
+   "পানি - 600 মিলি",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Rinse the rice in cold water, swirling with your hand, and drain. Repeat 3 to 4 times until the water runs mostly clear, then soak for 20 minutes and drain again. Rinsing removes starch so the grains stay separate.",
@@ -6289,7 +6513,11 @@
    "black-pepper"
   ],
   "description": "Golden Cuban rice cooked with sweet corn, tomato and peppers — a sunny side dish for roast chicken or fish.",
-  "description_bn": "মিষ্টি ভুট্টা, টমেটো ও মরিচ দিয়ে রান্না করা সোনালি কিউবান ভাত — ঝলসানো মুরগি বা মাছের সঙ্গে মানানসই পদ।"
+  "description_bn": "মিষ্টি ভুট্টা, টমেটো ও মরিচ দিয়ে রান্না করা সোনালি কিউবান ভাত — ঝলসানো মুরগি বা মাছের সঙ্গে মানানসই পদ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pollo-con-mojo",
@@ -6318,17 +6546,17 @@
    "Parsley - 2 tablespoons (10 g) (optional)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g",
-   "টক কমলা - 2 (100 ml juice)",
-   "রসুন - 6 cloves (15 g)",
-   "অরেগানো - 1 teaspoon (2 g)",
-   "জলপাই তেল - 3 tablespoons",
-   "কাগজি লেবু - 1 (50 g)",
+   "মুরগি - 500 গ্রাম",
+   "টক কমলা - 2 (100 মিলি রস)",
+   "রসুন - 6 কোয়া (15 গ্রাম)",
+   "অরেগানো - 1 চা চামচ (2 গ্রাম)",
+   "জলপাই তেল - 3 টেবিল চামচ",
+   "কাগজি লেবু - 1 (50 গ্রাম)",
    "তেজপাতা - 2",
-   "জিরা - 1 teaspoon (5 g)",
-   "লবণ - 1 teaspoon",
-   "গোলমরিচ - 1/2 teaspoon (2 g) (ঐচ্ছিক)",
-   "পার্সলে - 2 tablespoons (10 g) (ঐচ্ছিক)"
+   "জিরা - 1 চা চামচ (5 গ্রাম)",
+   "লবণ - 1 চা চামচ",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "পার্সলে - 2 টেবিল চামচ (10 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Cut the Chicken into even pieces and pat dry. Crush the garlic with the salt in a mortar to make a paste, then mix in the oregano, cumin and citrus juice.",
@@ -6403,7 +6631,11 @@
    "parsley"
   ],
   "description": "Chicken marinated in sour-orange mojo sauce with garlic and oregano, then roasted until golden and juicy.",
-  "description_bn": "টক কমলা, রসুন ও অরেগানো দিয়ে তৈরি মোহো সসে ভেজানো মুরগি, সোনালি ও রসালো করে ঝলসানো হয়।"
+  "description_bn": "টক কমলা, রসুন ও অরেগানো দিয়ে তৈরি মোহো সসে ভেজানো মুরগি, সোনালি ও রসালো করে ঝলসানো হয়।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "frijoles-colorados",
@@ -6433,18 +6665,18 @@
    "Black Pepper - 1/2 teaspoon (2 g) (optional)"
   ],
   "ingredients_bn": [
-   "লাল রাজমা শিম - 200 g",
-   "পেঁয়াজ - 2 medium (200 g)",
-   "রসুন - 4 cloves (10 g)",
-   "টমেটো - 2 medium (200 g)",
-   "আদা - 2 teaspoons (10 g)",
-   "জলপাই তেল - 3 tablespoons",
+   "লাল রাজমা শিম - 200 গ্রাম",
+   "পেঁয়াজ - 2 মাঝারি (200 গ্রাম)",
+   "রসুন - 4 কোয়া (10 গ্রাম)",
+   "টমেটো - 2 মাঝারি (200 গ্রাম)",
+   "আদা - 2 চা চামচ (10 গ্রাম)",
+   "জলপাই তেল - 3 টেবিল চামচ",
    "তেজপাতা - 2",
-   "জিরা - 1 teaspoon (5 g)",
-   "লবণ - 1 teaspoon",
-   "পানি - 1 litre",
-   "কিউবানেল পেপার - 1 (150 g) (ঐচ্ছিক)",
-   "গোলমরিচ - 1/2 teaspoon (2 g) (ঐচ্ছিক)"
+   "জিরা - 1 চা চামচ (5 গ্রাম)",
+   "লবণ - 1 চা চামচ",
+   "পানি - 1 লিটার",
+   "কিউবানেল পেপার - 1 (150 গ্রাম) (ঐচ্ছিক)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Pick through the dried beans and throw away any stones, broken beans or grit, then rinse well in cold water. Soak the beans in plenty of cold water overnight, or for at least 8 hours.",
@@ -6519,7 +6751,11 @@
    "black-pepper"
   ],
   "description": "Slow-cooked red kidney beans in a sofrito of onion, garlic and tomato, a hearty Cuban staple served with rice.",
-  "description_bn": "পেঁয়াজ, রসুন ও টমেটোর সফ্রিতোতে ধীরে রান্না করা লাল কিডনি বিন, ভাতের সঙ্গে পরিবেশিত কিউবার প্রিয় পদ।"
+  "description_bn": "পেঁয়াজ, রসুন ও টমেটোর সফ্রিতোতে ধীরে রান্না করা লাল কিডনি বিন, ভাতের সঙ্গে পরিবেশিত কিউবার প্রিয় পদ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-de-pollo-cubana",
@@ -6550,19 +6786,19 @@
    "Parsley - 2 tablespoons (10 g) (optional)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g",
-   "আলু - 300 g",
-   "গাজর - 2 (200 g)",
-   "সেলারি - 2 sticks (100 g)",
-   "পেঁয়াজ - 2 medium (200 g)",
-   "রসুন - 4 cloves (10 g)",
-   "কাগজি লেবু - 1 (50 g)",
-   "লম্বা দানার সাদা চাল - 100 g",
-   "লবণ - 1 teaspoon",
-   "পানি - 1.5 litres",
-   "অরেগানো - 1 teaspoon (2 g) (ঐচ্ছিক)",
-   "গোলমরিচ - 1/2 teaspoon (2 g) (ঐচ্ছিক)",
-   "পার্সলে - 2 tablespoons (10 g) (ঐচ্ছিক)"
+   "মুরগি - 500 গ্রাম",
+   "আলু - 300 গ্রাম",
+   "গাজর - 2 (200 গ্রাম)",
+   "সেলারি - 2টি (100 গ্রাম)",
+   "পেঁয়াজ - 2 মাঝারি (200 গ্রাম)",
+   "রসুন - 4 কোয়া (10 গ্রাম)",
+   "কাগজি লেবু - 1 (50 গ্রাম)",
+   "লম্বা দানার সাদা চাল - 100 গ্রাম",
+   "লবণ - 1 চা চামচ",
+   "পানি - 1.5 লিটার",
+   "অরেগানো - 1 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "পার্সলে - 2 টেবিল চামচ (10 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Rinse the Chicken and cut it into even pieces, then set aside. Chop the onion, tomato and other vegetables into similar-sized pieces so they cook at the same speed.",
@@ -6638,7 +6874,11 @@
    "parsley"
   ],
   "description": "Comforting Cuban chicken soup with potato, carrot and rice, finished with lime — the classic home remedy for a cold day.",
-  "description_bn": "আলু, গাজর ও ভাত দিয়ে তৈরি আরামদায়ক কিউবান মুরগির স্যুপ, লেবু দিয়ে পরিবেশন করা হয় — ঠান্ডা দিনের ঘরোয়া প্রতিকার।"
+  "description_bn": "আলু, গাজর ও ভাত দিয়ে তৈরি আরামদায়ক কিউবান মুরগির স্যুপ, লেবু দিয়ে পরিবেশন করা হয় — ঠান্ডা দিনের ঘরোয়া প্রতিকার।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "casquitos-de-guayaba",
@@ -6740,7 +6980,11 @@
    "vanilla-bean"
   ],
   "description": "Hollowed guava halves gently poached in a fragrant cinnamon syrup.",
-  "description_bn": "পেয়ারার অর্ধেক ফালি দারুচিনির সুগন্ধি সিরায় ধীরে সেদ্ধ করা হয়।"
+  "description_bn": "পেয়ারার অর্ধেক ফালি দারুচিনির সুগন্ধি সিরায় ধীরে সেদ্ধ করা হয়।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "papas-rellenas",
@@ -6859,7 +7103,11 @@
    "kishmish"
   ],
   "description": "Crisp fried balls of mashed potato stuffed with seasoned ground beef picadillo.",
-  "description_bn": "মসলাদার কিমা ভরা মথা আলুর মচমচে ভাজা বল।"
+  "description_bn": "মসলাদার কিমা ভরা মথা আলুর মচমচে ভাজা বল।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-frito-cubano",
@@ -6975,7 +7223,11 @@
    "black-pepper"
   ],
   "description": "Cuban fried rice stir-fried in a wok with chicken, egg and soy sauce — the taste of Havana’s Barrio Chino.",
-  "description_bn": "কড়াইতে মুরগি, ডিম ও সয়া সসে ভাজা কিউবান ফ্রাইড রাইস — হাভানার ব্যারিও চিনোর স্বাদ।"
+  "description_bn": "কড়াইতে মুরগি, ডিম ও সয়া সসে ভাজা কিউবান ফ্রাইড রাইস — হাভানার ব্যারিও চিনোর স্বাদ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-imperial",
@@ -7091,7 +7343,11 @@
    "kishmish"
   ],
   "description": "A rich layered casserole of yellow rice and shredded chicken, bound with mayonnaise and topped with melted cheese.",
-  "description_bn": "হলুদ ভাত ও ছেঁড়া মুরগির স্তরে স্তরে সাজানো ক্যাসেরোল, মেয়োনেজে বাঁধা ও ওপরে গলানো পনির।"
+  "description_bn": "হলুদ ভাত ও ছেঁড়া মুরগির স্তরে স্তরে সাজানো ক্যাসেরোল, মেয়োনেজে বাঁধা ও ওপরে গলানো পনির।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "potaje-de-garbanzos-cuba",
@@ -7207,7 +7463,11 @@
    "alu"
   ],
   "description": "Hearty chickpea stew with tomato, peppers and bay leaf, a Cuban comfort pot.",
-  "description_bn": "টমেটো, মরিচ ও তেজপাতা দিয়ে পুষ্টিকর ছোলার স্টু, কিউবান আরামের হাঁড়ি।"
+  "description_bn": "টমেটো, মরিচ ও তেজপাতা দিয়ে পুষ্টিকর ছোলার স্টু, কিউবান আরামের হাঁড়ি।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tamal-en-cazuela-cuba",
@@ -7325,7 +7585,11 @@
    "lime"
   ],
   "description": "Tamale filling of cornmeal and chicken cooked soft in a pot, served by the spoonful.",
-  "description_bn": "ভুট্টার আটা ও মুরগির তামালের পুর হাঁড়িতে নরম করে রান্না, চামচে পরিবেশিত।"
+  "description_bn": "ভুট্টার আটা ও মুরগির তামালের পুর হাঁড়িতে নরম করে রান্না, চামচে পরিবেশিত।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "natilla-cuba",
@@ -7431,7 +7695,11 @@
    "elach"
   ],
   "description": "Silky Cuban custard with nutmeg, a classic dessert.",
-  "description_bn": "জায়ফল দিয়ে মসৃণ কিউবান কাস্টার্ড, ক্লাসিক মিষ্টান্ন।"
+  "description_bn": "জায়ফল দিয়ে মসৃণ কিউবান কাস্টার্ড, ক্লাসিক মিষ্টান্ন।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-con-leche-cuba",
@@ -7542,7 +7810,11 @@
    "butter"
   ],
   "description": "Creamy cinnamon-scented rice pudding, a Cuban dessert.",
-  "description_bn": "দারুচিনির সুগন্ধে ক্রিমি রাইস পুডিং, কিউবান মিষ্টান্ন।"
+  "description_bn": "দারুচিনির সুগন্ধে ক্রিমি রাইস পুডিং, কিউবান মিষ্টান্ন।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "enchilado-de-camarones-cuba",
@@ -7656,7 +7928,11 @@
    "kacha-morich"
   ],
   "description": "Shrimp in a rich tomato and garlic sauce, the Cuban enchilado served with white rice.",
-  "description_bn": "সমৃদ্ধ টমেটো ও রসুনের সসে চিংড়ি, সাদা ভাতের সঙ্গে পরিবেশিত কিউবান এনচিলাদো।"
+  "description_bn": "সমৃদ্ধ টমেটো ও রসুনের সসে চিংড়ি, সাদা ভাতের সঙ্গে পরিবেশিত কিউবান এনচিলাদো।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "croquetas-de-pollo-cuba",
@@ -7771,7 +8047,11 @@
    "parsley"
   ],
   "description": "Creamy chicken croquettes, breaded and fried crisp, a Cuban café favourite.",
-  "description_bn": "ক্রিমি চিকেন ক্রোকেট, ব্রেডক্রাম্বে মুড়ে মুচমুচে ভাজা, কিউবান ক্যাফের প্রিয় পদ।"
+  "description_bn": "ক্রিমি চিকেন ক্রোকেট, ব্রেডক্রাম্বে মুড়ে মুচমুচে ভাজা, কিউবান ক্যাফের প্রিয় পদ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bistec-de-palomilla-cuba",
@@ -7882,7 +8162,11 @@
    "capsicum"
   ],
   "description": "Thin steak pan-fried with onions and lime, a Cuban classic served with rice and beans.",
-  "description_bn": "পেঁয়াজ ও লাইম দিয়ে প্যান-ফ্রাই করা পাতলা স্টেক, ভাত ও ডালের সঙ্গে পরিবেশিত কিউবান ক্লাসিক।"
+  "description_bn": "পেঁয়াজ ও লাইম দিয়ে প্যান-ফ্রাই করা পাতলা স্টেক, ভাত ও ডালের সঙ্গে পরিবেশিত কিউবান ক্লাসিক।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "carne-con-papas-cuba",
@@ -8000,7 +8284,11 @@
    "olives"
   ],
   "description": "Beef stewed with potatoes in a tomato sauce, a Cuban home-cooking classic.",
-  "description_bn": "টমেটোর সসে আলু দিয়ে রান্না গরুর মাংস, কিউবান ঘরোয়া রান্নার ক্লাসিক।"
+  "description_bn": "টমেটোর সসে আলু দিয়ে রান্না গরুর মাংস, কিউবান ঘরোয়া রান্নার ক্লাসিক।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pollo-a-la-plancha-cuba",
@@ -8111,7 +8399,11 @@
    "capsicum"
   ],
   "description": "Chicken breast grilled flat with lime, garlic and oregano, a Cuban everyday plate.",
-  "description_bn": "লাইম, রসুন ও ওরেগানো দিয়ে চ্যাপ্টা করে গ্রিল করা মুরগির বুক, কিউবান দৈনন্দিন পদ।"
+  "description_bn": "লাইম, রসুন ও ওরেগানো দিয়ে চ্যাপ্টা করে গ্রিল করা মুরগির বুক, কিউবান দৈনন্দিন পদ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ajiaco-cubano",
@@ -8142,19 +8434,19 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "গরুর মাংস - 500 g",
-   "মুরগি - 500 g",
-   "আলু - 400 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "কাসাভা - 400 g",
-   "প্লান্টেন - 400 g",
-   "কাঁচা মরিচ - 2-3, chopped (10 g) (ঐচ্ছিক)",
-   "ধনে গুঁড়া - 1 teaspoon (5 g) (ঐচ্ছিক)",
+   "গরুর মাংস - 500 গ্রাম",
+   "মুরগি - 500 গ্রাম",
+   "আলু - 400 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "কাসাভা - 400 গ্রাম",
+   "প্লান্টেন - 400 গ্রাম",
+   "কাঁচা মরিচ - 2-3, কুচি করা (10 গ্রাম) (ঐচ্ছিক)",
+   "ধনে গুঁড়া - 1 চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the Chicken into even pieces about 4 cm across if it is not already cut, rinse briefly, and pat dry with a clean cloth. Even pieces cook at the same speed. Wash your hands well after touching raw meat or fish, and keep the raw Chicken away from ready-to-eat food.",
@@ -8232,7 +8524,11 @@
    "dhone-gura"
   ],
   "description": "The mestizo soup of Cuba — beef and chicken with starchy roots in one pot, called a metaphor for Cuban culture itself.",
-  "description_bn": "কিউবার মিশ্র স্যুপ — এক পাত্রে গরু ও মুরগির মাংস শর্করাযুক্ত কন্দসহ, যাকে কিউবার সংস্কৃতির রূপক বলা হয়।"
+  "description_bn": "কিউবার মিশ্র স্যুপ — এক পাত্রে গরু ও মুরগির মাংস শর্করাযুক্ত কন্দসহ, যাকে কিউবার সংস্কৃতির রূপক বলা হয়।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "flan-cubano",
@@ -8338,7 +8634,11 @@
    "nutmeg"
   ],
   "description": "A silky caramel flan from Cuba, made with eggs, milk and condensed milk, baked in a caramel mould. A classic Cuban dessert.",
-  "description_bn": "কিউবার মসৃণ ক্যারামেল ফ্লান, ডিম, দুধ ও কনডেন্সড মিল্ক দিয়ে তৈরি, ক্যারামেল ছাঁচে বেক করা। ক্লাসিক কিউবান মিষ্টি।"
+  "description_bn": "কিউবার মসৃণ ক্যারামেল ফ্লান, ডিম, দুধ ও কনডেন্সড মিল্ক দিয়ে তৈরি, ক্যারামেল ছাঁচে বেক করা। ক্লাসিক কিউবান মিষ্টি।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tostones",
@@ -8443,7 +8743,11 @@
    "capsicum"
   ],
   "description": "Twice-fried green plantain discs from Cuba, crisp outside and soft inside, served with garlic mojo. A beloved Cuban side dish.",
-  "description_bn": "কিউবার দুইবার ভাজা সবুজ কলার ডিস্ক, বাইরে মুচমুচে ভেতরে নরম, রসুনের মোহো দিয়ে পরিবেশন করা হয়। প্রিয় কিউবান সাইড ডিশ।"
+  "description_bn": "কিউবার দুইবার ভাজা সবুজ কলার ডিস্ক, বাইরে মুচমুচে ভেতরে নরম, রসুনের মোহো দিয়ে পরিবেশন করা হয়। প্রিয় কিউবান সাইড ডিশ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fricase-de-pollo",
@@ -8563,7 +8867,11 @@
    "kacha-morich"
   ],
   "description": "A Cuban chicken fricassee, cooked with potato, onion, peppers and olives in a tomato sauce. A classic Cuban family dish.",
-  "description_bn": "কিউবার মুরগির ফ্রিকাসি, আলু, পেঁয়াজ, মরিচ ও জলপাই টমেটোর সসে রান্না করা। ক্লাসিক কিউবান পারিবারিক পদ।"
+  "description_bn": "কিউবার মুরগির ফ্রিকাসি, আলু, পেঁয়াজ, মরিচ ও জলপাই টমেটোর সসে রান্না করা। ক্লাসিক কিউবান পারিবারিক পদ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vaca-frita",
@@ -8677,7 +8985,11 @@
    "kacha-morich"
   ],
   "description": "Cuban fried shredded beef, crisped in a pan with onion, peppers and lime. A beloved Cuban dish, served with rice, beans and plantain.",
-  "description_bn": "কিউবার ভাজা কুঁচানো গরু, প্যানে পেঁয়াজ, মরিচ ও লেবু দিয়ে মুচমুচে করে ভাজা। প্রিয় কিউবান পদ, ভাত, ডাল ও কলার সঙ্গে খাওয়া হয়।"
+  "description_bn": "কিউবার ভাজা কুঁচানো গরু, প্যানে পেঁয়াজ, মরিচ ও লেবু দিয়ে মুচমুচে করে ভাজা। প্রিয় কিউবান পদ, ভাত, ডাল ও কলার সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "frijoles-negros-cubanos",
@@ -8795,7 +9107,11 @@
    "kacha-morich"
   ],
   "description": "A Cuban black bean soup, cooked with onion, peppers and cumin until thick and rich, served with rice. A classic Cuban dish.",
-  "description_bn": "কিউবার কালো ডালের স্যুপ, পেঁয়াজ, মরিচ ও জিরা দিয়ে ঘন ও সমৃদ্ধ করে রান্না করা, ভাতের সঙ্গে খাওয়া হয়। ক্লাসিক কিউবান পদ।"
+  "description_bn": "কিউবার কালো ডালের স্যুপ, পেঁয়াজ, মরিচ ও জিরা দিয়ে ঘন ও সমৃদ্ধ করে রান্না করা, ভাতের সঙ্গে খাওয়া হয়। ক্লাসিক কিউবান পদ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "congri",
@@ -8913,7 +9229,11 @@
    "black-pepper"
   ],
   "description": "A Cuban rice and red bean dish from eastern Cuba, cooked together with onion, peppers and cumin. A classic Cuban side dish.",
-  "description_bn": "পূর্ব কিউবার ভাত ও লাল ডালের পদ, পেঁয়াজ, মরিচ ও জিরা দিয়ে একসঙ্গে রান্না করা। ক্লাসিক কিউবান সাইড ডিশ।"
+  "description_bn": "পূর্ব কিউবার ভাত ও লাল ডালের পদ, পেঁয়াজ, মরিচ ও জিরা দিয়ে একসঙ্গে রান্না করা। ক্লাসিক কিউবান সাইড ডিশ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yuca-con-mojo",
@@ -8939,13 +9259,13 @@
    "Salt 1 teaspoon"
   ],
   "ingredients_bn": [
-   "কাসাভা 300 g",
-   "রসুন 2 teaspoons",
-   "লেবু 1 whole",
-   "জলপাই তেল 3 tablespoons",
-   "পেঁয়াজ 200 g",
-   "কাগজি লেবু 1 whole (optional)",
-   "ধনেপাতা 2 teaspoons (optional)",
+   "কাসাভা 300 গ্রাম",
+   "রসুন 2 চা চামচ",
+   "লেবু 1 গোটা",
+   "জলপাই তেল 3 টেবিল চামচ",
+   "পেঁয়াজ 200 গ্রাম",
+   "কাগজি লেবু 1 গোটা (ঐচ্ছিক)",
+   "ধনেপাতা 2 চা চামচ (ঐচ্ছিক)",
    "লবণ 1 চা চামচ"
   ],
   "steps_en": [
@@ -9018,7 +9338,11 @@
    "dhonepata"
   ],
   "description": "Boiled cassava dressed with a garlicky citrus mojo sauce.",
-  "description_bn": "রসুন ও লেবুর মোহো সসে মাখানো সেদ্ধ কাসাভা।"
+  "description_bn": "রসুন ও লেবুর মোহো সসে মাখানো সেদ্ধ কাসাভা।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "picadillo-cubano",
@@ -9046,15 +9370,15 @@
    "Salt 1 teaspoon"
   ],
   "ingredients_bn": [
-   "গরুর কিমা 500 g",
-   "টমেটো 200 g",
-   "পেঁয়াজ 200 g",
-   "রসুন 2 teaspoons",
-   "কিশমিশ 20 g",
-   "জলপাই তেল 3 tablespoons",
-   "সবুজ জলপাই 200 g (optional)",
-   "কেপার 2 tablespoons (optional)",
-   "বাসমতি চাল (সাধারণ) 300 g (optional)",
+   "গরুর কিমা 500 গ্রাম",
+   "টমেটো 200 গ্রাম",
+   "পেঁয়াজ 200 গ্রাম",
+   "রসুন 2 চা চামচ",
+   "কিশমিশ 20 গ্রাম",
+   "জলপাই তেল 3 টেবিল চামচ",
+   "সবুজ জলপাই 200 গ্রাম (ঐচ্ছিক)",
+   "কেপার 2 টেবিল চামচ (ঐচ্ছিক)",
+   "বাসমতি চাল (সাধারণ) 300 গ্রাম (ঐচ্ছিক)",
    "লবণ 1 চা চামচ"
   ],
   "steps_en": [
@@ -9129,7 +9453,11 @@
    "bashmoti"
   ],
   "description": "Cuban spiced ground beef with tomato, raisins and olives, served with rice.",
-  "description_bn": "টমেটো, কিশমিশ ও জলপাই দিয়ে মশলাদার কিমা করা গরুর মাংস, ভাতের সঙ্গে।"
+  "description_bn": "টমেটো, কিশমিশ ও জলপাই দিয়ে মশলাদার কিমা করা গরুর মাংস, ভাতের সঙ্গে।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arroz-con-pollo-cubano",
@@ -9158,15 +9486,15 @@
    "Salt 1 teaspoon"
   ],
   "ingredients_bn": [
-   "মুরগি 500 g",
-   "বাসমতি চাল (সাধারণ) 300 g",
-   "টমেটো 200 g",
-   "পেঁয়াজ 200 g",
-   "ক্যাপসিকাম 300 g",
-   "রসুন 2 teaspoons",
-   "জাফরান a pinch",
-   "সবুজ জলপাই 200 g (optional)",
-   "কাগজি লেবু 1 whole (optional)",
+   "মুরগি 500 গ্রাম",
+   "বাসমতি চাল (সাধারণ) 300 গ্রাম",
+   "টমেটো 200 গ্রাম",
+   "পেঁয়াজ 200 গ্রাম",
+   "ক্যাপসিকাম 300 গ্রাম",
+   "রসুন 2 চা চামচ",
+   "জাফরান এক চিমটি",
+   "সবুজ জলপাই 200 গ্রাম (ঐচ্ছিক)",
+   "কাগজি লেবু 1 গোটা (ঐচ্ছিক)",
    "রান্নার তেল 3 টেবিল চামচ",
    "লবণ 1 চা চামচ"
   ],
@@ -9245,7 +9573,11 @@
    "lime"
   ],
   "description": "Cuban yellow rice cooked with chicken, peppers and saffron.",
-  "description_bn": "মুরগি, ক্যাপসিকাম ও জাফরান দিয়ে রান্না করা কিউবার হলুদ ভাত।"
+  "description_bn": "মুরগি, ক্যাপসিকাম ও জাফরান দিয়ে রান্না করা কিউবার হলুদ ভাত।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "moros-cristianos",
@@ -9354,7 +9686,11 @@
    "bay-leaf"
   ],
   "description": "Cuban black beans and rice cooked together — \"Moors and Christians\".",
-  "description_bn": "কিউবার কালো ডাল ও ভাত একসাথে রান্না করা — \"মুর ও খ্রিস্টান\"।"
+  "description_bn": "কিউবার কালো ডাল ও ভাত একসাথে রান্না করা — \"মুর ও খ্রিস্টান\"।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cuba-ropa-vieja",
@@ -9461,7 +9797,7 @@
    "tomato",
    "capsicum",
    "piyaj",
-   "tejpata",
+   "bay-leaf",
    "pitted-green-olives",
    "garlic-cloves",
    "lime"
@@ -9471,10 +9807,12 @@
    "lobon-chikon",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cuban Ropa Vieja is a Meat & Chicken dish from Cuba.",
+  "description_bn": "কিউবা রোপা ভিয়েহা রেসিপি — Cuba এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cuba"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9584,12 +9922,14 @@
    "lobon-chikon"
   ],
   "optional": [
-   "tejpata"
+   "bay-leaf"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cuban Moros Rice is a Rice & Biryani dish from Cuba.",
+  "description_bn": "কিউবান মোরোস রাইস রেসিপি — Cuba এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cuba"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9709,17 +10049,19 @@
    "oregano"
   ],
   "optional": [
-   "tejpata",
+   "bay-leaf",
    "olive-oil",
    "murgi-stock",
    "lobon-chikon",
    "black-pepper",
    "lime"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cuban Congri is a Rice & Biryani dish from Cuba.",
+  "description_bn": "কিউবান কংগ্রি রেসিপি — Cuba এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cuba"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9843,10 +10185,12 @@
    "lime",
    "bashmoti"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cuban Mojo Grilled Chicken is a BBQ & Grill dish from Cuba.",
+  "description_bn": "কিউবান মোহো গ্রিলড চিকেন রেসিপি — Cuba এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cuba"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9958,7 +10302,11 @@
    "parsley"
   ],
   "description": "Fresh avocado and tomato salad with onion and lemon.",
-  "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে তৈরি তাজা অ্যাভোকাডো ও টমেটোর সালাদ।"
+  "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে তৈরি তাজা অ্যাভোকাডো ও টমেটোর সালাদ।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cuban-tostada",
@@ -10061,10 +10409,12 @@
    "cocoa-powder"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Cuban Tostada is a Breakfast dish from Cuba.",
+  "description_bn": "কিউবান টোস্টাডা রেসিপি — Cuba এর একটি Breakfast খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cuba"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10187,10 +10537,12 @@
    "vegetable-oil",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cuban Ropa Vieja Beef is a Meat & Chicken dish from Cuba.",
+  "description_bn": "কিউবান রোপা ভিয়েহা বিফ রেসিপি — Cuba এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cuba"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10298,10 +10650,12 @@
    "cornmeal"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Cuban Bread is a Bread & Roti dish from Cuba.",
+  "description_bn": "কিউবান রুটি রেসিপি — Cuba এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cuba"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10417,10 +10771,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cuban Chicken Spaghetti is a Noodles & Pasta dish from Cuba.",
+  "description_bn": "কিউবান চিকেন স্প্যাগেটি রেসিপি — Cuba এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cuba"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10535,10 +10891,12 @@
    "black-pepper",
    "lime-wedges"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cuban Tostones is a Snacks & Street Food dish from Cuba.",
+  "description_bn": "কিউবান তোস্তোনেস রেসিপি — Cuba এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cuba"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10657,10 +11015,12 @@
    "green-peas",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cuban Arroz con Pollo is a Rice & Biryani dish from Cuba.",
+  "description_bn": "কিউবান আরোজ কন পোইয়ো রেসিপি — Cuba এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cuba"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10772,10 +11132,12 @@
   "optional": [
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cuban Avocado Salad is a Salad & Sides dish from Cuba.",
+  "description_bn": "কিউবান অ্যাভোকাডো সালাদ রেসিপি — Cuba এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cuba"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10883,10 +11245,12 @@
    "lime-zest"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Cuban Flan is a Desserts & Sweets dish from Cuba.",
+  "description_bn": "কিউবান ফ্ল্যান রেসিপি — Cuba এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cuba"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10998,7 +11362,7 @@
    "garlic-cloves",
    "jira",
    "oregano",
-   "tejpata",
+   "bay-leaf",
    "olive-oil"
   ],
   "optional": [
@@ -11007,10 +11371,12 @@
    "black-pepper",
    "lime"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cuban Black Bean Soup is a Soup dish from Cuba.",
+  "description_bn": "কিউবান কালো শিমের স্যুপ রেসিপি — Cuba এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cuba"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11125,7 +11491,7 @@
    "garlic-cloves",
    "jira",
    "oregano",
-   "tejpata"
+   "bay-leaf"
   ],
   "optional": [
    "olive-oil",
@@ -11134,10 +11500,12 @@
    "black-pepper",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cuban Arroz Congri is a Rice & Biryani dish from Cuba.",
+  "description_bn": "কিউবান আরোস কংগ্রি রেসিপি — Cuba এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cuba"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11245,10 +11613,12 @@
    "mint-leaves"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Cuban Mamey Batido is a Drinks dish from Cuba.",
+  "description_bn": "কিউবান মামি বাতিদো রেসিপি — Cuba এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cuba"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11361,7 +11731,7 @@
    "olive-oil",
    "jira",
    "oregano",
-   "tejpata"
+   "bay-leaf"
   ],
   "optional": [
    "vegetable",
@@ -11370,10 +11740,12 @@
    "black-pepper",
    "white-rice"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cuban Black Bean Soup is a Soup dish from Cuba.",
+  "description_bn": "কিউবান কালো শিমের স্যুপ রেসিপি — Cuba এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cuba"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11485,10 +11857,12 @@
   "optional": [
    "parsley"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cuban Yuca con Mojo is a Vegetarian dish from Cuba.",
+  "description_bn": "কিউবান ইউকা কন মোহো রেসিপি — Cuba এর একটি Vegetarian খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cuba"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11602,10 +11976,12 @@
   "optional": [
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Cuban Ropa Vieja is a Meat & Chicken dish from Cuba.",
+  "description_bn": "কিউবান রোপা ভিয়েহা রেসিপি — Cuba এর একটি Meat & Chicken খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cuba"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11721,10 +12097,12 @@
    "black-pepper",
    "dhone-gura"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Moros y Cristianos is a Rice & Biryani dish from Cuba.",
+  "description_bn": "মোরোস ই ক্রিস্তিয়ানোস রেসিপি — Cuba এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cuba"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11846,7 +12224,11 @@
    "olives"
   ],
   "description": "One-pot chicken and saffron rice with peppers — the whole family's dinner.",
-  "description_bn": "এক হাঁড়িতে মুরগি ও জাফরান ভাত মরিচ দিয়ে — পুরো পরিবারের খাবার।"
+  "description_bn": "এক হাঁড়িতে মুরগি ও জাফরান ভাত মরিচ দিয়ে — পুরো পরিবারের খাবার।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cuban-sandwich",
@@ -11950,10 +12332,12 @@
    "butter"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Cuban Sandwich is a Snacks & Street Food dish from Cuba.",
+  "description_bn": "কিউবান স্যান্ডউইচ রেসিপি — Cuba এর একটি Snacks & Street Food খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Cuba"
+  ],
   "unified_from": "blog"
  },
  {
@@ -12073,7 +12457,11 @@
    "lime"
   ],
   "description": "Cuba's national dish — shredded beef stewed in tomato and peppers.",
-  "description_bn": "কিউবার জাতীয় খাবার — টমেটো ও মরিচে রান্না করা ছেঁড়া গরুর মাংস।"
+  "description_bn": "কিউবার জাতীয় খাবার — টমেটো ও মরিচে রান্না করা ছেঁড়া গরুর মাংস।",
+  "cuisines": [
+   "Cuba"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cuban-bean-soup",
@@ -12113,10 +12501,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Black Beans (Cooked), Onion, Tomato, Celery and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Black Beans, Onion, Tomato, Celery and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Black Beans (Cooked), Tomato, Celery and Capsicum and stir to mix everything together.",
+   "Add Black Beans, Tomato, Celery and Capsicum and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Lime, Green Chilli and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12135,7 +12523,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 407.2,
    "protein": 23.5,
@@ -12179,7 +12567,10 @@
   "description": "Hearty bean soup with tomato, celery and pepper.",
   "description_bn": "টমেটো, সেলারি ও মরিচ দিয়ে তৈরি সমৃদ্ধ শিমের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-lentil-soup",
@@ -12241,7 +12632,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 708.2,
    "protein": 43.3,
@@ -12285,7 +12676,10 @@
   "description": "Bright lentil soup with tomato, carrot and celery.",
   "description_bn": "টমেটো, গাজর ও সেলারি দিয়ে তৈরি উজ্জ্বল মসুরের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-chickpea-soup",
@@ -12325,10 +12719,10 @@
    "পাপরিকা"
   ],
   "steps_en": [
-   "Wash and prepare Chhola, Onion, Tomato and Celery — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chickpeas, Onion, Tomato and Celery — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and Black Pepper and stir until fragrant.",
-   "Add Chhola, Tomato and Celery and stir to mix everything together.",
+   "Add Chickpeas, Tomato and Celery and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Lime, Capsicum and Paprika near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -12347,7 +12741,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 699.3,
    "protein": 35.1,
@@ -12391,7 +12785,10 @@
   "description": "Bright chickpea soup with tomato, celery and herbs.",
   "description_bn": "টমেটো, সেলারি ও ভেষজ দিয়ে তৈরি উজ্জ্বল ছোলার ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-rice-soup",
@@ -12431,10 +12828,10 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Chicken, Onion, Carrot and Celery — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Chicken, Onion, Carrot and Celery — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Basmati Rice (General), Chicken, Carrot and Celery and stir to mix everything together.",
+   "Add Basmati Rice, Chicken, Carrot and Celery and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Tomato, Lime and Black Pepper near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -12453,7 +12850,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1200.2,
    "protein": 81.0,
@@ -12497,7 +12894,10 @@
   "description": "Comforting rice soup with chicken, carrot and celery.",
   "description_bn": "মুরগি, গাজর ও সেলারি দিয়ে তৈরি সান্ত্বনাদায়ক ভাতের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-cabbage-soup",
@@ -12559,7 +12959,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 217.7,
    "protein": 8.3,
@@ -12603,7 +13003,10 @@
   "description": "Light cabbage soup with tomato, celery and herbs.",
   "description_bn": "টমেটো, সেলারি ও ভেষজ দিয়ে তৈরি হালকা বাঁধাকপির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-carrot-soup",
@@ -12665,7 +13068,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 435.7,
    "protein": 9.4,
@@ -12709,7 +13112,10 @@
   "description": "Silky carrot soup with potato, cream and herbs.",
   "description_bn": "আলু, ক্রিম ও ভেষজ দিয়ে তৈরি মসৃণ গাজরের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-potato-soup",
@@ -12771,7 +13177,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 435.7,
    "protein": 9.4,
@@ -12815,7 +13221,10 @@
   "description": "Simple hearty potato soup with carrot, celery and herbs.",
   "description_bn": "গাজর, সেলারি ও ভেষজ দিয়ে তৈরি সরল সমৃদ্ধ আলুর ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-pea-soup",
@@ -12877,7 +13286,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 516.2,
    "protein": 16.6,
@@ -12921,7 +13330,10 @@
   "description": "Bright pea soup with potato, celery and fresh herbs.",
   "description_bn": "আলু, সেলারি ও তাজা ভেষজ দিয়ে তৈরি উজ্জ্বল মটরশুঁটির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-bean-salad",
@@ -12959,8 +13371,8 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash Black Beans (Cooked), Onion, Tomato and Lime and cut into even pieces.",
-   "Put Black Beans (Cooked), Tomato and Lime in a large bowl.",
+   "Wash Black Beans, Onion, Tomato and Lime and cut into even pieces.",
+   "Put Black Beans, Tomato and Lime in a large bowl.",
    "Drizzle over Olive Oil and Lime and toss gently.",
    "Sprinkle over Coriander Leaves and toss once more.",
    "Add Black Pepper, Capsicum and Garlic and mix once more.",
@@ -12979,7 +13391,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 566.0,
    "protein": 22.6,
@@ -13022,7 +13434,10 @@
   "description": "Fresh bean salad with tomato, onion and lime.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে তৈরি তাজা শিমের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-lentil-salad",
@@ -13080,7 +13495,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 818.7,
    "protein": 41.3,
@@ -13123,7 +13538,10 @@
   "description": "Bright lentil salad with tomato, onion and lime.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে তৈরি উজ্জ্বল মসুরের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-onion-soup",
@@ -13163,17 +13581,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Onion, Egg, Moida (Refined Flour) and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Milk and Parmesan in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Egg, Moida (Refined Flour) and Milk and stir to mix everything together.",
+   "Add Egg, Refined Flour and Milk and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Parmesan and Lemon near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "পেঁয়াজ, ডিম, ময়দা ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, দুধ ও পারমেজান পনির গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ডিম, ময়দা ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13185,7 +13603,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1560.6,
    "protein": 78.2,
@@ -13229,7 +13647,10 @@
   "description": "Silky onion soup thickened with egg and a light roux.",
   "description_bn": "ডিম ও হালকা রু দিয়ে ঘন করা মোলায়েম পেঁয়াজের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-leek-soup",
@@ -13269,7 +13690,7 @@
    "পারমেজান পনির"
   ],
   "steps_en": [
-   "Wash and prepare Leek, Onion, Potato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Leek, Onion and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Cream and Parmesan in a large pot over medium heat.",
    "Add Leek, Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Potato and Cream and stir to mix everything together.",
@@ -13279,7 +13700,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "লিক, পেঁয়াজ, আলু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লিক, পেঁয়াজ ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, ক্রিম ও পারমেজান পনির গরম করুন।",
    "লিক, পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13291,7 +13712,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 963.1,
    "protein": 47.3,
@@ -13335,7 +13756,10 @@
   "description": "Gentle leek soup with potato, butter and cream.",
   "description_bn": "আলু, মাখন ও ক্রিম দিয়ে হালকা লিকের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-zucchini-soup",
@@ -13375,7 +13799,7 @@
    "পারমেজান পনির"
   ],
   "steps_en": [
-   "Wash and prepare Zucchini, Onion, Potato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Zucchini, Onion and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Cream and Parmesan in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Zucchini, Potato and Cream and stir to mix everything together.",
@@ -13385,7 +13809,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "জুকিনি, পেঁয়াজ, আলু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "জুকিনি, পেঁয়াজ ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, ক্রিম ও পারমেজান পনির গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "জুকিনি, আলু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13397,7 +13821,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 927.6,
    "protein": 47.6,
@@ -13441,7 +13865,10 @@
   "description": "Smooth zucchini soup with potato, butter and cream.",
   "description_bn": "আলু, মাখন ও ক্রিম দিয়ে মোলায়েম জুকিনির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-cheese-soup",
@@ -13481,7 +13908,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Onion, Potato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Cheddar Cheese, Butter, Milk and Cream in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Potato, Milk and Cream and stir to mix everything together.",
@@ -13491,7 +13918,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "পেঁয়াজ, আলু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে চেডার পনির, মাখন, দুধ ও ক্রিম গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, দুধ ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13503,7 +13930,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 935.1,
    "protein": 33.4,
@@ -13547,7 +13974,10 @@
   "description": "Rich cheese soup with potato, milk and butter.",
   "description_bn": "আলু, দুধ ও মাখন দিয়ে সমৃদ্ধ চিজ স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-eggplant-stew",
@@ -13587,17 +14017,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Tomato, Onion, Capsicum and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Eggplant (Brinjal), Tomato and Capsicum and stir to mix everything together.",
+   "Add Eggplant, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and the stew has thickened a little.",
    "Stir in Lemon and Coriander Leaves near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেগুন, টমেটো, পেঁয়াজ, ক্যাপসিকাম ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বেগুন, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বেগুন, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13609,7 +14039,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 342.6,
    "protein": 6.8,
@@ -13653,7 +14083,10 @@
   "description": "Braised eggplant stew with tomato, pepper and garlic.",
   "description_bn": "টমেটো, মরিচ ও রসুন দিয়ে রান্না বেগুনের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-zucchini-stew",
@@ -13693,7 +14126,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Zucchini, Tomato, Onion, Capsicum and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Zucchini, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Zucchini, Tomato and Capsicum and stir to mix everything together.",
@@ -13703,7 +14136,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "জুকিনি, টমেটো, পেঁয়াজ, ক্যাপসিকাম ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "জুকিনি, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "জুকিনি, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13715,7 +14148,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 330.6,
    "protein": 7.1,
@@ -13759,7 +14192,10 @@
   "description": "Braised zucchini stew with tomato, pepper and garlic.",
   "description_bn": "টমেটো, মরিচ ও রসুন দিয়ে রান্না জুকিনির স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-vegetable-stew",
@@ -13799,7 +14235,7 @@
    "বাঁধাকপি"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Carrot, Capsicum, Tomato, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Carrot, Capsicum, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Potato, Carrot, Capsicum and Tomato and stir to mix everything together.",
@@ -13809,7 +14245,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, গাজর, ক্যাপসিকাম, টমেটো, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, গাজর, ক্যাপসিকাম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, গাজর, ক্যাপসিকাম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13821,7 +14257,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 320.0,
    "protein": 10.9,
@@ -13865,7 +14301,10 @@
   "description": "Hearty vegetable stew with potato, carrot and sweet pepper.",
   "description_bn": "আলু, গাজর ও মিষ্টি মরিচ দিয়ে ঘন সবজির স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-mango-chicken",
@@ -13927,7 +14366,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 540.4,
    "protein": 67.7,
@@ -13971,7 +14410,10 @@
   "description": "Chicken simmered with ripe mango, pepper and ginger.",
   "description_bn": "পাকা আম, মরিচ ও আদা দিয়ে রান্না মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-pineapple-chicken",
@@ -14033,7 +14475,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 500.4,
    "protein": 67.0,
@@ -14077,7 +14519,10 @@
   "description": "Chicken cooked with sweet pineapple, pepper and ginger.",
   "description_bn": "মিষ্টি আনারস, মরিচ ও আদা দিয়ে রান্না মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-coconut-fish",
@@ -14139,7 +14584,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 954.4,
    "protein": 61.9,
@@ -14183,7 +14628,10 @@
   "description": "Tilapia in a creamy coconut sauce with sweet pepper.",
   "description_bn": "মিষ্টি মরিচসহ মোলায়েম নারকেলের সসে রান্না তেলাপিয়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-chicken-empanadas",
@@ -14223,9 +14671,9 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Measure out Chicken, Moida (Refined Flour), Onion, Egg and Capsicum so everything is ready before you start.",
+   "Measure out Chicken, Refined Flour, Onion, Egg and Capsicum so everything is ready before you start.",
    "Melt Olive Oil and stir in Black Pepper and Cumin until fragrant, then mix into the bowl.",
-   "Mix Chicken, Moida (Refined Flour), Egg and Capsicum together in a large bowl until well combined.",
+   "Mix Chicken, Refined Flour, Egg and Capsicum together in a large bowl until well combined.",
    "Fold in Tomato and Coriander Leaves.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -14243,7 +14691,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1503.9,
    "protein": 100.3,
@@ -14287,7 +14735,10 @@
   "description": "Golden empanadas filled with chicken, onion and egg.",
   "description_bn": "মুরগি, পেঁয়াজ ও ডিম দিয়ে ভরা সোনালি এমপানাদা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-beef-empanadas",
@@ -14327,9 +14778,9 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Measure out Beef Mince (Keema), Moida (Refined Flour), Onion, Egg and Capsicum so everything is ready before you start.",
+   "Measure out Beef Mince, Refined Flour, Onion, Egg and Capsicum so everything is ready before you start.",
    "Melt Olive Oil and stir in Black Pepper and Cumin until fragrant, then mix into the bowl.",
-   "Mix Beef Mince (Keema), Moida (Refined Flour), Egg and Capsicum together in a large bowl until well combined.",
+   "Mix Beef Mince, Refined Flour, Egg and Capsicum together in a large bowl until well combined.",
    "Fold in Tomato and Coriander Leaves.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -14347,7 +14798,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1496.4,
    "protein": 66.2,
@@ -14391,7 +14842,10 @@
   "description": "Golden empanadas filled with spiced minced beef.",
   "description_bn": "মসলাদার কিমার গরুর মাংস দিয়ে ভরা সোনালি এমপানাদা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-cheese-empanadas",
@@ -14429,9 +14883,9 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Measure out Moida (Refined Flour), Onion and Egg so everything is ready before you start.",
+   "Measure out Refined Flour, Onion and Egg so everything is ready before you start.",
    "Melt Mozzarella and Olive Oil and stir in Black Pepper and Oregano until fragrant, then mix into the bowl.",
-   "Mix Moida (Refined Flour) and Egg together in a large bowl until well combined.",
+   "Mix Refined Flour and Egg together in a large bowl until well combined.",
    "Fold in Tomato and Parsley.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -14449,7 +14903,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1430.7,
    "protein": 58.5,
@@ -14492,7 +14946,10 @@
   "description": "Golden empanadas filled with cheese and onion.",
   "description_bn": "পনির ও পেঁয়াজ দিয়ে ভরা সোনালি এমপানাদা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-corn-tamales",
@@ -14532,7 +14989,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Cornmeal, Chicken, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Coriander Leaves and stir until fragrant.",
    "Add Cornmeal, Chicken, Tomato and Capsicum and stir to mix everything together.",
@@ -14542,7 +14999,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টার গুঁড়া, মুরগি, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভুট্টার গুঁড়া, মুরগি, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14554,7 +15011,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 820.3,
    "protein": 75.4,
@@ -14598,7 +15055,10 @@
   "description": "Corn tamales filled with chicken, tomato and pepper.",
   "description_bn": "মুরগি, টমেটো ও ক্যাপসিকাম দিয়ে ভরা ভুট্টার তামালে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-plantain-soup",
@@ -14660,7 +15120,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 546.2,
    "protein": 9.2,
@@ -14704,7 +15164,10 @@
   "description": "Creamy plantain soup with coconut milk, ginger and lime.",
   "description_bn": "নারকেলের দুধ, আদা ও লেবু দিয়ে তৈরি নরম কলার স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-bean-stew",
@@ -14744,10 +15207,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Rajma, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Kidney Beans, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Cumin and stir until fragrant.",
-   "Add Rajma, Tomato and Capsicum and stir to mix everything together.",
+   "Add Kidney Beans, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and the stew has thickened a little.",
    "Stir in Lemon and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -14766,7 +15229,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 819.8,
    "protein": 41.2,
@@ -14810,7 +15273,10 @@
   "description": "Hearty bean stew with tomato, pepper and cumin.",
   "description_bn": "টমেটো, ক্যাপসিকাম ও জিরা দিয়ে তৈরি পুষ্টিকর শিমের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-lentil-stew",
@@ -14872,7 +15338,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 957.3,
    "protein": 44.5,
@@ -14916,7 +15382,10 @@
   "description": "Hearty lentil stew with potato, carrot and tomato.",
   "description_bn": "আলু, গাজর ও টমেটো দিয়ে তৈরি পুষ্টিকর ডালের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-banana-bread",
@@ -14956,7 +15425,7 @@
    "নারকেল"
   ],
   "steps_en": [
-   "Mix Banana, Moida (Refined Flour), Sugar, Egg, Baking Powder, Vanilla Bean and Walnut and knead into a soft dough.",
+   "Mix Banana, Refined Flour, Sugar, Egg, Baking Powder, Vanilla Bean and Walnut and knead into a soft dough.",
    "Rest the dough for a few minutes.",
    "Heat Butter in a pan over medium heat.",
    "Roll out portions of the dough and cook each one in the pan until golden spots appear on both sides.",
@@ -14976,7 +15445,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1700.0,
    "protein": 43.2,
@@ -15020,7 +15489,10 @@
   "description": "Soft banana bread with walnut and vanilla.",
   "description_bn": "আখরোট ও ভ্যানিলা দিয়ে তৈরি নরম কলার রুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "cuban-pineapple-cake",
@@ -15060,9 +15532,9 @@
    "লেবু"
   ],
   "steps_en": [
-   "Measure out Pineapple, Moida (Refined Flour), Sugar, Egg, Baking Powder, Vanilla Bean and Lime so everything is ready before you start.",
+   "Measure out Pineapple, Refined Flour, Sugar, Egg, Baking Powder, Vanilla Bean and Lime so everything is ready before you start.",
    "Melt Butter and mix into the bowl.",
-   "Mix Pineapple, Moida (Refined Flour), Sugar, Egg, Baking Powder, Vanilla Bean and Lime together in a large bowl until well combined.",
+   "Mix Pineapple, Refined Flour, Sugar, Egg, Baking Powder, Vanilla Bean and Lime together in a large bowl until well combined.",
    "Fold in Coconut and Lemon.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -15080,7 +15552,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1479.8,
    "protein": 38.4,
@@ -15124,7 +15596,10 @@
   "description": "Soft pineapple cake with vanilla and lime.",
   "description_bn": "ভ্যানিলা ও লেবু দিয়ে তৈরি নরম আনারসের কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "chicharrones-de-pollo-cuba",
@@ -15182,7 +15657,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 384.2,
    "protein": 32.5,
@@ -15224,7 +15699,10 @@
   "description": "Crisp fried chicken chunks marinated in garlic, lime and oregano.",
   "description_bn": "রসুন, লেবু ও অরেগানো দিয়ে ম্যারিনেট করা মচমচে ভাজা মুরগির টুকরা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "platanos-maduros-cuba",
@@ -15256,9 +15734,9 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Plantain and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Plantain — cut them into even pieces so they cook at the same speed.",
    "Heat Canola Oil in a large pot over medium heat.",
-   "Add Lobon Mota (Coarse Salt) and Cinnamon and stir until fragrant.",
+   "Add Coarse Salt and Cinnamon and stir until fragrant.",
    "Add Plantain and Sugar and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lime near the end so it stays fresh.",
@@ -15266,7 +15744,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "প্লান্টেন ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "প্লান্টেন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্যানোলা তেল গরম করুন।",
    "মোটা লবণ ও দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "প্লান্টেন ও চিনি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15278,7 +15756,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 374.2,
    "protein": 2.4,
@@ -15318,7 +15796,10 @@
   "description": "Sweet ripe plantains fried golden in oil until caramelised at the edges.",
   "description_bn": "পাকা মিষ্টি কলা তেলে ভেজে সোনালি ও কিনারা দিয়ে ক্যারামেল করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "arroz-con-camarones-cuba",
@@ -15356,10 +15837,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Jasmine Rice, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Jasmine Rice, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Bay Leaf and stir until fragrant.",
-   "Add Shrimp (Prawns), Jasmine Rice, Tomato and Capsicum and stir to mix everything together.",
+   "Add Shrimp, Jasmine Rice, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Paprika and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -15378,7 +15859,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1005.1,
    "protein": 49.8,
@@ -15421,7 +15902,10 @@
   "description": "Shrimp cooked with rice, tomato, onion and peppers in a savoury sofrito base.",
   "description_bn": "চিংড়ি, টমেটো, পেঁয়াজ ও মরিচ দিয়ে সুস্বাদু সফ্রিতোতে রান্না করা ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "chilindron-de-res-cuba",
@@ -15457,7 +15941,7 @@
    "তেজপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Tomato, Onion, Cubanelle Pepper and Tomato Paste — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Tomato, Onion and Cubanelle Pepper — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Beef, Tomato, Cubanelle Pepper and Tomato Paste and stir to mix everything together.",
@@ -15467,7 +15951,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, টমেটো, পেঁয়াজ, কিউবানেল পেপার ও টমেটো পেস্ট ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, টমেটো, পেঁয়াজ ও কিউবানেল পেপার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "গরুর মাংস, টমেটো, কিউবানেল পেপার ও টমেটো পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15479,7 +15963,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 646.6,
    "protein": 57.3,
@@ -15521,7 +16005,10 @@
   "description": "Beef stewed in a rich tomato and sweet pepper sauce in the Cuban chilindron style.",
   "description_bn": "কিউবান চিলিন্দ্রন ধাঁচে টমেটো ও মিষ্টি মরিচের সমৃদ্ধ সসে রান্না করা গরুর মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "bistec-a-la-criolla-cuba",
@@ -15579,7 +16066,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 567.0,
    "protein": 38.0,
@@ -15621,7 +16108,10 @@
   "description": "Pan fried beef steak topped with a creole sauce of tomato, onion and peppers.",
   "description_bn": "টমেটো, পেঁয়াজ ও মরিচের ক্রিওল সস দিয়ে পরিবেশিত প্যানে ভাজা গরুর স্টেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "croquetas-de-bacalao-cuba",
@@ -15657,16 +16147,16 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Salt Cod, Maida (Refined Flour), Breadcrumbs and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Salt Cod and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Butter in a large pot over medium heat.",
-   "Add Salt Cod, Maida (Refined Flour), Breadcrumbs, Egg and Milk and stir to mix everything together.",
+   "Add Salt Cod, Refined Flour, Breadcrumbs, Egg and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Nutmeg and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "লবণ কড, ময়দা, ব্রেডক্রাম্ব ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লবণ কড ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "লবণ কড, ময়দা, ব্রেডক্রাম্ব, ডিম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15677,7 +16167,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1187.6,
    "protein": 96.6,
@@ -15719,7 +16209,10 @@
   "description": "Crisp breaded croquettes filled with creamy salt cod bechamel.",
   "description_bn": "ক্রিমি লবণাক্ত কড মাছের বেচামেল ভরা মচমচে ব্রেডক্রাম্বের ক্রোকেতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "ceviche-cubano",
@@ -15777,7 +16270,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 550.3,
    "protein": 48.1,
@@ -15819,7 +16312,10 @@
   "description": "Fresh fish cured in lime juice with onion, tomato and peppers, served chilled.",
   "description_bn": "লেবুর রসে মাখানো তাজা মাছ, পেঁয়াজ, টমেটো ও মরিচ দিয়ে ঠান্ডা পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "guayaba-con-queso-cuba",
@@ -15851,7 +16347,7 @@
    "দারুচিনি"
   ],
   "steps_en": [
-   "Wash and prepare Guava, Sugar, Lime and Cream Cracker — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Guava and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Cream Cheese in a large pot over medium heat.",
    "Add Guava, Sugar, Lime, Cream Cracker and Cream Cheese and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -15860,7 +16356,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "পেয়ারা, চিনি, কাগজি লেবু ও ক্রিম ক্র্যাকার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেয়ারা ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম চিজ গরম করুন।",
    "পেয়ারা, চিনি, কাগজি লেবু, ক্রিম ক্র্যাকার ও ক্রিম চিজ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15871,7 +16367,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 688.6,
    "protein": 13.4,
@@ -15911,7 +16407,10 @@
   "description": "Sweet guava paste served with creamy cheese and crackers as a classic Cuban dessert.",
   "description_bn": "মিষ্টি পেয়ারা পেস্ট ক্রিমি চিজ ও ক্র্যাকারের সঙ্গে পরিবেশিত ক্লাসিক কিউবান মিষ্টি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "pan-cubano",
@@ -15945,7 +16444,7 @@
   "steps_en": [
    "Get Bread Flour, Dry Yeast, Sugar and Water ready before you start.",
    "Heat Canola Oil in a large pot over medium heat.",
-   "Add Lobon Mota (Coarse Salt) and stir until fragrant.",
+   "Add Coarse Salt and stir until fragrant.",
    "Add Bread Flour, Dry Yeast, Sugar and Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Give it one last gentle stir.",
@@ -15963,7 +16462,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 548.5,
    "protein": 14.6,
@@ -16002,7 +16501,10 @@
   "description": "Cuban white bread with a crisp crust and soft crumb, baked in a long loaf.",
   "description_bn": "মচমচে খোসা ও নরম ভেতরসহ লম্বা রুটিতে বেক করা কিউবান সাদা রুটি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "torticas-de-moron-cuba",
@@ -16036,16 +16538,16 @@
    "কাঠবাদাম"
   ],
   "steps_en": [
-   "Wash and prepare Maida (Refined Flour), Sugar, Egg and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
-   "Add Maida (Refined Flour), Sugar, Egg and Vanilla Bean and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Egg and Vanilla Bean and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon Zest and Almond near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চিনি, ডিম ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "ময়দা, চিনি, ডিম ও ভ্যানিলা বিন দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -16056,7 +16558,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 855.7,
    "protein": 29.9,
@@ -16097,7 +16599,10 @@
   "description": "Buttery shortbread cookies from Moron, lightly sweet with vanilla.",
   "description_bn": "মোরনের মাখনযুক্ত শর্টব্রেড কুকি, ভ্যানিলার হালকা মিষ্টি স্বাদে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "caldo-gallego-cubano",
@@ -16159,7 +16664,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1108.1,
    "protein": 62.2,
@@ -16203,7 +16708,10 @@
   "description": "Cuban white bean soup with halal beef sausage instead of chorizo, potato and cabbage.",
   "description_bn": "আলু ও বাঁধাকপি দিয়ে কিউবার সাদা ডালের স্যুপ, হালাল গরুর সসেজ দিয়ে তৈরি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "arroz-con-langosta-cuba",
@@ -16265,7 +16773,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1053.5,
    "protein": 57.2,
@@ -16309,7 +16817,10 @@
   "description": "Golden rice cooked with lobster, tomato and peppers, a festive Cuban seafood dish.",
   "description_bn": "লবস্টার, টমেটো ও মরিচ দিয়ে রান্না করা সোনালি ভাত, কিউবার উৎসবের সামুদ্রিক পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "frituras-de-calabaza-cuba",
@@ -16345,17 +16856,17 @@
    "লেবুর খোসা"
   ],
   "steps_en": [
-   "Wash and prepare Pumpkin, Moida (Refined Flour), Egg, Sugar and Baking Powder — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
-   "Add Pumpkin, Moida (Refined Flour), Egg, Sugar and Baking Powder and stir to mix everything together.",
+   "Add Pumpkin, Refined Flour, Egg, Sugar and Baking Powder and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Vanilla Bean and Lemon Zest near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কুমড়া, ময়দা, ডিম, চিনি ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুমড়া, ময়দা, ডিম, চিনি ও বেকিং পাউডার দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16367,7 +16878,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 972.0,
    "protein": 34.8,
@@ -16409,7 +16920,10 @@
   "description": "Sweet pumpkin fritters spiced with cinnamon, crisp outside and soft inside.",
   "description_bn": "দারুচিনির সুগন্ধে মিষ্টি কুমড়ার বড়া, বাইরে মুচমুচে ভিতরে নরম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "croquetas-de-pescado-cuba",
@@ -16447,17 +16961,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Cod, Moida (Refined Flour), Onion and Breadcrumbs — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cod and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Nutmeg and stir until fragrant.",
-   "Add Cod, Moida (Refined Flour), Breadcrumbs and Milk and stir to mix everything together.",
+   "Add Cod, Refined Flour, Breadcrumbs and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কড মাছ, ময়দা, পেঁয়াজ ও ব্রেডক্রাম্ব ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কড মাছ ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর জায়ফল দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কড মাছ, ময়দা, ব্রেডক্রাম্ব ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16469,7 +16983,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1284.1,
    "protein": 59.6,
@@ -16512,7 +17026,10 @@
   "description": "Creamy fish croquettes with a soft cod filling, coated in crumbs and fried golden.",
   "description_bn": "নরম কড মাছের পুর ভরা ক্রিমি ক্রোকেতা, ব্রেডক্রাম্বে গড়িয়ে সোনালি করে ভাজা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "pastelitos-de-guayaba-cuba",
@@ -16546,7 +17063,7 @@
    "আইসিং সুগার"
   ],
   "steps_en": [
-   "Wash and prepare Puff Pastry, Guava, Sugar and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Guava and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Cream Cheese in a large pot over medium heat.",
    "Add Puff Pastry, Guava, Sugar, Lemon and Cream Cheese and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -16555,7 +17072,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "পাফ পেস্ট্রি, পেয়ারা, চিনি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেয়ারা ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্রিম চিজ গরম করুন।",
    "পাফ পেস্ট্রি, পেয়ারা, চিনি, লেবু ও ক্রিম চিজ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -16566,7 +17083,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1087.0,
    "protein": 16.1,
@@ -16607,7 +17124,10 @@
   "description": "Flaky pastry pockets filled with sweet guava paste and cream cheese, a Cuban bakery classic.",
   "description_bn": "মিষ্টি পেয়ারা ও ক্রিম চিজ ভরা মচমচে পেস্ট্রি, কিউবার বেকারির ক্লাসিক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "pastelitos-de-carne-cuba",
@@ -16645,17 +17165,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Puff Pastry, Beef Mince (Keema), Onion, Tomato and Olives (Zaytun) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince, Onion, Tomato and Olives — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Cumin and stir until fragrant.",
-   "Add Puff Pastry, Beef Mince (Keema), Tomato and Olives (Zaytun) and stir to mix everything together.",
+   "Add Puff Pastry, Beef Mince, Tomato and Olives and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "পাফ পেস্ট্রি, গরুর কিমা, পেঁয়াজ, টমেটো ও অলিভ / জয়তুন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা, পেঁয়াজ, টমেটো ও অলিভ / জয়তুন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর জিরা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "পাফ পেস্ট্রি, গরুর কিমা, টমেটো ও অলিভ / জয়তুন দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16667,7 +17187,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1057.7,
    "protein": 40.4,
@@ -16710,7 +17230,10 @@
   "description": "Crisp puff pastry turnovers filled with seasoned minced beef, tomato and olives.",
   "description_bn": "মসলাদার কিমা, টমেটো ও জলপাই ভরা মুচমুচে পাফ পেস্ট্রি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "majarete-cubano",
@@ -16746,7 +17269,7 @@
    "জায়ফল"
   ],
   "steps_en": [
-   "Wash and prepare Corn, Sugar, Vanilla Bean and Corn Flour — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Corn — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Cinnamon and stir until fragrant.",
    "Add Corn, Sugar, Vanilla Bean, Corn Flour and Coconut Milk and stir to mix everything together.",
@@ -16756,7 +17279,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টা, চিনি, ভ্যানিলা বিন ও কর্ন ফ্লাওয়ার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভুট্টা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভুট্টা, চিনি, ভ্যানিলা বিন, কর্ন ফ্লাওয়ার ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16768,7 +17291,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 818.5,
    "protein": 14.8,
@@ -16810,7 +17333,10 @@
   "description": "Silky corn pudding set with coconut milk and cinnamon, served chilled with cinnamon on top.",
   "description_bn": "নারকেলের দুধ ও দারুচিনি দিয়ে জমানো মসৃণ ভুট্টার পুডিং, উপরে দারুচিনি ছিটিয়ে ঠান্ডা পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "flan-de-calabaza-cuba",
@@ -16846,7 +17372,7 @@
    "জায়ফল"
   ],
   "steps_en": [
-   "Wash and prepare Pumpkin, Egg, Condensed Milk, Sugar and Vanilla Bean.",
+   "Wash and prepare Pumpkin and Egg.",
    "Heat a pan over medium heat.",
    "Add Cinnamon and stir until fragrant.",
    "Add Pumpkin, Egg, Condensed Milk, Sugar and Vanilla Bean and cook gently, stirring often.",
@@ -16856,7 +17382,7 @@
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "কুমড়া, ডিম, কনডেন্সড মিল্ক, চিনি ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন।",
+   "কুমড়া ও ডিম ধুয়ে প্রস্তুত করুন।",
    "কড়াই মাঝারি আঁচে গরম করুন।",
    "দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুমড়া, ডিম, কনডেন্সড মিল্ক, চিনি ও ভ্যানিলা বিন দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
@@ -16868,7 +17394,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 316.1,
    "protein": 15.9,
@@ -16910,7 +17436,10 @@
   "description": "Smooth pumpkin flan baked in caramel, a Cuban dessert with warm cinnamon spice.",
   "description_bn": "ক্যারামেলে বেক করা মসৃণ কুমড়ার ফ্লান, দারুচিনির উষ্ণ সুগন্ধসহ কিউবার মিষ্টান্ন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "tasajo-cuba",
@@ -16970,7 +17499,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 350.1,
    "protein": 22.7,
@@ -17013,7 +17542,10 @@
   "description": "Salted dried beef simmered with sweet potato, onion and tomato, an old Cuban country dish.",
   "description_bn": "মিষ্টি আলু, পেঁয়াজ ও টমেটো দিয়ে রান্না করা লবণাক্ত শুকনো গরুর মাংস, কিউবার পুরনো গ্রামীণ পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  },
  {
   "id": "mondongo-cubano",
@@ -17053,10 +17585,10 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Beef Tripe (Bot), Tomato, Onion, Capsicum, Potato and Canned Chickpeas — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Tripe, Tomato, Onion, Capsicum, Potato and Canned Chickpeas — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Bay Leaf and stir until fragrant.",
-   "Add Beef Tripe (Bot), Tomato, Capsicum, Potato and Canned Chickpeas and stir to mix everything together.",
+   "Add Beef Tripe, Tomato, Capsicum, Potato and Canned Chickpeas and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lime and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -17075,7 +17607,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 520.6,
    "protein": 33.1,
@@ -17119,6 +17651,9 @@
   "description": "Slow cooked tripe stew with tomato, chickpeas and potato, a hearty Cuban classic.",
   "description_bn": "টমেটো, ছোলা ও আলু দিয়ে ধীরে রান্না করা ভুঁড়ির ঝোল, কিউবার পেটভরা ক্লাসিক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Cuba"
+  ]
  }
 ]
