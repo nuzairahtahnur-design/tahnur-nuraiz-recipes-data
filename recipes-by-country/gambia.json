@@ -66,7 +66,7 @@
    "kcal": 173,
    "protein": 2,
    "carbs": 46,
-   "fat": 0,
+   "fat": 0.1,
    "fiber_g": 4.4,
    "sugar_g": 32.7,
    "sodium_mg": 1170,
@@ -101,7 +101,11 @@
    "pineapple"
   ],
   "description": "Tamarind Juice — Gambian fresh tamarind juice with lime and ice.",
-  "description_bn": "তামারিন্দ জুস — লেবু ও বরফ দিয়ে তৈরি গাম্বিয়ার তাজা তেঁতুলের জুস।"
+  "description_bn": "তামারিন্দ জুস — লেবু ও বরফ দিয়ে তৈরি গাম্বিয়ার তাজা তেঁতুলের জুস।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mango-juice-gambia",
@@ -205,7 +209,11 @@
    "lime"
   ],
   "description": "Mango Juice — Gambian fresh mango juice with lemon and ice.",
-  "description_bn": "ম্যাঙ্গো জুস — লেবু ও বরফ দিয়ে তৈরি গাম্বিয়ার তাজা আমের জুস।"
+  "description_bn": "ম্যাঙ্গো জুস — লেবু ও বরফ দিয়ে তৈরি গাম্বিয়ার তাজা আমের জুস।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "plasas-digaag-gambia",
@@ -317,7 +325,11 @@
    "dhonepata"
   ],
   "description": "Plasas Digaag — Gambian cassava leaf stew with chicken and palm oil.",
-  "description_bn": "প্লাসাস দিগাগ — মুরগি ও পাম তেল দিয়ে তৈরি গাম্বিয়ার কাসাভা পাতার তরকারি।"
+  "description_bn": "প্লাসাস দিগাগ — মুরগি ও পাম তেল দিয়ে তৈরি গাম্বিয়ার কাসাভা পাতার তরকারি।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "super-kanja-digaag-gambia",
@@ -429,7 +441,11 @@
    "cassava"
   ],
   "description": "Super Kanja Digaag — Gambian okra stew with chicken and palm oil.",
-  "description_bn": "সুপার কানজা দিগাগ — মুরগি ও পাম তেল দিয়ে তৈরি গাম্বিয়ার ঢেঁড়সের তরকারি।"
+  "description_bn": "সুপার কানজা দিগাগ — মুরগি ও পাম তেল দিয়ে তৈরি গাম্বিয়ার ঢেঁড়সের তরকারি।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "maafe-digaag-gambia",
@@ -545,7 +561,11 @@
    "dhonepata"
   ],
   "description": "Maafe Digaag — Gambian chicken stew in peanut butter sauce with tomato.",
-  "description_bn": "মাফে দিগাগ — টমেটো দিয়ে চিনাবাদামের সসে রান্না করা গাম্বিয়ার মুরগির স্ট্যু।"
+  "description_bn": "মাফে দিগাগ — টমেটো দিয়ে চিনাবাদামের সসে রান্না করা গাম্বিয়ার মুরগির স্ট্যু।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ebbeh-yapp-gambia",
@@ -659,7 +679,11 @@
    "dhonepata"
   ],
   "description": "Ebbeh Yapp — Gambian beef soup with cassava and sweet potato.",
-  "description_bn": "এবেহ ইয়াপ — কাসাভা ও মিষ্টি আলু দিয়ে তৈরি গাম্বিয়ার গরুর মাংসের স্যুপ।"
+  "description_bn": "এবেহ ইয়াপ — কাসাভা ও মিষ্টি আলু দিয়ে তৈরি গাম্বিয়ার গরুর মাংসের স্যুপ।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mbahal-digaag-gambia",
@@ -775,7 +799,11 @@
    "dhonepata"
   ],
   "description": "Mbahal Digaag — Gambian steamed rice with chicken, tomato and cabbage.",
-  "description_bn": "মবাহাল দিগাগ — মুরগি, টমেটো ও বাঁধাকপি দিয়ে তৈরি গাম্বিয়ার ভাপানো ভাত।"
+  "description_bn": "মবাহাল দিগাগ — মুরগি, টমেটো ও বাঁধাকপি দিয়ে তৈরি গাম্বিয়ার ভাপানো ভাত।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "thiebou-ika-gambia",
@@ -891,7 +919,11 @@
    "dhonepata"
   ],
   "description": "Thiebou Ika — Gambian rice with fish, tomato and cabbage.",
-  "description_bn": "থিয়েবু ইকা — মাছ, টমেটো ও বাঁধাকপি দিয়ে তৈরি গাম্বিয়ার ভাত।"
+  "description_bn": "থিয়েবু ইকা — মাছ, টমেটো ও বাঁধাকপি দিয়ে তৈরি গাম্বিয়ার ভাত।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yassa-digaag-gambia",
@@ -1003,7 +1035,11 @@
    "gajor"
   ],
   "description": "Yassa Digaag — Gambian chicken yassa with onion, lime and black pepper.",
-  "description_bn": "ইয়াসা দিগাগ — পেঁয়াজ, লেবু ও গোলমরিচ দিয়ে তৈরি গাম্বিয়ার মুরগির ইয়াসা।"
+  "description_bn": "ইয়াসা দিগাগ — পেঁয়াজ, লেবু ও গোলমরিচ দিয়ে তৈরি গাম্বিয়ার মুরগির ইয়াসা।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "domoda-yapp-gambia",
@@ -1119,7 +1155,11 @@
    "dhonepata"
   ],
   "description": "Domoda Yapp — Gambian beef stew in peanut butter sauce with tomato.",
-  "description_bn": "দোমোদা ইয়াপ — টমেটো দিয়ে চিনাবাদামের সসে রান্না করা গাম্বিয়ার গরুর মাংসের স্ট্যু।"
+  "description_bn": "দোমোদা ইয়াপ — টমেটো দিয়ে চিনাবাদামের সসে রান্না করা গাম্বিয়ার গরুর মাংসের স্ট্যু।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chere-ika",
@@ -1231,7 +1271,11 @@
    "lemon"
   ],
   "description": "Chere Ika — Gambian steamed fonio served with fish in tomato sauce.",
-  "description_bn": "চেরে ইকা — টমেটোর সসে মাছের সঙ্গে পরিবেশিত গাম্বিয়ার ভাপে রান্না করা ফোনিও।"
+  "description_bn": "চেরে ইকা — টমেটোর সসে মাছের সঙ্গে পরিবেশিত গাম্বিয়ার ভাপে রান্না করা ফোনিও।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "plasas-ika",
@@ -1340,7 +1384,11 @@
    "dhonepata"
   ],
   "description": "Plasas Ika — Gambian cassava leaf stew with fish, tomato and palm oil.",
-  "description_bn": "প্লাসাস ইকা — মাছ, টমেটো ও পাম তেল দিয়ে রান্না করা গাম্বিয়ার কাসাভা পাতার ঝোল।"
+  "description_bn": "প্লাসাস ইকা — মাছ, টমেটো ও পাম তেল দিয়ে রান্না করা গাম্বিয়ার কাসাভা পাতার ঝোল।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kanja-digaag",
@@ -1452,7 +1500,11 @@
    "lemon"
   ],
   "description": "Kanja Digaag — Gambian okra stew with chicken, tomato and pepper.",
-  "description_bn": "কানজা দিগাগ — মুরগি, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা গাম্বিয়ার ঢেঁড়সের ঝোল।"
+  "description_bn": "কানজা দিগাগ — মুরগি, টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা গাম্বিয়ার ঢেঁড়সের ঝোল।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ebbeh-digaag",
@@ -1564,7 +1616,11 @@
    "capsicum"
   ],
   "description": "Ebbeh Digaag — Gambian chicken soup with cassava, sweet potato and tomato.",
-  "description_bn": "এব্বেহ দিগাগ — কাসাভা, মিষ্টি আলু ও টমেটো দিয়ে রান্না করা গাম্বিয়ার মুরগির স্যুপ।"
+  "description_bn": "এব্বেহ দিগাগ — কাসাভা, মিষ্টি আলু ও টমেটো দিয়ে রান্না করা গাম্বিয়ার মুরগির স্যুপ।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "caldo-digaag",
@@ -1676,7 +1732,11 @@
    "gajor"
   ],
   "description": "Caldo Digaag — Gambian chicken stew with tomato, pepper, onion and lemon.",
-  "description_bn": "কালদো দিগাগ — টমেটো, ক্যাপসিকাম, পেঁয়াজ ও লেবু দিয়ে রান্না করা গাম্বিয়ার মুরগির ঝোল।"
+  "description_bn": "কালদো দিগাগ — টমেটো, ক্যাপসিকাম, পেঁয়াজ ও লেবু দিয়ে রান্না করা গাম্বিয়ার মুরগির ঝোল।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mbahal-ika",
@@ -1788,7 +1848,11 @@
    "lemon"
   ],
   "description": "Mbahal Ika — Gambian rice cooked with fish, tomato and palm oil.",
-  "description_bn": "ম্বাহাল ইকা — মাছ, টমেটো ও পাম তেল দিয়ে রান্না করা গাম্বিয়ার ভাত।"
+  "description_bn": "ম্বাহাল ইকা — মাছ, টমেটো ও পাম তেল দিয়ে রান্না করা গাম্বিয়ার ভাত।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "thiebou-digaag",
@@ -1900,7 +1964,11 @@
    "lemon"
   ],
   "description": "Thiebou Digaag — Gambian rice cooked with chicken, tomato and palm oil.",
-  "description_bn": "থিয়েবু দিগাগ — মুরগি, টমেটো ও পাম তেল দিয়ে রান্না করা গাম্বিয়ার ভাত।"
+  "description_bn": "থিয়েবু দিগাগ — মুরগি, টমেটো ও পাম তেল দিয়ে রান্না করা গাম্বিয়ার ভাত।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yassa-yapp",
@@ -2010,7 +2078,11 @@
    "tomato"
   ],
   "description": "Yassa Yapp — Gambian beef marinated in onion, lemon and mustard, then grilled.",
-  "description_bn": "ইয়াসা ইয়াপ — পেঁয়াজ, লেবু ও সরিষায় মাখিয়ে গ্রিল করা গাম্বিয়ার গরুর মাংস।"
+  "description_bn": "ইয়াসা ইয়াপ — পেঁয়াজ, লেবু ও সরিষায় মাখিয়ে গ্রিল করা গাম্বিয়ার গরুর মাংস।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "domoda-ika",
@@ -2122,7 +2194,11 @@
    "sweet-potato"
   ],
   "description": "Domoda Ika — Gambian fish in peanut stew with tomato and pepper.",
-  "description_bn": "দোমোদা ইকা — টমেটো ও ক্যাপসিকাম দিয়ে চিনাবাদামের ঝোলে রান্না করা গাম্বিয়ার মাছ।"
+  "description_bn": "দোমোদা ইকা — টমেটো ও ক্যাপসিকাম দিয়ে চিনাবাদামের ঝোলে রান্না করা গাম্বিয়ার মাছ।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "domoda-digaag",
@@ -2234,7 +2310,11 @@
    "sweet-potato"
   ],
   "description": "Domoda Digaag — Gambian chicken in peanut stew with tomato and pepper.",
-  "description_bn": "দোমোদা দিগাগ — টমেটো ও ক্যাপসিকাম দিয়ে চিনাবাদামের ঝোলে রান্না করা গাম্বিয়ার মুরগি।"
+  "description_bn": "দোমোদা দিগাগ — টমেটো ও ক্যাপসিকাম দিয়ে চিনাবাদামের ঝোলে রান্না করা গাম্বিয়ার মুরগি।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "wonjo-koko-gambia",
@@ -2263,17 +2343,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মিলেট - 300 g",
-   "চিনাবাদাম মাখন - ২ টেবিল চামচ (30 g)",
-   "চিনি - 60 g",
-   "দুধ - 400 ml",
-   "এলাচ - ১/২ চা চামচ (2 g)",
-   "কাঁচা মরিচ - ২ চা চামচ (10 g)",
-   "জায়ফল - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
-   "কিশমিশ - 50 g (ঐচ্ছিক)",
-   "রান্নার তেল - ৩ টেবিল চামচ (45 ml)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "মিলেট - 300 গ্রাম",
+   "চিনাবাদাম মাখন - ২ টেবিল চামচ (30 গ্রাম)",
+   "চিনি - 60 গ্রাম",
+   "দুধ - 400 মিলি",
+   "এলাচ - ১/২ চা চামচ (2 গ্রাম)",
+   "কাঁচা মরিচ - ২ চা চামচ (10 গ্রাম)",
+   "জায়ফল - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "কিশমিশ - 50 গ্রাম (ঐচ্ছিক)",
+   "রান্নার তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash the Millet well under cold running water and drain it in a colander. Cut or break it into even pieces about 3 cm across if needed. Even pieces cook at the same speed, so nothing is left hard while the rest turns soft.",
@@ -2346,7 +2426,11 @@
    "kishmish"
   ],
   "description": "Wonjo koko — a hearty peanut and millet porridge topped with sugar and condensed milk, a filling Gambian breakfast sold by morning porridge vendors.",
-  "description_bn": "ওনজো কোকো — চিনাবাদাম ও বাজরার পেট-ভরা পোরিজ, উপরে চিনি ও কনডেন্সড মিল্ক ছড়িয়ে পরিবেশন করা হয়, গাম্বিয়ার সকালের পোরিজ বিক্রেতাদের একটি জনপ্রিয় নাশতা।"
+  "description_bn": "ওনজো কোকো — চিনাবাদাম ও বাজরার পেট-ভরা পোরিজ, উপরে চিনি ও কনডেন্সড মিল্ক ছড়িয়ে পরিবেশন করা হয়, গাম্বিয়ার সকালের পোরিজ বিক্রেতাদের একটি জনপ্রিয় নাশতা।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "churra-gerte-gambia",
@@ -2375,17 +2459,17 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "বাসমতি চাল - 300 g",
-   "চিনাবাদাম মাখন - ২ টেবিল চামচ (30 g)",
-   "চিনি - 60 g",
-   "দুধ - 400 ml",
-   "কাঁচা মরিচ - ২ চা চামচ (10 g)",
-   "এলাচ - ১/২ চা চামচ (2 g)",
-   "কিশমিশ - 50 g (ঐচ্ছিক)",
-   "জায়ফল - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
-   "রান্নার তেল - ৩ টেবিল চামচ (45 ml)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "বাসমতি চাল - 300 গ্রাম",
+   "চিনাবাদাম মাখন - ২ টেবিল চামচ (30 গ্রাম)",
+   "চিনি - 60 গ্রাম",
+   "দুধ - 400 মিলি",
+   "কাঁচা মরিচ - ২ চা চামচ (10 গ্রাম)",
+   "এলাচ - ১/২ চা চামচ (2 গ্রাম)",
+   "কিশমিশ - 50 গ্রাম (ঐচ্ছিক)",
+   "জায়ফল - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash the Basmati Rice well under cold running water and drain it in a colander. Cut or break it into even pieces about 3 cm across if needed. Even pieces cook at the same speed, so nothing is left hard while the rest turns soft.",
@@ -2460,7 +2544,11 @@
    "nutmeg"
   ],
   "description": "Churra gerte — a thick breakfast porridge of coarsely ground peanuts and rice flour, served warm with sugar and condensed milk, sometimes with a chilli kick.",
-  "description_bn": "চুরা গের্তে — মোটা করে পেষা চিনাবাদাম ও চালের গুঁড়োর ঘন সকালের পোরিজ, গরম গরম চিনি ও কনডেন্সড মিল্ক দিয়ে পরিবেশন করা হয়, কখনো মরিচের ঝাল যুক্ত থাকে।"
+  "description_bn": "চুরা গের্তে — মোটা করে পেষা চিনাবাদাম ও চালের গুঁড়োর ঘন সকালের পোরিজ, গরম গরম চিনি ও কনডেন্সড মিল্ক দিয়ে পরিবেশন করা হয়, কখনো মরিচের ঝাল যুক্ত থাকে।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chere-mbuum-gambia",
@@ -2492,20 +2580,20 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মিলেট - 300 g",
-   "ঢেঁড়স - 200 g",
-   "পালং শাক - 200 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "আদা - ২ চা চামচ (10 g)",
-   "কাঁচা মরিচ - ২ চা চামচ (10 g)",
-   "তেলাপিয়া মাছ - 500 g (ঐচ্ছিক)",
-   "গরুর মাংস - 500 g (ঐচ্ছিক)",
-   "হলুদ - ১ চা চামচ (5 g) (ঐচ্ছিক)",
-   "রান্নার তেল - ৩ টেবিল চামচ (45 ml)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "মিলেট - 300 গ্রাম",
+   "ঢেঁড়স - 200 গ্রাম",
+   "পালং শাক - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "আদা - ২ চা চামচ (10 গ্রাম)",
+   "কাঁচা মরিচ - ২ চা চামচ (10 গ্রাম)",
+   "তেলাপিয়া মাছ - 500 গ্রাম (ঐচ্ছিক)",
+   "গরুর মাংস - 500 গ্রাম (ঐচ্ছিক)",
+   "হলুদ - ১ চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash the Millet well under cold running water and drain it in a colander. Cut or break it into even pieces about 3 cm across if needed. Even pieces cook at the same speed, so nothing is left hard while the rest turns soft.",
@@ -2581,7 +2669,11 @@
    "holud"
   ],
   "description": "Chere mbuum — steamed millet couscous served with a thick okra and green leaf sauce, sometimes enriched with fish or meat.",
-  "description_bn": "চেরে এমবুম — ভাপে রান্না করা বাজরার কুসকুস ঘন ঢেঁড়স ও সবুজ পাতার ঝোলের সঙ্গে পরিবেশন করা হয়, কখনো মাছ বা মাংস দিয়ে সমৃদ্ধ করা হয়।"
+  "description_bn": "চেরে এমবুম — ভাপে রান্না করা বাজরার কুসকুস ঘন ঢেঁড়স ও সবুজ পাতার ঝোলের সঙ্গে পরিবেশন করা হয়, কখনো মাছ বা মাংস দিয়ে সমৃদ্ধ করা হয়।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "saadj-gambia",
@@ -2613,20 +2705,20 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মিলেট - 300 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "আদা - ২ চা চামচ (10 g)",
-   "ঢেঁড়স - 200 g",
-   "হলুদ - ১ চা চামচ (5 g)",
-   "কাঁচা মরিচ - ২ চা চামচ (10 g)",
-   "গরুর মাংস - 500 g (ঐচ্ছিক)",
-   "তেলাপিয়া মাছ - 500 g (ঐচ্ছিক)",
-   "ধনেপাতা - ২ চা চামচ (10 g) (ঐচ্ছিক)",
-   "রান্নার তেল - ৩ টেবিল চামচ (45 ml)",
-   "লবণ - ১ চা চামচ (5 g) (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "মিলেট - 300 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "আদা - ২ চা চামচ (10 গ্রাম)",
+   "ঢেঁড়স - 200 গ্রাম",
+   "হলুদ - ১ চা চামচ (5 গ্রাম)",
+   "কাঁচা মরিচ - ২ চা চামচ (10 গ্রাম)",
+   "গরুর মাংস - 500 গ্রাম (ঐচ্ছিক)",
+   "তেলাপিয়া মাছ - 500 গ্রাম (ঐচ্ছিক)",
+   "ধনেপাতা - ২ চা চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "লবণ - ১ চা চামচ (5 গ্রাম) (স্বাদমতো)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash the Millet well under cold running water and drain it in a colander. Cut or break it into even pieces about 3 cm across if needed. Even pieces cook at the same speed, so nothing is left hard while the rest turns soft.",
@@ -2702,7 +2794,11 @@
    "dhonepata"
   ],
   "description": "Saadj — steamed millet served with a rich vegetable sauce, an old traditional Serer dish prepared with great care.",
-  "description_bn": "সাজ — ভাপে রান্না করা বাজরা সমৃদ্ধ সবজির ঝোলের সঙ্গে পরিবেশন করা হয়, সেরেরদের একটি পুরনো ঐতিহ্যবাহী খাবার যা অনেক যত্নে তৈরি করা হয়।"
+  "description_bn": "সাজ — ভাপে রান্না করা বাজরা সমৃদ্ধ সবজির ঝোলের সঙ্গে পরিবেশন করা হয়, সেরেরদের একটি পুরনো ঐতিহ্যবাহী খাবার যা অনেক যত্নে তৈরি করা হয়।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ngourbane-gambia",
@@ -2818,7 +2914,11 @@
    "dhonepata"
   ],
   "description": "Ngourbane — a Serer dish of ground peanuts and millet cooked into a thick savoury porridge, sometimes served with meat or dried fish.",
-  "description_bn": "নগুরবানে — চিনাবাদাম ও বাজরা দিয়ে রান্না করা ঘন সুস্বাদু পোরিজ, সেরেরদের একটি খাবার, কখনো মাংস বা শুকনো মাছের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "নগুরবানে — চিনাবাদাম ও বাজরা দিয়ে রান্না করা ঘন সুস্বাদু পোরিজ, সেরেরদের একটি খাবার, কখনো মাংস বা শুকনো মাছের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chewi-kong-gambia",
@@ -2944,7 +3044,11 @@
    "okra"
   ],
   "description": "Chewi kong — catfish stewed with tomato, onion, carrot, cabbage and cassava in a spiced broth, a traditional Gambian catfish stew.",
-  "description_bn": "চেউই কং — ক্যাটফিশ টমেটো, পেঁয়াজ, গাজর, বাঁধাকপি ও কাসাভার সঙ্গে মশলাদার ঝোলে রান্না করা হয়, গাম্বিয়ার একটি ঐতিহ্যবাহী ক্যাটফিশের স্ট্যু।"
+  "description_bn": "চেউই কং — ক্যাটফিশ টমেটো, পেঁয়াজ, গাজর, বাঁধাকপি ও কাসাভার সঙ্গে মশলাদার ঝোলে রান্না করা হয়, গাম্বিয়ার একটি ঐতিহ্যবাহী ক্যাটফিশের স্ট্যু।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fonio-porridge-gambia",
@@ -3045,7 +3149,11 @@
    "kishmish"
   ],
   "description": "Fonio porridge — tiny fonio grains simmered in sweet milk with cardamom and nutmeg, a light Senegambian breakfast porridge.",
-  "description_bn": "ফোনিও পোরিজ — ছোট ছোট ফোনিও দানা মিষ্টি দুধে এলাচ ও জায়ফল দিয়ে রান্না করা হয়, সেনেগাম্বিয়ার একটি হালকা সকালের পোরিজ।"
+  "description_bn": "ফোনিও পোরিজ — ছোট ছোট ফোনিও দানা মিষ্টি দুধে এলাচ ও জায়ফল দিয়ে রান্না করা হয়, সেনেগাম্বিয়ার একটি হালকা সকালের পোরিজ।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bofrot-gambia",
@@ -3153,7 +3261,11 @@
    "ghee"
   ],
   "description": "Bofrot — golden balls of sweet yeasted dough, fried crisp outside and soft inside, a favourite Gambian street snack.",
-  "description_bn": "বোফ্রট — মিষ্টি খামিরের ময়দার সোনালি বল, বাইরে মুচমুচে ও ভেতরে নরম, গাম্বিয়ার একটি প্রিয় রাস্তার খাবার।"
+  "description_bn": "বোফ্রট — মিষ্টি খামিরের ময়দার সোনালি বল, বাইরে মুচমুচে ও ভেতরে নরম, গাম্বিয়ার একটি প্রিয় রাস্তার খাবার।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ndambe-gambia",
@@ -3275,7 +3387,11 @@
    "dhonepata"
   ],
   "description": "Ndambe — black-eyed peas simmered in a spiced tomato and onion sauce, a hearty Senegambian bean stew often eaten with bread.",
-  "description_bn": "নদাম্বে — মশলাদার টমেটো ও পেঁয়াজের ঝোলে সেদ্ধ কালো চোখের মটরশুঁটি, রুটির সঙ্গে খাওয়া হয় এমন একটি পেট-ভরা সেনেগাম্বিয়ান ডালের স্ট্যু।"
+  "description_bn": "নদাম্বে — মশলাদার টমেটো ও পেঁয়াজের ঝোলে সেদ্ধ কালো চোখের মটরশুঁটি, রুটির সঙ্গে খাওয়া হয় এমন একটি পেট-ভরা সেনেগাম্বিয়ান ডালের স্ট্যু।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "thiebou-yapp-gambia",
@@ -3404,7 +3520,11 @@
    "lemon"
   ],
   "description": "Thiebou yapp — rice cooked in a rich tomato broth with tender beef and vegetables, the meat version of the Senegambian one-pot rice.",
-  "description_bn": "থিয়েবু ইয়াপ — গরুর মাংস ও সবজি দিয়ে টমেটোর ঝোলে রান্না করা ভাত, সেনেগাম্বিয়ান এক হাঁড়ির ভাতের মাংসের সংস্করণ।"
+  "description_bn": "থিয়েবু ইয়াপ — গরুর মাংস ও সবজি দিয়ে টমেটোর ঝোলে রান্না করা ভাত, সেনেগাম্বিয়ান এক হাঁড়ির ভাতের মাংসের সংস্করণ।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "grilled-shrimp-gambia",
@@ -3430,14 +3550,14 @@
    "Parsley - 2 tablespoons (10 g), chopped (optional)"
   ],
   "ingredients_bn": [
-   "চিংড়ি - 500 g, খোসা ছাড়িয়ে পরিষ্কার করা",
-   "রসুন - ৪ কোয়া (20 g), কুচি করা",
+   "চিংড়ি - 500 গ্রাম, খোসা ছাড়িয়ে পরিষ্কার করা",
+   "রসুন - ৪ কোয়া (20 গ্রাম), কুচি করা",
    "কাগজি লেবু - ১টি, রস করা",
-   "গোলমরিচ - ১ চা চামচ (2 g)",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
-   "জলপাই তেল - ৩ টেবিল চামচ (45 ml)",
+   "গোলমরিচ - ১ চা চামচ (2 গ্রাম)",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
+   "জলপাই তেল - ৩ টেবিল চামচ (45 মিলি)",
    "কাঁচা মরিচ - ১টি, কুচি করা (ঐচ্ছিক)",
-   "পার্সলে - ২ টেবিল চামচ (10 g), কুচি করা (ঐচ্ছিক)"
+   "পার্সলে - ২ টেবিল চামচ (10 গ্রাম), কুচি করা (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Peel the shrimp, remove the dark vein along the back, and rinse them under cold water. Pat them dry.",
@@ -3510,7 +3630,11 @@
    "parsley"
   ],
   "description": "Grilled Shrimp — fresh shrimp marinated in garlic and lime and grilled until charred at the edges, served with rice or bread.",
-  "description_bn": "গ্রিলড চিংড়ি — রসুন ও লেবু দিয়ে মাখানো তাজা চিংড়ি গ্রিলে ঝলসানো হয়, ভাত বা রুটির সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "গ্রিলড চিংড়ি — রসুন ও লেবু দিয়ে মাখানো তাজা চিংড়ি গ্রিলে ঝলসানো হয়, ভাত বা রুটির সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "moin-moin-gambia",
@@ -3538,16 +3662,16 @@
    "Tomato - 1 (100 g), chopped (optional)"
   ],
   "ingredients_bn": [
-   "কাউপি শিম - 300 g, ভিজিয়ে খোসা ছাড়ানো",
-   "পেঁয়াজ - 200 g, কুচি করা",
-   "রসুন - ৪ কোয়া (20 g), কুচি করা",
-   "পাম তেল - ৩ টেবিল চামচ (45 ml)",
+   "কাউপি শিম - 300 গ্রাম, ভিজিয়ে খোসা ছাড়ানো",
+   "পেঁয়াজ - 200 গ্রাম, কুচি করা",
+   "রসুন - ৪ কোয়া (20 গ্রাম), কুচি করা",
+   "পাম তেল - ৩ টেবিল চামচ (45 মিলি)",
    "কাঁচা মরিচ - ২টি, কুচি করা",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
-   "পানি - 300 ml",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
+   "পানি - 300 মিলি",
    "রান্নার তেল - ১ টেবিল চামচ, মাখানোর জন্য",
    "ডিম - ২টি, সেদ্ধ করে কুচি করা (ঐচ্ছিক)",
-   "টমেটো - ১টি (100 g), কুচি করা (ঐচ্ছিক)"
+   "টমেটো - ১টি (100 গ্রাম), কুচি করা (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Soak the cowpeas in cold water overnight, or for at least 8 hours, until they swell and soften.",
@@ -3621,7 +3745,11 @@
    "tomato"
   ],
   "description": "Moin Moin — steamed pudding of ground cowpeas with onion, garlic and palm oil, soft, savoury and often filled with egg.",
-  "description_bn": "মইন মইন — পেঁয়াজ, রসুন ও পাম তেল দিয়ে মিহি করা গরুর ডালের ভাপা পুডিং, নরম ও সুস্বাদু, প্রায়ই ডিম ভরে দেওয়া হয়।"
+  "description_bn": "মইন মইন — পেঁয়াজ, রসুন ও পাম তেল দিয়ে মিহি করা গরুর ডালের ভাপা পুডিং, নরম ও সুস্বাদু, প্রায়ই ডিম ভরে দেওয়া হয়।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "akara-gambia",
@@ -3647,14 +3775,14 @@
    "Black Pepper - 1/2 teaspoon (1 g) (optional)"
   ],
   "ingredients_bn": [
-   "কাউপি শিম - 300 g, ভিজিয়ে খোসা ছাড়ানো (শুকনো ওজন)",
-   "পেঁয়াজ - 200 g, কুচি করা",
+   "কাউপি শিম - 300 গ্রাম, ভিজিয়ে খোসা ছাড়ানো (শুকনো ওজন)",
+   "পেঁয়াজ - 200 গ্রাম, কুচি করা",
    "কাঁচা মরিচ - ২টি, কুচি করা",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
    "সূর্যমুখী তেল - ভাজার জন্য",
-   "পানি - 100 ml",
-   "রসুন - ২ কোয়া (10 g) (ঐচ্ছিক)",
-   "গোলমরিচ - ১/২ চা চামচ (1 g) (ঐচ্ছিক)"
+   "পানি - 100 মিলি",
+   "রসুন - ২ কোয়া (10 গ্রাম) (ঐচ্ছিক)",
+   "গোলমরিচ - ১/২ চা চামচ (1 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Soak the cowpeas in cold water overnight, or for at least 8 hours, until they swell and soften.",
@@ -3730,7 +3858,11 @@
    "black-pepper"
   ],
   "description": "Akara — fluffy fritters of ground cowpeas with onion and chilli, deep-fried until golden, a classic West African breakfast.",
-  "description_bn": "আকারা — পেঁয়াজ ও মরিচ দিয়ে মিহি করা গরুর ডালের ফুলকো বড়া, সোনালি করে ভাজা হয়, পশ্চিম আফ্রিকার ক্লাসিক সকালের নাশতা।"
+  "description_bn": "আকারা — পেঁয়াজ ও মরিচ দিয়ে মিহি করা গরুর ডালের ফুলকো বড়া, সোনালি করে ভাজা হয়, পশ্চিম আফ্রিকার ক্লাসিক সকালের নাশতা।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "groundnut-cake-gambia",
@@ -3755,13 +3887,13 @@
    "Grated Coconut - 3 tablespoons (30 g) (optional)"
   ],
   "ingredients_bn": [
-   "চিনা বাদাম - 300 g, ভাজা",
-   "চিনি - 150 g",
-   "তালের চিনি (পাম সুগার) - 100 g",
-   "পানি - 100 ml",
-   "পিংক সল্ট - ১/২ চা চামচ (3 g)",
+   "চিনা বাদাম - 300 গ্রাম, ভাজা",
+   "চিনি - 150 গ্রাম",
+   "তালের চিনি (পাম সুগার) - 100 গ্রাম",
+   "পানি - 100 মিলি",
+   "পিংক সল্ট - ১/২ চা চামচ (3 গ্রাম)",
    "রান্নার তেল - ১ চা চামচ, ট্রে মাখানোর জন্য",
-   "কোরা নারকেল - ৩ টেবিল চামচ (30 g) (ঐচ্ছিক)"
+   "কোরা নারকেল - ৩ টেবিল চামচ (30 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Grease a flat tray or baking sheet with the cooking oil and keep it nearby. Hot caramel sets fast, so everything must be ready before you start.",
@@ -3832,7 +3964,11 @@
    "coconut"
   ],
   "description": "Groundnut Cake — roasted peanuts bound in caramelised sugar and pressed into bars, a crunchy sweet Gambian snack.",
-  "description_bn": "গ্রাউন্ডনাট কেক — ভাজা বাদাম ক্যারামেল চিনিতে মিশিয়ে বার আকারে চাপ দেওয়া হয়, গাম্বিয়ার মুচমুচে মিষ্টি নাশতা।"
+  "description_bn": "গ্রাউন্ডনাট কেক — ভাজা বাদাম ক্যারামেল চিনিতে মিশিয়ে বার আকারে চাপ দেওয়া হয়, গাম্বিয়ার মুচমুচে মিষ্টি নাশতা।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kinkeliba-gambia",
@@ -3857,12 +3993,12 @@
    "Lemon - 1, sliced (optional)"
   ],
   "ingredients_bn": [
-   "শুকনো কিনকেলিবা পাতা - 20 g",
-   "চিনি - ২ টেবিল চামচ (30 g)",
-   "পানি - 750 ml",
+   "শুকনো কিনকেলিবা পাতা - 20 গ্রাম",
+   "চিনি - ২ টেবিল চামচ (30 গ্রাম)",
+   "পানি - 750 মিলি",
    "কাগজি লেবু - ১টি, রস করা",
-   "পুদিনা পাতা - 10 g",
-   "মধু - ১ টেবিল চামচ (20 g) (ঐচ্ছিক)",
+   "পুদিনা পাতা - 10 গ্রাম",
+   "মধু - ১ টেবিল চামচ (20 গ্রাম) (ঐচ্ছিক)",
    "লেবু - ১টি, টুকরো করা (ঐচ্ছিক)"
   ],
   "steps_en": [
@@ -3934,7 +4070,11 @@
    "lemon"
   ],
   "description": "Kinkeliba Tea — a herbal tea brewed from kinkeliba leaves, sweetened with honey and brightened with lime and mint.",
-  "description_bn": "কিনকেলিবা চা — কিনকেলিবা পাতা থেকে তৈরি ভেষজ চা, মধু দিয়ে মিষ্টি করা হয় এবং লেবু ও পুদিনায় সতেজ করা হয়।"
+  "description_bn": "কিনকেলিবা চা — কিনকেলিবা পাতা থেকে তৈরি ভেষজ চা, মধু দিয়ে মিষ্টি করা হয় এবং লেবু ও পুদিনায় সতেজ করা হয়।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fataya-gambia",
@@ -3962,14 +4102,14 @@
    "Egg - 1, beaten, to seal (optional)"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
-   "তেলাপিয়া মাছ - 300 g, রান্না করে কাঁটা ছাড়ানো",
-   "পেঁয়াজ - 200 g, মিহি কুচি করা",
-   "রসুন - ৪ কোয়া (20 g), কুচি করা",
-   "টমেটো - ১টি (100 g), কুচি করা",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
+   "ময়দা - 300 গ্রাম",
+   "তেলাপিয়া মাছ - 300 গ্রাম, রান্না করে কাঁটা ছাড়ানো",
+   "পেঁয়াজ - 200 গ্রাম, মিহি কুচি করা",
+   "রসুন - ৪ কোয়া (20 গ্রাম), কুচি করা",
+   "টমেটো - ১টি (100 গ্রাম), কুচি করা",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
    "সূর্যমুখী তেল - ভাজার জন্য",
-   "পানি - 150 ml, ময়দা মাখার জন্য",
+   "পানি - 150 মিলি, ময়দা মাখার জন্য",
    "কাঁচা মরিচ - ১টি, কুচি করা (ঐচ্ছিক)",
    "ডিম - ১টি, ফেটানো, মুখ বন্ধ করার জন্য (ঐচ্ছিক)"
   ],
@@ -4045,7 +4185,11 @@
    "dim"
   ],
   "description": "Fataya — crisp fried pastry triangles filled with spiced fish, onion and tomato, a beloved Gambian snack.",
-  "description_bn": "ফাতায়া — মসলাদার মাছ, পেঁয়াজ ও টমেটো ভরা মুচমুচে ভাজা পেস্ট্রির ত্রিভুজ, গাম্বিয়ার প্রিয় নাশতা।"
+  "description_bn": "ফাতায়া — মসলাদার মাছ, পেঁয়াজ ও টমেটো ভরা মুচমুচে ভাজা পেস্ট্রির ত্রিভুজ, গাম্বিয়ার প্রিয় নাশতা।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dibi-gambia",
@@ -4071,14 +4215,14 @@
    "Olive Oil - 2 tablespoons (30 ml) (optional)"
   ],
   "ingredients_bn": [
-   "ভেড়ার মাংস - 500 g, টুকরো করা",
-   "পেঁয়াজ - 200 g, কুচি করা",
-   "গোলমরিচ - ১ চা চামচ (2 g)",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
-   "সরষে সস - ২ টেবিল চামচ (30 g)",
+   "ভেড়ার মাংস - 500 গ্রাম, টুকরো করা",
+   "পেঁয়াজ - 200 গ্রাম, কুচি করা",
+   "গোলমরিচ - ১ চা চামচ (2 গ্রাম)",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
+   "সরষে সস - ২ টেবিল চামচ (30 গ্রাম)",
    "কাগজি লেবু - ১টি, রস করা (ঐচ্ছিক)",
    "কাঁচা মরিচ - ১টি (ঐচ্ছিক)",
-   "জলপাই তেল - ২ টেবিল চামচ (30 ml) (ঐচ্ছিক)"
+   "জলপাই তেল - ২ টেবিল চামচ (30 মিলি) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Cut the lamb into even chunks about 4 cm across and trim off any large pieces of fat. Wash your hands after touching raw meat.",
@@ -4151,7 +4295,11 @@
    "olive-oil"
   ],
   "description": "Dibi — seasoned lamb grilled over charcoal until smoky and tender, sliced and served with onion, mustard and bread.",
-  "description_bn": "ডিবি — মসলা মাখানো ভেড়ার মাংস কাঠকয়লায় ঝলসিয়ে ধোঁয়াটে ও নরম করা হয়, পেঁয়াজ, সরিষা ও রুটির সঙ্গে কেটে পরিবেশন করা হয়।"
+  "description_bn": "ডিবি — মসলা মাখানো ভেড়ার মাংস কাঠকয়লায় ঝলসিয়ে ধোঁয়াটে ও নরম করা হয়, পেঁয়াজ, সরিষা ও রুটির সঙ্গে কেটে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pepper-soup-gambia",
@@ -4178,14 +4326,14 @@
    "Lime - 1, juiced (optional)"
   ],
   "ingredients_bn": [
-   "তেলাপিয়া মাছ - 500 g, পরিষ্কার করে টুকরো করা",
-   "পেঁয়াজ - 200 g, কুচি করা",
-   "রসুন - ৪ কোয়া (20 g), কুচি করা",
+   "তেলাপিয়া মাছ - 500 গ্রাম, পরিষ্কার করে টুকরো করা",
+   "পেঁয়াজ - 200 গ্রাম, কুচি করা",
+   "রসুন - ৪ কোয়া (20 গ্রাম), কুচি করা",
    "কাঁচা মরিচ - ২টি",
-   "গোলমরিচ - ১ চা চামচ (2 g)",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
+   "গোলমরিচ - ১ চা চামচ (2 গ্রাম)",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
    "পানি - ১ লিটার",
-   "টমেটো - ১টি (100 g), কুচি করা (ঐচ্ছিক)",
+   "টমেটো - ১টি (100 গ্রাম), কুচি করা (ঐচ্ছিক)",
    "কাগজি লেবু - ১টি, রস করা (ঐচ্ছিক)"
   ],
   "steps_en": [
@@ -4260,7 +4408,11 @@
    "lime"
   ],
   "description": "Fish Pepper Soup — tilapia poached in a hot, peppery broth with onion and garlic, a warming Gambian soup.",
-  "description_bn": "ফিশ পেপার স্যুপ — পেঁয়াজ ও রসুন দিয়ে ঝাল ঝোলে রান্না করা তেলাপিয়া, গাম্বিয়ার উষ্ণতাদায়ক স্যুপ।"
+  "description_bn": "ফিশ পেপার স্যুপ — পেঁয়াজ ও রসুন দিয়ে ঝাল ঝোলে রান্না করা তেলাপিয়া, গাম্বিয়ার উষ্ণতাদায়ক স্যুপ।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "thieboudienne-gambia",
@@ -4292,19 +4444,19 @@
    "Green Chilli - 1 (optional)"
   ],
   "ingredients_bn": [
-   "লাল স্ন্যাপার - 500 g",
-   "জেসমিন চাল - 300 g",
-   "টমেটো - 300 g, কুচি করা",
-   "টমেটো পেস্ট - ২ টেবিল চামচ (30 g)",
-   "বাঁধাকপি - 200 g, টুকরো করা",
-   "গাজর - 200 g, টুকরো করা",
-   "ঢেঁড়স - 200 g",
-   "পেঁয়াজ - 200 g, কুচি করা",
-   "রসুন - ৪ কোয়া (20 g), কুচি করা",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
-   "পানি - 800 ml",
-   "রান্নার তেল - ৩ টেবিল চামচ (45 ml)",
-   "কাসাভা - 200 g, টুকরো করা (ঐচ্ছিক)",
+   "লাল স্ন্যাপার - 500 গ্রাম",
+   "জেসমিন চাল - 300 গ্রাম",
+   "টমেটো - 300 গ্রাম, কুচি করা",
+   "টমেটো পেস্ট - ২ টেবিল চামচ (30 গ্রাম)",
+   "বাঁধাকপি - 200 গ্রাম, টুকরো করা",
+   "গাজর - 200 গ্রাম, টুকরো করা",
+   "ঢেঁড়স - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম, কুচি করা",
+   "রসুন - ৪ কোয়া (20 গ্রাম), কুচি করা",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
+   "পানি - 800 মিলি",
+   "রান্নার তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "কাসাভা - 200 গ্রাম, টুকরো করা (ঐচ্ছিক)",
    "কাঁচা মরিচ - ১টি (ঐচ্ছিক)"
   ],
   "steps_en": [
@@ -4387,7 +4539,11 @@
    "kacha-morich"
   ],
   "description": "Thieboudienne — rice cooked in a tomato broth with fish and vegetables, the great shared one-pot dish of Senegambia.",
-  "description_bn": "থিয়েবুদিয়েন — টমেটোর ঝোলে মাছ ও সবজি দিয়ে রান্না করা ভাত, সেনেগাম্বিয়ার বিখ্যাত এক-পাত্রের পদ।"
+  "description_bn": "থিয়েবুদিয়েন — টমেটোর ঝোলে মাছ ও সবজি দিয়ে রান্না করা ভাত, সেনেগাম্বিয়ার বিখ্যাত এক-পাত্রের পদ।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yassa-poisson-gambia",
@@ -4415,16 +4571,16 @@
    "White Rice - 300 g, cooked, to serve (optional)"
   ],
   "ingredients_bn": [
-   "লাল স্ন্যাপার - 500 g, টুকরো করা",
-   "পেঁয়াজ - 400 g, পাতলা কুচি করা",
-   "সরষে সস - ২ টেবিল চামচ (30 g)",
+   "লাল স্ন্যাপার - 500 গ্রাম, টুকরো করা",
+   "পেঁয়াজ - 400 গ্রাম, পাতলা কুচি করা",
+   "সরষে সস - ২ টেবিল চামচ (30 গ্রাম)",
    "লেবু - ১টি, রস করা",
-   "গোলমরিচ - ১ চা চামচ (2 g)",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
-   "জলপাই তেল - ৩ টেবিল চামচ (45 ml)",
+   "গোলমরিচ - ১ চা চামচ (2 গ্রাম)",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
+   "জলপাই তেল - ৩ টেবিল চামচ (45 মিলি)",
    "কাঁচা মরিচ - ১টি (ঐচ্ছিক)",
-   "বাঁধাকপি - 200 g, কুচি করা (ঐচ্ছিক)",
-   "সাদা চাল - 300 g, রান্না করা, পরিবেশনের জন্য (ঐচ্ছিক)"
+   "বাঁধাকপি - 200 গ্রাম, কুচি করা (ঐচ্ছিক)",
+   "সাদা চাল - 300 গ্রাম, রান্না করা, পরিবেশনের জন্য (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Rinse the red snapper pieces and pat them dry. Season them with half the pink salt and the black pepper. Wash your hands after touching raw red snapper.",
@@ -4498,7 +4654,11 @@
    "cabbage"
   ],
   "description": "Fish Yassa — fried fish simmered in a tangy sauce of caramelised onions, mustard and lemon, served with white rice.",
-  "description_bn": "ফিশ ইয়াসা — ভাজা মাছ ক্যারামেল করা পেঁয়াজ, সরিষা ও লেবুর টক ঝোলে রান্না করা হয়, সাদা ভাতের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "ফিশ ইয়াসা — ভাজা মাছ ক্যারামেল করা পেঁয়াজ, সরিষা ও লেবুর টক ঝোলে রান্না করা হয়, সাদা ভাতের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yam-porridge-gambia",
@@ -4612,7 +4772,11 @@
    "smoked-fish"
   ],
   "description": "Yam cooked soft in a tomato and palm-oil porridge with chilli.",
-  "description_bn": "টমেটো ও পাম তেলের ঝোলে মরিচ দিয়ে নরম করে রান্না করা ইয়াম।"
+  "description_bn": "টমেটো ও পাম তেলের ঝোলে মরিচ দিয়ে নরম করে রান্না করা ইয়াম।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dried-fish-stew-gambia",
@@ -4728,7 +4892,11 @@
    "lemon"
   ],
   "description": "Dried fish stewed with tomato, onion, okra and palm oil.",
-  "description_bn": "টমেটো, পেঁয়াজ, ঢেঁড়স ও পাম তেল দিয়ে সেদ্ধ শুকনো মাছ।"
+  "description_bn": "টমেটো, পেঁয়াজ, ঢেঁড়স ও পাম তেল দিয়ে সেদ্ধ শুকনো মাছ।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "meat-pie-gambia",
@@ -4842,7 +5010,11 @@
    "dhonepata"
   ],
   "description": "Crisp pastry filled with spiced minced beef, a Gambian bakery favourite.",
-  "description_bn": "মসলা দেওয়া কিমা দিয়ে ভরা মচমচে পেস্ট্রি, গাম্বিয়ার বেকারির প্রিয় খাবার।"
+  "description_bn": "মসলা দেওয়া কিমা দিয়ে ভরা মচমচে পেস্ট্রি, গাম্বিয়ার বেকারির প্রিয় খাবার।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pancakes-gambia",
@@ -4950,7 +5122,11 @@
    "nutmeg"
   ],
   "description": "Thin sweet pancakes, a popular Gambian street snack.",
-  "description_bn": "পাতলা মিষ্টি প্যানকেক, গাম্বিয়ার জনপ্রিয় রাস্তার খাবার।"
+  "description_bn": "পাতলা মিষ্টি প্যানকেক, গাম্বিয়ার জনপ্রিয় রাস্তার খাবার।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cassava-porridge-gambia",
@@ -5058,7 +5234,11 @@
    "banana"
   ],
   "description": "Soft cassava porridge with coconut milk, sugar and cinnamon.",
-  "description_bn": "নারকেলের দুধ, চিনি ও দারুচিনি দিয়ে তৈরি নরম কাসাভার পরিজ।"
+  "description_bn": "নারকেলের দুধ, চিনি ও দারুচিনি দিয়ে তৈরি নরম কাসাভার পরিজ।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sweet-potato-stew-gambia",
@@ -5171,7 +5351,11 @@
    "dhonepata"
   ],
   "description": "Sweet potatoes stewed with tomato, onion and peanut sauce.",
-  "description_bn": "টমেটো, পেঁয়াজ ও বাদামের সসে সেদ্ধ মিষ্টি আলু।"
+  "description_bn": "টমেটো, পেঁয়াজ ও বাদামের সসে সেদ্ধ মিষ্টি আলু।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "palm-nut-soup-gambia",
@@ -5287,7 +5471,11 @@
    "smoked-fish"
   ],
   "description": "A rich soup of palm-nut pulp with chicken, tomato and okra.",
-  "description_bn": "পাম বাদামের শাঁস, মুরগি, টমেটো ও ঢেঁড়স দিয়ে তৈরি ঘন সুপ।"
+  "description_bn": "পাম বাদামের শাঁস, মুরগি, টমেটো ও ঢেঁড়স দিয়ে তৈরি ঘন সুপ।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "millet-porridge-gambia",
@@ -5392,7 +5580,11 @@
    "butter"
   ],
   "description": "Warm millet porridge with milk, sugar and cinnamon, a Gambian breakfast.",
-  "description_bn": "দুধ, চিনি ও দারুচিনি দিয়ে তৈরি গরম বাজরার পরিজ, গাম্বিয়ার নাশতা।"
+  "description_bn": "দুধ, চিনি ও দারুচিনি দিয়ে তৈরি গরম বাজরার পরিজ, গাম্বিয়ার নাশতা।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "crab-stew-gambia",
@@ -5503,7 +5695,11 @@
    "dhonepata"
   ],
   "description": "Crab simmered in a tomato and palm-oil stew with okra and chilli.",
-  "description_bn": "টমেটো ও পাম তেলের ঝোলে ঢেঁড়স ও মরিচ দিয়ে সেদ্ধ কাঁকড়া।"
+  "description_bn": "টমেটো ও পাম তেলের ঝোলে ঢেঁড়স ও মরিচ দিয়ে সেদ্ধ কাঁকড়া।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fish-balls-gambia",
@@ -5621,7 +5817,11 @@
    "ada"
   ],
   "description": "Minced fish balls seasoned with onion and chilli, fried crisp and served with sauce.",
-  "description_bn": "পেঁয়াজ ও মরিচ দিয়ে মসলা মাখানো মাছের বল, মচমচে করে ভেজে সসের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "পেঁয়াজ ও মরিচ দিয়ে মসলা মাখানো মাছের বল, মচমচে করে ভেজে সসের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ginger-juice-gambia",
@@ -5684,7 +5884,7 @@
    "kcal": 88,
    "protein": 1,
    "carbs": 23,
-   "fat": 0,
+   "fat": 0.3,
    "fiber_g": 9.7,
    "sugar_g": 23.0,
    "sodium_mg": 168,
@@ -5717,7 +5917,11 @@
    "lime"
   ],
   "description": "Fresh ginger juice with lemon and sugar, a sharp, refreshing Gambian cold drink.",
-  "description_bn": "লেবু ও চিনিসহ তাজা আদার জুস, তীক্ষ্ণ সতেজ গাম্বিয়ান ঠান্ডা পানীয়।"
+  "description_bn": "লেবু ও চিনিসহ তাজা আদার জুস, তীক্ষ্ণ সতেজ গাম্বিয়ান ঠান্ডা পানীয়।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "wonjo-baobab-gambia",
@@ -5819,7 +6023,11 @@
    "pudina"
   ],
   "description": "A layered Gambian drink — thick baobab juice beneath a fruity red hibiscus infusion.",
-  "description_bn": "স্তরযুক্ত গাম্বিয়ান পানীয় — ঘন বাওবাব জুসের ওপরে লাল জবা ফুলের ফলের মতো স্তর।"
+  "description_bn": "স্তরযুক্ত গাম্বিয়ান পানীয় — ঘন বাওবাব জুসের ওপরে লাল জবা ফুলের ফলের মতো স্তর।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kaba-juice-gambia",
@@ -5917,7 +6125,11 @@
   ],
   "optional": [],
   "description": "Juice of the kaba, a tamarind-like fruit in season from June to September, sucked from the shell or blended into a drink.",
-  "description_bn": "কাবা ফলের জুস, জুন থেকে সেপ্টেম্বরে মৌসুমি তেঁতুলের মতো ফল, খোসা থেকে চুষে বা ব্লেন্ড করে পান করা হয়।"
+  "description_bn": "কাবা ফলের জুস, জুন থেকে সেপ্টেম্বরে মৌসুমি তেঁতুলের মতো ফল, খোসা থেকে চুষে বা ব্লেন্ড করে পান করা হয়।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "oyster-stew-gambia",
@@ -6030,7 +6242,11 @@
    "lime"
   ],
   "description": "A rich stew of mangrove oysters in a tomato-onion sauce, a Gambian river delicacy.",
-  "description_bn": "টমেটো-পেঁয়াজের ঝোলে ম্যানগ্রোভ ঝিনুকের ঘন ঝোল, গাম্বিয়ার নদীর সুস্বাদু পদ।"
+  "description_bn": "টমেটো-পেঁয়াজের ঝোলে ম্যানগ্রোভ ঝিনুকের ঘন ঝোল, গাম্বিয়ার নদীর সুস্বাদু পদ।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pity-pois-gambia",
@@ -6141,7 +6357,11 @@
    "murgi"
   ],
   "description": "A stew of green beans normally served with tapalapa bread or meat, a Gambian everyday dish.",
-  "description_bn": "সবুজ শিমের ঝোল, সাধারণত তাপালাপা রুটি বা মাংসের সঙ্গে পরিবেশিত — গাম্বিয়ার প্রতিদিনের পদ।"
+  "description_bn": "সবুজ শিমের ঝোল, সাধারণত তাপালাপা রুটি বা মাংসের সঙ্গে পরিবেশিত — গাম্বিয়ার প্রতিদিনের পদ।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "attaya-gambia",
@@ -6207,7 +6427,7 @@
    "kcal": 75,
    "protein": 1,
    "carbs": 21,
-   "fat": 0,
+   "fat": 0.4,
    "fiber_g": 11.6,
    "sugar_g": 21.0,
    "sodium_mg": 210,
@@ -6239,7 +6459,11 @@
   ],
   "optional": [],
   "description": "Sweet green tea triple-brewed over charcoal in a small kettle and poured high between glasses — a Gambian social ritual in three rounds.",
-  "description_bn": "ছোট কেটলিতে কাঠকয়লায় তিনবার ফুটানো মিষ্টি সবুজ চা, উঁচু থেকে গ্লাসে ঢেলে তিন ধাপে পরিবেশিত — গাম্বিয়ার সামাজিক রীতি।"
+  "description_bn": "ছোট কেটলিতে কাঠকয়লায় তিনবার ফুটানো মিষ্টি সবুজ চা, উঁচু থেকে গ্লাসে ঢেলে তিন ধাপে পরিবেশিত — গাম্বিয়ার সামাজিক রীতি।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nan-mburu-gambia",
@@ -6350,7 +6574,11 @@
    "coconut"
   ],
   "description": "A cross between a pudding and a porridge made with baobab pulp and rice flour, the traditional Gambian sweet for Good Friday and parties.",
-  "description_bn": "বাওবাবের শাঁস ও চালের গুঁড়ায় তৈরি পুডিং-পোরিজের মাঝামাঝি মিষ্টি, গুড ফ্রাইডে ও পার্টির ঐতিহ্যবাহী গাম্বিয়ান মিষ্টি।"
+  "description_bn": "বাওবাবের শাঁস ও চালের গুঁড়ায় তৈরি পুডিং-পোরিজের মাঝামাঝি মিষ্টি, গুড ফ্রাইডে ও পার্টির ঐতিহ্যবাহী গাম্বিয়ান মিষ্টি।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "grilled-fish-gambia",
@@ -6461,7 +6689,11 @@
    "tomato"
   ],
   "description": "Fresh-caught fish grilled over charcoal at Gambian beach restaurants, served with lime and hot pepper.",
-  "description_bn": "গাম্বিয়ার সমুদ্রতীরের রেস্তোরাঁয় কাঠকয়লায় গ্রিল করা তাজা মাছ, লেবু ও ঝাল মরিচের সঙ্গে।"
+  "description_bn": "গাম্বিয়ার সমুদ্রতীরের রেস্তোরাঁয় কাঠকয়লায় গ্রিল করা তাজা মাছ, লেবু ও ঝাল মরিচের সঙ্গে।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "baobab-juice-gambia",
@@ -6556,7 +6788,11 @@
   ],
   "optional": [],
   "description": "A tangy, vitamin-rich drink made by soaking and squeezing dried baobab pulp with sugar and milk.",
-  "description_bn": "শুকনো বাওবাবের শাঁস ভিজিয়ে চিপে চিনি ও দুধে তৈরি টক মিষ্টি ভিটামিনসমৃদ্ধ পানীয়।"
+  "description_bn": "শুকনো বাওবাবের শাঁস ভিজিয়ে চিপে চিনি ও দুধে তৈরি টক মিষ্টি ভিটামিনসমৃদ্ধ পানীয়।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "wonjo-gambia",
@@ -6619,7 +6855,7 @@
    "kcal": 82,
    "protein": 1,
    "carbs": 21,
-   "fat": 0,
+   "fat": 0.3,
    "fiber_g": 8.6,
    "sugar_g": 21.0,
    "sodium_mg": 164,
@@ -6652,7 +6888,11 @@
    "ada"
   ],
   "description": "A refreshing non-alcoholic drink of steeped hibiscus flowers with sugar and mint, tasting like cranberry juice.",
-  "description_bn": "চিনি ও পুদিনাসহ ভেজানো জবা ফুলের সতেজ অ্যালকোহলমুক্ত পানীয়, ক্র্যানবেরি জুসের মতো স্বাদ।"
+  "description_bn": "চিনি ও পুদিনাসহ ভেজানো জবা ফুলের সতেজ অ্যালকোহলমুক্ত পানীয়, ক্র্যানবেরি জুসের মতো স্বাদ।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tapalapa-gambia",
@@ -6757,7 +6997,11 @@
    "cornmeal"
   ],
   "description": "A dense baguette-shaped bread of wheat, millet and cowpea flour, baked in a special tapalapa oven and stuffed with beans, fish or egg.",
-  "description_bn": "গম, বাজরা ও গরুর মটরের আটার ঘন ব্যাগেট আকৃতির রুটি, বিশেষ চুলায় বেক করা, ডাল, মাছ বা ডিমের পুরসহ।"
+  "description_bn": "গম, বাজরা ও গরুর মটরের আটার ঘন ব্যাগেট আকৃতির রুটি, বিশেষ চুলায় বেক করা, ডাল, মাছ বা ডিমের পুরসহ।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "afra-gambia",
@@ -6876,7 +7120,11 @@
    "lamb"
   ],
   "description": "Gambia's king of street food — meat cubes grilled over charcoal and served with spicy mustard-onion sauce and bread.",
-  "description_bn": "গাম্বিয়ার রাস্তার খাবারের রাজা — কাঠকয়লায় গ্রিল করা মাংসের টুকরো, ঝাল সরিষা-পেঁয়াজের সস ও রুটির সঙ্গে।"
+  "description_bn": "গাম্বিয়ার রাস্তার খাবারের রাজা — কাঠকয়লায় গ্রিল করা মাংসের টুকরো, ঝাল সরিষা-পেঁয়াজের সস ও রুটির সঙ্গে।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "domoda-farine-gambia",
@@ -6904,16 +7152,16 @@
    "Water - 600 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "লেবু - 2 lemons (100 g)",
-   "ময়দা - 80 g",
-   "গাজর - 200 g",
-   "বাঁধাকপি - 300 g",
+   "মুরগি - 500 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "লেবু - 2 লেবু (100 গ্রাম)",
+   "ময়দা - 80 গ্রাম",
+   "গাজর - 200 গ্রাম",
+   "বাঁধাকপি - 300 গ্রাম",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 600 ml (প্রয়োজনমতো)"
+   "পানি - 600 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the chicken into even pieces, rinse and pat dry, and rub with salt and half the lemon juice. Leave for 20 minutes. Wash your hands well after touching raw chicken.",
@@ -6980,7 +7228,11 @@
   ],
   "optional": [],
   "description": "Lemony tomato and vegetable stew with chicken, thickened with flour instead of peanut paste.",
-  "description_bn": "লেবুর টক টমেটো ও সবজির ঝোলে মুরগি, বাদামের পেস্টের বদলে ময়দা দিয়ে ঘন করা হয়।"
+  "description_bn": "লেবুর টক টমেটো ও সবজির ঝোলে মুরগি, বাদামের পেস্টের বদলে ময়দা দিয়ে ঘন করা হয়।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chere-gambia",
@@ -7008,14 +7260,14 @@
    "Salt - 1 teaspoon (or to taste)"
   ],
   "ingredients_bn": [
-   "ফোনিও - 400 g",
-   "পানি - 500 ml (প্রয়োজনমতো)",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
+   "ফোনিও - 400 গ্রাম",
+   "পানি - 500 মিলি (প্রয়োজনমতো)",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
    "পাম তেল - ৩ টেবিল চামচ",
-   "ধোঁয়ায় শুকানো মাছ - 250 g",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
-   "মিলেট (চিনা) - 300 g",
+   "ধোঁয়ায় শুকানো মাছ - 250 গ্রাম",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
+   "মিলেট (চিনা) - 300 গ্রাম",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)"
   ],
@@ -7085,7 +7337,11 @@
   ],
   "optional": [],
   "description": "Steamed millet couscous eaten with sauce, a Serer staple of the Gambia.",
-  "description_bn": "ভাপে রান্না করা জোয়ারের কুসকুস, ঝোলের সঙ্গে খাওয়া হয় — গাম্বিয়ার সেরের প্রধান খাবার।"
+  "description_bn": "ভাপে রান্না করা জোয়ারের কুসকুস, ঝোলের সঙ্গে খাওয়া হয় — গাম্বিয়ার সেরের প্রধান খাবার।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "maafe-gambia",
@@ -7113,16 +7369,16 @@
    "Water - 600 ml (as needed)"
   ],
   "ingredients_bn": [
-   "গরুর মাংস - 500 g",
-   "চিনা বাদাম - 150 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "মিষ্টি আলু - 300 g",
-   "বাঁধাকপি - 300 g",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
+   "গরুর মাংস - 500 গ্রাম",
+   "চিনা বাদাম - 150 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "মিষ্টি আলু - 300 গ্রাম",
+   "বাঁধাকপি - 300 গ্রাম",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 600 ml (প্রয়োজনমতো)"
+   "পানি - 600 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the beef into even cubes about 4 cm across, trimming away tough sinew. Rinse briefly in cold water, pat dry, and rub with salt.",
@@ -7189,7 +7445,11 @@
   ],
   "optional": [],
   "description": "Peanut stew with beef and vegetables, served over rice.",
-  "description_bn": "বাদামের ঝোলে গরুর মাংস ও সবজি, ভাতের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "বাদামের ঝোলে গরুর মাংস ও সবজি, ভাতের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "thiakry-gambia",
@@ -7215,14 +7475,14 @@
    "Water - 300 ml (as needed)"
   ],
   "ingredients_bn": [
-   "কুসকুস - 300 g",
-   "দুধ - 300 ml",
-   "দই - 200 g",
-   "ব্রাউন সুগার - 50 g",
-   "জায়ফল - 1/2 teaspoon (2 g)",
-   "কনডেন্সড মিল্ক - 50 g",
-   "মিলেট (চিনা) - 300 g",
-   "পানি - 300 ml (প্রয়োজনমতো)"
+   "কুসকুস - 300 গ্রাম",
+   "দুধ - 300 মিলি",
+   "দই - 200 গ্রাম",
+   "ব্রাউন সুগার - 50 গ্রাম",
+   "জায়ফল - 1/2 চা চামচ (2 গ্রাম)",
+   "কনডেন্সড মিল্ক - 50 গ্রাম",
+   "মিলেট (চিনা) - 300 গ্রাম",
+   "পানি - 300 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the millet and drain. Bring 300 ml of water to a boil in a large pot, add the millet, lower the heat, cover, and cook for 20 minutes until soft and the water has dried up. Let it cool.",
@@ -7289,7 +7549,11 @@
   ],
   "optional": [],
   "description": "Sweet couscous pudding with milk and spices, served cold as dessert.",
-  "description_bn": "দুধ ও মসলায় মিষ্টি কুসকুসের পুডিং, ঠান্ডা করে মিষ্টি হিসেবে খাওয়া হয়।"
+  "description_bn": "দুধ ও মসলায় মিষ্টি কুসকুসের পুডিং, ঠান্ডা করে মিষ্টি হিসেবে খাওয়া হয়।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ebbeh-gambia",
@@ -7317,16 +7581,16 @@
    "Water - 300 ml (as needed)"
   ],
   "ingredients_bn": [
-   "অয়েস্টার - 400 g",
-   "টমেটো - 200 g",
-   "পেঁয়াজ - 200 g",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
-   "রসুন - 2 teaspoons (10 g)",
-   "কাসাভা - 400 g",
-   "লেবু - 1 lemon (50 g)",
+   "অয়েস্টার - 400 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "কাসাভা - 400 গ্রাম",
+   "লেবু - 1 লেবু (50 গ্রাম)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 300 ml (প্রয়োজনমতো)"
+   "পানি - 300 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash the oysters well in cold water, picking out any pieces of shell and sand. The oysters must be fresh; do not use them if they smell bad.",
@@ -7393,7 +7657,11 @@
   ],
   "optional": [],
   "description": "Stew built on small mangrove oysters from the River Gambia, intensely flavoured.",
-  "description_bn": "গাম্বিয়া নদীর ছোট ম্যানগ্রোভ ঝিনুকের ঝোল, গভীর স্বাদের।"
+  "description_bn": "গাম্বিয়া নদীর ছোট ম্যানগ্রোভ ঝিনুকের ঝোল, গভীর স্বাদের।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nyambeh-nyebbeh-gambia",
@@ -7421,16 +7689,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "কাসাভা - 600 g",
-   "কাউপি শিম - 300 g",
-   "পেঁয়াজ - 200 g",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
-   "টমেটো - 200 g",
-   "স্ন্যাপার মাছ - 500 g",
+   "কাসাভা - 600 গ্রাম",
+   "কাউপি শিম - 300 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
+   "টমেটো - 200 গ্রাম",
+   "স্ন্যাপার মাছ - 500 গ্রাম",
    "পাম তেল - ৩ টেবিল চামচ",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the cowpeas and soak them in cold water for 2 hours, then discard the water. Peel the cassava, cut it into large chunks, and rinse well; cassava must always be peeled fully and cooked through, never eaten raw.",
@@ -7497,7 +7765,11 @@
   ],
   "optional": [],
   "description": "Cassava and bean dish served with fried snapper, a Mandinka favourite.",
-  "description_bn": "কাসাভা ও ডালের খাবার, ভাজা স্ন্যাপার মাছের সঙ্গে পরিবেশন করা হয় — মান্দিংকা প্রিয়।"
+  "description_bn": "কাসাভা ও ডালের খাবার, ভাজা স্ন্যাপার মাছের সঙ্গে পরিবেশন করা হয় — মান্দিংকা প্রিয়।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mbahal-gambia",
@@ -7526,17 +7798,17 @@
    "Water - 800 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ধোঁয়ায় শুকানো মাছ - 400 g",
-   "চিনা বাদাম - 100 g",
-   "কাউপি শিম - 300 g",
-   "পেঁয়াজ - 200 g",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
-   "টমেটো - 200 g",
-   "লম্বা দানার সাদা চাল - 300 g",
-   "ইরু (লোকাস্ট বীজ) - 1 teaspoon (5 g)",
+   "ধোঁয়ায় শুকানো মাছ - 400 গ্রাম",
+   "চিনা বাদাম - 100 গ্রাম",
+   "কাউপি শিম - 300 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
+   "টমেটো - 200 গ্রাম",
+   "লম্বা দানার সাদা চাল - 300 গ্রাম",
+   "ইরু (লোকাস্ট বীজ) - 1 চা চামচ (5 গ্রাম)",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 800 ml (প্রয়োজনমতো)"
+   "পানি - 800 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse the cowpeas and soak them in cold water for 2 hours, then discard the water. Throwing away the soaking water makes the beans easier to digest.",
@@ -7604,7 +7876,11 @@
   ],
   "optional": [],
   "description": "Smoked and salted fish cooked with groundnuts and black-eyed beans over rice.",
-  "description_bn": "ধোঁয়াটে ও লবণাক্ত মাছ বাদাম ও বরবটির সঙ্গে রান্না করে ভাতের উপর পরিবেশন করা হয়।"
+  "description_bn": "ধোঁয়াটে ও লবণাক্ত মাছ বাদাম ও বরবটির সঙ্গে রান্না করে ভাতের উপর পরিবেশন করা হয়।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "caldo-gambia",
@@ -7632,16 +7908,16 @@
    "Water - 300 ml (as needed)"
   ],
   "ingredients_bn": [
-   "তেলাপিয়া মাছ - 500 g",
-   "লেবু - 2 lemons (100 g)",
-   "পেঁয়াজ - 300 g",
-   "রসুন - 2 teaspoons (10 g)",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
-   "টমেটো - 200 g",
-   "লম্বা দানার সাদা চাল - 300 g",
+   "তেলাপিয়া মাছ - 500 গ্রাম",
+   "লেবু - 2 লেবু (100 গ্রাম)",
+   "পেঁয়াজ - 300 গ্রাম",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
+   "টমেটো - 200 গ্রাম",
+   "লম্বা দানার সাদা চাল - 300 গ্রাম",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 300 ml (প্রয়োজনমতো)"
+   "পানি - 300 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash the tilapia well and pat dry, cleaning out the belly and removing the dark parts inside. Score the fish with 2 to 3 light cuts so the seasoning can get inside.",
@@ -7708,7 +7984,11 @@
   ],
   "optional": [],
   "description": "Lemon-flavoured steamed whole fish, a Serer variation of yassa.",
-  "description_bn": "লেবুর স্বাদে ভাপে রান্না করা গোটা মাছ, ইয়াসার সেরের ধাঁচের রূপ।"
+  "description_bn": "লেবুর স্বাদে ভাপে রান্না করা গোটা মাছ, ইয়াসার সেরের ধাঁচের রূপ।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "plasas-gambia",
@@ -7736,16 +8016,16 @@
    "Water - 300 ml (as needed)"
   ],
   "ingredients_bn": [
-   "কাসাভার পাতা - 400 g",
+   "কাসাভার পাতা - 400 গ্রাম",
    "পাম তেল - ৩ টেবিল চামচ",
-   "ধোঁয়ায় শুকানো মাছ - 250 g",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 200 g",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
-   "চিনা বাদাম - 100 g",
+   "ধোঁয়ায় শুকানো মাছ - 250 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 200 গ্রাম",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
+   "চিনা বাদাম - 100 গ্রাম",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 300 ml (প্রয়োজনমতো)"
+   "পানি - 300 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash the cassava leaves well, discard the tough stems, and keep only the soft leaves. Cassava leaves must never be eaten raw; they need to be cooked through properly.",
@@ -7812,7 +8092,11 @@
   ],
   "optional": [],
   "description": "Leafy green stew of cassava or other leaves cooked low and slow with dried fish and palm oil.",
-  "description_bn": "কাসাভা বা অন্যান্য শাকের ঝোল, শুকনো মাছ ও পাম তেলে ধীরে রান্না করা হয়।"
+  "description_bn": "কাসাভা বা অন্যান্য শাকের ঝোল, শুকনো মাছ ও পাম তেলে ধীরে রান্না করা হয়।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yassa-gambia",
@@ -7840,16 +8124,16 @@
    "Water - 300 ml (as needed)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g",
-   "পেঁয়াজ - 400 g",
-   "লেবু - 2 lemons (100 g)",
-   "সরষে সস - 2 teaspoons (10 g)",
-   "রসুন - 2 teaspoons (10 g)",
-   "কাঁচা মরিচ - 4-5 chillies (10 g)",
-   "লম্বা দানার সাদা চাল - 300 g",
+   "মুরগি - 500 গ্রাম",
+   "পেঁয়াজ - 400 গ্রাম",
+   "লেবু - 2 লেবু (100 গ্রাম)",
+   "সরষে সস - 2 চা চামচ (10 গ্রাম)",
+   "রসুন - 2 চা চামচ (10 গ্রাম)",
+   "কাঁচা মরিচ - 4-5 মরিচ (10 গ্রাম)",
+   "লম্বা দানার সাদা চাল - 300 গ্রাম",
    "রান্নার তেল - ৩ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 300 ml (প্রয়োজনমতো)"
+   "পানি - 300 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut the chicken into even pieces, rinse and pat dry. Wash your hands well after touching raw chicken.",
@@ -7916,7 +8200,11 @@
   ],
   "optional": [],
   "description": "Chicken marinated in lemon and mustard, simmered with soft onions and served over rice.",
-  "description_bn": "লেবু ও সরিষায় মাখানো মুরগি, নরম পেঁয়াজের সঙ্গে রান্না করে ভাতের উপর পরিবেশন করা হয়।"
+  "description_bn": "লেবু ও সরিষায় মাখানো মুরগি, নরম পেঁয়াজের সঙ্গে রান্না করে ভাতের উপর পরিবেশন করা হয়।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "super-kanja",
@@ -8022,7 +8310,11 @@
    "dhonepata"
   ],
   "description": "Okra stew with chicken and lemon, served with rice.",
-  "description_bn": "মুরগি ও লেবু দিয়ে ঢেঁড়সের তরকারি, ভাতের সাথে খাওয়া হয়।"
+  "description_bn": "মুরগি ও লেবু দিয়ে ঢেঁড়সের তরকারি, ভাতের সাথে খাওয়া হয়।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "domoda",
@@ -8134,7 +8426,11 @@
    "okra"
   ],
   "description": "The Gambia's national dish — groundnut stew with chicken and sweet potato.",
-  "description_bn": "গাম্বিয়ার জাতীয় খাবার — চিনাবাদামের স্টু মুরগি ও মিষ্টি আলু দিয়ে।"
+  "description_bn": "গাম্বিয়ার জাতীয় খাবার — চিনাবাদামের স্টু মুরগি ও মিষ্টি আলু দিয়ে।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "benachin",
@@ -8248,7 +8544,11 @@
    "cabbage"
   ],
   "description": "The Gambia's one-pot tomato rice with chicken — the Gambian jollof.",
-  "description_bn": "গাম্বিয়ার এক হাঁড়ির টমেটো ভাত মুরগি দিয়ে — গাম্বিয়ার জোলফ।"
+  "description_bn": "গাম্বিয়ার এক হাঁড়ির টমেটো ভাত মুরগি দিয়ে — গাম্বিয়ার জোলফ।",
+  "cuisines": [
+   "Gambia"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "domoda-vegetables-gambia",
@@ -8286,17 +8586,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Peanuts (China Badam), Tomato, Onion, Cabbage and Carrot — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato, Onion, Cabbage and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Peanuts (China Badam), Tomato, Cabbage and Carrot and stir to mix everything together.",
+   "Add Peanuts, Tomato, Cabbage and Carrot and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিনা বাদাম, টমেটো, পেঁয়াজ, বাঁধাকপি ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো, পেঁয়াজ, বাঁধাকপি ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "চিনা বাদাম, টমেটো, বাঁধাকপি ও গাজর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -8308,7 +8608,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 342.3,
    "protein": 14.2,
@@ -8351,7 +8651,10 @@
   "description": "Domoda Vegetables — Gambian groundnut stew with cabbage, carrot and tomato.",
   "description_bn": "দোমোদা ভেজিটেবলস — বাঁধাকপি, গাজর ও টমেটো দিয়ে রান্না গাম্বিয়ার বাদামের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "maafe-ika-gambia",
@@ -8389,17 +8692,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Tilapia Fish, Peanuts (China Badam), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tilapia Fish, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Tilapia Fish, Peanuts (China Badam) and Tomato and stir to mix everything together.",
+   "Add Tilapia Fish, Peanuts and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "তেলাপিয়া মাছ, চিনা বাদাম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "তেলাপিয়া মাছ, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "তেলাপিয়া মাছ, চিনা বাদাম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -8411,7 +8714,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 654.4,
    "protein": 63.3,
@@ -8454,7 +8757,10 @@
   "description": "Maafe Ika — Gambian fish in a groundnut sauce with tomato and palm oil.",
   "description_bn": "মাফে ইকা — টমেটো ও পাম তেল দিয়ে বাদামের ঝোলে রান্না গাম্বিয়ার মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "maafe-yapp-gambia",
@@ -8492,17 +8798,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Peanuts (China Badam), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Beef, Peanuts (China Badam) and Tomato and stir to mix everything together.",
+   "Add Beef, Peanuts and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, চিনা বাদাম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর মাংস, চিনা বাদাম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -8514,7 +8820,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 896.4,
    "protein": 63.3,
@@ -8557,7 +8863,10 @@
   "description": "Maafe Yapp — Gambian beef in a groundnut sauce with tomato and palm oil.",
   "description_bn": "মাফে ইয়াপ — টমেটো ও পাম তেল দিয়ে বাদামের ঝোলে রান্না গাম্বিয়ার গরুর মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "yassa-shrimp-gambia",
@@ -8595,17 +8904,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Prawn, Onion, Lemon and Mustard (Prepared) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Prawn, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Canola Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and Green Chilli and stir until fragrant.",
-   "Add Prawn, Lemon and Mustard (Prepared) and stir to mix everything together.",
+   "Add Prawn, Lemon and Mustard and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves and Capsicum near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিংড়ি, পেঁয়াজ, লেবু ও সরষে সস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ক্যানোলা তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "চিংড়ি, লেবু ও সরষে সস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -8617,7 +8926,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 383.5,
    "protein": 40.0,
@@ -8660,7 +8969,10 @@
   "description": "Yassa Shrimp — Gambian prawns in a lemon, onion and mustard sauce.",
   "description_bn": "ইয়াসা শ্রিম্প — লেবু, পেঁয়াজ ও সরিষার ঝোলে রান্না গাম্বিয়ার চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "thiebou-vegetables-gambia",
@@ -8720,7 +9032,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 902.2,
    "protein": 20.7,
@@ -8763,7 +9075,10 @@
   "description": "Thiebou Vegetables — Gambian vegetable rice with tomato, cabbage and carrot.",
   "description_bn": "থিয়েবু ভেজিটেবলস — টমেটো, বাঁধাকপি ও গাজর দিয়ে রান্না গাম্বিয়ার সবজির ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "mbahal-shrimp-gambia",
@@ -8823,7 +9138,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1002.2,
    "protein": 55.2,
@@ -8866,7 +9181,10 @@
   "description": "Mbahal Shrimp — Gambian prawn rice with tomato, onion and lemon.",
   "description_bn": "মবাহাল শ্রিম্প — টমেটো, পেঁয়াজ ও লেবু দিয়ে রান্না গাম্বিয়ার চিংড়ির ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "ebbeh-crab-gambia",
@@ -8926,7 +9244,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 537.7,
    "protein": 43.3,
@@ -8969,7 +9287,10 @@
   "description": "Ebbeh Crab — Gambian crab soup with tomato, cassava and lemon.",
   "description_bn": "এব্বেহ ক্র্যাব — টমেটো, কাসাভা ও লেবু দিয়ে রান্না গাম্বিয়ার কাঁকড়ার স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "plasas-shrimp-gambia",
@@ -9029,7 +9350,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 411.8,
    "protein": 45.6,
@@ -9072,7 +9393,10 @@
   "description": "Plasas Shrimp — Gambian cassava-leaf stew with prawns and palm oil.",
   "description_bn": "প্লাসাস শ্রিম্প — চিংড়ি ও পাম তেল দিয়ে রান্না গাম্বিয়ার কাসাভা পাতার ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "kanja-shrimp-gambia",
@@ -9132,7 +9456,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 424.3,
    "protein": 42.5,
@@ -9161,7 +9485,7 @@
   "nutrition_full_estimated": true,
   "core": [
    "chingri",
-   "dherosh",
+   "okra",
    "tomato",
    "piyaj",
    "palm-oil",
@@ -9175,7 +9499,10 @@
   "description": "Kanja Shrimp — Gambian okra stew with prawns and palm oil.",
   "description_bn": "কাঞ্জা শ্রিম্প — চিংড়ি ও পাম তেল দিয়ে রান্না গাম্বিয়ার ঢেঁড়সের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "super-kanja-vegetables-gambia",
@@ -9235,7 +9562,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 312.8,
    "protein": 12.5,
@@ -9263,7 +9590,7 @@
   "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
-   "dherosh",
+   "okra",
    "tomato",
    "piyaj",
    "roshun",
@@ -9278,7 +9605,10 @@
   "description": "Super Kanja Vegetables — Gambian okra and cassava-leaf stew with palm oil.",
   "description_bn": "সুপার কাঞ্জা ভেজিটেবলস — ঢেঁড়স ও কাসাভা পাতা দিয়ে রান্না গাম্বিয়ার সবজির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "domoda-crevettes-gambia",
@@ -9316,17 +9646,17 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Peanuts (China Badam), Shrimp (Prawns), Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Peanuts (China Badam), Shrimp (Prawns), Tomato and Capsicum and stir to mix everything together.",
+   "Add Peanuts, Shrimp, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lime, Coriander Leaves and Green Chilli near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিনা বাদাম, চিংড়ি, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "চিনা বাদাম, চিংড়ি, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9338,7 +9668,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 421.8,
    "protein": 42.6,
@@ -9381,7 +9711,10 @@
   "description": "Shrimp in a rich groundnut stew with tomato and pepper.",
   "description_bn": "টমেটো ও মরিচের সঙ্গে ঘন বাদামের ঝোলে চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "thiebou-shrimp-gambia",
@@ -9419,10 +9752,10 @@
    "গাজর"
   ],
   "steps_en": [
-   "Wash and prepare Long-Grain White Rice, Shrimp (Prawns), Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Long-Grain White Rice, Shrimp, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Long-Grain White Rice, Shrimp (Prawns), Tomato and Capsicum and stir to mix everything together.",
+   "Add Long-Grain White Rice, Shrimp, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves, Lime and Carrot near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -9441,7 +9774,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1018.7,
    "protein": 49.8,
@@ -9484,7 +9817,10 @@
   "description": "One-pot rice cooked with shrimp, tomato and peppers.",
   "description_bn": "চিংড়ি, টমেটো ও মরিচের সঙ্গে এক পাত্রে রান্না করা ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "ebbeh-shrimp-gambia",
@@ -9522,10 +9858,10 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Cassava, Shrimp (Prawns), Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cassava, Shrimp, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Cassava, Shrimp (Prawns), Tomato and Capsicum and stir to mix everything together.",
+   "Add Cassava, Shrimp, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lime, Coriander Leaves and Green Chilli near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -9544,7 +9880,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 491.7,
    "protein": 37.0,
@@ -9587,7 +9923,10 @@
   "description": "Cassava leaf stew with shrimp, tomato and pepper.",
   "description_bn": "চিংড়ি, টমেটো ও মরিচের সঙ্গে কাসাভা পাতার ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "super-kanja-shrimp-gambia",
@@ -9625,10 +9964,10 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Okra, Shrimp (Prawns), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Okra, Shrimp, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Okra, Shrimp (Prawns) and Tomato and stir to mix everything together.",
+   "Add Okra, Shrimp and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lime, Coriander Leaves and Green Chilli near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -9647,7 +9986,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 387.3,
    "protein": 35.5,
@@ -9690,7 +10029,10 @@
   "description": "Okra stew with shrimp, tomato and palm oil.",
   "description_bn": "চিংড়ি, টমেটো ও পাম তেলে ঢেঁড়সের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "caldo-shrimp-gambia",
@@ -9728,10 +10070,10 @@
    "ভিনেগার"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Tomato, Onion, Capsicum and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Tomato, Onion, Capsicum and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Shrimp (Prawns), Tomato, Capsicum and Lime and stir to mix everything together.",
+   "Add Shrimp, Tomato, Capsicum and Lime and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves, Green Chilli and Vinegar near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
@@ -9750,7 +10092,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 253.5,
    "protein": 34.9,
@@ -9793,7 +10135,10 @@
   "description": "Shrimp soup with tomato, onion, pepper and lime.",
   "description_bn": "টমেটো, পেঁয়াজ, মরিচ ও লেবুর সঙ্গে চিংড়ির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "chere-shrimp-gambia",
@@ -9831,17 +10176,17 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Millet (Proso Millet), Shrimp (Prawns), Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Millet (Proso Millet), Shrimp (Prawns), Tomato and Capsicum and stir to mix everything together.",
+   "Add Millet, Shrimp, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves, Lime and Green Chilli near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মিলেট (চিনা), চিংড়ি, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মিলেট (চিনা), চিংড়ি, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9853,7 +10198,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 818.7,
    "protein": 51.4,
@@ -9896,7 +10241,10 @@
   "description": "Steamed millet couscous with shrimp, tomato and pepper.",
   "description_bn": "চিংড়ি, টমেটো ও মরিচের সঙ্গে ভাপে রান্না করা মিলেট কুসকুস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "mbahal-crab-gambia",
@@ -9956,7 +10304,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1065.2,
    "protein": 55.9,
@@ -9999,7 +10347,10 @@
   "description": "Steamed rice with crab stew, tomato and peppers.",
   "description_bn": "কাঁকড়ার ঝোল, টমেটো ও মরিচের সঙ্গে ভাপে রান্না করা ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "domoda-crab-gambia",
@@ -10037,17 +10388,17 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Peanuts (China Badam), Crab, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Crab, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Peanuts (China Badam), Crab, Tomato and Capsicum and stir to mix everything together.",
+   "Add Peanuts, Crab, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lime, Coriander Leaves and Green Chilli near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিনা বাদাম, কাঁকড়া, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাঁকড়া, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "চিনা বাদাম, কাঁকড়া, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10059,7 +10410,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 468.3,
    "protein": 48.7,
@@ -10102,7 +10453,10 @@
   "description": "Crab in a rich groundnut stew with tomato and pepper.",
   "description_bn": "টমেটো ও মরিচের সঙ্গে ঘন বাদামের ঝোলে কাঁকড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "yassa-crab-gambia",
@@ -10145,7 +10499,7 @@
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Crab, Lime, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Coriander Leaves, Mustard (Prepared) and Green Chilli near the end so they stay fresh.",
+   "Stir in Coriander Leaves, Mustard and Green Chilli near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
@@ -10162,7 +10516,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 304.8,
    "protein": 41.3,
@@ -10205,7 +10559,10 @@
   "description": "Crab braised with onion, lime and tomato, yassa style.",
   "description_bn": "পেঁয়াজ, লেবু ও টমেটোর সঙ্গে ইয়াসা ধাঁচে রান্না করা কাঁকড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "thiebou-crab-gambia",
@@ -10265,7 +10622,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1065.2,
    "protein": 55.9,
@@ -10308,7 +10665,10 @@
   "description": "One-pot rice cooked with crab, tomato and peppers.",
   "description_bn": "কাঁকড়া, টমেটো ও মরিচের সঙ্গে এক পাত্রে রান্না করা ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "maafe-shrimp-gambia",
@@ -10342,17 +10702,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Peanuts (China Badam), Prawn, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Prawn, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Peanuts (China Badam), Prawn, Tomato and Capsicum and stir to mix everything together.",
+   "Add Peanuts, Prawn, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিনা বাদাম, চিংড়ি, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "চিনা বাদাম, চিংড়ি, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10364,7 +10724,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 423.8,
    "protein": 47.9,
@@ -10405,7 +10765,10 @@
   "description": "Shrimp in groundnut stew with tomato and peppers.",
   "description_bn": "টমেটো ও মরিচ দিয়ে বাদামের তরকারিতে চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "mbahal-vegetables-gambia",
@@ -10439,10 +10802,10 @@
    "ঢেঁড়স"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Cabbage, Carrot, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Cabbage, Carrot, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Basmati Rice (General), Cabbage, Carrot and Tomato and stir to mix everything together.",
+   "Add Basmati Rice, Cabbage, Carrot and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Okra near the end so it stays fresh.",
    "Give it one last gentle stir.",
@@ -10461,7 +10824,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 904.4,
    "protein": 21.4,
@@ -10502,7 +10865,10 @@
   "description": "Rice with stewed mixed vegetables.",
   "description_bn": "রান্না করা মিশ্র সবজি দিয়ে ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "ebbeh-vegetables-gambia",
@@ -10558,7 +10924,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 504.9,
    "protein": 10.4,
@@ -10599,7 +10965,10 @@
   "description": "Cassava and sweet potato stew with tomato.",
   "description_bn": "টমেটো দিয়ে কাসাভা ও মিষ্টি আলুর তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "caldo-vegetables-gambia",
@@ -10655,7 +11024,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 299.9,
    "protein": 10.4,
@@ -10696,7 +11065,10 @@
   "description": "Steamed mixed vegetables with tomato and onion.",
   "description_bn": "টমেটো ও পেঁয়াজ দিয়ে ভাপে রান্না করা মিশ্র সবজি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "plasas-vegetables-gambia",
@@ -10752,7 +11124,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 305.5,
    "protein": 11.9,
@@ -10793,7 +11165,10 @@
   "description": "Cassava leaf stew with tomato and palm oil.",
   "description_bn": "টমেটো ও তালের তেল দিয়ে কাসাভা পাতার তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "kanja-vegetables-gambia",
@@ -10849,7 +11224,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 417.0,
    "protein": 41.9,
@@ -10890,7 +11265,10 @@
   "description": "Okra stew with tomato, onion and palm oil.",
   "description_bn": "টমেটো, পেঁয়াজ ও তালের তেল দিয়ে ঢেঁড়সের তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "super-kanja-crab-gambia",
@@ -10946,7 +11324,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 442.5,
    "protein": 42.1,
@@ -10987,7 +11365,10 @@
   "description": "Okra stew with crab, tomato and palm oil.",
   "description_bn": "টমেটো ও তালের তেল দিয়ে কাঁকড়া ও ঢেঁড়সের তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "chere-vegetables-gambia",
@@ -11021,7 +11402,7 @@
    "ঢেঁড়স"
   ],
   "steps_en": [
-   "Wash and prepare Corn Flour, Cabbage, Carrot, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cabbage, Carrot, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Corn Flour, Cabbage, Carrot and Tomato and stir to mix everything together.",
@@ -11031,7 +11412,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কর্ন ফ্লাওয়ার, বাঁধাকপি, গাজর, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বাঁধাকপি, গাজর, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "কর্ন ফ্লাওয়ার, বাঁধাকপি, গাজর ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11043,7 +11424,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 545.4,
    "protein": 14.3,
@@ -11084,7 +11465,10 @@
   "description": "Steamed millet couscous with mixed vegetables.",
   "description_bn": "মিশ্র সবজি দিয়ে ভাপে রান্না করা বাজরার কুসকুস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "yassa-vegetables-gambia",
@@ -11140,7 +11524,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 186.0,
    "protein": 7.0,
@@ -11181,7 +11565,10 @@
   "description": "Onion and vegetable yassa with lemon.",
   "description_bn": "লেবু দিয়ে পেঁয়াজ ও সবজির ইয়াসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "ndambe-shrimp-gambia",
@@ -11215,10 +11602,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Black Beans (Cooked), Prawn, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Black Beans, Prawn, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Black Beans (Cooked), Prawn, Tomato and Capsicum and stir to mix everything together.",
+   "Add Black Beans, Prawn, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves near the end so it stays fresh.",
    "Give it one last gentle stir.",
@@ -11237,7 +11624,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 517.7,
    "protein": 58.0,
@@ -11278,7 +11665,10 @@
   "description": "Bean stew with shrimp, tomato and peppers.",
   "description_bn": "টমেটো ও মরিচ দিয়ে চিংড়ি ও মটরশুঁটির তরকারি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "gambian-groundnut-porridge",
@@ -11312,9 +11702,9 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Get Peanuts (China Badam), Millet (Proso Millet), Sugar and Water ready before you start.",
+   "Get Peanuts, Millet, Sugar and Water ready before you start.",
    "Heat Milk in a large pot over medium heat.",
-   "Add Peanuts (China Badam), Millet (Proso Millet), Sugar, Water and Milk and stir to mix everything together.",
+   "Add Peanuts, Millet, Sugar, Water and Milk and stir to mix everything together.",
    "Simmer gently, stirring now and then, until thick and creamy.",
    "Stir in Dried Ginger Powder and Vanilla Bean near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -11332,7 +11722,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 857.9,
    "protein": 27.6,
@@ -11373,7 +11763,10 @@
   "description": "Thick groundnut porridge with millet, milk and sugar.",
   "description_bn": "চিনাবাদাম, বাজরা, দুধ ও চিনি দিয়ে তৈরি ঘন পোরিজ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "gambian-corn-porridge",
@@ -11427,7 +11820,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 590.4,
    "protein": 11.6,
@@ -11468,7 +11861,10 @@
   "description": "Soft cornmeal porridge with milk, sugar and butter.",
   "description_bn": "ভুট্টার আটা, দুধ, চিনি ও মাখন দিয়ে তৈরি নরম পোরিজ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "gambian-coconut-rice",
@@ -11526,7 +11922,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1444.5,
    "protein": 30.3,
@@ -11568,7 +11964,10 @@
   "description": "Fragrant rice cooked in coconut milk with onion and tomato.",
   "description_bn": "নারকেলের দুধ, পেঁয়াজ ও টমেটো দিয়ে রান্না করা সুগন্ধি ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "gambian-chicken-pepper-soup",
@@ -11628,7 +12027,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 436.7,
    "protein": 66.1,
@@ -11671,7 +12070,10 @@
   "description": "Spicy chicken soup with tomato, onion, garlic and hot chilli.",
   "description_bn": "মুরগি, টমেটো, পেঁয়াজ ও ঝাল মরিচ দিয়ে তৈরি ঝাল স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "gambian-fried-plantain",
@@ -11727,7 +12129,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 397.1,
    "protein": 4.9,
@@ -11768,7 +12170,10 @@
   "description": "Sweet plantain fried in palm oil with onion and chilli.",
   "description_bn": "পাম তেল, পেঁয়াজ ও মরিচ দিয়ে ভাজা মিষ্টি কলা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "gambian-lemon-juice",
@@ -11802,16 +12207,16 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Wash and prepare Lemon, Sugar and Water.",
-   "Put Lemon, Sugar and Water in a blender or jug and blend until smooth.",
+   "Wash and prepare Lemon.",
+   "Put Lemon, Sugar, Water, Dried Ginger Powder and Mint in a blender or jug and blend until smooth.",
    "Stir in Dried Ginger Powder and Mint.",
    "Add Lime and Vanilla Bean and mix once more.",
    "Stir in Lemon just before serving.",
    "Serve chilled."
   ],
   "steps_bn": [
-   "লেবু, চিনি ও পানি ধুয়ে প্রস্তুত করুন।",
-   "ব্লেন্ডার বা জগে লেবু, চিনি ও পানি দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
+   "লেবু ধুয়ে প্রস্তুত করুন।",
+   "ব্লেন্ডার বা জগে লেবু, চিনি, পানি, শুকনো আদা গুঁড়া ও পুদিনা দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
    "শুকনো আদা গুঁড়া ও পুদিনা মিশিয়ে নিন।",
    "কাগজি লেবু ও ভ্যানিলা বিন যোগ করে আরও একবার মিশিয়ে নিন।",
    "পরিবেশনের ঠিক আগে লেবু মিশিয়ে নিন।",
@@ -11820,7 +12225,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 96.3,
    "protein": 1.5,
@@ -11861,7 +12266,10 @@
   "description": "Chilled lemon drink with sugar, ginger and mint.",
   "description_bn": "লেবু, চিনি, আদা ও পুদিনা দিয়ে তৈরি ঠান্ডা পানীয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "gambian-papaya-juice",
@@ -11895,16 +12303,16 @@
    "পুদিনা"
   ],
   "steps_en": [
-   "Wash and prepare Papaya, Sugar, Water and Lemon.",
-   "Put Papaya, Sugar, Water and Lemon in a blender or jug and blend until smooth.",
+   "Wash and prepare Papaya and Lemon.",
+   "Put Papaya, Sugar, Water, Lemon and Dried Ginger Powder in a blender or jug and blend until smooth.",
    "Stir in Dried Ginger Powder.",
    "Add Lime and Mint and mix once more.",
    "Stir in Lemon just before serving.",
    "Serve chilled."
   ],
   "steps_bn": [
-   "পেঁপে, চিনি, পানি ও লেবু ধুয়ে প্রস্তুত করুন।",
-   "ব্লেন্ডার বা জগে পেঁপে, চিনি, পানি ও লেবু দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
+   "পেঁপে ও লেবু ধুয়ে প্রস্তুত করুন।",
+   "ব্লেন্ডার বা জগে পেঁপে, চিনি, পানি, লেবু ও শুকনো আদা গুঁড়া দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
    "শুকনো আদা গুঁড়া মিশিয়ে নিন।",
    "কাগজি লেবু ও পুদিনা যোগ করে আরও একবার মিশিয়ে নিন।",
    "পরিবেশনের ঠিক আগে লেবু মিশিয়ে নিন।",
@@ -11913,7 +12321,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 146.4,
    "protein": 2.2,
@@ -11954,7 +12362,10 @@
   "description": "Chilled papaya drink with sugar, lemon and ginger.",
   "description_bn": "পেঁপে, চিনি, লেবু ও আদা দিয়ে তৈরি ঠান্ডা পানীয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "gambian-pumpkin-stew",
@@ -11990,17 +12401,17 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Pumpkin, Tomato, Onion and Peanuts (China Badam) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Pumpkin, Tomato and Peanuts (China Badam) and stir to mix everything together.",
+   "Add Pumpkin, Tomato and Peanuts and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and the stew has thickened a little.",
    "Stir in Okra and Garlic near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কুমড়া, টমেটো, পেঁয়াজ ও চিনা বাদাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুমড়া, টমেটো ও চিনা বাদাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12012,7 +12423,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 438.6,
    "protein": 13.5,
@@ -12054,7 +12465,10 @@
   "description": "Pumpkin stew with tomato, groundnut and hot chilli.",
   "description_bn": "মিষ্টি কুমড়া, টমেটো, বাদাম ও মরিচ দিয়ে তৈরি স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "gambian-grilled-oysters",
@@ -12108,7 +12522,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 187.1,
    "protein": 13.8,
@@ -12149,7 +12563,10 @@
   "description": "Fresh oysters grilled with lemon, pepper and onion.",
   "description_bn": "লেবু, মরিচ ও পেঁয়াজ দিয়ে গ্রিল করা তাজা ঝিনুক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "gambian-smoked-fish-stew",
@@ -12207,7 +12624,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 374.0,
    "protein": 23.6,
@@ -12249,7 +12666,10 @@
   "description": "Smoked fish stew with tomato, okra and hot chilli.",
   "description_bn": "ধোঁয়া দেওয়া মাছ, টমেটো, ঢেঁড়স ও মরিচ দিয়ে তৈরি স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "domoda-mouton-gambia",
@@ -12285,17 +12705,17 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Mutton (Adult Sheep), Peanuts (China Badam), Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mutton, Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Mutton (Adult Sheep), Peanuts (China Badam), Tomato and Capsicum and stir to mix everything together.",
+   "Add Mutton, Peanuts, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বয়স্ক ভেড়ার মাংস, চিনা বাদাম, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বয়স্ক ভেড়ার মাংস, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "বয়স্ক ভেড়ার মাংস, চিনা বাদাম, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12307,7 +12727,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 658.0,
    "protein": 37.8,
@@ -12349,7 +12769,10 @@
   "description": "Mutton in rich groundnut domoda sauce with tomato and pepper.",
   "description_bn": "টমেটো ও মরিচ দিয়ে সমৃদ্ধ বাদামের ডোমোদা সসে রান্না ভেড়ার মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "maafe-mouton-gambia",
@@ -12385,17 +12808,17 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Mutton (Adult Sheep), Peanuts (China Badam), Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mutton, Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Mutton (Adult Sheep), Peanuts (China Badam), Tomato and Capsicum and stir to mix everything together.",
+   "Add Mutton, Peanuts, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বয়স্ক ভেড়ার মাংস, চিনা বাদাম, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বয়স্ক ভেড়ার মাংস, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "বয়স্ক ভেড়ার মাংস, চিনা বাদাম, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12407,7 +12830,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 658.0,
    "protein": 37.8,
@@ -12449,7 +12872,10 @@
   "description": "Mutton in rich groundnut maafe sauce with tomato and pepper.",
   "description_bn": "টমেটো ও মরিচ দিয়ে সমৃদ্ধ বাদামের মাফে সসে রান্না ভেড়ার মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "yassa-mouton-gambia",
@@ -12485,17 +12911,17 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Mutton (Adult Sheep), Spanish Yellow Onion, Lime and Mustard (Prepared) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mutton, Spanish Yellow Onion and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and cook until soft and fragrant, stirring often, then add Green Chilli and Black Pepper and stir until fragrant.",
-   "Add Mutton (Adult Sheep), Lime and Mustard (Prepared) and stir to mix everything together.",
+   "Add Mutton, Lime and Mustard and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Carrot and Parsley near the end so they stay fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বয়স্ক ভেড়ার মাংস, স্প্যানিশ হলুদ পেঁয়াজ, কাগজি লেবু ও সরষে সস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বয়স্ক ভেড়ার মাংস, স্প্যানিশ হলুদ পেঁয়াজ ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বয়স্ক ভেড়ার মাংস, কাগজি লেবু ও সরষে সস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12507,7 +12933,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 481.2,
    "protein": 28.9,
@@ -12549,7 +12975,10 @@
   "description": "Mutton yassa marinated in onion, lime and mustard.",
   "description_bn": "পেঁয়াজ, লেবু ও সরষেতে মাখানো ভেড়ার মাংসের ইয়াসা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "thiebou-mouton-gambia",
@@ -12585,10 +13014,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Long-Grain White Rice, Mutton (Adult Sheep), Tomato, Spanish Yellow Onion and Cabbage — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Long-Grain White Rice, Mutton, Tomato, Spanish Yellow Onion and Cabbage — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Long-Grain White Rice, Mutton (Adult Sheep), Tomato and Cabbage and stir to mix everything together.",
+   "Add Long-Grain White Rice, Mutton, Tomato and Cabbage and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12607,7 +13036,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1225.4,
    "protein": 44.8,
@@ -12649,7 +13078,10 @@
   "description": "One-pot rice with mutton, tomato and cabbage.",
   "description_bn": "ভেড়ার মাংস, টমেটো ও বাঁধাকপি দিয়ে এক পাত্রে রান্না ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "mbahal-mouton-gambia",
@@ -12685,10 +13117,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Long-Grain White Rice, Mutton (Adult Sheep), Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Long-Grain White Rice, Mutton, Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Long-Grain White Rice, Mutton (Adult Sheep), Tomato and Capsicum and stir to mix everything together.",
+   "Add Long-Grain White Rice, Mutton, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12707,7 +13139,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1217.9,
    "protein": 44.2,
@@ -12749,7 +13181,10 @@
   "description": "Rice with mutton, tomato and sweet pepper.",
   "description_bn": "ভেড়ার মাংস, টমেটো ও মিষ্টি মরিচ দিয়ে রান্না ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "ebbeh-mouton-gambia",
@@ -12785,10 +13220,10 @@
    "তেজপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Mutton (Adult Sheep), Cassava, Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mutton, Cassava, Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Mutton (Adult Sheep), Cassava and Tomato and stir to mix everything together.",
+   "Add Mutton, Cassava and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lime and Bay Leaf near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12807,7 +13242,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 713.5,
    "protein": 31.2,
@@ -12849,7 +13284,10 @@
   "description": "Mutton and cassava stew with tomato and chilli.",
   "description_bn": "কাসাভা, টমেটো ও মরিচ দিয়ে তৈরি ভেড়ার মাংসের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "caldo-ika-gambia",
@@ -12907,7 +13345,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 369.1,
    "protein": 55.9,
@@ -12949,7 +13387,10 @@
   "description": "Fish caldo soup with tomato, lime and chilli.",
   "description_bn": "টমেটো, লেবু ও মরিচ দিয়ে তৈরি মাছের কালদো স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "kanja-ika-gambia",
@@ -13007,7 +13448,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 515.5,
    "protein": 57.1,
@@ -13049,7 +13490,10 @@
   "description": "Okra stew with fish, tomato and palm oil.",
   "description_bn": "মাছ, টমেটো ও পাম তেল দিয়ে তৈরি ঢেঁড়সের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "plasas-yapp-gambia",
@@ -13107,7 +13551,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 761.5,
    "protein": 61.2,
@@ -13149,7 +13593,10 @@
   "description": "Cassava leaves pounded with beef in palm oil.",
   "description_bn": "পাম তেলে গরুর মাংসের সঙ্গে বাটা কাসাভা পাতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "chere-digaag-gambia",
@@ -13185,17 +13632,17 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Millet (Proso Millet), Chicken, Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Millet (Proso Millet), Chicken, Tomato and Capsicum and stir to mix everything together.",
+   "Add Millet, Chicken, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মিলেট (চিনা), মুরগি, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, টমেটো, স্প্যানিশ হলুদ পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মিলেট (চিনা), মুরগি, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13207,7 +13654,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1018.9,
    "protein": 83.0,
@@ -13249,7 +13696,10 @@
   "description": "Steamed millet chere with chicken, tomato and pepper.",
   "description_bn": "মুরগি, টমেটো ও মরিচ দিয়ে ভাপে রান্না বাজরার চেরে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "thiebou-oyster-gambia",
@@ -13307,7 +13757,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 987.4,
    "protein": 30.4,
@@ -13349,7 +13799,10 @@
   "description": "Benachin one-pot rice cooked with oysters, tomato, onion and cabbage, a Gambian river and sea dish.",
   "description_bn": "অয়েস্টার, টমেটো, পেঁয়াজ ও বাঁধাকপি দিয়ে এক হাঁড়িতে রান্না করা বেনাচিন ভাত, গাম্বিয়ার নদী ও সমুদ্রের একটি পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "kanja-yapp-gambia",
@@ -13405,7 +13858,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 742.5,
    "protein": 56.7,
@@ -13446,7 +13899,10 @@
   "description": "A thick okra stew with beef, tomato and onion cooked in palm oil, a hearty Gambian kanja.",
   "description_bn": "গরুর মাংস, টমেটো ও পেঁয়াজ দিয়ে পাম তেলে রান্না করা ঘন ঢেঁড়সের ঝোল, গাম্বিয়ার একটি পুষ্টিকর কানজা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "maafe-vegetables-gambia",
@@ -13482,17 +13938,17 @@
    "ঢেঁড়স"
   ],
   "steps_en": [
-   "Wash and prepare Peanuts (China Badam), Sweet Potato, Cabbage, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sweet Potato, Cabbage, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Peanuts (China Badam), Sweet Potato, Cabbage and Tomato and stir to mix everything together.",
+   "Add Peanuts, Sweet Potato, Cabbage and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Carrot and Okra near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিনা বাদাম, মিষ্টি আলু, বাঁধাকপি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মিষ্টি আলু, বাঁধাকপি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "চিনা বাদাম, মিষ্টি আলু, বাঁধাকপি ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13504,7 +13960,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 472.6,
    "protein": 17.1,
@@ -13546,7 +14002,10 @@
   "description": "A peanut butter stew with sweet potato, cabbage and tomato, a meat-free version of Gambian maafe.",
   "description_bn": "মিষ্টি আলু, বাঁধাকপি ও টমেটো দিয়ে চিনাবাদামের মাখনের ঝোল, গাম্বিয়ান মাফের একটি মাংসবিহীন সংস্করণ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "chere-yapp-gambia",
@@ -13582,7 +14041,7 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Couscous, Beef, Tomato, Onion and Cabbage — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Tomato, Onion and Cabbage — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
    "Add Couscous, Beef, Tomato and Cabbage and stir to mix everything together.",
@@ -13592,7 +14051,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কুসকুস, গরুর মাংস, টমেটো, পেঁয়াজ ও বাঁধাকপি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, টমেটো, পেঁয়াজ ও বাঁধাকপি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুসকুস, গরুর মাংস, টমেটো ও বাঁধাকপি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13604,7 +14063,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1219.4,
    "protein": 76.9,
@@ -13646,7 +14105,10 @@
   "description": "Steamed millet couscous served with a beef, tomato and cabbage stew, a classic Gambian chere meal.",
   "description_bn": "গরুর মাংস, টমেটো ও বাঁধাকপির ঝোলের সঙ্গে পরিবেশিত ভাপে রান্না করা মিলেট কুসকুস, গাম্বিয়ার একটি ক্লাসিক চেরে খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "caldo-yapp-gambia",
@@ -13704,7 +14166,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 659.4,
    "protein": 58.5,
@@ -13746,7 +14208,10 @@
   "description": "A light tomato and lime stew with beef, onion and chilli, the Gambian caldo served with rice or bread.",
   "description_bn": "গরুর মাংস, পেঁয়াজ ও কাঁচা মরিচ দিয়ে লেবু ও টমেটোর হালকা ঝোল, গাম্বিয়ান কালদো ভাত বা রুটির সঙ্গে পরিবেশিত হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "ebbeh-ika-gambia",
@@ -13804,7 +14269,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 740.5,
    "protein": 58.8,
@@ -13846,7 +14311,10 @@
   "description": "A cassava stew with tilapia, tomato and onion in palm oil, a Gambian ebbeh from the river.",
   "description_bn": "তিলাপিয়া, টমেটো ও পেঁয়াজ দিয়ে পাম তেলে রান্না করা কাসাভার ঝোল, নদীর পাড়ের গাম্বিয়ান এব্বে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "super-kanja-yapp-gambia",
@@ -13882,10 +14350,10 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Okra, Brinjal, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Okra, Eggplant, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Beef, Okra, Brinjal and Tomato and stir to mix everything together.",
+   "Add Beef, Okra, Eggplant and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Garlic near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -13904,7 +14372,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 780.0,
    "protein": 58.2,
@@ -13946,7 +14414,10 @@
   "description": "A rich okra and eggplant stew with beef and tomato in palm oil, the hearty Gambian super kanja.",
   "description_bn": "গরুর মাংস ও টমেটো দিয়ে পাম তেলে রান্না করা ঢেঁড়স ও বেগুনের সমৃদ্ধ ঝোল, গাম্বিয়ার পুষ্টিকর সুপার কানজা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "fish-pepper-soup-gambian",
@@ -14004,7 +14475,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 385.9,
    "protein": 56.6,
@@ -14046,7 +14517,10 @@
   "description": "A fiery pepper soup with tilapia, tomato, onion, scotch bonnet, garlic and ginger, a Gambian favourite.",
   "description_bn": "তিলাপিয়া, টমেটো, পেঁয়াজ, স্কচ বনেট, রসুন ও আদা দিয়ে তৈরি ঝাল মরিচের ঝোল, গাম্বিয়ার একটি প্রিয় খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "grilled-tilapia-lime-gambia",
@@ -14100,7 +14574,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 511.7,
    "protein": 54.4,
@@ -14141,7 +14615,10 @@
   "description": "Whole tilapia grilled over charcoal with lime, garlic, onion and black pepper, a Gambian riverside dish.",
   "description_bn": "লেবু, রসুন, পেঁয়াজ ও গোলমরিচ দিয়ে কাঠকয়লার আগুনে গ্রিল করা পুরো তিলাপিয়া, গাম্বিয়ার নদীর পাড়ের একটি পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  },
  {
   "id": "fonio-domoda-gambia",
@@ -14177,17 +14654,17 @@
    "ঢেঁড়স"
   ],
   "steps_en": [
-   "Wash and prepare Fonio, Peanuts (China Badam), Chicken, Tomato, Onion and Sweet Potato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Tomato, Onion and Sweet Potato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Fonio, Peanuts (China Badam), Chicken, Tomato and Sweet Potato and stir to mix everything together.",
+   "Add Fonio, Peanuts, Chicken, Tomato and Sweet Potato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Okra near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ফোনিও, চিনা বাদাম, মুরগি, টমেটো, পেঁয়াজ ও মিষ্টি আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, টমেটো, পেঁয়াজ ও মিষ্টি আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ফোনিও, চিনা বাদাম, মুরগি, টমেটো ও মিষ্টি আলু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14199,7 +14676,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1444.1,
    "protein": 90.2,
@@ -14241,6 +14718,9 @@
   "description": "Fonio grain served with domoda peanut stew with chicken, tomato and sweet potato, a Gambian grain meal.",
   "description_bn": "মুরগি, টমেটো ও মিষ্টি আলু দিয়ে দোমোদা চিনাবাদামের ঝোলের সঙ্গে পরিবেশিত ফোনিও শস্য, গাম্বিয়ার একটি শস্যভিত্তিক খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gambia"
+  ]
  }
 ]
