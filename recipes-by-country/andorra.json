@@ -105,7 +105,11 @@
    "icing-sugar"
   ],
   "description": "Braç de Gitano — Catalan rolled sponge cake filled with cream.",
-  "description_bn": "ব্রাস দে হিতানো — ক্রিম ভরা কাতালান রোল কেক।"
+  "description_bn": "ব্রাস দে হিতানো — ক্রিম ভরা কাতালান রোল কেক।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pa-de-pessic",
@@ -213,7 +217,11 @@
    "almond"
   ],
   "description": "Pa de Pessic — light Catalan sponge cake with lemon.",
-  "description_bn": "পা দে পেসিক — লেবু দিয়ে হালকা কাতালান স্পঞ্জ কেক।"
+  "description_bn": "পা দে পেসিক — লেবু দিয়ে হালকা কাতালান স্পঞ্জ কেক।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "calamars-a-la-planxa",
@@ -321,7 +329,11 @@
    "tomato"
   ],
   "description": "Calamars a la Planxa — grilled squid with garlic, lemon and parsley.",
-  "description_bn": "কালামারস আ লা প্লানশা — রসুন, লেবু ও পার্সলে দিয়ে গ্রিল করা স্কুইড।"
+  "description_bn": "কালামারস আ লা প্লানশা — রসুন, লেবু ও পার্সলে দিয়ে গ্রিল করা স্কুইড।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fideus-rossejats",
@@ -434,7 +446,11 @@
    "parsley"
   ],
   "description": "Fideus Rossejats — Catalan toasted noodles with shrimp and tomato.",
-  "description_bn": "ফিদেউস রোসেয়াতস — চিংড়ি ও টমেটো দিয়ে কাতালান ভাজা নুডলস।"
+  "description_bn": "ফিদেউস রোসেয়াতস — চিংড়ি ও টমেটো দিয়ে কাতালান ভাজা নুডলস।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arros-negre",
@@ -547,7 +563,11 @@
    "parsley"
   ],
   "description": "Arròs Negre — Catalan black rice with squid and garlic.",
-  "description_bn": "আরোস নেগ্রে — স্কুইড ও রসুন দিয়ে কাতালান কালো ভাত।"
+  "description_bn": "আরোস নেগ্রে — স্কুইড ও রসুন দিয়ে কাতালান কালো ভাত।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "llenties-estofades",
@@ -659,7 +679,11 @@
    "dhonepata"
   ],
   "description": "Llenties Estofades — Catalan stewed lentils with vegetables.",
-  "description_bn": "লিয়েন্তিয়েস এস্তোফাদেস — সবজি দিয়ে রান্না কাতালান মসুর ডাল।"
+  "description_bn": "লিয়েন্তিয়েস এস্তোফাদেস — সবজি দিয়ে রান্না কাতালান মসুর ডাল।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cigrons-amb-espinacs",
@@ -773,7 +797,11 @@
    "lemon"
   ],
   "description": "Cigrons amb Espinacs — Catalan chickpeas with spinach and garlic.",
-  "description_bn": "সিগ্রোঁস আম্ব এস্পিনাকস — পালং শাক ও রসুন দিয়ে কাতালান ছোলা।"
+  "description_bn": "সিগ্রোঁস আম্ব এস্পিনাকস — পালং শাক ও রসুন দিয়ে কাতালান ছোলা।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "crema-de-bolets",
@@ -883,7 +911,11 @@
    "lemon"
   ],
   "description": "Crema de Bolets — Andorran mushroom cream soup.",
-  "description_bn": "ক্রেমা দে বোলেতস — অ্যান্ডোরান মাশরুমের ক্রিম স্যুপ।"
+  "description_bn": "ক্রেমা দে বোলেতস — অ্যান্ডোরান মাশরুমের ক্রিম স্যুপ।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "crema-de-carbassa",
@@ -981,7 +1013,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "piyaj",
    "gajor",
    "cream",
@@ -993,7 +1025,11 @@
    "parsley"
   ],
   "description": "Crema de Carbassa — smooth Andorran pumpkin cream soup.",
-  "description_bn": "ক্রেমা দে কারবাসা — মসৃণ অ্যান্ডোরান মিষ্টি কুমড়ার ক্রিম স্যুপ।"
+  "description_bn": "ক্রেমা দে কারবাসা — মসৃণ অ্যান্ডোরান মিষ্টি কুমড়ার ক্রিম স্যুপ।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arros-a-la-cassola",
@@ -1108,7 +1144,11 @@
    "lemon"
   ],
   "description": "Arròs a la Cassola — Andorran rice casserole with chicken and peppers.",
-  "description_bn": "আরোস আ লা কাসোলা — মুরগি ও ক্যাপসিকাম দিয়ে অ্যান্ডোরান ভাতের ক্যাসেরোল।"
+  "description_bn": "আরোস আ লা কাসোলা — মুরগি ও ক্যাপসিকাম দিয়ে অ্যান্ডোরান ভাতের ক্যাসেরোল।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "andorran-rice-pudding",
@@ -1219,7 +1259,11 @@
    "cream"
   ],
   "description": "Andorran Rice Pudding — Andorran creamy rice pudding scented with cinnamon and lemon.",
-  "description_bn": "অ্যান্ডোরান চালের পায়েস — দারুচিনি ও লেবুর সুগন্ধে তৈরি অ্যান্ডোরান ক্রিমযুক্ত চালের পায়েস।"
+  "description_bn": "অ্যান্ডোরান চালের পায়েস — দারুচিনি ও লেবুর সুগন্ধে তৈরি অ্যান্ডোরান ক্রিমযুক্ত চালের পায়েস।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "andorran-lentil-stew",
@@ -1335,7 +1379,11 @@
    "parsley"
   ],
   "description": "Andorran Lentil Stew — Andorran hearty stew of brown lentils with carrot and tomato.",
-  "description_bn": "অ্যান্ডোরান ডালের তরকারি — গাজর ও টমেটো দিয়ে রান্না করা অ্যান্ডোরান মুসুর ডালের তরকারি।"
+  "description_bn": "অ্যান্ডোরান ডালের তরকারি — গাজর ও টমেটো দিয়ে রান্না করা অ্যান্ডোরান মুসুর ডালের তরকারি।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "andorran-baked-apples",
@@ -1446,7 +1494,11 @@
    "cream"
   ],
   "description": "Andorran Baked Apples — Andorran apples baked with cinnamon, walnuts and butter.",
-  "description_bn": "অ্যান্ডোরান বেকড আপেল — দারুচিনি, আখরোট ও মাখন দিয়ে বেক করা অ্যান্ডোরান আপেল।"
+  "description_bn": "অ্যান্ডোরান বেকড আপেল — দারুচিনি, আখরোট ও মাখন দিয়ে বেক করা অ্যান্ডোরান আপেল।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "andorran-walnut-cake",
@@ -1560,7 +1612,11 @@
    "daruchini"
   ],
   "description": "Andorran Walnut Cake — Andorran rich baked cake studded with mountain walnuts.",
-  "description_bn": "অ্যান্ডোরান আখরোটের কেক — পাহাড়ি আখরোট দিয়ে তৈরি অ্যান্ডোরান সমৃদ্ধ কেক।"
+  "description_bn": "অ্যান্ডোরান আখরোটের কেক — পাহাড়ি আখরোট দিয়ে তৈরি অ্যান্ডোরান সমৃদ্ধ কেক।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "andorran-vegetable-soup",
@@ -1678,7 +1734,11 @@
    "roshun"
   ],
   "description": "Andorran Vegetable Soup — Andorran light mountain soup of garden vegetables.",
-  "description_bn": "অ্যান্ডোরান সবজির স্যুপ — বাগানের সবজি দিয়ে তৈরি অ্যান্ডোরান হালকা পাহাড়ি স্যুপ।"
+  "description_bn": "অ্যান্ডোরান সবজির স্যুপ — বাগানের সবজি দিয়ে তৈরি অ্যান্ডোরান হালকা পাহাড়ি স্যুপ।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "andorran-beef-stew",
@@ -1796,7 +1856,11 @@
    "parsley"
   ],
   "description": "Andorran Beef Stew — Andorran slow-cooked beef stew with potato, carrot and tomato.",
-  "description_bn": "অ্যান্ডোরান গরুর মাংসের তরকারি — আলু, গাজর ও টমেটো দিয়ে ধীরে রান্না করা অ্যান্ডোরান গরুর মাংসের তরকারি।"
+  "description_bn": "অ্যান্ডোরান গরুর মাংসের তরকারি — আলু, গাজর ও টমেটো দিয়ে ধীরে রান্না করা অ্যান্ডোরান গরুর মাংসের তরকারি।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "andorran-chicken-mushrooms",
@@ -1912,7 +1976,11 @@
    "lemon"
   ],
   "description": "Andorran Chicken with Mushrooms — Andorran chicken cooked with mountain mushrooms in cream.",
-  "description_bn": "অ্যান্ডোরান মাশরুমসহ মুরগি — ক্রিমে পাহাড়ি মাশরুম দিয়ে রান্না করা অ্যান্ডোরান মুরগি।"
+  "description_bn": "অ্যান্ডোরান মাশরুমসহ মুরগি — ক্রিমে পাহাড়ি মাশরুম দিয়ে রান্না করা অ্যান্ডোরান মুরগি।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "andorran-garlic-soup",
@@ -2026,7 +2094,11 @@
    "tomato"
   ],
   "description": "Andorran Garlic Soup — Andorran warming soup of garlic, bread and paprika in chicken stock.",
-  "description_bn": "অ্যান্ডোরান রসুনের স্যুপ — মুরগির স্টকে রসুন, রুটি ও পাপরিকা দিয়ে তৈরি অ্যান্ডোরান গরম স্যুপ।"
+  "description_bn": "অ্যান্ডোরান রসুনের স্যুপ — মুরগির স্টকে রসুন, রুটি ও পাপরিকা দিয়ে তৈরি অ্যান্ডোরান গরম স্যুপ।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "andorran-cheese-omelette",
@@ -2137,7 +2209,11 @@
    "piyaj"
   ],
   "description": "Andorran Cheese Omelette — Andorran fluffy omelette filled with melted mountain cheese.",
-  "description_bn": "অ্যান্ডোরান পনিরের অমলেট — গলানো পাহাড়ি পনির দিয়ে তৈরি অ্যান্ডোরান ফুলকো অমলেট।"
+  "description_bn": "অ্যান্ডোরান পনিরের অমলেট — গলানো পাহাড়ি পনির দিয়ে তৈরি অ্যান্ডোরান ফুলকো অমলেট।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "andorran-bean-stew",
@@ -2253,7 +2329,11 @@
    "celery"
   ],
   "description": "Andorran Bean Stew — Andorran hearty stew of white beans with tomato, carrot and garlic.",
-  "description_bn": "অ্যান্ডোরান শিমের তরকারি — টমেটো, গাজর ও রসুন দিয়ে রান্না করা অ্যান্ডোরান সাদা শিমের তরকারি।"
+  "description_bn": "অ্যান্ডোরান শিমের তরকারি — টমেটো, গাজর ও রসুন দিয়ে রান্না করা অ্যান্ডোরান সাদা শিমের তরকারি।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "amanida-catalana-ad",
@@ -2368,7 +2448,11 @@
    "black-pepper"
   ],
   "description": "Amanida Catalana — Andorran Catalan salad with tuna, egg, tomato and olives.",
-  "description_bn": "আমানিদা কাতালানা — টুনা, ডিম, টমেটো ও জলপাই দিয়ে তৈরি অ্যান্ডোরার কাতালান সালাদ।"
+  "description_bn": "আমানিদা কাতালানা — টুনা, ডিম, টমেটো ও জলপাই দিয়ে তৈরি অ্যান্ডোরার কাতালান সালাদ।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "arros-bolets-ad",
@@ -2482,7 +2566,11 @@
    "capsicum"
   ],
   "description": "Arròs amb Bolets — Andorran rice with mushrooms, onion, garlic and saffron.",
-  "description_bn": "আররোস আম্ব বোলেতস — মাশরুম, পেঁয়াজ, রসুন ও জাফরান দিয়ে রান্না করা অ্যান্ডোরার ভাত।"
+  "description_bn": "আররোস আম্ব বোলেতস — মাশরুম, পেঁয়াজ, রসুন ও জাফরান দিয়ে রান্না করা অ্যান্ডোরার ভাত।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "truita-ceba-ad",
@@ -2588,7 +2676,11 @@
    "dhonepata"
   ],
   "description": "Truita de Ceba — Andorran onion omelette with potato and olive oil.",
-  "description_bn": "ত্রুইতা দ্য সেবা — পেঁয়াজ, আলু ও জলপাই তেল দিয়ে তৈরি অ্যান্ডোরার অমলেট।"
+  "description_bn": "ত্রুইতা দ্য সেবা — পেঁয়াজ, আলু ও জলপাই তেল দিয়ে তৈরি অ্যান্ডোরার অমলেট।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pa-amb-oli-ad",
@@ -2690,7 +2782,11 @@
    "dhonepata"
   ],
   "description": "Pa amb Oli — Andorran bread rubbed with tomato, garlic and olive oil.",
-  "description_bn": "পা আম্ব ওলি — টমেটো, রসুন ও জলপাই তেল মাখানো অ্যান্ডোরার রুটি।"
+  "description_bn": "পা আম্ব ওলি — টমেটো, রসুন ও জলপাই তেল মাখানো অ্যান্ডোরার রুটি।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "coca-verdures-ad",
@@ -2800,7 +2896,11 @@
    "black-pepper"
   ],
   "description": "Coca de Verdures — Andorran flatbread topped with tomato, peppers and eggplant.",
-  "description_bn": "কোকা দ্য ভারদুরেস — টমেটো, ক্যাপসিকাম ও বেগুন দিয়ে সাজানো অ্যান্ডোরার ফ্ল্যাটব্রেড।"
+  "description_bn": "কোকা দ্য ভারদুরেস — টমেটো, ক্যাপসিকাম ও বেগুন দিয়ে সাজানো অ্যান্ডোরার ফ্ল্যাটব্রেড।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-peix-ad",
@@ -2916,7 +3016,11 @@
    "capsicum"
   ],
   "description": "Sopa de Peix — Andorran fish soup with sea bass, shrimp, tomato and saffron.",
-  "description_bn": "সোপা দ্য পেইশ — সি বাস, চিংড়ি, টমেটো ও জাফরান দিয়ে রান্না করা অ্যান্ডোরার মাছের স্যুপ।"
+  "description_bn": "সোপা দ্য পেইশ — সি বাস, চিংড়ি, টমেটো ও জাফরান দিয়ে রান্না করা অ্যান্ডোরার মাছের স্যুপ।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bacalla-allioli-ad",
@@ -3025,7 +3129,11 @@
    "capsicum"
   ],
   "description": "Bacallà amb Allioli — Andorran salt cod with garlic allioli, lemon and olive oil.",
-  "description_bn": "বাকাল্যা আম্ব আলিওলি — রসুনের আলিওলি, লেবু ও জলপাই তেলের সঙ্গে অ্যান্ডোরার কড মাছ।"
+  "description_bn": "বাকাল্যা আম্ব আলিওলি — রসুনের আলিওলি, লেবু ও জলপাই তেলের সঙ্গে অ্যান্ডোরার কড মাছ।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vedella-brasa-ad",
@@ -3131,7 +3239,11 @@
    "alu"
   ],
   "description": "Vedella a la Brasa — Andorran grilled beef with garlic, lemon and olive oil.",
-  "description_bn": "ভেদেলা আ লা ব্রাসা — রসুন, লেবু ও জলপাই তেল দিয়ে গ্রিল করা অ্যান্ডোরার গরুর মাংস।"
+  "description_bn": "ভেদেলা আ লা ব্রাসা — রসুন, লেবু ও জলপাই তেল দিয়ে গ্রিল করা অ্যান্ডোরার গরুর মাংস।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pollastre-ast-ad",
@@ -3236,7 +3348,11 @@
    "rosemary"
   ],
   "description": "Pollastre a l'Ast — Andorran spit-roasted chicken with garlic, lemon and thyme.",
-  "description_bn": "পোল্যাস্ত্রে আ লাস্ত — রসুন, লেবু ও থাইম দিয়ে রোস্ট করা অ্যান্ডোরার মুরগি।"
+  "description_bn": "পোল্যাস্ত্রে আ লাস্ত — রসুন, লেবু ও থাইম দিয়ে রোস্ট করা অ্যান্ডোরার মুরগি।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "conill-brasa-ad",
@@ -3342,7 +3458,11 @@
    "tomato"
   ],
   "description": "Conill a la Brasa — Andorran grilled rabbit with garlic, lemon and olive oil.",
-  "description_bn": "কোনিল আ লা ব্রাসা — রসুন, লেবু ও জলপাই তেল দিয়ে গ্রিল করা অ্যান্ডোরার খরগোশ।"
+  "description_bn": "কোনিল আ লা ব্রাসা — রসুন, লেবু ও জলপাই তেল দিয়ে গ্রিল করা অ্যান্ডোরার খরগোশ।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "coca-poma-andorra",
@@ -3448,7 +3568,11 @@
    "lemon"
   ],
   "description": "Coca de poma — a flat yeasted cake topped with thin slices of apple, butter and sugar, baked until the fruit softens and the edges turn golden.",
-  "description_bn": "আপেলের কোকা — খামিরের চ্যাপ্টা কেকের উপরে আপেলের পাতলা ফালি, মাখন ও চিনি দিয়ে সেঁকা হয়, যতক্ষণ না ফল নরম হয়ে কিনারা সোনালি হয়।"
+  "description_bn": "আপেলের কোকা — খামিরের চ্যাপ্টা কেকের উপরে আপেলের পাতলা ফালি, মাখন ও চিনি দিয়ে সেঁকা হয়, যতক্ষণ না ফল নরম হয়ে কিনারা সোনালি হয়।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "orelletes-andorra",
@@ -3549,7 +3673,11 @@
    "butter"
   ],
   "description": "Orelletes — thin, crisp fried pastries of flour, egg, milk and lemon, puffed golden in hot oil and dusted with sugar, a Carnival sweet of Catalonia and Andorra.",
-  "description_bn": "ওরেলিয়েতেস — ময়দা, ডিম, দুধ ও লেবুর পাতলা মুচমুচে ভাজা মিষ্টি, গরম তেলে ফুলে সোনালি হয়ে উপরে চিনি ছিটানো হয়, কাতালোনিয়া ও অ্যান্ডোরার কার্নিভালের মিষ্টি।"
+  "description_bn": "ওরেলিয়েতেস — ময়দা, ডিম, দুধ ও লেবুর পাতলা মুচমুচে ভাজা মিষ্টি, গরম তেলে ফুলে সোনালি হয়ে উপরে চিনি ছিটানো হয়, কাতালোনিয়া ও অ্যান্ডোরার কার্নিভালের মিষ্টি।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "rovellons-all-andorra",
@@ -3649,7 +3777,11 @@
    "black-pepper"
   ],
   "description": "Rovellons amb all — saffron milk cap mushrooms, the prized autumn mushroom of the Pyrenees, fried in olive oil with garlic and parsley and finished with lemon.",
-  "description_bn": "রসুনে ভাজা রোভেলন মাশরুম — পিরিনিজের শরতের মূল্যবান জাফরানি মাশরুম অলিভ অয়েলে রসুন ও ধনেপাতা দিয়ে ভেজে লেবু দিয়ে শেষ করা হয়।"
+  "description_bn": "রসুনে ভাজা রোভেলন মাশরুম — পিরিনিজের শরতের মূল্যবান জাফরানি মাশরুম অলিভ অয়েলে রসুন ও ধনেপাতা দিয়ে ভেজে লেবু দিয়ে শেষ করা হয়।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "truita-carxofa-andorra",
@@ -3752,7 +3884,11 @@
    "lemon"
   ],
   "description": "Truita de carxofa — a thick Catalan omelette of tender artichoke hearts fried with garlic and folded into beaten egg, golden outside and soft inside.",
-  "description_bn": "আর্টিচোকের অমলেট — নরম আর্টিচোকের হৃদয়াংশ রসুন দিয়ে ভেজে ফেটানো ডিমে মিশিয়ে তৈরি পুরু কাতালান অমলেট, বাইরে সোনালি ও ভেতরে নরম।"
+  "description_bn": "আর্টিচোকের অমলেট — নরম আর্টিচোকের হৃদয়াংশ রসুন দিয়ে ভেজে ফেটানো ডিমে মিশিয়ে তৈরি পুরু কাতালান অমলেট, বাইরে সোনালি ও ভেতরে নরম।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fideus-cassola-andorra",
@@ -3868,7 +4004,11 @@
    "saffron"
   ],
   "description": "Fideus a la cassola — short noodles simmered in a clay casserole with chicken, tomato, onion and garlic in a paprika broth, the stewed cousin of fideuà.",
-  "description_bn": "কাসেরোলায় নুডলস — ছোট নুডলস মাটির কাসেরোলায় মুরগি, টমেটো, পেঁয়াজ ও রসুন দিয়ে প্যাপরিকার ঝোলে ধীরে রান্না করা হয়, এটি ফিদেউয়ার ঝোলওয়ালা আত্মীয়।"
+  "description_bn": "কাসেরোলায় নুডলস — ছোট নুডলস মাটির কাসেরোলায় মুরগি, টমেটো, পেঁয়াজ ও রসুন দিয়ে প্যাপরিকার ঝোলে ধীরে রান্না করা হয়, এটি ফিদেউয়ার ঝোলওয়ালা আত্মীয়।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sardines-brasa-andorra",
@@ -3975,7 +4115,11 @@
    "tomato"
   ],
   "description": "Sardines a la brasa — fresh sardines grilled over charcoal with olive oil, garlic and lemon, eaten whole with crusty bread.",
-  "description_bn": "কয়লায় সেঁকা সার্ডিন — তাজা সার্ডিন মাছ কাঠকয়লার আগুনে অলিভ অয়েল, রসুন ও লেবু দিয়ে গ্রিল করা হয়, মুচমুচে রুটির সঙ্গে আস্ত খাওয়া হয়।"
+  "description_bn": "কয়লায় সেঁকা সার্ডিন — তাজা সার্ডিন মাছ কাঠকয়লার আগুনে অলিভ অয়েল, রসুন ও লেবু দিয়ে গ্রিল করা হয়, মুচমুচে রুটির সঙ্গে আস্ত খাওয়া হয়।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "esqueixada-andorra",
@@ -4083,7 +4227,11 @@
    "parsley"
   ],
   "description": "Esqueixada — shredded salt cod salad with chopped tomato, onion and black olives, dressed with olive oil and topped with hard-boiled egg, a Catalan summer classic.",
-  "description_bn": "এস্কেইশাদা — ছিঁড়ে নেওয়া লবণ-মাখা কড মাছের সালাদ, সঙ্গে কুচি করা টমেটো, পেঁয়াজ ও কালো জলপাই, অলিভ অয়েল দিয়ে মাখিয়ে উপরে সেদ্ধ ডিম দেওয়া হয়, কাতালোনিয়ার গ্রীষ্মের জনপ্রিয় পদ।"
+  "description_bn": "এস্কেইশাদা — ছিঁড়ে নেওয়া লবণ-মাখা কড মাছের সালাদ, সঙ্গে কুচি করা টমেটো, পেঁয়াজ ও কালো জলপাই, অলিভ অয়েল দিয়ে মাখিয়ে উপরে সেদ্ধ ডিম দেওয়া হয়, কাতালোনিয়ার গ্রীষ্মের জনপ্রিয় পদ।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "calcots-romesco-andorra",
@@ -4196,7 +4344,11 @@
    "black-pepper"
   ],
   "description": "Calçots amb romesco — tender spring onions grilled over embers until charred, peeled and dipped in romesco, a thick sauce of tomato, hazelnuts, almonds and garlic.",
-  "description_bn": "রোমেসকো সসে ক্যালসট — নরম পেঁয়াজের কন্দ কয়লার আগুনে পোড়া পোড়া করে গ্রিল করা হয়, খোসা ছাড়িয়ে টমেটো, হ্যাজেলনাট, বাদাম ও রসুনের ঘন রোমেসকো সসে ডুবিয়ে খাওয়া হয়।"
+  "description_bn": "রোমেসকো সসে ক্যালসট — নরম পেঁয়াজের কন্দ কয়লার আগুনে পোড়া পোড়া করে গ্রিল করা হয়, খোসা ছাড়িয়ে টমেটো, হ্যাজেলনাট, বাদাম ও রসুনের ঘন রোমেসকো সসে ডুবিয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "samfaina-andorra",
@@ -4309,7 +4461,11 @@
    "parsley"
   ],
   "description": "Samfaina — the Catalan vegetable stew of tomato, pepper, aubergine and courgette slowly cooked in olive oil with onion and garlic, served as a side or a base for chicken and fish.",
-  "description_bn": "সামফাইনা — টমেটো, ক্যাপসিকাম, বেগুন ও জুকিনি অলিভ অয়েলে পেঁয়াজ ও রসুন দিয়ে ধীরে ধীরে রান্না করা কাতালান সবজির তরকারি, মুরগি ও মাছের সঙ্গে বা আলাদা করে পরিবেশন করা হয়।"
+  "description_bn": "সামফাইনা — টমেটো, ক্যাপসিকাম, বেগুন ও জুকিনি অলিভ অয়েলে পেঁয়াজ ও রসুন দিয়ে ধীরে ধীরে রান্না করা কাতালান সবজির তরকারি, মুরগি ও মাছের সঙ্গে বা আলাদা করে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "escalivada-andorra",
@@ -4421,7 +4577,11 @@
    "parsley"
   ],
   "description": "Escalivada — aubergine, peppers, onion and tomato roasted over embers until soft and smoky, peeled, cut into strips and dressed with olive oil and garlic.",
-  "description_bn": "এস্কালিভাদা — বেগুন, ক্যাপসিকাম, পেঁয়াজ ও টমেটো কয়লার আগুনে নরম ও ধোঁয়াটে না হওয়া পর্যন্ত সেঁকা হয়, তারপর খোসা ছাড়িয়ে ফালি করে কেটে অলিভ অয়েল ও রসুন দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "এস্কালিভাদা — বেগুন, ক্যাপসিকাম, পেঁয়াজ ও টমেটো কয়লার আগুনে নরম ও ধোঁয়াটে না হওয়া পর্যন্ত সেঁকা হয়, তারপর খোসা ছাড়িয়ে ফালি করে কেটে অলিভ অয়েল ও রসুন দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "allioli-codony-ad",
@@ -4475,7 +4635,7 @@
    "ছোট কড়াইয়ে মাঝারি আঁচে ২ মিনিট তেল গরম করে পেঁয়াজ ও রসুন দিয়ে ৩ মিনিট নরম হওয়া পর্যন্ত ভাজুন৤",
    "কুইন্স রসুনের সস দিয়ে ৫ মিনিট নাড়তে নাড়তে রান্না করুন, যতক্ষণ না নরম হয় ও মিষ্টি উষ্ণ গন্ধ আসে৤",
    "ভিনেগার ও লেবু বা কাগজি লেবুর রস ঢেলে লবণ ও মসলা মেশান৤ মিশ্রণের গন্ধ উজ্জ্বল ও তীক্ষ্ণ হওয়া চাই৤",
-   "আঁচ কমিয়ে 20 minutes অল্প আঁচে ফুটান, মাঝে মাঝে নেড়ে, যতক্ষণ না সস ঘন হয়ে চামচে লেগে থাকে৤",
+   "আঁচ কমিয়ে 20 মিনিট অল্প আঁচে ফুটান, মাঝে মাঝে নেড়ে, যতক্ষণ না সস ঘন হয়ে চামচে লেগে থাকে৤",
    "পরিষ্কার চামচ দিয়ে সাবধানে চেখে দেখুন৤ ঝাল, টক ও লবণাক্তের ভারসাম্য থাকা চাই; বেশি তীক্ষ্ণ হলে এক চিমটি চিনি দিন৤",
    "কড়াই আঁচ থেকে নামিয়ে ১০ মিনিট ঠান্ডা হতে দিন৤ ঠান্ডা হলে সস আরও একটু ঘন হবে৤",
    "মসৃণ চাইলে হালকা ব্লেন্ড বা ম্যাশ করুন, আর গ্রাম্য গঠন চাইলে টুকরো টুকরো রাখুন৤",
@@ -4523,7 +4683,11 @@
    "parsley"
   ],
   "description": "Allioli de codony — a fragrant quince allioli, garlic and olive oil whipped into a golden cream to spread on mountain bread.",
-  "description_bn": "আলিওলি দে কোদোনি — কুইন্স ফল, রসুন ও জলপাই তেল ফেটিয়ে তৈরি সুগন্ধি সোনালি ক্রিম, পাহাড়ি রুটির ওপর মাখিয়ে খাওয়া হয়।"
+  "description_bn": "আলিওলি দে কোদোনি — কুইন্স ফল, রসুন ও জলপাই তেল ফেটিয়ে তৈরি সুগন্ধি সোনালি ক্রিম, পাহাড়ি রুটির ওপর মাখিয়ে খাওয়া হয়।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "panadons-ad",
@@ -4582,7 +4746,7 @@
    "ভেজা মিশ্রণ শুকনো মিশ্রণে ঢেলে স্প্যাটুলা দিয়ে আলতো করে মেশান৤ শুকনো ময়দা আর দেখা না গেলেই থামুন; বেশি মেশালে শক্ত হয়ে যাবে৤",
    "শেষে পালং শাকের পেস্ট্রি ও বাদাম বা ফল মেশান, যাতে সমানভাবে ছড়িয়ে থাকে আর তলায় জমে না যায়৤",
    "মিশ্রণ টিনে ঢেলে উপরটা সমান করুন৤ টিন একবার টেবিলে ঠুকে বড় বাতাসের বুদবুদ বের করে দিন৤",
-   "মাঝের তাকে 30 minutes বেক করুন৤ প্রথম ১৫ মিনিট ওভেনের দরজা খুলবেন না, নইলে বসে যেতে পারে৤",
+   "মাঝের তাকে 30 মিনিট বেক করুন৤ প্রথম ১৫ মিনিট ওভেনের দরজা খুলবেন না, নইলে বসে যেতে পারে৤",
    "তৈরি হয়েছে যখন উপরটা সোনালি হবে, কিনারা টিন থেকে সরে আসবে, আর মাঝখানে কাঠি ঢুকিয়ে বের করলে পরিষ্কার আসবে৤",
    "ওভেনের গ্লাভস পরে বের করে টিনে ১০ মিনিট ঠান্ডা করুন, তারপর র‍্যাকে তুলে পুরো ঠান্ডা হতে দিন৤",
    "গরম থাকতে কাটা একটি সাধারণ ভুল, এতে ভেঙে যায়৤ কাটার আগে হালকা গরম হওয়া পর্যন্ত অপেক্ষা করুন৤",
@@ -4631,7 +4795,11 @@
    "daruchini"
   ],
   "description": "Panadons — little pastry parcels filled with spinach, raisins and pine nuts, the traditional Easter bake of Catalonia and Andorra.",
-  "description_bn": "পানাদোনস — পালং শাক, কিশমিশ ও পাইন বাদামের পুর ভরা ছোট পেস্ট্রি, কাতালোনিয়া ও অ্যান্ডোরার ঐতিহ্যবাহী ইস্টারের পিঠা।"
+  "description_bn": "পানাদোনস — পালং শাক, কিশমিশ ও পাইন বাদামের পুর ভরা ছোট পেস্ট্রি, কাতালোনিয়া ও অ্যান্ডোরার ঐতিহ্যবাহী ইস্টারের পিঠা।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "truita-carabasso-ad",
@@ -4691,7 +4859,7 @@
    "কড়াই আলতো করে নাড়ান: অমলেট এক টুকরো হয়ে সরে আসা চাই৤ লেগে গেলে স্প্যাটুলা দিয়ে কিনারা আলগা করুন৤",
    "কড়াইয়ের উপর বড় প্লেট রেখে একবারে উল্টে নিন, তারপর অমলেট আবার কড়াইয়ে দিয়ে অন্য পাশ ৩ মিনিট রান্না করুন৤",
    "মাঝখানটা জমেছে কিন্তু রসালো আছে কি না দেখুন৤ বেশি রান্না করলে অমলেট রাবারের মতো শক্ত ও শুকনো হয়ে যায়, তাই সময়মতো নামান৤",
-   "২ মিনিট জিরিয়ে ভেষজ ছিটিয়ে দিন, আর ত্রুইতা দে কারাবাসো গরম গরম গরম গরম টুকরো করে কেটে পরিবেশন করুন৤ মোট সময় প্রায় 20 minutes৤",
+   "২ মিনিট জিরিয়ে ভেষজ ছিটিয়ে দিন, আর ত্রুইতা দে কারাবাসো গরম গরম গরম গরম টুকরো করে কেটে পরিবেশন করুন৤ মোট সময় প্রায় 20 মিনিট৤",
    "কড়াইয়ের হাতল চুলার কিনারা থেকে ভেতরের দিকে রাখুন, যাতে কেউ ধাক্কা দিয়ে গরম কড়াই ফেলে না দেয়৤"
   ],
   "photos": [],
@@ -4736,7 +4904,11 @@
    "black-pepper"
   ],
   "description": "Truita de carabassó — a soft courgette and onion omelette, golden outside and tender inside, served warm or at room temperature.",
-  "description_bn": "ত্রুইতা দে কারাবাসো — করজেট ও পেঁয়াজের নরম অমলেট, বাইরে সোনালি ও ভেতরে নরম, গরম বা ঘরের তাপমাত্রায় পরিবেশন করা হয়।"
+  "description_bn": "ত্রুইতা দে কারাবাসো — করজেট ও পেঁয়াজের নরম অমলেট, বাইরে সোনালি ও ভেতরে নরম, গরম বা ঘরের তাপমাত্রায় পরিবেশন করা হয়।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "patates-braves-ad",
@@ -4792,7 +4964,7 @@
    "চওড়া কড়াইয়ে তেল ঢেলে মাঝারি-বেশি আঁচে ৩ মিনিট গরম করুন৤ একটু গুঁড়ো ফেলে দেখুন: সঙ্গে সঙ্গে ছ্যাঁক করে উঠতে হবে৤",
    "টমেটো সসে মচমচে আলু নিজের শরীর থেকে দূরে সরিয়ে একটা একটা করে আস্তে তেলে দিন৤ গরম তেলে উপর থেকে খাবার ফেলবেন না৤",
    "অল্প অল্প করে ভাজুন, কড়াই কখনো ভরে ফেলবেন না৤ বেশি দিলে তেল ঠান্ডা হয়ে যায় আর সবকিছু নরম হয়ে যায়, মচমচে হয় না৤",
-   "মোট 25 minutes ভাজুন, মাঝে একবার উল্টে, যতক্ষণ না বাইরে সোনালি ও মচমচে হয়৤",
+   "মোট 25 মিনিট ভাজুন, মাঝে একবার উল্টে, যতক্ষণ না বাইরে সোনালি ও মচমচে হয়৤",
    "ভেতরটা পুরো সেদ্ধ হওয়া চাই: মাছ কাঁটায় খুলে আসবে, মাংসে কাঁচা গোলাপি অংশ থাকবে না, আর উপরের আবরণের গন্ধ বাদামি হবে, পোড়া নয়৤",
    "ছিদ্রযুক্ত চামচ দিয়ে তুলে কাগজের উপর ২ মিনিট রেখে তেল ঝরান৤ এতে মচমচে থাকবে, তেলতেলে হবে না৤",
    "তেলে ধোঁয়া উঠতে শুরু করলে সঙ্গে সঙ্গে আঁচ কমান৤ ধোঁয়া ওঠা তেল খাবার পুড়িয়ে দেয় আর আগুন ধরতে পারে, তাই কড়াই ফেলে কোথাও যাবেন না৤",
@@ -4841,7 +5013,11 @@
    "lemon"
   ],
   "description": "Patates braves — golden fried potato cubes smothered in a spicy tomato and paprika sauce, Andorra's favourite bar snack.",
-  "description_bn": "পাতাতেস ব্রাভেস — মসলাদার টমেটো ও পাপরিকা সসে ঢাকা সোনালি ভাজা আলুর টুকরো, অ্যান্ডোরার প্রিয় বারের নাস্তা।"
+  "description_bn": "পাতাতেস ব্রাভেস — মসলাদার টমেটো ও পাপরিকা সসে ঢাকা সোনালি ভাজা আলুর টুকরো, অ্যান্ডোরার প্রিয় বারের নাস্তা।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "neules-ad",
@@ -4896,7 +5072,7 @@
    "ভেজা মিশ্রণ শুকনো মিশ্রণে ঢেলে স্প্যাটুলা দিয়ে আলতো করে মেশান৤ শুকনো ময়দা আর দেখা না গেলেই থামুন; বেশি মেশালে শক্ত হয়ে যাবে৤",
    "শেষে মচমচে রোল করা ওয়েফার ও বাদাম বা ফল মেশান, যাতে সমানভাবে ছড়িয়ে থাকে আর তলায় জমে না যায়৤",
    "মিশ্রণ টিনে ঢেলে উপরটা সমান করুন৤ টিন একবার টেবিলে ঠুকে বড় বাতাসের বুদবুদ বের করে দিন৤",
-   "মাঝের তাকে 15 minutes বেক করুন৤ প্রথম ১৫ মিনিট ওভেনের দরজা খুলবেন না, নইলে বসে যেতে পারে৤",
+   "মাঝের তাকে 15 মিনিট বেক করুন৤ প্রথম ১৫ মিনিট ওভেনের দরজা খুলবেন না, নইলে বসে যেতে পারে৤",
    "তৈরি হয়েছে যখন উপরটা সোনালি হবে, কিনারা টিন থেকে সরে আসবে, আর মাঝখানে কাঠি ঢুকিয়ে বের করলে পরিষ্কার আসবে৤",
    "ওভেনের গ্লাভস পরে বের করে টিনে ১০ মিনিট ঠান্ডা করুন, তারপর র‍্যাকে তুলে পুরো ঠান্ডা হতে দিন৤",
    "গরম থাকতে কাটা একটি সাধারণ ভুল, এতে ভেঙে যায়৤ কাটার আগে হালকা গরম হওয়া পর্যন্ত অপেক্ষা করুন৤",
@@ -4943,7 +5119,11 @@
    "daruchini"
   ],
   "description": "Neules — crisp, thin rolled wafers with a hint of lemon, the light Christmas biscuit of Andorra and Catalonia.",
-  "description_bn": "নেউলেস — লেবুর হালকা ঘ্রাণে মুচমুচে পাতলা রোল করা ওয়েফার, অ্যান্ডোরা ও কাতালোনিয়ার বড়দিনের হালকা বিস্কুট।"
+  "description_bn": "নেউলেস — লেবুর হালকা ঘ্রাণে মুচমুচে পাতলা রোল করা ওয়েফার, অ্যান্ডোরা ও কাতালোনিয়ার বড়দিনের হালকা বিস্কুট।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "turro-ad",
@@ -5000,7 +5180,7 @@
    "ভেজা মিশ্রণ শুকনো মিশ্রণে ঢেলে স্প্যাটুলা দিয়ে আলতো করে মেশান৤ শুকনো ময়দা আর দেখা না গেলেই থামুন; বেশি মেশালে শক্ত হয়ে যাবে৤",
    "শেষে কাঠবাদাম ও মধুর নুগাট ও বাদাম বা ফল মেশান, যাতে সমানভাবে ছড়িয়ে থাকে আর তলায় জমে না যায়৤",
    "মিশ্রণ টিনে ঢেলে উপরটা সমান করুন৤ টিন একবার টেবিলে ঠুকে বড় বাতাসের বুদবুদ বের করে দিন৤",
-   "মাঝের তাকে 25 minutes plus cooling বেক করুন৤ প্রথম ১৫ মিনিট ওভেনের দরজা খুলবেন না, নইলে বসে যেতে পারে৤",
+   "মাঝের তাকে 25 মিনিট plus cooling বেক করুন৤ প্রথম ১৫ মিনিট ওভেনের দরজা খুলবেন না, নইলে বসে যেতে পারে৤",
    "তৈরি হয়েছে যখন উপরটা সোনালি হবে, কিনারা টিন থেকে সরে আসবে, আর মাঝখানে কাঠি ঢুকিয়ে বের করলে পরিষ্কার আসবে৤",
    "ওভেনের গ্লাভস পরে বের করে টিনে ১০ মিনিট ঠান্ডা করুন, তারপর র‍্যাকে তুলে পুরো ঠান্ডা হতে দিন৤",
    "গরম থাকতে কাটা একটি সাধারণ ভুল, এতে ভেঙে যায়৤ কাটার আগে হালকা গরম হওয়া পর্যন্ত অপেক্ষা করুন৤",
@@ -5048,7 +5228,11 @@
    "daruchini"
   ],
   "description": "Turró — Andorran almond nougat of honey, toasted almonds and egg white, the festive sweet of the Catalan Christmas table.",
-  "description_bn": "তুররো — মধু, ভাজা বাদাম ও ডিমের সাদা অংশ দিয়ে তৈরি অ্যান্ডোরার বাদামের নুগাট, কাতালান বড়দিনের টেবিলের উৎসবের মিষ্টি।"
+  "description_bn": "তুররো — মধু, ভাজা বাদাম ও ডিমের সাদা অংশ দিয়ে তৈরি অ্যান্ডোরার বাদামের নুগাট, কাতালান বড়দিনের টেবিলের উৎসবের মিষ্টি।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "crema-catalana-ad",
@@ -5109,7 +5293,7 @@
    "পরিবেশনের বাটি বা পাত্রে ঢেলে উপরটা সমান করুন৤ উপরে ক্লিং ফিল্ম দিয়ে ঢেকে দিন, যাতে সর না পড়ে৤",
    "কমপক্ষে ৩০ মিনিট ঠান্ডা বা জিরিয়ে নিন৤ মিষ্টি নরমভাবে জমবে আর বাটি নাড়ালে হালকা দুলবে৤",
    "ঠান্ডা হতে তাড়াহুড়া করা একটি সাধারণ ভুল, এতে মিষ্টি পাতলা থেকে যায়৤ ধৈর্য এই রেসিপির অংশ৤",
-   "ক্রেমা কাতালানা ঠান্ডা করে ক্যারামেল করা উপর ভেঙে পরিবেশন করুন৤ মোট সময় প্রায় 15 minutes plus chilling৤"
+   "ক্রেমা কাতালানা ঠান্ডা করে ক্যারামেল করা উপর ভেঙে পরিবেশন করুন৤ মোট সময় প্রায় 15 মিনিট plus chilling৤"
   ],
   "photos": [],
   "video_url": "",
@@ -5153,7 +5337,11 @@
    "butter"
   ],
   "description": "Crema catalana — silky custard scented with cinnamon and lemon, finished with a crackling caramelised sugar crust.",
-  "description_bn": "ক্রেমা কাতালানা — দারুচিনি ও লেবুর ঘ্রাণে মসৃণ কাস্টার্ড, ওপরে ক্যারামেল করা চিনির মুচমুচে স্তর।"
+  "description_bn": "ক্রেমা কাতালানা — দারুচিনি ও লেবুর ঘ্রাণে মসৃণ কাস্টার্ড, ওপরে ক্যারামেল করা চিনির মুচমুচে স্তর।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bacalla-panses-ad",
@@ -5211,7 +5399,7 @@
    "চওড়া কড়াইয়ে তেল ঢেলে মাঝারি-বেশি আঁচে ৩ মিনিট গরম করুন৤ একটু গুঁড়ো ফেলে দেখুন: সঙ্গে সঙ্গে ছ্যাঁক করে উঠতে হবে৤",
    "কিশমিশ ও পাইন বাদামসহ কড মাছ নিজের শরীর থেকে দূরে সরিয়ে একটা একটা করে আস্তে তেলে দিন৤ গরম তেলে উপর থেকে খাবার ফেলবেন না৤",
    "অল্প অল্প করে ভাজুন, কড়াই কখনো ভরে ফেলবেন না৤ বেশি দিলে তেল ঠান্ডা হয়ে যায় আর সবকিছু নরম হয়ে যায়, মচমচে হয় না৤",
-   "মোট 20 minutes ভাজুন, মাঝে একবার উল্টে, যতক্ষণ না বাইরে সোনালি ও মচমচে হয়৤",
+   "মোট 20 মিনিট ভাজুন, মাঝে একবার উল্টে, যতক্ষণ না বাইরে সোনালি ও মচমচে হয়৤",
    "ভেতরটা পুরো সেদ্ধ হওয়া চাই: মাছ কাঁটায় খুলে আসবে, মাংসে কাঁচা গোলাপি অংশ থাকবে না, আর উপরের আবরণের গন্ধ বাদামি হবে, পোড়া নয়৤",
    "ছিদ্রযুক্ত চামচ দিয়ে তুলে কাগজের উপর ২ মিনিট রেখে তেল ঝরান৤ এতে মচমচে থাকবে, তেলতেলে হবে না৤",
    "তেলে ধোঁয়া উঠতে শুরু করলে সঙ্গে সঙ্গে আঁচ কমান৤ ধোঁয়া ওঠা তেল খাবার পুড়িয়ে দেয় আর আগুন ধরতে পারে, তাই কড়াই ফেলে কোথাও যাবেন না৤",
@@ -5261,7 +5449,11 @@
    "lemon"
   ],
   "description": "Bacallà amb panses i pinyons — salt cod pan-fried with sweet raisins and toasted pine nuts, a Catalan sweet-savoury classic.",
-  "description_bn": "বাকাল্যা আম্ব পানসেস ই পিনিয়নস — মিষ্টি কিশমিশ ও ভাজা পাইন বাদাম দিয়ে প্যানে ভাজা লবণাক্ত কড মাছ, কাতালান মিষ্টি-নোনতা ধ্রুপদি খাবার।"
+  "description_bn": "বাকাল্যা আম্ব পানসেস ই পিনিয়নস — মিষ্টি কিশমিশ ও ভাজা পাইন বাদাম দিয়ে প্যানে ভাজা লবণাক্ত কড মাছ, কাতালান মিষ্টি-নোনতা ধ্রুপদি খাবার।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vedella-bolets-ad",
@@ -5325,7 +5517,7 @@
    "আঁচ মাঝারি করে পেঁয়াজ দিয়ে ৫ মিনিট নরম ও সোনালি হওয়া পর্যন্ত ভাজুন৤ তারপর রসুন ও মসলা দিয়ে ১ মিনিট নাড়ুন, যতক্ষণ না সুগন্ধ বের হয়৤",
    "টমেটো ও অন্যান্য সবজি দিয়ে নাড়ুন৤ ৩ মিনিট রান্না করুন, যতক্ষণ না টমেটো নরম হয় ও কিনারায় তেল ছাড়তে শুরু করে৤",
    "পানি ঢেলে কাঠের চামচ দিয়ে হাঁড়ির তলার বাদামি অংশ তুলে নিন, তারপর সবকিছু হালকা ফুটতে দিন৤",
-   "ঢাকনা দিয়ে আঁচ কমিয়ে 55 minutes ধরে অল্প আঁচে সেদ্ধ করুন৤ ঝোল হালকা ফুটবে, জোরে ফুটবে না, আর মাশরুমসহ গরুর মাংস নরম হয়ে যাবে৤",
+   "ঢাকনা দিয়ে আঁচ কমিয়ে 55 মিনিট ধরে অল্প আঁচে সেদ্ধ করুন৤ ঝোল হালকা ফুটবে, জোরে ফুটবে না, আর মাশরুমসহ গরুর মাংস নরম হয়ে যাবে৤",
    "মাঝপথে একবার দেখে নেড়ে দিন, যাতে তলায় না লাগে৤ ঝোল বেশি ঘন হয়ে গেলে অল্প গরম পানি দিন৤",
    "লবণ চেখে ঠিক করুন৤ মাশরুমসহ গরুর মাংস ভেতর পর্যন্ত পুরো সেদ্ধ হওয়া চাই, কোনো কাঁচা অংশ থাকবে না, আর ঝোল চামচে লেগে থাকবে৤",
    "আঁচ বন্ধ করে ৫ মিনিট জিরিয়ে নিন৤ ভেদেয়া আম্ব বোলেতস গরম গরম ভাত বা শক্ত রুটির সঙ্গে পরিবেশন করুন৤"
@@ -5374,7 +5566,11 @@
    "bay-leaf"
   ],
   "description": "Vedella amb bolets — tender beef stewed with wild mushrooms, onion and thyme, a classic Pyrenean mountain dish.",
-  "description_bn": "ভেদেয়া আম্ব বোলেতস — বুনো মাশরুম, পেঁয়াজ ও থাইম দিয়ে রান্না করা নরম গরুর মাংস, পিরেনিজ পাহাড়ের ধ্রুপদি খাবার।"
+  "description_bn": "ভেদেয়া আম্ব বোলেতস — বুনো মাশরুম, পেঁয়াজ ও থাইম দিয়ে রান্না করা নরম গরুর মাংস, পিরেনিজ পাহাড়ের ধ্রুপদি খাবার।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pollastre-prunes-ad",
@@ -5440,7 +5636,7 @@
    "আঁচ মাঝারি করে পেঁয়াজ দিয়ে ৫ মিনিট নরম ও সোনালি হওয়া পর্যন্ত ভাজুন৤ তারপর রসুন ও মসলা দিয়ে ১ মিনিট নাড়ুন, যতক্ষণ না সুগন্ধ বের হয়৤",
    "টমেটো ও অন্যান্য সবজি দিয়ে নাড়ুন৤ ৩ মিনিট রান্না করুন, যতক্ষণ না টমেটো নরম হয় ও কিনারায় তেল ছাড়তে শুরু করে৤",
    "পানি ঢেলে কাঠের চামচ দিয়ে হাঁড়ির তলার বাদামি অংশ তুলে নিন, তারপর সবকিছু হালকা ফুটতে দিন৤",
-   "ঢাকনা দিয়ে আঁচ কমিয়ে 50 minutes ধরে অল্প আঁচে সেদ্ধ করুন৤ ঝোল হালকা ফুটবে, জোরে ফুটবে না, আর প্রুনসহ মুরগি নরম হয়ে যাবে৤",
+   "ঢাকনা দিয়ে আঁচ কমিয়ে 50 মিনিট ধরে অল্প আঁচে সেদ্ধ করুন৤ ঝোল হালকা ফুটবে, জোরে ফুটবে না, আর প্রুনসহ মুরগি নরম হয়ে যাবে৤",
    "মাঝপথে একবার দেখে নেড়ে দিন, যাতে তলায় না লাগে৤ ঝোল বেশি ঘন হয়ে গেলে অল্প গরম পানি দিন৤",
    "লবণ চেখে ঠিক করুন৤ প্রুনসহ মুরগি ভেতর পর্যন্ত পুরো সেদ্ধ হওয়া চাই, কোনো কাঁচা অংশ থাকবে না, আর ঝোল চামচে লেগে থাকবে৤",
    "আঁচ বন্ধ করে ৫ মিনিট জিরিয়ে নিন৤ পোল্যাস্ত্রে আম্ব প্রুনেস গরম গরম ভাত বা আলুর ভর্তার সঙ্গে পরিবেশন করুন৤"
@@ -5489,7 +5685,11 @@
    "lemon"
   ],
   "description": "Pollastre amb prunes — Andorran roast chicken slow-cooked with sweet prunes, onion and herbs in the Catalan mountain style.",
-  "description_bn": "পোল্যাস্ত্রে আম্ব প্রুনেস — মিষ্টি প্রুন, পেঁয়াজ ও ভেষজ দিয়ে ধীরে রান্না করা অ্যান্ডোরার রোস্ট মুরগি, কাতালান পাহাড়ি ধাঁচে।"
+  "description_bn": "পোল্যাস্ত্রে আম্ব প্রুনেস — মিষ্টি প্রুন, পেঁয়াজ ও ভেষজ দিয়ে ধীরে রান্না করা অ্যান্ডোরার রোস্ট মুরগি, কাতালান পাহাড়ি ধাঁচে।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "xai-brasa-ad",
@@ -5603,7 +5803,11 @@
    "parsley"
   ],
   "description": "Charcoal-grilled lamb with garlic and mountain herbs, an Andorran mountain feast dish.",
-  "description_bn": "রসুন ও পাহাড়ি ভেষজ দিয়ে কাঠকয়লায় গ্রিল করা ভেড়ার মাংস, অ্যান্ডোরার পাহাড়ি ভোজের পদ।"
+  "description_bn": "রসুন ও পাহাড়ি ভেষজ দিয়ে কাঠকয়লায় গ্রিল করা ভেড়ার মাংস, অ্যান্ডোরার পাহাড়ি ভোজের পদ।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "coca-xocolata-ad",
@@ -5716,7 +5920,11 @@
    "almond"
   ],
   "description": "Sweet flat chocolate cake, baked for village festivals in Andorra.",
-  "description_bn": "মিষ্টি চ্যাপ্টা চকলেট কেক, অ্যান্ডোরার গ্রামের উৎসবে বেক করা হয়।"
+  "description_bn": "মিষ্টি চ্যাপ্টা চকলেট কেক, অ্যান্ডোরার গ্রামের উৎসবে বেক করা হয়।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pa-pages-ad",
@@ -5826,7 +6034,11 @@
    "rosemary"
   ],
   "description": "Crusty country bread with a dense crumb, the everyday loaf of Andorran villages.",
-  "description_bn": "মচমচে খোসাযুক্ত ঘন গ্রামীণ পাউরুটি, অ্যান্ডোরার গ্রামের প্রতিদিনের রুটি।"
+  "description_bn": "মচমচে খোসাযুক্ত ঘন গ্রামীণ পাউরুটি, অ্যান্ডোরার গ্রামের প্রতিদিনের রুটি।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "xocolata-tassa-ad",
@@ -5929,7 +6141,11 @@
    "cream"
   ],
   "description": "Thick hot drinking chocolate served in a cup, a beloved Andorran winter warmer.",
-  "description_bn": "কাপে পরিবেশিত ঘন গরম চকলেট পানীয়, অ্যান্ডোরার প্রিয় শীতকালীন পানীয়।"
+  "description_bn": "কাপে পরিবেশিত ঘন গরম চকলেট পানীয়, অ্যান্ডোরার প্রিয় শীতকালীন পানীয়।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fricando-ad",
@@ -6044,7 +6260,11 @@
    "bay-leaf"
   ],
   "description": "Slow-braised veal with mushrooms in tomato sauce, a Catalan stew loved across Andorra.",
-  "description_bn": "টমেটো সসে মাশরুম দিয়ে ধীরে রান্না করা ভিয়েল, অ্যান্ডোরা জুড়ে প্রিয় কাতালান ঝোল।"
+  "description_bn": "টমেটো সসে মাশরুম দিয়ে ধীরে রান্না করা ভিয়েল, অ্যান্ডোরা জুড়ে প্রিয় কাতালান ঝোল।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-farigola-ad",
@@ -6154,7 +6374,11 @@
    "paprika"
   ],
   "description": "Thyme and garlic bread soup topped with a poached egg, an old Pyrenean mountain soup.",
-  "description_bn": "থাইম ও রসুনের পাউরুটির স্যুপ, উপরে পোচ করা ডিম — পিরেনিজের পুরনো পাহাড়ি স্যুপ।"
+  "description_bn": "থাইম ও রসুনের পাউরুটির স্যুপ, উপরে পোচ করা ডিম — পিরেনিজের পুরনো পাহাড়ি স্যুপ।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bacalla-samfaina-ad",
@@ -6265,7 +6489,11 @@
    "black-pepper"
   ],
   "description": "Salt cod cooked with samfaina vegetables, a classic Catalan dish of the Pyrenees.",
-  "description_bn": "সামফাইনা সবজি দিয়ে রান্না করা লবণাক্ত কড মাছ, পিরেনিজের ক্লাসিক কাতালান পদ।"
+  "description_bn": "সামফাইনা সবজি দিয়ে রান্না করা লবণাক্ত কড মাছ, পিরেনিজের ক্লাসিক কাতালান পদ।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pollastre-samfaina-ad",
@@ -6376,7 +6604,11 @@
    "black-pepper"
   ],
   "description": "Chicken braised with samfaina, the Catalan stew of aubergine, pepper and tomato.",
-  "description_bn": "সামফাইনা দিয়ে রান্না করা মুরগি — বেগুন, ক্যাপসিকাম ও টমেটোর কাতালান ঝোল।"
+  "description_bn": "সামফাইনা দিয়ে রান্না করা মুরগি — বেগুন, ক্যাপসিকাম ও টমেটোর কাতালান ঝোল।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "truita-bolets-ad",
@@ -6487,7 +6719,11 @@
    "thyme"
   ],
   "description": "Mushroom omelette, golden outside and soft inside, a simple Andorran tavern dish.",
-  "description_bn": "মাশরুমের অমলেট, বাইরে সোনালি ও ভেতরে নরম, অ্যান্ডোরার সাধারণ সরাইখানার পদ।"
+  "description_bn": "মাশরুমের অমলেট, বাইরে সোনালি ও ভেতরে নরম, অ্যান্ডোরার সাধারণ সরাইখানার পদ।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bolets-allioli-ad",
@@ -6595,7 +6831,11 @@
    "thyme"
   ],
   "description": "Wild Pyrenean mushrooms served with garlic allioli, a rustic Andorran mountain dish.",
-  "description_bn": "রসুনের আলিওলি দিয়ে পরিবেশিত পিরেনিজ পর্বতের বুনো মাশরুম, অ্যান্ডোরার গ্রামীণ পাহাড়ি পদ।"
+  "description_bn": "রসুনের আলিওলি দিয়ে পরিবেশিত পিরেনিজ পর্বতের বুনো মাশরুম, অ্যান্ডোরার গ্রামীণ পাহাড়ি পদ।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bacalla-llauna-andorra",
@@ -6621,12 +6861,12 @@
    "Lemon - 1 (optional, wedges)"
   ],
   "ingredients_bn": [
-   "লবণ কড - 400 g (লবণ ছাড়ানো)",
-   "রসুন - ২ চা চামচ (10 g)",
+   "লবণ কড - 400 গ্রাম (লবণ ছাড়ানো)",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
    "জলপাই তেল - ৪ টেবিল চামচ",
-   "টমেটো - 200 g",
-   "শুকনা মরিচ - ১ চা চামচ (5 g)",
-   "পেঁয়াজ - 150 g",
+   "টমেটো - 200 গ্রাম",
+   "শুকনা মরিচ - ১ চা চামচ (5 গ্রাম)",
+   "পেঁয়াজ - 150 গ্রাম",
    "লবণ - ১/২ চা চামচ (স্বাদমতো)",
    "লেবু - ১টি (ঐচ্ছিক, টুকরো)"
   ],
@@ -6647,7 +6887,7 @@
   "steps_bn": [
    "প্রথমে কডের লবণ ছাড়ান: লবণ কড বড় বাটিতে ঠান্ডা পানিতে ফ্রিজে ২৪ ঘণ্টা ভিজিয়ে রাখুন, ৩-৪ বার পানি বদলান৤ এটা অপরিহার্য — লবণ না ছাড়ানো কড খাওয়ার পক্ষে অনেক বেশি নোনতা৤",
    "কডের পানি ঝরিয়ে ঠান্ডা পানিতে ধুয়ে মুছে নিন৤ ৪ সমান টুকরো করে কেটে কোনো কাঁটা থাকলে চিমটা দিয়ে তুলে ফেলুন৤",
-   "ওভেন ২০০°C-এ গরম করুন৤ অগভীর ধাতব বেকিং টিন, ঐতিহ্যবাহী লিয়াউনা, বা যেকোনো ওভেন-নিরাপদ পাত্র নিন৤",
+   "ওভেন ২০০°সে-এ গরম করুন৤ অগভীর ধাতব বেকিং টিন, ঐতিহ্যবাহী লিয়াউনা, বা যেকোনো ওভেন-নিরাপদ পাত্র নিন৤",
    "পেঁয়াজ পাতলা করে কাটুন ও টমেটো ছোট করে কাটুন৤ রসুন কুচিয়ে শুকনা মরিচ গুঁড়ো করে নিন৤",
    "কড়াইয়ে ২ টেবিল চামচ জলপাই তেল মাঝারি আঁচে গরম করুন৤ পেঁয়াজ ৪-৫ মিনিট ভাজুন যতক্ষণ না নরম ও কিনারায় সোনালি হয়৤",
    "রসুন ও মরিচের গুঁড়ো দিয়ে ১ মিনিট ভাজুন যতক্ষণ না গন্ধ ছড়ায়, নাড়ুন যাতে রসুন না পোড়ে৤",
@@ -6700,7 +6940,11 @@
    "lemon"
   ],
   "description": "Salt cod baked in a tin with garlic, tomato and paprika — a Catalan-Andorran classic.",
-  "description_bn": "রসুন, টমেটো ও পাপরিকা দিয়ে টিনে বেক করা লবণাক্ত কড মাছ — কাতালান-অ্যান্ডোরান ক্লাসিক পদ।"
+  "description_bn": "রসুন, টমেটো ও পাপরিকা দিয়ে টিনে বেক করা লবণাক্ত কড মাছ — কাতালান-অ্যান্ডোরান ক্লাসিক পদ।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pollastre-brasa-andorra",
@@ -6727,15 +6971,15 @@
    "Tomato - 200 g (optional)"
   ],
   "ingredients_bn": [
-   "মুরগি - 600 g (হাড়সহ টুকরো)",
-   "রসুন - ২ চা চামচ (10 g)",
+   "মুরগি - 600 গ্রাম (হাড়সহ টুকরো)",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
    "লেবু - ১টি (রস)",
    "জলপাই তেল - ৩ টেবিল চামচ",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "পেঁয়াজ - 150 g",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "পেঁয়াজ - 150 গ্রাম",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "আলু - 400 g (ঐচ্ছিক)",
-   "টমেটো - 200 g (ঐচ্ছিক)"
+   "আলু - 400 গ্রাম (ঐচ্ছিক)",
+   "টমেটো - 200 গ্রাম (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Cut the chicken into even bone-in pieces about 6 cm across, rinse briefly and pat very dry. Dry skin crisps far better than wet skin. Wash your hands after touching raw chicken.",
@@ -6808,7 +7052,11 @@
    "tomato"
   ],
   "description": "Chicken grilled over embers with garlic, lemon and olive oil, an Andorran mountain dish.",
-  "description_bn": "রসুন, লেবু ও জলপাইয়ের তেলে কয়লার উপর গ্রিল করা মুরগি, অ্যান্ডোরার পাহাড়ি পদ।"
+  "description_bn": "রসুন, লেবু ও জলপাইয়ের তেলে কয়লার উপর গ্রিল করা মুরগি, অ্যান্ডোরার পাহাড়ি পদ।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "truita-patates-andorra",
@@ -6834,12 +7082,12 @@
   ],
   "ingredients_bn": [
    "ডিম - ৬টি",
-   "আলু - 400 g",
-   "পেঁয়াজ - 150 g",
+   "আলু - 400 গ্রাম",
+   "পেঁয়াজ - 150 গ্রাম",
    "জলপাই তেল - ৪ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "ক্যাপসিকাম - 200 g (ঐচ্ছিক, ছোট করে কাটা)"
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "ক্যাপসিকাম - 200 গ্রাম (ঐচ্ছিক, ছোট করে কাটা)"
   ],
   "steps_en": [
    "Peel the potatoes and cut them into thin slices about 3 mm thick. Try to keep the slices even so they cook at the same speed.",
@@ -6911,7 +7159,11 @@
    "capsicum"
   ],
   "description": "Thick potato and onion omelette, golden outside and soft inside — an Andorran everyday plate.",
-  "description_bn": "মোটা আলু ও পেঁয়াজের অমলেট, বাইরে সোনালি ভেতরে নরম — অ্যান্ডোরার প্রতিদিনের প্লেট।"
+  "description_bn": "মোটা আলু ও পেঁয়াজের অমলেট, বাইরে সোনালি ভেতরে নরম — অ্যান্ডোরার প্রতিদিনের প্লেট।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-ceba-andorra",
@@ -6937,14 +7189,14 @@
    "Swiss Cheese - 100 g (optional, grated)"
   ],
   "ingredients_bn": [
-   "পেঁয়াজ - 400 g",
-   "পাউরুটি - 200 g (শক্ত, স্লাইস করা)",
-   "মাখন - ৩ টেবিল চামচ (45 g)",
+   "পেঁয়াজ - 400 গ্রাম",
+   "পাউরুটি - 200 গ্রাম (শক্ত, স্লাইস করা)",
+   "মাখন - ৩ টেবিল চামচ (45 গ্রাম)",
    "গরুর স্টক - ১ লিটার",
-   "গোলমরিচ - ১/২ চা চামচ (2 g)",
-   "রসুন - ২ চা চামচ (10 g)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম)",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "সুইস পনির - 100 g (ঐচ্ছিক, কোরা)"
+   "সুইস পনির - 100 গ্রাম (ঐচ্ছিক, কোরা)"
   ],
   "steps_en": [
    "Peel the onions and slice them thinly into half-rings. Four hundred grams is about 4 medium onions; slicing them evenly helps them cook at the same speed.",
@@ -7016,7 +7268,11 @@
    "swiss-cheese"
   ],
   "description": "Sweet onion soup with bread and butter, an Andorran mountain warming bowl.",
-  "description_bn": "রুটি ও মাখন দিয়ে মিষ্টি পেঁয়াজের স্যুপ, অ্যান্ডোরার পাহাড়ি উষ্ণতার বাটি।"
+  "description_bn": "রুটি ও মাখন দিয়ে মিষ্টি পেঁয়াজের স্যুপ, অ্যান্ডোরার পাহাড়ি উষ্ণতার বাটি।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sopa-galets-andorra",
@@ -7130,7 +7386,11 @@
    "parsley"
   ],
   "description": "Festive Catalan broth with large shell pasta, chicken and beef — the Christmas soup of the Pyrenees.",
-  "description_bn": "বড় খোলস পাস্তা, মুরগি ও গরুর মাংসের উৎসবের কাতালান ঝোল — পিরেনিজের বড়দিনের স্যুপ।"
+  "description_bn": "বড় খোলস পাস্তা, মুরগি ও গরুর মাংসের উৎসবের কাতালান ঝোল — পিরেনিজের বড়দিনের স্যুপ।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "panellets-andorra",
@@ -7236,7 +7496,11 @@
    "daruchini"
   ],
   "description": "Small marzipan sweets rolled in pine nuts, the Catalan All Saints' Day treat baked across Andorra.",
-  "description_bn": "পাইন বাদামে মোড়ানো ছোট মার্জিপান মিষ্টি, অ্যান্ডোরা জুড়ে বেক করা কাতালান অল সেন্টস ডের খাবার।"
+  "description_bn": "পাইন বাদামে মোড়ানো ছোট মার্জিপান মিষ্টি, অ্যান্ডোরা জুড়ে বেক করা কাতালান অল সেন্টস ডের খাবার।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fideua-andorra",
@@ -7357,7 +7621,11 @@
    "parsley"
   ],
   "description": "Catalan noodle paella: short vermicelli toasted and simmered with prawns, mussels and saffron-scented stock.",
-  "description_bn": "কাতালান নুডল পায়েলা: ছোট ভার্মিসেলি ভেজে চিংড়ি, ঝিনুক ও জাফরানের গন্ধের ঝোলে রান্না।"
+  "description_bn": "কাতালান নুডল পায়েলা: ছোট ভার্মিসেলি ভেজে চিংড়ি, ঝিনুক ও জাফরানের গন্ধের ঝোলে রান্না।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "suquet-andorra",
@@ -7474,7 +7742,11 @@
    "lemon"
   ],
   "description": "Catalan fisherman's stew of monkfish and potatoes simmered in a tomato, garlic and paprika sauce.",
-  "description_bn": "টমেটো, রসুন ও পাপরিকার সসে আলু দিয়ে রান্না মঙ্কফিশের কাতালান জেলেদের স্টু।"
+  "description_bn": "টমেটো, রসুন ও পাপরিকার সসে আলু দিয়ে রান্না মঙ্কফিশের কাতালান জেলেদের স্টু।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pa-amb-tomaquet-andorra",
@@ -7574,7 +7846,11 @@
    "capsicum"
   ],
   "description": "Crusty bread rubbed with ripe tomato and garlic, drizzled with olive oil — the Catalan table bread of Andorra.",
-  "description_bn": "পাকা টমেটো ও রসুন ঘষা মুচমুচে রুটি, জলপাই তেল ছিটিয়ে — অ্যান্ডোরার কাতালান টেবিলের রুটি।"
+  "description_bn": "পাকা টমেটো ও রসুন ঘষা মুচমুচে রুটি, জলপাই তেল ছিটিয়ে — অ্যান্ডোরার কাতালান টেবিলের রুটি।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "xai-rostit-andorra",
@@ -7692,7 +7968,11 @@
    "lemon"
   ],
   "description": "Lamb roasted in the Pyrenean mountain style with rosemary, garlic and thyme, served with roast potatoes.",
-  "description_bn": "রোজমেরি, রসুন ও থাইম দিয়ে পিরেনিয়ান পাহাড়ি ধাঁচে রোস্ট করা ভেড়ার মাংস, রোস্ট আলুর সঙ্গে পরিবেশিত।"
+  "description_bn": "রোজমেরি, রসুন ও থাইম দিয়ে পিরেনিয়ান পাহাড়ি ধাঁচে রোস্ট করা ভেড়ার মাংস, রোস্ট আলুর সঙ্গে পরিবেশিত।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "conill-xocolata",
@@ -7720,16 +8000,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "খরগোশের মাংস - ৫০০ g",
-   "কোকো পাউডার - ২ টেবিল চামচ (15 g)",
-   "টমেটো - ২০০ g (২টি মাঝারি টমেটো)",
-   "পেঁয়াজ - ২০০ g (২টি মাঝারি পেঁয়াজ)",
-   "রসুন - ৪ কোয়া (15 g)",
+   "খরগোশের মাংস - ৫০০ গ্রাম",
+   "কোকো পাউডার - ২ টেবিল চামচ (15 গ্রাম)",
+   "টমেটো - ২০০ গ্রাম (২টি মাঝারি টমেটো)",
+   "পেঁয়াজ - ২০০ গ্রাম (২টি মাঝারি পেঁয়াজ)",
+   "রসুন - ৪ কোয়া (15 গ্রাম)",
    "জলপাই তেল - ৩ টেবিল চামচ",
-   "কাঠবাদাম - ৬০ g (ঐচ্ছিক)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
+   "কাঠবাদাম - ৬০ গ্রাম (ঐচ্ছিক)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Cut 500 g rabbit into even jointed pieces and pat them dry with a clean cloth. Dry meat browns far better than wet meat. Wash your hands after touching raw meat.",
@@ -7802,7 +8082,11 @@
    "black-pepper"
   ],
   "description": "Rabbit stewed in a medieval-style chocolate sauce, a Catalan-Andorran mountain classic.",
-  "description_bn": "মধ্যযুগীয় ধাঁচের চকলেট সসে রান্না করা খরগোশ, কাতালান-আন্দোরান পাহাড়ি খাবার।"
+  "description_bn": "মধ্যযুগীয় ধাঁচের চকলেট সসে রান্না করা খরগোশ, কাতালান-আন্দোরান পাহাড়ি খাবার।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "patates-al-caliu",
@@ -7829,15 +8113,15 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "আলু - ৪০০ g",
-   "মাখন - ৩০ g",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
-   "রসুন - ৪ কোয়া (15 g)",
-   "পার্সলে - ৩০ g (১ ছোট আঁটি)",
+   "আলু - ৪০০ গ্রাম",
+   "মাখন - ৩০ গ্রাম",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
+   "রসুন - ৪ কোয়া (15 গ্রাম)",
+   "পার্সলে - ৩০ গ্রাম (১ ছোট আঁটি)",
    "জলপাই তেল - ৩ টেবিল চামচ",
-   "গোলমরিচ - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
    "লেবু - ১টি (ঐচ্ছিক)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Choose 400 g potatoes of a similar size so they cook evenly. Scrub them well under cold water and pat dry; leave the skins on for a rustic, crisp result.",
@@ -7910,7 +8194,11 @@
    "lemon"
   ],
   "description": "Potatoes baked in the embers until fluffy inside, served with garlic butter.",
-  "description_bn": "কয়লায় বেকড আলু, ভেতরে নরম, রসুন-মাখন দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "কয়লায় বেকড আলু, ভেতরে নরম, রসুন-মাখন দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "torrijas-andorra",
@@ -7938,16 +8226,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ময়দা - ৪০০ g",
-   "দুধ - ২৫০ ml",
+   "ময়দা - ৪০০ গ্রাম",
+   "দুধ - ২৫০ মিলি",
    "ডিম - ৪টি ডিম",
-   "ক্যাস্টার সুগার - ১০০ g",
-   "দারুচিনি - ১/২ চা চামচ (2 g)",
-   "মাখন - ৩০ g",
+   "ক্যাস্টার সুগার - ১০০ গ্রাম",
+   "দারুচিনি - ১/২ চা চামচ (2 গ্রাম)",
+   "মাখন - ৩০ গ্রাম",
    "লেবু - ১টি (ঐচ্ছিক)",
-   "মধু - ২ টেবিল চামচ (30 g) (ঐচ্ছিক)",
+   "মধু - ২ টেবিল চামচ (30 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Put 400 g refined flour and 1 teaspoon salt in a large bowl. Add about 200 ml lukewarm water a little at a time and mix into a firm dough, then knead for 6 minutes until smooth.",
@@ -8020,7 +8308,11 @@
    "modhu"
   ],
   "description": "Bread soaked in milk and egg, fried and dusted with sugar and cinnamon — the Lent sweet.",
-  "description_bn": "দুধ ও ডিমে ভেজানো রুটি ভেজে চিনি ও দারুচিনি ছিটানো — লেন্টের মিষ্টি।"
+  "description_bn": "দুধ ও ডিমে ভেজানো রুটি ভেজে চিনি ও দারুচিনি ছিটানো — লেন্টের মিষ্টি।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bunyols-andorra",
@@ -8048,16 +8340,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ময়দা - ৪০০ g",
-   "ক্যাস্টার সুগার - ১০০ g",
-   "ইস্ট - ২ চা চামচ (7 g)",
+   "ময়দা - ৪০০ গ্রাম",
+   "ক্যাস্টার সুগার - ১০০ গ্রাম",
+   "ইস্ট - ২ চা চামচ (7 গ্রাম)",
    "ডিম - ৪টি ডিম",
-   "দুধ - ২৫০ ml",
+   "দুধ - ২৫০ মিলি",
    "সূর্যমুখী তেল - ৩ টেবিল চামচ",
    "লেবু - ১টি (ঐচ্ছিক)",
    "ভ্যানিলা বিন - ১ চা চামচ ভ্যানিলা এসেন্স (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Put 400 g refined flour, 100 g caster sugar, 2 teaspoons yeast and 1 teaspoon salt in a large bowl and mix well.",
@@ -8130,7 +8422,11 @@
    "vanilla-bean"
   ],
   "description": "Light deep-fried sweet dough fritters dusted with sugar, eaten at Carnival and fairs.",
-  "description_bn": "চিনি ছিটানো হালকা ভাজা মিষ্টি ময়দার ফ্রিটার, কার্নিভাল ও মেলায় খাওয়া হয়।"
+  "description_bn": "চিনি ছিটানো হালকা ভাজা মিষ্টি ময়দার ফ্রিটার, কার্নিভাল ও মেলায় খাওয়া হয়।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "trucha-andorrana",
@@ -8158,16 +8454,16 @@
    "Water - 500 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ট্রাউট মাছ - ৫০০ g",
-   "কাঠবাদাম - ৬০ g",
-   "মাখন - ৩০ g",
-   "রসুন - ৪ কোয়া (15 g)",
+   "ট্রাউট মাছ - ৫০০ গ্রাম",
+   "কাঠবাদাম - ৬০ গ্রাম",
+   "মাখন - ৩০ গ্রাম",
+   "রসুন - ৪ কোয়া (15 গ্রাম)",
    "লেবু - ১টি",
-   "পার্সলে - ৩০ g (১ ছোট আঁটি)",
-   "আলু - ৪০০ g (ঐচ্ছিক)",
-   "গোলমরিচ - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
+   "পার্সলে - ৩০ গ্রাম (১ ছোট আঁটি)",
+   "আলু - ৪০০ গ্রাম (ঐচ্ছিক)",
+   "গোলমরিচ - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Rinse 500 g trout under cold water and pat dry with paper towels, inside and out. Dry fish fries far better than wet fish. Wash your hands after touching raw fish.",
@@ -8240,7 +8536,11 @@
    "black-pepper"
   ],
   "description": "Mountain trout sautéed with almonds and butter, the classic Andorran river dish.",
-  "description_bn": "বাদাম ও মাখনে ভাজা পাহাড়ি ট্রাউট মাছ, আন্দোরার বিখ্যাত নদীর খাবার।"
+  "description_bn": "বাদাম ও মাখনে ভাজা পাহাড়ি ট্রাউট মাছ, আন্দোরার বিখ্যাত নদীর খাবার।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mel-i-mato",
@@ -8343,7 +8643,11 @@
    "daruchini"
   ],
   "description": "Andorran fresh curd cheese with honey and walnuts, a simple mountain dessert.",
-  "description_bn": "অ্যান্ডোরার তাজা ছানার পনির, মধু ও আখরোট দিয়ে, সহজ পাহাড়ি মিষ্টি।"
+  "description_bn": "অ্যান্ডোরার তাজা ছানার পনির, মধু ও আখরোট দিয়ে, সহজ পাহাড়ি মিষ্টি।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "coca-de-recapte",
@@ -8454,7 +8758,11 @@
    "parsley"
   ],
   "description": "Andorran flatbread topped with roasted peppers and eggplant, a mountain classic.",
-  "description_bn": "অ্যান্ডোরার ফ্ল্যাটব্রেড, ওপরে ভাজা মরিচ ও বেগুন, পাহাড়ি ক্লাসিক খাবার।"
+  "description_bn": "অ্যান্ডোরার ফ্ল্যাটব্রেড, ওপরে ভাজা মরিচ ও বেগুন, পাহাড়ি ক্লাসিক খাবার।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mountain-rice",
@@ -8568,7 +8876,11 @@
    "tomato"
   ],
   "description": "Mountain rice with chicken, lamb and mushrooms, cooked in the Andorran bordes.",
-  "description_bn": "মুরগি, ভেড়া ও মাশরুমসহ পাহাড়ি ভাত, আন্দোরান বোর্দে রান্না।"
+  "description_bn": "মুরগি, ভেড়া ও মাশরুমসহ পাহাড়ি ভাত, আন্দোরান বোর্দে রান্না।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "escudella",
@@ -8683,7 +8995,11 @@
    "roshun"
   ],
   "description": "Andorra's national winter stew of chicken, beef, chickpeas and vegetables, served with pasta; halal version, no pork.",
-  "description_bn": "মুরগি, গরুর মাংস, ছোলা ও সবজির অ্যান্ডোরার জাতীয় শীতের স্টু, পাস্তা দিয়ে পরিবেশন করা হয়; হালাল সংস্করণ, শূকর নেই।"
+  "description_bn": "মুরগি, গরুর মাংস, ছোলা ও সবজির অ্যান্ডোরার জাতীয় শীতের স্টু, পাস্তা দিয়ে পরিবেশন করা হয়; হালাল সংস্করণ, শূকর নেই।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "coca-sant-joan",
@@ -8789,7 +9105,11 @@
   ],
   "optional": [],
   "description": "Sweet flat bread topped with candied fruit and pine nuts, eaten on the night of Sant Joan.",
-  "description_bn": "ক্যান্ডিড ফল ও পাইন বাদাম দিয়ে সাজানো মিষ্টি ফ্ল্যাটব্রেড, সান্ত জোয়ানের রাতে খাওয়া হয়।"
+  "description_bn": "ক্যান্ডিড ফল ও পাইন বাদাম দিয়ে সাজানো মিষ্টি ফ্ল্যাটব্রেড, সান্ত জোয়ানের রাতে খাওয়া হয়।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "crema-andorrana",
@@ -8893,7 +9213,11 @@
    "cream"
   ],
   "description": "Andorra’s custard dessert, flavoured with lemon peel and cinnamon, finished with caramelised sugar.",
-  "description_bn": "অ্যান্ডোরার কাস্টার্ড মিষ্টি, লেবুর খোসা ও দারুচিনির স্বাদে, উপরে ক্যারামেল চিনি দিয়ে।"
+  "description_bn": "অ্যান্ডোরার কাস্টার্ড মিষ্টি, লেবুর খোসা ও দারুচিনির স্বাদে, উপরে ক্যারামেল চিনি দিয়ে।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "canelons-andorrana",
@@ -9005,7 +9329,11 @@
    "nutmeg"
   ],
   "description": "Andorran-style cannelloni filled with minced beef and covered in béchamel — halal version.",
-  "description_bn": "আন্দোরান ধাঁচের ক্যানেলোনি, কিমা গরু ভরে বেচামেল সস দিয়ে ঢাকা — হালাল সংস্করণ।"
+  "description_bn": "আন্দোরান ধাঁচের ক্যানেলোনি, কিমা গরু ভরে বেচামেল সস দিয়ে ঢাকা — হালাল সংস্করণ।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "escudella-halal",
@@ -9116,7 +9444,11 @@
    "tomato"
   ],
   "description": "Hearty winter stew of beef, chicken, vegetables and pasta — halal version, no pork.",
-  "description_bn": "গরু, মুরগি, সবজি ও পাস্তার ভারী শীতের স্টু — হালাল সংস্করণ, শূকর নেই।"
+  "description_bn": "গরু, মুরগি, সবজি ও পাস্তার ভারী শীতের স্টু — হালাল সংস্করণ, শূকর নেই।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cunillo",
@@ -9231,7 +9563,11 @@
    "parsley"
   ],
   "description": "Andorran rabbit stewed in tomato and herbs.",
-  "description_bn": "টমেটো ও ভেষজে রান্না করা অ্যান্ডোরার খরগোশের স্টু।"
+  "description_bn": "টমেটো ও ভেষজে রান্না করা অ্যান্ডোরার খরগোশের স্টু।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "trinxat",
@@ -9337,7 +9673,11 @@
    "piyaj"
   ],
   "description": "Andorra's mashed cabbage and potato cake — Catalan-shared dish, halal beef version, no pork.",
-  "description_bn": "অ্যান্ডোরার মাখানো বাঁধাকপি ও আলুর কেক — কাতালানদের সাথে ভাগ করা খাবার, হালাল গরুর সংস্করণ, শূকর ছাড়া।"
+  "description_bn": "অ্যান্ডোরার মাখানো বাঁধাকপি ও আলুর কেক — কাতালানদের সাথে ভাগ করা খাবার, হালাল গরুর সংস্করণ, শূকর ছাড়া।",
+  "cuisines": [
+   "Andorra"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "xai-bolets-ad",
@@ -9399,7 +9739,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 789.5,
    "protein": 45.7,
@@ -9443,7 +9783,10 @@
   "description": "Lamb simmered with wild mushrooms, onion and tomato.",
   "description_bn": "বুনো মাশরুম, পেঁয়াজ ও টমেটো দিয়ে রান্না করা ভেড়ার মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "truita-all-ad",
@@ -9479,7 +9822,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Egg and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Egg and stir to mix everything together.",
@@ -9489,7 +9832,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ডিম ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9501,7 +9844,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 540.8,
    "protein": 19.6,
@@ -9543,7 +9886,10 @@
   "description": "Golden garlic omelette with parsley, a Catalan classic.",
   "description_bn": "পার্সলে দিয়ে তৈরি সোনালি রসুনের অমলেট, কাতালান ধ্রুপদী পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "coca-cabell-angel-ad",
@@ -9581,16 +9927,16 @@
    "দারুচিনি"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Pumpkin, Sugar, Yeast and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
-   "Add Moida (Refined Flour), Pumpkin, Sugar, Yeast and Lemon and stir to mix everything together.",
+   "Add Refined Flour, Pumpkin, Sugar, Yeast and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Almond, Pine Nuts (Chilgoza) and Cinnamon near the end so they stay fresh.",
+   "Stir in Almond, Pine Nuts and Cinnamon near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, কুমড়া, চিনি, ইস্ট ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "ময়দা, কুমড়া, চিনি, ইস্ট ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -9601,7 +9947,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1311.5,
    "protein": 34.9,
@@ -9644,7 +9990,10 @@
   "description": "Sweet coca topped with candied pumpkin hair jam.",
   "description_bn": "মিষ্টি কুমড়োর জ্যাম দিয়ে সাজানো মিষ্টি কোকা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "fideus-cloisses-ad",
@@ -9686,17 +10035,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Vermicelli (Semai), Clams, Tomato, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Clams, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Saffron and stir until fragrant.",
-   "Add Vermicelli (Semai), Clams and Tomato and stir to mix everything together.",
+   "Add Vermicelli, Clams and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon, Black Pepper and Capsicum near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "সেমাই, ক্ল্যাম, টমেটো, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ক্ল্যাম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর জাফরান দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "সেমাই, ক্ল্যাম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9708,7 +10057,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 775.9,
    "protein": 36.8,
@@ -9753,7 +10102,10 @@
   "description": "Thin pasta simmered with clams, tomato and saffron.",
   "description_bn": "ক্ল্যাম, টমেটো ও জাফরান দিয়ে রান্না করা পাতলা পাস্তা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "arros-calamars-ad",
@@ -9795,17 +10147,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Squid, Tomato, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Squid, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Saffron and stir until fragrant.",
-   "Add Basmati Rice (General), Squid and Tomato and stir to mix everything together.",
+   "Add Basmati Rice, Squid and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon, Black Pepper and Capsicum near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বাসমতি চাল (সাধারণ), স্কুইড, টমেটো, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বাসমতি চাল (সাধারণ), স্কুইড, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর জাফরান দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বাসমতি চাল (সাধারণ), স্কুইড ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9817,7 +10169,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1209.9,
    "protein": 50.4,
@@ -9862,7 +10214,10 @@
   "description": "Rice simmered with tender squid, tomato and saffron.",
   "description_bn": "নরম স্কুইড, টমেটো ও জাফরান দিয়ে রান্না করা ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "sopa-gambes-ad",
@@ -9902,10 +10257,10 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Prawn, Tomato, Onion and Basmati Rice (General) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Prawn, Tomato, Onion and Basmati Rice — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Paprika and stir until fragrant.",
-   "Add Prawn, Tomato and Basmati Rice (General) and stir to mix everything together.",
+   "Add Prawn, Tomato and Basmati Rice and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon, Parsley and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -9924,7 +10279,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1155.4,
    "protein": 54.4,
@@ -9968,7 +10323,10 @@
   "description": "Rich prawn soup with tomato, rice and sweet paprika.",
   "description_bn": "টমেটো, ভাত ও মিষ্টি পাপরিকা দিয়ে তৈরি সমৃদ্ধ চিংড়ির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "calamars-farcits-ad",
@@ -10008,7 +10366,7 @@
    "জলপাই তেল"
   ],
   "steps_en": [
-   "Wash and prepare Squid, Beef, Onion, Tomato, Breadcrumbs and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Squid, Beef, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Squid, Beef, Tomato and Breadcrumbs and stir to mix everything together.",
@@ -10018,7 +10376,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "স্কুইড, গরুর মাংস, পেঁয়াজ, টমেটো, ব্রেডক্রাম্ব ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্কুইড, গরুর মাংস, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "স্কুইড, গরুর মাংস, টমেটো ও ব্রেডক্রাম্ব দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10030,7 +10388,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1293.3,
    "protein": 106.0,
@@ -10074,7 +10432,10 @@
   "description": "Squid stuffed with seasoned minced beef in tomato sauce.",
   "description_bn": "মশলাদার কিমা করা গরুর মাংস ভরে টমেটো সসে রান্না করা স্কুইড।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "peix-salsa-verda-ad",
@@ -10114,17 +10475,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Cod, Onion, Parsley, Moida (Refined Flour) and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cod, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Cod, Moida (Refined Flour) and Lemon and stir to mix everything together.",
+   "Add Cod, Refined Flour and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper, Tomato and Capsicum near the end so they stay fresh.",
    "Sprinkle over Parsley and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কড মাছ, পেঁয়াজ, পার্সলে, ময়দা ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কড মাছ, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "কড মাছ, ময়দা ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10136,7 +10497,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1153.8,
    "protein": 52.5,
@@ -10180,7 +10541,10 @@
   "description": "Cod in a green parsley and garlic sauce.",
   "description_bn": "পার্সলে ও রসুনের সবুজ সসে রান্না করা কড মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "bacalla-tomata-ad",
@@ -10220,7 +10584,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Cod, Tomato, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cod, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Paprika and stir until fragrant.",
    "Add Cod and Tomato and stir to mix everything together.",
@@ -10230,7 +10594,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কড মাছ, টমেটো, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কড মাছ, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর পাপরিকা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কড মাছ ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10242,7 +10606,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 439.9,
    "protein": 32.6,
@@ -10286,7 +10650,10 @@
   "description": "Salt cod simmered in a rich tomato and garlic sauce.",
   "description_bn": "টমেটো ও রসুনের সমৃদ্ধ সসে রান্না করা লবণযুক্ত কড।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "galtes-vedella-ad",
@@ -10350,7 +10717,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 827.1,
    "protein": 56.7,
@@ -10395,7 +10762,10 @@
   "description": "Slow-braised beef cheeks with carrot, onion and herbs.",
   "description_bn": "গাজর, পেঁয়াজ ও ভেষজ দিয়ে ধীরে রান্না করা গরুর গালের মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "arros-conill-ad",
@@ -10435,7 +10805,7 @@
    "জাফরান"
   ],
   "steps_en": [
-   "Wash and prepare Atap Rice, Rabbit, Onion, Tomato, Capsicum and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Atap Rice, Rabbit, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Atap Rice, Rabbit, Tomato and Capsicum and stir to mix everything together.",
@@ -10445,7 +10815,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আতপ চাল, খরগোশের মাংস, পেঁয়াজ, টমেটো, ক্যাপসিকাম ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আতপ চাল, খরগোশের মাংস, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আতপ চাল, খরগোশের মাংস, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10457,7 +10827,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1195.1,
    "protein": 59.4,
@@ -10501,7 +10871,10 @@
   "description": "Mountain rice cooked with rabbit, tomato and sweet pepper.",
   "description_bn": "খরগোশ, টমেটো ও মিষ্টি মরিচ দিয়ে রান্না পাহাড়ি ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "canelons-bolets-ad",
@@ -10541,7 +10914,7 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Cannelloni, Mushroom, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mushroom and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Milk, Parmesan and Cream in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Cannelloni, Mushroom, Milk and Cream and stir to mix everything together.",
@@ -10551,7 +10924,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ক্যানেলোনি, মাশরুম, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মাশরুম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, দুধ, পারমেজান পনির ও ক্রিম গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ক্যানেলোনি, মাশরুম, দুধ ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10563,7 +10936,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1237.1,
    "protein": 63.1,
@@ -10607,7 +10980,10 @@
   "description": "Pasta tubes baked with wild mushrooms and parmesan cream.",
   "description_bn": "বুনো মাশরুম ও পারমেসান ক্রিম দিয়ে বেক করা পাস্তা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "fideus-bolets-ad",
@@ -10647,7 +11023,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Spaghetti, Mushroom, Onion, Tomato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mushroom, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Spaghetti, Mushroom and Tomato and stir to mix everything together.",
@@ -10657,7 +11033,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "স্প্যাগেটি, মাশরুম, পেঁয়াজ, টমেটো ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মাশরুম, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "স্প্যাগেটি, মাশরুম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10669,7 +11045,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 706.8,
    "protein": 22.7,
@@ -10713,7 +11089,10 @@
   "description": "Toasted noodle casserole with mushrooms, tomato and garlic.",
   "description_bn": "মাশরুম, টমেটো ও রসুন দিয়ে নুডলসের ক্যাসেরোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "crema-ceba-ad",
@@ -10753,7 +11132,7 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash and prepare Onion, Potato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Milk, Cream and Parmesan in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and Bay Leaf and stir until fragrant.",
    "Add Potato, Milk and Cream and stir to mix everything together.",
@@ -10763,7 +11142,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "পেঁয়াজ, আলু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, দুধ, ক্রিম ও পারমেজান পনির গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও তেজপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, দুধ ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10775,7 +11154,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 964.2,
    "protein": 48.9,
@@ -10819,7 +11198,10 @@
   "description": "Silky onion cream soup with potato and bay leaf.",
   "description_bn": "আলু ও তেজপাতা দিয়ে মোলায়েম পেঁয়াজের ক্রিম স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "truita-carabassa-ad",
@@ -10857,7 +11239,7 @@
    "পারমেজান পনির"
   ],
   "steps_en": [
-   "Wash and prepare Pumpkin, Egg, Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil and Parmesan in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Pumpkin and Egg and stir to mix everything together.",
@@ -10867,7 +11249,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কুমড়া, ডিম, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল ও পারমেজান পনির গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুমড়া ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10879,7 +11261,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 882.3,
    "protein": 56.1,
@@ -10922,7 +11304,10 @@
   "description": "Golden pumpkin omelette with onion and fresh parsley.",
   "description_bn": "পেঁয়াজ ও তাজা পার্সলে দিয়ে সোনালি মিষ্টি কুমড়ার অমলেট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "xai-prunes-ad",
@@ -10962,17 +11347,17 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Lamb, Dried Plums (Prunes), Onion and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lamb, Dried Plums and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Cinnamon and Black Pepper and stir until fragrant.",
-   "Add Lamb and Dried Plums (Prunes) and stir to mix everything together.",
+   "Add Lamb and Dried Plums and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Tomato near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ভেড়ার মাংস, শুকনো আলুবোখারা, পেঁয়াজ ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার মাংস, শুকনো আলুবোখারা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর দারুচিনি ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভেড়ার মাংস ও শুকনো আলুবোখারা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10984,7 +11369,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 883.8,
    "protein": 42.5,
@@ -11028,7 +11413,10 @@
   "description": "Lamb slowly braised with prunes and cinnamon.",
   "description_bn": "শুকনো আলুবোখারা ও দারুচিনি দিয়ে ধীরে রান্না ভেড়ার মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "vedella-prunes-ad",
@@ -11068,17 +11456,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Dried Plums (Prunes), Onion, Tomato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Dried Plums, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Cinnamon and Black Pepper and stir until fragrant.",
-   "Add Beef, Dried Plums (Prunes) and Tomato and stir to mix everything together.",
+   "Add Beef, Dried Plums and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Capsicum near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, শুকনো আলুবোখারা, পেঁয়াজ, টমেটো ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, শুকনো আলুবোখারা, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর দারুচিনি ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর মাংস, শুকনো আলুবোখারা ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11090,7 +11478,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 751.0,
    "protein": 58.2,
@@ -11134,7 +11522,10 @@
   "description": "Beef braised with prunes, tomato and warm spices.",
   "description_bn": "শুকনো আলুবোখারা, টমেটো ও গরম মশলা দিয়ে রান্না গরুর মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "conill-bolets-ad",
@@ -11174,7 +11565,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Rabbit, Mushroom, Onion, Tomato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Rabbit, Mushroom, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Rabbit, Mushroom and Tomato and stir to mix everything together.",
@@ -11184,7 +11575,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "খরগোশের মাংস, মাশরুম, পেঁয়াজ, টমেটো ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "খরগোশের মাংস, মাশরুম, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "খরগোশের মাংস, মাশরুম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11196,7 +11587,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 681.8,
    "protein": 49.9,
@@ -11240,7 +11631,10 @@
   "description": "Rabbit stewed with wild mushrooms, tomato and garlic.",
   "description_bn": "বুনো মাশরুম, টমেটো ও রসুন দিয়ে রান্না খরগোশের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "sopa-carabassa-ad",
@@ -11280,7 +11674,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Pumpkin, Onion, Potato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin, Onion and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Cream and Parmesan in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Pumpkin, Potato and Cream and stir to mix everything together.",
@@ -11290,7 +11684,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কুমড়া, পেঁয়াজ, আলু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া, পেঁয়াজ ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, ক্রিম ও পারমেজান পনির গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুমড়া, আলু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11302,7 +11696,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 928.1,
    "protein": 46.8,
@@ -11346,7 +11740,10 @@
   "description": "Smooth pumpkin soup with potato, butter and cream.",
   "description_bn": "আলু, মাখন ও ক্রিম দিয়ে মোলায়েম মিষ্টি কুমড়ার স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "bolets-planxa-ad",
@@ -11384,7 +11781,7 @@
    "পারমেজান পনির"
   ],
   "steps_en": [
-   "Wash and prepare Mushroom, Parsley, Lemon and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mushroom, Lemon and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil and Parmesan in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Mushroom, Lemon and Capsicum and stir to mix everything together.",
@@ -11394,7 +11791,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মাশরুম, পার্সলে, লেবু ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মাশরুম, লেবু ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল ও পারমেজান পনির গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মাশরুম, লেবু ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11406,7 +11803,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 726.8,
    "protein": 47.1,
@@ -11449,7 +11846,10 @@
   "description": "Griddled wild mushrooms with garlic, lemon and parsley.",
   "description_bn": "রসুন, লেবু ও পার্সলে দিয়ে গ্রিল করা বুনো মাশরুম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "andorran-mushrooms-garlic",
@@ -11489,7 +11889,7 @@
    "থাইম"
   ],
   "steps_en": [
-   "Wash and prepare Mushroom, Parsley, Lemon and Chives — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mushroom and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil and Butter in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Mushroom and Lemon and stir to mix everything together.",
@@ -11499,7 +11899,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মাশরুম, পার্সলে, লেবু ও চাইভস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মাশরুম ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল ও মাখন গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মাশরুম ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11511,7 +11911,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 393.9,
    "protein": 8.3,
@@ -11555,7 +11955,10 @@
   "description": "Pan-fried mushrooms with garlic, parsley and lemon.",
   "description_bn": "রসুন, পার্সলে ও লেবু দিয়ে ভাজা মাশরুম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "andorran-chicken-rice",
@@ -11602,7 +12005,7 @@
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Chicken, Long-Grain White Rice, Capsicum, Tomato and Lemon and stir to mix everything together.",
    "Cover, lower the heat, and cook until the rice is tender.",
-   "Stir in Parsley and Motor near the end so they stay fresh.",
+   "Stir in Parsley and Peas near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
@@ -11619,7 +12022,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1890.8,
    "protein": 118.1,
@@ -11664,7 +12067,10 @@
   "description": "Chicken and rice cooked together with pepper, tomato and lemon.",
   "description_bn": "ক্যাপসিকাম, টমেটো ও লেবু দিয়ে একসঙ্গে রান্না করা মুরগি ও ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "andorran-rice-beans",
@@ -11704,10 +12110,10 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Long-Grain White Rice, Rajma, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Long-Grain White Rice, Kidney Beans, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Long-Grain White Rice, Rajma, Tomato and Capsicum and stir to mix everything together.",
+   "Add Long-Grain White Rice, Kidney Beans, Tomato and Capsicum and stir to mix everything together.",
    "Cover, lower the heat, and cook until the rice is tender.",
    "Stir in Parsley and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -11726,7 +12132,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1532.3,
    "protein": 54.6,
@@ -11770,7 +12176,10 @@
   "description": "Rice and kidney beans stewed with tomato and pepper.",
   "description_bn": "টমেটো ও ক্যাপসিকাম দিয়ে রান্না করা ভাত ও রাজমা শিম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "andorran-potato-onion-omelette",
@@ -11808,7 +12217,7 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Egg, Potato, Onion, Parsley and Chives — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg, Potato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a pan over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Egg and Potato in a single layer and fry until golden on one side.",
@@ -11818,7 +12227,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ডিম, আলু, পেঁয়াজ, পার্সলে ও চাইভস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম, আলু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "কড়াইয়ে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ডিম ও আলু এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
@@ -11830,7 +12239,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 546.9,
    "protein": 20.2,
@@ -11873,7 +12282,10 @@
   "description": "Thick omelette of potato and onion fried in olive oil.",
   "description_bn": "জলপাই তেলে ভাজা আলু ও পেঁয়াজের মোটা অমলেট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "andorran-tomato-salad",
@@ -11911,7 +12323,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash Tomato, Onion, Vinegar and Cucumber and cut into even pieces.",
+   "Wash Tomato, Onion and Cucumber and cut into even pieces.",
    "Put Tomato, Vinegar and Cucumber in a large bowl.",
    "Drizzle over Olive Oil and Vinegar and toss gently.",
    "Sprinkle over Black Pepper and Basil and toss once more.",
@@ -11920,7 +12332,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "টমেটো, পেঁয়াজ, ভিনেগার ও শসা ধুয়ে সমান টুকরো করে কাটুন।",
+   "টমেটো, পেঁয়াজ ও শসা ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে টমেটো, ভিনেগার ও শসা রাখুন।",
    "উপরে জলপাই তেল ও ভিনেগার ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে গোলমরিচ ও বেসিল ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -11931,7 +12343,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 286.9,
    "protein": 4.6,
@@ -11974,7 +12386,10 @@
   "description": "Fresh tomato salad with onion, basil and olive oil.",
   "description_bn": "পেঁয়াজ, তুলসী ও জলপাই তেল দিয়ে তৈরি তাজা টমেটোর সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "andorran-lentil-salad",
@@ -12014,7 +12429,7 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash Split Masoor Dal, Carrot, Onion, Lemon, Parsley and Vinegar and cut into even pieces.",
+   "Wash Split Masoor Dal, Carrot, Onion and Lemon and cut into even pieces.",
    "Put Split Masoor Dal, Carrot, Lemon and Vinegar in a large bowl.",
    "Drizzle over Olive Oil, Vinegar and Lemon and toss gently.",
    "Sprinkle over Black Pepper and toss once more.",
@@ -12023,7 +12438,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "ভাঙা মসুর ডাল, গাজর, পেঁয়াজ, লেবু, পার্সলে ও ভিনেগার ধুয়ে সমান টুকরো করে কাটুন।",
+   "ভাঙা মসুর ডাল, গাজর, পেঁয়াজ ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে ভাঙা মসুর ডাল, গাজর, লেবু ও ভিনেগার রাখুন।",
    "উপরে জলপাই তেল, ভিনেগার ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে গোলমরিচ ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -12034,7 +12449,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 851.2,
    "protein": 41.9,
@@ -12078,7 +12493,10 @@
   "description": "Lentil salad with carrot, onion and a lemon dressing.",
   "description_bn": "গাজর, পেঁয়াজ ও লেবুর ড্রেসিং দিয়ে তৈরি ডালের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "andorran-apple-tart",
@@ -12118,9 +12536,9 @@
    "আখরোট"
   ],
   "steps_en": [
-   "Measure out Moida (Refined Flour), Apple, Sugar, Egg, Lemon and Baking Powder so everything is ready before you start.",
+   "Measure out Refined Flour, Apple, Sugar, Egg, Lemon and Baking Powder so everything is ready before you start.",
    "Melt Butter and stir in Cinnamon until fragrant, then mix into the bowl.",
-   "Mix Moida (Refined Flour), Apple, Sugar, Egg, Lemon and Baking Powder together in a large bowl until well combined.",
+   "Mix Refined Flour, Apple, Sugar, Egg, Lemon and Baking Powder together in a large bowl until well combined.",
    "Fold in Vanilla Bean and Walnut.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -12138,7 +12556,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1313.9,
    "protein": 39.2,
@@ -12182,7 +12600,10 @@
   "description": "Buttery apple tart with cinnamon and lemon.",
   "description_bn": "দারুচিনি ও লেবু দিয়ে তৈরি মাখনের আপেলের টার্ট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "andorran-walnut-honey-cake",
@@ -12220,9 +12641,9 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Measure out Moida (Refined Flour), Egg, Baking Powder, Walnut and Sugar so everything is ready before you start.",
+   "Measure out Refined Flour, Egg, Baking Powder, Walnut and Sugar so everything is ready before you start.",
    "Melt Butter and stir in Cinnamon until fragrant, then mix into the bowl.",
-   "Mix Moida (Refined Flour), Egg, Baking Powder, Walnut and Sugar together in a large bowl until well combined.",
+   "Mix Refined Flour, Egg, Baking Powder, Walnut and Sugar together in a large bowl until well combined.",
    "Fold in Lemon and Vanilla Bean.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -12240,7 +12661,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1261.9,
    "protein": 38.9,
@@ -12283,7 +12704,10 @@
   "description": "Walnut cake sweetened with honey and cinnamon.",
   "description_bn": "মধু ও দারুচিনি দিয়ে মিষ্টি করা আখরোটের কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "andorran-carrot-soup",
@@ -12345,7 +12769,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 482.1,
    "protein": 6.0,
@@ -12389,7 +12813,10 @@
   "description": "Smooth carrot soup with celery and cream.",
   "description_bn": "সেলারি ও ক্রিম দিয়ে তৈরি মসৃণ গাজরের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "andorran-grilled-vegetables",
@@ -12431,10 +12858,10 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Capsicum, Zucchini, Eggplant (Brinjal), Onion and Tomato — cut them into even pieces so they cook at the same speed.",
-   "Rub Capsicum, Zucchini, Eggplant (Brinjal) and Tomato all over with Garlic, Black Pepper and Basil.",
+   "Wash and prepare Capsicum, Zucchini, Eggplant, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Rub Capsicum, Zucchini, Eggplant and Tomato all over with Garlic, Black Pepper and Basil.",
    "Brush the grill pan with Olive Oil and heat it over medium-high heat.",
-   "Grill Capsicum, Zucchini, Eggplant (Brinjal) and Tomato until cooked through and lightly charred at the edges, turning once.",
+   "Grill Capsicum, Zucchini, Eggplant and Tomato until cooked through and lightly charred at the edges, turning once.",
    "Serve with Lemon and Parsley on the side.",
    "Sprinkle over Basil just before serving.",
    "Serve hot."
@@ -12451,7 +12878,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 370.5,
    "protein": 8.8,
@@ -12496,7 +12923,10 @@
   "description": "Mixed vegetables grilled with garlic, basil and olive oil.",
   "description_bn": "রসুন, তুলসী ও জলপাই তেল দিয়ে গ্রিল করা মিশ্র সবজি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "anec-amb-peres-andorra",
@@ -12554,7 +12984,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 583.2,
    "protein": 39.6,
@@ -12596,7 +13026,10 @@
   "description": "Duck slowly braised with pears, onion and garlic in olive oil.",
   "description_bn": "জলপাই তেলে পেঁয়াজ ও রসুন দিয়ে নাশপাতির সঙ্গে ধীরে রান্না করা হাঁস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "espinacs-catalana-andorra",
@@ -12630,17 +13063,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Spinach, Pine Nuts (Chilgoza) and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Spinach and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and Onion and cook until soft and fragrant, stirring often.",
-   "Add Spinach and Pine Nuts (Chilgoza) and stir to mix everything together.",
+   "Add Spinach and Pine Nuts and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "পালং শাক, চিলগোজা ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পালং শাক ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "পালং শাক ও চিলগোজা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12652,7 +13085,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 476.1,
    "protein": 9.5,
@@ -12693,7 +13126,10 @@
   "description": "Spinach sauteed with garlic, pine nuts and raisins in olive oil.",
   "description_bn": "জলপাই তেলে রসুন, পাইন বাদাম ও কিশমিশ দিয়ে ভাজা পালং শাক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "mandonguilles-sipia-andorra",
@@ -12729,10 +13165,10 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Beef Mince (Keema), Cuttlefish, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince, Cuttlefish, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Beef Mince (Keema), Cuttlefish and Tomato and stir to mix everything together.",
+   "Add Beef Mince, Cuttlefish and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Parsley and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12751,7 +13187,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 699.3,
    "protein": 55.3,
@@ -12793,7 +13229,10 @@
   "description": "Beef meatballs simmered with cuttlefish in a tomato and garlic sauce.",
   "description_bn": "টমেটো ও রসুনের সসে কাটলফিশের সঙ্গে রান্না করা গরুর মাংসের বল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "mar-i-muntanya-andorra",
@@ -12829,10 +13268,10 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Shrimp (Prawns), Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Shrimp, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Chicken, Shrimp (Prawns), Tomato and Capsicum and stir to mix everything together.",
+   "Add Chicken, Shrimp, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Black Pepper and Parsley near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12851,7 +13290,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 569.0,
    "protein": 96.6,
@@ -12893,7 +13332,10 @@
   "description": "Surf and turf of chicken and prawns cooked together in tomato sauce.",
   "description_bn": "টমেটো সসে একসঙ্গে রান্না করা মুরগি ও চিংড়ির পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "paella-catalana-andorra",
@@ -12933,10 +13375,10 @@
    "সবুজ মটর"
   ],
   "steps_en": [
-   "Wash and prepare Short-Grain White Rice, Chicken, Shrimp (Prawns), Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Short-Grain White Rice, Chicken, Shrimp, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Short-Grain White Rice, Chicken, Shrimp (Prawns), Tomato and Capsicum and stir to mix everything together.",
+   "Add Short-Grain White Rice, Chicken, Shrimp, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon, Saffron and Green Peas near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12955,7 +13397,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1419.5,
    "protein": 117.9,
@@ -12999,7 +13441,10 @@
   "description": "Saffron rice pan with chicken, prawns, tomato and peppers.",
   "description_bn": "জাফরান ভাতের প্যানে মুরগি, চিংড়ি, টমেটো ও ক্যাপসিকাম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "xurros-xocolata-andorra",
@@ -13035,9 +13480,9 @@
    "কোকো পাউডার"
   ],
   "steps_en": [
-   "Get Maida (Refined Flour), Sugar, Dark Chocolate and Water ready before you start.",
+   "Get Refined Flour, Sugar, Dark Chocolate and Water ready before you start.",
    "Heat Milk and Sunflower Oil in a large pot over medium heat.",
-   "Add Maida (Refined Flour), Sugar, Dark Chocolate, Water and Milk and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Dark Chocolate, Water and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Cinnamon and Cocoa Powder near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -13055,7 +13500,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 738.7,
    "protein": 15.3,
@@ -13097,7 +13542,10 @@
   "description": "Crisp fried dough sticks served with thick hot chocolate for dipping.",
   "description_bn": "মুচমুচে ভাজা ময়দার স্টিক, ডুবিয়ে খাওয়ার জন্য ঘন গরম চকলেটের সঙ্গে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "flan-ou-andorra",
@@ -13129,7 +13577,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Egg, Sugar and Vanilla Bean.",
+   "Wash and prepare Egg.",
    "Heat Milk and Cream in a pan over medium heat.",
    "Add Egg, Sugar, Vanilla Bean, Milk and Cream and cook gently, stirring often.",
    "Keep cooking gently until thickened and set.",
@@ -13138,7 +13586,7 @@
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "ডিম, চিনি ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন।",
+   "ডিম ধুয়ে প্রস্তুত করুন।",
    "কড়াইয়ে মাঝারি আঁচে দুধ ও ক্রিম গরম করুন।",
    "ডিম, চিনি, ভ্যানিলা বিন, দুধ ও ক্রিম দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
    "ঘন ও জমাট বাঁধা পর্যন্ত হালকা আঁচে রান্না করতে থাকুন।",
@@ -13149,7 +13597,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 453.6,
    "protein": 18.2,
@@ -13189,7 +13637,10 @@
   "description": "Silky baked egg custard with a golden caramel top.",
   "description_bn": "সোনালি ক্যারামেলের আস্তরণসহ নরম বেকড ডিমের কাস্টার্ড।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "lluc-planxa-andorra",
@@ -13223,7 +13674,7 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Hake, Lemon and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Hake and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often.",
    "Add Hake and Lemon and stir to mix everything together.",
@@ -13233,7 +13684,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "হেক মাছ, লেবু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "হেক মাছ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "হেক মাছ ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13245,7 +13696,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 358.8,
    "protein": 29.3,
@@ -13286,7 +13737,10 @@
   "description": "Grilled hake fillets with garlic, lemon and parsley.",
   "description_bn": "রসুন, লেবু ও পার্সলে দিয়ে গ্রিল করা হেক মাছের ফিলে।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "peix-romesco-andorra",
@@ -13322,7 +13776,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Sea Bass, Tomato, Almond and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sea Bass, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and Onion and cook until soft and fragrant, stirring often.",
    "Add Sea Bass, Tomato and Almond and stir to mix everything together.",
@@ -13332,7 +13786,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "সি বাস মাছ, টমেটো, কাঠবাদাম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সি বাস মাছ, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "সি বাস মাছ, টমেটো ও কাঠবাদাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13344,7 +13798,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 652.4,
    "protein": 47.4,
@@ -13386,7 +13840,10 @@
   "description": "Grilled fish served with romesco sauce of tomato, almonds and garlic.",
   "description_bn": "টমেটো, বাদাম ও রসুনের রোমেসকো সসের সঙ্গে গ্রিল করা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "macarrons-gratinats-andorra",
@@ -13422,17 +13879,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Macaroni, Beef Mince (Keema), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Parmesan and Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often.",
-   "Add Macaroni, Beef Mince (Keema) and Tomato and stir to mix everything together.",
+   "Add Macaroni, Beef Mince and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Nutmeg and Black Pepper near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ম্যাকারনি, গরুর কিমা, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পারমেজান পনির ও মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ম্যাকারনি, গরুর কিমা ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13444,7 +13901,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1305.6,
    "protein": 81.9,
@@ -13486,7 +13943,10 @@
   "description": "Baked macaroni with spiced beef mince, tomato and melted cheese.",
   "description_bn": "মশলাদার গরুর কিমা, টমেটো ও গলানো পনির দিয়ে বেকড ম্যাকারনি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "faves-catalana-ad",
@@ -13528,7 +13988,7 @@
    "পাপরিকা"
   ],
   "steps_en": [
-   "Wash and prepare Dried Fava Bean, Onion, Tomato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Dried Fava Bean, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Mint and stir until fragrant.",
    "Add Dried Fava Bean and Tomato and stir to mix everything together.",
@@ -13538,7 +13998,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "শুকনো ফাভা শিম, পেঁয়াজ, টমেটো ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "শুকনো ফাভা শিম, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও পুদিনা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "শুকনো ফাভা শিম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13550,7 +14010,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 835.4,
    "protein": 45.3,
@@ -13595,7 +14055,10 @@
   "description": "Broad beans stewed Catalan style with tomato, onion and mint.",
   "description_bn": "টমেটো, পেঁয়াজ ও পুদিনা দিয়ে কাতালান ধাঁচে রান্না করা ব্রড বিন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "cigrons-bacalla-ad",
@@ -13637,17 +14100,17 @@
    "তেজপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Chhola, Salt Cod, Onion, Tomato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chickpeas, Salt Cod, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Paprika and stir until fragrant.",
-   "Add Chhola, Salt Cod and Tomato and stir to mix everything together.",
+   "Add Chickpeas, Salt Cod and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Spinach, Lemon and Bay Leaf near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ছোলা, লবণ কড, পেঁয়াজ, টমেটো ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ছোলা, লবণ কড, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর পাপরিকা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ছোলা, লবণ কড ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13659,7 +14122,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1156.5,
    "protein": 99.2,
@@ -13704,7 +14167,10 @@
   "description": "Chickpeas simmered with salt cod, tomato and paprika, a Catalan classic.",
   "description_bn": "লবণ দেওয়া কড মাছ, টমেটো ও পাপরিকা দিয়ে রান্না করা ছোলা, কাতালান ক্লাসিক পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "espinacs-panses-ad",
@@ -13742,17 +14208,17 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Spinach, Kishmish (Raisins) and Pine Nut — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Spinach — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Spinach, Kishmish (Raisins) and Pine Nut and stir to mix everything together.",
+   "Add Spinach, Raisins and Pine Nut and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon, Parsley and Capsicum near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "পালং শাক, কিশমিশ ও পাইন বাদাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পালং শাক ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "পালং শাক, কিশমিশ ও পাইন বাদাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13764,7 +14230,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 529.5,
    "protein": 10.7,
@@ -13807,7 +14273,10 @@
   "description": "Spinach sautéed with raisins and pine nuts in garlic olive oil.",
   "description_bn": "রসুনের অলিভ অয়েলে কিশমিশ ও পাইন বাদাম দিয়ে ভাজা পালং শাক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "alberginies-mel-ad",
@@ -13845,17 +14314,17 @@
    "থাইম"
   ],
   "steps_en": [
-   "Wash and prepare Brinjal, Honey (Modhu) and Moida (Refined Flour) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Brinjal, Honey (Modhu) and Moida (Refined Flour) and stir to mix everything together.",
+   "Add Eggplant, Honey and Refined Flour and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon, Parsley and Thyme near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেগুন, মধু ও ময়দা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বেগুন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বেগুন, মধু ও ময়দা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13867,7 +14336,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1031.4,
    "protein": 24.0,
@@ -13910,7 +14379,10 @@
   "description": "Crisp fried eggplant drizzled with honey, a sweet and savoury Catalan dish.",
   "description_bn": "মচমচে ভাজা বেগুনের উপর মধু ঢেলে দেওয়া মিষ্টি ও নোনতা কাতালান পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "crema-pesols-ad",
@@ -13950,10 +14422,10 @@
    "পাউরুটি"
   ],
   "steps_en": [
-   "Wash and prepare Motor and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Peas and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Cream and Butter in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Mint and Black Pepper and stir until fragrant.",
-   "Add Motor and Cream and stir to mix everything together.",
+   "Add Peas and Cream and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon, Parsley and Bread Loaf near the end so they stay fresh.",
    "Sprinkle over Mint just before serving.",
@@ -13972,7 +14444,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1288.1,
    "protein": 55.1,
@@ -14016,7 +14488,10 @@
   "description": "Silky green pea cream soup with mint and butter, served with crusty bread.",
   "description_bn": "পুদিনা ও মাখন দিয়ে মসৃণ সবুজ মটরের ক্রিম স্যুপ, মুচমুচে রুটির সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "arros-peix-ad",
@@ -14058,10 +14533,10 @@
    "জাফরান"
   ],
   "steps_en": [
-   "Wash and prepare Long-Grain White Rice, Cod, Shrimp (Prawns), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Long-Grain White Rice, Cod, Shrimp, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Paprika and stir until fragrant.",
-   "Add Long-Grain White Rice, Cod, Shrimp (Prawns) and Tomato and stir to mix everything together.",
+   "Add Long-Grain White Rice, Cod, Shrimp and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon, Parsley and Saffron near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -14080,7 +14555,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1265.5,
    "protein": 75.5,
@@ -14125,7 +14600,10 @@
   "description": "Rice cooked in fish stock with cod, prawns and tomato, a Catalan fishermen dish.",
   "description_bn": "মাছের ঝোলে কড, চিংড়ি ও টমেটো দিয়ে রান্না করা ভাত, কাতালান জেলেদের পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "sarsuela-peix-ad",
@@ -14169,10 +14647,10 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Cod, Shrimp (Prawns), Squid, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cod, Shrimp, Squid, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Paprika and stir until fragrant.",
-   "Add Cod, Shrimp (Prawns), Squid and Tomato and stir to mix everything together.",
+   "Add Cod, Shrimp, Squid and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Saffron, Almond, Parsley and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -14191,7 +14669,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 893.2,
    "protein": 98.9,
@@ -14237,7 +14715,10 @@
   "description": "Catalan seafood stew of fish and shellfish in a rich tomato and almond sauce.",
   "description_bn": "টমেটো ও বাদামের ঘন সসে মাছ ও সামুদ্রিক খাবারের কাতালান স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "musclos-marinera-ad",
@@ -14279,7 +14760,7 @@
    "পাউরুটি"
   ],
   "steps_en": [
-   "Wash and prepare Mussels, Tomato, Onion, Parsley and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mussels, Tomato, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Paprika and stir until fragrant.",
    "Add Mussels, Tomato and Lemon and stir to mix everything together.",
@@ -14289,7 +14770,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ঝিনুক (মাসেল), টমেটো, পেঁয়াজ, পার্সলে ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ঝিনুক (মাসেল), টমেটো, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর পাপরিকা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ঝিনুক (মাসেল), টমেটো ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14301,7 +14782,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 829.1,
    "protein": 36.1,
@@ -14346,7 +14827,10 @@
   "description": "Mussels cooked in a tomato, garlic and paprika sauce, served with bread.",
   "description_bn": "টমেটো, রসুন ও পাপরিকার সসে রান্না করা ঝিনুক, রুটির সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "calamars-romana-ad",
@@ -14386,17 +14870,17 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Squid, Moida (Refined Flour), Egg, Lemon and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Squid, Egg and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Black Pepper and stir until fragrant.",
-   "Add Squid, Moida (Refined Flour), Egg and Lemon and stir to mix everything together.",
+   "Add Squid, Refined Flour, Egg and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Paprika, Garlic and Tomato near the end so they stay fresh.",
    "Sprinkle over Parsley and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "স্কুইড, ময়দা, ডিম, লেবু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্কুইড, ডিম ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "স্কুইড, ময়দা, ডিম ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14408,7 +14892,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1313.9,
    "protein": 68.1,
@@ -14452,7 +14936,10 @@
   "description": "Golden fried squid rings in a light batter, served with lemon.",
   "description_bn": "হালকা ব্যাটারে সোনালি করে ভাজা স্কুইডের রিং, লেবুর সঙ্গে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  },
  {
   "id": "pollastre-bolets-ad",
@@ -14494,7 +14981,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Mushroom, Onion, Tomato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Mushroom, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil and Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Chicken, Mushroom, Tomato and Cream and stir to mix everything together.",
@@ -14504,7 +14991,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, মাশরুম, পেঁয়াজ, টমেটো ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, মাশরুম, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল ও ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, মাশরুম, টমেটো ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14516,7 +15003,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 811.3,
    "protein": 71.9,
@@ -14561,6 +15048,9 @@
   "description": "Chicken braised with wild mushrooms, tomato and herbs, a mountain Catalan dish.",
   "description_bn": "বুনো মাশরুম, টমেটো ও ভেষজ দিয়ে রান্না করা মুরগি, পাহাড়ি কাতালান পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Andorra"
+  ]
  }
 ]

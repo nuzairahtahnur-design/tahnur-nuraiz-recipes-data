@@ -103,7 +103,11 @@
    "vanilla-bean"
   ],
   "description": "Bruneian Chocolate Cake — rich chocolate cake with a soft crumb.",
-  "description_bn": "ব্রুনাই চকোলেট কেক — নরম ও সমৃদ্ধ চকোলেটের কেক।"
+  "description_bn": "ব্রুনাই চকোলেট কেক — নরম ও সমৃদ্ধ চকোলেটের কেক।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bruneian-lemon-cake",
@@ -209,7 +213,11 @@
    "vanilla-bean"
   ],
   "description": "Bruneian Lemon Cake — light lemon cake with a citrus crumb.",
-  "description_bn": "ব্রুনাই লেবুর কেক — হালকা ও টক-মিষ্টি লেবুর কেক।"
+  "description_bn": "ব্রুনাই লেবুর কেক — হালকা ও টক-মিষ্টি লেবুর কেক।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bruneian-cabbage-salad",
@@ -315,7 +323,11 @@
    "dhonepata"
   ],
   "description": "Bruneian Cabbage Salad — crunchy cabbage salad with carrot, lemon and olive oil.",
-  "description_bn": "ব্রুনাই বাঁধাকপির সালাদ — গাজর, লেবু ও অলিভ অয়েল দিয়ে মুচমুচে বাঁধাকপির সালাদ।"
+  "description_bn": "ব্রুনাই বাঁধাকপির সালাদ — গাজর, লেবু ও অলিভ অয়েল দিয়ে মুচমুচে বাঁধাকপির সালাদ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bruneian-tomato-soup",
@@ -425,7 +437,11 @@
    "basil"
   ],
   "description": "Bruneian Tomato Soup — smooth tomato soup with onion, garlic and butter.",
-  "description_bn": "ব্রুনাই টমেটোর স্যুপ — পেঁয়াজ, রসুন ও মাখন দিয়ে মসৃণ টমেটোর স্যুপ।"
+  "description_bn": "ব্রুনাই টমেটোর স্যুপ — পেঁয়াজ, রসুন ও মাখন দিয়ে মসৃণ টমেটোর স্যুপ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bruneian-vegetable-soup",
@@ -535,7 +551,11 @@
    "dhonepata"
   ],
   "description": "Bruneian Vegetable Soup — hearty soup with carrot, potato, celery and onion.",
-  "description_bn": "ব্রুনাই সবজির স্যুপ — গাজর, আলু, সেলারি ও পেঁয়াজ দিয়ে ঘন স্যুপ।"
+  "description_bn": "ব্রুনাই সবজির স্যুপ — গাজর, আলু, সেলারি ও পেঁয়াজ দিয়ে ঘন স্যুপ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bruneian-pumpkin-curry",
@@ -637,7 +657,7 @@
   "nutrition_estimated": false,
   "nutrition_full_estimated": true,
   "core": [
-   "kumra",
+   "pumpkin",
    "curry-powder",
    "piyaj",
    "tomato",
@@ -650,7 +670,11 @@
    "chilli-powder"
   ],
   "description": "Bruneian Pumpkin Curry — pumpkin curry with curry powder and tomato.",
-  "description_bn": "ব্রুনাই মিষ্টি কুমড়ার কারি — কারি মসলা ও টমেটো দিয়ে মিষ্টি কুমড়ার তরকারি।"
+  "description_bn": "ব্রুনাই মিষ্টি কুমড়ার কারি — কারি মসলা ও টমেটো দিয়ে মিষ্টি কুমড়ার তরকারি।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bruneian-mushroom-curry",
@@ -765,7 +789,11 @@
    "chilli-powder"
   ],
   "description": "Bruneian Mushroom Curry — mushroom curry with curry powder and tomato.",
-  "description_bn": "ব্রুনাই মাশরুমের কারি — কারি মসলা ও টমেটো দিয়ে মাশরুমের তরকারি।"
+  "description_bn": "ব্রুনাই মাশরুমের কারি — কারি মসলা ও টমেটো দিয়ে মাশরুমের তরকারি।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bruneian-crab-curry",
@@ -880,7 +908,11 @@
    "dhonepata"
   ],
   "description": "Bruneian Crab Curry — crab curry with coconut milk and curry powder.",
-  "description_bn": "ব্রুনাই কাঁকড়ার কারি — নারকেলের দুধ ও কারি মসলা দিয়ে কাঁকড়ার তরকারি।"
+  "description_bn": "ব্রুনাই কাঁকড়ার কারি — নারকেলের দুধ ও কারি মসলা দিয়ে কাঁকড়ার তরকারি।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bruneian-prawn-curry",
@@ -995,7 +1027,11 @@
    "dhonepata"
   ],
   "description": "Bruneian Prawn Curry — prawn curry with coconut milk and curry powder.",
-  "description_bn": "ব্রুনাই চিংড়ির কারি — নারকেলের দুধ ও কারি মসলা দিয়ে চিংড়ির তরকারি।"
+  "description_bn": "ব্রুনাই চিংড়ির কারি — নারকেলের দুধ ও কারি মসলা দিয়ে চিংড়ির তরকারি।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bruneian-lamb-curry",
@@ -1110,7 +1146,11 @@
    "dhonepata"
   ],
   "description": "Bruneian Lamb Curry — lamb curry with coconut milk and curry powder.",
-  "description_bn": "ব্রুনাই ভেড়ার কারি — নারকেলের দুধ ও কারি মসলা দিয়ে ভেড়ার মাংসের তরকারি।"
+  "description_bn": "ব্রুনাই ভেড়ার কারি — নারকেলের দুধ ও কারি মসলা দিয়ে ভেড়ার মাংসের তরকারি।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bruneian-papaya-salad",
@@ -1222,7 +1262,11 @@
    "avocado"
   ],
   "description": "Bruneian Papaya Salad — Bruneian fresh salad of ripe papaya with tomato, cucumber and chilli.",
-  "description_bn": "ব্রুনাইয়ান পেঁপের সালাদ — টমেটো, শসা ও মরিচ দিয়ে তৈরি ব্রুনাইয়ান পাকা পেঁপের তাজা সালাদ।"
+  "description_bn": "ব্রুনাইয়ান পেঁপের সালাদ — টমেটো, শসা ও মরিচ দিয়ে তৈরি ব্রুনাইয়ান পাকা পেঁপের তাজা সালাদ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bruneian-fried-fish",
@@ -1336,7 +1380,11 @@
    "lime"
   ],
   "description": "Bruneian Fried Fish — Bruneian crisp fried red snapper seasoned with garlic and lemon.",
-  "description_bn": "ব্রুনাইয়ান ভাজা মাছ — রসুন ও লেবু দিয়ে মসলা মাখানো ব্রুনাইয়ান মুচমুচে ভাজা মাছ।"
+  "description_bn": "ব্রুনাইয়ান ভাজা মাছ — রসুন ও লেবু দিয়ে মসলা মাখানো ব্রুনাইয়ান মুচমুচে ভাজা মাছ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bruneian-grilled-shrimp",
@@ -1450,7 +1498,11 @@
    "lime"
   ],
   "description": "Bruneian Grilled Shrimp — Bruneian shrimp grilled with garlic, lemon and chilli.",
-  "description_bn": "ব্রুনাইয়ান ঝলসানো চিংড়ি — রসুন, লেবু ও মরিচ দিয়ে তৈরি ব্রুনাইয়ান ঝলসানো চিংড়ি।"
+  "description_bn": "ব্রুনাইয়ান ঝলসানো চিংড়ি — রসুন, লেবু ও মরিচ দিয়ে তৈরি ব্রুনাইয়ান ঝলসানো চিংড়ি।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bruneian-eggplant-curry",
@@ -1570,7 +1622,11 @@
    "lemon"
   ],
   "description": "Bruneian Eggplant Curry — Bruneian eggplant simmered with tomato, ginger and cumin.",
-  "description_bn": "ব্রুনাইয়ান বেগুনের তরকারি — টমেটো, আদা ও জিরা দিয়ে রান্না করা ব্রুনাইয়ান বেগুনের তরকারি।"
+  "description_bn": "ব্রুনাইয়ান বেগুনের তরকারি — টমেটো, আদা ও জিরা দিয়ে রান্না করা ব্রুনাইয়ান বেগুনের তরকারি।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bruneian-green-bean-curry",
@@ -1692,7 +1748,11 @@
    "capsicum"
   ],
   "description": "Bruneian Green Bean Curry — Bruneian green beans simmered with tomato and coconut milk.",
-  "description_bn": "ব্রুনাইয়ান সবুজ শিমের তরকারি — টমেটো ও নারকেল দুধ দিয়ে রান্না করা ব্রুনাইয়ান সবুজ শিমের তরকারি।"
+  "description_bn": "ব্রুনাইয়ান সবুজ শিমের তরকারি — টমেটো ও নারকেল দুধ দিয়ে রান্না করা ব্রুনাইয়ান সবুজ শিমের তরকারি।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bruneian-cauliflower-curry",
@@ -1812,7 +1872,11 @@
    "lemon"
   ],
   "description": "Bruneian Cauliflower Curry — Bruneian cauliflower simmered with tomato, ginger and cumin.",
-  "description_bn": "ব্রুনাইয়ান ফুলকপির তরকারি — টমেটো, আদা ও জিরা দিয়ে রান্না করা ব্রুনাইয়ান ফুলকপির তরকারি।"
+  "description_bn": "ব্রুনাইয়ান ফুলকপির তরকারি — টমেটো, আদা ও জিরা দিয়ে রান্না করা ব্রুনাইয়ান ফুলকপির তরকারি।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bruneian-spinach-soup",
@@ -1932,7 +1996,11 @@
    "capsicum"
   ],
   "description": "Bruneian Spinach Soup — Bruneian light soup of spinach with potato and coconut milk.",
-  "description_bn": "ব্রুনাইয়ান পালং শাকের স্যুপ — আলু ও নারকেল দুধ দিয়ে তৈরি ব্রুনাইয়ান পালং শাকের হালকা স্যুপ।"
+  "description_bn": "ব্রুনাইয়ান পালং শাকের স্যুপ — আলু ও নারকেল দুধ দিয়ে তৈরি ব্রুনাইয়ান পালং শাকের হালকা স্যুপ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bruneian-carrot-salad",
@@ -2046,7 +2114,11 @@
    "kacha-morich"
   ],
   "description": "Bruneian Carrot Salad — Bruneian spiced carrot salad with walnuts and vinegar.",
-  "description_bn": "ব্রুনাইয়ান গাজরের সালাদ — আখরোট ও ভিনেগার দিয়ে তৈরি ব্রুনাইয়ান মসলাদার গাজরের সালাদ।"
+  "description_bn": "ব্রুনাইয়ান গাজরের সালাদ — আখরোট ও ভিনেগার দিয়ে তৈরি ব্রুনাইয়ান মসলাদার গাজরের সালাদ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bruneian-cucumber-salad",
@@ -2158,7 +2230,11 @@
    "kacha-morich"
   ],
   "description": "Bruneian Cucumber Salad — Bruneian crisp salad of cucumber with onion and chilli.",
-  "description_bn": "ব্রুনাইয়ান শসার সালাদ — পেঁয়াজ ও মরিচ দিয়ে তৈরি ব্রুনাইয়ান মচমচে শসার সালাদ।"
+  "description_bn": "ব্রুনাইয়ান শসার সালাদ — পেঁয়াজ ও মরিচ দিয়ে তৈরি ব্রুনাইয়ান মচমচে শসার সালাদ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bruneian-tomato-salad",
@@ -2270,7 +2346,11 @@
    "kacha-morich"
   ],
   "description": "Bruneian Tomato Salad — Bruneian fresh salad of ripe tomato with onion and herbs.",
-  "description_bn": "ব্রুনাইয়ান টমেটোর সালাদ — পেঁয়াজ ও ভেষজ দিয়ে তৈরি ব্রুনাইয়ান পাকা টমেটোর তাজা সালাদ।"
+  "description_bn": "ব্রুনাইয়ান টমেটোর সালাদ — পেঁয়াজ ও ভেষজ দিয়ে তৈরি ব্রুনাইয়ান পাকা টমেটোর তাজা সালাদ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "coconut-cake-bn",
@@ -2385,7 +2465,11 @@
    "lime"
   ],
   "description": "Bruneian coconut cake — moist cake with coconut, coconut milk and butter.",
-  "description_bn": "ব্রুনাই কোকোনাট কেক — নারকেল, নারকেল দুধ ও মাখন দিয়ে তৈরি নরম কেক।"
+  "description_bn": "ব্রুনাই কোকোনাট কেক — নারকেল, নারকেল দুধ ও মাখন দিয়ে তৈরি নরম কেক।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "banana-cake-bn",
@@ -2500,7 +2584,11 @@
    "elach"
   ],
   "description": "Bruneian banana cake — moist cake with ripe banana, butter and walnuts.",
-  "description_bn": "ব্রুনাই ব্যানানা কেক — পাকা কলা, মাখন ও আখরোট দিয়ে তৈরি নরম কেক।"
+  "description_bn": "ব্রুনাই ব্যানানা কেক — পাকা কলা, মাখন ও আখরোট দিয়ে তৈরি নরম কেক।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mango-salad-bn",
@@ -2606,7 +2694,11 @@
    "avocado"
   ],
   "description": "Bruneian mango salad — ripe mango with cucumber, lime, onion and coriander leaves.",
-  "description_bn": "ব্রুনাই ম্যাঙ্গো সালাদ — পাকা আম, শসা, লেবু, পেঁয়াজ ও ধনেপাতা দিয়ে তৈরি।"
+  "description_bn": "ব্রুনাই ম্যাঙ্গো সালাদ — পাকা আম, শসা, লেবু, পেঁয়াজ ও ধনেপাতা দিয়ে তৈরি।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fish-soup-bn",
@@ -2722,7 +2814,11 @@
    "gajor"
   ],
   "description": "Bruneian fish soup — snapper simmered with tomato, onion, peppers and lemon.",
-  "description_bn": "ব্রুনাই মাছের স্যুপ — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও লেবু দিয়ে রান্না করা স্ন্যাপার।"
+  "description_bn": "ব্রুনাই মাছের স্যুপ — টমেটো, পেঁয়াজ, ক্যাপসিকাম ও লেবু দিয়ে রান্না করা স্ন্যাপার।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beef-soup-bn",
@@ -2838,7 +2934,11 @@
    "roshun"
   ],
   "description": "Bruneian beef soup — beef slow-cooked with potato, carrot, onion and tomato.",
-  "description_bn": "ব্রুনাই গরুর মাংসের স্যুপ — আলু, গাজর, পেঁয়াজ ও টমেটো দিয়ে ধীরে রান্না করা গরুর মাংসের স্যুপ।"
+  "description_bn": "ব্রুনাই গরুর মাংসের স্যুপ — আলু, গাজর, পেঁয়াজ ও টমেটো দিয়ে ধীরে রান্না করা গরুর মাংসের স্যুপ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-soup-bn",
@@ -2949,7 +3049,11 @@
    "tomato"
   ],
   "description": "Bruneian chicken soup — chicken simmered with potato, carrot, onion and peppers.",
-  "description_bn": "ব্রুনাই মুরগির স্যুপ — আলু, গাজর, পেঁয়াজ ও ক্যাপসিকাম দিয়ে রান্না করা মুরগির স্যুপ।"
+  "description_bn": "ব্রুনাই মুরগির স্যুপ — আলু, গাজর, পেঁয়াজ ও ক্যাপসিকাম দিয়ে রান্না করা মুরগির স্যুপ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vegetable-curry-bn",
@@ -3067,7 +3171,11 @@
    "tomato"
   ],
   "description": "Bruneian vegetable curry — potato, carrot, cabbage and cauliflower with turmeric.",
-  "description_bn": "ব্রুনাই সবজির ঝোল — আলু, গাজর, বাঁধাকপি ও ফুলকপি দিয়ে তৈরি হলুদ দেওয়া সবজির ঝোল।"
+  "description_bn": "ব্রুনাই সবজির ঝোল — আলু, গাজর, বাঁধাকপি ও ফুলকপি দিয়ে তৈরি হলুদ দেওয়া সবজির ঝোল।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fish-curry-bn",
@@ -3185,7 +3293,11 @@
    "dhonepata"
   ],
   "description": "Bruneian fish curry — snapper simmered in coconut milk with ginger and turmeric.",
-  "description_bn": "ব্রুনাই মাছের ঝোল — নারকেল দুধে আদা ও হলুদ দিয়ে রান্না করা স্ন্যাপার।"
+  "description_bn": "ব্রুনাই মাছের ঝোল — নারকেল দুধে আদা ও হলুদ দিয়ে রান্না করা স্ন্যাপার।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beef-curry-bn",
@@ -3303,7 +3415,11 @@
    "dhonepata"
   ],
   "description": "Bruneian beef curry — beef simmered in coconut milk with ginger and turmeric.",
-  "description_bn": "ব্রুনাই গরুর ঝোল — নারকেল দুধে আদা ও হলুদ দিয়ে রান্না করা গরুর মাংস।"
+  "description_bn": "ব্রুনাই গরুর ঝোল — নারকেল দুধে আদা ও হলুদ দিয়ে রান্না করা গরুর মাংস।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-curry-bn",
@@ -3421,7 +3537,11 @@
    "dhonepata"
   ],
   "description": "Bruneian chicken curry — chicken simmered in coconut milk with ginger and turmeric.",
-  "description_bn": "ব্রুনাই মুরগির ঝোল — নারকেল দুধে আদা ও হলুদ দিয়ে রান্না করা মুরগি।"
+  "description_bn": "ব্রুনাই মুরগির ঝোল — নারকেল দুধে আদা ও হলুদ দিয়ে রান্না করা মুরগি।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kuih-dadar-brunei",
@@ -3532,7 +3652,11 @@
    "gula-melaka"
   ],
   "description": "Kuih dadar — a soft green pandan pancake rolled around sweet grated coconut, a classic Brunei kuih.",
-  "description_bn": "কুইহ দাদার — নরম সবুজ পানদান প্যানকেকের ভেতরে মিষ্টি কোরানো নারকেল ভরে রোল করা হয়, ব্রুনাইয়ের একটি ক্লাসিক কুইহ।"
+  "description_bn": "কুইহ দাদার — নরম সবুজ পানদান প্যানকেকের ভেতরে মিষ্টি কোরানো নারকেল ভরে রোল করা হয়, ব্রুনাইয়ের একটি ক্লাসিক কুইহ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pengat-labu-brunei",
@@ -3637,7 +3761,11 @@
    "sago"
   ],
   "description": "Pengat labu — pumpkin simmered in sweetened coconut milk with pandan, a gentle Brunei dessert.",
-  "description_bn": "পেংগাত লাবু — মিষ্টি কুমড়া পানদান পাতাসহ মিষ্টি নারকেলের দুধে সেদ্ধ করা হয়, ব্রুনাইয়ের একটি মৃদু মিষ্টান্ন।"
+  "description_bn": "পেংগাত লাবু — মিষ্টি কুমড়া পানদান পাতাসহ মিষ্টি নারকেলের দুধে সেদ্ধ করা হয়, ব্রুনাইয়ের একটি মৃদু মিষ্টান্ন।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kuih-keria-brunei",
@@ -3741,7 +3869,11 @@
    "pandan-leaf"
   ],
   "description": "Kuih keria — sweet potato doughnuts coated in a crackling palm-sugar glaze, a beloved Brunei tea-time kuih.",
-  "description_bn": "কুইহ কেরিয়া — মিষ্টি আলুর ডোনাট তালের গুড়ের মচমচে আস্তরণে মোড়ানো, ব্রুনাইয়ের একটি প্রিয় বিকেলের কুইহ।"
+  "description_bn": "কুইহ কেরিয়া — মিষ্টি আলুর ডোনাট তালের গুড়ের মচমচে আস্তরণে মোড়ানো, ব্রুনাইয়ের একটি প্রিয় বিকেলের কুইহ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bubur-pulut-hitam-brunei",
@@ -3844,7 +3976,11 @@
    "sugar"
   ],
   "description": "Bubur pulut hitam — black glutinous rice simmered to a thick sweet porridge with palm sugar and pandan, served with coconut milk.",
-  "description_bn": "বুবুর পুলুত হিতাম — কালো আঠালো চাল তালের গুড় ও পানদান পাতাসহ ঘন মিষ্টি পায়েস করে রান্না করা হয়, নারকেলের দুধসহ পরিবেশন করা হয়।"
+  "description_bn": "বুবুর পুলুত হিতাম — কালো আঠালো চাল তালের গুড় ও পানদান পাতাসহ ঘন মিষ্টি পায়েস করে রান্না করা হয়, নারকেলের দুধসহ পরিবেশন করা হয়।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "mee-goreng-brunei",
@@ -3967,7 +4103,11 @@
    "lime"
   ],
   "description": "Mee goreng Brunei — yellow noodles wok-fried with chicken, egg, bean sprouts and cabbage in a spicy soy sauce.",
-  "description_bn": "মি গোরেং ব্রুনাই — হলুদ নুডলস মুরগি, ডিম, বিন স্প্রাউট ও বাঁধাকপিসহ ঝাল সয়া সসে কড়াইয়ে ভাজা হয়।"
+  "description_bn": "মি গোরেং ব্রুনাই — হলুদ নুডলস মুরগি, ডিম, বিন স্প্রাউট ও বাঁধাকপিসহ ঝাল সয়া সসে কড়াইয়ে ভাজা হয়।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ikan-bakar-brunei",
@@ -4078,7 +4218,11 @@
    "tomato"
   ],
   "description": "Ikan bakar — mackerel rubbed with turmeric, garlic and chilli and grilled over charcoal, served with lime.",
-  "description_bn": "ইকান বাকার — ম্যাকেরেল মাছ হলুদ, রসুন ও কাঁচা মরিচ মেখে কয়লার আগুনে গ্রিল করা হয়, লেবুসহ পরিবেশন করা হয়।"
+  "description_bn": "ইকান বাকার — ম্যাকেরেল মাছ হলুদ, রসুন ও কাঁচা মরিচ মেখে কয়লার আগুনে গ্রিল করা হয়, লেবুসহ পরিবেশন করা হয়।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ayam-masak-kicap-brunei",
@@ -4195,7 +4339,11 @@
    "lemongrass"
   ],
   "description": "Ayam masak kicap — chicken braised in dark soy sauce with onion, ginger and potato, sweet-savoury and a Brunei home favourite.",
-  "description_bn": "আয়াম মাসাক কিচাপ — মুরগি গাঢ় সয়া সসে পেঁয়াজ, আদা ও আলুসহ রান্না করা হয়, মিষ্টি-নোনতা স্বাদের এই পদ ব্রুনাইয়ের ঘরের প্রিয় খাবার।"
+  "description_bn": "আয়াম মাসাক কিচাপ — মুরগি গাঢ় সয়া সসে পেঁয়াজ, আদা ও আলুসহ রান্না করা হয়, মিষ্টি-নোনতা স্বাদের এই পদ ব্রুনাইয়ের ঘরের প্রিয় খাবার।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kangkong-belacan-brunei",
@@ -4303,7 +4451,11 @@
    "tomato"
   ],
   "description": "Kangkong belacan — water spinach wok-tossed with shrimp paste, garlic and chilli, a fiery Brunei side dish.",
-  "description_bn": "কাংকং বেলাচান — কলমি শাক চিংড়ির পেস্ট, রসুন ও কাঁচা মরিচ দিয়ে কড়াইয়ে ভাজা হয়, ব্রুনাইয়ের একটি ঝাল সহযোগী পদ।"
+  "description_bn": "কাংকং বেলাচান — কলমি শাক চিংড়ির পেস্ট, রসুন ও কাঁচা মরিচ দিয়ে কড়াইয়ে ভাজা হয়, ব্রুনাইয়ের একটি ঝাল সহযোগী পদ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sup-tulang-brunei",
@@ -4420,7 +4572,11 @@
    "tomato"
   ],
   "description": "Sup tulang — beef bones simmered long in a clear peppery broth with potato and carrot, a hearty Brunei soup.",
-  "description_bn": "সুপ তুলাং — গরুর হাড় গোলমরিচের ঝোলে আলু ও গাজরসহ অনেকক্ষণ সেদ্ধ করা হয়, ব্রুনাইয়ের একটি পুষ্টিকর স্যুপ।"
+  "description_bn": "সুপ তুলাং — গরুর হাড় গোলমরিচের ঝোলে আলু ও গাজরসহ অনেকক্ষণ সেদ্ধ করা হয়, ব্রুনাইয়ের একটি পুষ্টিকর স্যুপ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "laksa-brunei",
@@ -4540,7 +4696,11 @@
    "shrimp-paste"
   ],
   "description": "Laksa Brunei — rice noodles in a rich fish broth with coconut milk, bean sprouts, cucumber and lime, Brunei's own take on laksa.",
-  "description_bn": "লাকসা ব্রুনাই — মাছের ঝোলে নারকেলের দুধ, বিন স্প্রাউট, শসা ও লেবুসহ ভাতের নুডলস, লাকসার ব্রুনাইয়ের নিজস্ব রূপ।"
+  "description_bn": "লাকসা ব্রুনাই — মাছের ঝোলে নারকেলের দুধ, বিন স্প্রাউট, শসা ও লেবুসহ ভাতের নুডলস, লাকসার ব্রুনাইয়ের নিজস্ব রূপ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kuih-koci-brunei",
@@ -4645,7 +4805,11 @@
    "sugar"
   ],
   "description": "Kuih koci — soft glutinous-rice parcels filled with sweet coconut, steamed in banana leaf with pandan.",
-  "description_bn": "কুইহ কোচি — মিষ্টি নারকেল ভরা নরম আঠালো চালের পুঁটলি, পানদান দিয়ে কলাপাতায় ভাপে রান্না করা হয়।"
+  "description_bn": "কুইহ কোচি — মিষ্টি নারকেল ভরা নরম আঠালো চালের পুঁটলি, পানদান দিয়ে কলাপাতায় ভাপে রান্না করা হয়।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pengat-pisang-brunei",
@@ -4748,7 +4912,11 @@
    "coconut"
   ],
   "description": "Pengat pisang — banana gently stewed in sweet coconut milk with pandan and sago pearls.",
-  "description_bn": "পেঙ্গাত পিসাং — কলা মিষ্টি নারকেলের দুধে পানদান পাতা ও সাগু দিয়ে ধীরে রান্না করা হয়।"
+  "description_bn": "পেঙ্গাত পিসাং — কলা মিষ্টি নারকেলের দুধে পানদান পাতা ও সাগু দিয়ে ধীরে রান্না করা হয়।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kuih-makmur-brunei",
@@ -4851,7 +5019,11 @@
    "peanut-butter"
   ],
   "description": "Kuih makmur — crumbly peanut-filled cookies dusted with sugar, a Hari Raya favourite in Brunei.",
-  "description_bn": "কুইহ মাকমুর — চিনি ছিটানো বাদাম ভরা ভঙ্গুর কুকি, ব্রুনাইয়ে হরি রায়ার প্রিয় খাবার।"
+  "description_bn": "কুইহ মাকমুর — চিনি ছিটানো বাদাম ভরা ভঙ্গুর কুকি, ব্রুনাইয়ে হরি রায়ার প্রিয় খাবার।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bingka-kelapa-brunei",
@@ -4957,7 +5129,11 @@
    "pandan-leaf"
   ],
   "description": "Bingka kelapa — a baked coconut cake, crisp at the edges and soft inside, a Bruneian tea-time favourite.",
-  "description_bn": "বিংকা কেলাপা — বেক করা নারকেলের কেক, কিনারা মচমচে ও ভেতর নরম, ব্রুনাইয়ের চায়ের সময়ের প্রিয় খাবার।"
+  "description_bn": "বিংকা কেলাপা — বেক করা নারকেলের কেক, কিনারা মচমচে ও ভেতর নরম, ব্রুনাইয়ের চায়ের সময়ের প্রিয় খাবার।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ketam-masak-lemak-brunei",
@@ -5070,7 +5246,11 @@
    "galangal"
   ],
   "description": "Ketam masak lemak — crab simmered in spiced coconut milk with turmeric, chilli and lemongrass.",
-  "description_bn": "কেতাম মাসাক লেমাক — কাঁকড়া মসলাযুক্ত নারকেলের দুধে হলুদ, মরিচ ও লেমনগ্রাস দিয়ে রান্না করা হয়।"
+  "description_bn": "কেতাম মাসাক লেমাক — কাঁকড়া মসলাযুক্ত নারকেলের দুধে হলুদ, মরিচ ও লেমনগ্রাস দিয়ে রান্না করা হয়।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ikan-masak-lemak-brunei",
@@ -5183,7 +5363,11 @@
    "curry-leaves"
   ],
   "description": "Ikan masak lemak — fish poached in a rich coconut-milk gravy with turmeric, chilli and lemongrass.",
-  "description_bn": "ইকান মাসাক লেমাক — মাছ নারকেলের দুধের ঘন ঝোলে হলুদ, মরিচ ও লেমনগ্রাস দিয়ে রান্না করা হয়।"
+  "description_bn": "ইকান মাসাক লেমাক — মাছ নারকেলের দুধের ঘন ঝোলে হলুদ, মরিচ ও লেমনগ্রাস দিয়ে রান্না করা হয়।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "daging-masak-kunyit-brunei",
@@ -5298,7 +5482,11 @@
    "capsicum"
   ],
   "description": "Daging masak kunyit — beef simmered with turmeric, lemongrass and galangal until golden and fragrant.",
-  "description_bn": "দাগিং মাসাক কুনিয়িত — গরুর মাংস হলুদ, লেমনগ্রাস ও গালাঙ্গাল দিয়ে সোনালি ও সুগন্ধি না হওয়া পর্যন্ত রান্না করা হয়।"
+  "description_bn": "দাগিং মাসাক কুনিয়িত — গরুর মাংস হলুদ, লেমনগ্রাস ও গালাঙ্গাল দিয়ে সোনালি ও সুগন্ধি না হওয়া পর্যন্ত রান্না করা হয়।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pulut-kuning-brunei",
@@ -5403,7 +5591,11 @@
    "sugar"
   ],
   "description": "Pulut kuning — golden turmeric glutinous rice steamed with coconut milk and pandan, served at celebrations.",
-  "description_bn": "পুলুত কুনিং — হলুদে সোনালি আঠালো চাল নারকেলের দুধ ও পানদান পাতা দিয়ে ভাপে রান্না করা, উৎসবে পরিবেশন করা হয়।"
+  "description_bn": "পুলুত কুনিং — হলুদে সোনালি আঠালো চাল নারকেলের দুধ ও পানদান পাতা দিয়ে ভাপে রান্না করা, উৎসবে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pinasakan-brunei",
@@ -5513,7 +5705,11 @@
    "lemongrass"
   ],
   "description": "Pinasakan — river fish gently simmered in sour wild-mango juice with chilli and turmeric, a Brunei classic.",
-  "description_bn": "পিনাসাকান — নদীর মাছ বুনো আমের টক রসে মরিচ ও হলুদ দিয়ে ধীরে রান্না করা, ব্রুনাইয়ের একটি ক্লাসিক খাবার।"
+  "description_bn": "পিনাসাকান — নদীর মাছ বুনো আমের টক রসে মরিচ ও হলুদ দিয়ে ধীরে রান্না করা, ব্রুনাইয়ের একটি ক্লাসিক খাবার।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tuhau-brunei",
@@ -5618,7 +5814,11 @@
    "roshun"
   ],
   "description": "Tuhau — pickled wild ginger pounded with lime, chilli and salt, a sharp Bruneian pickle served with rice.",
-  "description_bn": "তুহাউ — লেবু, মরিচ ও লবণ দিয়ে কুঁচানো বুনো আদার আচার, ভাতের সঙ্গে খাওয়া ব্রুনাইয়ের একটি ঝাঁঝালো আচার।"
+  "description_bn": "তুহাউ — লেবু, মরিচ ও লবণ দিয়ে কুঁচানো বুনো আদার আচার, ভাতের সঙ্গে খাওয়া ব্রুনাইয়ের একটি ঝাঁঝালো আচার।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bingka-labu-brunei",
@@ -5644,14 +5844,14 @@
    "Sesame Seeds - 1 teaspoon (5 g) (optional)"
   ],
   "ingredients_bn": [
-   "কুমড়া - 500 g, খোসা ছাড়িয়ে কিউব করা",
-   "চালের গুঁড়া - 300 g",
-   "নারকেলের দুধ - 400 ml",
-   "চিনি - 100 g",
+   "কুমড়া - 500 গ্রাম, খোসা ছাড়িয়ে কিউব করা",
+   "চালের গুঁড়া - 300 গ্রাম",
+   "নারকেলের দুধ - 400 মিলি",
+   "চিনি - 100 গ্রাম",
    "ডিম - ২টি",
-   "মাখন - 30 g, গলানো",
+   "মাখন - 30 গ্রাম, গলানো",
    "পানদান পাতা - ১টি, কুচি (ঐচ্ছিক)",
-   "তিল - ১ চা চামচ (5 g) (ঐচ্ছিক)"
+   "তিল - ১ চা চামচ (5 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Steam or boil the pumpkin cubes for 15 minutes until very soft. Drain well and mash until smooth.",
@@ -5724,7 +5924,11 @@
    "sesame-seeds"
   ],
   "description": "Bruneian baked pumpkin cake with coconut milk, soft and golden.",
-  "description_bn": "নারকেল দুধ দিয়ে সেঁকা নরম সোনালি ব্রুনাইয়ের কুমড়ার কেক।"
+  "description_bn": "নারকেল দুধ দিয়ে সেঁকা নরম সোনালি ব্রুনাইয়ের কুমড়ার কেক।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kuih-talam-brunei",
@@ -5750,14 +5954,14 @@
    "Rose Water - 1 teaspoon (5 ml) (optional)"
   ],
   "ingredients_bn": [
-   "চালের গুঁড়া - 300 g",
-   "নারকেলের দুধ - 400 ml",
-   "চিনি - 100 g",
+   "চালের গুঁড়া - 300 গ্রাম",
+   "নারকেলের দুধ - 400 মিলি",
+   "চিনি - 100 গ্রাম",
    "পানদান পাতা - ২টি, কুচি",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 250 ml",
-   "সাগু - 50 g (ঐচ্ছিক)",
-   "গোলাপ জল - ১ চা চামচ (5 ml) (ঐচ্ছিক)"
+   "পানি - 250 মিলি",
+   "সাগু - 50 গ্রাম (ঐচ্ছিক)",
+   "গোলাপ জল - ১ চা চামচ (5 মিলি) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Blend the pandan leaves with 100 ml of water until smooth, then strain through a fine sieve into a bowl.",
@@ -5830,7 +6034,11 @@
    "rose-water"
   ],
   "description": "Bruneian steamed two-layer cake of pandan and coconut milk.",
-  "description_bn": "পান্ডান ও নারকেল দুধের দুই স্তরের ভাপানো ব্রুনাইয়ের কেক।"
+  "description_bn": "পান্ডান ও নারকেল দুধের দুই স্তরের ভাপানো ব্রুনাইয়ের কেক।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kuih-sapit-brunei",
@@ -5856,13 +6064,13 @@
    "Vanilla Bean - 1, seeds scraped (optional)"
   ],
   "ingredients_bn": [
-   "ময়দা - 300 g",
-   "নারকেলের দুধ - 400 ml",
-   "চিনি - 100 g",
+   "ময়দা - 300 গ্রাম",
+   "নারকেলের দুধ - 400 মিলি",
+   "চিনি - 100 গ্রাম",
    "ডিম - ২টি",
    "পানদান পাতা - ২টি, কুচি",
-   "মাখন - 30 g, গলানো",
-   "তিল - ১ চা চামচ (5 g) (ঐচ্ছিক)",
+   "মাখন - 30 গ্রাম, গলানো",
+   "তিল - ১ চা চামচ (5 গ্রাম) (ঐচ্ছিক)",
    "ভ্যানিলা বিন - ১টি, বীজ চাঁছা (ঐচ্ছিক)"
   ],
   "steps_en": [
@@ -5936,7 +6144,11 @@
    "vanilla-bean"
   ],
   "description": "Crisp Bruneian folded coconut wafers, fragrant with pandan.",
-  "description_bn": "পান্ডানের সুবাসে মুচমুচে ভাঁজ করা ব্রুনাইয়ের নারকেলের ওয়েফার।"
+  "description_bn": "পান্ডানের সুবাসে মুচমুচে ভাঁজ করা ব্রুনাইয়ের নারকেলের ওয়েফার।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tempoyak-brunei",
@@ -5961,12 +6173,12 @@
    "Lime - 1, juiced (optional)"
   ],
   "ingredients_bn": [
-   "ডুরিয়ান - 400 g, শুধু শাঁস",
+   "ডুরিয়ান - 400 গ্রাম, শুধু শাঁস",
    "কাঁচা মরিচ - ২টি, কুচি",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পেঁয়াজ - 200 g, মিহি কুচি",
-   "চিনি - ১ টেবিল চামচ (10 g)",
-   "টমেটো - 200 g, কুচি (ঐচ্ছিক)",
+   "পেঁয়াজ - 200 গ্রাম, মিহি কুচি",
+   "চিনি - ১ টেবিল চামচ (10 গ্রাম)",
+   "টমেটো - 200 গ্রাম, কুচি (ঐচ্ছিক)",
    "লাইম - ১টি, রস করা (ঐচ্ছিক)"
   ],
   "steps_en": [
@@ -6039,7 +6251,11 @@
    "lime"
   ],
   "description": "Bruneian fermented durian, sour and creamy, eaten as a condiment.",
-  "description_bn": "ব্রুনাইয়ের গাঁজানো ডুরিয়ান, টক ও ক্রিমি, কন্ডিমেন্ট হিসেবে খাওয়া হয়।"
+  "description_bn": "ব্রুনাইয়ের গাঁজানো ডুরিয়ান, টক ও ক্রিমি, কন্ডিমেন্ট হিসেবে খাওয়া হয়।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cencaluk-brunei",
@@ -6064,12 +6280,12 @@
    "Coriander Leaves - 2 tablespoons, chopped (optional)"
   ],
   "ingredients_bn": [
-   "চিংড়ি - 200 g, ছোট তাজা",
+   "চিংড়ি - 200 গ্রাম, ছোট তাজা",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পেঁয়াজ - 200 g, মিহি কুচি",
+   "পেঁয়াজ - 200 গ্রাম, মিহি কুচি",
    "কাঁচা মরিচ - ২টি, মিহি কুচি",
    "লাইম - ২টি, রস করা",
-   "টমেটো - 200 g, মিহি কুচি (ঐচ্ছিক)",
+   "টমেটো - 200 গ্রাম, মিহি কুচি (ঐচ্ছিক)",
    "ধনেপাতা - ২ টেবিল চামচ, কুচি (ঐচ্ছিক)"
   ],
   "steps_en": [
@@ -6142,7 +6358,11 @@
    "dhonepata"
   ],
   "description": "Bruneian fermented shrimp condiment, salty and pungent, eaten with rice.",
-  "description_bn": "ব্রুনাইয়ের গাঁজানো চিংড়ির কন্ডিমেন্ট, নোনতা ও তীব্র, ভাতের সঙ্গে খাওয়া হয়।"
+  "description_bn": "ব্রুনাইয়ের গাঁজানো চিংড়ির কন্ডিমেন্ট, নোনতা ও তীব্র, ভাতের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sambal-belacan-brunei",
@@ -6168,12 +6388,12 @@
    "Cooking Oil - 1 tablespoon"
   ],
   "ingredients_bn": [
-   "কাঁচা মরিচ - 100 g",
+   "কাঁচা মরিচ - 100 গ্রাম",
    "লাইম - ২টি, রস করা",
-   "চিনি - ১ টেবিল চামচ (10 g)",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "টমেটো - 200 g, কুচি (ঐচ্ছিক)",
+   "চিনি - ১ টেবিল চামচ (10 গ্রাম)",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "টমেটো - 200 গ্রাম, কুচি (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (ঐচ্ছিক)",
    "রান্নার তেল - ১ টেবিল চামচ"
   ],
@@ -6213,7 +6433,7 @@
    "kcal": 113,
    "protein": 2,
    "carbs": 29,
-   "fat": 0,
+   "fat": 1.0,
    "fiber_g": 8.2,
    "sugar_g": 21.5,
    "sodium_mg": 1232,
@@ -6247,7 +6467,11 @@
    "lobon-mota"
   ],
   "description": "Bruneian fiery chilli sambal with belacan, lime and sugar.",
-  "description_bn": "বেলাচান, লেবু ও চিনি দিয়ে ব্রুনাইয়ের ঝাল মরিচের সাম্বাল।"
+  "description_bn": "বেলাচান, লেবু ও চিনি দিয়ে ব্রুনাইয়ের ঝাল মরিচের সাম্বাল।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "udang-masak-lemak-brunei",
@@ -6276,15 +6500,15 @@
    "Cooking Oil - 2 tablespoons"
   ],
   "ingredients_bn": [
-   "চিংড়ি - 400 g, খোসা ছাড়ানো",
-   "নারকেলের দুধ - 400 ml",
-   "হলুদ গুঁড়া - ১ চা চামচ (5 g)",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
+   "চিংড়ি - 400 গ্রাম, খোসা ছাড়ানো",
+   "নারকেলের দুধ - 400 মিলি",
+   "হলুদ গুঁড়া - ১ চা চামচ (5 গ্রাম)",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
    "কাঁচা মরিচ - ২টি, কুচি",
    "লেবু - ১টি, রস করা (ঐচ্ছিক)",
    "ধনেপাতা - ২ টেবিল চামচ, কুচি (ঐচ্ছিক)",
-   "ক্যাপসিকাম - 200 g, কুচি (ঐচ্ছিক)",
+   "ক্যাপসিকাম - 200 গ্রাম, কুচি (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "রান্নার তেল - ২ টেবিল চামচ"
   ],
@@ -6360,7 +6584,11 @@
    "capsicum"
   ],
   "description": "Bruneian prawns simmered in turmeric coconut milk.",
-  "description_bn": "হলুদ নারকেল দুধে সেদ্ধ ব্রুনাইয়ের চিংড়ি।"
+  "description_bn": "হলুদ নারকেল দুধে সেদ্ধ ব্রুনাইয়ের চিংড়ি।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ayam-masak-kurma-brunei",
@@ -6391,19 +6619,19 @@
    "Water - 250 ml"
   ],
   "ingredients_bn": [
-   "মুরগির মাংস - 500 g",
-   "নারকেলের দুধ - 400 ml",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "আদা - ২ চা চামচ (10 g)",
-   "জিরা গুঁড়া - ১ চা চামচ (5 g)",
-   "হলুদ গুঁড়া - ১ চা চামচ (5 g)",
-   "এলাচ - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
-   "দারুচিনি - ১ চা চামচ (2 g) (ঐচ্ছিক)",
-   "আলু - 300 g (ঐচ্ছিক)",
+   "মুরগির মাংস - 500 গ্রাম",
+   "নারকেলের দুধ - 400 মিলি",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "আদা - ২ চা চামচ (10 গ্রাম)",
+   "জিরা গুঁড়া - ১ চা চামচ (5 গ্রাম)",
+   "হলুদ গুঁড়া - ১ চা চামচ (5 গ্রাম)",
+   "এলাচ - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "দারুচিনি - ১ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "আলু - 300 গ্রাম (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "রান্নার তেল - ২ টেবিল চামচ",
-   "পানি - 250 ml"
+   "পানি - 250 মিলি"
   ],
   "steps_en": [
    "Cut the chicken into even pieces about 4 cm across, rinse briefly and pat dry. Wash your hands after handling raw chicken.",
@@ -6478,7 +6706,11 @@
    "alu"
   ],
   "description": "Bruneian chicken kurma, mild and creamy with coconut milk.",
-  "description_bn": "নারকেল দুধে হালকা ও ক্রিমি ব্রুনাইয়ের মুরগির কুরমা।"
+  "description_bn": "নারকেল দুধে হালকা ও ক্রিমি ব্রুনাইয়ের মুরগির কুরমা।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "daging-masak-kurma-brunei",
@@ -6509,19 +6741,19 @@
    "Water - 250 ml"
   ],
   "ingredients_bn": [
-   "গরুর মাংস - 500 g",
-   "নারকেলের দুধ - 400 ml",
-   "পেঁয়াজ - 200 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "আদা - ২ চা চামচ (10 g)",
-   "জিরা গুঁড়া - ১ চা চামচ (5 g)",
-   "হলুদ গুঁড়া - ১ চা চামচ (5 g)",
-   "এলাচ - ১/২ চা চামচ (2 g) (ঐচ্ছিক)",
-   "দারুচিনি - ১ চা চামচ (2 g) (ঐচ্ছিক)",
+   "গরুর মাংস - 500 গ্রাম",
+   "নারকেলের দুধ - 400 মিলি",
+   "পেঁয়াজ - 200 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "আদা - ২ চা চামচ (10 গ্রাম)",
+   "জিরা গুঁড়া - ১ চা চামচ (5 গ্রাম)",
+   "হলুদ গুঁড়া - ১ চা চামচ (5 গ্রাম)",
+   "এলাচ - ১/২ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
+   "দারুচিনি - ১ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
    "কাঁচা মরিচ - ২টি, কুচি (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "রান্নার তেল - ২ টেবিল চামচ",
-   "পানি - 250 ml"
+   "পানি - 250 মিলি"
   ],
   "steps_en": [
    "Cut the beef into cubes about 3 cm across, rinse briefly and pat dry. Wash your hands after handling raw beef.",
@@ -6596,7 +6828,11 @@
    "kacha-morich"
   ],
   "description": "Bruneian beef in a mild coconut kurma with warm spices.",
-  "description_bn": "গরম মশলা দিয়ে হালকা নারকেল কুরমায় ব্রুনাইয়ের গরুর মাংস।"
+  "description_bn": "গরম মশলা দিয়ে হালকা নারকেল কুরমায় ব্রুনাইয়ের গরুর মাংস।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sup-ekor-brunei",
@@ -6627,16 +6863,16 @@
    "Cooking Oil - 2 tablespoons"
   ],
   "ingredients_bn": [
-   "গরুর লেজ - 600 g",
-   "গরুর মাংস - 300 g",
-   "গাজর - 200 g",
-   "আলু - 400 g",
-   "পেঁয়াজ - 200 g",
-   "টমেটো - 300 g",
-   "রসুন - ২ চা চামচ (10 g)",
-   "ক্যাপসিকাম - 200 g, কুচি (ঐচ্ছিক)",
+   "গরুর লেজ - 600 গ্রাম",
+   "গরুর মাংস - 300 গ্রাম",
+   "গাজর - 200 গ্রাম",
+   "আলু - 400 গ্রাম",
+   "পেঁয়াজ - 200 গ্রাম",
+   "টমেটো - 300 গ্রাম",
+   "রসুন - ২ চা চামচ (10 গ্রাম)",
+   "ক্যাপসিকাম - 200 গ্রাম, কুচি (ঐচ্ছিক)",
    "ধনেপাতা - ২ টেবিল চামচ, কুচি (ঐচ্ছিক)",
-   "গোলমরিচ - ১ চা চামচ (2 g) (ঐচ্ছিক)",
+   "গোলমরিচ - ১ চা চামচ (2 গ্রাম) (ঐচ্ছিক)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - ২ লিটার",
    "রান্নার তেল - ২ টেবিল চামচ"
@@ -6717,7 +6953,11 @@
    "black-pepper"
   ],
   "description": "Bruneian oxtail soup with carrot, potato and tomato.",
-  "description_bn": "গাজর, আলু ও টমেটো দিয়ে ব্রুনাইয়ের গরুর লেজের স্যুপ।"
+  "description_bn": "গাজর, আলু ও টমেটো দিয়ে ব্রুনাইয়ের গরুর লেজের স্যুপ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kuih-mor-brunei",
@@ -6820,7 +7060,11 @@
    "vanilla-bean"
   ],
   "description": "Melt-in-the-mouth Bruneian shortbread cookies of toasted flour and ghee, stuffed with roasted peanuts and rolled in sugar.",
-  "description_bn": "ভাজা ময়দা ও ঘিয়ের মুখে গলে যাওয়া ব্রুনাইয়ের কুকি, ভাজা বাদামের পুর ও চিনির আবরণসহ।"
+  "description_bn": "ভাজা ময়দা ও ঘিয়ের মুখে গলে যাওয়া ব্রুনাইয়ের কুকি, ভাজা বাদামের পুর ও চিনির আবরণসহ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sup-kambing-brunei",
@@ -6941,7 +7185,11 @@
    "lime"
   ],
   "description": "A warming mutton soup with onion, ginger and warm spices, a Bruneian comfort dish.",
-  "description_bn": "পেঁয়াজ, আদা ও গরম মশলায় রান্না উষ্ণ খাসির ঝোল, ব্রুনাইয়ের আরামের খাবার।"
+  "description_bn": "পেঁয়াজ, আদা ও গরম মশলায় রান্না উষ্ণ খাসির ঝোল, ব্রুনাইয়ের আরামের খাবার।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cendol-brunei",
@@ -7048,7 +7296,11 @@
   ],
   "optional": [],
   "description": "A chilled dessert drink of green rice-flour jellies in coconut milk sweetened with palm-sugar syrup.",
-  "description_bn": "নারকেল দুধে সবুজ চালের জেলি ও তালের গুড়ের সিরাপে তৈরি ঠান্ডা মিষ্টি পানীয়।"
+  "description_bn": "নারকেল দুধে সবুজ চালের জেলি ও তালের গুড়ের সিরাপে তৈরি ঠান্ডা মিষ্টি পানীয়।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kuih-bahulu-brunei",
@@ -7154,7 +7406,11 @@
    "coconut-milk"
   ],
   "description": "Small, light sponge cakes baked in flower-shaped moulds, a festive Bruneian kuih.",
-  "description_bn": "ফুলের ছাঁচে বেক করা ছোট হালকা স্পঞ্জ কেক, ব্রুনাইয়ের উৎসবের কুইহ।"
+  "description_bn": "ফুলের ছাঁচে বেক করা ছোট হালকা স্পঞ্জ কেক, ব্রুনাইয়ের উৎসবের কুইহ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kuih-lapis-brunei",
@@ -7262,7 +7518,11 @@
    "holud"
   ],
   "description": "A colourful steamed layer cake of rice flour and coconut milk, peeled and eaten layer by layer.",
-  "description_bn": "চালের গুঁড়া ও নারকেল দুধের রঙিন ভাপা স্তরযুক্ত কেক, স্তরে স্তরে ছিঁড়ে খাওয়া হয়।"
+  "description_bn": "চালের গুঁড়া ও নারকেল দুধের রঙিন ভাপা স্তরযুক্ত কেক, স্তরে স্তরে ছিঁড়ে খাওয়া হয়।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bingka-ubi-brunei",
@@ -7365,7 +7625,11 @@
    "vanilla-bean"
   ],
   "description": "A baked cassava cake enriched with coconut milk and butter, a beloved Bruneian kuih.",
-  "description_bn": "নারকেল দুধ ও মাখনে সমৃদ্ধ বেকড কাসাভা কেক, ব্রুনাইয়ের প্রিয় কুইহ।"
+  "description_bn": "নারকেল দুধ ও মাখনে সমৃদ্ধ বেকড কাসাভা কেক, ব্রুনাইয়ের প্রিয় কুইহ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kuih-jala-brunei",
@@ -7472,7 +7736,11 @@
    "coconut"
   ],
   "description": "A lacy net-patterned pancake of rice flour and coconut milk, one of Brunei's classic kuih.",
-  "description_bn": "চালের গুঁড়া ও নারকেল দুধের জালের মতো নকশা করা প্যানকেক, ব্রুনাইয়ের ক্লাসিক কুইহ।"
+  "description_bn": "চালের গুঁড়া ও নারকেল দুধের জালের মতো নকশা করা প্যানকেক, ব্রুনাইয়ের ক্লাসিক কুইহ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ayam-masak-merah-brunei",
@@ -7592,7 +7860,11 @@
    "lime"
   ],
   "description": "Chicken cooked in a rich red tomato-and-chilli sauce, a festive Bruneian favourite served with rice.",
-  "description_bn": "ঘন লাল টমেটো-মরিচের ঝোলে রান্না মুরগি, ভাতের সঙ্গে পরিবেশিত উৎসবের প্রিয় পদ।"
+  "description_bn": "ঘন লাল টমেটো-মরিচের ঝোলে রান্না মুরগি, ভাতের সঙ্গে পরিবেশিত উৎসবের প্রিয় পদ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "belutak-brunei",
@@ -7705,7 +7977,11 @@
    "piyaj"
   ],
   "description": "A traditional Bruneian spiced minced-beef roll, cured with garlic, salt and chillies, sun-dried and then pan-fried.",
-  "description_bn": "ব্রুনাইয়ের ঐতিহ্যবাহী মশলাদার গরুর সসেজ, রসুন, লবণ ও মরিচে শুকিয়ে ভাজা।"
+  "description_bn": "ব্রুনাইয়ের ঐতিহ্যবাহী মশলাদার গরুর সসেজ, রসুন, লবণ ও মরিচে শুকিয়ে ভাজা।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pais-ikan-brunei",
@@ -7820,7 +8096,11 @@
    "ada"
   ],
   "description": "Whole fish smothered in a lemongrass, shallot, turmeric and chilli paste, wrapped in leaves and grilled over embers.",
-  "description_bn": "লেমনগ্রাস, হলুদ ও মরিচের পেস্ট মাখানো আস্ত মাছ পাতায় মুড়ে আঙারে গ্রিল করা।"
+  "description_bn": "লেমনগ্রাস, হলুদ ও মরিচের পেস্ট মাখানো আস্ত মাছ পাতায় মুড়ে আঙারে গ্রিল করা।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ayam-bakar-brunei",
@@ -7939,7 +8219,11 @@
    "capsicum"
   ],
   "description": "Chicken marinated in turmeric, lemongrass and chilli, then grilled over charcoal — a Bruneian classic.",
-  "description_bn": "হলুদ, লেমনগ্রাস ও মরিচে মাখানো মুরগি কাঠকয়লায় গ্রিল করা — ব্রুনাইয়ের ক্লাসিক পদ।"
+  "description_bn": "হলুদ, লেমনগ্রাস ও মরিচে মাখানো মুরগি কাঠকয়লায় গ্রিল করা — ব্রুনাইয়ের ক্লাসিক পদ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pajeri-nanas-brunei",
@@ -8057,7 +8341,11 @@
    "daruchini"
   ],
   "description": "Pineapple simmered in a sweet-spiced coconut curry, a popular Bruneian side dish.",
-  "description_bn": "মিষ্টি-মশলাদার নারকেল ঝোলে সেদ্ধ আনারস, ব্রুনাইয়ের জনপ্রিয় পার্শ্বপদ।"
+  "description_bn": "মিষ্টি-মশলাদার নারকেল ঝোলে সেদ্ধ আনারস, ব্রুনাইয়ের জনপ্রিয় পার্শ্বপদ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "wajid",
@@ -8084,15 +8372,15 @@
    "Water - 250 ml (as needed)"
   ],
   "ingredients_bn": [
-   "আঠালো চাল - 300 g",
-   "নারকেলের দুধ - 400 ml",
-   "ব্রাউন সুগার - 60 g",
+   "আঠালো চাল - 300 গ্রাম",
+   "নারকেলের দুধ - 400 মিলি",
+   "ব্রাউন সুগার - 60 গ্রাম",
    "পানদান পাতা - 2টি পাতা",
-   "পিংক সল্ট - 1 চা চামচ (5 g)",
-   "তালের চিনি (পাম সুগার) - 80 g",
-   "তিল - 1 টেবিল চামচ (10 g) (ঐচ্ছিক)",
-   "রান্নার তেল - 2 tablespoons",
-   "পানি - 250 ml (প্রয়োজনমতো)"
+   "পিংক সল্ট - 1 চা চামচ (5 গ্রাম)",
+   "তালের চিনি (পাম সুগার) - 80 গ্রাম",
+   "তিল - 1 টেবিল চামচ (10 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - 2 টেবিল চামচ",
+   "পানি - 250 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash your hands and lay out all the ingredients. Measure the sugar, flour and liquids before you start, because sweet dishes cook quickly and you will not have time to measure once the pan is hot.",
@@ -8162,7 +8450,11 @@
    "sesame-seeds"
   ],
   "description": "A sweet Bruneian cake of glutinous rice and coconut milk with palm sugar.",
-  "description_bn": "মিষ্টি ব্রুনাইয়ের কেক: আঠালো ভাত ও নারকেলের দুধ, তালের চিনিসহ।"
+  "description_bn": "মিষ্টি ব্রুনাইয়ের কেক: আঠালো ভাত ও নারকেলের দুধ, তালের চিনিসহ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kuih-cincin",
@@ -8188,14 +8480,14 @@
    "Cooking oil - 2 tablespoons"
   ],
   "ingredients_bn": [
-   "ময়দা - 250 g",
-   "ব্রাউন সুগার - 60 g",
-   "নারকেলের দুধ - 400 ml",
-   "পিংক সল্ট - 1 চা চামচ (5 g)",
-   "তিল - 1 টেবিল চামচ (10 g)",
-   "তালের চিনি (পাম সুগার) - 80 g",
+   "ময়দা - 250 গ্রাম",
+   "ব্রাউন সুগার - 60 গ্রাম",
+   "নারকেলের দুধ - 400 মিলি",
+   "পিংক সল্ট - 1 চা চামচ (5 গ্রাম)",
+   "তিল - 1 টেবিল চামচ (10 গ্রাম)",
+   "তালের চিনি (পাম সুগার) - 80 গ্রাম",
    "পানদান পাতা - 2টি পাতা (ঐচ্ছিক)",
-   "রান্নার তেল - 2 tablespoons"
+   "রান্নার তেল - 2 টেবিল চামচ"
   ],
   "steps_en": [
    "Wash your hands and lay out all the ingredients. Finely chop the  and, if the snack has a filling, mix the Maida (Refined Flour) with the chopped aromatics and the salt in a bowl.",
@@ -8265,7 +8557,11 @@
    "pandan-leaf"
   ],
   "description": "A crisp, ring-shaped Bruneian cake of rice flour and palm sugar.",
-  "description_bn": "মচমচে, আংটির আকৃতির ব্রুনাইয়ের কেক, চালের ময়দা ও তালের চিনির।"
+  "description_bn": "মচমচে, আংটির আকৃতির ব্রুনাইয়ের কেক, চালের ময়দা ও তালের চিনির।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bubur-kacang-hijau",
@@ -8292,15 +8588,15 @@
    "Water - 250 ml (as needed)"
   ],
   "ingredients_bn": [
-   "আস্ত মুগ ডাল - 200 g",
-   "নারকেলের দুধ - 400 ml",
-   "ব্রাউন সুগার - 60 g",
+   "আস্ত মুগ ডাল - 200 গ্রাম",
+   "নারকেলের দুধ - 400 মিলি",
+   "ব্রাউন সুগার - 60 গ্রাম",
    "পানদান পাতা - 2টি পাতা",
-   "পিংক সল্ট - 1 চা চামচ (5 g)",
-   "সাগু (সাবুদানা) - 100 g",
-   "ডুরিয়ান - 200 g (ঐচ্ছিক)",
-   "রান্নার তেল - 2 tablespoons",
-   "পানি - 250 ml (প্রয়োজনমতো)"
+   "পিংক সল্ট - 1 চা চামচ (5 গ্রাম)",
+   "সাগু (সাবুদানা) - 100 গ্রাম",
+   "ডুরিয়ান - 200 গ্রাম (ঐচ্ছিক)",
+   "রান্নার তেল - 2 টেবিল চামচ",
+   "পানি - 250 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash your hands and lay out all the ingredients. Measure the sugar, flour and liquids before you start, because sweet dishes cook quickly and you will not have time to measure once the pan is hot.",
@@ -8370,7 +8666,11 @@
    "durian"
   ],
   "description": "A sweet Bruneian porridge of mung beans in coconut milk with pandan.",
-  "description_bn": "মিষ্টি ব্রুনাইয়ের পোরিজ: নারকেলের দুধে মুগ ডাল, পানদানসহ।"
+  "description_bn": "মিষ্টি ব্রুনাইয়ের পোরিজ: নারকেলের দুধে মুগ ডাল, পানদানসহ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "daging-masak-lada-hitam",
@@ -8399,17 +8699,17 @@
    "Water - 250 ml (as needed)"
   ],
   "ingredients_bn": [
-   "গরুর মাংস - 500 g",
-   "গোলমরিচ - 1/2 চা চামচ (2 g)",
-   "হালকা সয়া সস - 1 টেবিল চামচ (15 ml)",
-   "পেঁয়াজ - 2টি মাঝারি (200 g)",
-   "রসুন - 4 কোয়া (15 g)",
-   "আদা - 1 টেবিল চামচ, কুচানো (15 g)",
-   "টমেটো - 2টি মাঝারি (200 g)",
-   "ক্যাপসিকাম - 2টি (200 g) (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons",
+   "গরুর মাংস - 500 গ্রাম",
+   "গোলমরিচ - 1/2 চা চামচ (2 গ্রাম)",
+   "হালকা সয়া সস - 1 টেবিল চামচ (15 মিলি)",
+   "পেঁয়াজ - 2টি মাঝারি (200 গ্রাম)",
+   "রসুন - 4 কোয়া (15 গ্রাম)",
+   "আদা - 1 টেবিল চামচ, কুচানো (15 গ্রাম)",
+   "টমেটো - 2টি মাঝারি (200 গ্রাম)",
+   "ক্যাপসিকাম - 2টি (200 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ",
    "লবণ - 1 চা চামচ (স্বাদমতো)",
-   "পানি - 250 ml (প্রয়োজনমতো)"
+   "পানি - 250 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash your hands and lay out all the ingredients. Rinse the Beef under cold water, pat it dry, and cut it into even chunks about 4 cm across so it cooks evenly. Wash your hands again after touching raw meat.",
@@ -8480,7 +8780,11 @@
    "capsicum"
   ],
   "description": "Beef in a rich black pepper sauce with onion and tomato, a Bruneian favourite.",
-  "description_bn": "সমৃদ্ধ কালো মরিচের সসে গরুর মাংস, পেঁয়াজ ও টমেটোসহ, ব্রুনাইয়ের প্রিয় খাবার।"
+  "description_bn": "সমৃদ্ধ কালো মরিচের সসে গরুর মাংস, পেঁয়াজ ও টমেটোসহ, ব্রুনাইয়ের প্রিয় খাবার।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ambal-goreng",
@@ -8509,17 +8813,17 @@
    "Water - 250 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ক্ল্যাম - 500 g",
-   "রসুন - 4 কোয়া (15 g)",
-   "আদা - 1 টেবিল চামচ, কুচানো (15 g)",
-   "কাঁচা মরিচ - 3টি কাঁচা মরিচ (10 g)",
-   "হালকা সয়া সস - 1 টেবিল চামচ (15 ml)",
+   "ক্ল্যাম - 500 গ্রাম",
+   "রসুন - 4 কোয়া (15 গ্রাম)",
+   "আদা - 1 টেবিল চামচ, কুচানো (15 গ্রাম)",
+   "কাঁচা মরিচ - 3টি কাঁচা মরিচ (10 গ্রাম)",
+   "হালকা সয়া সস - 1 টেবিল চামচ (15 মিলি)",
    "কাগজি লেবু - 1টি কাগজি লেবু, রস করা",
-   "পেঁয়াজ - 2টি মাঝারি (200 g)",
-   "চাইভস - 2 টেবিল চামচ, কুচানো (10 g) (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons",
+   "পেঁয়াজ - 2টি মাঝারি (200 গ্রাম)",
+   "চাইভস - 2 টেবিল চামচ, কুচানো (10 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ",
    "লবণ - 1 চা চামচ (স্বাদমতো)",
-   "পানি - 250 ml (প্রয়োজনমতো)"
+   "পানি - 250 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash your hands and lay out all the ingredients. Rinse the Clams under cold water, pat it dry, and cut it into even chunks about 4 cm across so it cooks evenly. Wash your hands again after touching raw meat.",
@@ -8590,7 +8894,11 @@
    "chives"
   ],
   "description": "Bruneian clams stir-fried with garlic, ginger and chillies.",
-  "description_bn": "ব্রুনাইয়ের ঝিনুক রসুন, আদা ও মরিচসহ ভাজা।"
+  "description_bn": "ব্রুনাইয়ের ঝিনুক রসুন, আদা ও মরিচসহ ভাজা।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "hati-buyah",
@@ -8619,17 +8927,17 @@
    "Water - 250 ml (as needed)"
   ],
   "ingredients_bn": [
-   "গরুর ফুসফুস - 500 g",
-   "নারকেলের দুধ - 400 ml",
-   "রসুন - 4 কোয়া (15 g)",
-   "আদা - 1 টেবিল চামচ, কুচানো (15 g)",
-   "কাঁচা মরিচ - 3টি কাঁচা মরিচ (10 g)",
-   "হলুদ - 1 চা চামচ (5 g)",
-   "লেমনগ্রাস - 1টি ডাঁটা (10 g)",
-   "টমেটো - 2টি মাঝারি (200 g) (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons",
+   "গরুর ফুসফুস - 500 গ্রাম",
+   "নারকেলের দুধ - 400 মিলি",
+   "রসুন - 4 কোয়া (15 গ্রাম)",
+   "আদা - 1 টেবিল চামচ, কুচানো (15 গ্রাম)",
+   "কাঁচা মরিচ - 3টি কাঁচা মরিচ (10 গ্রাম)",
+   "হলুদ - 1 চা চামচ (5 গ্রাম)",
+   "লেমনগ্রাস - 1টি ডাঁটা (10 গ্রাম)",
+   "টমেটো - 2টি মাঝারি (200 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ",
    "লবণ - 1 চা চামচ (স্বাদমতো)",
-   "পানি - 250 ml (প্রয়োজনমতো)"
+   "পানি - 250 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash your hands and lay out all the ingredients. Rinse the Beef Lungs under cold water, pat it dry with a clean cloth, and cut it into even bite-sized pieces about 3 cm across so it cooks evenly. Wash your hands again after touching raw meat or fish.",
@@ -8700,7 +9008,11 @@
    "tomato"
   ],
   "description": "Beef lungs in a spicy coconut sauce, a traditional Bruneian dish.",
-  "description_bn": "মসলাদার নারকেলের সসে গরুর ফুসফুস, ঐতিহ্যবাহী ব্রুনাইয়ের খাবার।"
+  "description_bn": "মসলাদার নারকেলের সসে গরুর ফুসফুস, ঐতিহ্যবাহী ব্রুনাইয়ের খাবার।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "penyaram",
@@ -8727,15 +9039,15 @@
    "Water - 250 ml (as needed)"
   ],
   "ingredients_bn": [
-   "ময়দা - 250 g",
-   "নারকেলের দুধ - 400 ml",
-   "ব্রাউন সুগার - 60 g",
-   "পিংক সল্ট - 1 চা চামচ (5 g)",
-   "ইস্ট - 1 চা চামচ (5 g)",
-   "নারকেলের ফ্লেকস - 100 g",
+   "ময়দা - 250 গ্রাম",
+   "নারকেলের দুধ - 400 মিলি",
+   "ব্রাউন সুগার - 60 গ্রাম",
+   "পিংক সল্ট - 1 চা চামচ (5 গ্রাম)",
+   "ইস্ট - 1 চা চামচ (5 গ্রাম)",
+   "নারকেলের ফ্লেকস - 100 গ্রাম",
    "পানদান পাতা - 2টি পাতা (ঐচ্ছিক)",
-   "রান্নার তেল - 2 tablespoons",
-   "পানি - 250 ml (প্রয়োজনমতো)"
+   "রান্নার তেল - 2 টেবিল চামচ",
+   "পানি - 250 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash your hands and lay out all the ingredients. Measure the sugar, flour and liquids before you start, because sweet dishes cook quickly and you will not have time to measure once the pan is hot.",
@@ -8805,7 +9117,11 @@
    "pandan-leaf"
   ],
   "description": "A soft Bruneian coconut pancake, crisp at the edges and sweet in the middle.",
-  "description_bn": "নরম ব্রুনাইয়ের নারকেলের প্যানকেক, কিনারা মচমচে ও মাঝখানে মিষ্টি।"
+  "description_bn": "নরম ব্রুনাইয়ের নারকেলের প্যানকেক, কিনারা মচমচে ও মাঝখানে মিষ্টি।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pulut-panggang",
@@ -8832,15 +9148,15 @@
    "Water - 600 ml (as needed)"
   ],
   "ingredients_bn": [
-   "আঠালো চাল - 300 g",
-   "নারকেলের দুধ - 400 ml",
-   "চিংড়ি - 500 g",
-   "রসুন - 4 কোয়া (15 g)",
-   "কাঁচা মরিচ - 3টি কাঁচা মরিচ (10 g)",
-   "পিংক সল্ট - 1 চা চামচ (5 g)",
-   "নারকেলের ফ্লেকস - 100 g (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons",
-   "পানি - 600 ml (প্রয়োজনমতো)"
+   "আঠালো চাল - 300 গ্রাম",
+   "নারকেলের দুধ - 400 মিলি",
+   "চিংড়ি - 500 গ্রাম",
+   "রসুন - 4 কোয়া (15 গ্রাম)",
+   "কাঁচা মরিচ - 3টি কাঁচা মরিচ (10 গ্রাম)",
+   "পিংক সল্ট - 1 চা চামচ (5 গ্রাম)",
+   "নারকেলের ফ্লেকস - 100 গ্রাম (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ",
+   "পানি - 600 মিলি (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash your hands and lay out all the ingredients. Cut the Prawn into even bite-sized pieces and chop the garlic and green chilli finely. Keeping everything cut and ready before you start cooking makes the whole dish much easier.",
@@ -8910,7 +9226,11 @@
    "coconut-flakes"
   ],
   "description": "Glutinous rice with a spicy prawn filling, grilled in banana leaf.",
-  "description_bn": "আঠালো ভাত ঝাল চিংড়ির পুরসহ, কলাপাতায় গ্রিল করা।"
+  "description_bn": "আঠালো ভাত ঝাল চিংড়ির পুরসহ, কলাপাতায় গ্রিল করা।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soto-brunei",
@@ -8940,18 +9260,18 @@
    "Water - 1 litre (as needed)"
   ],
   "ingredients_bn": [
-   "গরুর মাংস - 500 g",
-   "গরুর স্টক - 500 ml",
-   "চালের নুডলস - 200 g",
-   "মুগের অঙ্কুর - 200 g",
-   "ডিম - 4টি ডিম (200 g)",
-   "পেঁয়াজ - 2টি মাঝারি (200 g)",
-   "রসুন - 4 কোয়া (15 g)",
-   "হলুদ - 1 চা চামচ (5 g)",
-   "চাইভস - 2 টেবিল চামচ, কুচানো (10 g) (ঐচ্ছিক)",
-   "রান্নার তেল - 3 tablespoons",
+   "গরুর মাংস - 500 গ্রাম",
+   "গরুর স্টক - 500 মিলি",
+   "চালের নুডলস - 200 গ্রাম",
+   "মুগের অঙ্কুর - 200 গ্রাম",
+   "ডিম - 4টি ডিম (200 গ্রাম)",
+   "পেঁয়াজ - 2টি মাঝারি (200 গ্রাম)",
+   "রসুন - 4 কোয়া (15 গ্রাম)",
+   "হলুদ - 1 চা চামচ (5 গ্রাম)",
+   "চাইভস - 2 টেবিল চামচ, কুচানো (10 গ্রাম) (ঐচ্ছিক)",
+   "রান্নার তেল - 3 টেবিল চামচ",
    "লবণ - 1 চা চামচ (স্বাদমতো)",
-   "পানি - 1 litre (প্রয়োজনমতো)"
+   "পানি - 1 লিটার (প্রয়োজনমতো)"
   ],
   "steps_en": [
    "Wash your hands and lay out all the ingredients. Rinse the Beef under cold water, pat it dry, and cut it into even pieces so it cooks at the same speed. Wash your hands again after touching raw meat or fish.",
@@ -9023,7 +9343,11 @@
    "chives"
   ],
   "description": "Brunei's beef noodle soup with turmeric broth, bean sprouts and egg.",
-  "description_bn": "ব্রুনাইয়ের গরুর নুডলস স্যুপ, হলুদের ঝোল, বিন স্প্রাউট ও ডিমসহ।"
+  "description_bn": "ব্রুনাইয়ের গরুর নুডলস স্যুপ, হলুদের ঝোল, বিন স্প্রাউট ও ডিমসহ।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "daging-masak-hitam",
@@ -9136,7 +9460,11 @@
    "star-anise"
   ],
   "description": "Beef braised in a dark, sweet soy sauce with chillies and spices.",
-  "description_bn": "গাঢ় মিষ্টি সয়া সসে মরিচ ও মশলা দিয়ে রান্না গরুর মাংস।"
+  "description_bn": "গাঢ় মিষ্টি সয়া সসে মরিচ ও মশলা দিয়ে রান্না গরুর মাংস।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kelupis",
@@ -9239,7 +9567,11 @@
    "lobon-chikon"
   ],
   "description": "Glutinous rice rolls wrapped in leaves, eaten with coconut and sugar.",
-  "description_bn": "পাতায় মোড়ানো আঠালো চালের রোল, নারকেল ও চিনির সঙ্গে খাওয়া হয়।"
+  "description_bn": "পাতায় মোড়ানো আঠালো চালের রোল, নারকেল ও চিনির সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ambuyat",
@@ -9347,7 +9679,11 @@
    "dhonepata"
   ],
   "description": "Sticky sago starch eaten with a sour-spicy shrimp dip — Brunei's national dish.",
-  "description_bn": "টক-ঝাল চিংড়ির ডিপ দিয়ে আঠালো সাগো — ব্রুনাইয়ের জাতীয় খাবার।"
+  "description_bn": "টক-ঝাল চিংড়ির ডিপ দিয়ে আঠালো সাগো — ব্রুনাইয়ের জাতীয় খাবার।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nasi-katok",
@@ -9405,15 +9741,15 @@
   "steps_bn": [
    "Nasi Katok রান্নার জন্য সব উপকরণ সাজিয়ে নিন, সাথে বড় হাঁড়ি বা চওড়া প্যান, ঢাকনা, কাটিং বোর্ড ও মাপার কাপ রাখুন৤",
    "চাল ঠান্ডা পানিতে ৩ বার ধুয়ে নিন, হাত দিয়ে নেড়ে পানি প্রায় পরিষ্কার হলে ছেঁকে রাখুন৤",
-   "chicken ভালো করে ধুয়ে প্রস্তুত করুন; মাংস বা সবজি হলে সমান টুকরো করে কাটুন ও মুছে শুকিয়ে নিন, যাতে সমানভাবে সেদ্ধ হয় ও ভাত ভেজা না হয়৤",
+   "মুরগি ভালো করে ধুয়ে প্রস্তুত করুন; মাংস বা সবজি হলে সমান টুকরো করে কাটুন ও মুছে শুকিয়ে নিন, যাতে সমানভাবে সেদ্ধ হয় ও ভাত ভেজা না হয়৤",
    "হাঁড়িতে ৩ টেবিল চামচ তেল বা ঘি মাঝারি আঁচে ২ মিনিট গরম করে আস্ত মসলা ৩০ সেকেন্ড ভাজুন, ফুটতে শুরু করলে ও সুগন্ধ উঠলেই হবে৤",
    "কুচি করা পেঁয়াজ দিয়ে মাঝারি আঁচে ৫ মিনিট ভাজুন যতক্ষণ না নরম ও সোনালি হয়, তারপর আদা ও রসুন দিয়ে ১ মিনিট নাড়ুন৤",
-   "chicken (500 g) ও সবজি দিয়ে ৫ মিনিট হালকা নেড়ে রান্না করুন, যতক্ষণ না সুগন্ধ আসে ও টুকরোগুলো তেলে হালকা মাখা দেখায়৤",
+   "মুরগি (500 গ্রাম) ও সবজি দিয়ে ৫ মিনিট হালকা নেড়ে রান্না করুন, যতক্ষণ না সুগন্ধ আসে ও টুকরোগুলো তেলে হালকা মাখা দেখায়৤",
    "ছেঁকে রাখা চাল দিয়ে ২ মিনিট হালকা নাড়ুন যাতে প্রতিটি দানা তেলে মাখা হয় ও বাদামের মতো গন্ধ আসে; জোরে নাড়বেন না, দানা ভেঙে যাবে৤",
    "গরম পানি দিন, প্রতি ১ কাপ চালের জন্য প্রায় ১.৫ কাপ পানি, লবণ দিয়ে তলা থেকে একবার মাত্র নাড়ুন৤",
    "বেশি আঁচে ২ মিনিট জোরে ফুটতে দিন, তারপর আঁচ একদম কমিয়ে শক্ত করে ঢেকে ২০ মিনিট রান্না করুন, ঢাকনা তুলবেন না৤",
    "আঁচ বন্ধ করে ঢাকনা দেওয়া অবস্থায় আরও ১০ মিনিট রাখুন; এই বিশ্রামেই ভাত ঝরঝরে হয়৤",
-   "কাঁটাচামচ দিয়ে হালকা করে ভাত ঝরঝরে করুন, চামচ দিয়ে চাপবেন না, আর দেখুন chicken পুরো সেদ্ধ ও নরম হয়েছে কি না৤",
+   "কাঁটাচামচ দিয়ে হালকা করে ভাত ঝরঝরে করুন, চামচ দিয়ে চাপবেন না, আর দেখুন মুরগি পুরো সেদ্ধ ও নরম হয়েছে কি না৤",
    "গরম গরম পরিবেশন করুন৤ সতর্কতা: ঢাকনার নিচের ভাপ খুব গরম, মুখ থেকে দূরে সরিয়ে ঢাকনা তুলুন৤ ফ্রিজে ২ দিন ভালো থাকে৤"
   ],
   "photos": [
@@ -9461,7 +9797,11 @@
    "lime"
   ],
   "description": "Rice with fried chicken and fiery sambal — Brunei's everyday meal in a brown paper wrap.",
-  "description_bn": "ভাজা মুরগি ও ঝাল সাম্বাল দিয়ে ভাত — ব্রুনাইয়ের প্রতিদিনের খাবার।"
+  "description_bn": "ভাজা মুরগি ও ঝাল সাম্বাল দিয়ে ভাত — ব্রুনাইয়ের প্রতিদিনের খাবার।",
+  "cuisines": [
+   "Brunei"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bruneian-bean-soup",
@@ -9501,10 +9841,10 @@
    "ক্রিম"
   ],
   "steps_en": [
-   "Wash and prepare Rajma, Onion, Carrot, Celery and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Kidney Beans, Onion, Carrot, Celery and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Rajma, Carrot, Celery, Tomato and Cream and stir to mix everything together.",
+   "Add Kidney Beans, Carrot, Celery, Tomato and Cream and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Black Pepper, Capsicum and Cream near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -9523,7 +9863,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 834.7,
    "protein": 42.8,
@@ -9567,7 +9907,10 @@
   "description": "Hearty bean soup with carrot, celery and tomato.",
   "description_bn": "গাজর, সেলারি ও টমেটো দিয়ে তৈরি সমৃদ্ধ শিমের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-lentil-soup",
@@ -9629,7 +9972,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 708.2,
    "protein": 43.3,
@@ -9673,7 +10016,10 @@
   "description": "Bright lentil soup with tomato, carrot and celery.",
   "description_bn": "টমেটো, গাজর ও সেলারি দিয়ে তৈরি উজ্জ্বল মসুরের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-chickpea-soup",
@@ -9713,10 +10059,10 @@
    "পাপরিকা"
   ],
   "steps_en": [
-   "Wash and prepare Chhola, Onion, Tomato and Celery — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chickpeas, Onion, Tomato and Celery — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and Black Pepper and stir until fragrant.",
-   "Add Chhola, Tomato and Celery and stir to mix everything together.",
+   "Add Chickpeas, Tomato and Celery and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Lime, Capsicum and Paprika near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -9735,7 +10081,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 699.3,
    "protein": 35.1,
@@ -9779,7 +10125,10 @@
   "description": "Bright chickpea soup with tomato, celery and herbs.",
   "description_bn": "টমেটো, সেলারি ও ভেষজ দিয়ে তৈরি উজ্জ্বল ছোলার ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-rice-soup",
@@ -9819,10 +10168,10 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Chicken, Onion, Carrot and Celery — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Chicken, Onion, Carrot and Celery — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Basmati Rice (General), Chicken, Carrot and Celery and stir to mix everything together.",
+   "Add Basmati Rice, Chicken, Carrot and Celery and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Tomato, Lime and Black Pepper near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
@@ -9841,7 +10190,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1200.2,
    "protein": 81.0,
@@ -9885,7 +10234,10 @@
   "description": "Comforting rice soup with chicken, carrot and celery.",
   "description_bn": "মুরগি, গাজর ও সেলারি দিয়ে তৈরি সান্ত্বনাদায়ক ভাতের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-cabbage-soup",
@@ -9947,7 +10299,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 217.7,
    "protein": 8.3,
@@ -9991,7 +10343,10 @@
   "description": "Light cabbage soup with tomato, celery and herbs.",
   "description_bn": "টমেটো, সেলারি ও ভেষজ দিয়ে তৈরি হালকা বাঁধাকপির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-carrot-soup",
@@ -10053,7 +10408,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 435.7,
    "protein": 9.4,
@@ -10097,7 +10452,10 @@
   "description": "Silky carrot soup with potato, cream and herbs.",
   "description_bn": "আলু, ক্রিম ও ভেষজ দিয়ে তৈরি মসৃণ গাজরের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-potato-soup",
@@ -10159,7 +10517,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 435.7,
    "protein": 9.4,
@@ -10203,7 +10561,10 @@
   "description": "Simple hearty potato soup with carrot, celery and herbs.",
   "description_bn": "গাজর, সেলারি ও ভেষজ দিয়ে তৈরি সরল সমৃদ্ধ আলুর ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-pumpkin-soup",
@@ -10265,7 +10626,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 346.2,
    "protein": 7.4,
@@ -10309,7 +10670,10 @@
   "description": "Velvety pumpkin soup with carrot, celery and herbs.",
   "description_bn": "গাজর, সেলারি ও ভেষজ দিয়ে তৈরি মসৃণ কুমড়োর ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-beet-salad",
@@ -10347,7 +10711,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash Beetroot, Walnut, Onion and Lime and cut into even pieces.",
+   "Wash Beetroot, Onion and Lime and cut into even pieces.",
    "Put Beetroot, Walnut and Lime in a large bowl.",
    "Drizzle over Olive Oil and Lime and toss gently.",
    "Sprinkle over Coriander Leaves and toss once more.",
@@ -10356,7 +10720,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "বিটরুট, আখরোট, পেঁয়াজ ও কাগজি লেবু ধুয়ে সমান টুকরো করে কাটুন।",
+   "বিটরুট, পেঁয়াজ ও কাগজি লেবু ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে বিটরুট, আখরোট ও কাগজি লেবু রাখুন।",
    "উপরে জলপাই তেল ও কাগজি লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে ধনেপাতা ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -10367,7 +10731,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 533.4,
    "protein": 10.5,
@@ -10410,7 +10774,10 @@
   "description": "Earthy beet salad with walnuts, onion and lime.",
   "description_bn": "আখরোট, পেঁয়াজ ও লেবু দিয়ে তৈরি মাটির স্বাদের বিটের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-potato-salad",
@@ -10448,7 +10815,7 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash Potato, Egg, Onion, Mayonnaise and Parsley and cut into even pieces.",
+   "Wash Potato, Egg and Onion and cut into even pieces.",
    "Put Potato, Egg and Mayonnaise in a large bowl.",
    "Drizzle over Mayonnaise and toss gently.",
    "Sprinkle over Black Pepper and toss once more.",
@@ -10457,7 +10824,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "আলু, ডিম, পেঁয়াজ, মেয়োনিজ ও পার্সলে ধুয়ে সমান টুকরো করে কাটুন।",
+   "আলু, ডিম ও পেঁয়াজ ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে আলু, ডিম ও মেয়োনিজ রাখুন।",
    "উপরে মেয়োনিজ ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে গোলমরিচ ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -10468,7 +10835,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 484.1,
    "protein": 20.3,
@@ -10511,7 +10878,10 @@
   "description": "Classic potato salad with egg, onion and mayonnaise.",
   "description_bn": "ডিম, পেঁয়াজ ও মেয়োনিজ দিয়ে তৈরি ধ্রুপদী আলুর সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-shrimp-curry",
@@ -10575,7 +10945,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 317.7,
    "protein": 42.5,
@@ -10620,7 +10990,10 @@
   "description": "Shrimp curry simmered with onion, tomato and ginger.",
   "description_bn": "পেঁয়াজ, টমেটো ও আদা দিয়ে রান্না চিংড়ির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-mango-chicken",
@@ -10682,7 +11055,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 540.4,
    "protein": 67.7,
@@ -10726,7 +11099,10 @@
   "description": "Chicken simmered with ripe mango, pepper and ginger.",
   "description_bn": "পাকা আম, মরিচ ও আদা দিয়ে রান্না মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-pineapple-chicken",
@@ -10788,7 +11164,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 500.4,
    "protein": 67.0,
@@ -10832,7 +11208,10 @@
   "description": "Chicken cooked with sweet pineapple, pepper and ginger.",
   "description_bn": "মিষ্টি আনারস, মরিচ ও আদা দিয়ে রান্না মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-coconut-fish",
@@ -10894,7 +11273,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 834.4,
    "protein": 39.0,
@@ -10938,7 +11317,10 @@
   "description": "Grouper in a creamy coconut sauce with sweet pepper.",
   "description_bn": "মিষ্টি মরিচসহ মোলায়েম নারকেলের সসে রান্না গ্রুপার মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-grilled-octopus",
@@ -10978,7 +11360,7 @@
    "লাল মরিচ গুঁড়া"
   ],
   "steps_en": [
-   "Wash and prepare Octopus, Lemon, Parsley, Capsicum and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Octopus, Lemon, Capsicum and Onion — cut them into even pieces so they cook at the same speed.",
    "Rub Octopus, Lemon and Capsicum all over with Garlic and Black Pepper.",
    "Brush the grill pan with Olive Oil and heat it over medium-high heat.",
    "Grill Octopus, Lemon and Capsicum until cooked through and lightly charred at the edges, turning once.",
@@ -10987,7 +11369,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "অক্টোপাস, লেবু, পার্সলে, ক্যাপসিকাম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "অক্টোপাস, লেবু, ক্যাপসিকাম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "অক্টোপাস, লেবু ও ক্যাপসিকাম-এর গায়ে রসুন ও গোলমরিচ ভালো করে মাখুন।",
    "গ্রিল প্যানে জলপাই তেল মাখিয়ে মাঝারি-বেশি আঁচে গরম করুন।",
    "অক্টোপাস, লেবু ও ক্যাপসিকাম গ্রিল করুন, একবার উল্টে, যতক্ষণ না ভালোভাবে রান্না হয় ও কিনারায় হালকা পোড়া দাগ পড়ে।",
@@ -10998,7 +11380,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 472.5,
    "protein": 35.1,
@@ -11042,7 +11424,10 @@
   "description": "Charred grilled octopus with garlic, lemon and olive oil.",
   "description_bn": "রসুন, লেবু ও অলিভ অয়েল দিয়ে গ্রিল করা অক্টোপাস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-squid-curry",
@@ -11106,7 +11491,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 353.2,
    "protein": 37.7,
@@ -11151,7 +11536,10 @@
   "description": "Squid curry simmered with onion, tomato and ginger.",
   "description_bn": "পেঁয়াজ, টমেটো ও আদা দিয়ে রান্না স্কুইডের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-onion-soup",
@@ -11191,17 +11579,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Onion, Egg, Moida (Refined Flour) and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Milk and Parmesan in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Egg, Moida (Refined Flour) and Milk and stir to mix everything together.",
+   "Add Egg, Refined Flour and Milk and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Parmesan and Lemon near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "পেঁয়াজ, ডিম, ময়দা ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, দুধ ও পারমেজান পনির গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ডিম, ময়দা ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11213,7 +11601,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1560.6,
    "protein": 78.2,
@@ -11257,7 +11645,10 @@
   "description": "Silky onion soup thickened with egg and a light roux.",
   "description_bn": "ডিম ও হালকা রু দিয়ে ঘন করা মোলায়েম পেঁয়াজের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-leek-soup",
@@ -11297,7 +11688,7 @@
    "পারমেজান পনির"
   ],
   "steps_en": [
-   "Wash and prepare Leek, Onion, Potato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Leek, Onion and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Cream and Parmesan in a large pot over medium heat.",
    "Add Leek, Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Potato and Cream and stir to mix everything together.",
@@ -11307,7 +11698,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "লিক, পেঁয়াজ, আলু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লিক, পেঁয়াজ ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, ক্রিম ও পারমেজান পনির গরম করুন।",
    "লিক, পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11319,7 +11710,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 963.1,
    "protein": 47.3,
@@ -11363,7 +11754,10 @@
   "description": "Gentle leek soup with potato, butter and cream.",
   "description_bn": "আলু, মাখন ও ক্রিম দিয়ে হালকা লিকের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-zucchini-soup",
@@ -11403,7 +11797,7 @@
    "পারমেজান পনির"
   ],
   "steps_en": [
-   "Wash and prepare Zucchini, Onion, Potato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Zucchini, Onion and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter, Cream and Parmesan in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Zucchini, Potato and Cream and stir to mix everything together.",
@@ -11413,7 +11807,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "জুকিনি, পেঁয়াজ, আলু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "জুকিনি, পেঁয়াজ ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন, ক্রিম ও পারমেজান পনির গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "জুকিনি, আলু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11425,7 +11819,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 927.6,
    "protein": 47.6,
@@ -11469,7 +11863,10 @@
   "description": "Smooth zucchini soup with potato, butter and cream.",
   "description_bn": "আলু, মাখন ও ক্রিম দিয়ে মোলায়েম জুকিনির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-cheese-soup",
@@ -11509,7 +11906,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Onion, Potato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Onion and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Cheddar Cheese, Butter, Milk and Cream in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Potato, Milk and Cream and stir to mix everything together.",
@@ -11519,7 +11916,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "পেঁয়াজ, আলু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁয়াজ ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে চেডার পনির, মাখন, দুধ ও ক্রিম গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আলু, দুধ ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11531,7 +11928,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 935.1,
    "protein": 33.4,
@@ -11575,7 +11972,10 @@
   "description": "Rich cheese soup with potato, milk and butter.",
   "description_bn": "আলু, দুধ ও মাখন দিয়ে সমৃদ্ধ চিজ স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-chicken-rice",
@@ -11637,7 +12037,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1404.7,
    "protein": 82.7,
@@ -11681,7 +12081,10 @@
   "description": "Chicken and rice cooked in coconut milk with ginger and pepper.",
   "description_bn": "নারকেলের দুধে আদা ও ক্যাপসিকাম দিয়ে রান্না করা মুরগি ও ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-beef-rice",
@@ -11743,7 +12146,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1574.7,
    "protein": 72.7,
@@ -11787,7 +12190,10 @@
   "description": "Beef and rice cooked in coconut milk with ginger and pepper.",
   "description_bn": "নারকেলের দুধে আদা ও ক্যাপসিকাম দিয়ে রান্না করা গরুর মাংস ও ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-fish-rice",
@@ -11849,7 +12255,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1332.7,
    "protein": 72.7,
@@ -11893,7 +12299,10 @@
   "description": "Fish and rice cooked in coconut milk with ginger and pepper.",
   "description_bn": "নারকেলের দুধে আদা ও ক্যাপসিকাম দিয়ে রান্না করা মাছ ও ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-prawn-noodles",
@@ -11933,29 +12342,29 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Vermicelli (Semai), Onion, Capsicum and Light Soy Sauce — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Coriander Leaves and stir until fragrant.",
-   "Add Shrimp (Prawns), Vermicelli (Semai), Capsicum and Light Soy Sauce and stir to mix everything together.",
+   "Add Shrimp, Vermicelli, Capsicum and Light Soy Sauce and stir to mix everything together.",
    "Cook until the noodles are tender and everything is heated through.",
-   "Stir in Lemon and Capsicum near the end so they stay fresh.",
+   "Stir in Lemon near the end so it stays fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিংড়ি, সেমাই, পেঁয়াজ, ক্যাপসিকাম ও হালকা সয়া সস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "চিংড়ি, সেমাই, ক্যাপসিকাম ও হালকা সয়া সস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "নুডলস নরম হওয়া পর্যন্ত রান্না করুন।",
-   "শেষের দিকে লেবু ও ক্যাপসিকাম মিশিয়ে নিন, যাতে তাজা থাকে।",
+   "শেষের দিকে লেবু মিশিয়ে নিন, যাতে তাজা থাকে।",
    "পরিবেশনের ঠিক আগে উপরে ধনেপাতা ছড়িয়ে দিন।",
    "গরম গরম পরিবেশন করুন।"
   ],
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 631.2,
    "protein": 49.2,
@@ -11993,13 +12402,15 @@
    "dhonepata"
   ],
   "optional": [
-   "lemon",
-   "capsicum"
+   "lemon"
   ],
   "description": "Stir-fried vermicelli with shrimp, pepper and soy sauce.",
   "description_bn": "চিংড়ি, ক্যাপসিকাম ও সয়া সস দিয়ে ভাজা ভার্মিসেলি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-chicken-noodles",
@@ -12039,17 +12450,17 @@
    "গাজর"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Vermicelli (Semai), Onion, Capsicum and Light Soy Sauce — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and Coriander Leaves and stir until fragrant.",
-   "Add Chicken, Vermicelli (Semai), Capsicum and Light Soy Sauce and stir to mix everything together.",
+   "Add Chicken, Vermicelli, Capsicum and Light Soy Sauce and stir to mix everything together.",
    "Cook until the noodles are tender and everything is heated through.",
    "Stir in Lemon and Carrot near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, সেমাই, পেঁয়াজ, ক্যাপসিকাম ও হালকা সয়া সস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, সেমাই, ক্যাপসিকাম ও হালকা সয়া সস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12061,7 +12472,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 844.7,
    "protein": 80.6,
@@ -12105,7 +12516,10 @@
   "description": "Stir-fried vermicelli with chicken, pepper and soy sauce.",
   "description_bn": "মুরগি, ক্যাপসিকাম ও সয়া সস দিয়ে ভাজা ভার্মিসেলি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-vegetable-noodles",
@@ -12145,17 +12559,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Vermicelli (Semai), Capsicum, Carrot, Cabbage, Onion and Light Soy Sauce — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Capsicum, Carrot, Cabbage and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Vermicelli (Semai), Capsicum, Carrot, Cabbage and Light Soy Sauce and stir to mix everything together.",
+   "Add Vermicelli, Capsicum, Carrot, Cabbage and Light Soy Sauce and stir to mix everything together.",
    "Cook until the noodles are tender and everything is heated through.",
    "Stir in Lemon and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "সেমাই, ক্যাপসিকাম, গাজর, বাঁধাকপি, পেঁয়াজ ও হালকা সয়া সস ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ক্যাপসিকাম, গাজর, বাঁধাকপি ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "সেমাই, ক্যাপসিকাম, গাজর, বাঁধাকপি ও হালকা সয়া সস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12167,7 +12581,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 552.2,
    "protein": 20.5,
@@ -12211,7 +12625,10 @@
   "description": "Stir-fried vermicelli with mixed vegetables and soy sauce.",
   "description_bn": "মিশ্র সবজি ও সয়া সস দিয়ে ভাজা ভার্মিসেলি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-coconut-pancakes",
@@ -12247,9 +12664,9 @@
    "লেবু"
   ],
   "steps_en": [
-   "Measure out Coconut, Moida (Refined Flour), Sugar, Egg, Baking Powder and Vanilla Bean so everything is ready before you start.",
+   "Measure out Coconut, Refined Flour, Sugar, Egg, Baking Powder and Vanilla Bean so everything is ready before you start.",
    "Melt Milk and mix into the bowl.",
-   "Mix Coconut, Moida (Refined Flour), Sugar, Egg, Baking Powder, Vanilla Bean and Milk together in a large bowl until well combined.",
+   "Mix Coconut, Refined Flour, Sugar, Egg, Baking Powder, Vanilla Bean and Milk together in a large bowl until well combined.",
    "Fold in Lemon.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -12267,7 +12684,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1368.3,
    "protein": 40.7,
@@ -12309,7 +12726,10 @@
   "description": "Soft coconut pancakes with vanilla.",
   "description_bn": "ভ্যানিলা দিয়ে তৈরি নরম নারকেলের প্যানকেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-banana-pancakes",
@@ -12349,9 +12769,9 @@
    "নারকেল"
   ],
   "steps_en": [
-   "Measure out Banana, Moida (Refined Flour), Egg, Sugar, Baking Powder and Vanilla Bean so everything is ready before you start.",
+   "Measure out Banana, Refined Flour, Egg, Sugar, Baking Powder and Vanilla Bean so everything is ready before you start.",
    "Melt Milk and Butter and mix into the bowl.",
-   "Mix Banana, Moida (Refined Flour), Egg, Sugar, Baking Powder, Vanilla Bean and Milk together in a large bowl until well combined.",
+   "Mix Banana, Refined Flour, Egg, Sugar, Baking Powder, Vanilla Bean and Milk together in a large bowl until well combined.",
    "Fold in Lemon and Coconut.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -12369,7 +12789,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1564.8,
    "protein": 41.9,
@@ -12413,7 +12833,10 @@
   "description": "Fluffy banana pancakes with vanilla.",
   "description_bn": "ভ্যানিলা দিয়ে তৈরি ফুলে ওঠা কলার প্যানকেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-mango-pudding",
@@ -12451,7 +12874,7 @@
    "পুদিনা"
   ],
   "steps_en": [
-   "Wash and prepare Mango, Sugar, Vanilla Bean and Egg.",
+   "Wash and prepare Mango and Egg.",
    "Heat Milk, Coconut Milk and Cream in a pan over medium heat.",
    "Add Mango, Sugar, Vanilla Bean, Egg, Milk, Coconut Milk and Cream and cook gently, stirring often.",
    "Keep cooking gently until thickened and set.",
@@ -12460,7 +12883,7 @@
    "Let it cool slightly, then serve."
   ],
   "steps_bn": [
-   "আম, চিনি, ভ্যানিলা বিন ও ডিম ধুয়ে প্রস্তুত করুন।",
+   "আম ও ডিম ধুয়ে প্রস্তুত করুন।",
    "কড়াইয়ে মাঝারি আঁচে দুধ, নারকেলের দুধ ও ক্রিম গরম করুন।",
    "আম, চিনি, ভ্যানিলা বিন, ডিম, দুধ, নারকেলের দুধ ও ক্রিম দিয়ে হালকা আঁচে রান্না করুন, ঘন ঘন নাড়ুন।",
    "ঘন ও জমাট বাঁধা পর্যন্ত হালকা আঁচে রান্না করতে থাকুন।",
@@ -12471,7 +12894,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 781.1,
    "protein": 21.8,
@@ -12514,7 +12937,10 @@
   "description": "Creamy mango pudding with coconut milk and vanilla.",
   "description_bn": "নারকেলের দুধ ও ভ্যানিলা দিয়ে তৈরি নরম আমের পুডিং।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "bruneian-pineapple-cake",
@@ -12554,9 +12980,9 @@
    "লেবু"
   ],
   "steps_en": [
-   "Measure out Pineapple, Moida (Refined Flour), Sugar, Egg, Baking Powder, Vanilla Bean and Lime so everything is ready before you start.",
+   "Measure out Pineapple, Refined Flour, Sugar, Egg, Baking Powder, Vanilla Bean and Lime so everything is ready before you start.",
    "Melt Butter and mix into the bowl.",
-   "Mix Pineapple, Moida (Refined Flour), Sugar, Egg, Baking Powder, Vanilla Bean and Lime together in a large bowl until well combined.",
+   "Mix Pineapple, Refined Flour, Sugar, Egg, Baking Powder, Vanilla Bean and Lime together in a large bowl until well combined.",
    "Fold in Coconut and Lemon.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -12574,7 +13000,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1479.8,
    "protein": 38.4,
@@ -12618,7 +13044,10 @@
   "description": "Soft pineapple cake with vanilla and lime.",
   "description_bn": "ভ্যানিলা ও লেবু দিয়ে তৈরি নরম আনারসের কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "nasi-lemak-brunei",
@@ -12658,17 +13087,17 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Atap Rice, Anchovy, Peanuts (China Badam), Egg, Cucumber and Sambal — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Atap Rice, Anchovy, Egg and Cucumber — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Pandan Leaf and stir until fragrant.",
-   "Add Atap Rice, Anchovy, Peanuts (China Badam), Egg, Cucumber, Sambal and Coconut Milk and stir to mix everything together.",
+   "Add Atap Rice, Anchovy, Peanuts, Egg, Cucumber, Sambal and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lime and Tomato near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "আতপ চাল, অ্যাংচোভি মাছ, চিনা বাদাম, ডিম, শসা ও সাম্বাল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আতপ চাল, অ্যাংচোভি মাছ, ডিম ও শসা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "পানদান পাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আতপ চাল, অ্যাংচোভি মাছ, চিনা বাদাম, ডিম, শসা, সাম্বাল ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12680,7 +13109,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1542.2,
    "protein": 70.3,
@@ -12724,7 +13153,10 @@
   "description": "Fragrant coconut rice with sambal, fried anchovies, peanuts, egg and cucumber.",
   "description_bn": "সাম্বাল, ভাজা অ্যাংচোভি, বাদাম, ডিম ও শসা দিয়ে সুগন্ধি নারকেলের ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "ayam-penyet-brunei",
@@ -12764,7 +13196,7 @@
    "বাঁধাকপি"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Sambal and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Garlic and Ginger and cook until soft and fragrant, stirring often, then add Turmeric and Cumin and stir until fragrant.",
    "Add Chicken, Sambal and Lime and stir to mix everything together.",
@@ -12774,7 +13206,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, সাম্বাল ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর হলুদ ও জিরা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, সাম্বাল ও কাগজি লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12786,7 +13218,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 487.6,
    "protein": 68.6,
@@ -12830,7 +13262,10 @@
   "description": "Smashed fried chicken served with fiery sambal, tomato and cucumber.",
   "description_bn": "ঝাল সাম্বাল, টমেটো ও শসার সঙ্গে চাপ দিয়ে ভাজা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "ikan-masak-asam-pedas-brunei",
@@ -12868,7 +13303,7 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Mackerel, Tamarind Paste and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mackerel and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Garlic and Onion and cook until soft and fragrant, stirring often, then add Green Chilli, Lemongrass and Turmeric and stir until fragrant.",
    "Add Mackerel and Tamarind Paste and stir to mix everything together.",
@@ -12878,7 +13313,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ম্যাকেরেল মাছ, তেঁতুলের পেস্ট ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ম্যাকেরেল মাছ ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "রসুন ও পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ, লেমনগ্রাস ও হলুদ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ম্যাকেরেল মাছ ও তেঁতুলের পেস্ট দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12890,7 +13325,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 583.5,
    "protein": 43.1,
@@ -12933,7 +13368,10 @@
   "description": "Fish simmered in a sour and spicy tamarind gravy with lemongrass and chilli.",
   "description_bn": "তেঁতুল, লেমনগ্রাস ও মরিচের টক-ঝাল ঝোলে রান্না করা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "mee-siam-brunei",
@@ -12973,17 +13411,17 @@
    "চাইভস"
   ],
   "steps_en": [
-   "Wash and prepare Vermicelli (Semai), Prawn, Egg, Tamarind Paste, Sambal, Onion and Bean Sprouts — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Prawn, Egg, Onion and Bean Sprouts — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Vermicelli (Semai), Prawn, Egg, Tamarind Paste, Sambal and Bean Sprouts and stir to mix everything together.",
+   "Add Vermicelli, Prawn, Egg, Tamarind Paste, Sambal and Bean Sprouts and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lime and Chives near the end so they stay fresh.",
    "Squeeze over Tamarind Paste just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "সেমাই, চিংড়ি, ডিম, তেঁতুলের পেস্ট, সাম্বাল, পেঁয়াজ ও মুগের অঙ্কুর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, ডিম, পেঁয়াজ ও মুগের অঙ্কুর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "সেমাই, চিংড়ি, ডিম, তেঁতুলের পেস্ট, সাম্বাল ও মুগের অঙ্কুর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12995,7 +13433,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 806.6,
    "protein": 67.5,
@@ -13039,7 +13477,10 @@
   "description": "Tangy vermicelli noodles with prawns, egg and bean sprouts in a tamarind broth.",
   "description_bn": "চিংড়ি, ডিম ও বিন স্প্রাউটসহ তেঁতুলের ঝোলে টক মিহি নুডলস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "nasi-goreng-brunei",
@@ -13079,17 +13520,17 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Atap Rice, Egg, Onion, Shrimp Paste (Belacan) and Cucumber — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Atap Rice, Egg, Onion and Cucumber — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Atap Rice, Egg, Shrimp Paste (Belacan) and Cucumber and stir to mix everything together.",
+   "Add Atap Rice, Egg, Shrimp Paste and Cucumber and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Chicken, Tomato and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "আতপ চাল, ডিম, পেঁয়াজ, চিংড়ির পেস্ট ও শসা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আতপ চাল, ডিম, পেঁয়াজ ও শসা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আতপ চাল, ডিম, চিংড়ির পেস্ট ও শসা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13101,7 +13542,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1334.4,
    "protein": 95.6,
@@ -13145,7 +13586,10 @@
   "description": "Wok-fried rice with egg, chilli and shrimp paste, served with cucumber.",
   "description_bn": "ডিম, মরিচ ও চিংড়ি পেস্ট দিয়ে কড়াইয়ে ভাজা ভাত, শসা দিয়ে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "daging-masak-rendang-brunei",
@@ -13207,7 +13651,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 868.6,
    "protein": 57.4,
@@ -13251,7 +13695,10 @@
   "description": "Slow-cooked beef rendang in spiced coconut milk with lemongrass and galangal.",
   "description_bn": "লেমনগ্রাস ও গালাঙ্গালের মসলায় নারকেল দুধে ধীরে রান্না করা গরুর মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "sayur-lodeh-brunei",
@@ -13291,10 +13738,10 @@
    "লাল মরিচ গুঁড়া"
   ],
   "steps_en": [
-   "Wash and prepare Cabbage, Borboti and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cabbage, Yardlong Beans and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Lemongrass, Galangal and Turmeric and stir until fragrant.",
-   "Add Cabbage, Borboti and Coconut Milk and stir to mix everything together.",
+   "Add Cabbage, Yardlong Beans and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tofu and Red Chilli Powder near the end so they stay fresh.",
    "Squeeze over Lemongrass just before serving.",
@@ -13313,7 +13760,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 650.1,
    "protein": 37.3,
@@ -13357,7 +13804,10 @@
   "description": "Mixed vegetables simmered in a fragrant coconut milk broth with lemongrass.",
   "description_bn": "লেমনগ্রাসের সুগন্ধি নারকেল দুধের ঝোলে রান্না করা মিশ্র সবজি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "kuih-seri-muka-brunei",
@@ -13391,17 +13841,17 @@
    "তালের চিনি (পাম সুগার)"
   ],
   "steps_en": [
-   "Wash and prepare Sticky Rice, Sugar, Egg and Moida (Refined Flour) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sticky Rice and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Pandan Leaf and stir until fragrant.",
-   "Add Sticky Rice, Sugar, Egg, Moida (Refined Flour) and Coconut Milk and stir to mix everything together.",
+   "Add Sticky Rice, Sugar, Egg, Refined Flour and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Palm Sugar near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "আঠালো চাল, চিনি, ডিম ও ময়দা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আঠালো চাল ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "পানদান পাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আঠালো চাল, চিনি, ডিম, ময়দা ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13413,7 +13863,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 2014.1,
    "protein": 49.7,
@@ -13454,7 +13904,10 @@
   "description": "Two-layer kuih of steamed glutinous rice topped with fragrant pandan custard.",
   "description_bn": "ভাপানো আঠালো চালের ওপর সুগন্ধি পানদান কাস্টার্ডের দুই স্তরের কুইহ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "cucur-udang-brunei",
@@ -13490,17 +13943,17 @@
    "ডিম"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Prawn, Bean Sprouts and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Prawn, Bean Sprouts and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Sunflower Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Green Chilli and Turmeric and stir until fragrant.",
-   "Add Moida (Refined Flour), Prawn and Bean Sprouts and stir to mix everything together.",
+   "Add Refined Flour, Prawn and Bean Sprouts and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Egg near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, চিংড়ি, মুগের অঙ্কুর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, মুগের অঙ্কুর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে সূর্যমুখী তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ ও হলুদ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, চিংড়ি ও মুগের অঙ্কুর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13512,7 +13965,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1300.0,
    "protein": 74.4,
@@ -13554,7 +14007,10 @@
   "description": "Crisp prawn fritters with bean sprouts, chilli and turmeric.",
   "description_bn": "বিন স্প্রাউটস, মরিচ ও হলুদ দিয়ে মুচমুচে চিংড়ির পাকোড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "murtabak-brunei",
@@ -13592,17 +14048,17 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Beef Mince (Keema), Egg and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Ghee in a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often.",
-   "Add Moida (Refined Flour), Beef Mince (Keema) and Egg and stir to mix everything together.",
+   "Add Refined Flour, Beef Mince and Egg and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves and Green Chilli near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, গরুর কিমা, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে ঘি গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "ময়দা, গরুর কিমা ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13614,7 +14070,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1454.7,
    "protein": 63.8,
@@ -13657,7 +14113,10 @@
   "description": "Pan-fried stuffed pancake filled with spiced minced beef and egg.",
   "description_bn": "মসলাদার কিমা গরুর মাংস ও ডিমের পুর ভরা ভাজা প্যানকেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "kuih-cara-berlauk-brunei",
@@ -13697,17 +14156,17 @@
    "হলুদ"
   ],
   "steps_en": [
-   "Wash and prepare Self-Raising Flour, Beef Mince (Keema), Onion and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef Mince, Onion and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often.",
-   "Add Self-Raising Flour, Beef Mince (Keema), Egg and Coconut Milk and stir to mix everything together.",
+   "Add Self-Raising Flour, Beef Mince, Egg and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli, Coriander Leaves and Turmeric near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "সেলফ-রেইজিং আটা, গরুর কিমা, পেঁয়াজ ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা, পেঁয়াজ ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "সেলফ-রেইজিং আটা, গরুর কিমা, ডিম ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13719,7 +14178,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1149.4,
    "protein": 55.0,
@@ -13763,7 +14222,10 @@
   "description": "Savoury cup cakes of spiced minced beef on a soft coconut pancake base.",
   "description_bn": "নরম নারকেলের প্যানকেকের ওপর মশলাদার কিমার ঝাল কাপ কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "kuih-jala-mas-brunei",
@@ -13795,7 +14257,7 @@
    "পানদান পাতা"
   ],
   "steps_en": [
-   "Wash and prepare Egg, Brown Sugar, Water and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Egg, Brown Sugar, Water, Lime and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -13804,7 +14266,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ডিম, ব্রাউন সুগার, পানি ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "ডিম, ব্রাউন সুগার, পানি, কাগজি লেবু ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13815,7 +14277,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 466.9,
    "protein": 15.8,
@@ -13855,7 +14317,10 @@
   "description": "Golden threads of egg yolk drizzled into fragrant syrup, a royal Malay sweet.",
   "description_bn": "ডিমের কুসুমের সোনালি সুতো সুগন্ধি সিরায় ঢেলে তৈরি রাজকীয় মালয় মিষ্টি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "kuih-bakar-brunei",
@@ -13891,7 +14356,7 @@
    "পানদান পাতা"
   ],
   "steps_en": [
-   "Wash and prepare Self-Raising Flour, Egg and Brown Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk, Butter and Milk in a large pot over medium heat.",
    "Add Self-Raising Flour, Egg, Brown Sugar, Coconut Milk and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -13900,7 +14365,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "সেলফ-রেইজিং আটা, ডিম ও ব্রাউন সুগার ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ, মাখন ও দুধ গরম করুন।",
    "সেলফ-রেইজিং আটা, ডিম, ব্রাউন সুগার, নারকেলের দুধ ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13911,7 +14376,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1004.1,
    "protein": 28.7,
@@ -13953,7 +14418,10 @@
   "description": "Baked pandan custard cake with a crisp sesame top and soft coconut centre.",
   "description_bn": "পানদান কাস্টার্ডের সেঁকা কেক, ওপরে মচমচে তিল আর ভেতরে নরম নারকেল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "cucur-pisang-brunei",
@@ -13987,7 +14455,7 @@
    "দারুচিনি"
   ],
   "steps_en": [
-   "Wash and prepare Banana, Self-Raising Flour, Brown Sugar, Coconut, Egg and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Banana, Coconut and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Banana, Self-Raising Flour, Brown Sugar, Coconut, Egg and Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -13996,7 +14464,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কলা, সেলফ-রেইজিং আটা, ব্রাউন সুগার, নারকেল, ডিম ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কলা, নারকেল ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "কলা, সেলফ-রেইজিং আটা, ব্রাউন সুগার, নারকেল, ডিম ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14007,7 +14475,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1014.9,
    "protein": 26.5,
@@ -14048,7 +14516,10 @@
   "description": "Crisp banana fritters, golden outside and soft inside, eaten as a tea snack.",
   "description_bn": "মচমচে কলার বড়া, বাইরে সোনালি আর ভেতরে নরম, চায়ের সঙ্গে খাওয়া হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "nasi-minyak-brunei",
@@ -14110,7 +14581,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1439.7,
    "protein": 32.0,
@@ -14154,7 +14625,10 @@
   "description": "Fragrant ghee rice cooked with whole spices, served at Brunei weddings and feasts.",
   "description_bn": "আস্ত মশলা ও ঘিয়ে রান্না করা সুগন্ধি ভাত, ব্রুনাইয়ের বিয়ে ও উৎসবে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "sotong-masak-hitam-brunei",
@@ -14192,13 +14666,13 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Squid, Onion and Tamarind (Tetul) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Squid, Onion and Tamarind — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Lemongrass and Green Chilli and stir until fragrant.",
-   "Add Squid and Tamarind (Tetul) and stir to mix everything together.",
+   "Add Squid and Tamarind and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Tomato and Lime near the end so they stay fresh.",
-   "Squeeze over Lemongrass and Tamarind (Tetul) just before serving.",
+   "Squeeze over Lemongrass and Tamarind just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
@@ -14214,7 +14688,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 413.3,
    "protein": 36.1,
@@ -14257,7 +14731,10 @@
   "description": "Squid simmered in its own ink with lemongrass, tamarind and chilli.",
   "description_bn": "স্কুইড নিজের কালিসহ লেমনগ্রাস, তেঁতুল ও মরিচ দিয়ে রান্না করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "ketam-masak-cili-brunei",
@@ -14297,7 +14774,7 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Crab, Tomato, Onion, Tomato Paste and Egg — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Crab, Tomato, Onion and Egg — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion, Garlic and Ginger and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
    "Add Crab, Tomato, Tomato Paste and Egg and stir to mix everything together.",
@@ -14307,7 +14784,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কাঁকড়া, টমেটো, পেঁয়াজ, টমেটো পেস্ট ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাঁকড়া, টমেটো, পেঁয়াজ ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ, রসুন ও আদা দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কাঁকড়া, টমেটো, টমেটো পেস্ট ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14319,7 +14796,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 451.1,
    "protein": 53.4,
@@ -14363,7 +14840,10 @@
   "description": "Crab tossed in a spicy tomato chilli sauce finished with egg ribbons.",
   "description_bn": "কাঁকড়া ঝাল টমেটো মরিচের সসে রান্না করে ডিমের ফিতা দিয়ে শেষ করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "lepat-pisang-brunei",
@@ -14395,7 +14875,7 @@
    "পানি"
   ],
   "steps_en": [
-   "Wash and prepare Banana, Sticky Rice, Coconut, Brown Sugar and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Banana, Sticky Rice and Coconut — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
    "Add Banana, Sticky Rice, Coconut, Brown Sugar, Water and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -14403,7 +14883,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "কলা, আঠালো চাল, নারকেল, ব্রাউন সুগার ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কলা, আঠালো চাল ও নারকেল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "কলা, আঠালো চাল, নারকেল, ব্রাউন সুগার, পানি ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14413,7 +14893,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1470.0,
    "protein": 20.3,
@@ -14452,7 +14932,10 @@
   "description": "Steamed banana and sticky rice cakes, sweet and fragrant.",
   "description_bn": "কলা ও আঠালো চালের কেক ভাপে রান্না করা হয়, মিষ্টি ও সুগন্ধি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "sambal-tumis-udang-brunei",
@@ -14490,17 +14973,17 @@
    "লেমনগ্রাস"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Tomato, Onion, Tomato Paste, Brown Sugar and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Tomato, Onion and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Shrimp (Prawns), Tomato, Tomato Paste, Brown Sugar and Lime and stir to mix everything together.",
+   "Add Shrimp, Tomato, Tomato Paste, Brown Sugar and Lime and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemongrass near the end so it stays fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিংড়ি, টমেটো, পেঁয়াজ, টমেটো পেস্ট, ব্রাউন সুগার ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চিংড়ি, টমেটো, পেঁয়াজ ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "চিংড়ি, টমেটো, টমেটো পেস্ট, ব্রাউন সুগার ও কাগজি লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14512,7 +14995,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 298.6,
    "protein": 34.2,
@@ -14555,7 +15038,10 @@
   "description": "Prawns fried in a fiery sambal of chilli, tomato and onion.",
   "description_bn": "চিংড়ি মরিচ, টমেটো ও পেঁয়াজের ঝাল সামবালে ভাজা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  },
  {
   "id": "pengat-ubi-brunei",
@@ -14589,16 +15075,16 @@
    "কলা"
   ],
   "steps_en": [
-   "Wash and prepare Sweet Potato, Brown Sugar, Water, Sago (Sabudana) and Lime — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sweet Potato and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat Coconut Milk in a large pot over medium heat.",
-   "Add Sweet Potato, Brown Sugar, Water, Sago (Sabudana), Lime and Coconut Milk and stir to mix everything together.",
+   "Add Sweet Potato, Brown Sugar, Water, Sago, Lime and Coconut Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Banana near the end so it stays fresh.",
    "Squeeze over Lime just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মিষ্টি আলু, ব্রাউন সুগার, পানি, সাগু (সাবুদানা) ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মিষ্টি আলু ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে নারকেলের দুধ গরম করুন।",
    "মিষ্টি আলু, ব্রাউন সুগার, পানি, সাগু (সাবুদানা), কাগজি লেবু ও নারকেলের দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -14609,7 +15095,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 699.0,
    "protein": 6.3,
@@ -14650,6 +15136,9 @@
   "description": "Sweet potato simmered in sweet coconut milk with sago pearls, a Brunei dessert.",
   "description_bn": "মিষ্টি আলু নারকেলের মিষ্টি দুধে সাগু দিয়ে রান্না করা হয়, ব্রুনাইয়ের মিষ্টি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Brunei"
+  ]
  }
 ]
