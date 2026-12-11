@@ -4,10 +4,8 @@
  "blog": {
   "total": 29240,
   "unique_slugs": 29240,
-  "with_nutrition": 29239,
-  "missing_nutrition": [
-   "icelandic-malt-og-appelsin"
-  ]
+  "with_nutrition": 29240,
+  "missing_nutrition": []
  },
  "game": {
   "total": 29240,
@@ -51,9 +49,9 @@
  },
  "nutrition": {
   "derived_for_game_only": 9067,
-  "with_nutrition": 29239,
-  "without_nutrition": 1,
-  "derivation": "game-only nutrition: sum over core+optional ingredients of nut-per-100g x def grams, nutrition_estimated=true. Blog nutrition kept original. Rows without source data are listed in unification.nutrition.without (see why)."
+  "with_nutrition": 29240,
+  "without_nutrition": 0,
+  "derivation": "game-only nutrition: sum over core+optional ingredients of nut-per-100g x def grams, nutrition_estimated=true. Blog nutrition kept original. Rows without source data are listed in unification.nutrition.without (see why). icelandic-malt-og-appelsin estimated 2026-12-11 from standard drink values (see unification.nutrition.why)."
  },
  "menu": {
   "items": 235
@@ -97,15 +95,14 @@
    "dishes_fully_matched": 3200
   },
   "nutrition": {
-   "with_nutrition": 29239,
-   "without_nutrition": 1,
-   "without": [
+   "with_nutrition": 29240,
+   "without_nutrition": 0,
+   "without": [],
+   "derived_for_exceptions": [
+    "morich-khola",
     "icelandic-malt-og-appelsin"
    ],
-   "derived_for_exceptions": [
-    "morich-khola"
-   ],
-   "why": "Derivation rule: only derive when the first (main) ingredient matched WITH real nutrition data. morich-khola derived via river-fish (real fish ingredient) + chilli/garlic/mustard oil, flagged estimated. icelandic-malt-og-appelsin stays blank: its main ingredients (malt drink, orange soda) matched only NEW ingredients whose nutrition is unknown (sibling rule rejected malt-syrup/baking-soda as wrong-kind matches), so no value was guessed."
+   "why": "Derivation rule: only derive when the first (main) ingredient matched WITH real nutrition data. morich-khola derived via river-fish (real fish ingredient) + chilli/garlic/mustard oil, flagged estimated. icelandic-malt-og-appelsin estimated 2026-12-11 (not from ingredient data: its main ingredients malt drink and orange soda matched only NEW ingredients whose nutrition is unknown, sibling rule rejected malt-syrup/baking-soda as wrong-kind matches). Full detail added 2026-12-11 from standard values for the real ingredients, whole-recipe batch totals for 2 servings, flagged nutrition_estimated=true: 500 ml non-alcoholic malt drink at 45 kcal / 0.4 g protein / 11.0 g carbs / 10.0 g sugars / 4 mg sodium per 100 ml = 225 kcal / 2.0 g protein / 55.0 g carbs / 50.0 g sugars / 20 mg sodium, plus trace B1 0.10 mg / B6 0.10 mg / iron 0.10 mg / calcium 18.0 mg; 500 ml orange soda (Fanta Orange label) at 44 kcal / 11.0 g carbs / 11.0 g sugars / 5 mg sodium per 100 ml = 220 kcal / 55.0 g carbs / 55.0 g sugars / 25 mg sodium, no vitamins/minerals; 1 orange slice ~15 g (USDA raw orange) = 7.1 kcal / 0.1 g protein / 1.8 g carbs / 1.4 g sugars / 0.4 g fibre / vitA 1.7 mcg / vitC 8.0 mg / B1 0.01 mg / B6 0.01 mg / folate 4.5 mcg / calcium 6.0 mg / potassium 27.2 mg / magnesium 1.5 mg; ice 0. Batch totals: 452.1 kcal / 2.1 g protein / 111.8 g carbs / 0.0 g fat / 0.4 g fibre / 106.4 g sugars / 45.0 mg sodium / 0.0 g sat fat / vitA 1.7 mcg / vitC 8.0 mg / vitD 0.0 / vitE 0.0 / vitK 0.0 / B1 0.1 mg / B6 0.1 mg / B12 0.0 / folate 4.5 mcg / iron 0.1 mg / calcium 24.0 mg / potassium 27.2 mg / magnesium 1.5 mg / zinc 0.0; per serving 226.1 kcal. Macros revised from the first 4-macro pass (441.0 kcal / 220.5 per serving) because the soda now uses the Coca-Cola Fanta label (44 not 42 kcal/100 ml), malt protein is counted (0.4 g/100 ml from published labels, was 0), and the orange slice uses USDA 15 g values. Malt vitamin/mineral contributions beyond B1/B6/iron/calcium counted as 0 (no reliable label value); B12 is 0 (unfortified malt, soda and orange contain none). Estimate from standard drink/label values, not lab-measured."
   },
   "not_invented": [
    "no recipe steps for the 9,067 game-derived blog entries",
