@@ -101,7 +101,11 @@
    "lime"
   ],
   "description": "Jus de Mangue — Gabonese fresh mango juice with lemon and ice.",
-  "description_bn": "জুস দে ম্যাঙ্গ — লেবু ও বরফ দিয়ে তৈরি গ্যাবনের তাজা আমের জুস।"
+  "description_bn": "জুস দে ম্যাঙ্গ — লেবু ও বরফ দিয়ে তৈরি গ্যাবনের তাজা আমের জুস।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jus-d-ananas-gabon",
@@ -170,7 +174,7 @@
    "kcal": 103,
    "protein": 1,
    "carbs": 28,
-   "fat": 0,
+   "fat": 0.2,
    "fiber_g": 6.6,
    "sugar_g": 28.0,
    "sodium_mg": 1170,
@@ -205,7 +209,11 @@
    "lime"
   ],
   "description": "Jus Ananas — Gabonese fresh pineapple juice with lemon and ice.",
-  "description_bn": "জুস আনারস — লেবু ও বরফ দিয়ে তৈরি গ্যাবনের তাজা আনারসের জুস।"
+  "description_bn": "জুস আনারস — লেবু ও বরফ দিয়ে তৈরি গ্যাবনের তাজা আনারসের জুস।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beignets-patate-gabon",
@@ -314,7 +322,11 @@
    "nutmeg"
   ],
   "description": "Beignets de Patate — Gabonese sweet potato fritters with cinnamon.",
-  "description_bn": "বেনিয়ে দে পাতাত — দারুচিনি দিয়ে তৈরি গ্যাবনের মিষ্টি আলুর বড়া।"
+  "description_bn": "বেনিয়ে দে পাতাত — দারুচিনি দিয়ে তৈরি গ্যাবনের মিষ্টি আলুর বড়া।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dongo-dongo-au-boeuf-gabon",
@@ -426,7 +438,11 @@
    "dhonepata"
   ],
   "description": "Dongo-Dongo au Boeuf — Gabonese okra stewed with beef and tomato.",
-  "description_bn": "দোঙ্গো-দোঙ্গো ও বোফ — গরুর মাংস ও টমেটো দিয়ে রান্না করা গ্যাবনের ঢেঁড়সের তরকারি।"
+  "description_bn": "দোঙ্গো-দোঙ্গো ও বোফ — গরুর মাংস ও টমেটো দিয়ে রান্না করা গ্যাবনের ঢেঁড়সের তরকারি।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "feuilles-de-manioc-au-boeuf-gabon",
@@ -540,7 +556,11 @@
    "dhonepata"
   ],
   "description": "Feuilles de Manioc au Boeuf — Gabonese cassava leaves stewed with beef.",
-  "description_bn": "ফেই দে মানিয়ক ও বোফ — গরুর মাংস দিয়ে রান্না করা গ্যাবনের কাসাভা পাতার তরকারি।"
+  "description_bn": "ফেই দে মানিয়ক ও বোফ — গরুর মাংস দিয়ে রান্না করা গ্যাবনের কাসাভা পাতার তরকারি।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-oseille-boeuf-gabon",
@@ -654,7 +674,11 @@
    "dhonepata"
   ],
   "description": "Sauce Oseille au Boeuf — Gabonese beef in sorrel leaf sauce with palm oil.",
-  "description_bn": "সস ওজেই ও বোফ — পাম তেল দিয়ে টক পাতার সসে রান্না করা গ্যাবনের গরুর মাংস।"
+  "description_bn": "সস ওজেই ও বোফ — পাম তেল দিয়ে টক পাতার সসে রান্না করা গ্যাবনের গরুর মাংস।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "riz-aux-legumes-gabon",
@@ -770,7 +794,11 @@
    "dhonepata"
   ],
   "description": "Riz aux Légumes — Gabonese rice cooked with mixed vegetables.",
-  "description_bn": "রি ও লেগ্যুম — মিশ্র সবজি দিয়ে রান্না করা গ্যাবনের ভাত।"
+  "description_bn": "রি ও লেগ্যুম — মিশ্র সবজি দিয়ে রান্না করা গ্যাবনের ভাত।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "riz-au-boeuf-gabon",
@@ -884,7 +912,11 @@
    "dhonepata"
   ],
   "description": "Riz au Boeuf — Gabonese rice cooked with beef, tomato and onion.",
-  "description_bn": "রি ও বোফ — গরুর মাংস, টমেটো ও পেঁয়াজ দিয়ে রান্না করা গ্যাবনের ভাত।"
+  "description_bn": "রি ও বোফ — গরুর মাংস, টমেটো ও পেঁয়াজ দিয়ে রান্না করা গ্যাবনের ভাত।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "capitaine-braise-gabon",
@@ -998,7 +1030,11 @@
    "cassava"
   ],
   "description": "Capitaine Braisé — Gabonese grilled capitaine fish with lime and thyme.",
-  "description_bn": "কাপিতেন ব্রেজে — লেবু ও থাইম দিয়ে তৈরি গ্যাবনের গ্রিলড কাপিতেন মাছ।"
+  "description_bn": "কাপিতেন ব্রেজে — লেবু ও থাইম দিয়ে তৈরি গ্যাবনের গ্রিলড কাপিতেন মাছ।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poulet-braise-gabon",
@@ -1112,7 +1148,11 @@
    "plantain"
   ],
   "description": "Poulet Braisé — Gabonese grilled chicken with garlic, lime and thyme.",
-  "description_bn": "পুলে ব্রেজে — রসুন, লেবু ও থাইম দিয়ে তৈরি গ্যাবনের গ্রিলড মুরগি।"
+  "description_bn": "পুলে ব্রেজে — রসুন, লেবু ও থাইম দিয়ে তৈরি গ্যাবনের গ্রিলড মুরগি।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "riz-aux-crevettes-gabon",
@@ -1224,7 +1264,11 @@
    "lemon"
   ],
   "description": "Riz aux Crevettes — Gabonese rice cooked with shrimp, tomato and palm oil.",
-  "description_bn": "রি ও ক্রেভেত — চিংড়ি, টমেটো ও পাম তেল দিয়ে রান্না করা গ্যাবনের ভাত।"
+  "description_bn": "রি ও ক্রেভেত — চিংড়ি, টমেটো ও পাম তেল দিয়ে রান্না করা গ্যাবনের ভাত।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "riz-au-poisson-gabon",
@@ -1336,7 +1380,11 @@
    "lemon"
   ],
   "description": "Riz au Poisson — Gabonese rice cooked with fish, tomato and palm oil.",
-  "description_bn": "রি ও পোয়াসোঁ — মাছ, টমেটো ও পাম তেল দিয়ে রান্না করা গ্যাবনের ভাত।"
+  "description_bn": "রি ও পোয়াসোঁ — মাছ, টমেটো ও পাম তেল দিয়ে রান্না করা গ্যাবনের ভাত।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soupe-de-crevettes-gabon",
@@ -1448,7 +1496,11 @@
    "gajor"
   ],
   "description": "Soupe de Crevettes — Gabonese shrimp soup with tomato, onion and palm oil.",
-  "description_bn": "সুপ দে ক্রেভেত — টমেটো, পেঁয়াজ ও পাম তেল দিয়ে রান্না করা গ্যাবনের চিংড়ির স্যুপ।"
+  "description_bn": "সুপ দে ক্রেভেত — টমেটো, পেঁয়াজ ও পাম তেল দিয়ে রান্না করা গ্যাবনের চিংড়ির স্যুপ।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dongo-dongo-au-poulet",
@@ -1560,7 +1612,11 @@
    "lemon"
   ],
   "description": "Dongo-Dongo au Poulet — Gabonese okra stew with chicken, tomato and palm oil.",
-  "description_bn": "দোঙ্গো-দোঙ্গো ও পুলে — মুরগি, টমেটো ও পাম তেল দিয়ে রান্না করা গ্যাবনের ঢেঁড়সের ঝোল।"
+  "description_bn": "দোঙ্গো-দোঙ্গো ও পুলে — মুরগি, টমেটো ও পাম তেল দিয়ে রান্না করা গ্যাবনের ঢেঁড়সের ঝোল।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dongo-dongo-au-poisson",
@@ -1672,7 +1728,11 @@
    "lemon"
   ],
   "description": "Dongo-Dongo au Poisson — Gabonese okra stew with fish, tomato and palm oil.",
-  "description_bn": "দোঙ্গো-দোঙ্গো ও পোয়াসোঁ — মাছ, টমেটো ও পাম তেল দিয়ে রান্না করা গ্যাবনের ঢেঁড়সের ঝোল।"
+  "description_bn": "দোঙ্গো-দোঙ্গো ও পোয়াসোঁ — মাছ, টমেটো ও পাম তেল দিয়ে রান্না করা গ্যাবনের ঢেঁড়সের ঝোল।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "feuilles-de-manioc-au-poulet",
@@ -1781,7 +1841,11 @@
    "dhonepata"
   ],
   "description": "Feuilles de Manioc au Poulet — Gabonese cassava leaves cooked with chicken and palm oil.",
-  "description_bn": "ফোই দে মানিয়ক ও পুলে — মুরগি ও পাম তেল দিয়ে রান্না করা গ্যাবনের কাসাভা পাতা।"
+  "description_bn": "ফোই দে মানিয়ক ও পুলে — মুরগি ও পাম তেল দিয়ে রান্না করা গ্যাবনের কাসাভা পাতা।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "feuilles-de-manioc-au-poisson",
@@ -1890,7 +1954,11 @@
    "dhonepata"
   ],
   "description": "Feuilles de Manioc au Poisson — Gabonese cassava leaves cooked with fish and palm oil.",
-  "description_bn": "ফোই দে মানিয়ক ও পোয়াসোঁ — মাছ ও পাম তেল দিয়ে রান্না করা গ্যাবনের কাসাভা পাতা।"
+  "description_bn": "ফোই দে মানিয়ক ও পোয়াসোঁ — মাছ ও পাম তেল দিয়ে রান্না করা গ্যাবনের কাসাভা পাতা।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-d-arachide-aux-crevettes",
@@ -2002,7 +2070,11 @@
    "lemon"
   ],
   "description": "Sauce d'Arachide aux Crevettes — Gabonese shrimp in peanut sauce with tomato and onion.",
-  "description_bn": "সোস দারাশিদ ও ক্রেভেত — টমেটো ও পেঁয়াজ দিয়ে চিনাবাদামের সসে রান্না করা গ্যাবনের চিংড়ি।"
+  "description_bn": "সোস দারাশিদ ও ক্রেভেত — টমেটো ও পেঁয়াজ দিয়ে চিনাবাদামের সসে রান্না করা গ্যাবনের চিংড়ি।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-d-arachide-au-poisson",
@@ -2114,7 +2186,11 @@
    "lemon"
   ],
   "description": "Sauce d'Arachide au Poisson — Gabonese fish in peanut sauce with tomato and onion.",
-  "description_bn": "সোস দারাশিদ ও পোয়াসোঁ — টমেটো ও পেঁয়াজ দিয়ে চিনাবাদামের সসে রান্না করা গ্যাবনের মাছ।"
+  "description_bn": "সোস দারাশিদ ও পোয়াসোঁ — টমেটো ও পেঁয়াজ দিয়ে চিনাবাদামের সসে রান্না করা গ্যাবনের মাছ।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "canard-au-nyembwe",
@@ -2226,7 +2302,11 @@
    "gajor"
   ],
   "description": "Canard au Nyembwe — Gabonese duck in palm nut sauce with tomato and onion.",
-  "description_bn": "কানার ও নিয়েম্বোয়ে — টমেটো ও পেঁয়াজ দিয়ে পাম বাদামের সসে রান্না করা গ্যাবনের হাঁস।"
+  "description_bn": "কানার ও নিয়েম্বোয়ে — টমেটো ও পেঁয়াজ দিয়ে পাম বাদামের সসে রান্না করা গ্যাবনের হাঁস।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "riz-poulet-gabon",
@@ -2347,7 +2427,11 @@
    "dhonepata"
   ],
   "description": "Riz au poulet — fragrant rice cooked with chicken, tomato, onion and carrot in palm oil, a Gabonese one-pot meal for family gatherings.",
-  "description_bn": "রিজ ও পুলে — সুগন্ধি ভাত মুরগি, টমেটো, পেঁয়াজ ও গাজর দিয়ে পাম তেলে রান্না করা হয়, পরিবারের জমায়েতের জন্য গ্যাবনের একটি এক-পাত্রের খাবার।"
+  "description_bn": "রিজ ও পুলে — সুগন্ধি ভাত মুরগি, টমেটো, পেঁয়াজ ও গাজর দিয়ে পাম তেলে রান্না করা হয়, পরিবারের জমায়েতের জন্য গ্যাবনের একটি এক-পাত্রের খাবার।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "liboke-poulet-gabon",
@@ -2458,7 +2542,11 @@
    "capsicum"
   ],
   "description": "Liboké de poulet — chicken steamed in leaves with tomato, onion, lemon and okra, the poultry cousin of the coastal liboké de poisson.",
-  "description_bn": "লিবোকে দে পুলে — মুরগি টমেটো, পেঁয়াজ, লেবু ও ঢেঁড়স দিয়ে পাতায় মুড়ে ভাপানো হয়, উপকূলের লিবোকে দে পোয়াসোঁর মুরগির সংস্করণ।"
+  "description_bn": "লিবোকে দে পুলে — মুরগি টমেটো, পেঁয়াজ, লেবু ও ঢেঁড়স দিয়ে পাতায় মুড়ে ভাপানো হয়, উপকূলের লিবোকে দে পোয়াসোঁর মুরগির সংস্করণ।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poulet-sauce-tomate-gabon",
@@ -2574,7 +2662,11 @@
    "lemon"
   ],
   "description": "Poulet à la sauce tomate — chicken braised in a spiced tomato sauce with onion, garlic and ginger, a Gabonese home-cooking classic served with rice.",
-  "description_bn": "পুলে আ লা সস টমাত — মুরগি টমেটো, পেঁয়াজ, রসুন ও আদার মশলাদার ঝোলে রান্না করা হয়, ভাতের সঙ্গে খাওয়া গ্যাবনের ঘরোয়া রান্নার একটি ক্লাসিক পদ।"
+  "description_bn": "পুলে আ লা সস টমাত — মুরগি টমেটো, পেঁয়াজ, রসুন ও আদার মশলাদার ঝোলে রান্না করা হয়, ভাতের সঙ্গে খাওয়া গ্যাবনের ঘরোয়া রান্নার একটি ক্লাসিক পদ।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "igname-sauce-arachide-gabon",
@@ -2685,7 +2777,11 @@
    "pink-salt"
   ],
   "description": "Igname à la sauce d’arachide — boiled yam served with a thick peanut sauce of tomato, onion and chilli, a hearty Gabonese meal.",
-  "description_bn": "ইনিয়াম আ লা সস দারাশিদ — সেদ্ধ ইয়াম টমেটো, পেঁয়াজ ও মরিচের ঘন বাদামের ঝোলের সঙ্গে পরিবেশন করা হয়, গ্যাবনের একটি পেট-ভরা খাবার।"
+  "description_bn": "ইনিয়াম আ লা সস দারাশিদ — সেদ্ধ ইয়াম টমেটো, পেঁয়াজ ও মরিচের ঘন বাদামের ঝোলের সঙ্গে পরিবেশন করা হয়, গ্যাবনের একটি পেট-ভরা খাবার।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jus-gingembre-gabon",
@@ -2750,7 +2846,7 @@
    "kcal": 119,
    "protein": 1,
    "carbs": 32,
-   "fat": 0,
+   "fat": 0.4,
    "fiber_g": 14.1,
    "sugar_g": 32.0,
    "sodium_mg": 169,
@@ -2784,7 +2880,11 @@
    "lemon"
   ],
   "description": "Jus de gingembre — fresh ginger pressed into a sweet, fiery juice with lime, pineapple and mint, a refreshing Gabonese drink.",
-  "description_bn": "জ্যু দে জ্যাঁজেমব্র — তাজা আদা চেপে লেবু, আনারস ও পুদিনা দিয়ে মিষ্টি ও ঝাঁঝালো রস তৈরি করা হয়, গ্যাবনের একটি সতেজ পানীয়।"
+  "description_bn": "জ্যু দে জ্যাঁজেমব্র — তাজা আদা চেপে লেবু, আনারস ও পুদিনা দিয়ে মিষ্টি ও ঝাঁঝালো রস তৈরি করা হয়, গ্যাবনের একটি সতেজ পানীয়।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "salade-fruits-tropicaux-gabon",
@@ -2888,7 +2988,11 @@
    "pudina"
   ],
   "description": "Salade de fruits tropicaux — mango, pineapple, banana and papaya tossed with lime and coconut, a fresh Gabonese fruit salad.",
-  "description_bn": "সালাদ দে ফ্রুই ত্রোপিকো — আম, আনারস, কলা ও পেঁপে লেবু ও নারকেল দিয়ে মেশানো হয়, গ্যাবনের একটি তাজা ফলের সালাদ।"
+  "description_bn": "সালাদ দে ফ্রুই ত্রোপিকো — আম, আনারস, কলা ও পেঁপে লেবু ও নারকেল দিয়ে মেশানো হয়, গ্যাবনের একটি তাজা ফলের সালাদ।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bouillie-mais-gabon",
@@ -2989,7 +3093,11 @@
    "coconut-milk"
   ],
   "description": "Bouillie de maïs — smooth cornmeal porridge cooked with milk and sugar and scented with cinnamon, a warming Gabonese breakfast.",
-  "description_bn": "বুইয়ি দে মাইস — দুধ ও চিনি দিয়ে রান্না করা মসৃণ ভুট্টার আটার পায়েস, দারুচিনির সুগন্ধ যুক্ত; গ্যাবনের একটি উষ্ণ সকালের নাশতা।"
+  "description_bn": "বুইয়ি দে মাইস — দুধ ও চিনি দিয়ে রান্না করা মসৃণ ভুট্টার আটার পায়েস, দারুচিনির সুগন্ধ যুক্ত; গ্যাবনের একটি উষ্ণ সকালের নাশতা।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-pili-pili-gabon",
@@ -3098,7 +3206,11 @@
    "pink-salt"
   ],
   "description": "Sauce pili-pili — Gabon's fiery chilli sauce of green chillies, scotch bonnet, tomato and onion pounded together, served in small spoonfuls beside grilled fish and meat.",
-  "description_bn": "সস পিলি-পিলি — কাঁচা মরিচ, স্কচ বনেট, টমেটো ও পেঁয়াজ একসঙ্গে বেটে তৈরি গ্যাবনের ঝাল মরিচের সস, গ্রিল করা মাছ ও মাংসের পাশে অল্প অল্প করে পরিবেশন করা হয়।"
+  "description_bn": "সস পিলি-পিলি — কাঁচা মরিচ, স্কচ বনেট, টমেটো ও পেঁয়াজ একসঙ্গে বেটে তৈরি গ্যাবনের ঝাল মরিচের সস, গ্রিল করা মাছ ও মাংসের পাশে অল্প অল্প করে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "feuilles-patate-douce-gabon",
@@ -3209,7 +3321,11 @@
    "pink-salt"
   ],
   "description": "Feuilles de patate douce — sweet potato leaves stewed with ground peanuts, tomato and onion in palm oil, a leafy Gabonese staple eaten with cassava or rice.",
-  "description_bn": "ফেইয়ে দে পাতাত দুস — মিষ্টি আলুর পাতা বাদাম বাটা, টমেটো ও পেঁয়াজ দিয়ে পাম তেলে রান্না করা হয়, কাসাভা বা ভাতের সঙ্গে খাওয়া গ্যাবনের একটি পাতার পদ।"
+  "description_bn": "ফেইয়ে দে পাতাত দুস — মিষ্টি আলুর পাতা বাদাম বাটা, টমেটো ও পেঁয়াজ দিয়ে পাম তেলে রান্না করা হয়, কাসাভা বা ভাতের সঙ্গে খাওয়া গ্যাবনের একটি পাতার পদ।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poisson-sauce-tomate-gabon",
@@ -3322,7 +3438,11 @@
    "dhonepata"
   ],
   "description": "Poisson à la sauce de tomate — tilapia simmered in a rich tomato sauce with onion, garlic and chilli, a homely Gabonese family dish served with rice or cassava.",
-  "description_bn": "পোয়াসোঁ আ লা সস দে টমাত — টমেটো, পেঁয়াজ, রসুন ও মরিচের ঘন ঝোলে তেলাপিয়া রান্না করা হয়, ভাত বা কাসাভার সঙ্গে খাওয়া গ্যাবনের একটি ঘরোয়া পদ।"
+  "description_bn": "পোয়াসোঁ আ লা সস দে টমাত — টমেটো, পেঁয়াজ, রসুন ও মরিচের ঘন ঝোলে তেলাপিয়া রান্না করা হয়, ভাত বা কাসাভার সঙ্গে খাওয়া গ্যাবনের একটি ঘরোয়া পদ।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "jus-bissap-gabon",
@@ -3348,12 +3468,12 @@
    "Ice Cubes - as needed (optional)"
   ],
   "ingredients_bn": [
-   "শুকনো হিবিসকাস ফুল - 30 g",
-   "চিনি - ৪ টেবিল চামচ (60 g)",
-   "পানি - 750 ml",
+   "শুকনো হিবিসকাস ফুল - 30 গ্রাম",
+   "চিনি - ৪ টেবিল চামচ (60 গ্রাম)",
+   "পানি - 750 মিলি",
    "কাগজি লেবু - ১টি, রস করা",
-   "পুদিনা পাতা - 10 g",
-   "আনারস - 200 g, কুচি করা",
+   "পুদিনা পাতা - 10 গ্রাম",
+   "আনারস - 200 গ্রাম, কুচি করা",
    "ভ্যানিলা বিন - ১টি, চেরা (ঐচ্ছিক)",
    "বরফের টুকরো - প্রয়োজনমতো (ঐচ্ছিক)"
   ],
@@ -3393,7 +3513,7 @@
    "kcal": 116,
    "protein": 1,
    "carbs": 31,
-   "fat": 0,
+   "fat": 0.2,
    "fiber_g": 6.7,
    "sugar_g": 31.0,
    "sodium_mg": 6,
@@ -3427,7 +3547,11 @@
    "vanilla-bean"
   ],
   "description": "Bissap Juice — a deep red drink brewed from hibiscus flowers, sweetened and flavoured with lime, mint and pineapple.",
-  "description_bn": "বিসাপ জুস — জবা ফুল থেকে তৈরি গাঢ় লাল পানীয়, লেবু, পুদিনা ও আনারসের স্বাদে মিষ্টি করা হয়।"
+  "description_bn": "বিসাপ জুস — জবা ফুল থেকে তৈরি গাঢ় লাল পানীয়, লেবু, পুদিনা ও আনারসের স্বাদে মিষ্টি করা হয়।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "salade-avocat-gabon",
@@ -3453,14 +3577,14 @@
    "Black Pepper - 1/2 teaspoon (1 g) (optional)"
   ],
   "ingredients_bn": [
-   "অ্যাভোকাডো - ২টি বড় (প্রায় 400 g)",
-   "টমেটো - 300 g, কুচি করা",
-   "পেঁয়াজ - ১টি মাঝারি (100 g), মিহি কুচি করা",
+   "অ্যাভোকাডো - ২টি বড় (প্রায় 400 গ্রাম)",
+   "টমেটো - 300 গ্রাম, কুচি করা",
+   "পেঁয়াজ - ১টি মাঝারি (100 গ্রাম), মিহি কুচি করা",
    "কাগজি লেবু - ১টি, রস করা",
-   "পিংক সল্ট - ১/২ চা চামচ (3 g)",
-   "জলপাই তেল - ২ টেবিল চামচ (30 ml)",
-   "শসা - ১টি (150 g), কুচি করা (ঐচ্ছিক)",
-   "গোলমরিচ - ১/২ চা চামচ (1 g) (ঐচ্ছিক)"
+   "পিংক সল্ট - ১/২ চা চামচ (3 গ্রাম)",
+   "জলপাই তেল - ২ টেবিল চামচ (30 মিলি)",
+   "শসা - ১টি (150 গ্রাম), কুচি করা (ঐচ্ছিক)",
+   "গোলমরিচ - ১/২ চা চামচ (1 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Choose ripe avocados that yield gently when pressed. Cut them in half, remove the stone, and scoop the flesh out with a spoon.",
@@ -3533,7 +3657,11 @@
    "black-pepper"
   ],
   "description": "Avocado Salad — ripe avocado tossed with tomato, onion and lime in a light olive-oil dressing, a fresh Gabonese starter.",
-  "description_bn": "অ্যাভোকাডো সালাদ — পাকা অ্যাভোকাডো টমেটো, পেঁয়াজ ও লেবু দিয়ে হালকা অলিভ অয়েলের ড্রেসিংয়ে মেশানো হয়, গ্যাবনের তাজা শুরুয়ার পদ।"
+  "description_bn": "অ্যাভোকাডো সালাদ — পাকা অ্যাভোকাডো টমেটো, পেঁয়াজ ও লেবু দিয়ে হালকা অলিভ অয়েলের ড্রেসিংয়ে মেশানো হয়, গ্যাবনের তাজা শুরুয়ার পদ।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "crevettes-sautees-gabon",
@@ -3560,13 +3688,13 @@
    "Green Chilli - 1, sliced (optional)"
   ],
   "ingredients_bn": [
-   "চিংড়ি - 500 g, খোসা ছাড়িয়ে পরিষ্কার করা",
-   "রসুন - ৪ কোয়া (20 g), কুচি করা",
-   "পেঁয়াজ - 200 g, কুচি করা",
-   "টমেটো - 300 g, কুচি করা",
-   "পাম তেল - ৩ টেবিল চামচ (45 ml)",
-   "গোলমরিচ - ১ চা চামচ (2 g)",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
+   "চিংড়ি - 500 গ্রাম, খোসা ছাড়িয়ে পরিষ্কার করা",
+   "রসুন - ৪ কোয়া (20 গ্রাম), কুচি করা",
+   "পেঁয়াজ - 200 গ্রাম, কুচি করা",
+   "টমেটো - 300 গ্রাম, কুচি করা",
+   "পাম তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "গোলমরিচ - ১ চা চামচ (2 গ্রাম)",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
    "কাগজি লেবু - ১টি, রস করা (ঐচ্ছিক)",
    "কাঁচা মরিচ - ১টি, কুচি করা (ঐচ্ছিক)"
   ],
@@ -3642,7 +3770,11 @@
    "kacha-morich"
   ],
   "description": "Sautéed Shrimp — fresh shrimp quickly sautéed with garlic, onion and tomato in palm oil, served with rice or fried plantain.",
-  "description_bn": "সটেড চিংড়ি — তাজা চিংড়ি রসুন, পেঁয়াজ ও টমেটো দিয়ে পাম তেলে দ্রুত ভাজা হয়, ভাত বা ভাজা কলার সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "সটেড চিংড়ি — তাজা চিংড়ি রসুন, পেঁয়াজ ও টমেটো দিয়ে পাম তেলে দ্রুত ভাজা হয়, ভাত বা ভাজা কলার সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "boeuf-braise-gabon",
@@ -3670,16 +3802,16 @@
    "Thyme - 1 teaspoon (2 g) (optional)"
   ],
   "ingredients_bn": [
-   "গরুর মাংস - 500 g, টুকরো করা",
-   "পেঁয়াজ - 200 g, কুচি করা",
-   "রসুন - ৪ কোয়া (20 g), কুচি করা",
-   "টমেটো - 300 g, কুচি করা",
-   "গোলমরিচ - ১ চা চামচ (2 g)",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
-   "পাম তেল - ৩ টেবিল চামচ (45 ml)",
-   "পানি - 400 ml",
+   "গরুর মাংস - 500 গ্রাম, টুকরো করা",
+   "পেঁয়াজ - 200 গ্রাম, কুচি করা",
+   "রসুন - ৪ কোয়া (20 গ্রাম), কুচি করা",
+   "টমেটো - 300 গ্রাম, কুচি করা",
+   "গোলমরিচ - ১ চা চামচ (2 গ্রাম)",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
+   "পাম তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "পানি - 400 মিলি",
    "কাঁচা মরিচ - ১টি (ঐচ্ছিক)",
-   "থাইম - ১ চা চামচ (2 g) (ঐচ্ছিক)"
+   "থাইম - ১ চা চামচ (2 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Cut the beef into even cubes about 4 cm across and season with half the pink salt. Wash your hands after touching raw beef.",
@@ -3753,7 +3885,11 @@
    "thyme"
   ],
   "description": "Braised Beef — beef slowly cooked with onion, tomato and palm oil until tender and rich, a hearty Gabonese main dish.",
-  "description_bn": "ব্রেজড বিফ — গরুর মাংস পেঁয়াজ, টমেটো ও পাম তেল দিয়ে ধীরে ধীরে নরম ও ঘন করে রান্না করা হয়, গ্যাবনের পুষ্টিকর প্রধান পদ।"
+  "description_bn": "ব্রেজড বিফ — গরুর মাংস পেঁয়াজ, টমেটো ও পাম তেল দিয়ে ধীরে ধীরে নরম ও ঘন করে রান্না করা হয়, গ্যাবনের পুষ্টিকর প্রধান পদ।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "foutou-banane-gabon",
@@ -3777,12 +3913,12 @@
    "Palm Oil - 1 tablespoon (15 ml) (optional)"
   ],
   "ingredients_bn": [
-   "প্লান্টেন - 400 g, খোসা ছাড়ানো",
-   "কাসাভা - 400 g, খোসা ছাড়ানো",
-   "মিষ্টি আলু - 300 g, খোসা ছাড়ানো",
+   "প্লান্টেন - 400 গ্রাম, খোসা ছাড়ানো",
+   "কাসাভা - 400 গ্রাম, খোসা ছাড়ানো",
+   "মিষ্টি আলু - 300 গ্রাম, খোসা ছাড়ানো",
    "পানি - ১ লিটার, সেদ্ধ করার জন্য",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
-   "পাম তেল - ১ টেবিল চামচ (15 ml) (ঐচ্ছিক)"
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
+   "পাম তেল - ১ টেবিল চামচ (15 মিলি) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Peel the plantain, cassava and sweet potato and cut them into large chunks of similar size so they cook evenly.",
@@ -3853,7 +3989,11 @@
    "palm-oil"
   ],
   "description": "Foutou Banane — boiled plantain, cassava and sweet potato pounded together into a smooth firm dough, served with sauce or soup.",
-  "description_bn": "ফুতু ব্যানানা — সেদ্ধ কলা, কাসাভা ও মিষ্টি আলু একসঙ্গে পিষে মসৃণ শক্ত আটা তৈরি করা হয়, ঝোল বা স্যুপের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "ফুতু ব্যানানা — সেদ্ধ কলা, কাসাভা ও মিষ্টি আলু একসঙ্গে পিষে মসৃণ শক্ত আটা তৈরি করা হয়, ঝোল বা স্যুপের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-pistache-gabon",
@@ -3881,16 +4021,16 @@
    "Okra - 200 g, sliced (optional)"
   ],
   "ingredients_bn": [
-   "কুমড়োর বীজ - 100 g, গুঁড়ো করা",
-   "গরুর মাংস - 500 g, টুকরো করা",
-   "টমেটো - 300 g, কুচি করা",
-   "পেঁয়াজ - 200 g, কুচি করা",
-   "রসুন - ৪ কোয়া (20 g), কুচি করা",
-   "পাম তেল - ৩ টেবিল চামচ (45 ml)",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
-   "পানি - 500 ml",
+   "কুমড়োর বীজ - 100 গ্রাম, গুঁড়ো করা",
+   "গরুর মাংস - 500 গ্রাম, টুকরো করা",
+   "টমেটো - 300 গ্রাম, কুচি করা",
+   "পেঁয়াজ - 200 গ্রাম, কুচি করা",
+   "রসুন - ৪ কোয়া (20 গ্রাম), কুচি করা",
+   "পাম তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
+   "পানি - 500 মিলি",
    "কাঁচা মরিচ - ১টি (ঐচ্ছিক)",
-   "ঢেঁড়স - 200 g, কুচি করা (ঐচ্ছিক)"
+   "ঢেঁড়স - 200 গ্রাম, কুচি করা (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Grind the pumpkin seeds into a fine powder in a blender or with a pestle and mortar. This sauce is called pistachio sauce, but it is traditionally made with these ground seeds.",
@@ -3964,7 +4104,11 @@
    "okra"
   ],
   "description": "Pistachio Sauce — a thick sauce of ground pumpkin seeds simmered with beef, tomato and palm oil, eaten with cassava or rice.",
-  "description_bn": "পিস্তাচিও সস — মিহি করা কুমড়ার বীজ গরুর মাংস, টমেটো ও পাম তেল দিয়ে ঘন করে রান্না করা হয়, কাসাভা বা ভাতের সঙ্গে খাওয়া হয়।"
+  "description_bn": "পিস্তাচিও সস — মিহি করা কুমড়ার বীজ গরুর মাংস, টমেটো ও পাম তেল দিয়ে ঘন করে রান্না করা হয়, কাসাভা বা ভাতের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beignets-manioc-gabon",
@@ -3991,15 +4135,15 @@
    "Grated Coconut - 3 tablespoons (30 g) (optional)"
   ],
   "ingredients_bn": [
-   "কাসাভা - 400 g, খোসা ছাড়িয়ে কোরা",
-   "ময়দা - 200 g",
-   "চিনি - ৩ টেবিল চামচ (45 g)",
-   "ইস্ট - ১ চা চামচ (5 g)",
-   "পানি - 150 ml, হালকা গরম",
-   "পিংক সল্ট - ১/২ চা চামচ (3 g)",
+   "কাসাভা - 400 গ্রাম, খোসা ছাড়িয়ে কোরা",
+   "ময়দা - 200 গ্রাম",
+   "চিনি - ৩ টেবিল চামচ (45 গ্রাম)",
+   "ইস্ট - ১ চা চামচ (5 গ্রাম)",
+   "পানি - 150 মিলি, হালকা গরম",
+   "পিংক সল্ট - ১/২ চা চামচ (3 গ্রাম)",
    "রান্নার তেল - ভাজার জন্য",
    "পাকা কলা - ১টি, চটকানো (ঐচ্ছিক)",
-   "কোরা নারকেল - ৩ টেবিল চামচ (30 g) (ঐচ্ছিক)"
+   "কোরা নারকেল - ৩ টেবিল চামচ (30 গ্রাম) (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Peel the cassava fully, removing all the brown skin and the woody core, then grate it finely. Never eat cassava raw; it must always be cooked right through.",
@@ -4072,7 +4216,11 @@
    "coconut"
   ],
   "description": "Cassava Fritters — grated cassava mixed with flour and sugar, shaped into small cakes and fried golden, a sweet Gabonese snack.",
-  "description_bn": "কাসাভার বড়া — কোরানো কাসাভা ময়দা ও চিনি মিশিয়ে ছোট ছোট কেকের আকারে সোনালি করে ভাজা হয়, গ্যাবনের মিষ্টি নাশতা।"
+  "description_bn": "কাসাভার বড়া — কোরানো কাসাভা ময়দা ও চিনি মিশিয়ে ছোট ছোট কেকের আকারে সোনালি করে ভাজা হয়, গ্যাবনের মিষ্টি নাশতা।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soupe-poisson-gabon",
@@ -4100,13 +4248,13 @@
    "Lime - 1, juiced (optional)"
   ],
   "ingredients_bn": [
-   "লাল স্ন্যাপার - 500 g, টুকরো করা",
-   "টমেটো - 300 g, কুচি করা",
-   "পেঁয়াজ - 200 g, কুচি করা",
-   "রসুন - ৪ কোয়া (20 g), কুচি করা",
-   "ঢেঁড়স - 200 g, কুচি করা",
-   "পাম তেল - ২ টেবিল চামচ (30 ml)",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
+   "লাল স্ন্যাপার - 500 গ্রাম, টুকরো করা",
+   "টমেটো - 300 গ্রাম, কুচি করা",
+   "পেঁয়াজ - 200 গ্রাম, কুচি করা",
+   "রসুন - ৪ কোয়া (20 গ্রাম), কুচি করা",
+   "ঢেঁড়স - 200 গ্রাম, কুচি করা",
+   "পাম তেল - ২ টেবিল চামচ (30 মিলি)",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
    "পানি - ১ লিটার",
    "কাঁচা মরিচ - ১টি (ঐচ্ছিক)",
    "কাগজি লেবু - ১টি, রস করা (ঐচ্ছিক)"
@@ -4183,7 +4331,11 @@
    "lime"
   ],
   "description": "Fish Soup — red snapper simmered with tomato, okra and palm oil into a light peppery broth, served with rice or cassava.",
-  "description_bn": "মাছের স্যুপ — টমেটো, ঢেঁড়স ও পাম তেল দিয়ে হালকা ঝাল ঝোলে রান্না করা লাল স্ন্যাপার, ভাত বা কাসাভার সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "মাছের স্যুপ — টমেটো, ঢেঁড়স ও পাম তেল দিয়ে হালকা ঝাল ঝোলে রান্না করা লাল স্ন্যাপার, ভাত বা কাসাভার সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "brochettes-poulet-gabon",
@@ -4209,12 +4361,12 @@
    "Green Chilli - 1, chopped (optional)"
   ],
   "ingredients_bn": [
-   "মুরগি - 500 g, টুকরো করা",
-   "পেঁয়াজ - 200 g, কুচি করা",
-   "রসুন - ৪ কোয়া (20 g), কুচি করা",
-   "গোলমরিচ - ১ চা চামচ (2 g)",
-   "পিংক সল্ট - ১ চা চামচ (5 g)",
-   "জলপাই তেল - ৩ টেবিল চামচ (45 ml)",
+   "মুরগি - 500 গ্রাম, টুকরো করা",
+   "পেঁয়াজ - 200 গ্রাম, কুচি করা",
+   "রসুন - ৪ কোয়া (20 গ্রাম), কুচি করা",
+   "গোলমরিচ - ১ চা চামচ (2 গ্রাম)",
+   "পিংক সল্ট - ১ চা চামচ (5 গ্রাম)",
+   "জলপাই তেল - ৩ টেবিল চামচ (45 মিলি)",
    "কাগজি লেবু - ১টি, রস করা (ঐচ্ছিক)",
    "কাঁচা মরিচ - ১টি, কুচি করা (ঐচ্ছিক)"
   ],
@@ -4289,7 +4441,11 @@
    "kacha-morich"
   ],
   "description": "Chicken Skewers — marinated chicken pieces threaded on skewers with onion and grilled over charcoal, a popular Gabonese street snack.",
-  "description_bn": "চিকেন ব্রোশেত — মসলা মাখানো মুরগির টুকরো পেঁয়াজসহ শিকে গেঁথে কাঠকয়লায় ঝলসানো হয়, গ্যাবনের জনপ্রিয় রাস্তার নাশতা।"
+  "description_bn": "চিকেন ব্রোশেত — মসলা মাখানো মুরগির টুকরো পেঁয়াজসহ শিকে গেঁথে কাঠকয়লায় ঝলসানো হয়, গ্যাবনের জনপ্রিয় রাস্তার নাশতা।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "riz-gras-gabon",
@@ -4318,17 +4474,17 @@
    "Cabbage - 200 g, shredded (optional)"
   ],
   "ingredients_bn": [
-   "জেসমিন চাল - 300 g",
-   "টমেটো - 300 g, কুচি করা",
-   "টমেটো পেস্ট - ২ টেবিল চামচ (30 g)",
-   "পেঁয়াজ - 200 g, কুচি করা",
-   "রসুন - ৪ কোয়া (20 g), কুচি করা",
-   "পাম তেল - ৩ টেবিল চামচ (45 ml)",
-   "গোলমরিচ - ১ চা চামচ (2 g)",
-   "লবণ - ১ চা চামচ (5 g)",
-   "পানি - 600 ml",
+   "জেসমিন চাল - 300 গ্রাম",
+   "টমেটো - 300 গ্রাম, কুচি করা",
+   "টমেটো পেস্ট - ২ টেবিল চামচ (30 গ্রাম)",
+   "পেঁয়াজ - 200 গ্রাম, কুচি করা",
+   "রসুন - ৪ কোয়া (20 গ্রাম), কুচি করা",
+   "পাম তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "গোলমরিচ - ১ চা চামচ (2 গ্রাম)",
+   "লবণ - ১ চা চামচ (5 গ্রাম)",
+   "পানি - 600 মিলি",
    "কাঁচা মরিচ - ১টি, কুচি করা (ঐচ্ছিক)",
-   "বাঁধাকপি - 200 g, কুচি করা (ঐচ্ছিক)"
+   "বাঁধাকপি - 200 গ্রাম, কুচি করা (ঐচ্ছিক)"
   ],
   "steps_en": [
    "Rinse the jasmine rice in cold water 2 to 3 times, until the water runs mostly clear, then drain it well. This keeps the grains separate instead of sticky.",
@@ -4403,7 +4559,11 @@
    "cabbage"
   ],
   "description": "Riz Gras — fragrant rice cooked in a rich tomato and palm-oil sauce with onion and garlic, Gabon's festive one-pot rice.",
-  "description_bn": "রিজ গ্রা — পেঁয়াজ ও রসুন দিয়ে টমেটো ও পাম তেলের ঘন ঝোলে রান্না করা সুগন্ধি ভাত, গ্যাবনের উৎসবের এক-পাত্রের ভাত।"
+  "description_bn": "রিজ গ্রা — পেঁয়াজ ও রসুন দিয়ে টমেটো ও পাম তেলের ঘন ঝোলে রান্না করা সুগন্ধি ভাত, গ্যাবনের উৎসবের এক-পাত্রের ভাত।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poulet-oseille-gabon",
@@ -4514,7 +4674,11 @@
    "dhonepata"
   ],
   "description": "Chicken in a tangy sorrel-leaf sauce with tomato and palm oil.",
-  "description_bn": "টমেটো ও পাম তেল দিয়ে তৈরি টক পাতার (সরেল) সসে মুরগি।"
+  "description_bn": "টমেটো ও পাম তেল দিয়ে তৈরি টক পাতার (সরেল) সসে মুরগি।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "riz-nyembwe-gabon",
@@ -4624,7 +4788,11 @@
    "kacha-morich"
   ],
   "description": "Rice cooked in nyembwe palm-nut sauce with tomato and okra.",
-  "description_bn": "টমেটো ও ঢেঁড়স দিয়ে পাম বাদামের নিয়েম্বুয়ে সসে রান্না করা ভাত।"
+  "description_bn": "টমেটো ও ঢেঁড়স দিয়ে পাম বাদামের নিয়েম্বুয়ে সসে রান্না করা ভাত।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poulet-fume-gabon",
@@ -4737,7 +4905,11 @@
    "dhonepata"
   ],
   "description": "Smoky grilled chicken with tomato, onion and chilli, a Gabonese favourite.",
-  "description_bn": "টমেটো, পেঁয়াজ ও মরিচ দিয়ে ধোঁয়ার গন্ধযুক্ত ঝলসানো মুরগি, গ্যাবনের প্রিয় পদ।"
+  "description_bn": "টমেটো, পেঁয়াজ ও মরিচ দিয়ে ধোঁয়ার গন্ধযুক্ত ঝলসানো মুরগি, গ্যাবনের প্রিয় পদ।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-arachide-boeuf-gabon",
@@ -4850,7 +5022,11 @@
    "dhonepata"
   ],
   "description": "Beef in a thick peanut sauce with tomato and ginger, served with rice or cassava.",
-  "description_bn": "টমেটো ও আদা দিয়ে তৈরি ঘন বাদামের সসে গরুর মাংস, ভাত বা কাসাভার সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "টমেটো ও আদা দিয়ে তৈরি ঘন বাদামের সসে গরুর মাংস, ভাত বা কাসাভার সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gateau-banane-gabon",
@@ -4961,7 +5137,11 @@
    "daruchini"
   ],
   "description": "A soft, sweet banana cake, a popular Gabonese treat with tea.",
-  "description_bn": "নরম মিষ্টি কলার কেক, চায়ের সঙ্গে গ্যাবনের জনপ্রিয় খাবার।"
+  "description_bn": "নরম মিষ্টি কলার কেক, চায়ের সঙ্গে গ্যাবনের জনপ্রিয় খাবার।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soupe-crabe-gabon",
@@ -5074,7 +5254,11 @@
    "dhonepata"
   ],
   "description": "A hearty crab soup with tomato, okra and palm oil, eaten along the Gabonese coast.",
-  "description_bn": "টমেটো, ঢেঁড়স ও পাম তেল দিয়ে তৈরি মজাদার কাঁকড়ার সুপ, গ্যাবন উপকূলে খাওয়া হয়।"
+  "description_bn": "টমেটো, ঢেঁড়স ও পাম তেল দিয়ে তৈরি মজাদার কাঁকড়ার সুপ, গ্যাবন উপকূলে খাওয়া হয়।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "crevettes-nyembwe-gabon",
@@ -5184,7 +5368,11 @@
    "lemon"
   ],
   "description": "Prawns simmered in nyembwe palm-nut sauce with tomato and okra.",
-  "description_bn": "টমেটো ও ঢেঁড়স দিয়ে পাম বাদামের নিয়েম্বুয়ে সসে সেদ্ধ চিংড়ি।"
+  "description_bn": "টমেটো ও ঢেঁড়স দিয়ে পাম বাদামের নিয়েম্বুয়ে সসে সেদ্ধ চিংড়ি।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "boeuf-nyembwe-gabon",
@@ -5297,7 +5485,11 @@
    "dhonepata"
   ],
   "description": "Beef simmered in nyembwe, the rich palm-nut sauce of Gabon, with tomato and okra.",
-  "description_bn": "টমেটো ও ঢেঁড়স দিয়ে গ্যাবনের ঘন পাম বাদামের নিয়েম্বুয়ে সসে সেদ্ধ গরুর মাংস।"
+  "description_bn": "টমেটো ও ঢেঁড়স দিয়ে গ্যাবনের ঘন পাম বাদামের নিয়েম্বুয়ে সসে সেদ্ধ গরুর মাংস।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "liboke-gabon",
@@ -5408,7 +5600,11 @@
    "okra"
   ],
   "description": "Fish steamed in leaves with tomato, onion and lemon, a classic dish of the Gabonese coast.",
-  "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে পাতায় মুড়ে ভাপানো মাছ, গ্যাবন উপকূলের ক্লাসিক পদ।"
+  "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে পাতায় মুড়ে ভাপানো মাছ, গ্যাবন উপকূলের ক্লাসিক পদ।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "makayabu-gabon",
@@ -5519,7 +5715,11 @@
    "lemon"
   ],
   "description": "Dried salted fish fried with tomato, onion and chilli, a favourite Gabonese home dish.",
-  "description_bn": "টমেটো, পেঁয়াজ ও কাঁচা মরিচ দিয়ে ভাজা শুকনো লবণ মাছ, গ্যাবনের প্রিয় ঘরোয়া পদ।"
+  "description_bn": "টমেটো, পেঁয়াজ ও কাঁচা মরিচ দিয়ে ভাজা শুকনো লবণ মাছ, গ্যাবনের প্রিয় ঘরোয়া পদ।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sardines-fumees-gabon",
@@ -5633,7 +5833,11 @@
    "cassava"
   ],
   "description": "Smoked sardines warmed with onion, tomato and chilli, eaten with plantain or cassava.",
-  "description_bn": "পেঁয়াজ, টমেটো ও মরিচ দিয়ে গরম করা ধোঁয়া দেওয়া সার্ডিন, কলা বা কাসাভার সঙ্গে খাওয়া হয়।"
+  "description_bn": "পেঁয়াজ, টমেটো ও মরিচ দিয়ে গরম করা ধোঁয়া দেওয়া সার্ডিন, কলা বা কাসাভার সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "crevettes-gabonaise",
@@ -5746,7 +5950,11 @@
    "plantain"
   ],
   "description": "Prawns sautéed with garlic, tomato and chilli in palm oil, a Libreville coastal dish.",
-  "description_bn": "তালের তেলে রসুন, টমেটো ও মরিচ দিয়ে ভাজা চিংড়ি, লিব্রেভিলের উপকূলের পদ।"
+  "description_bn": "তালের তেলে রসুন, টমেটো ও মরিচ দিয়ে ভাজা চিংড়ি, লিব্রেভিলের উপকূলের পদ।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poisson-oseille-gabon",
@@ -5862,7 +6070,11 @@
    "okra"
   ],
   "description": "Fish in a tangy sorrel-leaf sauce with lemon and tomato, a coastal Gabonese classic.",
-  "description_bn": "লেবু ও টমেটো দিয়ে টক পাতার সসে মাছ, গ্যাবনের উপকূলের ক্লাসিক পদ।"
+  "description_bn": "লেবু ও টমেটো দিয়ে টক পাতার সসে মাছ, গ্যাবনের উপকূলের ক্লাসিক পদ।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beignets-banane-gabon",
@@ -5967,7 +6179,11 @@
    "daruchini"
   ],
   "description": "Sweet banana fritters, crisp outside and soft inside, a Gabonese market snack.",
-  "description_bn": "মিষ্টি কলার বড়া, বাইরে মুচমুচে ভেতরে নরম, গ্যাবনের বাজারের নাশতা।"
+  "description_bn": "মিষ্টি কলার বড়া, বাইরে মুচমুচে ভেতরে নরম, গ্যাবনের বাজারের নাশতা।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-taro-gabon",
@@ -6077,7 +6293,11 @@
    "smoked-fish"
   ],
   "description": "Taro leaves slow-cooked with chicken, tomato and palm oil, served with cassava sticks.",
-  "description_bn": "মুরগি, টমেটো ও তালের তেলে ধীরে রান্না করা কচুর পাতা, কাসাভার স্টিকের সঙ্গে পরিবেশন করা হয়।"
+  "description_bn": "মুরগি, টমেটো ও তালের তেলে ধীরে রান্না করা কচুর পাতা, কাসাভার স্টিকের সঙ্গে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gateau-manioc-gabon",
@@ -6187,7 +6407,11 @@
    "desiccated-coconut"
   ],
   "description": "Moist cassava cake with coconut milk and vanilla, a Gabonese celebration sweet.",
-  "description_bn": "নারকেলের দুধ ও ভ্যানিলা দিয়ে নরম কাসাভার কেক, গ্যাবনের উৎসবের মিষ্টি।"
+  "description_bn": "নারকেলের দুধ ও ভ্যানিলা দিয়ে নরম কাসাভার কেক, গ্যাবনের উৎসবের মিষ্টি।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "crabes-farcis-gabon",
@@ -6305,7 +6529,11 @@
    "kacha-morich"
   ],
   "description": "Crab shells stuffed with seasoned crab meat and breadcrumbs, then baked golden.",
-  "description_bn": "মসলাদার কাঁকড়ার মাংস ও ব্রেডক্রাম্ব ভরা কাঁকড়ার খোল, সোনালি করে বেক করা।"
+  "description_bn": "মসলাদার কাঁকড়ার মাংস ও ব্রেডক্রাম্ব ভরা কাঁকড়ার খোল, সোনালি করে বেক করা।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "brochettes-boeuf-gabon",
@@ -6421,7 +6649,11 @@
    "plantain"
   ],
   "description": "Beef skewers grilled over charcoal with onion and chilli, a Libreville street favourite.",
-  "description_bn": "পেঁয়াজ ও মরিচ দিয়ে কয়লায় গ্রিল করা গরুর মাংসের শিক, লিব্রেভিলের রাস্তার প্রিয় পদ।"
+  "description_bn": "পেঁয়াজ ও মরিচ দিয়ে কয়লায় গ্রিল করা গরুর মাংসের শিক, লিব্রেভিলের রাস্তার প্রিয় পদ।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poulet-arachides-gabon",
@@ -6536,7 +6768,11 @@
    "okra"
   ],
   "description": "Chicken simmered in a thick peanut sauce, one of Gabon’s most loved home stews.",
-  "description_bn": "ঘন বাদামের সসে সেদ্ধ মুরগি, গ্যাবনের সবচেয়ে প্রিয় ঘরোয়া ঝোলগুলোর একটি।"
+  "description_bn": "ঘন বাদামের সসে সেদ্ধ মুরগি, গ্যাবনের সবচেয়ে প্রিয় ঘরোয়া ঝোলগুলোর একটি।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "moukalla-gabon",
@@ -6565,13 +6801,13 @@
    "Ginger - 1 teaspoon (grated, optional)"
   ],
   "ingredients_bn": [
-   "ধোঁয়ায় শুকানো মাছ - 400 g (টুকরো করা)",
-   "টমেটো - 300 g (৩টি মাঝারি, কুচি করা)",
-   "পেঁয়াজ - 150 g (২টি মাঝারি, কুচি করা)",
-   "রসুন - ৪ কোয়া (15 g, কুচি করা)",
+   "ধোঁয়ায় শুকানো মাছ - 400 গ্রাম (টুকরো করা)",
+   "টমেটো - 300 গ্রাম (৩টি মাঝারি, কুচি করা)",
+   "পেঁয়াজ - 150 গ্রাম (২টি মাঝারি, কুচি করা)",
+   "রসুন - ৪ কোয়া (15 গ্রাম, কুচি করা)",
    "কাঁচা মরিচ - ৩টি (কাটা)",
    "লেবু - ১টি (রস করা)",
-   "পাম তেল - ৩ টেবিল চামচ (45 ml)",
+   "পাম তেল - ৩ টেবিল চামচ (45 মিলি)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - ১ লিটার (প্রয়োজনমতো)",
    "ধনেপাতা - ২ টেবিল চামচ (ঐচ্ছিক)",
@@ -6646,7 +6882,11 @@
   ],
   "optional": [],
   "description": "Smoked-fish soup from the riverside communities around Lambaréné.",
-  "description_bn": "লামবারেনের আশেপাশের নদীতীরের মানুষের ধোঁয়াটে মাছের স্যুপ।"
+  "description_bn": "লামবারেনের আশেপাশের নদীতীরের মানুষের ধোঁয়াটে মাছের স্যুপ।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "brochettes-poisson-gabon",
@@ -6675,13 +6915,13 @@
    "Fried Plantain - for serving (optional)"
   ],
   "ingredients_bn": [
-   "ম্যাকেরেল মাছ - 500 g (পরিষ্কার করা, বড় টুকরো)",
-   "পেঁয়াজ - 150 g (২টি মাঝারি, ১টি কাটা, ১টি বাটা)",
+   "ম্যাকেরেল মাছ - 500 গ্রাম (পরিষ্কার করা, বড় টুকরো)",
+   "পেঁয়াজ - 150 গ্রাম (২টি মাঝারি, ১টি কাটা, ১টি বাটা)",
    "কাঁচা মরিচ - ৩টি (মিহি কুচি করা)",
    "লেবু - ১টি (রস করা)",
-   "রসুন - ৪ কোয়া (15 g, কুচি করা)",
-   "টমেটো - 300 g (৩টি মাঝারি, কুচি করা)",
-   "আদা - ১ টেবিল চামচ (15 g, বাটা)",
+   "রসুন - ৪ কোয়া (15 গ্রাম, কুচি করা)",
+   "টমেটো - 300 গ্রাম (৩টি মাঝারি, কুচি করা)",
+   "আদা - ১ টেবিল চামচ (15 গ্রাম, বাটা)",
    "রান্নার তেল - ২ টেবিল চামচ",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "বাঁশের শিক - ৪টি (পানিতে ভেজানো)",
@@ -6756,7 +6996,11 @@
   ],
   "optional": [],
   "description": "Fish skewers grilled at roadside braziers, served with fried plantain and chilli sauce.",
-  "description_bn": "রাস্তার পাশের কয়লায় গ্রিল করা মাছের শিক, ভাজা কলা ও মরিচের সসের সঙ্গে।"
+  "description_bn": "রাস্তার পাশের কয়লায় গ্রিল করা মাছের শিক, ভাজা কলা ও মরিচের সসের সঙ্গে।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "beignets-gabon",
@@ -6783,12 +7027,12 @@
    "Powdered Sugar - for dusting (optional)"
   ],
   "ingredients_bn": [
-   "ময়দা - 400 g",
-   "ইস্ট - ২ চা চামচ (7 g)",
-   "ব্রাউন সুগার - 60 g (৪ টেবিল চামচ)",
-   "কলা - ২টি পাকা (200 g, মাখা)",
-   "কুসুম গরম পানি - 250 ml",
-   "সূর্যমুখী তেল - 500 ml (ডুবো ভাজার জন্য)",
+   "ময়দা - 400 গ্রাম",
+   "ইস্ট - ২ চা চামচ (7 গ্রাম)",
+   "ব্রাউন সুগার - 60 গ্রাম (৪ টেবিল চামচ)",
+   "কলা - ২টি পাকা (200 গ্রাম, মাখা)",
+   "কুসুম গরম পানি - 250 মিলি",
+   "সূর্যমুখী তেল - 500 মিলি (ডুবো ভাজার জন্য)",
    "লবণ - ১/২ চা চামচ",
    "দারুচিনি - ১/২ চা চামচ (ঐচ্ছিক)",
    "গুঁড়া চিনি - ছড়ানোর জন্য (ঐচ্ছিক)"
@@ -6861,7 +7105,11 @@
   ],
   "optional": [],
   "description": "Fried dough fritters, golden and soft, a Gabonese market snack.",
-  "description_bn": "ভাজা ময়দার পিঠা, সোনালি ও নরম — গ্যাবনের বাজারের হালকা খাবার।"
+  "description_bn": "ভাজা ময়দার পিঠা, সোনালি ও নরম — গ্যাবনের বাজারের হালকা খাবার।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poisson-sale-legumes-gabon",
@@ -6889,14 +7137,14 @@
    "Lemon - 1 (optional)"
   ],
   "ingredients_bn": [
-   "লবণ মাছ - 400 g",
-   "গাজর - 200 g (২টি মাঝারি, কাটা)",
-   "বাঁধাকপি - 300 g (কুচি করা)",
-   "টমেটো - 300 g (৩টি মাঝারি, কুচি করা)",
-   "পেঁয়াজ - 150 g (২টি মাঝারি, কাটা)",
+   "লবণ মাছ - 400 গ্রাম",
+   "গাজর - 200 গ্রাম (২টি মাঝারি, কাটা)",
+   "বাঁধাকপি - 300 গ্রাম (কুচি করা)",
+   "টমেটো - 300 গ্রাম (৩টি মাঝারি, কুচি করা)",
+   "পেঁয়াজ - 150 গ্রাম (২টি মাঝারি, কাটা)",
    "কাঁচা মরিচ - ৩টি (কাটা)",
-   "পাম তেল - ৩ টেবিল চামচ (45 ml)",
-   "পানি - 500 ml (প্রয়োজনমতো)",
+   "পাম তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)",
    "লবণ - ১/২ চা চামচ (স্বাদমতো)",
    "লেবু - ১টি (ঐচ্ছিক)"
   ],
@@ -6969,7 +7217,11 @@
   ],
   "optional": [],
   "description": "Salted fish with vegetables, a hearty Gabonese home dish.",
-  "description_bn": "লবণাক্ত মাছ সবজি দিয়ে, গ্যাবনের ঘরোয়া ভারী খাবার।"
+  "description_bn": "লবণাক্ত মাছ সবজি দিয়ে, গ্যাবনের ঘরোয়া ভারী খাবার।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-gombo-gabon",
@@ -6997,15 +7249,15 @@
    "Lemon - 1 (optional)"
   ],
   "ingredients_bn": [
-   "ঢেঁড়স - 400 g (ধুয়ে গোল করে কাটা)",
-   "ধোঁয়ায় শুকানো মাছ - 400 g (টুকরো করা)",
-   "টমেটো - 300 g (৩টি মাঝারি, কুচি করা)",
-   "পাম তেল - ৩ টেবিল চামচ (45 ml)",
-   "পেঁয়াজ - 150 g (২টি মাঝারি, কুচি করা)",
-   "রসুন - ৪ কোয়া (15 g, কুচি করা)",
+   "ঢেঁড়স - 400 গ্রাম (ধুয়ে গোল করে কাটা)",
+   "ধোঁয়ায় শুকানো মাছ - 400 গ্রাম (টুকরো করা)",
+   "টমেটো - 300 গ্রাম (৩টি মাঝারি, কুচি করা)",
+   "পাম তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "পেঁয়াজ - 150 গ্রাম (২টি মাঝারি, কুচি করা)",
+   "রসুন - ৪ কোয়া (15 গ্রাম, কুচি করা)",
    "কাঁচা মরিচ - ৩টি (কাটা)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 400 ml (প্রয়োজনমতো)",
+   "পানি - 400 মিলি (প্রয়োজনমতো)",
    "লেবু - ১টি (ঐচ্ছিক)"
   ],
   "steps_en": [
@@ -7077,7 +7329,11 @@
   ],
   "optional": [],
   "description": "Okra sauce with smoked fish, a Gabonese version of the regional favourite.",
-  "description_bn": "ঢেঁড়সের ঝোল ধোঁয়াটে মাছ দিয়ে, অঞ্চলের প্রিয় খাবারের গ্যাবন সংস্করণ।"
+  "description_bn": "ঢেঁড়সের ঝোল ধোঁয়াটে মাছ দিয়ে, অঞ্চলের প্রিয় খাবারের গ্যাবন সংস্করণ।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bouillon-capitaine-gabon",
@@ -7106,13 +7362,13 @@
    "Ginger - 1 teaspoon (grated, optional)"
   ],
   "ingredients_bn": [
-   "কিংফিশ - 500 g (পরিষ্কার করা, টুকরো করা)",
-   "টমেটো - 300 g (৩টি মাঝারি, কুচি করা)",
-   "পেঁয়াজ - 150 g (২টি মাঝারি, কাটা)",
-   "রসুন - ৪ কোয়া (15 g, কুচি করা)",
+   "কিংফিশ - 500 গ্রাম (পরিষ্কার করা, টুকরো করা)",
+   "টমেটো - 300 গ্রাম (৩টি মাঝারি, কুচি করা)",
+   "পেঁয়াজ - 150 গ্রাম (২টি মাঝারি, কাটা)",
+   "রসুন - ৪ কোয়া (15 গ্রাম, কুচি করা)",
    "লেবু - ১টি (রস করা)",
    "কাঁচা মরিচ - ৩টি (কাটা)",
-   "ধনেপাতা - 20 g (কুচি করা)",
+   "ধনেপাতা - 20 গ্রাম (কুচি করা)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "পানি - ১ লিটার (প্রয়োজনমতো)",
    "রান্নার তেল - ১ টেবিল চামচ",
@@ -7187,7 +7443,11 @@
   ],
   "optional": [],
   "description": "Captain fish broth, clear and fragrant, a Gabonese river classic.",
-  "description_bn": "ক্যাপ্টেন মাছের ঝোল, পরিষ্কার ও সুগন্ধি — গ্যাবনের নদীর ক্লাসিক।"
+  "description_bn": "ক্যাপ্টেন মাছের ঝোল, পরিষ্কার ও সুগন্ধি — গ্যাবনের নদীর ক্লাসিক।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "baton-manioc-gabon",
@@ -7214,12 +7474,12 @@
    "Banana Leaves - 4 large (or foil, for wrapping)"
   ],
   "ingredients_bn": [
-   "কাসাভা - 600 g (খোসা ছাড়ানো, টুকরো করা)",
+   "কাসাভা - 600 গ্রাম (খোসা ছাড়ানো, টুকরো করা)",
    "পানি - ১ লিটার (সেদ্ধ করার জন্য)",
-   "পাম তেল - ৩ টেবিল চামচ (45 ml)",
-   "টমেটো - 300 g (৩টি মাঝারি, কুচি করা)",
-   "পেঁয়াজ - 150 g (২টি মাঝারি, কুচি করা)",
-   "ধোঁয়ায় শুকানো মাছ - 400 g (টুকরো করা)",
+   "পাম তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "টমেটো - 300 গ্রাম (৩টি মাঝারি, কুচি করা)",
+   "পেঁয়াজ - 150 গ্রাম (২টি মাঝারি, কুচি করা)",
+   "ধোঁয়ায় শুকানো মাছ - 400 গ্রাম (টুকরো করা)",
    "কাঁচা মরিচ - ৩টি (কাটা)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "কলার পাতা - ৪টি বড় (অথবা ফয়েল, মোড়ানোর জন্য)"
@@ -7293,7 +7553,11 @@
   ],
   "optional": [],
   "description": "Fermented cassava paste steamed in leaves into a dense sour stick, eaten with every sauce.",
-  "description_bn": "গাঁজনো কাসাভার মণ্ড পাতায় ভাপে রান্না করে ঘন টক লাঠি, প্রতিটি ঝোলের সঙ্গে খাওয়া হয়।"
+  "description_bn": "গাঁজনো কাসাভার মণ্ড পাতায় ভাপে রান্না করে ঘন টক লাঠি, প্রতিটি ঝোলের সঙ্গে খাওয়া হয়।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poisson-braise-gabon",
@@ -7320,13 +7584,13 @@
    "Ginger - 1 teaspoon (grated, optional)"
   ],
   "ingredients_bn": [
-   "তেলাপিয়া মাছ - 500 g (৪টি গোটা, পরিষ্কার করা)",
-   "পেঁয়াজ - 150 g (২টি মাঝারি, ১টি কাটা, ১টি বাটা)",
-   "টমেটো - 300 g (৩টি মাঝারি, কুচি করা)",
+   "তেলাপিয়া মাছ - 500 গ্রাম (৪টি গোটা, পরিষ্কার করা)",
+   "পেঁয়াজ - 150 গ্রাম (২টি মাঝারি, ১টি কাটা, ১টি বাটা)",
+   "টমেটো - 300 গ্রাম (৩টি মাঝারি, কুচি করা)",
    "কাঁচা মরিচ - ৩টি (মিহি কুচি করা)",
    "লেবু - ১টি (রস করা, পরিবেশনের জন্য টুকরোসহ)",
-   "পাম তেল - ৩ টেবিল চামচ (45 ml)",
-   "রসুন - ৪ কোয়া (15 g, কুচি করা)",
+   "পাম তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "রসুন - ৪ কোয়া (15 গ্রাম, কুচি করা)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
    "আদা - ১ চা চামচ (বাটা, ঐচ্ছিক)"
   ],
@@ -7399,7 +7663,11 @@
   ],
   "optional": [],
   "description": "Whole fish scored and grilled over charcoal with chilli, onion and lemon, a Libreville street staple.",
-  "description_bn": "গোটা মাছ কেটে কয়লায় গ্রিল করা, মরিচ, পেঁয়াজ ও লেবু দিয়ে — লিব্রেভিলের রাস্তার প্রধান খাবার।"
+  "description_bn": "গোটা মাছ কেটে কয়লায় গ্রিল করা, মরিচ, পেঁয়াজ ও লেবু দিয়ে — লিব্রেভিলের রাস্তার প্রধান খাবার।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poisson-nyembwe-gabon",
@@ -7428,16 +7696,16 @@
    "Coriander Leaves - 2 tablespoons (optional)"
   ],
   "ingredients_bn": [
-   "গ্রুপার মাছ - 500 g (পরিষ্কার করা, টুকরো করা)",
-   "পাম ফলের শাঁস - 300 g",
-   "পাম তেল - ৩ টেবিল চামচ (45 ml)",
-   "টমেটো - 300 g (৩টি মাঝারি, কুচি করা)",
-   "পেঁয়াজ - 150 g (২টি মাঝারি, কাটা)",
-   "রসুন - ৪ কোয়া (15 g, কুচি করা)",
+   "গ্রুপার মাছ - 500 গ্রাম (পরিষ্কার করা, টুকরো করা)",
+   "পাম ফলের শাঁস - 300 গ্রাম",
+   "পাম তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "টমেটো - 300 গ্রাম (৩টি মাঝারি, কুচি করা)",
+   "পেঁয়াজ - 150 গ্রাম (২টি মাঝারি, কাটা)",
+   "রসুন - ৪ কোয়া (15 গ্রাম, কুচি করা)",
    "কাঁচা মরিচ - ৩টি (কাটা)",
    "লেবু - ১টি (রস করা)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)",
    "ধনেপাতা - ২ টেবিল চামচ (ঐচ্ছিক)"
   ],
   "steps_en": [
@@ -7510,7 +7778,11 @@
   ],
   "optional": [],
   "description": "Fish cooked in thick orange palm-nut pulp, the sauce that defines Gabonese cooking.",
-  "description_bn": "ঘন কমলা পাম বাদামের মণ্ডে রান্না করা মাছ, গ্যাবনের রান্নার পরিচয় এই সস।"
+  "description_bn": "ঘন কমলা পাম বাদামের মণ্ডে রান্না করা মাছ, গ্যাবনের রান্নার পরিচয় এই সস।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "soukoute-gabon",
@@ -7539,15 +7811,15 @@
    "Lemon - 1 (optional)"
   ],
   "ingredients_bn": [
-   "কাসাভার পাতা - 400 g (ধুয়ে মিহি করে কুচি করা)",
-   "ধোঁয়ায় শুকানো মাছ - 400 g (টুকরো করা)",
-   "চিনা বাদাম - 100 g (ভাজা, পেস্ট করা)",
-   "পাম তেল - ৩ টেবিল চামচ (45 ml)",
-   "টমেটো - 300 g (৩টি মাঝারি, কুচি করা)",
-   "পেঁয়াজ - 150 g (২টি মাঝারি, কুচি করা)",
+   "কাসাভার পাতা - 400 গ্রাম (ধুয়ে মিহি করে কুচি করা)",
+   "ধোঁয়ায় শুকানো মাছ - 400 গ্রাম (টুকরো করা)",
+   "চিনা বাদাম - 100 গ্রাম (ভাজা, পেস্ট করা)",
+   "পাম তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "টমেটো - 300 গ্রাম (৩টি মাঝারি, কুচি করা)",
+   "পেঁয়াজ - 150 গ্রাম (২টি মাঝারি, কুচি করা)",
    "কাঁচা মরিচ - ৩টি (কাটা)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 400 ml (প্রয়োজনমতো)",
+   "পানি - 400 মিলি (প্রয়োজনমতো)",
    "কলার পাতা - ৮টি টুকরো (মোড়ানোর জন্য)",
    "লেবু - ১টি (ঐচ্ছিক)"
   ],
@@ -7620,7 +7892,11 @@
   ],
   "optional": [],
   "description": "Seasoned cassava leaves wrapped in banana leaf parcels, a Kota speciality.",
-  "description_bn": "মসলাদার কাসাভা পাতা কলার পাতায় মোড়া, কোটা জনগোষ্ঠীর বিশেষ খাবার।"
+  "description_bn": "মসলাদার কাসাভা পাতা কলার পাতায় মোড়া, কোটা জনগোষ্ঠীর বিশেষ খাবার।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "feuilles-manioc-gabon",
@@ -7648,16 +7924,16 @@
    "Garlic - 4 cloves (15 g, minced, optional)"
   ],
   "ingredients_bn": [
-   "কাসাভার পাতা - 400 g (ধুয়ে ছেঁচা বা মিহি করে কুচি করা)",
-   "ধোঁয়ায় শুকানো মাছ - 400 g (টুকরো করা)",
-   "পাম তেল - ৩ টেবিল চামচ (45 ml)",
-   "চিনা বাদাম - 100 g (ভাজা, পেস্ট করা)",
-   "টমেটো - 300 g (৩টি মাঝারি, কুচি করা)",
-   "পেঁয়াজ - 150 g (২টি মাঝারি, কুচি করা)",
+   "কাসাভার পাতা - 400 গ্রাম (ধুয়ে ছেঁচা বা মিহি করে কুচি করা)",
+   "ধোঁয়ায় শুকানো মাছ - 400 গ্রাম (টুকরো করা)",
+   "পাম তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "চিনা বাদাম - 100 গ্রাম (ভাজা, পেস্ট করা)",
+   "টমেটো - 300 গ্রাম (৩টি মাঝারি, কুচি করা)",
+   "পেঁয়াজ - 150 গ্রাম (২টি মাঝারি, কুচি করা)",
    "কাঁচা মরিচ - ৩টি (কাটা)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)",
-   "রসুন - ৪ কোয়া (15 g, কুচি করা, ঐচ্ছিক)"
+   "পানি - 500 মিলি (প্রয়োজনমতো)",
+   "রসুন - ৪ কোয়া (15 গ্রাম, কুচি করা, ঐচ্ছিক)"
   ],
   "steps_en": [
    "Wash the cassava leaves in several changes of cold water until the water runs clear. Cassava leaves must be cooked well, never eaten raw, so wash them carefully and plan a long cook.",
@@ -7728,7 +8004,11 @@
   ],
   "optional": [],
   "description": "Pounded cassava leaves with palm oil, smoked fish and groundnut, cooked long.",
-  "description_bn": "ছেঁচা কাসাভা পাতা পাম তেল, ধোঁয়াটে মাছ ও বাদাম দিয়ে দীর্ঘক্ষণ রান্না।"
+  "description_bn": "ছেঁচা কাসাভা পাতা পাম তেল, ধোঁয়াটে মাছ ও বাদাম দিয়ে দীর্ঘক্ষণ রান্না।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nkumu-gabon",
@@ -7757,16 +8037,16 @@
    "Lemon - 1 (optional)"
   ],
   "ingredients_bn": [
-   "এরু পাতা (ওকক) - 400 g (ধুয়ে মিহি করে কুচি করা)",
-   "ধোঁয়ায় শুকানো মাছ - 400 g (টুকরো করা)",
-   "চিনা বাদাম - 100 g (ভাজা, পেস্ট করা)",
-   "পাম তেল - ৩ টেবিল চামচ (45 ml)",
-   "টমেটো - 300 g (৩টি মাঝারি, কুচি করা)",
-   "পেঁয়াজ - 150 g (২টি মাঝারি, কুচি করা)",
+   "এরু পাতা (ওকক) - 400 গ্রাম (ধুয়ে মিহি করে কুচি করা)",
+   "ধোঁয়ায় শুকানো মাছ - 400 গ্রাম (টুকরো করা)",
+   "চিনা বাদাম - 100 গ্রাম (ভাজা, পেস্ট করা)",
+   "পাম তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "টমেটো - 300 গ্রাম (৩টি মাঝারি, কুচি করা)",
+   "পেঁয়াজ - 150 গ্রাম (২টি মাঝারি, কুচি করা)",
    "কাঁচা মরিচ - ৩টি (কাটা)",
-   "রসুন - ৪ কোয়া (15 g, কুচি করা)",
+   "রসুন - ৪ কোয়া (15 গ্রাম, কুচি করা)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 400 ml (প্রয়োজনমতো)",
+   "পানি - 400 মিলি (প্রয়োজনমতো)",
    "লেবু - ১টি (ঐচ্ছিক)"
   ],
   "steps_en": [
@@ -7839,7 +8119,11 @@
   ],
   "optional": [],
   "description": "Gnetum forest leaves shredded and cooked with palm oil, groundnut and smoked fish.",
-  "description_bn": "বনের নেটাম পাতা কুচি করে পাম তেল, বাদাম ও ধোঁয়াটে মাছ দিয়ে রান্না।"
+  "description_bn": "বনের নেটাম পাতা কুচি করে পাম তেল, বাদাম ও ধোঁয়াটে মাছ দিয়ে রান্না।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "odika-gabon",
@@ -7868,16 +8152,16 @@
    "Lemon - 1 (optional)"
   ],
   "ingredients_bn": [
-   "ম্যাকেরেল মাছ - 500 g (পরিষ্কার করা, টুকরো করা)",
-   "বুনো আমের বীজ (ওগবোনো) - 50 g (গুঁড়া করা)",
-   "টমেটো - 300 g (৩টি মাঝারি, কুচি করা)",
-   "পেঁয়াজ - 150 g (২টি মাঝারি, কুচি করা)",
-   "রসুন - ৪ কোয়া (15 g, কুচি করা)",
+   "ম্যাকেরেল মাছ - 500 গ্রাম (পরিষ্কার করা, টুকরো করা)",
+   "বুনো আমের বীজ (ওগবোনো) - 50 গ্রাম (গুঁড়া করা)",
+   "টমেটো - 300 গ্রাম (৩টি মাঝারি, কুচি করা)",
+   "পেঁয়াজ - 150 গ্রাম (২টি মাঝারি, কুচি করা)",
+   "রসুন - ৪ কোয়া (15 গ্রাম, কুচি করা)",
    "কাঁচা মরিচ - ৩টি (কাটা)",
-   "পাম তেল - ৩ টেবিল চামচ (45 ml)",
-   "আদা - ১ টেবিল চামচ (15 g, বাটা)",
+   "পাম তেল - ৩ টেবিল চামচ (45 মিলি)",
+   "আদা - ১ টেবিল চামচ (15 গ্রাম, বাটা)",
    "লবণ - ১ চা চামচ (স্বাদমতো)",
-   "পানি - 500 ml (প্রয়োজনমতো)",
+   "পানি - 500 মিলি (প্রয়োজনমতো)",
    "লেবু - ১টি (ঐচ্ছিক)"
   ],
   "steps_en": [
@@ -7950,7 +8234,11 @@
   ],
   "optional": [],
   "description": "Fish braised in dark odika paste of wild mango kernels, Gabon indigenous chocolate sauce.",
-  "description_bn": "বুনো আমের বীজের গাঢ় ওদিকা পেস্টে মাছ, গ্যাবনের দেশি চকলেট সস।"
+  "description_bn": "বুনো আমের বীজের গাঢ় ওদিকা পেস্টে মাছ, গ্যাবনের দেশি চকলেট সস।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "folong",
@@ -8058,7 +8346,11 @@
    "dhonepata"
   ],
   "description": "Leafy greens cooked with groundnuts, served with rice or cassava.",
-  "description_bn": "চিনাবাদাম দিয়ে রান্না করা শাক, ভাত বা কাসাভার সাথে খাওয়া হয়।"
+  "description_bn": "চিনাবাদাম দিয়ে রান্না করা শাক, ভাত বা কাসাভার সাথে খাওয়া হয়।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dongo-dongo",
@@ -8123,7 +8415,7 @@
    "বাকি সবজি দিয়ে ঢাকনা একটু ফাঁকা রেখে ৩০-৪০ মিনিট অল্প আঁচে রান্না করুন, প্রতি ১০ মিনিটে নাড়ুন৤ চামচ দিয়ে চাপলে ৩৭৫ গ্রাম চিংড়ি পুরোপুরি নরম হওয়া উচিত৤",
    "সস চেখে দেখুন, স্বাদ ভারসাম্যপূর্ণ না হওয়া পর্যন্ত এক চিমটি করে লবণ দিন৤ সস পাতলা হলে ঢাকনা খুলে আরও ৫ মিনিট রান্না করুন; ঘন হলে একটু গরম পানি মেশান৤",
    "আঁচ বন্ধ করে ঢাকনা দিয়ে ৫ মিনিট রেখে দিন৤ এই অল্প বিশ্রামে স্বাদ মিশে যায় ও সস একটু ঘন হয়৤",
-   "গরম Dongo-Dongo (Okra Stew) বাটিতে তুলে ভাপা ভাত সহ সঙ্গে সঙ্গে পরিবেশন করুন৤ রুটি বা ভাত দিয়ে সস তুলে খান — এটাই সবচেয়ে মজার অংশ৤"
+   "গরম Dongo-Dongo (ঢেঁড়স Stew) বাটিতে তুলে ভাপা ভাত সহ সঙ্গে সঙ্গে পরিবেশন করুন৤ রুটি বা ভাত দিয়ে সস তুলে খান — এটাই সবচেয়ে মজার অংশ৤"
   ],
   "photos": [],
   "video_url": "",
@@ -8168,7 +8460,11 @@
    "capsicum"
   ],
   "description": "Gabon's okra stew with prawns in palm oil — slippery, savoury and loved.",
-  "description_bn": "গ্যাবনের ঢেঁড়সের স্টু চিংড়ি দিয়ে তালের তেলে — পিচ্ছিল, মজাদার ও প্রিয়।"
+  "description_bn": "গ্যাবনের ঢেঁড়সের স্টু চিংড়ি দিয়ে তালের তেলে — পিচ্ছিল, মজাদার ও প্রিয়।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "poulet-nyembwe",
@@ -8278,7 +8574,11 @@
    "scotch-bonnet"
   ],
   "description": "Gabon's national dish — chicken in nyembwe, the rich palm-nut sauce.",
-  "description_bn": "গ্যাবনের জাতীয় খাবার — নিয়েম্বে সসে মুরগি, সমৃদ্ধ তালের বাদামের সস।"
+  "description_bn": "গ্যাবনের জাতীয় খাবার — নিয়েম্বে সসে মুরগি, সমৃদ্ধ তালের বাদামের সস।",
+  "cuisines": [
+   "Gabon"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sauce-arachide-poulet-gabon",
@@ -8316,17 +8616,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Peanuts (China Badam), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Chicken, Peanuts (China Badam) and Tomato and stir to mix everything together.",
+   "Add Chicken, Peanuts and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, চিনা বাদাম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, চিনা বাদাম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -8338,7 +8638,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 726.4,
    "protein": 73.3,
@@ -8381,7 +8681,10 @@
   "description": "Sauce d’Arachide au Poulet — Gabonese chicken in a groundnut sauce.",
   "description_bn": "সস দারাশিদ ও পুলে — বাদামের ঝোলে রান্না গ্যাবনের মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "feuilles-de-manioc-au-canard-gabon",
@@ -8441,7 +8744,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 533.3,
    "protein": 46.2,
@@ -8484,7 +8787,10 @@
   "description": "Feuilles de Manioc au Canard — Gabonese cassava leaves cooked with duck.",
   "description_bn": "ফইয় দে মানিওক ও কানার — হাঁসের মাংস দিয়ে রান্না গ্যাবনের কাসাভা পাতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "dongo-dongo-aux-crevettes-gabon",
@@ -8544,7 +8850,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 424.3,
    "protein": 42.5,
@@ -8572,7 +8878,7 @@
   "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
-   "dherosh",
+   "okra",
    "chingri",
    "tomato",
    "piyaj",
@@ -8587,7 +8893,10 @@
   "description": "Dongo-Dongo aux Crevettes — Gabonese okra stew with prawns and palm oil.",
   "description_bn": "দোঙ্গো-দোঙ্গো ও ক্রেভেত — চিংড়ি ও পাম তেল দিয়ে রান্না গ্যাবনের ঢেঁড়সের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "canard-braise-gabon",
@@ -8647,7 +8956,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 575.2,
    "protein": 41.3,
@@ -8690,7 +8999,10 @@
   "description": "Canard Braisé — Gabonese braised duck with onion, lime and thyme.",
   "description_bn": "কানার ব্রেজে — পেঁয়াজ, লেবু ও থাইম দিয়ে রান্না গ্যাবনের হাঁসের মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "capitaine-au-nyembwe-gabon",
@@ -8750,7 +9062,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 756.7,
    "protein": 34.8,
@@ -8793,7 +9105,10 @@
   "description": "Capitaine au Nyembwe — Gabonese Nile perch in a palm-nut sauce.",
   "description_bn": "কাপিতেন ও নিয়েম্বোয়ে — পাম বাদামের ঝোলে রান্না গ্যাবনের নাইল পার্চ মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "riz-au-canard-gabon",
@@ -8853,7 +9168,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1226.3,
    "protein": 54.4,
@@ -8896,7 +9211,10 @@
   "description": "Riz au Canard — Gabonese rice cooked with duck in a tomato sauce.",
   "description_bn": "রি ও কানার — টমেটোর ঝোলে হাঁসের মাংস দিয়ে রান্না গ্যাবনের ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "bouillon-poulet-gabon",
@@ -8934,17 +9252,17 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Murgir Stock (Chicken Stock), Potato, Carrot and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Potato, Carrot and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Chicken, Murgir Stock (Chicken Stock), Potato and Carrot and stir to mix everything together.",
+   "Add Chicken, Chicken Stock, Potato and Carrot and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum and Lime near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, মুরগির স্টক, আলু, গাজর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, আলু, গাজর ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, মুরগির স্টক, আলু ও গাজর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -8956,7 +9274,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 600.7,
    "protein": 70.8,
@@ -8999,7 +9317,10 @@
   "description": "Bouillon de Poulet — Gabonese chicken broth with potato, carrot and herbs.",
   "description_bn": "বুইয়োঁ দে পুলে — আলু, গাজর ও ভেষজ দিয়ে রান্না গ্যাবনের মুরগির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "soupe-legumes-gabon",
@@ -9037,17 +9358,17 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Tomato, Carrot, Cabbage, Onion and Sobji Stock (Vegetable Stock) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato, Carrot, Cabbage and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and stir until fragrant.",
-   "Add Tomato, Carrot, Cabbage and Sobji Stock (Vegetable Stock) and stir to mix everything together.",
+   "Add Tomato, Carrot, Cabbage and Vegetable Stock and stir to mix everything together.",
    "Cover and simmer gently until everything is tender and the flavours have come together.",
    "Stir in Capsicum and Black Pepper near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "টমেটো, গাজর, বাঁধাকপি, পেঁয়াজ ও সবজির স্টক ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো, গাজর, বাঁধাকপি ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "টমেটো, গাজর, বাঁধাকপি ও সবজির স্টক দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9059,7 +9380,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 193.7,
    "protein": 7.5,
@@ -9102,7 +9423,10 @@
   "description": "Soupe de Légumes — Gabonese vegetable soup with tomato, carrot and cabbage.",
   "description_bn": "সুপ দে লেগুম — টমেটো, গাজর ও বাঁধাকপি দিয়ে রান্না গ্যাবনের সবজির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "salade-crevettes-gabon",
@@ -9160,7 +9484,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 667.6,
    "protein": 43.0,
@@ -9203,7 +9527,10 @@
   "description": "Salade de Crevettes — Gabonese prawn salad with tomato, cucumber and lemon.",
   "description_bn": "সালাদ দে ক্রেভেত — টমেটো, শসা ও লেবু দিয়ে তৈরি গ্যাবনের চিংড়ির সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "jus-papaye-gabon",
@@ -9235,17 +9562,17 @@
    "আম"
   ],
   "steps_en": [
-   "Wash and prepare Papaya, Chini Chikon (Fine Sugar), Water and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Papaya and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Mint and stir until fragrant.",
-   "Add Papaya, Chini Chikon (Fine Sugar), Water and Lemon and stir to mix everything together.",
+   "Add Papaya, Fine Sugar, Water and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Mango near the end so it stays fresh.",
    "Sprinkle over Mint and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "পেঁপে, চিকন চিনি, পানি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পেঁপে ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পুদিনা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "পেঁপে, চিকন চিনি, পানি ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9257,7 +9584,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 234.1,
    "protein": 2.9,
@@ -9297,7 +9624,10 @@
   "description": "Jus de Papaye — fresh Gabonese papaya juice with lemon and mint.",
   "description_bn": "জুস দে পাপাই — লেবু ও পুদিনা দিয়ে তৈরি তাজা গ্যাবনের পেঁপের জুস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "feuilles-de-manioc-aux-crevettes-gabon",
@@ -9333,10 +9663,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Cassava Leaves, Shrimp (Prawns), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cassava Leaves, Shrimp, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Cassava Leaves, Shrimp (Prawns) and Tomato and stir to mix everything together.",
+   "Add Cassava Leaves, Shrimp and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -9355,7 +9685,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 376.3,
    "protein": 39.2,
@@ -9397,7 +9727,10 @@
   "description": "Cassava leaves cooked with shrimp, tomato and palm oil.",
   "description_bn": "চিংড়ি, টমেটো ও পাম তেলে রান্না করা কাসাভা পাতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "feuilles-de-manioc-au-crabe-gabon",
@@ -9455,7 +9788,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 422.8,
    "protein": 45.3,
@@ -9497,7 +9830,10 @@
   "description": "Cassava leaves cooked with crab, tomato and palm oil.",
   "description_bn": "কাঁকড়া, টমেটো ও পাম তেলে রান্না করা কাসাভা পাতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "dongo-dongo-au-crabe-gabon",
@@ -9555,7 +9891,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 431.0,
    "protein": 41.5,
@@ -9597,7 +9933,10 @@
   "description": "Okra stew with crab, tomato and palm oil.",
   "description_bn": "কাঁকড়া, টমেটো ও পাম তেলে ঢেঁড়সের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "sauce-arachide-canard-gabon",
@@ -9633,17 +9972,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Peanuts (China Badam), Duck, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Duck, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Peanuts (China Badam), Duck and Tomato and stir to mix everything together.",
+   "Add Peanuts, Duck and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিনা বাদাম, হাঁসের মাংস, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "হাঁসের মাংস, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "চিনা বাদাম, হাঁসের মাংস ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9655,7 +9994,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 651.9,
    "protein": 47.4,
@@ -9697,7 +10036,10 @@
   "description": "Duck in a rich groundnut sauce with tomato.",
   "description_bn": "টমেটোর সঙ্গে ঘন বাদামের সসে হাঁসের মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "sauce-arachide-crabe-gabon",
@@ -9733,17 +10075,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Peanuts (China Badam), Crab, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Crab, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Peanuts (China Badam), Crab and Tomato and stir to mix everything together.",
+   "Add Peanuts, Crab and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিনা বাদাম, কাঁকড়া, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাঁকড়া, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "চিনা বাদাম, কাঁকড়া ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -9755,7 +10097,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 555.9,
    "protein": 47.0,
@@ -9797,7 +10139,10 @@
   "description": "Crab in a rich groundnut sauce with tomato.",
   "description_bn": "টমেটোর সঙ্গে ঘন বাদামের সসে কাঁকড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "riz-au-crabe-gabon",
@@ -9857,7 +10202,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1028.2,
    "protein": 55.2,
@@ -9900,7 +10245,10 @@
   "description": "Rice cooked with crab, tomato and peppers.",
   "description_bn": "কাঁকড়া, টমেটো ও মরিচের সঙ্গে রান্না করা ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "brochettes-crabe-gabon",
@@ -9960,7 +10308,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 302.7,
    "protein": 41.4,
@@ -10003,7 +10351,10 @@
   "description": "Grilled crab skewers with onion, pepper and tomato.",
   "description_bn": "পেঁয়াজ, মরিচ ও টমেটোর সঙ্গে গ্রিল করা কাঁকড়ার শিক কাবাব।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "brochettes-crevettes-gabon",
@@ -10041,10 +10392,10 @@
    "কাঁচা মরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Onion, Capsicum and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Onion, Capsicum and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Shrimp (Prawns), Capsicum and Tomato and stir to mix everything together.",
+   "Add Shrimp, Capsicum and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon, Coriander Leaves and Green Chilli near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -10063,7 +10414,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 256.2,
    "protein": 35.3,
@@ -10106,7 +10457,10 @@
   "description": "Grilled shrimp skewers with onion, pepper and tomato.",
   "description_bn": "পেঁয়াজ, মরিচ ও টমেটোর সঙ্গে গ্রিল করা চিংড়ির শিক কাবাব।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "soupe-poisson-nyembwe-gabon",
@@ -10164,7 +10518,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 710.2,
    "protein": 59.0,
@@ -10206,7 +10560,10 @@
   "description": "Fish soup with palm butter, tomato and okra.",
   "description_bn": "পাম মাখন, টমেটো ও ঢেঁড়সের সঙ্গে মাছের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "crabe-au-nyembwe-gabon",
@@ -10264,7 +10621,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 626.2,
    "protein": 43.2,
@@ -10306,7 +10663,10 @@
   "description": "Crab simmered in palm butter sauce with tomato and okra.",
   "description_bn": "টমেটো ও ঢেঁড়সের সঙ্গে পাম মাখনের সসে রান্না করা কাঁকড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "feuilles-de-manioc-au-thon-gabon",
@@ -10362,7 +10722,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 560.5,
    "protein": 56.6,
@@ -10403,7 +10763,10 @@
   "description": "Cassava leaves cooked with tuna in palm oil.",
   "description_bn": "তালের তেলে টুনা মাছ দিয়ে রান্না করা কাসাভা পাতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "dongo-dongo-au-thon-gabon",
@@ -10459,7 +10822,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 556.5,
    "protein": 52.5,
@@ -10500,7 +10863,10 @@
   "description": "Okra stewed with tuna, tomato and onion.",
   "description_bn": "টমেটো ও পেঁয়াজ দিয়ে টুনা মাছের সঙ্গে রান্না করা ঢেঁড়স।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "sauce-arachide-thon-gabon",
@@ -10534,17 +10900,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Peanuts (China Badam), Tuna, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tuna, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Peanuts (China Badam), Tuna, Tomato and Capsicum and stir to mix everything together.",
+   "Add Peanuts, Tuna, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "চিনা বাদাম, টুনা মাছ, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টুনা মাছ, পেঁয়াজ, টমেটো ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "চিনা বাদাম, টুনা মাছ, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -10556,7 +10922,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 563.3,
    "protein": 58.5,
@@ -10597,7 +10963,10 @@
   "description": "Tuna in groundnut sauce with tomato and peppers.",
   "description_bn": "টমেটো ও মরিচ দিয়ে বাদামের সসে টুনা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "riz-au-thon-gabon",
@@ -10631,10 +11000,10 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Tuna, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Tuna, Onion, Tomato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Basmati Rice (General), Tuna, Tomato and Capsicum and stir to mix everything together.",
+   "Add Basmati Rice, Tuna, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Coriander Leaves near the end so it stays fresh.",
    "Give it one last gentle stir.",
@@ -10653,7 +11022,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1113.2,
    "protein": 64.8,
@@ -10694,7 +11063,10 @@
   "description": "Rice with tuna, tomato and peppers.",
   "description_bn": "টমেটো ও মরিচ দিয়ে টুনা মাছের ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "brochettes-thon-gabon",
@@ -10750,7 +11122,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 572.3,
    "protein": 50.7,
@@ -10791,7 +11163,10 @@
   "description": "Grilled tuna skewers with onion and peppers.",
   "description_bn": "পেঁয়াজ ও মরিচ দিয়ে ভাজা টুনা মাছের শিক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "thon-au-nyembwe-gabon",
@@ -10847,7 +11222,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 525.8,
    "protein": 50.8,
@@ -10888,7 +11263,10 @@
   "description": "Tuna in nyembwe palm nut sauce.",
   "description_bn": "নিয়েমবুয়ে তালের সসে টুনা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "soupe-de-thon-gabon",
@@ -10944,7 +11322,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 576.2,
    "protein": 52.8,
@@ -10985,7 +11363,10 @@
   "description": "Tuna soup with tomato, onion and peppers.",
   "description_bn": "টমেটো, পেঁয়াজ ও মরিচ দিয়ে টুনা মাছের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "salade-thon-gabon",
@@ -11039,7 +11420,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 569.6,
    "protein": 50.7,
@@ -11080,7 +11461,10 @@
   "description": "Fresh tuna salad with tomato, onion and lemon.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে তাজা টুনা মাছের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "thon-braise-gabon",
@@ -11136,7 +11520,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 572.3,
    "protein": 50.7,
@@ -11177,7 +11561,10 @@
   "description": "Grilled tuna with onion, peppers and lemon.",
   "description_bn": "পেঁয়াজ, মরিচ ও লেবু দিয়ে ভাজা টুনা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "liboke-thon-gabon",
@@ -11233,7 +11620,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 560.5,
    "protein": 56.6,
@@ -11274,7 +11661,10 @@
   "description": "Tuna steamed in cassava leaves with palm oil.",
   "description_bn": "তালের তেলে কাসাভা পাতায় ভাপে রান্না করা টুনা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "eru-stew-gabon",
@@ -11312,17 +11702,17 @@
    "ঢেঁড়স"
   ],
   "steps_en": [
-   "Wash and prepare Eru Leaves (Okok), Dried Fish, Crayfish, Onion and Bouillon (Cube / Powder) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eru Leaves, Dried Fish, Crayfish and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Eru Leaves (Okok), Dried Fish, Crayfish and Bouillon (Cube / Powder) and stir to mix everything together.",
+   "Add Eru Leaves, Dried Fish, Crayfish and Bouillon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and the stew has thickened a little.",
    "Stir in Tomato and Okra near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "এরু পাতা (ওকক), শুকনো মাছ, ক্রেফিশ, পেঁয়াজ ও বুইঁয়ো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "এরু পাতা (ওকক), শুকনো মাছ, ক্রেফিশ ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "এরু পাতা (ওকক), শুকনো মাছ, ক্রেফিশ ও বুইঁয়ো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -11334,7 +11724,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 531.6,
    "protein": 62.9,
@@ -11377,7 +11767,10 @@
   "description": "Thick eru leaf stew with palm oil, dried fish and crayfish.",
   "description_bn": "এরু পাতা, পাম তেল ও শুকনো মাছ দিয়ে তৈরি ঘন স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "gabonese-fufu",
@@ -11411,16 +11804,16 @@
    "ঢেঁড়স"
   ],
   "steps_en": [
-   "Wash and prepare Cassava, Plantain, Cassava Flour and Water — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cassava and Plantain — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Cassava, Plantain, Cassava Flour and Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Peanuts (China Badam) and Okra near the end so they stay fresh.",
+   "Stir in Peanuts and Okra near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কাসাভা, প্লান্টেন, কাসাভার আটা ও পানি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কাসাভা ও প্লান্টেন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "কাসাভা, প্লান্টেন, কাসাভার আটা ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -11431,7 +11824,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1098.7,
    "protein": 15.1,
@@ -11472,7 +11865,10 @@
   "description": "Soft fufu made from cassava, plantain and cassava flour.",
   "description_bn": "কাসাভা, কলা ও কাসাভা আটা দিয়ে তৈরি নরম ফুফু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "atanga-cassava-gabon",
@@ -11528,7 +11924,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 632.1,
    "protein": 6.8,
@@ -11569,7 +11965,10 @@
   "description": "Boiled African plum served with cassava and palm oil.",
   "description_bn": "আফ্রিকান প্লাম ও সেদ্ধ কাসাভা দিয়ে তৈরি ঐতিহ্যবাহী খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "gabonese-tamarind-juice",
@@ -11603,16 +12002,16 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Wash and prepare Tamarind Paste, Sugar, Water and Lemon.",
-   "Put Tamarind Paste, Sugar, Water and Lemon in a blender or jug and blend until smooth.",
+   "Wash and prepare Lemon.",
+   "Put Tamarind Paste, Sugar, Water, Dried Ginger Powder and Lemon in a blender or jug and blend until smooth.",
    "Stir in Dried Ginger Powder.",
    "Add Mint and Vanilla Bean and mix once more.",
    "Stir in Tamarind Paste and Lemon just before serving.",
    "Serve chilled."
   ],
   "steps_bn": [
-   "তেঁতুলের পেস্ট, চিনি, পানি ও লেবু ধুয়ে প্রস্তুত করুন।",
-   "ব্লেন্ডার বা জগে তেঁতুলের পেস্ট, চিনি, পানি ও লেবু দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
+   "লেবু ধুয়ে প্রস্তুত করুন।",
+   "ব্লেন্ডার বা জগে তেঁতুলের পেস্ট, চিনি, পানি, শুকনো আদা গুঁড়া ও লেবু দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
    "শুকনো আদা গুঁড়া মিশিয়ে নিন।",
    "পুদিনা ও ভ্যানিলা বিন যোগ করে আরও একবার মিশিয়ে নিন।",
    "পরিবেশনের ঠিক আগে তেঁতুলের পেস্ট ও লেবু মিশিয়ে নিন।",
@@ -11621,7 +12020,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 117.3,
    "protein": 1.6,
@@ -11662,7 +12061,10 @@
   "description": "Chilled tamarind drink with sugar, ginger and lemon.",
   "description_bn": "তেঁতুল, চিনি, আদা ও লেবু দিয়ে তৈরি ঠান্ডা পানীয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "gabonese-baobab-juice",
@@ -11696,15 +12098,15 @@
    "শুকনো আদা গুঁড়া"
   ],
   "steps_en": [
-   "Wash and prepare Baobab Fruit, Sugar, Water and Vanilla Bean.",
-   "Put Baobab Fruit, Sugar, Water, Vanilla Bean and Milk in a blender or jug and blend until smooth.",
+   "Wash and prepare Baobab Fruit.",
+   "Put Baobab Fruit, Sugar, Water, Milk and Vanilla Bean in a blender or jug and blend until smooth.",
    "Add Lemon and Dried Ginger Powder and mix once more.",
    "Stir well.",
    "Serve chilled."
   ],
   "steps_bn": [
-   "বাওবাব ফল, চিনি, পানি ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন।",
-   "ব্লেন্ডার বা জগে বাওবাব ফল, চিনি, পানি, ভ্যানিলা বিন ও দুধ দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
+   "বাওবাব ফল ধুয়ে প্রস্তুত করুন।",
+   "ব্লেন্ডার বা জগে বাওবাব ফল, চিনি, পানি, দুধ ও ভ্যানিলা বিন দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
    "লেবু ও শুকনো আদা গুঁড়া যোগ করে আরও একবার মিশিয়ে নিন।",
    "ভালো করে নেড়ে নিন।",
    "ঠান্ডা করে পরিবেশন করুন।"
@@ -11712,7 +12114,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 260.3,
    "protein": 5.8,
@@ -11753,7 +12155,10 @@
   "description": "Chilled baobab fruit drink with milk, sugar and vanilla bean.",
   "description_bn": "বাওবাব ফল, দুধ, চিনি ও ভ্যানিলা দিয়ে তৈরি ঠান্ডা পানীয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "gabonese-corn-fritters",
@@ -11789,7 +12194,7 @@
    "গোলমরিচ"
   ],
   "steps_en": [
-   "Wash and prepare Corn, Corn Flour, Egg and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Corn, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a pan over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
    "Add Corn, Corn Flour and Egg in a single layer and fry until golden on one side.",
@@ -11799,7 +12204,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ভুট্টা, কর্ন ফ্লাওয়ার, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভুট্টা, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "কড়াইয়ে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভুট্টা, কর্ন ফ্লাওয়ার ও ডিম এক স্তরে দিয়ে একদিক সোনালি হওয়া পর্যন্ত ভাজুন।",
@@ -11811,7 +12216,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 845.2,
    "protein": 26.8,
@@ -11853,7 +12258,10 @@
   "description": "Crisp corn fritters with flour, egg, onion and chilli.",
   "description_bn": "ভুট্টা, ময়দা, ডিম ও মরিচ দিয়ে তৈরি মুচমুচে বড়া।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "cassava-groundnut-sauce-gabon",
@@ -11889,8 +12297,8 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Cassava, Peanuts (China Badam), Tomato and Onion.",
-   "Put Cassava, Peanuts (China Badam), Tomato and Palm Oil in a bowl and mix well.",
+   "Wash and prepare Cassava, Tomato and Onion.",
+   "Put Cassava, Peanuts, Tomato and Palm Oil in a bowl and mix well.",
    "Stir in Green Chilli and mix well.",
    "Leave it to sit for a few minutes so the flavours come together.",
    "Stir in Garlic and Coriander Leaves near the end so they stay fresh.",
@@ -11898,7 +12306,7 @@
    "Serve with the main dish."
   ],
   "steps_bn": [
-   "কাসাভা, চিনা বাদাম, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন।",
+   "কাসাভা, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন।",
    "বাটিতে কাসাভা, চিনা বাদাম, টমেটো ও পাম তেল ভালো করে মিশিয়ে নিন।",
    "কাঁচা মরিচ মিশিয়ে ভালো করে নাড়ুন।",
    "কিছুক্ষণ রেখে দিন, যাতে স্বাদগুলো মিশে যায়।",
@@ -11909,7 +12317,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 621.9,
    "protein": 12.9,
@@ -11951,7 +12359,10 @@
   "description": "Cassava simmered in groundnut sauce with tomato and chilli.",
   "description_bn": "কাসাভা, চিনাবাদাম, টমেটো ও মরিচ দিয়ে তৈরি সসের খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "fish-odika-sauce-gabon",
@@ -11989,17 +12400,17 @@
    "ঢেঁড়স"
   ],
   "steps_en": [
-   "Wash and prepare Tilapia Fish, Wild Mango Kernels (Ogbono), Tomato and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tilapia Fish, Tomato and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Tilapia Fish, Wild Mango Kernels (Ogbono) and Tomato and stir to mix everything together.",
+   "Add Tilapia Fish, Wild Mango Kernels and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Okra near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "তেলাপিয়া মাছ, বুনো আমের বীজ (ওগবোনো), টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "তেলাপিয়া মাছ, টমেটো ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "তেলাপিয়া মাছ, বুনো আমের বীজ (ওগবোনো) ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12011,7 +12422,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 844.5,
    "protein": 64.4,
@@ -12054,7 +12465,10 @@
   "description": "Tilapia in wild mango kernel sauce with palm oil and tomato.",
   "description_bn": "বুনো আমের বীজ, পাম তেল ও টমেটো দিয়ে তৈরি সসে রান্না করা মাছ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "gabonese-pineapple-cake",
@@ -12092,9 +12506,9 @@
    "লেবু"
   ],
   "steps_en": [
-   "Measure out Pineapple, Moida (Refined Flour), Egg, Sugar, Baking Powder and Vanilla Bean so everything is ready before you start.",
+   "Measure out Pineapple, Refined Flour, Egg, Sugar, Baking Powder and Vanilla Bean so everything is ready before you start.",
    "Melt Butter and mix into the bowl.",
-   "Mix Pineapple, Moida (Refined Flour), Egg, Sugar, Baking Powder and Vanilla Bean together in a large bowl until well combined.",
+   "Mix Pineapple, Refined Flour, Egg, Sugar, Baking Powder and Vanilla Bean together in a large bowl until well combined.",
    "Fold in Coconut Flakes and Lemon.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -12112,7 +12526,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1406.8,
    "protein": 38.1,
@@ -12155,7 +12569,10 @@
   "description": "Soft pineapple cake with flour, egg, butter and vanilla bean.",
   "description_bn": "আনারস, ময়দা, ডিম ও মাখন দিয়ে তৈরি নরম কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "yam-palm-nut-sauce-gabon",
@@ -12211,7 +12628,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1004.5,
    "protein": 30.4,
@@ -12253,7 +12670,10 @@
   "description": "Yam in palm nut pulp sauce with tomato, onion and chilli.",
   "description_bn": "ইয়াম, পাম বাদামের পাল্প, টমেটো ও মরিচ দিয়ে তৈরি সসের খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "nyembwe-au-mouton-gabon",
@@ -12289,10 +12709,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Mutton (Adult Sheep), Palm Nut Pulp, Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mutton, Palm Nut Pulp, Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Mutton (Adult Sheep), Palm Nut Pulp and Tomato and stir to mix everything together.",
+   "Add Mutton, Palm Nut Pulp and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Bay Leaf and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12311,7 +12731,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 983.5,
    "protein": 32.1,
@@ -12353,7 +12773,10 @@
   "description": "Mutton simmered in palm nut nyembwe sauce with tomato and chilli.",
   "description_bn": "টমেটো ও মরিচ দিয়ে পাম বাদামের নিয়েম্বওয়ে সসে রান্না ভেড়ার মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "sauce-arachide-mouton-gabon",
@@ -12389,17 +12812,17 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Mutton (Adult Sheep), Peanuts (China Badam), Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mutton, Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Mutton (Adult Sheep), Peanuts (China Badam) and Tomato and stir to mix everything together.",
+   "Add Mutton, Peanuts and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Bay Leaf and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বয়স্ক ভেড়ার মাংস, চিনা বাদাম, টমেটো ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বয়স্ক ভেড়ার মাংস, টমেটো ও স্প্যানিশ হলুদ পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "স্প্যানিশ হলুদ পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বয়স্ক ভেড়ার মাংস, চিনা বাদাম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12411,7 +12834,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 643.6,
    "protein": 36.8,
@@ -12453,7 +12876,10 @@
   "description": "Mutton in rich groundnut sauce with tomato and chilli.",
   "description_bn": "টমেটো ও মরিচ দিয়ে সমৃদ্ধ বাদামের সসে রান্না ভেড়ার মাংস।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "feuilles-de-manioc-au-mouton-gabon",
@@ -12489,10 +12915,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Cassava Leaves, Mutton (Adult Sheep), Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cassava Leaves, Mutton, Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Cassava Leaves, Mutton (Adult Sheep) and Tomato and stir to mix everything together.",
+   "Add Cassava Leaves, Mutton and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12511,7 +12937,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 627.5,
    "protein": 34.7,
@@ -12553,7 +12979,10 @@
   "description": "Cassava leaves pounded with mutton in palm oil.",
   "description_bn": "পাম তেলে ভেড়ার মাংসের সঙ্গে বাটা কাসাভা পাতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "dongo-dongo-au-mouton-gabon",
@@ -12589,10 +13018,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Okra, Mutton (Adult Sheep), Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Okra, Mutton, Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Okra, Mutton (Adult Sheep) and Tomato and stir to mix everything together.",
+   "Add Okra, Mutton and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12611,7 +13040,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 623.5,
    "protein": 30.6,
@@ -12653,7 +13082,10 @@
   "description": "Okra stew with mutton, tomato and palm oil.",
   "description_bn": "ভেড়ার মাংস, টমেটো ও পাম তেল দিয়ে তৈরি ঢেঁড়সের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "riz-au-mouton-gabon",
@@ -12689,10 +13121,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Long-Grain White Rice, Mutton (Adult Sheep), Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Long-Grain White Rice, Mutton, Tomato, Spanish Yellow Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often.",
-   "Add Long-Grain White Rice, Mutton (Adult Sheep), Tomato and Capsicum and stir to mix everything together.",
+   "Add Long-Grain White Rice, Mutton, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12711,7 +13143,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1217.9,
    "protein": 44.2,
@@ -12753,7 +13185,10 @@
   "description": "Rice cooked with mutton, tomato and sweet pepper.",
   "description_bn": "ভেড়ার মাংস, টমেটো ও মিষ্টি মরিচ দিয়ে রান্না ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "brochettes-mouton-gabon",
@@ -12789,10 +13224,10 @@
    "তেজপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Mutton (Adult Sheep), Spanish Yellow Onion, Capsicum and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mutton, Spanish Yellow Onion, Capsicum and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
-   "Add Mutton (Adult Sheep), Capsicum and Tomato and stir to mix everything together.",
+   "Add Mutton, Capsicum and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lime and Bay Leaf near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12811,7 +13246,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 503.5,
    "protein": 30.4,
@@ -12853,7 +13288,10 @@
   "description": "Grilled mutton skewers with onion, pepper and tomato.",
   "description_bn": "পেঁয়াজ, মরিচ ও টমেটো দিয়ে গ্রিল করা ভেড়ার মাংসের শিক কাবাব।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "liboke-crevettes-gabon",
@@ -12889,10 +13327,10 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Shrimp (Prawns), Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Shrimp, Tomato and Spanish Yellow Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Spanish Yellow Onion and Garlic and cook until soft and fragrant, stirring often, then add Bay Leaf and stir until fragrant.",
-   "Add Shrimp (Prawns) and Tomato and stir to mix everything together.",
+   "Add Shrimp and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Green Chilli and Lime near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -12911,7 +13349,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 367.6,
    "protein": 33.7,
@@ -12953,7 +13391,10 @@
   "description": "Shrimp steamed in leaves with tomato and palm oil.",
   "description_bn": "টমেটো ও পাম তেলে পাতায় ভাপানো চিংড়ি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "soupe-de-boeuf-gabon",
@@ -13011,7 +13452,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 640.5,
    "protein": 57.5,
@@ -13053,7 +13494,10 @@
   "description": "Beef soup with tomato, okra and onion.",
   "description_bn": "টমেটো, ঢেঁড়স ও পেঁয়াজ দিয়ে তৈরি গরুর মাংসের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "salade-crabe-gabon",
@@ -13107,7 +13551,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 671.4,
    "protein": 42.1,
@@ -13149,7 +13593,10 @@
   "description": "Fresh crab salad with avocado, tomato and lime.",
   "description_bn": "অ্যাভোকাডো, টমেটো ও লেবু দিয়ে তৈরি তাজা কাঁকড়ার সালাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "gateau-coco-gabon",
@@ -13185,23 +13632,27 @@
    "কাগজি লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Coconut, Moida (Refined Flour), Sugar, Egg and Baking Powder.",
-   "Put Coconut, Moida (Refined Flour), Sugar, Egg, Baking Powder and Butter in a blender or jug and blend until smooth.",
-   "Add Vanilla Bean and Lime and mix once more.",
-   "Stir well.",
-   "Serve chilled."
+   "Wash and prepare Coconut and Egg — cut them into even pieces so they cook at the same speed.",
+   "Heat Butter in a large pot over medium heat.",
+   "Add Coconut, Refined Flour, Sugar, Egg and Baking Powder and stir to mix everything together.",
+   "Cover and cook on low heat until everything is tender and cooked through.",
+   "Stir in Vanilla Bean and Lime near the end so they stay fresh.",
+   "Give it one last gentle stir.",
+   "Serve hot."
   ],
   "steps_bn": [
-   "নারকেল, ময়দা, চিনি, ডিম ও বেকিং পাউডার ধুয়ে প্রস্তুত করুন।",
-   "ব্লেন্ডার বা জগে নারকেল, ময়দা, চিনি, ডিম, বেকিং পাউডার ও মাখন দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
-   "ভ্যানিলা বিন ও কাগজি লেবু যোগ করে আরও একবার মিশিয়ে নিন।",
-   "ভালো করে নেড়ে নিন।",
-   "ঠান্ডা করে পরিবেশন করুন।"
+   "নারকেল ও ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
+   "নারকেল, ময়দা, চিনি, ডিম ও বেকিং পাউডার দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
+   "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
+   "শেষের দিকে ভ্যানিলা বিন ও কাগজি লেবু মিশিয়ে নিন, যাতে তাজা থাকে।",
+   "শেষে হালকা করে একবার নেড়ে নিন।",
+   "গরম গরম পরিবেশন করুন।"
   ],
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1415.3,
    "protein": 37.4,
@@ -13243,7 +13694,10 @@
   "description": "Moist coconut cake with a buttery crumb.",
   "description_bn": "মাখনের খাস্তা স্তরে তৈরি আর্দ্র নারকেলের কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "capitaine-grille-citron-gabon",
@@ -13299,7 +13753,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 384.7,
    "protein": 30.1,
@@ -13341,7 +13795,10 @@
   "description": "Capitaine fish grilled with lemon, garlic and thyme, a prized river fish of Gabon cooked over fire.",
   "description_bn": "লেবু, রসুন ও থাইম দিয়ে গ্রিল করা কাপিতেন মাছ, গ্যাবনের একটি মূল্যবান নদীর মাছ যা আগুনে রান্না করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "sardines-braisees-gabon",
@@ -13397,7 +13854,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 536.5,
    "protein": 40.1,
@@ -13438,7 +13895,10 @@
   "description": "Fresh sardines braised in a spicy tomato and onion sauce with palm oil, a coastal Gabonese dish.",
   "description_bn": "ঝাল টমেটো ও পেঁয়াজের সসে পাম তেল দিয়ে রান্না করা তাজা সারদিন, গ্যাবনের উপকূলের একটি পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "gateau-arachide-gabon",
@@ -13472,23 +13932,27 @@
    "দুধ"
   ],
   "steps_en": [
-   "Wash and prepare Peanuts (China Badam), Moida (Refined Flour), Sugar and Egg.",
-   "Put Peanuts (China Badam), Moida (Refined Flour), Sugar, Egg, Milk and Butter in a blender or jug and blend until smooth.",
-   "Add Vanilla Bean and Milk and mix once more.",
-   "Stir well.",
-   "Serve chilled."
+   "Wash and prepare Egg — cut them into even pieces so they cook at the same speed.",
+   "Heat Butter and Milk in a large pot over medium heat.",
+   "Add Peanuts, Refined Flour, Sugar, Egg and Milk and stir to mix everything together.",
+   "Cover and cook on low heat until everything is tender and cooked through.",
+   "Stir in Vanilla Bean and Milk near the end so they stay fresh.",
+   "Give it one last gentle stir.",
+   "Serve hot."
   ],
   "steps_bn": [
-   "চিনা বাদাম, ময়দা, চিনি ও ডিম ধুয়ে প্রস্তুত করুন।",
-   "ব্লেন্ডার বা জগে চিনা বাদাম, ময়দা, চিনি, ডিম, দুধ ও মাখন দিয়ে মসৃণ হওয়া পর্যন্ত ব্লেন্ড করুন।",
-   "ভ্যানিলা বিন ও দুধ যোগ করে আরও একবার মিশিয়ে নিন।",
-   "ভালো করে নেড়ে নিন।",
-   "ঠান্ডা করে পরিবেশন করুন।"
+   "ডিম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও দুধ গরম করুন।",
+   "চিনা বাদাম, ময়দা, চিনি, ডিম ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
+   "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
+   "শেষের দিকে ভ্যানিলা বিন ও দুধ মিশিয়ে নিন, যাতে তাজা থাকে।",
+   "শেষে হালকা করে একবার নেড়ে নিন।",
+   "গরম গরম পরিবেশন করুন।"
   ],
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1274.8,
    "protein": 44.7,
@@ -13529,7 +13993,10 @@
   "description": "A rich peanut cake made with ground peanuts, flour, egg and butter, a sweet treat of Gabon.",
   "description_bn": "গুঁড়ো চিনাবাদাম, ময়দা, ডিম ও মাখন দিয়ে তৈরি সমৃদ্ধ বাদামের কেক, গ্যাবনের একটি মিষ্টি খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "jus-corossol-du-gabon",
@@ -13559,7 +14026,7 @@
    "বরফ"
   ],
   "steps_en": [
-   "Wash and prepare Soursop, Sugar, Water, Lime and Ice Cubes — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Soursop and Lime — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Soursop, Sugar, Water, Lime and Ice Cubes and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -13567,7 +14034,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "সাওয়ারসপ, চিনি, পানি, কাগজি লেবু ও বরফ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "সাওয়ারসপ ও কাগজি লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "সাওয়ারসপ, চিনি, পানি, কাগজি লেবু ও বরফ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13577,7 +14044,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 119.7,
    "protein": 1.4,
@@ -13615,7 +14082,10 @@
   "description": "A chilled juice of soursop fruit blended with sugar, water and lime, a refreshing Gabonese drink.",
   "description_bn": "সাওয়ারসপ ফল চিনি, পানি ও লেবুর সঙ্গে মিশিয়ে তৈরি ঠান্ডা জুস, গ্যাবনের একটি সতেজ পানীয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "brochettes-capitaine-gabon",
@@ -13673,7 +14143,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 411.3,
    "protein": 31.2,
@@ -13715,7 +14185,10 @@
   "description": "Skewers of capitaine fish with onion, pepper and tomato grilled over charcoal, a Gabonese street food.",
   "description_bn": "পেঁয়াজ, ক্যাপসিকাম ও টমেটোর সঙ্গে কাঠকয়লার আগুনে গ্রিল করা কাপিতেন মাছের শিক, গ্যাবনের একটি স্ট্রিট ফুড।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "gombo-au-crabe-gabon",
@@ -13771,7 +14244,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 416.5,
    "protein": 40.9,
@@ -13812,7 +14285,10 @@
   "description": "A thick okra sauce cooked with crab, tomato and onion in palm oil, served with starchy sides in Gabon.",
   "description_bn": "পাম তেলে কাঁকড়া, টমেটো ও পেঁয়াজের সঙ্গে রান্না করা ঘন ঢেঁড়সের সস, গ্যাবনে শর্করাযুক্ত খাবারের সঙ্গে পরিবেশিত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "feuilles-manioc-nyembwe-gabon",
@@ -13851,7 +14327,7 @@
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
    "Add Cassava Leaves and Palm Nut Pulp and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Tomato and Peanuts (China Badam) near the end so they stay fresh.",
+   "Stir in Tomato and Peanuts near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -13868,7 +14344,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 794.0,
    "protein": 19.6,
@@ -13909,7 +14385,10 @@
   "description": "Cassava leaves slow-cooked in nyembwe palm nut sauce with onion, garlic and chilli, a Gabonese staple.",
   "description_bn": "পেঁয়াজ, রসুন ও কাঁচা মরিচ দিয়ে নিয়েম্বে পাম নাটের সসে ধীরে রান্না করা কাসাভা পাতা, গ্যাবনের একটি প্রধান খাবার।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "igname-bouillie-gabon",
@@ -13941,7 +14420,7 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Yam, Water and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Yam and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
    "Add Yam and Water and stir to mix everything together.",
@@ -13951,7 +14430,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মেটে আলু, পানি ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মেটে আলু ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মেটে আলু ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13963,7 +14442,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 371.6,
    "protein": 4.5,
@@ -14003,7 +14482,10 @@
   "description": "Yam boiled until tender and dressed with palm oil, onion and chilli, a simple Gabonese side dish.",
   "description_bn": "নরম হওয়া পর্যন্ত সেদ্ধ করা ইয়াম, পাম তেল, পেঁয়াজ ও কাঁচা মরিচ দিয়ে সাজানো, গ্যাবনের একটি সহজ সাইড ডিশ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "plantain-bouilli-gabon",
@@ -14035,7 +14517,7 @@
    "টমেটো"
   ],
   "steps_en": [
-   "Wash and prepare Plantain, Water and Onion — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Plantain and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Palm Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Green Chilli and stir until fragrant.",
    "Add Plantain and Water and stir to mix everything together.",
@@ -14045,7 +14527,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "প্লান্টেন, পানি ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "প্লান্টেন ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে পাম তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর কাঁচা মরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "প্লান্টেন ও পানি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14057,7 +14539,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 377.6,
    "protein": 4.2,
@@ -14097,7 +14579,10 @@
   "description": "Ripe plantain boiled and served with palm oil, onion and chilli, a plain Gabonese accompaniment.",
   "description_bn": "পাকা প্ল্যানটেন সেদ্ধ করে পাম তেল, পেঁয়াজ ও কাঁচা মরিচের সঙ্গে পরিবেশিত, গ্যাবনের একটি সাধারণ অনুষঙ্গ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  },
  {
   "id": "poisson-fume-nyembwe-gabon",
@@ -14153,7 +14638,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 736.9,
    "protein": 26.0,
@@ -14194,6 +14679,9 @@
   "description": "Smoked fish simmered in nyembwe palm nut sauce with tomato, onion and okra, a rich Gabonese stew.",
   "description_bn": "টমেটো, পেঁয়াজ ও ঢেঁড়সের সঙ্গে নিয়েম্বে পাম নাটের সসে সেদ্ধ করা ধোঁয়া দেওয়া মাছ, গ্যাবনের একটি সমৃদ্ধ ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Gabon"
+  ]
  }
 ]
