@@ -62,7 +62,7 @@
    "kcal": 91,
    "protein": 2,
    "carbs": 21,
-   "fat": 0,
+   "fat": 3.7,
    "fiber_g": 21.0,
    "sugar_g": 21.0,
    "sodium_mg": 231,
@@ -96,7 +96,11 @@
    "pudina"
   ],
   "description": "Azərbaycan Çayı — Azerbaijani black tea with lemon and cardamom.",
-  "description_bn": "আজারবাইজান চায়ি — লেবু ও এলাচ দিয়ে আজারবাইজানি কালো চা।"
+  "description_bn": "আজারবাইজান চায়ি — লেবু ও এলাচ দিয়ে আজারবাইজানি কালো চা।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "serbet-azerbaijan",
@@ -161,7 +165,7 @@
    "kcal": 76,
    "protein": 1,
    "carbs": 20,
-   "fat": 0,
+   "fat": 3.3,
    "fiber_g": 20.0,
    "sugar_g": 20.0,
    "sodium_mg": 240,
@@ -195,7 +199,11 @@
    "elach"
   ],
   "description": "Şərbət — Azerbaijani sweet sherbet with lemon, rose water and saffron.",
-  "description_bn": "শারবাত — লেবু, গোলাপজল ও জাফরান দিয়ে আজারবাইজানি মিষ্টি শরবত।"
+  "description_bn": "শারবাত — লেবু, গোলাপজল ও জাফরান দিয়ে আজারবাইজানি মিষ্টি শরবত।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kompot-azerbaijan",
@@ -294,7 +302,11 @@
    "daruchini"
   ],
   "description": "Kompot — Azerbaijani fruit compote drink with apple, cherry and lemon.",
-  "description_bn": "কমপোত — আপেল, চেরি ও লেবু দিয়ে আজারবাইজানি ফলের কমপোট পানীয়।"
+  "description_bn": "কমপোত — আপেল, চেরি ও লেবু দিয়ে আজারবাইজানি ফলের কমপোট পানীয়।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "quzu-kebabi",
@@ -398,7 +410,11 @@
    "dhonepata"
   ],
   "description": "Quzu Kebabı — Azerbaijani grilled lamb skewers with garlic and lemon.",
-  "description_bn": "কুজু কেবাবি — রসুন ও লেবু দিয়ে গ্রিল করা আজারবাইজানি ভেড়ার মাংসের শিক কাবাব।"
+  "description_bn": "কুজু কেবাবি — রসুন ও লেবু দিয়ে গ্রিল করা আজারবাইজানি ভেড়ার মাংসের শিক কাবাব।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "toyuq-kebabi",
@@ -502,7 +518,11 @@
    "capsicum"
   ],
   "description": "Toyuq Kebabı — Azerbaijani grilled chicken skewers with garlic and lemon.",
-  "description_bn": "তোইউক কেবাবি — রসুন ও লেবু দিয়ে গ্রিল করা আজারবাইজানি মুরগির শিক কাবাব।"
+  "description_bn": "তোইউক কেবাবি — রসুন ও লেবু দিয়ে গ্রিল করা আজারবাইজানি মুরগির শিক কাবাব।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pomidor-dolmasi",
@@ -610,7 +630,11 @@
    "black-pepper"
   ],
   "description": "Pomidor Dolması — Azerbaijani tomatoes stuffed with spiced rice and minced beef.",
-  "description_bn": "পোমিদোর দোলমাসি — মসলাদার ভাত ও কিমা ভরা আজারবাইজানি টমেটো।"
+  "description_bn": "পোমিদোর দোলমাসি — মসলাদার ভাত ও কিমা ভরা আজারবাইজানি টমেটো।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pendir-qutabi",
@@ -716,7 +740,11 @@
    "sesame-seeds"
   ],
   "description": "Pendir Qutabı — Azerbaijani thin flatbread filled with cheese and herbs.",
-  "description_bn": "পেন্দির কুতাবি — পনির ও ভেষজ ভরা আজারবাইজানি পাতলা রুটি।"
+  "description_bn": "পেন্দির কুতাবি — পনির ও ভেষজ ভরা আজারবাইজানি পাতলা রুটি।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "et-qutabi",
@@ -824,7 +852,11 @@
    "capsicum"
   ],
   "description": "Ət Qutabı — Azerbaijani thin flatbread filled with spiced minced beef.",
-  "description_bn": "এত কুতাবি — মসলাদার কিমা ভরা আজারবাইজানি পাতলা রুটি।"
+  "description_bn": "এত কুতাবি — মসলাদার কিমা ভরা আজারবাইজানি পাতলা রুটি।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "balqabaq-plov",
@@ -919,7 +951,7 @@
   "nutrition_full_estimated": true,
   "core": [
    "bashmoti",
-   "kumra",
+   "pumpkin",
    "piyaj",
    "roshun",
    "butter",
@@ -930,7 +962,11 @@
    "dhonepata"
   ],
   "description": "Balqabaq Plov — Azerbaijani pumpkin rice pilaf with onion and butter.",
-  "description_bn": "বালকাবাক প্লভ — পেঁয়াজ ও মাখন দিয়ে আজারবাইজানি মিষ্টি কুমড়ার ভাতের পিলাফ।"
+  "description_bn": "বালকাবাক প্লভ — পেঁয়াজ ও মাখন দিয়ে আজারবাইজানি মিষ্টি কুমড়ার ভাতের পিলাফ।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "vegetable-plov-azerbaijan",
@@ -1041,7 +1077,11 @@
    "dhonepata"
   ],
   "description": "Vegetable Plov — Azerbaijani rice pilaf with carrot, zucchini and peppers.",
-  "description_bn": "ভেজিটেবল প্লভ — গাজর, জুকিনি ও ক্যাপসিকাম দিয়ে আজারবাইজানি ভাতের পিলাফ।"
+  "description_bn": "ভেজিটেবল প্লভ — গাজর, জুকিনি ও ক্যাপসিকাম দিয়ে আজারবাইজানি ভাতের পিলাফ।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "azerbaijani-chickpea-stew",
@@ -1159,7 +1199,11 @@
    "capsicum"
   ],
   "description": "Azerbaijani Chickpea Stew — Azerbaijani hearty stew of chickpeas with tomato, ginger and cumin.",
-  "description_bn": "আজারবাইজানি ছোলার তরকারি — টমেটো, আদা ও জিরা দিয়ে রান্না করা আজারবাইজানি ছোলার তরকারি।"
+  "description_bn": "আজারবাইজানি ছোলার তরকারি — টমেটো, আদা ও জিরা দিয়ে রান্না করা আজারবাইজানি ছোলার তরকারি।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "azerbaijani-grilled-fish",
@@ -1273,7 +1317,11 @@
    "dhonepata"
   ],
   "description": "Azerbaijani Grilled Fish — Azerbaijani fresh sea bass grilled with lemon and garlic.",
-  "description_bn": "আজারবাইজানি ঝলসানো মাছ — লেবু ও রসুন দিয়ে তৈরি আজারবাইজানি ঝলসানো তাজা সি বাস।"
+  "description_bn": "আজারবাইজানি ঝলসানো মাছ — লেবু ও রসুন দিয়ে তৈরি আজারবাইজানি ঝলসানো তাজা সি বাস।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "azerbaijani-apple-cake",
@@ -1387,7 +1435,11 @@
    "icing-sugar"
   ],
   "description": "Azerbaijani Apple Cake — Azerbaijani soft baked cake of apple and cinnamon.",
-  "description_bn": "আজারবাইজানি আপেলের কেক — আপেল ও দারুচিনি দিয়ে তৈরি আজারবাইজানি নরম কেক।"
+  "description_bn": "আজারবাইজানি আপেলের কেক — আপেল ও দারুচিনি দিয়ে তৈরি আজারবাইজানি নরম কেক।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "azerbaijani-walnut-cake",
@@ -1501,7 +1553,11 @@
    "icing-sugar"
   ],
   "description": "Azerbaijani Walnut Cake — Azerbaijani rich baked cake studded with walnuts.",
-  "description_bn": "আজারবাইজানি আখরোটের কেক — আখরোট দিয়ে তৈরি আজারবাইজানি সমৃদ্ধ কেক।"
+  "description_bn": "আজারবাইজানি আখরোটের কেক — আখরোট দিয়ে তৈরি আজারবাইজানি সমৃদ্ধ কেক।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "azerbaijani-carrot-salad",
@@ -1615,7 +1671,11 @@
    "golden-raisins"
   ],
   "description": "Azerbaijani Carrot Salad — Azerbaijani spiced carrot salad with walnuts and vinegar.",
-  "description_bn": "আজারবাইজানি গাজরের সালাদ — আখরোট ও ভিনেগার দিয়ে তৈরি আজারবাইজানি মসলাদার গাজরের সালাদ।"
+  "description_bn": "আজারবাইজানি গাজরের সালাদ — আখরোট ও ভিনেগার দিয়ে তৈরি আজারবাইজানি মসলাদার গাজরের সালাদ।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "azerbaijani-pumpkin-soup",
@@ -1731,7 +1791,11 @@
    "celery"
   ],
   "description": "Azerbaijani Pumpkin Soup — Azerbaijani creamy soup of sweet pumpkin with carrot.",
-  "description_bn": "আজারবাইজানি মিষ্টি কুমড়ার স্যুপ — গাজর দিয়ে তৈরি আজারবাইজানি মিষ্টি কুমড়ার ক্রিমযুক্ত স্যুপ।"
+  "description_bn": "আজারবাইজানি মিষ্টি কুমড়ার স্যুপ — গাজর দিয়ে তৈরি আজারবাইজানি মিষ্টি কুমড়ার ক্রিমযুক্ত স্যুপ।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "azerbaijani-spinach-stew",
@@ -1847,7 +1911,11 @@
    "capsicum"
   ],
   "description": "Azerbaijani Spinach Stew — Azerbaijani spinach simmered with tomato, onion and egg.",
-  "description_bn": "আজারবাইজানি পালং শাকের তরকারি — টমেটো, পেঁয়াজ ও ডিম দিয়ে রান্না করা আজারবাইজানি পালং শাকের তরকারি।"
+  "description_bn": "আজারবাইজানি পালং শাকের তরকারি — টমেটো, পেঁয়াজ ও ডিম দিয়ে রান্না করা আজারবাইজানি পালং শাকের তরকারি।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "azerbaijani-lentil-soup",
@@ -1965,7 +2033,11 @@
    "celery"
   ],
   "description": "Azerbaijani Lentil Soup — Azerbaijani warming soup of red lentils with carrot and tomato.",
-  "description_bn": "আজারবাইজানি মুসুর ডালের স্যুপ — গাজর ও টমেটো দিয়ে তৈরি আজারবাইজানি মুসুর ডালের স্যুপ।"
+  "description_bn": "আজারবাইজানি মুসুর ডালের স্যুপ — গাজর ও টমেটো দিয়ে তৈরি আজারবাইজানি মুসুর ডালের স্যুপ।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "azerbaijani-cucumber-salad",
@@ -2079,7 +2151,11 @@
    "capsicum"
   ],
   "description": "Azerbaijani Cucumber Salad — Azerbaijani cooling salad of cucumber with yogurt and herbs.",
-  "description_bn": "আজারবাইজানি শসার সালাদ — দই ও ভেষজ দিয়ে তৈরি আজারবাইজানি ঠান্ডা শসার সালাদ।"
+  "description_bn": "আজারবাইজানি শসার সালাদ — দই ও ভেষজ দিয়ে তৈরি আজারবাইজানি ঠান্ডা শসার সালাদ।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "azerbaijani-tomato-salad",
@@ -2193,7 +2269,11 @@
    "feta"
   ],
   "description": "Azerbaijani Tomato Salad — Azerbaijani fresh salad of ripe tomato with onion and herbs.",
-  "description_bn": "আজারবাইজানি টমেটোর সালাদ — পেঁয়াজ ও ভেষজ দিয়ে তৈরি আজারবাইজানি পাকা টমেটোর তাজা সালাদ।"
+  "description_bn": "আজারবাইজানি টমেটোর সালাদ — পেঁয়াজ ও ভেষজ দিয়ে তৈরি আজারবাইজানি পাকা টমেটোর তাজা সালাদ।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "badimjan-plov-az",
@@ -2309,7 +2389,11 @@
    "capsicum"
   ],
   "description": "Badimjan Plov — Azerbaijani eggplant pilaf with tomato, onion and cardamom.",
-  "description_bn": "বাদিমজান প্লভ — টমেটো, পেঁয়াজ ও এলাচ দিয়ে রান্না করা আজারবাইজানের বেগুনের পোলাও।"
+  "description_bn": "বাদিমজান প্লভ — টমেটো, পেঁয়াজ ও এলাচ দিয়ে রান্না করা আজারবাইজানের বেগুনের পোলাও।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "xash-az",
@@ -2419,7 +2503,11 @@
    "capsicum"
   ],
   "description": "Xash — Azerbaijani slow-boiled beef with garlic, onion and lemon.",
-  "description_bn": "খাশ — রসুন, পেঁয়াজ ও লেবু দিয়ে ধীরে সেদ্ধ করা আজারবাইজানের গরুর মাংস।"
+  "description_bn": "খাশ — রসুন, পেঁয়াজ ও লেবু দিয়ে ধীরে সেদ্ধ করা আজারবাইজানের গরুর মাংস।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yuxa-az",
@@ -2477,7 +2565,7 @@
    "আটা হালকা ময়দা ছড়ানো জায়গায় নিয়ে 8 থেকে 10 মিনিট মথুন, হাতের গোড়ালি দিয়ে ঠেলে, ভাঁজ করে, ঘুরিয়ে৤ আটা মসৃণ হলে এবং আঙুলে টিপলে ফিরে উঠলে তৈরি৤",
    "আটা গোল করে হালকা তেল বা মাখন মাখানো বাটিতে রেখে পরিষ্কার কাপড়ে ঢেকে দিন৤ গরম জায়গায় 1 ঘণ্টা রেখে দিন, যতক্ষণ না দ্বিগুণ হয়৤ ঠান্ডা রান্নাঘরে আরও বেশি সময় লাগতে পারে, ধৈর্য ধরুন৤",
    "ফুলে ওঠা আটা হালকা চাপ দিয়ে বাতাস বের করে সমান ভাগে ভাগ করুন৤ প্রতিটি ভাগ ময়দা ছড়ানো জায়গায় পাতলা করে বেলুন, যাতে না লাগে সেজন্য মাঝে মাঝে ঘুরিয়ে নিন৤",
-   "একটি শুকনো তাওয়া মাঝারি আঁচে 2 মিনিট গরম করুন, অথবা ওভেন 200°C তাপে গরম করে ট্রেতে বেকিং কাগজ বিছান৤ বেশি গরম তাওয়ায় বাইরে পুড়ে যায়, ভেতর কাঁচা থাকে৤",
+   "একটি শুকনো তাওয়া মাঝারি আঁচে 2 মিনিট গরম করুন, অথবা ওভেন 200°সে তাপে গরম করে ট্রেতে বেকিং কাগজ বিছান৤ বেশি গরম তাওয়ায় বাইরে পুড়ে যায়, ভেতর কাঁচা থাকে৤",
    "প্রতিটি রুটি প্রতি পাশে 2 থেকে 3 মিনিট সেঁকুন, যতক্ষণ না সোনালি দাগ পড়ে এবং একটু ফুলে ওঠে৤ মাত্র এক-দুবার উল্টান; খুন্তি দিয়ে চেপে ধরলে বাষ্প বেরিয়ে শক্ত হয়ে যায়৤",
    "গরম রুটির উপর হালকা করে গলানো মাখন বা ঘি মাখিয়ে পরিষ্কার কাপড়ের নিচে 5 মিনিট রেখে দিন৤ কাপড় বাষ্প আটকে রুটি নরম রাখে৤",
    "স্যুপ, কারি বা দইয়ের সঙ্গে গরম গরম পরিবেশন করুন৤ বেঁচে যাওয়া রুটি বন্ধ ব্যাগে 1 দিন রাখা যায়; আবার পরিবেশনের আগে শুকনো তাওয়ায় প্রতি পাশে 1 মিনিট গরম করুন৤"
@@ -2525,7 +2613,11 @@
    "kalojira"
   ],
   "description": "Yuxa — Azerbaijani thin flatbread baked soft and supple.",
-  "description_bn": "ইউখা — নরম করে বেক করা আজারবাইজানের পাতলা রুটি।"
+  "description_bn": "ইউখা — নরম করে বেক করা আজারবাইজানের পাতলা রুটি।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "qutab-goyerti-az",
@@ -2634,7 +2726,11 @@
    "butter"
   ],
   "description": "Qutab Goyerti — Azerbaijani thin flatbread filled with greens and herbs.",
-  "description_bn": "কুতাব গোয়ের্তি — সবুজ শাক ও ভেষজ ভরা আজারবাইজানের পাতলা রুটি।"
+  "description_bn": "কুতাব গোয়ের্তি — সবুজ শাক ও ভেষজ ভরা আজারবাইজানের পাতলা রুটি।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "badimjan-kuku-az",
@@ -2696,7 +2792,7 @@
    "বেগুন দিয়ে মাঝে মাঝে নেড়ে 5 থেকে 6 মিনিট রান্না করুন, যতক্ষণ না নরম হয়ে ছোট হয়ে যায়৤ শাক প্রথমে প্যানে অনেক মনে হলেও পরে ছোট হয়ে যায়; এটাই স্বাভাবিক৤",
    "কুচানো ধনেপাতা মিশিয়ে আরও 1 মিনিট রান্না করুন, যতক্ষণ না নরম হয়ে উজ্জ্বল সবুজ হয়৤ শেষে দেওয়া ভেষজের তাজা স্বাদ থাকে; বেশি রান্না করলে কালো ও ফ্যাকাশে হয়ে যায়৤",
    "রান্না করা সবজি প্যানে বা পেস্ট্রির উপর সমানভাবে ছড়িয়ে দিন৤ ফেটানো ডিম উপরে ঢেলে দিন, যাতে ফাঁকগুলো ভরে যায়৤",
-   "মাঝারি-কম আঁচে ঢাকনা দিয়ে 8 থেকে 10 মিনিট রান্না করুন, অথবা 180°C ওভেনে 20 থেকে 25 মিনিট বেক করুন, যতক্ষণ না ডিম জমে যায়৤ প্যান হালকা ঝাঁকালে উপরটা নড়বে না৤",
+   "মাঝারি-কম আঁচে ঢাকনা দিয়ে 8 থেকে 10 মিনিট রান্না করুন, অথবা 180°সে ওভেনে 20 থেকে 25 মিনিট বেক করুন, যতক্ষণ না ডিম জমে যায়৤ প্যান হালকা ঝাঁকালে উপরটা নড়বে না৤",
    "ডিম ভেতর পর্যন্ত জমেছে কি না দেখুন: মাঝখানে কেটে দেখুন কোথাও কাঁচা ডিম নেই৤ মাঝখানে কাঁচা থাকলে আরও 3 মিনিট রান্না করুন৤",
    "আঁচ বন্ধ করে কাটার আগে 5 মিনিট রেখে দিন৤ বিশ্রামে ডিম পুরোপুরি জমে এবং পরিষ্কার টুকরো কাটা যায়৤",
    "প্যান থেকে তুলে গরম গরম টুকরো করে পরিবেশন করুন৤ বেঁচে যাওয়া খাবার ফ্রিজে 2 দিন পর্যন্ত রাখা যায়; কম আঁচে প্যানে আস্তে গরম করুন৤"
@@ -2745,7 +2841,11 @@
    "lemon"
   ],
   "description": "Badimjan Kuku — Azerbaijani eggplant omelette with onion, tomato and herbs.",
-  "description_bn": "বাদিমজান কুকু — পেঁয়াজ, টমেটো ও ভেষজ দিয়ে তৈরি আজারবাইজানের বেগুনের অমলেট।"
+  "description_bn": "বাদিমজান কুকু — পেঁয়াজ, টমেটো ও ভেষজ দিয়ে তৈরি আজারবাইজানের বেগুনের অমলেট।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kuku-sabzi-az",
@@ -2807,7 +2907,7 @@
    "পালং শাক দিয়ে মাঝে মাঝে নেড়ে 5 থেকে 6 মিনিট রান্না করুন, যতক্ষণ না নরম হয়ে ছোট হয়ে যায়৤ শাক প্রথমে প্যানে অনেক মনে হলেও পরে ছোট হয়ে যায়; এটাই স্বাভাবিক৤",
    "কুচানো ধনেপাতা ও ডিল মিশিয়ে আরও 1 মিনিট রান্না করুন, যতক্ষণ না নরম হয়ে উজ্জ্বল সবুজ হয়৤ শেষে দেওয়া ভেষজের তাজা স্বাদ থাকে; বেশি রান্না করলে কালো ও ফ্যাকাশে হয়ে যায়৤",
    "রান্না করা সবজি প্যানে বা পেস্ট্রির উপর সমানভাবে ছড়িয়ে দিন৤ ফেটানো ডিম উপরে ঢেলে দিন, যাতে ফাঁকগুলো ভরে যায়৤",
-   "মাঝারি-কম আঁচে ঢাকনা দিয়ে 8 থেকে 10 মিনিট রান্না করুন, অথবা 180°C ওভেনে 20 থেকে 25 মিনিট বেক করুন, যতক্ষণ না ডিম জমে যায়৤ প্যান হালকা ঝাঁকালে উপরটা নড়বে না৤",
+   "মাঝারি-কম আঁচে ঢাকনা দিয়ে 8 থেকে 10 মিনিট রান্না করুন, অথবা 180°সে ওভেনে 20 থেকে 25 মিনিট বেক করুন, যতক্ষণ না ডিম জমে যায়৤ প্যান হালকা ঝাঁকালে উপরটা নড়বে না৤",
    "ডিম ভেতর পর্যন্ত জমেছে কি না দেখুন: মাঝখানে কেটে দেখুন কোথাও কাঁচা ডিম নেই৤ মাঝখানে কাঁচা থাকলে আরও 3 মিনিট রান্না করুন৤",
    "আঁচ বন্ধ করে কাটার আগে 5 মিনিট রেখে দিন৤ বিশ্রামে ডিম পুরোপুরি জমে এবং পরিষ্কার টুকরো কাটা যায়৤",
    "প্যান থেকে তুলে গরম গরম টুকরো করে পরিবেশন করুন৤ বেঁচে যাওয়া খাবার ফ্রিজে 2 দিন পর্যন্ত রাখা যায়; কম আঁচে প্যানে আস্তে গরম করুন৤"
@@ -2856,7 +2956,11 @@
    "lemon"
   ],
   "description": "Kuku Sabzi — Azerbaijani herb omelette with spinach, coriander and dill.",
-  "description_bn": "কুকু সাবজি — পালং, ধনেপাতা ও ডিল দিয়ে তৈরি আজারবাইজানের ভেষজ অমলেট।"
+  "description_bn": "কুকু সাবজি — পালং, ধনেপাতা ও ডিল দিয়ে তৈরি আজারবাইজানের ভেষজ অমলেট।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "baliq-plov-az",
@@ -2972,7 +3076,11 @@
    "tomato"
   ],
   "description": "Baliq Plov — Azerbaijani fish pilaf with carrot, raisins and cardamom.",
-  "description_bn": "বালিক প্লভ — গাজর, কিশমিশ ও এলাচ দিয়ে রান্না করা আজারবাইজানের মাছের পোলাও।"
+  "description_bn": "বালিক প্লভ — গাজর, কিশমিশ ও এলাচ দিয়ে রান্না করা আজারবাইজানের মাছের পোলাও।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lobya-plov-az",
@@ -3090,7 +3198,11 @@
    "roshun"
   ],
   "description": "Lobya Plov — Azerbaijani green bean pilaf with lamb, tomato and dill.",
-  "description_bn": "লোবিয়া প্লভ — ভেড়ার মাংস, টমেটো ও ডিল দিয়ে রান্না করা আজারবাইজানের সবুজ শিমের পোলাও।"
+  "description_bn": "লোবিয়া প্লভ — ভেড়ার মাংস, টমেটো ও ডিল দিয়ে রান্না করা আজারবাইজানের সবুজ শিমের পোলাও।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "yarpaq-dolmasi-az",
@@ -3208,7 +3320,11 @@
    "roshun"
   ],
   "description": "Yarpaq Dolmasi — Azerbaijani grape leaves stuffed with minced lamb, rice and herbs.",
-  "description_bn": "ইয়ারপাক দোলমাসি — কিমা, চাল ও ভেষজ ভরা আজারবাইজানের আঙুর পাতার মোড়ক।"
+  "description_bn": "ইয়ারপাক দোলমাসি — কিমা, চাল ও ভেষজ ভরা আজারবাইজানের আঙুর পাতার মোড়ক।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "qovurma-plov-az",
@@ -3324,7 +3440,11 @@
    "lemon"
   ],
   "description": "Qovurma Plov — Azerbaijani lamb pilaf with carrot, raisins and cardamom.",
-  "description_bn": "কোভুরমা প্লভ — গাজর, কিশমিশ ও এলাচ দিয়ে রান্না করা আজারবাইজানের ভেড়ার মাংসের পোলাও।"
+  "description_bn": "কোভুরমা প্লভ — গাজর, কিশমিশ ও এলাচ দিয়ে রান্না করা আজারবাইজানের ভেড়ার মাংসের পোলাও।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sturgeon-kebab-az",
@@ -3434,7 +3554,11 @@
    "parsley"
   ],
   "description": "Sturgeon kebab — Caspian sturgeon marinated with onion, lemon and pomegranate molasses, grilled on skewers and dusted with sumac.",
-  "description_bn": "স্টার্জন মাছের কাবাব — কাস্পিয়ান স্টার্জন মাছ পেঁয়াজ, লেবু ও ডালিমের গুড়ে মাখিয়ে শিকে সেঁকে সুমাক ছিটিয়ে পরিবেশন করা হয়।"
+  "description_bn": "স্টার্জন মাছের কাবাব — কাস্পিয়ান স্টার্জন মাছ পেঁয়াজ, লেবু ও ডালিমের গুড়ে মাখিয়ে শিকে সেঁকে সুমাক ছিটিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dogramac-az",
@@ -3542,7 +3666,11 @@
    "black-pepper"
   ],
   "description": "Dogramac — a cold yogurt soup with cucumber, dill and onion, thinned with ayran, a refreshing summer dish.",
-  "description_bn": "দোগ্রামাচ — শসা, ডিল ও পেঁয়াজ দেওয়া ঠান্ডা দইয়ের স্যুপ, আয়রান দিয়ে পাতলা করা হয়, গ্রীষ্মের সতেজ খাবার।"
+  "description_bn": "দোগ্রামাচ — শসা, ডিল ও পেঁয়াজ দেওয়া ঠান্ডা দইয়ের স্যুপ, আয়রান দিয়ে পাতলা করা হয়, গ্রীষ্মের সতেজ খাবার।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "quymaq-az",
@@ -3647,7 +3775,11 @@
    "pistachio"
   ],
   "description": "Quymaq — a sweet saffron porridge of flour fried in butter with sugar and milk, a warming Azerbaijani breakfast and dessert.",
-  "description_bn": "কুইমাক — মাখনে ভাজা ময়দা, চিনি, দুধ ও জাফরান দিয়ে তৈরি মিষ্টি হালুয়া, আজারবাইজানের জনপ্রিয় প্রাতঃরাশ ও মিষ্টান্ন।"
+  "description_bn": "কুইমাক — মাখনে ভাজা ময়দা, চিনি, দুধ ও জাফরান দিয়ে তৈরি মিষ্টি হালুয়া, আজারবাইজানের জনপ্রিয় প্রাতঃরাশ ও মিষ্টান্ন।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khashil-az",
@@ -3749,7 +3881,11 @@
   ],
   "optional": [],
   "description": "Khashil — a thick cornmeal porridge cooked with milk, served hot with melted butter and sugar, sometimes with yogurt on the side.",
-  "description_bn": "খাশিল — দুধ দিয়ে রান্না করা ঘন ভুট্টার হালুয়া, গরম অবস্থায় গলানো মাখন ও চিনি দিয়ে পরিবেশন করা হয়, কখনো পাশে দই থাকে।"
+  "description_bn": "খাশিল — দুধ দিয়ে রান্না করা ঘন ভুট্টার হালুয়া, গরম অবস্থায় গলানো মাখন ও চিনি দিয়ে পরিবেশন করা হয়, কখনো পাশে দই থাকে।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sour-cherry-plov-az",
@@ -3857,7 +3993,11 @@
    "almonds"
   ],
   "description": "Sour cherry plov — golden saffron rice layered with tart sour cherries and chicken, a sweet-sour festive plov.",
-  "description_bn": "টক চেরির প্লোভ — সোনালি জাফরান ভাতের সঙ্গে টক চেরি ও মুরগি সাজানো, মিষ্টি-টক স্বাদের উৎসবের প্লোভ।"
+  "description_bn": "টক চেরির প্লোভ — সোনালি জাফরান ভাতের সঙ্গে টক চেরি ও মুরগি সাজানো, মিষ্টি-টক স্বাদের উৎসবের প্লোভ।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chicken-plov-az",
@@ -3970,7 +4110,11 @@
    "barberry"
   ],
   "description": "Chicken plov — saffron rice layered with chicken, chestnuts, dried apricots and raisins, served with melted butter.",
-  "description_bn": "মুরগির প্লোভ — জাফরান ভাতের সঙ্গে মুরগি, বাদামজাতীয় শুকনো ফল, খুবানি ও কিশমিশ সাজিয়ে গলানো ঘি দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "মুরগির প্লোভ — জাফরান ভাতের সঙ্গে মুরগি, বাদামজাতীয় শুকনো ফল, খুবানি ও কিশমিশ সাজিয়ে গলানো ঘি দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "eggplant-levengi-az",
@@ -4083,7 +4227,11 @@
    "black-pepper"
   ],
   "description": "Eggplant levengi — eggplant stuffed with a rich paste of ground walnuts, onion and pomegranate molasses, baked until soft and tangy.",
-  "description_bn": "বেগুনের লেভেঙ্গি — বেগুনে আখরোট, পেঁয়াজ ও ডালিমের গুড়ের মিশ্রণ ভরে নরম ও টক-মিষ্টি হওয়া পর্যন্ত সেঁকা হয়।"
+  "description_bn": "বেগুনের লেভেঙ্গি — বেগুনে আখরোট, পেঁয়াজ ও ডালিমের গুড়ের মিশ্রণ ভরে নরম ও টক-মিষ্টি হওয়া পর্যন্ত সেঁকা হয়।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cabbage-dolma-az",
@@ -4199,7 +4347,11 @@
    "sour-cream"
   ],
   "description": "Cabbage dolma — soft cabbage leaves wrapped around spiced lamb mince and rice, simmered in tomato sauce and served with sour cream.",
-  "description_bn": "বাঁধাকপির দোলমা — নরম বাঁধাকপির পাতায় মশলা দেওয়া ভেড়ার কিমা ও ভাত মুড়ে টমেটোর ঝোলে সেদ্ধ করা হয় এবং টক ক্রিম দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "বাঁধাকপির দোলমা — নরম বাঁধাকপির পাতায় মশলা দেওয়া ভেড়ার কিমা ও ভাত মুড়ে টমেটোর ঝোলে সেদ্ধ করা হয় এবং টক ক্রিম দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "three-sisters-dolma-az",
@@ -4313,7 +4465,11 @@
    "garlic-powder"
   ],
   "description": "Three sisters dolma — eggplant, tomato and sweet pepper stuffed with spiced lamb mince and herbs, cooked together in one pot.",
-  "description_bn": "তিন বোনের দোলমা — বেগুন, টমেটো ও মিষ্টি মরিচে মশলা দেওয়া ভেড়ার কিমা ও ভেষজ ভরে একই হাঁড়িতে রান্না করা হয়।"
+  "description_bn": "তিন বোনের দোলমা — বেগুন, টমেটো ও মিষ্টি মরিচে মশলা দেওয়া ভেড়ার কিমা ও ভেষজ ভরে একই হাঁড়িতে রান্না করা হয়।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kufta-bozbash-az",
@@ -4429,7 +4585,11 @@
    "parsley"
   ],
   "description": "Kufta bozbash — a saffron lamb soup with big minced-meat balls stuffed with dried plum, chickpeas and potatoes, finished with dried mint.",
-  "description_bn": "কুফতা বোজবাশ — জাফরান দেওয়া ভেড়ার মাংসের স্যুপ, যাতে শুকনো আলুবোখারা ভরা বড় বড় মাংসের বল, ছোলা ও আলু থাকে এবং শুকনো পুদিনা দিয়ে শেষ করা হয়।"
+  "description_bn": "কুফতা বোজবাশ — জাফরান দেওয়া ভেড়ার মাংসের স্যুপ, যাতে শুকনো আলুবোখারা ভরা বড় বড় মাংসের বল, ছোলা ও আলু থাকে এবং শুকনো পুদিনা দিয়ে শেষ করা হয়।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "ayran-ashi",
@@ -4541,7 +4701,11 @@
    "capsicum"
   ],
   "description": "Ayran aşı — a cooling yogurt soup with rice, egg and dill, served chilled in summer.",
-  "description_bn": "আইরান আশি — ভাত, ডিম ও ডিল দিয়ে তৈরি ঠান্ডা দইয়ের স্যুপ, গ্রীষ্মে ঠান্ডা করে পরিবেশন করা হয়।"
+  "description_bn": "আইরান আশি — ভাত, ডিম ও ডিল দিয়ে তৈরি ঠান্ডা দইয়ের স্যুপ, গ্রীষ্মে ঠান্ডা করে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "qarabag-ketesi",
@@ -4651,7 +4815,11 @@
    "modhu"
   ],
   "description": "Qarabağ kətəsi — a sweet, buttery flatbread from Karabakh, golden and flaky with a vanilla-sugar filling.",
-  "description_bn": "কারাবাগ কেতেসি — কারাবাখের মিষ্টি, মাখনযুক্ত ফ্ল্যাটব্রেড, ভ্যানিলা-চিনির পুরসহ সোনালি ও ফ্লেকি।"
+  "description_bn": "কারাবাগ কেতেসি — কারাবাখের মিষ্টি, মাখনযুক্ত ফ্ল্যাটব্রেড, ভ্যানিলা-চিনির পুরসহ সোনালি ও ফ্লেকি।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "toyuq-qovurma",
@@ -4765,7 +4933,11 @@
    "ada"
   ],
   "description": "Toyuq qovurma — chicken fried with onion, tomato and peppers until golden, a homely Azerbaijani pan dish.",
-  "description_bn": "তোইউক কভুরমা — পেঁয়াজ, টমেটো ও মরিচ দিয়ে সোনালি করে ভাজা মুরগি, আজারবাইজানের ঘরোয়া প্যানের খাবার।"
+  "description_bn": "তোইউক কভুরমা — পেঁয়াজ, টমেটো ও মরিচ দিয়ে সোনালি করে ভাজা মুরগি, আজারবাইজানের ঘরোয়া প্যানের খাবার।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "semeni-halva",
@@ -4871,7 +5043,11 @@
    "almond"
   ],
   "description": "Səməni halva — a rich, dark halva made from sprouted wheat, flour, butter and sugar for Novruz.",
-  "description_bn": "সেমেনি হালভা — অঙ্কুরিত গম, ময়দা, মাখন ও চিনি দিয়ে তৈরি গাঢ় হালভা, নওরোজের জন্য বানানো হয়।"
+  "description_bn": "সেমেনি হালভা — অঙ্কুরিত গম, ময়দা, মাখন ও চিনি দিয়ে তৈরি গাঢ় হালভা, নওরোজের জন্য বানানো হয়।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "feseli",
@@ -4978,7 +5154,11 @@
    "vanilla-powder"
   ],
   "description": "Fəsəli — golden layered flatbread brushed with butter and turmeric, baked crisp and flaky.",
-  "description_bn": "ফেসেলি — মাখন ও হলুদ মাখানো সোনালি স্তরযুক্ত ফ্ল্যাটব্রেড, মুচমুচে ও ফ্লেকি করে বেক করা হয়।"
+  "description_bn": "ফেসেলি — মাখন ও হলুদ মাখানো সোনালি স্তরযুক্ত ফ্ল্যাটব্রেড, মুচমুচে ও ফ্লেকি করে বেক করা হয়।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lobia-qovurma",
@@ -5092,7 +5272,11 @@
    "holud"
   ],
   "description": "Lobia qovurma — green beans braised with chicken, tomato and egg, a homely Azerbaijani favourite.",
-  "description_bn": "লোবিয়া কভুরমা — মুরগি, টমেটো ও ডিম দিয়ে রান্না করা সবুজ শিম, আজারবাইজানের ঘরোয়া প্রিয় খাবার।"
+  "description_bn": "লোবিয়া কভুরমা — মুরগি, টমেটো ও ডিম দিয়ে রান্না করা সবুজ শিম, আজারবাইজানের ঘরোয়া প্রিয় খাবার।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "baliq-kababi",
@@ -5199,7 +5383,11 @@
    "sumac"
   ],
   "description": "Balıq kababı — sturgeon kebab grilled over coals with onion and lemon, a Caspian favourite.",
-  "description_bn": "বালিক কাবাবি — কয়লার আগুনে পেঁয়াজ ও লেবু দিয়ে ঝলসানো স্টার্জন কাবাব, কাস্পিয়ানের প্রিয় খাবার।"
+  "description_bn": "বালিক কাবাবি — কয়লার আগুনে পেঁয়াজ ও লেবু দিয়ে ঝলসানো স্টার্জন কাবাব, কাস্পিয়ানের প্রিয় খাবার।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "erishte",
@@ -5309,7 +5497,11 @@
    "capsicum"
   ],
   "description": "Əriştə — hand-cut homemade noodles served with spiced beef and onion, a comforting Azerbaijani noodle dish.",
-  "description_bn": "এরিশতে — হাতে কাটা ঘরের নুডলস মসলাদার গরুর মাংস ও পেঁয়াজের সঙ্গে পরিবেশন করা হয়, আজারবাইজানের আরামদায়ক নুডলসের খাবার।"
+  "description_bn": "এরিশতে — হাতে কাটা ঘরের নুডলস মসলাদার গরুর মাংস ও পেঁয়াজের সঙ্গে পরিবেশন করা হয়, আজারবাইজানের আরামদায়ক নুডলসের খাবার।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "quzu-qovurma",
@@ -5423,7 +5615,11 @@
    "ada"
   ],
   "description": "Quzu qovurma — tender lamb fried with onion, tomato and peppers, a hearty Azerbaijani pan dish.",
-  "description_bn": "কুজু কভুরমা — পেঁয়াজ, টমেটো ও মরিচ দিয়ে ভাজা নরম ভেড়ার মাংস, আজারবাইজানের ভরপুর প্যানের খাবার।"
+  "description_bn": "কুজু কভুরমা — পেঁয়াজ, টমেটো ও মরিচ দিয়ে ভাজা নরম ভেড়ার মাংস, আজারবাইজানের ভরপুর প্যানের খাবার।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "cizbiz",
@@ -5533,7 +5729,11 @@
    "ada"
   ],
   "description": "Cızbız — sizzling fried lamb liver with onion, tomato and peppers, finished with pomegranate.",
-  "description_bn": "চিজবিজ — পেঁয়াজ, টমেটো ও মরিচ দিয়ে ভাজা ভেড়ার কলিজা, শেষে ডালিম ছিটানো হয়।"
+  "description_bn": "চিজবিজ — পেঁয়াজ, টমেটো ও মরিচ দিয়ে ভাজা ভেড়ার কলিজা, শেষে ডালিম ছিটানো হয়।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bozbash-az",
@@ -5648,7 +5848,11 @@
    "dhonepata"
   ],
   "description": "Hearty lamb and chickpea soup with potatoes, a classic Azerbaijani broth.",
-  "description_bn": "আলু দিয়ে ভেড়ার মাংস ও ছোলার পুষ্টিকর স্যুপ, আজারবাইজানের ক্লাসিক ঝোল।"
+  "description_bn": "আলু দিয়ে ভেড়ার মাংস ও ছোলার পুষ্টিকর স্যুপ, আজারবাইজানের ক্লাসিক ঝোল।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tendir-choreyi-az",
@@ -5755,7 +5959,11 @@
    "rosemary"
   ],
   "description": "Flatbread baked on the walls of a clay tandoor oven, the daily bread of Azerbaijan.",
-  "description_bn": "মাটির তন্দুর চুলার দেয়ালে বেক করা ফ্ল্যাটব্রেড, আজারবাইজানের প্রতিদিনের রুটি।"
+  "description_bn": "মাটির তন্দুর চুলার দেয়ালে বেক করা ফ্ল্যাটব্রেড, আজারবাইজানের প্রতিদিনের রুটি।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gurze-az",
@@ -5865,7 +6073,11 @@
    "roshun"
   ],
   "description": "Twisted meat dumplings from the north of Azerbaijan, served with yoghurt.",
-  "description_bn": "উত্তর আজারবাইজানের পেঁচানো মাংসের ডাম্পলিং, দই দিয়ে পরিবেশিত হয়।"
+  "description_bn": "উত্তর আজারবাইজানের পেঁচানো মাংসের ডাম্পলিং, দই দিয়ে পরিবেশিত হয়।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "badimcan-qovurma-az",
@@ -5973,7 +6185,11 @@
    "parsley"
   ],
   "description": "Aubergine fried and simmered with tomato and onion, an Azerbaijani vegetable dish.",
-  "description_bn": "টমেটো ও পেঁয়াজ দিয়ে ভাজা ও রান্না করা বেগুন, আজারবাইজানের সবজির পদ।"
+  "description_bn": "টমেটো ও পেঁয়াজ দিয়ে ভাজা ও রান্না করা বেগুন, আজারবাইজানের সবজির পদ।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "umac-az",
@@ -6088,7 +6304,11 @@
    "parsley"
   ],
   "description": "Rustic soup with tiny hand-rubbed dough drops, an old Azerbaijani comfort soup.",
-  "description_bn": "হাতে গুঁড়ো করা ছোট ময়দার ফোঁটা দিয়ে গ্রামীণ স্যুপ, আজারবাইজানের পুরনো আরামের স্যুপ।"
+  "description_bn": "হাতে গুঁড়ো করা ছোট ময়দার ফোঁটা দিয়ে গ্রামীণ স্যুপ, আজারবাইজানের পুরনো আরামের স্যুপ।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sebzi-qovurma-az",
@@ -6198,7 +6418,11 @@
    "black-pepper"
   ],
   "description": "Lamb braised with spinach and fresh herbs, a green Azerbaijani qovurma.",
-  "description_bn": "পালং শাক ও তাজা ভেষজ দিয়ে রান্না করা ভেড়ার মাংস, আজারবাইজানের সবুজ কোভুরমা।"
+  "description_bn": "পালং শাক ও তাজা ভেষজ দিয়ে রান্না করা ভেড়ার মাংস, আজারবাইজানের সবুজ কোভুরমা।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nergiz-kebabi-az",
@@ -6313,7 +6537,11 @@
    "lemon"
   ],
   "description": "Meatballs with a golden egg in the centre, named after the narcissus flower.",
-  "description_bn": "মাঝখানে সোনালি ডিমসহ মাংসের বল, নার্গিস ফুলের নামে নামকরণ করা।"
+  "description_bn": "মাঝখানে সোনালি ডিমসহ মাংসের বল, নার্গিস ফুলের নামে নামকরণ করা।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tava-kebabi-az",
@@ -6423,7 +6651,11 @@
    "roshun"
   ],
   "description": "Pan-fried kebab patties topped with tomato and egg, an Azerbaijani home dish.",
-  "description_bn": "টমেটো ও ডিম দিয়ে ঢাকা কড়াইয়ে ভাজা কাবাবের টিকিয়া, আজারবাইজানের ঘরোয়া পদ।"
+  "description_bn": "টমেটো ও ডিম দিয়ে ঢাকা কড়াইয়ে ভাজা কাবাবের টিকিয়া, আজারবাইজানের ঘরোয়া পদ।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "buglama-az",
@@ -6533,7 +6765,11 @@
    "parsley"
   ],
   "description": "Lamb and vegetables steamed together in their own juices, the Azerbaijani buglama.",
-  "description_bn": "নিজের রসে একসাথে ভাপে রান্না করা ভেড়ার মাংস ও সবজি, আজারবাইজানের বুগলামা।"
+  "description_bn": "নিজের রসে একসাথে ভাপে রান্না করা ভেড়ার মাংস ও সবজি, আজারবাইজানের বুগলামা।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "baliq-levengi-az",
@@ -6644,7 +6880,11 @@
    "parsley"
   ],
   "description": "Fish stuffed with walnuts and onions, the Lankaran lavangi of southern Azerbaijan.",
-  "description_bn": "আখরোট ও পেঁয়াজ ভরা মাছ, দক্ষিণ আজারবাইজানের লাংকারানের লেভেঙ্গি।"
+  "description_bn": "আখরোট ও পেঁয়াজ ভরা মাছ, দক্ষিণ আজারবাইজানের লাংকারানের লেভেঙ্গি।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "sheker-chorek",
@@ -6747,7 +6987,11 @@
    "elach"
   ],
   "description": "Crumbly butter shortbread cookies made for Novruz.",
-  "description_bn": "নওরোজের জন্য বানানো মুচমুচে মাখনের শর্টব্রেড কুকি।"
+  "description_bn": "নওরোজের জন্য বানানো মুচমুচে মাখনের শর্টব্রেড কুকি।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "chigirtma-az",
@@ -6855,7 +7099,11 @@
    "dhonepata"
   ],
   "description": "Chicken simmered with onion and tomato, finished with beaten egg.",
-  "description_bn": "পেঁয়াজ ও টমেটো দিয়ে রান্না মুরগি, শেষে ডিম মিশিয়ে।"
+  "description_bn": "পেঁয়াজ ও টমেটো দিয়ে রান্না মুরগি, শেষে ডিম মিশিয়ে।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "fisinjan-az",
@@ -6968,7 +7216,11 @@
    "tomato-paste"
   ],
   "description": "Chicken braised in a dark, sweet-sour walnut and pomegranate sauce, served with plov.",
-  "description_bn": "আখরোট ও ডালিমের গাঢ় টক-মিষ্টি সসে রান্না মুরগি, প্লোভের সঙ্গে।"
+  "description_bn": "আখরোট ও ডালিমের গাঢ় টক-মিষ্টি সসে রান্না মুরগি, প্লোভের সঙ্গে।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lavangi-chicken",
@@ -7075,7 +7327,11 @@
    "sumac"
   ],
   "description": "Whole chicken stuffed with walnuts, onion and sour plum, roasted — a festive dish of the Talysh south.",
-  "description_bn": "আখরোট, পেঁয়াজ ও টক বরইয়ের পুর ভরা রোস্ট মুরগি, তালিশ অঞ্চলের উৎসবের পদ।"
+  "description_bn": "আখরোট, পেঁয়াজ ও টক বরইয়ের পুর ভরা রোস্ট মুরগি, তালিশ অঞ্চলের উৎসবের পদ।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "khangal-az",
@@ -7189,7 +7445,11 @@
    "tomato"
   ],
   "description": "Hand-cut pasta squares served with minced meat, onion and yoghurt.",
-  "description_bn": "হাতে কাটা পাস্তার টুকরো, কিমা মাংস, পেঁয়াজ ও দই দিয়ে পরিবেশন।"
+  "description_bn": "হাতে কাটা পাস্তার টুকরো, কিমা মাংস, পেঁয়াজ ও দই দিয়ে পরিবেশন।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "kuku-az",
@@ -7303,7 +7563,11 @@
    "lobon-mota"
   ],
   "description": "A thick herb omelette with spinach, parsley and walnut.",
-  "description_bn": "পালং শাক, ধনেপাতা ও আখরোট দিয়ে ঘন ভেষজ অমলেট।"
+  "description_bn": "পালং শাক, ধনেপাতা ও আখরোট দিয়ে ঘন ভেষজ অমলেট।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "gogal-az",
@@ -7418,7 +7682,11 @@
    "sugar"
   ],
   "description": "Savoury layered pastries coloured golden with turmeric and spiced with cumin.",
-  "description_bn": "হলুদে সোনালি, জিরায় মসলাদার নোনতা স্তরযুক্ত পেস্ট্রি।"
+  "description_bn": "হলুদে সোনালি, জিরায় মসলাদার নোনতা স্তরযুক্ত পেস্ট্রি।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "badambura",
@@ -7527,7 +7795,11 @@
    "lobon-mota"
   ],
   "description": "Flaky crescent pastries filled with ground almond, sugar and cardamom.",
-  "description_bn": "বাদাম, চিনি ও এলাচের পুর ভরা খাস্তা অর্ধচন্দ্রাকার পেস্ট্রি।"
+  "description_bn": "বাদাম, চিনি ও এলাচের পুর ভরা খাস্তা অর্ধচন্দ্রাকার পেস্ট্রি।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "saj-ichi",
@@ -7641,7 +7913,11 @@
    "butter"
   ],
   "description": "Meat and vegetables cooked together on a saj, a domed griddle — a shared Azerbaijani feast dish.",
-  "description_bn": "সাজ নামের গম্বুজাকার তাওয়ায় মাংস ও সবজি একসঙ্গে রান্না — আজারবাইজানের ভোজের পদ।"
+  "description_bn": "সাজ নামের গম্বুজাকার তাওয়ায় মাংস ও সবজি একসঙ্গে রান্না — আজারবাইজানের ভোজের পদ।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "nar-qovurma",
@@ -7752,7 +8028,11 @@
    "dhonepata"
   ],
   "description": "Chicken braised with pomegranate seeds and onion — sweet, sour and rich.",
-  "description_bn": "ডালিমের দানা ও পেঁয়াজে ভাজা মুরগি — মিষ্টি, টক ও সমৃদ্ধ স্বাদ।"
+  "description_bn": "ডালিমের দানা ও পেঁয়াজে ভাজা মুরগি — মিষ্টি, টক ও সমৃদ্ধ স্বাদ।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "bozartma",
@@ -7868,7 +8148,11 @@
    "black-pepper"
   ],
   "description": "A golden chicken stew with potato and tomato, flavoured with turmeric.",
-  "description_bn": "আলু ও টমেটো দিয়ে হলুদ-রঙা মুরগির স্টু।"
+  "description_bn": "আলু ও টমেটো দিয়ে হলুদ-রঙা মুরগির স্টু।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "pakhlava-az",
@@ -7922,7 +8206,7 @@
    "Serve at room temperature, store any leftovers covered in the fridge for up to 3 days, and reheat gently if you like it warm."
   ],
   "steps_bn": [
-   "ওভেন 180°C (350°F) তাপমাত্রায় গরম করুন এবং বেকিং ডিশে হালকা তেল মাখিয়ে বা বেকিং পেপার বিছিয়ে নিন, যাতে Pakhlava লেগে না যায়৤",
+   "ওভেন 180°সে (350°ফা) তাপমাত্রায় গরম করুন এবং বেকিং ডিশে হালকা তেল মাখিয়ে বা বেকিং পেপার বিছিয়ে নিন, যাতে Pakhlava লেগে না যায়৤",
    "ওপরের সব উপকরণ মেপে কাউন্টারে সাজিয়ে নিন, হাত ধুয়ে নিন এবং শুরু করার আগে পুরো রেসিপিটি একবার পড়ে নিন৤",
    "একটি বড় বাটিতে ডিম ও চিনি মাঝারি গতিতে প্রায় 3 মিনিট ফেটান, যতক্ষণ না মিশ্রণটি হালকা, ঘন ও ফুলে ওঠে৤",
    "গলানো মাখন, দুধ বা ক্রিম ও ভ্যানিলা দিয়ে কম গতিতে 1 মিনিট নাড়ুন, যতক্ষণ না সব মিশে যায়৤",
@@ -7979,7 +8263,11 @@
    "lemon"
   ],
   "description": "Azerbaijan's walnut-and-honey pastry, baked for Novruz.",
-  "description_bn": "আখরোট ও মধু দিয়ে আজারবাইজানের পেস্ট্রি, নওরোজের জন্য বেক করা হয়।"
+  "description_bn": "আখরোট ও মধু দিয়ে আজারবাইজানের পেস্ট্রি, নওরোজের জন্য বেক করা হয়।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shakarbura",
@@ -8031,7 +8319,7 @@
    "Serve at room temperature, store any leftovers covered in the fridge for up to 3 days, and reheat gently if you like it warm."
   ],
   "steps_bn": [
-   "ওভেন 180°C (350°F) তাপমাত্রায় গরম করুন এবং বেকিং ডিশে হালকা তেল মাখিয়ে বা বেকিং পেপার বিছিয়ে নিন, যাতে Shakarbura লেগে না যায়৤",
+   "ওভেন 180°সে (350°ফা) তাপমাত্রায় গরম করুন এবং বেকিং ডিশে হালকা তেল মাখিয়ে বা বেকিং পেপার বিছিয়ে নিন, যাতে Shakarbura লেগে না যায়৤",
    "ওপরের সব উপকরণ মেপে কাউন্টারে সাজিয়ে নিন, হাত ধুয়ে নিন এবং শুরু করার আগে পুরো রেসিপিটি একবার পড়ে নিন৤",
    "একটি বড় বাটিতে ডিম ও চিনি মাঝারি গতিতে প্রায় 3 মিনিট ফেটান, যতক্ষণ না মিশ্রণটি হালকা, ঘন ও ফুলে ওঠে৤",
    "গলানো মাখন, দুধ বা ক্রিম ও ভ্যানিলা দিয়ে কম গতিতে 1 মিনিট নাড়ুন, যতক্ষণ না সব মিশে যায়৤",
@@ -8087,7 +8375,11 @@
    "almond"
   ],
   "description": "Azerbaijan's buttery shortbread cookies, the Novruz favourite.",
-  "description_bn": "আজারবাইজানের মাখনের শর্টব্রেড কুকি, নওরোজের প্রিয় খাবার।"
+  "description_bn": "আজারবাইজানের মাখনের শর্টব্রেড কুকি, নওরোজের প্রিয় খাবার।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shirin-plov",
@@ -8197,7 +8489,11 @@
    "apricot"
   ],
   "description": "Azerbaijan's saffron rice cake with almond filling, the festive shah plov's sweet cousin.",
-  "description_bn": "বাদাম ভরা আজারবাইজানের জাফরান ভাতের কেক, উৎসবের শাহ প্লোভের মিষ্টি ভাই।"
+  "description_bn": "বাদাম ভরা আজারবাইজানের জাফরান ভাতের কেক, উৎসবের শাহ প্লোভের মিষ্টি ভাই।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "tike-kebab",
@@ -8307,7 +8603,11 @@
    "sumac"
   ],
   "description": "Azerbaijan's lamb kebab marinated with onion and paprika, grilled over charcoal.",
-  "description_bn": "পেঁয়াজ ও পাপরিকায় মেরিনেট করা আজারবাইজানের ভেড়ার কাবাব, কাঠকয়লায় গ্রিল করা হয়।"
+  "description_bn": "পেঁয়াজ ও পাপরিকায় মেরিনেট করা আজারবাইজানের ভেড়ার কাবাব, কাঠকয়লায় গ্রিল করা হয়।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "badimjan-dolmasi",
@@ -8415,7 +8715,11 @@
    "roshun"
   ],
   "description": "Azerbaijani eggplant stuffed with minced beef and tomato, the badımcan dolması.",
-  "description_bn": "কিমা গরুর মাংস ও টমেটো ভরা আজারবাইজানের বেগুন, বাদিমজান দোলমাসি।"
+  "description_bn": "কিমা গরুর মাংস ও টমেটো ভরা আজারবাইজানের বেগুন, বাদিমজান দোলমাসি।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "shah-plov",
@@ -8528,7 +8832,11 @@
    "black-pepper"
   ],
   "description": "Azerbaijan's crown plov baked in a crisp crust, the festive shah plov.",
-  "description_bn": "মচমচে খোসায় বেক করা আজারবাইজানের মুকুট প্লোভ, উৎসবের শাহ প্লোভ।"
+  "description_bn": "মচমচে খোসায় বেক করা আজারবাইজানের মুকুট প্লোভ, উৎসবের শাহ প্লোভ।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dushbara-az",
@@ -8641,7 +8949,11 @@
    "sour-cream"
   ],
   "description": "Azerbaijan's stuffed dumplings with beef and pomegranate, served with yoghurt.",
-  "description_bn": "গরুর মাংস ও ডালিম ভরা আজারবাইজানের ডাম্পলিং, দই দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "গরুর মাংস ও ডালিম ভরা আজারবাইজানের ডাম্পলিং, দই দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "blinchik-az",
@@ -8749,7 +9061,11 @@
    "modhu"
   ],
   "description": "Azerbaijan's thin crêpes served with jam or cheese, a breakfast favourite.",
-  "description_bn": "জ্যাম বা পনির দিয়ে পরিবেশন করা আজারবাইজানের পাতলা ক্রেপ, নাস্তার প্রিয় খাবার।"
+  "description_bn": "জ্যাম বা পনির দিয়ে পরিবেশন করা আজারবাইজানের পাতলা ক্রেপ, নাস্তার প্রিয় খাবার।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dovga",
@@ -8862,7 +9178,11 @@
    "black-pepper"
   ],
   "description": "Azerbaijani yogurt soup with rice and fresh herbs, served hot or cold.",
-  "description_bn": "আজারবাইজানের দইয়ের স্যুপ, চাল ও তাজা ভেষজ দিয়ে, গরম বা ঠান্ডা পরিবেশন করা হয়।"
+  "description_bn": "আজারবাইজানের দইয়ের স্যুপ, চাল ও তাজা ভেষজ দিয়ে, গরম বা ঠান্ডা পরিবেশন করা হয়।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "lyulya-kebab",
@@ -8973,7 +9293,11 @@
    "basil"
   ],
   "description": "Azerbaijani minced lamb kebab grilled on skewers, juicy with onion and sumac.",
-  "description_bn": "আজারবাইজানের কিমা করা ভেড়ার কাবাব, শিকে গ্রিল করা, পেঁয়াজ ও সুমাকে রসালো।"
+  "description_bn": "আজারবাইজানের কিমা করা ভেড়ার কাবাব, শিকে গ্রিল করা, পেঁয়াজ ও সুমাকে রসালো।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "piti",
@@ -9088,7 +9412,11 @@
    "sumac"
   ],
   "description": "Azerbaijani chickpea and lamb soup cooked in a clay pot.",
-  "description_bn": "মাটির পাত্রে রান্না করা আজারবাইজানি ছোলা ও ভেড়ার মাংসের স্যুপ।"
+  "description_bn": "মাটির পাত্রে রান্না করা আজারবাইজানি ছোলা ও ভেড়ার মাংসের স্যুপ।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "dolma-azerbaijan",
@@ -9205,7 +9533,11 @@
    "pudina"
   ],
   "description": "Minced meat and rice wrapped in vine leaves, served with yogurt.",
-  "description_bn": "আঙুর পাতায় মোড়ানো কিমা মাংস ও ভাত, দই দিয়ে পরিবেশন করা হয়।"
+  "description_bn": "আঙুর পাতায় মোড়ানো কিমা মাংস ও ভাত, দই দিয়ে পরিবেশন করা হয়।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "qutab",
@@ -9306,7 +9638,7 @@
   "nutrition_full_estimated": true,
   "core": [
    "moida",
-   "palak",
+   "spinach",
    "piyaj",
    "olive-oil",
    "dhonepata"
@@ -9316,7 +9648,11 @@
    "lemon"
   ],
   "description": "Thin crisp flatbread stuffed with spinach and herbs, folded and griddled.",
-  "description_bn": "পাতলা মচমচে রুটিতে পালং শাক ও ভেষজ ভরে ভাঁজ করে সেঁকা হয়।"
+  "description_bn": "পাতলা মচমচে রুটিতে পালং শাক ও ভেষজ ভরে ভাঁজ করে সেঁকা হয়।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "plov-azerbaijani",
@@ -9431,7 +9767,11 @@
    "saffron"
   ],
   "description": "Saffron rice with lamb, apricots and raisins — the heart of Azerbaijani feasts.",
-  "description_bn": "জাফরান ভাত ভেড়ার মাংস, খুবানি ও কিশমিশ দিয়ে — আজারবাইজানি উৎসবের প্রাণ।"
+  "description_bn": "জাফরান ভাত ভেড়ার মাংস, খুবানি ও কিশমিশ দিয়ে — আজারবাইজানি উৎসবের প্রাণ।",
+  "cuisines": [
+   "Azerbaijan"
+  ],
+  "unified_from": "both"
  },
  {
   "id": "azerbaijani-yukha-bread",
@@ -9529,10 +9869,12 @@
    "melted-butter"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Azerbaijani Yukha Bread is a Bread & Roti dish from Azerbaijan.",
+  "description_bn": "আজারবাইজানি ইউখা ব্রেড রেসিপি — Azerbaijan এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Azerbaijan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9634,10 +9976,12 @@
    "extra-flour"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Azerbaijani Yukha is a Bread & Roti dish from Azerbaijan.",
+  "description_bn": "আজারবাইজানি ইউখা রেসিপি — Azerbaijan এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Azerbaijan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9721,30 +10065,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 4032,
-   "protein": 156,
-   "carbs": 492,
-   "fat": 160,
-   "fiber_g": 22.9,
-   "sugar_g": 123.0,
-   "sodium_mg": 3175,
-   "saturated_fat_g": 48.3,
-   "vitamin_a_mcg": 478.9,
-   "vitamin_c_mg": 293.5,
-   "vitamin_d_mcg": 3.3,
-   "vitamin_e_mg": 14.0,
-   "vitamin_k_mcg": 374.0,
-   "vitamin_b1_mg": 1.6,
-   "vitamin_b6_mg": 4.5,
-   "vitamin_b12_mcg": 38.9,
-   "folate_mcg": 346.9,
-   "iron_mg": 28.0,
-   "calcium_mg": 623.3,
-   "potassium_mg": 5860.5,
-   "magnesium_mg": 481.1,
-   "zinc_mg": 47.2
+   "kcal": 3728.6,
+   "protein": 158.2,
+   "carbs": 568.7,
+   "fat": 120.2,
+   "fiber_g": 20.3,
+   "sugar_g": 113.5,
+   "sodium_mg": 2940,
+   "saturated_fat_g": 42.1,
+   "vitamin_a_mcg": 442.1,
+   "vitamin_c_mg": 271.7,
+   "vitamin_d_mcg": 3.1,
+   "vitamin_e_mg": 12.9,
+   "vitamin_k_mcg": 343.0,
+   "vitamin_b1_mg": 1.5,
+   "vitamin_b6_mg": 4.1,
+   "vitamin_b12_mcg": 36.1,
+   "folate_mcg": 319.7,
+   "iron_mg": 25.4,
+   "calcium_mg": 562.8,
+   "potassium_mg": 5388.0,
+   "magnesium_mg": 436.6,
+   "zinc_mg": 43.6
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "bashmoti",
@@ -9764,10 +10108,12 @@
    "hot-water",
    "dill"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Azerbaijani Lamb Plov is a Rice & Biryani dish from Azerbaijan.",
+  "description_bn": "আজারবাইজানি ল্যাম্ব প্লোভ রেসিপি — Azerbaijan এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Azerbaijan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -9891,10 +10237,12 @@
    "murgi-stock",
    "dill"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Azerbaijani Chicken Plov is a Rice & Biryani dish from Azerbaijan.",
+  "description_bn": "আজারবাইজানি চিকেন প্লভ রেসিপি — Azerbaijan এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Azerbaijan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10015,10 +10363,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Azerbaijani Cucumber Tomato Salad is a Salad & Sides dish from Azerbaijan.",
+  "description_bn": "আজারবাইজানি শসা-টমেটো সালাদ রেসিপি — Azerbaijan এর একটি Salad & Sides খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Azerbaijan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10138,10 +10488,12 @@
    "dim",
    "icing-sugar"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Azerbaijani Shekerbura is a Desserts & Sweets dish from Azerbaijan.",
+  "description_bn": "আজারবাইজানি শেকেরবুরা রেসিপি — Azerbaijan এর একটি Desserts & Sweets খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Azerbaijan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10218,7 +10570,7 @@
    "kcal": 824,
    "protein": 0,
    "carbs": 212,
-   "fat": 0,
+   "fat": 0.1,
    "fiber_g": 2.8,
    "sugar_g": 128.6,
    "sodium_mg": 18,
@@ -10250,13 +10602,15 @@
    "saffron-threads"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Azerbaijani Tea with Jam is a Drinks dish from Azerbaijan.",
+  "description_bn": "জ্যাম সহ আজারবাইজানি চা রেসিপি — Azerbaijan এর একটি Drinks খাবার।",
   "unmatched_ingredients": [
    "4 armudu glasses (pear-shaped tea glasses)",
    "1 small spoon, for the jam"
   ],
-  "cuisines": [],
+  "cuisines": [
+   "Azerbaijan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10371,10 +10725,12 @@
    "black-pepper",
    "vegetable-oil"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Azerbaijani Chicken Kebab is a BBQ & Grill dish from Azerbaijan.",
+  "description_bn": "আজারবাইজানি চিকেন কাবাব রেসিপি — Azerbaijan এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Azerbaijan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10490,14 +10846,15 @@
   "optional": [
    "butter",
    "natural-yoghurt",
-   "lemon-wedges"
+   "lemon-wedges",
+   "mixed-herbs"
   ],
-  "description": "",
-  "description_bn": "",
-  "unmatched_ingredients": [
-   "2 cups mixed fresh herbs (coriander, dill, parsley, spring onion), finely chopped"
+  "description": "Azerbaijani Qutab is a Breakfast dish from Azerbaijan.",
+  "description_bn": "আজারবাইজানি কুতাব রেসিপি — Azerbaijan এর একটি Breakfast খাবার।",
+  "unmatched_ingredients": [],
+  "cuisines": [
+   "Azerbaijan"
   ],
-  "cuisines": [],
   "unified_from": "blog"
  },
  {
@@ -10605,7 +10962,7 @@
    "dim",
    "white-rice-short-grain",
    "pani",
-   "palak",
+   "spinach",
    "dill",
    "dhone-gura",
    "pudina"
@@ -10615,10 +10972,12 @@
    "plain-flour",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Azerbaijani Dovga is a Soup dish from Azerbaijan.",
+  "description_bn": "আজারবাইজানি দোভগা রেসিপি — Azerbaijan এর একটি Soup খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Azerbaijan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10658,17 +11017,12 @@
    "Stir the yeast and sugar into the warm water and leave it for 10 minutes until it turns foamy. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
    "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Mix the flour and salt in a large bowl, then add the yeast water and the vegetable oil. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
-   "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Knead for about 10 minutes until the dough is smooth and soft. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
-   "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Cover the bowl and leave the dough to rise for 1 hour until it doubles in size. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
-   "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Divide the dough into 4 pieces and shape each one into a flat oval loaf. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
-   "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Press the centre of each loaf flat with your fingertips and sprinkle the sesame and nigella seeds on top. Work slowly and check how it looks and smells as you go, because a gentle golden colour and a warm, fresh smell tell you it is ready for the next step.",
    "Look, smell and taste as you go: the food should look golden or soft, smell warm and fresh, and if it smells sharp or burnt, turn the heat down to low at once.",
    "Leave the loaves to rise again for 20 minutes on a lined baking tray. Leave it in a warm, draught-free place, and do not rush the rise, because a slow rise gives a softer, lighter result.",
-   "Beginner tip: if the dough has not doubled in size, give it 15 more minutes in a warm place instead of shaping it early, because an under-risen dough bakes heavy and dense.",
    "Bake in a hot oven at 230°C for 12 to 15 minutes until golden and puffed. Use oven gloves when you handle the hot tray, and place it on a heatproof surface so it does not burn the worktop.",
    "Bake this loaf in your home oven, not in a clay tandoor oven; the home-oven version replaces the traditional method, and it still gives a golden crust."
   ],
@@ -10676,17 +11030,12 @@
    "ইস্ট ও চিনি কুসুম গরম পানিতে মিশিয়ে ১০ মিনিট রেখে দিন, যতক্ষণ না ফেনা ওঠে৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
    "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "একটি বড় বাটিতে ময়দা ও লবণ মিশিয়ে ইস্টের পানি ও উদ্ভিজ্জ তেল যোগ করুন৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
-   "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "প্রায় ১০ মিনিট মথুন, যতক্ষণ না ডো মসৃণ ও নরম হয়৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
-   "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "বাটিটি ঢেকে ১ ঘণ্টা রেখে দিন, যতক্ষণ না ডো ফুলে দ্বিগুণ হয়৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
-   "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "ডো ৪ ভাগে ভাগ করে প্রতিটি চ্যাপ্টা ডিম্বাকৃতি রুটির আকার দিন৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
-   "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "প্রতিটি রুটির মাঝখান আঙুল দিয়ে চেপে চ্যাপ্টা করে উপরে তিল ও কালোজিরা ছিটিয়ে দিন৤ ধীরে ধীরে কাজ করুন এবং দেখুন ও গন্ধ শুঁকে দেখুন, কারণ হালকা সোনালি রং ও তাজা উষ্ণ গন্ধ বলে দেয় এটি পরের ধাপের জন্য প্রস্তুত৤",
    "দেখুন, গন্ধ শুঁকুন ও স্বাদ দেখে এগিয়ে যান: খাবারটি সোনালি বা নরম দেখাতে হবে, গন্ধ উষ্ণ ও তাজা হতে হবে, এবং তীব্র বা পোড়া গন্ধ পেলে সঙ্গে সঙ্গে আঁচ কমিয়ে দিন৤",
    "লাইন দেওয়া বেকিং ট্রেতে রুটিগুলো আবার ২০ মিনিট ফুলতে দিন৤ গরম, বাতাসহীন জায়গায় রেখে দিন, এবং ফোলা তাড়াহুড়ো করে করবেন না, কারণ ধীরে ফুললে ফলাফল নরম ও হালকা হয়৤",
-   "নতুনদের জন্য পরামর্শ: ডো দ্বিগুণ না হলে গরম জায়গায় আরও ১৫ মিনিট রেখে দিন, আগেভাগে আকার দেবেন না, কারণ কম ফোলা ডো বেক করলে ভারী ও ঘন হয়৤",
    "২৩০° সেলসিয়াস গরম ওভেনে ১২ থেকে ১৫ মিনিট বেক করুন, যতক্ষণ না সোনালি হয় ও ফুলে ওঠে৤ গরম ট্রে ধরার সময় ওভেনের গ্লাভস ব্যবহার করুন এবং তাপ সহ্য করতে পারে এমন জায়গায় রাখুন, যাতে টেবিল পুড়ে না যায়৤",
    "এই রুটিটি মাটির তন্দুর ওভেনে নয়, আপনার বাড়ির ওভেনে বেক করুন; বাড়ির ওভেনের সংস্করণটি ঐতিহ্যবাহী পদ্ধতির বদলে ব্যবহার করা হয়েছে, এবং এতেও সোনালি খোসা হয়৤"
   ],
@@ -10734,10 +11083,12 @@
    "kalojira"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Azerbaijani Tandir Bread is a Bread & Roti dish from Azerbaijan.",
+  "description_bn": "আজারবাইজানি তন্দির রুটি রেসিপি — Azerbaijan এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Azerbaijan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10792,8 +11143,7 @@
    "Smell the smoke as it cooks: it should smell warm and woody, and a harsh acrid smell means the heat is too high.",
    "Grill the skewers for 5 minutes on each side. Keep a pair of long tongs and a clean plate ready before you start, so you never have to leave hot meat on the grill while you search for them.",
    "Turning them once, until the chicken is charred at the edges and cooked through. If the outside browns too fast, move the meat to a cooler part of the grill for 2 minutes, so the inside can catch up without burning.",
-   "Rest the skewers for 5 minutes, then slide the chicken off onto warm lavash and serve with the grilled peppers. Wash your hands after touching raw meat, keep the raw meat away from cooked food, and never put cooked meat back on the plate that held it raw.",
-   "Heat the grill until it is properly hot before the meat goes on, because meat on a cold grill sticks and cooks unevenly."
+   "Rest the skewers for 5 minutes, then slide the chicken off onto warm lavash and serve with the grilled peppers. Wash your hands after touching raw meat, keep the raw meat away from cooked food, and never put cooked meat back on the plate that held it raw."
   ],
   "steps_bn": [
    "একটি বড় বাটিতে কোরানো পেঁয়াজ, রসুন, টক দই, ডালিমের রস, তেল, প্যাপরিকা, হলুদ গুঁড়া, লবণ ও গোলমরিচ মিশিয়ে মেরিনেড তৈরি করুন৤ কাঁচা মাংস ধরার পর হাত ধুয়ে নিন, কাঁচা মাংস রান্না করা খাবার থেকে দূরে রাখুন, আর রান্না করা মাংস কাঁচা মাংস রাখা প্লেটে রাখবেন না৤",
@@ -10806,8 +11156,7 @@
    "রান্নার সময় ধোঁয়ার গন্ধ খেয়াল করুন: গরম ও কাঠের মতো গন্ধ আসা উচিত, আর তীব্র ঝাঁঝালো গন্ধ হলে আঁচ বেশি৤",
    "শিকগুলো প্রতিদিক ৫ মিনিট করে গ্রিল করুন৤ শুরু করার আগে লম্বা চিমটা ও পরিষ্কার প্লেট তৈরি রাখুন, যাতে গ্রিলে গরম মাংস রেখে সেগুলো খুঁজতে না হয়৤",
    "একবার উল্টে দিন, যতক্ষণ না মুরগির কিনারা পোড়া হয় ও ভেতরে পুরোপুরি সেদ্ধ হয়৤ বাইরে খুব তাড়াতাড়ি বাদামি হলে মাংস ২ মিনিটের জন্য গ্রিলের ঠান্ডা দিকে সরিয়ে নিন, যাতে পুড়ে না গিয়ে ভেতরটা রান্না হতে পারে৤",
-   "শিকগুলো ৫ মিনিট রেখে দিন, তারপর মুরগি গরম লাভাশে নামিয়ে গ্রিল করা ক্যাপসিকামসহ পরিবেশন করুন৤ কাঁচা মাংস ধরার পর হাত ধুয়ে নিন, কাঁচা মাংস রান্না করা খাবার থেকে দূরে রাখুন, আর রান্না করা মাংস কাঁচা মাংস রাখা প্লেটে রাখবেন না৤",
-   "মাংস দেওয়ার আগে গ্রিল ভালোভাবে গরম করে নিন, কারণ ঠান্ডা গ্রিলে মাংস লেগে যায় আর অসমানভাবে রান্না হয়৤"
+   "শিকগুলো ৫ মিনিট রেখে দিন, তারপর মুরগি গরম লাভাশে নামিয়ে গ্রিল করা ক্যাপসিকামসহ পরিবেশন করুন৤ কাঁচা মাংস ধরার পর হাত ধুয়ে নিন, কাঁচা মাংস রান্না করা খাবার থেকে দূরে রাখুন, আর রান্না করা মাংস কাঁচা মাংস রাখা প্লেটে রাখবেন না৤"
   ],
   "photos": [
    "/img/recipes/azerbaijani-tikka-kebab-1.webp",
@@ -10858,10 +11207,12 @@
    "capsicum",
    "lavash-flatbread"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Azerbaijani Tikka Kebab is a BBQ & Grill dish from Azerbaijan.",
+  "description_bn": "আজারবাইজানি টিক্কা কাবাব রেসিপি — Azerbaijan এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Azerbaijan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -10985,10 +11336,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Azerbaijani Plov is a Rice & Biryani dish from Azerbaijan.",
+  "description_bn": "আজারবাইজানীয় প্লভ রেসিপি — Azerbaijan এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Azerbaijan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11096,10 +11449,12 @@
    "ice"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Azerbaijani Cherry Sherbet is a Drinks dish from Azerbaijan.",
+  "description_bn": "আজারবাইজানি চেরি শরবত রেসিপি — Azerbaijan এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Azerbaijan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11175,30 +11530,30 @@
   "credit": "",
   "author_name": "Tahnur Nuraiz",
   "nutrition": {
-   "kcal": 5200,
-   "protein": 352,
-   "carbs": 248,
-   "fat": 308,
-   "fiber_g": 91.6,
-   "sugar_g": 39.8,
-   "sodium_mg": 993,
-   "saturated_fat_g": 75.2,
-   "vitamin_a_mcg": 493.9,
-   "vitamin_c_mg": 255.9,
-   "vitamin_d_mcg": 5.6,
-   "vitamin_e_mg": 57.1,
-   "vitamin_k_mcg": 481.4,
-   "vitamin_b1_mg": 5.7,
-   "vitamin_b6_mg": 9.2,
-   "vitamin_b12_mcg": 66.8,
-   "folate_mcg": 2203.5,
-   "iron_mg": 69.8,
-   "calcium_mg": 1257.4,
-   "potassium_mg": 13061.5,
-   "magnesium_mg": 1462.4,
-   "zinc_mg": 87.2
+   "kcal": 2800.9,
+   "protein": 165.6,
+   "carbs": 255.9,
+   "fat": 125.9,
+   "fiber_g": 49.3,
+   "sugar_g": 21.4,
+   "sodium_mg": 535,
+   "saturated_fat_g": 38.7,
+   "vitamin_a_mcg": 266.1,
+   "vitamin_c_mg": 137.9,
+   "vitamin_d_mcg": 3.0,
+   "vitamin_e_mg": 30.7,
+   "vitamin_k_mcg": 259.3,
+   "vitamin_b1_mg": 3.1,
+   "vitamin_b6_mg": 4.9,
+   "vitamin_b12_mcg": 36.0,
+   "folate_mcg": 1186.9,
+   "iron_mg": 37.6,
+   "calcium_mg": 677.3,
+   "potassium_mg": 7035.4,
+   "magnesium_mg": 787.7,
+   "zinc_mg": 47.0
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "halal-lamb",
@@ -11214,10 +11569,12 @@
    "pudina",
    "pani"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Azerbaijani Piti Stew is a Curry dish from Azerbaijan.",
+  "description_bn": "আজারবাইজানি পিতি স্টু রেসিপি — Azerbaijan এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Azerbaijan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11333,10 +11690,12 @@
    "paprika",
    "lobon-chikon"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Azerbaijani Khingal is a Noodles & Pasta dish from Azerbaijan.",
+  "description_bn": "আজারবাইজানি খিঙ্গাল রেসিপি — Azerbaijan এর একটি Noodles & Pasta খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Azerbaijan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11449,10 +11808,12 @@
    "parsley",
    "tomato"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Azerbaijani Lyulya Kebab is a BBQ & Grill dish from Azerbaijan.",
+  "description_bn": "আজারবাইজানি লুলিয়া কাবাব রেসিপি — Azerbaijan এর একটি BBQ & Grill খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Azerbaijan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11550,10 +11911,12 @@
    "mint-leaves"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Azerbaijani Tea is a Drinks dish from Azerbaijan.",
+  "description_bn": "আজারবাইজানি চা রেসিপি — Azerbaijan এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Azerbaijan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11675,10 +12038,12 @@
    "black-pepper",
    "lavash-bread"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Azerbaijani Piti is a Curry dish from Azerbaijan.",
+  "description_bn": "আজারবাইজানি পিতি রেসিপি — Azerbaijan এর একটি Curry খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Azerbaijan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11797,10 +12162,12 @@
    "lobon-chikon",
    "black-pepper"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Azerbaijani Shah Plov is a Rice & Biryani dish from Azerbaijan.",
+  "description_bn": "আজারবাইজানি শাহ প্লভ রেসিপি — Azerbaijan এর একটি Rice & Biryani খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Azerbaijan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -11878,7 +12245,7 @@
    "fat": 16,
    "fiber_g": 5.5,
    "sugar_g": 32.0,
-   "sodium_mg": 5700,
+   "sodium_mg": 1386,
    "saturated_fat_g": 9.8,
    "vitamin_a_mcg": 363.7,
    "vitamin_c_mg": 108.2,
@@ -11895,7 +12262,7 @@
    "magnesium_mg": 130.4,
    "zinc_mg": 3.7
   },
-  "nutrition_estimated": false,
+  "nutrition_estimated": true,
   "nutrition_full_estimated": true,
   "core": [
    "plain-yogurt",
@@ -11908,10 +12275,12 @@
    "ice"
   ],
   "optional": [],
-  "description": "",
-  "description_bn": "",
+  "description": "Azerbaijani Ayran is a Drinks dish from Azerbaijan.",
+  "description_bn": "আজারবাইজানি আয়রান রেসিপি — Azerbaijan এর একটি Drinks খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Azerbaijan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -12026,10 +12395,12 @@
    "sesame-seeds",
    "moida"
   ],
-  "description": "",
-  "description_bn": "",
+  "description": "Tandir Bread is a Bread & Roti dish from Azerbaijan.",
+  "description_bn": "তান্দির রুটি রেসিপি — Azerbaijan এর একটি Bread & Roti খাবার।",
   "unmatched_ingredients": [],
-  "cuisines": [],
+  "cuisines": [
+   "Azerbaijan"
+  ],
   "unified_from": "blog"
  },
  {
@@ -12092,7 +12463,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 595.2,
    "protein": 70.2,
@@ -12136,7 +12507,10 @@
   "description": "Comforting chicken soup with potato, carrot and celery.",
   "description_bn": "আলু, গাজর ও সেলারি দিয়ে তৈরি সান্ত্বনাদায়ক মুরগির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-fish-soup",
@@ -12198,7 +12572,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 377.2,
    "protein": 35.5,
@@ -12242,7 +12616,10 @@
   "description": "Light fish soup with tomato, celery and fresh herbs.",
   "description_bn": "টমেটো, সেলারি ও তাজা ভেষজ দিয়ে তৈরি হালকা মাছের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-veg-soup",
@@ -12282,7 +12659,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Potato, Carrot, Celery, Onion, Tomato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Potato, Carrot, Celery, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Potato, Carrot, Celery and Tomato and stir to mix everything together.",
@@ -12292,7 +12669,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আলু, গাজর, সেলারি, পেঁয়াজ, টমেটো ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "আলু, গাজর, সেলারি, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "আলু, গাজর, সেলারি ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12304,7 +12681,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 289.5,
    "protein": 11.2,
@@ -12348,7 +12725,10 @@
   "description": "Simple vegetable soup with potato, carrot and parsley.",
   "description_bn": "আলু, গাজর ও পার্সলে দিয়ে তৈরি সরল সবজির ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-noodle-soup",
@@ -12388,7 +12768,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Egg Noodles, Chicken, Onion and Carrot — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and Black Pepper and stir until fragrant.",
    "Add Egg Noodles, Chicken and Carrot and stir to mix everything together.",
@@ -12398,7 +12778,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ডিমের নুডলস, মুরগি, পেঁয়াজ ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ডিমের নুডলস, মুরগি ও গাজর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -12410,7 +12790,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 863.7,
    "protein": 81.4,
@@ -12454,7 +12834,10 @@
   "description": "Hearty noodle soup with chicken, carrot and herbs.",
   "description_bn": "মুরগি, গাজর ও ভেষজ দিয়ে তৈরি সমৃদ্ধ নুডলসের ঝোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-bean-salad",
@@ -12492,8 +12875,8 @@
    "রসুন"
   ],
   "steps_en": [
-   "Wash Rajma, Onion, Tomato and Lemon and cut into even pieces.",
-   "Put Rajma, Tomato and Lemon in a large bowl.",
+   "Wash Kidney Beans, Onion, Tomato and Lemon and cut into even pieces.",
+   "Put Kidney Beans, Tomato and Lemon in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Sprinkle over Coriander Leaves and toss once more.",
    "Add Black Pepper, Capsicum and Garlic and mix once more.",
@@ -12512,7 +12895,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 801.0,
    "protein": 40.4,
@@ -12555,7 +12938,10 @@
   "description": "Fresh bean salad with tomato, onion and lemon.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে তৈরি তাজা শিমের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-beet-salad",
@@ -12593,7 +12979,7 @@
    "পার্সলে"
   ],
   "steps_en": [
-   "Wash Beetroot, Walnut and Onion and cut into even pieces.",
+   "Wash Beetroot and Onion and cut into even pieces.",
    "Put Beetroot and Walnut in a large bowl.",
    "Drizzle over Olive Oil and toss gently.",
    "Sprinkle over Garlic and Coriander Leaves and toss once more.",
@@ -12602,7 +12988,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "বিটরুট, আখরোট ও পেঁয়াজ ধুয়ে সমান টুকরো করে কাটুন।",
+   "বিটরুট ও পেঁয়াজ ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে বিটরুট ও আখরোট রাখুন।",
    "উপরে জলপাই তেল ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে রসুন ও ধনেপাতা ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -12613,7 +12999,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 517.8,
    "protein": 10.0,
@@ -12656,7 +13042,10 @@
   "description": "Earthy beet salad with walnuts, garlic and herbs.",
   "description_bn": "আখরোট, রসুন ও ভেষজ দিয়ে তৈরি মাটির স্বাদের বিটের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-eggplant-salad",
@@ -12694,8 +13083,8 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash Brinjal, Tomato, Onion and Lemon and cut into even pieces.",
-   "Put Brinjal, Tomato and Lemon in a large bowl.",
+   "Wash Eggplant, Tomato, Onion and Lemon and cut into even pieces.",
+   "Put Eggplant, Tomato and Lemon in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Sprinkle over Coriander Leaves and toss once more.",
    "Add Garlic, Black Pepper and Capsicum and mix once more.",
@@ -12714,7 +13103,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 339.0,
    "protein": 6.5,
@@ -12757,7 +13146,10 @@
   "description": "Smoky aubergine salad with tomato, onion and lemon.",
   "description_bn": "টমেটো, পেঁয়াজ ও লেবু দিয়ে তৈরি ধোঁয়াটে বেগুনের সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-potato-salad",
@@ -12795,7 +13187,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash Potato, Egg, Onion, Mayonnaise and Parsley and cut into even pieces.",
+   "Wash Potato, Egg and Onion and cut into even pieces.",
    "Put Potato, Egg and Mayonnaise in a large bowl.",
    "Drizzle over Mayonnaise and toss gently.",
    "Sprinkle over Black Pepper and toss once more.",
@@ -12804,7 +13196,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "আলু, ডিম, পেঁয়াজ, মেয়োনিজ ও পার্সলে ধুয়ে সমান টুকরো করে কাটুন।",
+   "আলু, ডিম ও পেঁয়াজ ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে আলু, ডিম ও মেয়োনিজ রাখুন।",
    "উপরে মেয়োনিজ ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "উপরে গোলমরিচ ছড়িয়ে আরও একবার মিশিয়ে নিন।",
@@ -12815,7 +13207,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 483.6,
    "protein": 20.5,
@@ -12858,7 +13250,10 @@
   "description": "Classic potato salad with egg, onion and mayonnaise.",
   "description_bn": "ডিম, পেঁয়াজ ও মেয়োনিজ দিয়ে তৈরি ধ্রুপদী আলুর সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-apricot-jam",
@@ -12894,7 +13289,7 @@
    "গোলাপ জল"
   ],
   "steps_en": [
-   "Wash and prepare Apricot, Sugar, Lemon, Water and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Apricot and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Apricot, Sugar, Lemon, Water, Vanilla Bean and Rose Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -12903,7 +13298,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "খুবানি, চিনি, লেবু, পানি ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "খুবানি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "খুবানি, চিনি, লেবু, পানি, ভ্যানিলা বিন ও গোলাপ জল দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -12914,7 +13309,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 294.2,
    "protein": 8.4,
@@ -12956,7 +13351,10 @@
   "description": "Golden apricot jam, sweet with a touch of lemon.",
   "description_bn": "লেবুর হালকা টক ভাবসহ সোনালি খুবানির জ্যাম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-cherry-jam",
@@ -12992,7 +13390,7 @@
    "গোলাপ জল"
   ],
   "steps_en": [
-   "Wash and prepare Cherry, Sugar, Lemon, Water and Vanilla Bean — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cherry and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Cherry, Sugar, Lemon, Water, Vanilla Bean and Rose Water and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -13001,7 +13399,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "চেরি, চিনি, লেবু, পানি ও ভ্যানিলা বিন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "চেরি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "চেরি, চিনি, লেবু, পানি, ভ্যানিলা বিন ও গোলাপ জল দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -13012,7 +13410,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 296.2,
    "protein": 8.0,
@@ -13054,7 +13452,10 @@
   "description": "Deep red cherry jam with lemon and vanilla.",
   "description_bn": "লেবু ও ভ্যানিলা দিয়ে তৈরি গাঢ় লাল চেরির জ্যাম।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-beef-soup",
@@ -13094,7 +13495,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Onion, Potato, Carrot, Tomato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Onion, Potato, Carrot and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Beef, Potato, Carrot and Tomato and stir to mix everything together.",
@@ -13104,7 +13505,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, পেঁয়াজ, আলু, গাজর, টমেটো ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, পেঁয়াজ, আলু, গাজর ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর মাংস, আলু, গাজর ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13116,7 +13517,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 782.5,
    "protein": 60.9,
@@ -13160,7 +13561,10 @@
   "description": "Hearty beef soup with potato, carrot and fresh parsley.",
   "description_bn": "আলু, গাজর ও তাজা পার্সলে দিয়ে ঘন গরুর মাংসের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-mushroom-soup",
@@ -13200,7 +13604,7 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Mushroom, Onion, Potato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Mushroom, Onion and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Mushroom, Potato and Cream and stir to mix everything together.",
@@ -13210,7 +13614,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মাশরুম, পেঁয়াজ, আলু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মাশরুম, পেঁয়াজ ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মাশরুম, আলু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13222,7 +13626,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 508.4,
    "protein": 12.3,
@@ -13266,7 +13670,10 @@
   "description": "Creamy mushroom soup with potato and fresh parsley.",
   "description_bn": "আলু ও তাজা পার্সলে দিয়ে মোলায়েম মাশরুম স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-carrot-soup",
@@ -13306,7 +13713,7 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Carrot, Onion, Potato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Carrot, Onion and Potato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Carrot, Potato and Cream and stir to mix everything together.",
@@ -13316,7 +13723,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গাজর, পেঁয়াজ, আলু ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গাজর, পেঁয়াজ ও আলু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গাজর, আলু ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13328,7 +13735,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 516.4,
    "protein": 8.6,
@@ -13372,7 +13779,10 @@
   "description": "Smooth carrot soup with potato, butter and cream.",
   "description_bn": "আলু, মাখন ও ক্রিম দিয়ে মোলায়েম গাজরের স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-cabbage-soup",
@@ -13412,7 +13822,7 @@
    "ক্যাপসিকাম"
   ],
   "steps_en": [
-   "Wash and prepare Cabbage, Onion, Potato, Tomato, Carrot and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Cabbage, Onion, Potato, Tomato and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Cabbage, Potato, Tomato and Carrot and stir to mix everything together.",
@@ -13422,7 +13832,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "বাঁধাকপি, পেঁয়াজ, আলু, টমেটো, গাজর ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বাঁধাকপি, পেঁয়াজ, আলু, টমেটো ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বাঁধাকপি, আলু, টমেটো ও গাজর দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13434,7 +13844,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 320.0,
    "protein": 10.9,
@@ -13478,7 +13888,10 @@
   "description": "Light cabbage soup with potato, tomato and carrot.",
   "description_bn": "আলু, টমেটো ও গাজর দিয়ে হালকা বাঁধাকপির স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-tomato-soup",
@@ -13518,7 +13931,7 @@
    "বেসিল"
   ],
   "steps_en": [
-   "Wash and prepare Tomato, Onion, Carrot and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Tomato, Onion and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat Butter and Cream in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Tomato, Carrot and Cream and stir to mix everything together.",
@@ -13528,7 +13941,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "টমেটো, পেঁয়াজ, গাজর ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "টমেটো, পেঁয়াজ ও গাজর ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও ক্রিম গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "টমেটো, গাজর ও ক্রিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13540,7 +13953,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 419.2,
    "protein": 6.6,
@@ -13584,7 +13997,10 @@
   "description": "Smooth tomato soup with carrot, butter and cream.",
   "description_bn": "গাজর, মাখন ও ক্রিম দিয়ে মোলায়েম টমেটো স্যুপ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-chicken-stew",
@@ -13624,17 +14040,17 @@
    "বেগুন"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Onion, Tomato, Potato, Capsicum and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion, Tomato, Potato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Chicken, Tomato, Potato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and the stew has thickened a little.",
-   "Stir in Lemon and Eggplant (Brinjal) near the end so they stay fresh.",
+   "Stir in Lemon and Eggplant near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, পেঁয়াজ, টমেটো, আলু, ক্যাপসিকাম ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ, টমেটো, আলু ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, টমেটো, আলু ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13646,7 +14062,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 609.0,
    "protein": 71.5,
@@ -13690,7 +14106,10 @@
   "description": "Hearty chicken stew with potato, tomato and sweet pepper.",
   "description_bn": "আলু, টমেটো ও মিষ্টি মরিচ দিয়ে ঘন মুরগির স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-lamb-stew",
@@ -13730,17 +14149,17 @@
    "বেগুন"
   ],
   "steps_en": [
-   "Wash and prepare Lamb, Onion, Tomato, Potato, Capsicum and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lamb, Onion, Tomato, Potato and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Lamb, Tomato, Potato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and the stew has thickened a little.",
-   "Stir in Lemon and Eggplant (Brinjal) near the end so they stay fresh.",
+   "Stir in Lemon and Eggplant near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ভেড়ার মাংস, পেঁয়াজ, টমেটো, আলু, ক্যাপসিকাম ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার মাংস, পেঁয়াজ, টমেটো, আলু ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভেড়ার মাংস, টমেটো, আলু ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13752,7 +14171,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 765.0,
    "protein": 47.1,
@@ -13796,7 +14215,10 @@
   "description": "Slow cooked lamb stew with potato, tomato and sweet pepper.",
   "description_bn": "আলু, টমেটো ও মিষ্টি মরিচ দিয়ে ধীরে রান্না ভেড়ার মাংসের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-beef-stew",
@@ -13836,7 +14258,7 @@
    "পাপরিকা"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Onion, Carrot, Potato, Tomato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Onion, Carrot, Potato and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Beef, Carrot, Potato and Tomato and stir to mix everything together.",
@@ -13846,7 +14268,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, পেঁয়াজ, গাজর, আলু, টমেটো ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, পেঁয়াজ, গাজর, আলু ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর মাংস, গাজর, আলু ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13858,7 +14280,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 782.1,
    "protein": 61.1,
@@ -13902,7 +14324,10 @@
   "description": "Hearty beef stew with carrot, potato and tomato.",
   "description_bn": "গাজর, আলু ও টমেটো দিয়ে ঘন গরুর মাংসের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-fish-stew",
@@ -13942,7 +14367,7 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Trout, Onion, Tomato, Capsicum, Parsley and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Trout, Onion, Tomato, Capsicum and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Trout, Tomato, Capsicum and Lemon and stir to mix everything together.",
@@ -13952,7 +14377,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "ট্রাউট মাছ, পেঁয়াজ, টমেটো, ক্যাপসিকাম, পার্সলে ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ট্রাউট মাছ, পেঁয়াজ, টমেটো, ক্যাপসিকাম ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ট্রাউট মাছ, টমেটো, ক্যাপসিকাম ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -13964,7 +14389,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 483.8,
    "protein": 49.4,
@@ -14008,7 +14433,10 @@
   "description": "Light fish stew with tomato, pepper and fresh herbs.",
   "description_bn": "টমেটো, মরিচ ও তাজা ভেষজ দিয়ে হালকা মাছের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-eggplant-stew",
@@ -14048,17 +14476,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Tomato, Onion, Capsicum and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Eggplant, Tomato, Onion and Capsicum — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Eggplant (Brinjal), Tomato and Capsicum and stir to mix everything together.",
+   "Add Eggplant, Tomato and Capsicum and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and the stew has thickened a little.",
    "Stir in Lemon and Coriander Leaves near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেগুন, টমেটো, পেঁয়াজ, ক্যাপসিকাম ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বেগুন, টমেটো, পেঁয়াজ ও ক্যাপসিকাম ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "বেগুন, টমেটো ও ক্যাপসিকাম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14070,7 +14498,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 342.6,
    "protein": 6.8,
@@ -14114,7 +14542,10 @@
   "description": "Braised eggplant stew with tomato, pepper and garlic.",
   "description_bn": "টমেটো, মরিচ ও রসুন দিয়ে রান্না বেগুনের স্টু।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-walnut-chicken",
@@ -14154,7 +14585,7 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Walnut, Onion, Lemon, Parsley and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Onion, Lemon and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Olive Oil in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
    "Add Chicken, Walnut, Lemon and Tomato and stir to mix everything together.",
@@ -14164,7 +14595,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, আখরোট, পেঁয়াজ, লেবু, পার্সলে ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, পেঁয়াজ, লেবু ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে জলপাই তেল গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "মুরগি, আখরোট, লেবু ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14176,7 +14607,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 801.3,
    "protein": 70.5,
@@ -14220,7 +14651,10 @@
   "description": "Chicken cooked with walnut, onion and lemon.",
   "description_bn": "আখরোট, পেঁয়াজ ও লেবু দিয়ে রান্না করা মুরগি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-beef-plov",
@@ -14264,17 +14698,17 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Beef, Long-Grain White Rice, Onion, Carrot, Kishmish (Raisins) and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Beef, Long-Grain White Rice, Onion, Carrot and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Cinnamon, Cardamom and Cumin and stir until fragrant.",
-   "Add Beef, Long-Grain White Rice, Carrot, Kishmish (Raisins) and Tomato and stir to mix everything together.",
+   "Add Beef, Long-Grain White Rice, Carrot, Raisins and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Lemon and Coriander Leaves near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "গরুর মাংস, লম্বা দানার সাদা চাল, পেঁয়াজ, গাজর, কিশমিশ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর মাংস, লম্বা দানার সাদা চাল, পেঁয়াজ, গাজর ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর দারুচিনি, এলাচ ও জিরা দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "গরুর মাংস, লম্বা দানার সাদা চাল, গাজর, কিশমিশ ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14286,7 +14720,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1543.1,
    "protein": 71.8,
@@ -14332,7 +14766,10 @@
   "description": "Fragrant beef plov with carrot, raisins and warm spices.",
   "description_bn": "গাজর, কিশমিশ ও মসলা দিয়ে তৈরি সুগন্ধি গরুর পোলাও।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-spinach-qutab",
@@ -14370,17 +14807,17 @@
    "দই"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Spinach and Onion — cut them into even pieces so they cook at the same speed.",
-   "Heat Butter and Yogurt (Doi) in a large pot over medium heat.",
+   "Wash and prepare Spinach and Onion — cut them into even pieces so they cook at the same speed.",
+   "Heat Butter and Yogurt in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Coriander Leaves, Black Pepper and Sumac and stir until fragrant.",
-   "Add Moida (Refined Flour) and Spinach and stir to mix everything together.",
+   "Add Refined Flour and Spinach and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Lemon and Yogurt (Doi) near the end so they stay fresh.",
+   "Stir in Lemon and Yogurt near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, পালং শাক ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "পালং শাক ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও দই গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা, গোলমরিচ ও সুমাক দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা ও পালং শাক দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14392,7 +14829,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 993.3,
    "protein": 29.4,
@@ -14435,7 +14872,10 @@
   "description": "Thin pastry filled with spinach, onion and sumac.",
   "description_bn": "পালং শাক, পেঁয়াজ ও সুমাক দিয়ে ভরা পাতলা পেস্ট্রি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-pumpkin-qutab",
@@ -14473,17 +14913,17 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Pumpkin, Onion and Sugar — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Pumpkin and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Cinnamon and Black Pepper and stir until fragrant.",
-   "Add Moida (Refined Flour), Pumpkin and Sugar and stir to mix everything together.",
+   "Add Refined Flour, Pumpkin and Sugar and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Walnut and Lemon near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, কুমড়া, পেঁয়াজ ও চিনি ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুমড়া ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর দারুচিনি ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, কুমড়া ও চিনি দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -14495,7 +14935,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1160.9,
    "protein": 28.2,
@@ -14538,7 +14978,10 @@
   "description": "Thin pastry filled with sweet spiced pumpkin.",
   "description_bn": "মিষ্টি মসলাদার কুমড়া দিয়ে ভরা পাতলা পেস্ট্রি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-green-bean-plov",
@@ -14600,7 +15043,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1008.8,
    "protein": 22.0,
@@ -14644,7 +15087,10 @@
   "description": "Green bean plov with tomato, herbs and butter.",
   "description_bn": "টমেটো, ভেষজ ও মাখন দিয়ে তৈরি সবুজ শিমের পোলাও।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-grilled-eggplant",
@@ -14684,16 +15130,16 @@
    "ধনেপাতা"
   ],
   "steps_en": [
-   "Wash and prepare Eggplant (Brinjal), Tomato, Onion, Parsley and Lemon — cut them into even pieces so they cook at the same speed.",
-   "Rub Eggplant (Brinjal), Tomato and Lemon all over with Garlic and Black Pepper.",
+   "Wash and prepare Eggplant, Tomato, Onion and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Rub Eggplant, Tomato and Lemon all over with Garlic and Black Pepper.",
    "Brush the grill pan with Olive Oil and heat it over medium-high heat.",
-   "Grill Eggplant (Brinjal), Tomato and Lemon until cooked through and lightly charred at the edges, turning once.",
+   "Grill Eggplant, Tomato and Lemon until cooked through and lightly charred at the edges, turning once.",
    "Serve with Capsicum and Coriander Leaves on the side.",
    "Sprinkle over Parsley and squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেগুন, টমেটো, পেঁয়াজ, পার্সলে ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বেগুন, টমেটো, পেঁয়াজ ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বেগুন, টমেটো ও লেবু-এর গায়ে রসুন ও গোলমরিচ ভালো করে মাখুন।",
    "গ্রিল প্যানে জলপাই তেল মাখিয়ে মাঝারি-বেশি আঁচে গরম করুন।",
    "বেগুন, টমেটো ও লেবু গ্রিল করুন, একবার উল্টে, যতক্ষণ না ভালোভাবে রান্না হয় ও কিনারায় হালকা পোড়া দাগ পড়ে।",
@@ -14704,7 +15150,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 342.6,
    "protein": 6.8,
@@ -14748,7 +15194,10 @@
   "description": "Grilled eggplant with tomato, garlic and parsley.",
   "description_bn": "টমেটো, রসুন ও পার্সলে দিয়ে গ্রিল করা বেগুন।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-yogurt-cucumber",
@@ -14787,7 +15236,7 @@
   ],
   "steps_en": [
    "Wash and prepare Cucumber — cut them into even pieces so they cook at the same speed.",
-   "Heat Yogurt (Doi) and Olive Oil in a large pot over medium heat.",
+   "Heat Yogurt and Olive Oil in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves, Mint and Black Pepper and stir until fragrant.",
    "Add Cucumber and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -14808,7 +15257,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 322.0,
    "protein": 7.4,
@@ -14851,7 +15300,10 @@
   "description": "Cool yogurt with cucumber, garlic and mint.",
   "description_bn": "শসা, রসুন ও পুদিনা দিয়ে ঠান্ডা দই।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-honey-cake",
@@ -14889,9 +15341,9 @@
    "ভ্যানিলা বিন"
   ],
   "steps_en": [
-   "Measure out Moida (Refined Flour), Egg, Baking Powder, Walnut and Sugar so everything is ready before you start.",
+   "Measure out Refined Flour, Egg, Baking Powder, Walnut and Sugar so everything is ready before you start.",
    "Melt Butter and stir in Cinnamon until fragrant, then mix into the bowl.",
-   "Mix Moida (Refined Flour), Egg, Baking Powder, Walnut and Sugar together in a large bowl until well combined.",
+   "Mix Refined Flour, Egg, Baking Powder, Walnut and Sugar together in a large bowl until well combined.",
    "Fold in Lemon and Vanilla Bean.",
    "Tip everything into a baking dish and bake until set and golden on top.",
    "Check that the centre is set before taking it out of the oven.",
@@ -14909,7 +15361,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1261.9,
    "protein": 38.9,
@@ -14952,7 +15404,10 @@
   "description": "Spiced walnut cake sweetened with honey.",
   "description_bn": "মধু দিয়ে মিষ্টি করা মসলাদার আখরোটের কেক।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-saffron-rice",
@@ -14990,17 +15445,17 @@
    "পেস্তা বাদাম"
   ],
   "steps_en": [
-   "Wash and prepare Long-Grain White Rice, Onion and Kishmish (Raisins) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Long-Grain White Rice and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Saffron, Cardamom and Cinnamon and stir until fragrant.",
-   "Add Long-Grain White Rice and Kishmish (Raisins) and stir to mix everything together.",
+   "Add Long-Grain White Rice and Raisins and stir to mix everything together.",
    "Cover, lower the heat, and cook until the rice is tender.",
-   "Stir in Lemon and Pistachio (Pesta Badam) near the end so they stay fresh.",
+   "Stir in Lemon and Pistachio near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "লম্বা দানার সাদা চাল, পেঁয়াজ ও কিশমিশ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লম্বা দানার সাদা চাল ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর জাফরান, এলাচ ও দারুচিনি দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "লম্বা দানার সাদা চাল ও কিশমিশ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15012,7 +15467,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1134.1,
    "protein": 23.1,
@@ -15055,7 +15510,10 @@
   "description": "Golden saffron rice with raisins and cardamom.",
   "description_bn": "কিশমিশ ও এলাচ দিয়ে তৈরি সোনালি জাফরানের ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "azerbaijani-lentil-pilaf",
@@ -15117,7 +15575,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1491.7,
    "protein": 56.0,
@@ -15161,7 +15619,10 @@
   "description": "Lentil pilaf with rice, turmeric and cumin.",
   "description_bn": "হলুদ ও জিরা দিয়ে ভাতের সঙ্গে রান্না করা ডালের পোলাও।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "saj-qovurma-az",
@@ -15223,7 +15684,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 722.8,
    "protein": 45.3,
@@ -15267,7 +15728,10 @@
   "description": "Meat and vegetables fried together on a wide saj pan.",
   "description_bn": "চওড়া সাজ প্যানে মাংস ও সবজি একসঙ্গে ভাজা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "turshu-qovurma-az",
@@ -15307,17 +15771,17 @@
    "শুকনো খুবানি"
   ],
   "steps_en": [
-   "Wash and prepare Lamb, Chestnuts, Onion, Pomegranate (Anar), Tomato and Dried Plums (Prunes) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lamb, Onion, Pomegranate, Tomato and Dried Plums — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and Turmeric and stir until fragrant.",
-   "Add Lamb, Chestnuts, Pomegranate (Anar), Tomato and Dried Plums (Prunes) and stir to mix everything together.",
+   "Add Lamb, Chestnuts, Pomegranate, Tomato and Dried Plums and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Saffron and Dried Apricots near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ভেড়ার মাংস, চেস্টনাট, পেঁয়াজ, আনার, টমেটো ও শুকনো আলুবোখারা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার মাংস, পেঁয়াজ, আনার, টমেটো ও শুকনো আলুবোখারা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ ও হলুদ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভেড়ার মাংস, চেস্টনাট, আনার, টমেটো ও শুকনো আলুবোখারা দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -15329,7 +15793,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 966.8,
    "protein": 45.8,
@@ -15373,7 +15837,10 @@
   "description": "Lamb stewed with chestnuts, sour plums and pomegranate.",
   "description_bn": "ভেড়ার মাংস, কাস্টনাট, টক আলুবোখারা ও ডালিম দিয়ে রান্না করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "qazmaq-az",
@@ -15408,7 +15875,7 @@
   ],
   "steps_en": [
    "Wash and prepare Long-Grain White Rice and Egg — cut them into even pieces so they cook at the same speed.",
-   "Heat Butter, Yogurt (Doi) and Ghee in a large pot over medium heat.",
+   "Heat Butter, Yogurt and Ghee in a large pot over medium heat.",
    "Add Saffron and stir until fragrant.",
    "Add Long-Grain White Rice and Egg and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
@@ -15429,7 +15896,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1275.4,
    "protein": 30.9,
@@ -15470,7 +15937,10 @@
   "description": "Crisp golden saffron rice crust from the bottom of the plov pot.",
   "description_bn": "প্লোভের হাঁড়ির তলা থেকে নেওয়া মুচমুচে সোনালি জাফরানি ভাতের খাস্তা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "qovurgha-az",
@@ -15502,16 +15972,16 @@
    "চিনি"
   ],
   "steps_en": [
-   "Get Chhola, Barley, Wheat Berries, Pumpkin Seeds and Sunflower Seeds ready before you start.",
+   "Wash and prepare Chickpeas — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
-   "Add Chhola, Barley, Wheat Berries, Pumpkin Seeds and Sunflower Seeds and stir to mix everything together.",
+   "Add Chickpeas, Barley, Wheat Berries, Pumpkin Seeds and Sunflower Seeds and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Sugar near the end so it stays fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ছোলা, যব, গমের দানা, কুমড়োর বীজ ও সূর্যমুখীর বীজ প্রস্তুত রাখুন।",
+   "ছোলা ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "ছোলা, যব, গমের দানা, কুমড়োর বীজ ও সূর্যমুখীর বীজ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
    "ঢেকে কম আঁচে রান্না করুন, যতক্ষণ না সবকিছু নরম হয় ও ভালোভাবে সেদ্ধ হয়।",
@@ -15522,7 +15992,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 2315.6,
    "protein": 95.7,
@@ -15562,7 +16032,10 @@
   "description": "Roasted chickpeas, wheat and seeds, a traditional crunchy snack.",
   "description_bn": "ভাজা ছোলা, গম ও বীজের মিশ্রণ, ঐতিহ্যবাহী মুচমুচে নাশতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "saj-baliq-az",
@@ -15620,7 +16093,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 327.2,
    "protein": 29.1,
@@ -15662,7 +16135,10 @@
   "description": "Caspian sturgeon grilled with vegetables on a saj pan.",
   "description_bn": "কাস্পিয়ান স্টার্জন মাছ সাজ প্যানে সবজিসহ গ্রিল করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "heyva-dolmasi-az",
@@ -15700,10 +16176,10 @@
    "চেস্টনাট"
   ],
   "steps_en": [
-   "Wash and prepare Quince, Lamb Mince (Keema), Polao Rice, Onion and Pomegranate (Anar) — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Quince, Lamb Mince, Polao Rice, Onion and Pomegranate — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Black Pepper and Turmeric and stir until fragrant.",
-   "Add Quince, Lamb Mince (Keema), Polao Rice and Pomegranate (Anar) and stir to mix everything together.",
+   "Add Quince, Lamb Mince, Polao Rice and Pomegranate and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Saffron and Chestnuts near the end so they stay fresh.",
    "Give it one last gentle stir.",
@@ -15722,7 +16198,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1342.8,
    "protein": 46.0,
@@ -15765,7 +16241,10 @@
   "description": "Quinces stuffed with spiced minced lamb and rice.",
   "description_bn": "মসলাদার কিমা ও ভাত দিয়ে ভরা কোয়েন্স ফল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "pomidor-yumurta-az",
@@ -15821,7 +16300,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 357.9,
    "protein": 16.9,
@@ -15862,7 +16341,10 @@
   "description": "Eggs scrambled with tomatoes and onion, a classic Azerbaijani breakfast.",
   "description_bn": "টমেটো ও পেঁয়াজের সঙ্গে ডিম ভাজা, আজারবাইজানের ক্লাসিক নাশতা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "qayganaq-az",
@@ -15903,7 +16385,7 @@
    "Add Onion and cook until soft and fragrant, stirring often, then add Coriander Leaves and Black Pepper and stir until fragrant.",
    "Add Egg and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Brinjal and Tomato near the end so they stay fresh.",
+   "Stir in Eggplant and Tomato near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
@@ -15920,7 +16402,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 426.4,
    "protein": 20.3,
@@ -15962,7 +16444,10 @@
   "description": "Fluffy herb omelette cooked in butter.",
   "description_bn": "মাখনে ভাজা ফুলকো ভেষজ অমলেট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "sudlu-plov-az",
@@ -15998,17 +16483,17 @@
    "কাঠবাদাম"
   ],
   "steps_en": [
-   "Get Long-Grain White Rice, Sugar and Kishmish (Raisins) ready before you start.",
+   "Wash and prepare Long-Grain White Rice — cut them into even pieces so they cook at the same speed.",
    "Heat Milk and Butter in a large pot over medium heat.",
    "Add Saffron and stir until fragrant.",
-   "Add Long-Grain White Rice, Sugar, Kishmish (Raisins) and Milk and stir to mix everything together.",
+   "Add Long-Grain White Rice, Sugar, Raisins and Milk and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Dried Apricots and Almond near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "লম্বা দানার সাদা চাল, চিনি ও কিশমিশ প্রস্তুত রাখুন।",
+   "লম্বা দানার সাদা চাল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে দুধ ও মাখন গরম করুন।",
    "জাফরান দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "লম্বা দানার সাদা চাল, চিনি, কিশমিশ ও দুধ দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16020,7 +16505,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1294.4,
    "protein": 26.3,
@@ -16062,7 +16547,10 @@
   "description": "Sweet milk rice with saffron and raisins.",
   "description_bn": "জাফরান ও কিশমিশ দেওয়া মিষ্টি দুধের ভাত।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "kabab-in-lavash-az",
@@ -16100,17 +16588,17 @@
    "আনার"
   ],
   "steps_en": [
-   "Wash and prepare Lamb Mince (Keema), Lavash, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lamb Mince, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Coriander Leaves and Black Pepper and stir until fragrant.",
-   "Add Lamb Mince (Keema), Lavash and Tomato and stir to mix everything together.",
+   "Add Lamb Mince, Lavash and Tomato and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Sumac and Pomegranate (Anar) near the end so they stay fresh.",
+   "Stir in Sumac and Pomegranate near the end so they stay fresh.",
    "Sprinkle over Coriander Leaves just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ভেড়ার কিমা, লাভাশ, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার কিমা, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর ধনেপাতা ও গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ভেড়ার কিমা, লাভাশ ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16122,7 +16610,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 793.7,
    "protein": 41.1,
@@ -16165,7 +16653,10 @@
   "description": "Grilled minced lamb kebab rolled in lavash with onion and herbs.",
   "description_bn": "গ্রিল করা কিমার কাবাব পেঁয়াজ ও ভেষজসহ লাভাশে মোড়ানো হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "coban-salati-az",
@@ -16203,7 +16694,7 @@
    "আখরোট"
   ],
   "steps_en": [
-   "Wash Tomato, Cucumber, Onion, Capsicum, Parsley and Lemon and cut into even pieces.",
+   "Wash Tomato, Cucumber, Onion, Capsicum and Lemon and cut into even pieces.",
    "Put Tomato, Cucumber, Capsicum and Lemon in a large bowl.",
    "Drizzle over Olive Oil and Lemon and toss gently.",
    "Add Dill and Walnut and mix once more.",
@@ -16211,7 +16702,7 @@
    "Serve fresh."
   ],
   "steps_bn": [
-   "টমেটো, শসা, পেঁয়াজ, ক্যাপসিকাম, পার্সলে ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
+   "টমেটো, শসা, পেঁয়াজ, ক্যাপসিকাম ও লেবু ধুয়ে সমান টুকরো করে কাটুন।",
    "বড় বাটিতে টমেটো, শসা, ক্যাপসিকাম ও লেবু রাখুন।",
    "উপরে জলপাই তেল ও লেবু ছড়িয়ে হালকা করে মিশিয়ে নিন।",
    "ডিল ও আখরোট যোগ করে আরও একবার মিশিয়ে নিন।",
@@ -16221,7 +16712,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 505.9,
    "protein": 10.2,
@@ -16264,7 +16755,10 @@
   "description": "Azerbaijani shepherd salad of tomato, cucumber, onion and herbs dressed with lemon and olive oil.",
   "description_bn": "টমেটো, শসা, পেঁয়াজ ও ভেষজ দিয়ে লেবু ও জলপাই তেলের ড্রেসিংয়ে তৈরি আজারবাইজানি শেফার্ড সালাদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "noxud-plov-az",
@@ -16302,12 +16796,12 @@
    "বারবেরি (জেরেশক)"
   ],
   "steps_en": [
-   "Wash and prepare Basmati Rice (General), Chhola, Onion and Carrot — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Basmati Rice, Chickpeas, Onion and Carrot — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and cook until soft and fragrant, stirring often, then add Saffron and Cumin and stir until fragrant.",
-   "Add Basmati Rice (General), Chhola and Carrot and stir to mix everything together.",
+   "Add Basmati Rice, Chickpeas and Carrot and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Cinnamon and Barberry (Zereshk) near the end so they stay fresh.",
+   "Stir in Cinnamon and Barberry near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -16324,7 +16818,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1512.1,
    "protein": 46.2,
@@ -16367,7 +16861,10 @@
   "description": "Fragrant Azerbaijani rice pilaf cooked with chickpeas, carrots, onion and saffron.",
   "description_bn": "ছোলা, গাজর, পেঁয়াজ ও জাফরান দিয়ে রান্না করা সুগন্ধি আজারবাইজানি চালের প্লভ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "baliq-kukusu-az",
@@ -16405,7 +16902,7 @@
    "লেবু"
   ],
   "steps_en": [
-   "Wash and prepare Sturgeon, Egg, Onion, Parsley and Dill — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Sturgeon, Egg and Onion — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Sturgeon and Egg and stir to mix everything together.",
@@ -16415,7 +16912,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "স্টার্জন মাছ, ডিম, পেঁয়াজ, পার্সলে ও ডিল ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "স্টার্জন মাছ, ডিম ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "স্টার্জন মাছ ও ডিম দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16427,7 +16924,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 560.1,
    "protein": 40.7,
@@ -16470,7 +16967,10 @@
   "description": "Azerbaijani herb omelette baked with Caspian sturgeon, onion and fresh greens.",
   "description_bn": "কাস্পিয়ান স্টার্জন মাছ, পেঁয়াজ ও তাজা ভেষজ দিয়ে বেক করা আজারবাইজানি ভেষজ অমলেট।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "badimjan-ruleti-az",
@@ -16506,17 +17006,17 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Brinjal, Walnut, Parsley and Pomegranate Molasses — cut them into even pieces so they cook at the same speed.",
-   "Heat Tok Doi (Sour Yogurt) in a large pot over medium heat.",
+   "Wash and prepare Eggplant — cut them into even pieces so they cook at the same speed.",
+   "Heat Sour Yogurt in a large pot over medium heat.",
    "Add Garlic and cook until soft and fragrant, stirring often.",
-   "Add Brinjal, Walnut and Pomegranate Molasses and stir to mix everything together.",
+   "Add Eggplant, Walnut and Pomegranate Molasses and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Capsicum and Dill near the end so they stay fresh.",
    "Sprinkle over Parsley just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "বেগুন, আখরোট, পার্সলে ও ডালিমের গুড় ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "বেগুন ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে টক দই গরম করুন।",
    "রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "বেগুন, আখরোট ও ডালিমের গুড় দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16528,7 +17028,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 538.5,
    "protein": 15.7,
@@ -16570,7 +17070,10 @@
   "description": "Fried eggplant slices rolled around a walnut, garlic and yogurt filling.",
   "description_bn": "আখরোট, রসুন ও দইয়ের পুর ভরে ভাজা বেগুনের টুকরো গুটিয়ে তৈরি রোল।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "sheki-halva-az",
@@ -16608,12 +17111,12 @@
    "কাঠবাদাম"
   ],
   "steps_en": [
-   "Get Moida (Refined Flour), Sugar, Walnut and Honey (Modhu) ready before you start.",
+   "Get Refined Flour, Sugar, Walnut and Honey ready before you start.",
    "Heat Butter in a large pot over medium heat.",
    "Add Saffron and Cardamom and stir until fragrant.",
-   "Add Moida (Refined Flour), Sugar, Walnut and Honey (Modhu) and stir to mix everything together.",
+   "Add Refined Flour, Sugar, Walnut and Honey and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Pistachio (Pesta Badam) and Almond near the end so they stay fresh.",
+   "Stir in Pistachio and Almond near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
@@ -16630,7 +17133,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1467.1,
    "protein": 38.1,
@@ -16673,7 +17176,10 @@
   "description": "Layered Sheki sweet of thin pastry, walnuts, saffron and honey syrup.",
   "description_bn": "পাতলা পেস্ট্রি, আখরোট, জাফরান ও মধুর সিরাপের স্তরে তৈরি শেকির বিখ্যাত মিষ্টি।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "qoz-murebbesi-az",
@@ -16707,7 +17213,7 @@
    "জাফরান"
   ],
   "steps_en": [
-   "Wash and prepare Walnut, Sugar and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Cinnamon, Cloves and Cardamom and stir until fragrant.",
    "Add Walnut, Sugar and Lemon and stir to mix everything together.",
@@ -16717,7 +17223,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "আখরোট, চিনি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "দারুচিনি, লবঙ্গ ও এলাচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "আখরোট, চিনি ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16729,7 +17235,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 269.1,
    "protein": 5.6,
@@ -16770,7 +17276,10 @@
   "description": "Whole young green walnuts slowly simmered in spiced sugar syrup until dark and tender.",
   "description_bn": "কচি সবুজ আখরোট মসলাদার চিনির সিরাপে ধীরে ধীরে সেদ্ধ করে তৈরি গাঢ় ও নরম মুরব্বা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "heyva-murebbesi-az",
@@ -16806,17 +17315,17 @@
    "পেস্তা বাদাম"
   ],
   "steps_en": [
-   "Wash and prepare Quince, Sugar and Lemon — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Quince and Lemon — cut them into even pieces so they cook at the same speed.",
    "Heat a large pot over medium heat.",
    "Add Cinnamon, Cardamom and Saffron and stir until fragrant.",
    "Add Quince, Sugar and Lemon and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Walnut and Pistachio (Pesta Badam) near the end so they stay fresh.",
+   "Stir in Walnut and Pistachio near the end so they stay fresh.",
    "Squeeze over Lemon just before serving.",
    "Serve hot."
   ],
   "steps_bn": [
-   "কুইন্স, চিনি ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "কুইন্স ও লেবু ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়ি মাঝারি আঁচে গরম করুন।",
    "দারুচিনি, এলাচ ও জাফরান দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "কুইন্স, চিনি ও লেবু দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16828,7 +17337,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 488.7,
    "protein": 12.0,
@@ -16870,7 +17379,10 @@
   "description": "Azerbaijani quince preserve cooked in syrup with lemon, cinnamon and saffron.",
   "description_bn": "লেবু, দারুচিনি ও জাফরান দিয়ে সিরাপে রান্না করা আজারবাইজানি কুইন্সের মুরব্বা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "toyuq-chigirtma-az",
@@ -16908,7 +17420,7 @@
    "হলুদ"
   ],
   "steps_en": [
-   "Wash and prepare Chicken, Egg, Onion, Tomato and Parsley — cut them into even pieces so they cook at the same speed.",
+   "Wash and prepare Chicken, Egg, Onion and Tomato — cut them into even pieces so they cook at the same speed.",
    "Heat Butter in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often.",
    "Add Chicken, Egg and Tomato and stir to mix everything together.",
@@ -16918,7 +17430,7 @@
    "Serve hot."
   ],
   "steps_bn": [
-   "মুরগি, ডিম, পেঁয়াজ, টমেটো ও পার্সলে ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "মুরগি, ডিম, পেঁয়াজ ও টমেটো ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন।",
    "মুরগি, ডিম ও টমেটো দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -16930,7 +17442,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 716.8,
    "protein": 79.9,
@@ -16973,7 +17485,10 @@
   "description": "Chicken and onion stew finished with beaten eggs stirred in until just set.",
   "description_bn": "মুরগি ও পেঁয়াজের ঝোলের সঙ্গে ফেটানো ডিম মিশিয়ে তৈরি আজারবাইজানি চিগির্তমা।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "xinkal-az",
@@ -17011,17 +17526,17 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Beef Mince (Keema), Lamb and Onion — cut them into even pieces so they cook at the same speed.",
-   "Heat Tok Doi (Sour Yogurt) and Butter in a large pot over medium heat.",
+   "Wash and prepare Beef Mince, Lamb and Onion — cut them into even pieces so they cook at the same speed.",
+   "Heat Sour Yogurt and Butter in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Moida (Refined Flour), Beef Mince (Keema) and Lamb and stir to mix everything together.",
+   "Add Refined Flour, Beef Mince and Lamb and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
    "Stir in Butter and Dill near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, গরুর কিমা, ভেড়ার মাংস ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "গরুর কিমা, ভেড়ার মাংস ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে টক দই ও মাখন গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা, গরুর কিমা ও ভেড়ার মাংস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -17033,7 +17548,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1830.3,
    "protein": 95.5,
@@ -17076,7 +17591,10 @@
   "description": "Azerbaijani dough parcels filled with spiced minced meat, served with garlic yogurt.",
   "description_bn": "মসলাদার কিমা ভরা আজারবাইজানি ময়দার পুলি, রসুন-দই দিয়ে পরিবেশন করা হয়।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  },
  {
   "id": "surhullu-az",
@@ -17114,17 +17632,17 @@
    "ডিল"
   ],
   "steps_en": [
-   "Wash and prepare Moida (Refined Flour), Lamb and Onion — cut them into even pieces so they cook at the same speed.",
-   "Heat Butter and Tok Doi (Sour Yogurt) in a large pot over medium heat.",
+   "Wash and prepare Lamb and Onion — cut them into even pieces so they cook at the same speed.",
+   "Heat Butter and Sour Yogurt in a large pot over medium heat.",
    "Add Onion and Garlic and cook until soft and fragrant, stirring often, then add Black Pepper and stir until fragrant.",
-   "Add Moida (Refined Flour) and Lamb and stir to mix everything together.",
+   "Add Refined Flour and Lamb and stir to mix everything together.",
    "Cover and cook on low heat until everything is tender and cooked through.",
-   "Stir in Beef Mince (Keema) and Dill near the end so they stay fresh.",
+   "Stir in Beef Mince and Dill near the end so they stay fresh.",
    "Give it one last gentle stir.",
    "Serve hot."
   ],
   "steps_bn": [
-   "ময়দা, ভেড়ার মাংস ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
+   "ভেড়ার মাংস ও পেঁয়াজ ধুয়ে প্রস্তুত করুন — সমান টুকরো করে কাটুন, যাতে একসঙ্গে সেদ্ধ হয়।",
    "বড় হাঁড়িতে মাঝারি আঁচে মাখন ও টক দই গরম করুন।",
    "পেঁয়াজ ও রসুন দিয়ে নরম ও সুগন্ধি হওয়া পর্যন্ত ভাজুন, ঘন ঘন নাড়ুন, তারপর গোলমরিচ দিয়ে সুগন্ধ না ওঠা পর্যন্ত নাড়ুন।",
    "ময়দা ও ভেড়ার মাংস দিয়ে সবকিছু মিশিয়ে নাড়ুন।",
@@ -17136,7 +17654,7 @@
   "photos": [],
   "video_url": "",
   "credit": "",
-  "author_name": "",
+  "author_name": "Tahnur Nuraiz",
   "nutrition": {
    "kcal": 1830.3,
    "protein": 95.5,
@@ -17179,6 +17697,9 @@
   "description": "Boiled lamb served with flat dough sheets, onion and garlic yogurt in northern Azerbaijan.",
   "description_bn": "উত্তর আজারবাইজানের সেদ্ধ ভেড়ার মাংস, চ্যাপ্টা ময়দার শিট, পেঁয়াজ ও রসুন-দইয়ের পদ।",
   "steps_status": "generated_from_game",
-  "unified_from": "game"
+  "unified_from": "game",
+  "cuisines": [
+   "Azerbaijan"
+  ]
  }
 ]
