@@ -2,22 +2,22 @@
  "generated": "2026-12-10",
  "source": "LIVE https://tahnur-nuraiz.vercel.app only (api/menu, api/recipes, api/recipes-community 202 pages, api/settings, api/fact-cards, live JS chunks of /recipes and /ranna-khela pages). No ZIP, no GitHub files, no old exports.",
  "blog": {
-  "total": 29204,
-  "unique_slugs": 29204,
-  "with_nutrition": 29204,
+  "total": 29116,
+  "unique_slugs": 29116,
+  "with_nutrition": 29116,
   "missing_nutrition": []
  },
  "game": {
-  "total": 29204,
-  "unique_ids": 29204,
+  "total": 29116,
+  "unique_ids": 29116,
   "countries": 205
  },
  "ingredients": {
-  "total": 3777,
-  "original": 2228,
-  "added_from_recipes": 1549,
+  "total": 3767,
+  "original": 2220,
+  "added_from_recipes": 1547,
   "added_nut_missing": 0,
-  "added_nameBn_missing": 1549,
+  "added_nameBn_missing": 1547,
   "drawers": [
    "beans",
    "chal",
@@ -40,24 +40,24 @@
   ],
   "drawer_count": 18,
   "note": "New ingredients: nameBn left empty (never invented); nut null + flagged when no same-kind sibling had real nutrition. 18th drawer \"other\" added so every new ingredient is browsable.",
-  "arithmetic_note": "2228 original (current, after unused/haram removal) + 1549 added_from_recipes = 3777 total. The pre-removal original count was 2238."
+  "arithmetic_note": "2220 original + 1547 added_from_recipes = 3767 total after Slice 3 haram delete 2026-12-12 (8 original + 2 added snail-group ingredients removed; previously 2228 + 1549 = 3777)."
  },
  "union": {
-  "both": 29204,
+  "both": 29116,
   "blog_only": 0,
   "game_only": 0,
-  "total": 29204
+  "total": 29116
  },
  "nutrition": {
   "derived_for_game_only": 9067,
-  "with_nutrition": 29204,
+  "with_nutrition": 29116,
   "without_nutrition": 0,
   "derivation": "game-only nutrition: sum over core+optional ingredients of nut-per-100g x def grams, nutrition_estimated=true. Blog nutrition kept original. Rows without source data are listed in unification.nutrition.without (see why). icelandic-malt-og-appelsin estimated 2026-12-11 from standard drink values (see unification.nutrition.why).",
-  "nutrition_estimated_total": 9068,
-  "estimated_note": "9067 game-only derivations + icelandic-malt-og-appelsin exception = 9068 rows with nutrition_estimated=true in the index."
+  "nutrition_estimated_total": 9027,
+  "estimated_note": "9027 rows with nutrition_estimated=true in the index after Slice 3 delete (was 9068 at 29,204 dishes)."
  },
  "menu": {
-  "items": 284
+  "items": 285
  },
  "unification": {
   "date": "2026-12-10",
@@ -153,27 +153,51 @@
   "menu_items_removed": 1,
   "menu_note": "House-menu id 254 \"Sausage\" (species unspecified) removed from the app bundle; menu is 284 items (279 food + 5 disposables). The website menu still lists it until the grouped website deploy.",
   "after": {
-   "dishes": 29204,
+   "dishes": 29116,
    "countries": 205,
-   "ingredients": 3777,
-   "menu_items": 284
+   "ingredients": 3767,
+   "menu_items": 285
   },
-  "guard": "lib/haram_filter.dart remains as a permanent import/live-fetch guard (no toggle can re-enable haram); bundled/live/cached payloads are stripped at parse so haram cannot re-enter or persist."
+  "guard": "lib/haram_filter.dart remains as a permanent import/live-fetch guard (no toggle can re-enable haram); bundled/live/cached payloads are stripped at parse so haram cannot re-enter or persist.",
+  "slice3_2026_12_12": {
+   "scope": "snail/conch/whelk/cockle/escargot + same gastropod class (abalone, periwinkle, limpet, top shell) + mopane worms",
+   "dishes_removed": 88,
+   "ingredients_removed": 10,
+   "ingredient_ids": [
+    "abalone",
+    "blood-cockle",
+    "cockles",
+    "conch",
+    "conch-meat",
+    "limpet",
+    "limpets-in-their-shells",
+    "periwinkle",
+    "top-shell",
+    "whelk"
+   ],
+   "after": {
+    "dishes": 29116,
+    "countries": 205,
+    "ingredients": 3767,
+    "menu_items": 285
+   },
+   "menu_note": "Menu 285 (280 food incl. halal Chicken Sausage id 254 + 5 disposables); manifest previously stale at 284."
+  }
  },
  "index_shards": {
-  "regenerated": "2026-12-12",
+  "regenerated": "2026-12-12 (Slice 3 haram delete)",
   "files": [
    "recipes-index-1.json",
    "recipes-index-2.json",
    "recipes-index-3.json"
   ],
   "rows": [
-   11497,
-   12377,
-   5330
+   11473,
+   12336,
+   5307
   ],
-  "total": 29204,
-  "allergen_tags": "present on all 29204 rows (20313 with >=1 tag, 8891 empty); regenerated from the bundled app index so re-export cannot silently return the allergen filter to no-op",
+  "total": 29116,
+  "allergen_tags": "present on all 29116 rows (20264 with >=1 tag, 8852 empty)",
   "haram_dish_slugs_present": 0
  }
 }
