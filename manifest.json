@@ -2,22 +2,22 @@
  "generated": "2026-12-10",
  "source": "LIVE https://tahnur-nuraiz.vercel.app only (api/menu, api/recipes, api/recipes-community 202 pages, api/settings, api/fact-cards, live JS chunks of /recipes and /ranna-khela pages). No ZIP, no GitHub files, no old exports.",
  "blog": {
-  "total": 29240,
-  "unique_slugs": 29240,
-  "with_nutrition": 29240,
+  "total": 29204,
+  "unique_slugs": 29204,
+  "with_nutrition": 29204,
   "missing_nutrition": []
  },
  "game": {
-  "total": 29240,
-  "unique_ids": 29240,
+  "total": 29204,
+  "unique_ids": 29204,
   "countries": 205
  },
  "ingredients": {
-  "total": 3801,
-  "original": 2238,
-  "added_from_recipes": 1570,
+  "total": 3777,
+  "original": 2228,
+  "added_from_recipes": 1549,
   "added_nut_missing": 0,
-  "added_nameBn_missing": 1570,
+  "added_nameBn_missing": 1549,
   "drawers": [
    "beans",
    "chal",
@@ -39,22 +39,25 @@
    "torol"
   ],
   "drawer_count": 18,
-  "note": "New ingredients: nameBn left empty (never invented); nut null + flagged when no same-kind sibling had real nutrition. 18th drawer \"other\" added so every new ingredient is browsable."
+  "note": "New ingredients: nameBn left empty (never invented); nut null + flagged when no same-kind sibling had real nutrition. 18th drawer \"other\" added so every new ingredient is browsable.",
+  "arithmetic_note": "2228 original (current, after unused/haram removal) + 1549 added_from_recipes = 3777 total. The pre-removal original count was 2238."
  },
  "union": {
-  "both": 29240,
+  "both": 29204,
   "blog_only": 0,
   "game_only": 0,
-  "total": 29240
+  "total": 29204
  },
  "nutrition": {
   "derived_for_game_only": 9067,
-  "with_nutrition": 29240,
+  "with_nutrition": 29204,
   "without_nutrition": 0,
-  "derivation": "game-only nutrition: sum over core+optional ingredients of nut-per-100g x def grams, nutrition_estimated=true. Blog nutrition kept original. Rows without source data are listed in unification.nutrition.without (see why). icelandic-malt-og-appelsin estimated 2026-12-11 from standard drink values (see unification.nutrition.why)."
+  "derivation": "game-only nutrition: sum over core+optional ingredients of nut-per-100g x def grams, nutrition_estimated=true. Blog nutrition kept original. Rows without source data are listed in unification.nutrition.without (see why). icelandic-malt-og-appelsin estimated 2026-12-11 from standard drink values (see unification.nutrition.why).",
+  "nutrition_estimated_total": 9068,
+  "estimated_note": "9067 game-only derivations + icelandic-malt-og-appelsin exception = 9068 rows with nutrition_estimated=true in the index."
  },
  "menu": {
-  "items": 285
+  "items": 284
  },
  "unification": {
   "date": "2026-12-10",
@@ -141,5 +144,36 @@
   "ingredients": 3801,
   "ingredient_changes": "618 unused ingredients dropped (never used by any dish), 3 added; added-from-recipes ingredients still present: 1570 (all still missing Bangla names — none invented); every ingredient now has full nutrition (added_nut_missing 0 after the 2026-12-11 nutrition fill). Unmatched ingredient strings: 47 (was 69).",
   "country_moves": "bosnia (22) -> bosnia-and-herzegovina; korea (33, all South Korean dishes) -> south-korea; 7 composite entries relabelled to first-named / best-fit real country: colombia-venezuela (1) -> colombia, pakistan-india (1) -> pakistan, indonesia-malaysia (1) -> indonesia, malaysia-singapore (1) -> malaysia, mozambique-south-africa (1) -> mozambique, middle-east-north-africa shakshuka (1) -> egypt, latin-america arroz con pollo (1) -> peru, latin-america empanadas (1) -> argentina. Dish count unchanged at 29,240 (merge/relabel, no deletions). Passport denominator is now the live index country count."
+ },
+ "haram_removal": {
+  "date": "2026-12-12",
+  "decision": "Nurullah: haram must not exist in the app/data at all, not merely be hidden (\"osb thakbei na\").",
+  "dishes_removed": 36,
+  "ingredients_removed": 24,
+  "menu_items_removed": 1,
+  "menu_note": "House-menu id 254 \"Sausage\" (species unspecified) removed from the app bundle; menu is 284 items (279 food + 5 disposables). The website menu still lists it until the grouped website deploy.",
+  "after": {
+   "dishes": 29204,
+   "countries": 205,
+   "ingredients": 3777,
+   "menu_items": 284
+  },
+  "guard": "lib/haram_filter.dart remains as a permanent import/live-fetch guard (no toggle can re-enable haram); bundled/live/cached payloads are stripped at parse so haram cannot re-enter or persist."
+ },
+ "index_shards": {
+  "regenerated": "2026-12-12",
+  "files": [
+   "recipes-index-1.json",
+   "recipes-index-2.json",
+   "recipes-index-3.json"
+  ],
+  "rows": [
+   11497,
+   12377,
+   5330
+  ],
+  "total": 29204,
+  "allergen_tags": "present on all 29204 rows (20313 with >=1 tag, 8891 empty); regenerated from the bundled app index so re-export cannot silently return the allergen filter to no-op",
+  "haram_dish_slugs_present": 0
  }
 }

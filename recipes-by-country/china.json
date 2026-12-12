@@ -2,10 +2,10 @@
  "_manifest": true,
  "country": "China",
  "country_slug": "china",
- "note": "China has no single china.json dish file: its 758 dishes are sharded as china-1.json and china-2.json. Do not assume one file per country_slug; load both shards.",
+ "note": "China has no single china.json dish file: its 754 dishes are sharded as china-1.json and china-2.json. Do not assume one file per country_slug; load both shards.",
  "shards": [
   "china-1.json",
   "china-2.json"
  ],
- "dish_count": 758
+ "dish_count": 754
 }

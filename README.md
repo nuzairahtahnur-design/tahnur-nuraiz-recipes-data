@@ -64,3 +64,19 @@ original array:
 - `recipes-index.json` → `recipes-index-1.json` + `recipes-index-2.json` + `recipes-index-3.json` (29,240 rows total)
 - `recipes-by-country/china.json` → `recipes-by-country/china-1.json` + `recipes-by-country/china-2.json` (758 records total)
 No records were dropped; shard row counts were verified against the manifest.
+
+## Haram permanent removal (2026-12-12)
+
+Owner decision: haram must not exist in the data at all, not merely
+be hidden. Deleted from this repo copy (and from the app bundle):
+36 dishes (e.g. sinigang/Pork Sinigang, pasta-carbonara, tonkatsu,
+feijoada, coq-au-vin, fish-and-chips, mapo-tofu, lumpia), 24
+ingredients (pork/ham/bacon/pancetta, unspecified sausages, lard,
+unspecified gelatin/marshmallow, beer/wine/mirin), and house-menu
+id 254 "Sausage" (species unspecified; menu lives in the app
+bundle). Current counts: **29,204 dishes, 205 countries, 3,777
+ingredients, 284 menu items (279 food + 5 disposables)**. The app's
+`lib/haram_filter.dart` remains as a permanent import/live-fetch
+guard with no toggle. Note: the app index shards additionally carry
+`allergen_tags`; these repo index shards do not yet — regenerate
+before any re-export into the app so the tags are not wiped.
